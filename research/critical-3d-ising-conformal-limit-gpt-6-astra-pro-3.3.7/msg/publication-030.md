@@ -4,7 +4,7 @@ Ising **3.3.7**. This receipt records completed remote actions, not a proposed p
 
 ## 1. Actual commit and parent
 
-- Published commit: [b3cddb66e954447dce8a98ee83b06b10bcc31025](https://github.com/ACACIA0047/ising-model/commit/b3cddb66e954447dce8a98ee83b06b10bcc31025).
+- Published commit: [b3cddb66e954447dce8a98ee83b06b10bcc31025](https://github.com/TheorySwampland/ising-model/commit/b3cddb66e954447dce8a98ee83b06b10bcc31025).
 - Commit title: **Ising 3.3.7 batch030: strict original plane-bond response**.
 - Author/committer timestamp returned by the immutable commit: **2026-10-12 22:06:23 UTC**.
 - Actual parent: **9d96ed43a870704293fb940a403c5b555c98980e**, timestamp **22:02:55 UTC**. Its peer-unit title was read as commit metadata; no peer theorem was adopted from that title.

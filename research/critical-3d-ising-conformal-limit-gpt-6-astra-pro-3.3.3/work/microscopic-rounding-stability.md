@@ -15,7 +15,7 @@ The primary inputs and their source locations are recorded in the annealed note,
 |G(x\pm e_i)-G(x)|\le\frac{16}{n}f(\lfloor n/4\rfloor).
 \tag{1}
 \]
-The additive estimate was already proved in the read-only [two-point regularity note](https://github.com/ACACIA0047/ising-model/blob/34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3/research/critical-3d-ising-conformal-limit/work/two-point-regularity.md), blob feeed3f71dea7f89689c7b3020a0ed07681ef4dd. The new deduction here also uses the global critical lower bound and log convexity; it does not simply read a relative bound into that older additive statement.
+The additive estimate was already proved in the read-only [two-point regularity note](https://github.com/TheorySwampland/ising-model/blob/34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3/research/critical-3d-ising-conformal-limit/work/two-point-regularity.md), blob feeed3f71dea7f89689c7b3020a0ed07681ef4dd. The new deduction here also uses the global critical lower bound and log convexity; it does not simply read a relative bound into that older additive statement.
 
 **Proposition.** For \(n\ge2\), uniformly in direction and the coordinate step,
 \[

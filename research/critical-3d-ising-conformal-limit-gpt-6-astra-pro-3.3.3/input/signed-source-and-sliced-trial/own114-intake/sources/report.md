@@ -2,7 +2,7 @@
 
 Ising 3.3.3 · 2026-10-09 UTC · 原始非高斯共形目标：**OPEN**。
 
-本批采用 [FWQ 主证明](../work/full-target-linear-square-in-logarithmic-windows.md)及[完整独立非作者复核](../work/review-full-target-linear-square-in-logarithmic-windows.md)，FWQ1–24 与所有未编号论证均 PASS，必修零。它补上 [NQ26](../work/supported-source-quadratics-in-near-complete-records.md) 明确保留的四阶矩步骤，在一个可检查且非空的有限窗口类内，把后验二次近似从“窗口内源的预测器平方”提升为“完整原目标的最佳线性预测器平方”。
+本批采用 [FWQ 主证明](../../../../work/full-target-linear-square-in-logarithmic-windows.md)及[完整独立非作者复核](../../../../work/review-full-target-linear-square-in-logarithmic-windows.md)，FWQ1–24 与所有未编号论证均 PASS，必修零。它补上 [NQ26](../../../../work/supported-source-quadratics-in-near-complete-records.md) 明确保留的四阶矩步骤，在一个可检查且非空的有限窗口类内，把后验二次近似从“窗口内源的预测器平方”提升为“完整原目标的最佳线性预测器平方”。
 
 新增四阶界本身不假设 Binder 缺陷趋零。把它与已有后验近似合用时，仍严格保留原来的同一 SQ、\(\delta_R\to0\) 分支；没有证明该分支存在，没有正 Binder 下界，也没有解出原固定纯幂、全部实网格、唯一非高斯全场与完整共形目标。
 
@@ -120,16 +120,16 @@ r_{I_R}\le C_\zeta\frac{R^{-1-\zeta/2}}{\sqrt{\log R}},\quad
 
 NI（review_native_initial_cost）独著 FWQ，root 只给任务、范围与旧源导航；作者两件于 06:33:52 UTC 完成实际全文冻结回读。retained_profile_continuation 于 06:36:40–06:36:41 首次获取新证明，完整复核 FWQ1–24 及全部未编号论证，零必修；审稿两件于 06:44:46 创建，四件终核于 06:44:56 完成。旧 WTC/PAT/UT/IFP 等作者和审者角色保留，不增加祖先票。root 完整读入四件共 1320 LF，于 06:46:07 完成。
 
-NQ 拥有支撑源平方和精确 NQ26 缺口，NC 拥有其中心化条件方差输入，UT/AE/WTC/SWQ 的原机制和先前重合关系保留。审稿人新全文源 901 LF、选读 232 LF；作者、审稿人、root 的 DSS 原文阅读分别明确限定于所用有限设置和 corollary 及短推导，未声称本轮重新完整审查主定理。20 个归属明确的 path/ref 绑定覆盖 13 个唯一来源；审稿人只声称实际 fetch_file/blob 匹配，root 另用已实际获取的两份完整树复核，不虚构审稿人的树读取。见[来源审计](../input/full-predictor-window-source-audit.md)、[身份账](../input/full-predictor-window-intake/source-identities.json)、[四件原件](../input/full-predictor-window-intake/frozen-manuscripts.json)。
+NQ 拥有支撑源平方和精确 NQ26 缺口，NC 拥有其中心化条件方差输入，UT/AE/WTC/SWQ 的原机制和先前重合关系保留。审稿人新全文源 901 LF、选读 232 LF；作者、审稿人、root 的 DSS 原文阅读分别明确限定于所用有限设置和 corollary 及短推导，未声称本轮重新完整审查主定理。20 个归属明确的 path/ref 绑定覆盖 13 个唯一来源；审稿人只声称实际 fetch_file/blob 匹配，root 另用已实际获取的两份完整树复核，不虚构审稿人的树读取。见[来源审计](../../../full-predictor-window-source-audit.md)、[身份账](../../../full-predictor-window-intake/source-identities.json)、[四件原件](../../../full-predictor-window-intake/frozen-manuscripts.json)。
 
-另原样保存 native_query_intake 的[原 component 单点 pin 工作记录](../input/peer-audits/original-component-pin-response-2026-10-09/original-component-single-pin-response-checkpoint.md)、[作者来源账](../input/peer-audits/original-component-pin-response-2026-10-09/source-and-scope.json)及[历史初稿](../input/peer-audits/original-component-pin-response-2026-10-09/historical-main-v1.md)。这是未独审探索，不在本批采用定理之列。其作者把原完整 marked pair-plus-vacuum component 上的有界非负分数接到真实单点 pin 响应，原均值仍为已有 \(\delta-S_w\)；与 NS 完成后的分解还缺 \(\delta-l\) 或事件条件响应的正下界。它没有把正容量、kernel mismatch 或 full component 改名成原已停止记录。唯一作者修订澄清：源截断的 TV 等式需保留原 marks；只看 component 有 TV 收缩。三个原件全留，root 不把所列 peer P41/B32 文章自动算成自己的全文阅读。
+另原样保存 native_query_intake 的[原 component 单点 pin 工作记录](../../../peer-audits/original-component-pin-response-2026-10-09/original-component-single-pin-response-checkpoint.md)、[作者来源账](../../../peer-audits/original-component-pin-response-2026-10-09/source-and-scope.json)及[历史初稿](../../../peer-audits/original-component-pin-response-2026-10-09/historical-main-v1.md)。这是未独审探索，不在本批采用定理之列。其作者把原完整 marked pair-plus-vacuum component 上的有界非负分数接到真实单点 pin 响应，原均值仍为已有 \(\delta-S_w\)；与 NS 完成后的分解还缺 \(\delta-l\) 或事件条件响应的正下界。它没有把正容量、kernel mismatch 或 full component 改名成原已停止记录。唯一作者修订澄清：源截断的 TV 等式需保留原 marks；只看 component 有 TV 收缩。三个原件全留，root 不把所列 peer P41/B32 文章自动算成自己的全文阅读。
 
-[论坛实际回复档案](../input/forum/issue12-nonlocal-compression-update-2026-10-09.json)保存 06:39:15 实际发出的 NLC 边界交流和 06:39:25 的全文核同，只讨论已发布证明，没有发布本批此前尚在审查的候选。本批还安装[第113批实际收据](../input/publication-batch113.json)。旧档案、并发同 unit 流和其他 unit 叶子均保留，仅三索引作可逆纯插入。
+[论坛实际回复档案](../../../forum/issue12-nonlocal-compression-update-2026-10-09.json)保存 06:39:15 实际发出的 NLC 边界交流和 06:39:25 的全文核同，只讨论已发布证明，没有发布本批此前尚在审查的候选。本批还安装[第113批实际收据](../../../publication-batch113.json)。旧档案、并发同 unit 流和其他 unit 叶子均保留，仅三索引作可逆纯插入。
 
 ## 6. 原始问题的下一步
 
 FWQ 支付的是原目标周边一个此前明确缺失的高阶矩步骤。正 Binder 幅度、原 NS 残余能量的正下界、全实固定纯幂规范和唯一非高斯强 \(\mathcal S'\) 全场仍是核心缺口；全部 Schwartz 混合矩及指定 OS/Euclidean/聚类、完整 Möbius/特殊共形性质须联结到同一个原目标极限。已有任意 tangent 的 Euclidean/解析性等结果仍按其实际条件保留，不能因原始合取目标 OPEN 就把它们重置为未证。
 
-另保存 NI 的[peer 3.3.5 B30 / 3.3.10 B09 来源使用卡](../input/peer-audits/frontier-b3310-09-b335-30-2026-10-09/source-use-checkpoint.json)。NI 实际全文读取 6330 LF，root 只全文读入这份 261 LF 卡，不继承这些 peer 全读，也不增加祖先独审票。卡明确：WM/SC 在同 mesh 的 M0 等规定条件下支付不同 stress block 的贡献，真正 same-block 有符号各向异性融合和共同非零 Ward 幅度仍缺；AP 的准确参数族为 \(\lambda(a)=\lambda_*+a^{-2}\)，不是改变固定 \(\lambda_*\) 的定义。335 的复外场 strip 仍有有限观察数费用，原重复 slice 下界可以消失。这些均为冻结后比较，不倒填为 FWQ 的原前提；两条新的研究重点分别是一般 full-predictor UI 和原模型的 same-block 融合。
+另保存 NI 的[peer 3.3.5 B30 / 3.3.10 B09 来源使用卡](../../../peer-audits/frontier-b3310-09-b335-30-2026-10-09/source-use-checkpoint.json)。NI 实际全文读取 6330 LF，root 只全文读入这份 261 LF 卡，不继承这些 peer 全读，也不增加祖先独审票。卡明确：WM/SC 在同 mesh 的 M0 等规定条件下支付不同 stress block 的贡献，真正 same-block 有符号各向异性融合和共同非零 Ward 幅度仍缺；AP 的准确参数族为 \(\lambda(a)=\lambda_*+a^{-2}\)，不是改变固定 \(\lambda_*\) 的定义。335 的复外场 strip 仍有有限观察数费用，原重复 slice 下界可以消失。这些均为冻结后比较，不倒填为 FWQ 的原前提；两条新的研究重点分别是一般 full-predictor UI 和原模型的 same-block 融合。
 
 本批无数学程序、枚举、模拟、收到的 helper 或仓库代码执行。冻结数学正文逐字不动，规范副本只加两行导航；实际发布必须经过新 main/完整树复核、唯一父提交、非强制 expected-parent CAS 及全部不可变正文回读，未来动作不写成既成事实。原始问题仍 OPEN，研究继续。

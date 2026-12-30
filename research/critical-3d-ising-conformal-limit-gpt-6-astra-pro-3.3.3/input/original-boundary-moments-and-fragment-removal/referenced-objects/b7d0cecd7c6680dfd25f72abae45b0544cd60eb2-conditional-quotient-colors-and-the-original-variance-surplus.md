@@ -348,11 +348,11 @@ The contribution here is the explicit original quotient-color law and critical l
 
 The separate formation and source records distinguish complete current readings, same-actor earlier readings, navigation-only bodies, historical self-reviews and genuine complete nonauthor reviews. No received helper or mathematical program was executed. No other unit or remote file was modified. The missing large-component/outer-color estimate is left visible; the original conformal-limit theorem has not been proved.
 
-[ccv]: https://github.com/ACACIA0047/ising-model/blob/8349ed84188ebcb93e17beaa57fd9a6627b8887b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-colored-variance-capture.md
-[p64]: https://github.com/ACACIA0047/ising-model/blob/8349ed84188ebcb93e17beaa57fd9a6627b8887b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/prediction-at-weak-observation-strength.md
-[bfv]: https://github.com/ACACIA0047/ising-model/blob/8349ed84188ebcb93e17beaa57fd9a6627b8887b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-fragments-and-the-original-colored-fk-variance-budget.md
-[wpv]: https://github.com/ACACIA0047/ising-model/blob/8349ed84188ebcb93e17beaa57fd9a6627b8887b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md
-[gcv]: https://github.com/ACACIA0047/ising-model/blob/8349ed84188ebcb93e17beaa57fd9a6627b8887b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/curie-weiss-gaussian-field-and-colored-variance-gap.md
-[lts]: https://github.com/ACACIA0047/ising-model/blob/8349ed84188ebcb93e17beaa57fd9a6627b8887b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-scores-and-the-original-colored-variance-gap.md
-[defect]: https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
-[fqe]: https://github.com/ACACIA0047/ising-model/blob/8349ed84188ebcb93e17beaa57fd9a6627b8887b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-current-moment-and-all-real-quadratic-prediction.md
+[ccv]: https://github.com/TheorySwampland/ising-model/blob/8349ed84188ebcb93e17beaa57fd9a6627b8887b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-colored-variance-capture.md
+[p64]: https://github.com/TheorySwampland/ising-model/blob/8349ed84188ebcb93e17beaa57fd9a6627b8887b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/prediction-at-weak-observation-strength.md
+[bfv]: https://github.com/TheorySwampland/ising-model/blob/8349ed84188ebcb93e17beaa57fd9a6627b8887b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-fragments-and-the-original-colored-fk-variance-budget.md
+[wpv]: https://github.com/TheorySwampland/ising-model/blob/8349ed84188ebcb93e17beaa57fd9a6627b8887b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md
+[gcv]: https://github.com/TheorySwampland/ising-model/blob/8349ed84188ebcb93e17beaa57fd9a6627b8887b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/curie-weiss-gaussian-field-and-colored-variance-gap.md
+[lts]: https://github.com/TheorySwampland/ising-model/blob/8349ed84188ebcb93e17beaa57fd9a6627b8887b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-scores-and-the-original-colored-variance-gap.md
+[defect]: https://github.com/TheorySwampland/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+[fqe]: https://github.com/TheorySwampland/ising-model/blob/8349ed84188ebcb93e17beaa57fd9a6627b8887b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-current-moment-and-all-real-quadratic-prediction.md

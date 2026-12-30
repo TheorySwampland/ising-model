@@ -23,11 +23,11 @@
 
 | 批次 | 实际提交 | 新文件数 | 实际完整读回完成 | 独立审查 |
 |---|---|---:|---|---|
-| 57 | [161e1b01](https://github.com/ACACIA0047/ising-model/commit/161e1b01d5402207da1d633a81a0bd22b7436064) | 8 | 01:55:13 | 1 份完整 PASS |
-| 58 | [10151e9c](https://github.com/ACACIA0047/ising-model/commit/10151e9ca0096fc3be0711039f272bd1bb2001c3) | 5 | 02:04:54 | 1 份完整 PASS |
-| 59 | [8e810c47](https://github.com/ACACIA0047/ising-model/commit/8e810c47389f111dc9643280a3ccd0f8e9b88527) | 8 | 02:12:14 | 2 份完整 PASS |
-| 60 | [5aedf84b](https://github.com/ACACIA0047/ising-model/commit/5aedf84bc04f6e255aded279dd1a7d2b7c392860) | 5 | 02:25:22 | 1 份完整 PASS |
-| 61 | [41df50c9](https://github.com/ACACIA0047/ising-model/commit/41df50c9fc3468b7ad278ccd6f9d4dbe55738581) | 5 | 02:44:36 | 1 份完整 PASS |
+| 57 | [161e1b01](https://github.com/TheorySwampland/ising-model/commit/161e1b01d5402207da1d633a81a0bd22b7436064) | 8 | 01:55:13 | 1 份完整 PASS |
+| 58 | [10151e9c](https://github.com/TheorySwampland/ising-model/commit/10151e9ca0096fc3be0711039f272bd1bb2001c3) | 5 | 02:04:54 | 1 份完整 PASS |
+| 59 | [8e810c47](https://github.com/TheorySwampland/ising-model/commit/8e810c47389f111dc9643280a3ccd0f8e9b88527) | 8 | 02:12:14 | 2 份完整 PASS |
+| 60 | [5aedf84b](https://github.com/TheorySwampland/ising-model/commit/5aedf84bc04f6e255aded279dd1a7d2b7c392860) | 5 | 02:25:22 | 1 份完整 PASS |
+| 61 | [41df50c9](https://github.com/TheorySwampland/ising-model/commit/41df50c9fc3468b7ad278ccd6f9d4dbe55738581) | 5 | 02:44:36 | 1 份完整 PASS |
 
 每份作者主稿、来源记录、非作者审查与本批 intake 均保持各自冻结身份。作者冻结时的零票历史没有被后来审查改写；根线程及共同作者的手查不计作非作者票。第 59 批的两票审查针对新的全阶有限图证明，不冒充对旧第 55 批全篇代数的新一轮完整审查。
 
@@ -190,8 +190,8 @@ N_{X_N}(T)\le \frac{47}{9}\,T^3{\cal T}_{0,N}.
 
 | Unit / 新主稿 | 本次完整根线程读域 | 与当前费用的关系 |
 |---|---:|---|
-| [3.3.3：mixed-source pool / current certificate](https://github.com/ACACIA0047/ising-model/blob/354c85128888d7f3209c3daeb93a1d005400b5ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/mixed-source-pool-prediction-and-current-certificate-decay.md) | 390 LF | 给出合法混合源选择的预测下证书，也证明有界选择密度下该 current 分量平方证书衰减。不能由下证书衰减推出实际预测消失，不能换成原 \(\Pi_0\)。 |
-| [legacy Ising 3：bulk posterior response](https://github.com/ACACIA0047/ising-model/blob/354c85128888d7f3209c3daeb93a1d005400b5ff/research/critical-3d-ising-conformal-limit-3/work/bulk-posterior-response.md) | 522 LF | 在所采用经典场定理与 continuation 链下，推进到固定有界盒、每个固定有限强度的完整有限源后验。尺度是 \(N^{-5/2}\)，保留 \(A_c>0\) 与 \(A_c=0\)，没有相对 \({\cal T}_{4,R}\) 的误差率。 |
+| [3.3.3：mixed-source pool / current certificate](https://github.com/TheorySwampland/ising-model/blob/354c85128888d7f3209c3daeb93a1d005400b5ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/mixed-source-pool-prediction-and-current-certificate-decay.md) | 390 LF | 给出合法混合源选择的预测下证书，也证明有界选择密度下该 current 分量平方证书衰减。不能由下证书衰减推出实际预测消失，不能换成原 \(\Pi_0\)。 |
+| [legacy Ising 3：bulk posterior response](https://github.com/TheorySwampland/ising-model/blob/354c85128888d7f3209c3daeb93a1d005400b5ff/research/critical-3d-ising-conformal-limit-3/work/bulk-posterior-response.md) | 522 LF | 在所采用经典场定理与 continuation 链下，推进到固定有界盒、每个固定有限强度的完整有限源后验。尺度是 \(N^{-5/2}\)，保留 \(A_c>0\) 与 \(A_c=0\)，没有相对 \({\cal T}_{4,R}\) 的误差率。 |
 
 另由 /root/higher_energy_oct12 完整阅读 legacy Ising 3 的 444 LF bulk-observation-response 起点，以及 classical-field-limit 的 1–105/140 LF；这些额外读域没有转记成根线程阅读。它们的精确字节、哈希与范围在回执中。
 

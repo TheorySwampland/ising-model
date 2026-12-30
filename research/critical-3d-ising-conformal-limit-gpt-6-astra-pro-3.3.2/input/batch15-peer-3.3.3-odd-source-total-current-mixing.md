@@ -2,7 +2,7 @@
 
 Written 2026-10-06. The finite comparison below converts one-root, many-source **total-current** exterior mixing into two-source single-current exterior mixing and the already controlled nonroot-window error. Its application is to the specified nearest-neighbor critical free state on \(\mathbb Z^3\). It proves uniform qualitative root transport for each fixed odd number of remote ports, including the full exterior total-current law. The bound retains the actual two-source mixing modulus; no power rate for that modulus or first-order conformal cancellation is asserted.
 
-The three-port qualitative spin-channel conclusion was already obtained in [annealed-domain-mixing.md](annealed-domain-mixing.md). The additional construction here is a positive mixture for arbitrary odd source number, its exact inverse exterior tilt, and a comparison of the complete exterior total-current measures. No claim of literature priority is made.
+The three-port qualitative spin-channel conclusion was already obtained in [annealed-domain-mixing.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-domain-mixing.md). The additional construction here is a positive mixture for arbitrary odd source number, its exact inverse exterior tilt, and a comparison of the complete exterior total-current measures. No claim of literature priority is made.
 
 ## 1. Finite laws and the common exterior observable
 
@@ -49,7 +49,7 @@ M_W^x=\sum_{\substack{C\text{ component of }N\\C\cap W\ne\varnothing,\ x\notin C
 \tag{4}
 \]
 
-This is the common exterior observable from [source-multiplicity-response.md, §4](source-multiplicity-response.md). Its deterministic identity is
+This is the common exterior observable from [source-multiplicity-response.md, §4](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-multiplicity-response.md). Its deterministic identity is
 
 \[
 \boxed{\widehat K_W=K_x+M_W^x.}
@@ -318,7 +318,7 @@ Indeed \(f_v/f_u=\bar r\,\Omega_u/\Omega_v\), and \(\Omega_v\ge1\). For \(k=1\),
 
 Now fix the nearest-neighbor, zero-field Ising model at
 \(\beta_c(\mathbb Z^3)\), in its specified free infinite-volume state.
-The finite-source free-current laws and the no-infinite-component passage used here are the inputs already audited in [annealed-domain-mixing.md, §3](annealed-domain-mixing.md) and [source-multiplicity-response.md, §§1–2](source-multiplicity-response.md).
+The finite-source free-current laws and the no-infinite-component passage used here are the inputs already audited in [annealed-domain-mixing.md, §3](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-domain-mixing.md) and [source-multiplicity-response.md, §§1–2](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-multiplicity-response.md).
 
 The order is important. First hold \(u,v,P,W\) fixed and exhaust the lattice by free boxes. The current partition ratios become the prescribed spin correlations. To pass (8) for a cylinder function, restrict every component meeting a marked source to fixed finite candidate sets. Connectivity and their zero crossing edges are then finite-coordinate events. Their switching identities pass through exhaustion. The relevant components are almost surely finite in the limiting finite-source laws, so summing these records yields (8) for cylinder functions and then the equality of measures by the monotone-class theorem.
 
@@ -370,9 +370,9 @@ e_x\le\nu_x(M_{\Lambda_R}^x>0)
 \tag{24}
 \]
 
-It is the probability version of [source-multiplicity-response.md, (12)–(13), (17e)](source-multiplicity-response.md). It removes all pairs involving the near root before using the critical bridge estimate.
+It is the probability version of [source-multiplicity-response.md, (12)–(13), (17e)](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-multiplicity-response.md). It removes all pairs involving the near root before using the critical bridge estimate.
 
-The independently proved [adaptive two-point regularity](adaptive-spectral-regularity.md), telescoped over a bounded path between the two roots, gives
+The independently proved [adaptive two-point regularity](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/adaptive-spectral-regularity.md), telescoped over a bounded path between the two roots, gives
 
 \[
 \eta(P):=\max_{p\in P}
@@ -457,7 +457,7 @@ q_u=g\,\frac{f_v}{f_u},\qquad
 \left(K_u-1,\mathbf1_{\{u\leftrightarrow v\}}\right).
 \]
 
-The exact transport identity from [deterministic-window-augmentation-modulus.md](deterministic-window-augmentation-modulus.md) is
+The exact transport identity from [deterministic-window-augmentation-modulus.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/deterministic-window-augmentation-modulus.md) is
 
 \[
 \frac{\delta_u}{q_u}=\Omega_v-\Omega_u+\alpha_u,
@@ -491,7 +491,7 @@ under the window choice in (27). This controls the individual normalized covaria
 
 ## 7. What supplies the new control, and what remains open
 
-The graph-uniform counterexamples in [augmentation-only-modulus-obstruction.md](augmentation-only-modulus-obstruction.md) and [two-point-and-augmentation-obstruction.md](two-point-and-augmentation-obstruction.md) concern attempts to use augmentation means and root-to-port pair data alone. The finite theorem (15) additionally requires the actual exterior law discrepancy \(\epsilon_p(W)\). The critical application supplies it through the separately proved spatial mixing theorem. Pair-data equality by itself does not imply this measure comparison on arbitrary finite graphs.
+The graph-uniform counterexamples in [augmentation-only-modulus-obstruction.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/augmentation-only-modulus-obstruction.md) and [two-point-and-augmentation-obstruction.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/two-point-and-augmentation-obstruction.md) concern attempts to use augmentation means and root-to-port pair data alone. The finite theorem (15) additionally requires the actual exterior law discrepancy \(\epsilon_p(W)\). The critical application supplies it through the separately proved spatial mixing theorem. Pair-data equality by itself does not imply this measure comparison on arbitrary finite graphs.
 
 ### An exact diagnostic for a two-terminal window
 
@@ -518,4 +518,4 @@ The current result closes the qualitative, arbitrary-fixed-odd-source version of
 
 Thus neither a special-conformal Ward cancellation nor an infinitesimal conformal generator follows from (26)–(28). Fixed pure-power normalization, a full all-mesh non-Gaussian field limit, the requested rotation/OS and separated smoothness package, and full admissible Möbius covariance remain the original joint obligations. No one of O1–O5 is marked solved here.
 
-All finite identities and normalization estimates above have complete proofs. The independent review is recorded in [review-odd-source-total-current-mixing.md](review-odd-source-total-current-mixing.md). This derivation uses no graph enumeration, current-count truncation, or numerical extrapolation.
+All finite identities and normalization estimates above have complete proofs. The independent review is recorded in [review-odd-source-total-current-mixing.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-odd-source-total-current-mixing.md). This derivation uses no graph enumeration, current-count truncation, or numerical extrapolation.

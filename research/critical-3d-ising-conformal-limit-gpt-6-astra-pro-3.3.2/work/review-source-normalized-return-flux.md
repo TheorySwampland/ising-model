@@ -7,8 +7,8 @@ The complete peer author note and complete peer review were read, with exact loc
 
 | Source at c882 | Bytes | Git blob | SHA256 |
 | --- | ---: | --- | --- |
-| [source-normalized-return-flux.md](https://github.com/ACACIA0047/ising-model/blob/c882646881acb955432c44993722077877b489c8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-normalized-return-flux.md) | 19,440 | \(\mathtt{9b34dd1fa00137e1210e3dd0ef1dc438a76767c7}\) | \(\mathtt{b0ee67e80a59355e88e45967faa373f678f315f2b318b93e3bfacb62227fc93c}\) |
-| [review-source-normalized-return-flux.md](https://github.com/ACACIA0047/ising-model/blob/c882646881acb955432c44993722077877b489c8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-source-normalized-return-flux.md) | 24,899 | \(\mathtt{ef4fb5daf008301c04c9655e4d35780c35d85119}\) | \(\mathtt{547dee781b9f8c5b15c0fb184419a3b9540cc93b8dd14beca1ff8e22610e28d7}\) |
+| [source-normalized-return-flux.md](https://github.com/TheorySwampland/ising-model/blob/c882646881acb955432c44993722077877b489c8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-normalized-return-flux.md) | 19,440 | \(\mathtt{9b34dd1fa00137e1210e3dd0ef1dc438a76767c7}\) | \(\mathtt{b0ee67e80a59355e88e45967faa373f678f315f2b318b93e3bfacb62227fc93c}\) |
+| [review-source-normalized-return-flux.md](https://github.com/TheorySwampland/ising-model/blob/c882646881acb955432c44993722077877b489c8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-source-normalized-return-flux.md) | 24,899 | \(\mathtt{ef4fb5daf008301c04c9655e4d35780c35d85119}\) | \(\mathtt{547dee781b9f8c5b15c0fb184419a3b9540cc93b8dd14beca1ff8e22610e28d7}\) |
 
 The finite arbitrary-source theorem and both correctly normalized near-pair interfaces pass this reconstruction. The local review discloses that its author supplied the leaf-domain argument during development. It is a useful separate full-document check, not a reason to treat the theorem as an external authority.
 

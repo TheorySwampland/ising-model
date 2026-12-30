@@ -2,15 +2,15 @@
 
 2026-10-09 UTC。Unit 仍为 Ising 3.3.4。**原始非高斯共形标度极限命题仍 OPEN，未证明也未反驳。** 本批接续已发表并完整回读的第 28 批，在原 NS 法则、原完整 Gaussian 源及同一个保留停时上，证明无命中部分的系数一支付、奇数命中的精确消失，以及实际命中源集相关平方的联合预算。
 
-采用的两件新数学稿分别是 [DRC canonical v2](../work/double-root-source-hit-payment-batch29.md) 和 [HSA](../work/hit-source-anchor-payment-batch29.md)，各有 native 的完整非作者审查：[DRC review](../work/review-double-root-source-hit-payment-batch29.md)、[HSA review](../work/review-hit-source-anchor-payment-batch29.md)。作者均为 scale；native 未参与两稿形成。上游作者身份、原稿版本与实际读取范围保留，不重复增加祖先审票。root 负责接续、完整主稿／审稿阅读和本汇总，不另记数学独审票。
+采用的两件新数学稿分别是 [DRC canonical v2](../../work/double-root-source-hit-payment-batch29.md) 和 [HSA](../../work/hit-source-anchor-payment-batch29.md)，各有 native 的完整非作者审查：[DRC review](../../work/review-double-root-source-hit-payment-batch29.md)、[HSA review](../../work/review-hit-source-anchor-payment-batch29.md)。作者均为 scale；native 未参与两稿形成。上游作者身份、原稿版本与实际读取范围保留，不重复增加祖先审票。root 负责接续、完整主稿／审稿阅读和本汇总，不另记数学独审票。
 
 ## 1. 远端接续与原始目标
 
 固定内容 intake 为 a2987e7758971981e5e54d410fc81885e17b1cd6，完整 tree 5a8b6d9376fe6e0ec936f057ae774ae08b990cb9，共 7,807 非目录叶，本 unit 564 叶。写前另读 2b620d5b55b7a68ec1c95d42840a9966be1b39fc 的完整 tree 14b00db9c3ecc2eb1aa1bff60cf74b2b98a70487，本 unit 仍逐 mode/type/blob 相同。未来实际发表父提交必须再次核对，不把这些快照当作持续不变的 main。
 
-上一批研究提交 623608795e7525dbb01cbb314119e248f7d548cd，实际父 193c65493c751d726509ced94a1d6fed3457bd2f；33 个改变文件、27 新增、零删除，7,767→7,794 叶。全部 33 原始正文共 1,172,113 字节已逐字、字节数、LF/CR、Git blob、SHA256 全等回读，完成于 03:29:54.598450 UTC。其独立回执 a2987e77 的实际父为 0afe8224e3f75770ee7a3dade2fef47bfcbbdc0b；30,032 字节、672 LF、0 CR 完整回读于 03:32:36.146612 UTC，blob b2a7788568176ee5d2d6ec72bbad69ac8a56c45e。详见[已发表回执](publication-batch28.json)与[本批远端地图](../input/remote-main-intake-batch29.md)。
+上一批研究提交 623608795e7525dbb01cbb314119e248f7d548cd，实际父 193c65493c751d726509ced94a1d6fed3457bd2f；33 个改变文件、27 新增、零删除，7,767→7,794 叶。全部 33 原始正文共 1,172,113 字节已逐字、字节数、LF/CR、Git blob、SHA256 全等回读，完成于 03:29:54.598450 UTC。其独立回执 a2987e77 的实际父为 0afe8224e3f75770ee7a3dade2fef47bfcbbdc0b；30,032 字节、672 LF、0 CR 完整回读于 03:32:36.146612 UTC，blob b2a7788568176ee5d2d6ec72bbad69ac8a56c45e。详见[已发表回执](../../output/publication-batch28.json)与[本批远端地图](../remote-main-intake-batch29.md)。
 
-原题以[完整题面及 Precision A](../input/problem.md)为准：固定临界自由最近邻零场三维 Ising、固定 \(\Delta_\sigma\in(1/2,1)\) 与 \(c_{\rm norm}>0\)，
+原题以[完整题面及 Precision A](../problem.md)为准：固定临界自由最近邻零场三维 Ising、固定 \(\Delta_\sigma\in(1/2,1)\) 与 \(c_{\rm norm}>0\)，
 \[
 \Phi_a(f)=c_{\rm norm}a^{3-\Delta_\sigma}\sum_x\sigma_xf(ax)
 \]
@@ -58,7 +58,7 @@ f^2,\qquad f=g_{D\setminus U}(S\setminus U).
 \]
 这包括外图断开、外源不可能及外源为空的情况，分别按真实自由相关取零或一；并未省掉外域源因子。
 
-DRC v1 的临界段曾把外部双真空断言写成“每个固定数据”。独审指出：为证明总质量一的根数据 TV，稿子在 \(E^c\) 也定义了重复根簇数据，但此时目标源可能仍在外部。canonical v2 唯一增加 31 个 ASCII 字节，将断言明确限为 \(E\) 上有正极限质量的数据。所有用于估计的 integrand 在 \(E^c\) 上已为零，公式与常数均不变。[原 v1](../work/double-root-source-hit-payment-batch29-v1.md)、两份作者源账及[精确可逆修订](../input/double-root-source-hit-payment-versions-batch29.json)均原串保留。
+DRC v1 的临界段曾把外部双真空断言写成“每个固定数据”。独审指出：为证明总质量一的根数据 TV，稿子在 \(E^c\) 也定义了重复根簇数据，但此时目标源可能仍在外部。canonical v2 唯一增加 31 个 ASCII 字节，将断言明确限为 \(E\) 上有正极限质量的数据。所有用于估计的 integrand 在 \(E^c\) 上已为零，公式与常数均不变。[原 v1](../../work/double-root-source-hit-payment-batch29-v1.md)、两份作者源账及[精确可逆修订](../double-root-source-hit-payment-versions-batch29.json)均原串保留。
 
 SFN 已有的源可行性切换恒等式与上述条件分解给出
 \[
@@ -228,7 +228,7 @@ BT 所含 HG/EA/两端口类与 TC 真正整分量／一顶点互补源类的并
 
 ## 9. 真实临界辅助律与限序
 
-DRC v2 先在每个固定有限前缀构造实际临界辅助整数电流。所用 KS 与 critical-rooted 两原稿由作者、独审及 root 各按来源账实际读取；root 本轮全文读了 146 LF 与 188 LF。既有临界输入的 [ADS 原文](https://arxiv.org/html/1311.1937v3) 是自由边界与 plus 边界电流之和的无无限分量结论，转到两个 free 电流依赖临界自旋态相等及局部 spin-to-parity／条件整数重数。root 另核所列 primary 定理和部分证明，精确范围见[primary 读取记录](../input/primary-ads-reading-batch29.json)，不声称整篇审计。
+DRC v2 先在每个固定有限前缀构造实际临界辅助整数电流。所用 KS 与 critical-rooted 两原稿由作者、独审及 root 各按来源账实际读取；root 本轮全文读了 146 LF 与 188 LF。既有临界输入的 [ADS 原文](https://arxiv.org/html/1311.1937v3) 是自由边界与 plus 边界电流之和的无无限分量结论，转到两个 free 电流依赖临界自旋态相等及局部 spin-to-parity／条件整数重数。root 另核所列 primary 定理和部分证明，精确范围见[primary 读取记录](../primary-ads-reading-batch29.json)，不声称整篇审计。
 
 固定有限删边 \(F\) 的双真空电流，等于原双真空在两色整数计数均于 \(F\) 为零这一正概率事件上的条件法则。有限图中其概率至少
 \[
@@ -241,11 +241,11 @@ DRC v2 先在每个固定有限前缀构造实际临界辅助整数电流。所�
 
 对于 \(E\) 上正极限质量的数据，条件外图是真双真空；固定外源相关收敛。DRC 局部根 integrand 在固定前缀放大因子之前绝对值至多一，故根数据 TV 与逐数据相关收敛给带符号等式和非负比较。无质量原子不需要条件法则。
 
-随后在每个固定实 \(R>0\) 取原完整 \(w_R(x)=e^{-|x|^2/(2R^2)}\)，直接在已构造的临界 \(\mu\) 历史上定义节点辅助核并用 Tonelli 求和。HSA 的阈值直接在这个极限律上定义，不交换有限体积等号处的指示函数。整个证明不需有限期望查询寿命、不假定 \(\Xi\) 一致可积，也不声称有限盒无限时域的无界幅度期望已趋于临界值。详见[独立来源范围备忘](../input/critical-source-scope-batch29.md)。
+随后在每个固定实 \(R>0\) 取原完整 \(w_R(x)=e^{-|x|^2/(2R^2)}\)，直接在已构造的临界 \(\mu\) 历史上定义节点辅助核并用 Tonelli 求和。HSA 的阈值直接在这个极限律上定义，不交换有限体积等号处的指示函数。整个证明不需有限期望查询寿命、不假定 \(\Xi\) 一致可积，也不声称有限盒无限时域的无界幅度期望已趋于临界值。详见[独立来源范围备忘](../critical-source-scope-batch29.md)。
 
 ## 10. 当前同行前沿如何进入本批
 
-c709→a298 的完整树比较有 339 变化：320 新增、19 修改、零删除；本 unit 34、3.3.1 为 12、3.3.3 为 274、3.3.5 为 19，其余九 unit 叶身份未变。response 完整读取固定 a298 的七份新报告，84,074 字节、1,310 LF；root 完整读取其 164 LF [前沿备忘](../input/frontier-a298-batch29.md)，不把这视为 root 全读七报告或采用其链接新证明。
+c709→a298 的完整树比较有 339 变化：320 新增、19 修改、零删除；本 unit 34、3.3.1 为 12、3.3.3 为 274、3.3.5 为 19，其余九 unit 叶身份未变。response 完整读取固定 a298 的七份新报告，84,074 字节、1,310 LF；root 完整读取其 164 LF [前沿备忘](../frontier-a298-batch29.md)，不把这视为 root 全读七报告或采用其链接新证明。
 
 | 报告层已推进的内容 | 本批保留的范围 |
 |---|---|
@@ -261,7 +261,7 @@ c709→a298 的完整树比较有 339 变化：320 新增、19 修改、零删�
 
 新结构是 DRC 的完整整数根簇分解、外部平方、系数一无命中支付，以及 HSA 的实际命中偶子源拆分和联合测度预算。SFN 的可行性平方／切换、GKS 连接，RCF 的投影核心源及其短连接机制保留先行归属。HSA 的 \(W=S\cap U\) 是目标依赖辅助命中子集；RCF 的 \(S_B\) 来自真正一顶点分解下的目标盲投影，没有一般序关系，也没有已证所有 RCF 类被 HSA 包含。
 
-DRC canonical 作者账 19 源，HSA 作者账 10 源；连同两审稿及来源备忘共核 74 行，去重后[主来源索引](../input/batch29-source.json)为 26 个正文身份，其中 22 已有远端来源匹配 a298 的 68 路径，4 个为本批内部对象。七报告单独列在[前沿来源账](../input/frontier-a298-sources-batch29.json)，合计 33 个不同正文身份；ADS 按版本 URL 与实际读取段单列，不伪造整篇原文字节身份。
+DRC canonical 作者账 19 源，HSA 作者账 10 源；连同两审稿及来源备忘共核 74 行，去重后[主来源索引](../batch29-source.json)为 26 个正文身份，其中 22 已有远端来源匹配 a298 的 68 路径，4 个为本批内部对象。七报告单独列在[前沿来源账](../frontier-a298-sources-batch29.json)，合计 33 个不同正文身份；ADS 按版本 URL 与实际读取段单列，不伪造整篇原文字节身份。
 
 原 v1/v2、完整非作者审查、初期 pending 元数据和原作者／reviewer 源账按原串保留。root 新全文读取两主稿、两独审、KS、rooted 与来源备忘；其他祖先只继承明确已有范围。HSA 主稿和审稿的聚合显示缺段已用专门段落补读；先前聚合来源字段显示也已单独补齐，不把截断输出算作完整阅读。
 

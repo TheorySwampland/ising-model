@@ -292,21 +292,21 @@ LY current 从 Section 0 至 EOF 与恢复的 LY-v2 完全一致；HV 从 Sectio
 
 旧来源核对至此收束，不再扩展读取，也不从以上材料形成本轮新证明。后续若接收作者已冻结的新稿及来源，可另起完整独立复核；届时须把新稿自己的全文读域、实际计算和结论单独登记。
 
-[original-problem]: https://github.com/ACACIA0047/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/problem.md
-[LY-main]: https://github.com/ACACIA0047/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/lee-yang-history-criterion.md
-[LY-review]: https://github.com/ACACIA0047/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/lee-yang-history-criterion-review.md
-[HV-main]: https://github.com/ACACIA0047/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-variance-loss.md
-[HV-review]: https://github.com/ACACIA0047/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-variance-loss-review.md
-[PK-main]: https://github.com/ACACIA0047/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md
-[PK-review]: https://github.com/ACACIA0047/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-positive-kernel.md
-[CC-main]: https://github.com/ACACIA0047/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/component-contact.md
-[CC-review]: https://github.com/ACACIA0047/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/component-contact-review.md
-[u337-b12]: https://github.com/ACACIA0047/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-012.md
-[u337-b13]: https://github.com/ACACIA0047/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-013.md
-[u338-b13]: https://github.com/ACACIA0047/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-13.md
-[u338-b14]: https://github.com/ACACIA0047/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-14.md
-[u339-b14]: https://github.com/ACACIA0047/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-14.md
-[u3310-b13]: https://github.com/ACACIA0047/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-13.md
-[u3310-b14]: https://github.com/ACACIA0047/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-14.md
-[u3-status]: https://github.com/ACACIA0047/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-3/output/status.md
+[original-problem]: https://github.com/TheorySwampland/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/problem.md
+[LY-main]: https://github.com/TheorySwampland/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/lee-yang-history-criterion.md
+[LY-review]: https://github.com/TheorySwampland/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/lee-yang-history-criterion-review.md
+[HV-main]: https://github.com/TheorySwampland/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-variance-loss.md
+[HV-review]: https://github.com/TheorySwampland/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-variance-loss-review.md
+[PK-main]: https://github.com/TheorySwampland/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md
+[PK-review]: https://github.com/TheorySwampland/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-positive-kernel.md
+[CC-main]: https://github.com/TheorySwampland/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/component-contact.md
+[CC-review]: https://github.com/TheorySwampland/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/component-contact-review.md
+[u337-b12]: https://github.com/TheorySwampland/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-012.md
+[u337-b13]: https://github.com/TheorySwampland/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-013.md
+[u338-b13]: https://github.com/TheorySwampland/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-13.md
+[u338-b14]: https://github.com/TheorySwampland/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-14.md
+[u339-b14]: https://github.com/TheorySwampland/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-14.md
+[u3310-b13]: https://github.com/TheorySwampland/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-13.md
+[u3310-b14]: https://github.com/TheorySwampland/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-14.md
+[u3-status]: https://github.com/TheorySwampland/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-3/output/status.md
 

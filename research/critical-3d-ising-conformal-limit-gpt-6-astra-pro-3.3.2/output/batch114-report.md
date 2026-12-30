@@ -2,7 +2,7 @@
 
 Ising 3.3.2. Date: 2026-10-12 UTC. **Original target: OPEN.**
 
-This batch adopts [SX](../work/original-susceptibility-row-sixth-cumulant-bound.md) and its [complete independent review and actual author acceptance](../work/review-original-susceptibility-row-sixth-cumulant-bound.md). The new bound acts directly in the original susceptibility endpoint probability. It complements [DL in batch112](https://github.com/ACACIA0047/ising-model/commit/09c566f084176504afbe206c912168f7fc8f3d99), whose scalar sixth budget included a different, same-profile pair contraction.
+This batch adopts [SX](../work/original-susceptibility-row-sixth-cumulant-bound.md) and its [complete independent review and actual author acceptance](../work/review-original-susceptibility-row-sixth-cumulant-bound.md). The new bound acts directly in the original susceptibility endpoint probability. It complements [DL in batch112](https://github.com/TheorySwampland/ising-model/commit/09c566f084176504afbe206c912168f7fc8f3d99), whose scalar sixth budget included a different, same-profile pair contraction.
 
 ## 1. A finite selected-pair inequality pays the original endpoint sum
 
@@ -94,7 +94,7 @@ The physical root gives 1/C_R<=r<=rho, so the inverse moment is finite at each f
  \ge[\tfrac43a_R\sqrt\epsilon]^{-1/4}.
 \]
 
-This is still the opposite direction from the needed inverse upper estimate. The uncentered square bound does not control the small-loss upper tail or pay DL's relative-variance criterion with its D and sqrt(C_R) costs. [WR in batch113](https://github.com/ACACIA0047/ising-model/commit/33001d7c06465afb1673ad18b630f437c10499d0) has already ruled out two blanket weighted-kernel positivity transfers in the actual model. Its correct weighted calculus and the separate unpaid nonnegative-source scalar question remain unchanged.
+This is still the opposite direction from the needed inverse upper estimate. The uncentered square bound does not control the small-loss upper tail or pay DL's relative-variance criterion with its D and sqrt(C_R) costs. [WR in batch113](https://github.com/TheorySwampland/ising-model/commit/33001d7c06465afb1673ad18b630f437c10499d0) has already ruled out two blanket weighted-kernel positivity transfers in the actual model. Its correct weighted calculus and the separate unpaid nonnegative-source scalar question remain unchanged.
 
 The complete 339-LF author main received one new independent 346-LF full review with zero required corrections. The reviewer freshly read seven complete direct repository sources totaling 2,423 LF and recorded its bounded DSS primary reading. The author then actually read and accepted the entire report at 13:17:09 UTC. Root read the whole main, report and acceptance. The canonical body changes only two explicitly reversible status sentences; all mathematical content is unchanged. No numerical search is a premise of this batch.
 

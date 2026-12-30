@@ -8,7 +8,7 @@ The source-resolved transport relaxation can miss a positive limiting fourth def
 
 Thus locality and bounded degree alone do not repair the transport relaxation. No assertion is made for homogeneous beta_c couplings on the complete cubic lattice with a fixed smooth source. The new results are finite probability identities and estimates, plus a fully specified auxiliary sequence. Series decimation, ferromagnetic alignment and routing are elementary mechanisms; no literature-wide priority is claimed for them. The new content is their action on the source-conditioned transport problem and the retained source normalization.
 
-[Source record](../input/sources/wire-transport-invariance.json) | [Checker](../checks/check_wire_transport_invariance.py) | [Self-review](review-wire-transport-invariance.md)
+[Source record](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/wire-transport-invariance.json) | [Checker](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/check_wire_transport_invariance.py) | [Self-review](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-wire-transport-invariance.md)
 
 ## 1. Original observables
 
@@ -39,7 +39,7 @@ The maximum in (2) permutes all four labels. Zero-correlation channels contribut
  \tag{3}
 \]
 
-The inspected [source-resolved note](source-resolved-contact-transport.md), Sections 1--6, proves C_w<=C_w^sym<=delta, the fixed-channel switching bound c<=p, and marked-law stability |C(U)-C(U')|<=4 TV(U,U'), |C^sym(U)-C^sym(U')|<=12 TV(U,U'). Their normalization and repeated-mark conventions are retained here. The classical finite random-current inputs are ADC, arXiv:1912.07973v4, Section 3 and Appendix A. No four-dimensional limit is used.
+The inspected [source-resolved note](batch16-peer/pro/work/source-resolved-contact-transport.md), Sections 1--6, proves C_w<=C_w^sym<=delta, the fixed-channel switching bound c<=p, and marked-law stability |C(U)-C(U')|<=4 TV(U,U'), |C^sym(U)-C^sym(U')|<=12 TV(U,U'). Their normalization and repeated-mark conventions are retained here. The classical finite random-current inputs are ADC, arXiv:1912.07973v4, Section 3 and Appendix A. No four-dimensional limit is used.
 
 ## 2. Exact series replacement
 
@@ -213,7 +213,7 @@ Start with the canonical critical Curie-Weiss graph on n>=3 vertices, K_n=1/n, w
 
 The estimate uses 1-x^k<=k(1-x), 1-tanh n<=2e^{-2n}, and sech n<=2e^{-n}. Route the resulting degree-three graph using Section 4, assigning couplings by (14), and call the finite nearest-neighbor graph H_n. Denote by w_n the source equal to one on its n specified representatives and zero on every other vertex. The graph is connected. Every retained interaction is positive and finite for each n. Source labels are the n representatives, independently sampled with the ACTUAL G-weighted law of H_n.
 
-Put M_n^loc=sum_rep sigma_x and use its OWN variance to define delta_n^loc, C_n^loc and C_n^{sym,loc}. The preceding [exchangeable-gap theorem](exchangeable-transport-gap.md), Sections 1--5, at blob `3c884e31998fc3c058417c750cf06839396a956b`, supplies the correctly normalized complete-graph limits. Combining its inspected proof with (10), (13), and exact subdivision gives
+Put M_n^loc=sum_rep sigma_x and use its OWN variance to define delta_n^loc, C_n^loc and C_n^{sym,loc}. The preceding [exchangeable-gap theorem](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/exchangeable-transport-gap.md), Sections 1--5, at blob `3c884e31998fc3c058417c750cf06839396a956b`, supplies the correctly normalized complete-graph limits. Combining its inspected proof with (10), (13), and exact subdivision gives
 
 \[
  \boxed{n^{-3/4}M_n^{\rm loc}\Rightarrow Y,\qquad

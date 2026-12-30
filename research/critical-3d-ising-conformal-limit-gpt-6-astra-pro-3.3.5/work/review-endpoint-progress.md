@@ -495,7 +495,7 @@ q_\tau(z):=\langle1,A_{\tau,z}1\rangle
 ## 8. 提交前新同步来源：归属、平行重证与不同观测量
 
 本批证明和独审完成后，远端新增提交
-[c8122636e77087a92b4aa7dbf967804f406776ad](https://github.com/ACACIA0047/ising-model/commit/c8122636e77087a92b4aa7dbf967804f406776ad)。
+[c8122636e77087a92b4aa7dbf967804f406776ad](https://github.com/TheorySwampland/ising-model/commit/c8122636e77087a92b4aa7dbf967804f406776ad)。
 以下文件通过 GitHub connector 在该固定 ref 只读取得；本节不改变 R11–R27 已独审的公式，也不将新同行稿替换成本批证明的未审前提。
 
 | 路径（沿用 U2/U3 前缀） | Git blob | 本次读取 |

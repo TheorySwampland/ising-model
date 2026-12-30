@@ -111,17 +111,17 @@ This pays rather than discards the odd-block normalization. No initial unbounded
 
 ## 5. Sources, authors and the one complete review
 
-The proof uses finite current expansions, parity handshaking, the multinomial identity, an exact one-edge spin tilt and elementary real inequalities, all supplied in the main. No external new theorem is imported. The direct source is [SPR041](../work/series-parallel-current-reverse-modulus.md), 21,703 B /337 LF, blob **bc76ec3d01d0689bdb8b4fa58a651eb5efa188fd**.
+The proof uses finite current expansions, parity handshaking, the multinomial identity, an exact one-edge spin tilt and elementary real inequalities, all supplied in the main. No external new theorem is imported. The direct source is [SPR041](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/series-parallel-current-reverse-modulus.md), 21,703 B /337 LF, blob **bc76ec3d01d0689bdb8b4fa58a651eb5efa188fd**.
 
-Peer032 freshly read SPR LF1–160/160–215 and checked its complete identity. Root separately reported a fresh LF1–230 read and source identities followed by clock04:33:35; its source-leaf section was not freshly read in full. Older full SPR author/reviewer reads remain history, not a new vote. Detailed SHA256 values and actor-specific scopes are preserved in the [handoff](../msg/vacuum-intersection-modulus-amplification.md).
+Peer032 freshly read SPR LF1–160/160–215 and checked its complete identity. Root separately reported a fresh LF1–230 read and source identities followed by clock04:33:35; its source-leaf section was not freshly read in full. Older full SPR author/reviewer reads remain history, not a new vote. Detailed SHA256 values and actor-specific scopes are preserved in the [handoff](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/vacuum-intersection-modulus-amplification.md).
 
 Root contributed the research question, threshold checks, exact simple-graph realization and scope/cap checks. Peer032 derived the equivalence and amplification, completed the general-block proof and cap arithmetic, and wrote the candidate. Both are mathematical contributors. The later additive parallel-coordinate observation was left outside this frozen object.
 
 | Frozen object | Bytes / LF | Git blob |
 |---|---:|---|
-| [Main](../work/vacuum-intersection-modulus-amplification.md) | 17,813 /244 | f8a28be26bffa3e3bd95096540b1530b13bff19b |
-| [Sole complete review](../work/review-vacuum-intersection-modulus-amplification.md) | 18,181 /143 | 6e393b7caf9dae7050ac4cf1ee49caa7eff5649f |
-| [Accepted handoff](../msg/vacuum-intersection-modulus-amplification.md) | 12,940 /93 | 0700c6154256467230ddf0d0775fce88b336a2f8 |
+| [Main](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/vacuum-intersection-modulus-amplification.md) | 17,813 /244 | f8a28be26bffa3e3bd95096540b1530b13bff19b |
+| [Sole complete review](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-vacuum-intersection-modulus-amplification.md) | 18,181 /143 | 6e393b7caf9dae7050ac4cf1ee49caa7eff5649f |
+| [Accepted handoff](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/vacuum-intersection-modulus-amplification.md) | 12,940 /93 | 0700c6154256467230ddf0d0775fce88b336a2f8 |
 
 Audit_response reviewed the complete seven-section main, both theorems, VMA1–26, all unnumbered proofs and all81 submitted handoff lines. Its verdict is **scoped PASS, zero mandatory mathematics/source changes, no R1**. Its final saved-review reading1–90/91–143 and three metadata checks preceded the separate clock **04:42:24 UTC**. Its old SPR review and general-current exploratory roles are explicitly disclosed; this is one new review of the entire VMA object, not an inherited vote.
 

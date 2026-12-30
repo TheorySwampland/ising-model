@@ -31,9 +31,9 @@ The three main texts and their three reviews were read completely. Tool-truncate
 
 Canonical main links:
 
-- [AT at the fixed commit](https://github.com/ACACIA0047/ising-model/blob/51ea0d8c3636658305fb05c16408190c48a5e922/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/augmentation-transfer.md).
-- [PB at the fixed commit](https://github.com/ACACIA0047/ising-model/blob/51ea0d8c3636658305fb05c16408190c48a5e922/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-clearing-bridge.md).
-- [CL at the fixed commit](https://github.com/ACACIA0047/ising-model/blob/51ea0d8c3636658305fb05c16408190c48a5e922/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-law-control.md).
+- [AT at the fixed commit](https://github.com/TheorySwampland/ising-model/blob/51ea0d8c3636658305fb05c16408190c48a5e922/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/augmentation-transfer.md).
+- [PB at the fixed commit](https://github.com/TheorySwampland/ising-model/blob/51ea0d8c3636658305fb05c16408190c48a5e922/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-clearing-bridge.md).
+- [CL at the fixed commit](https://github.com/TheorySwampland/ising-model/blob/51ea0d8c3636658305fb05c16408190c48a5e922/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-law-control.md).
 
 The peer AT and PB reviews retain hashes of their pre-status-update author snapshots. The present audit binds the directly fetched published bytes above. CL's review additionally records its final administrative readback at precisely the listed 32,912-byte hash. Their review authors exchanged intermediate findings; the files disclose this. This audit independently reconstructs the algebra below.
 

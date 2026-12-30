@@ -4,7 +4,7 @@
 
 本批将旧 PSE/VDG 的条件几何接口推进为一个精确全实尺度极限：原可见簇能量 \(d_R\) 按 \(L^2\) 收敛到 \(\Theta^2/4\)，原源偏置下的证书质量 \(\Xi_R\) 也趋于同一个值。这里 \(\Theta\) 是**原图 \(D\)** 的根无限簇概率，其符号尚未确定。
 
-[完整证明](../work/self-averaging-visible-domain-energy-and-source-biased-certificate-limit.md)、[TGT 完整非作者审查](../work/review-self-averaging-visible-domain-energy-and-source-biased-certificate-limit.md)与[逐来源及角色账](../input/visible-domain-energy-self-averaging/source-identities.json)保留全部论证、四件冻结原稿和严格范围。
+[完整证明](../../../../work/self-averaging-visible-domain-energy-and-source-biased-certificate-limit.md)、[TGT 完整非作者审查](../../../../work/review-self-averaging-visible-domain-energy-and-source-biased-certificate-limit.md)与[逐来源及角色账](../../../visible-domain-energy-self-averaging/source-identities.json)保留全部论证、四件冻结原稿和严格范围。
 
 ## 1. 保持的实际图与两种能量
 
@@ -67,4 +67,4 @@ VSE sole author 为 /root/read_published_clock_frontiers；主稿282 LF和 Markd
 
 接下来的实质缺口是实际 \(D\) 的 \(\Theta\) 符号或足够强的几何上界。本文没有有效 arm 率、总 \(o(\delta_R)\) 记录误差、completed-weight 付款、selected-spin 实现或 native 正捕获；也没有证明原问题要求的固定纯幂、全实 mesh 唯一非高斯场及完整共形协变。
 
-本批保留[第132批真实发布回执](../input/publication-batch132.json)。写入限于本 unit，所有未声明叶在实际新鲜父树上保护。本文仅作已审证明的采用与说明，原目标 **OPEN**。
+本批保留[第132批真实发布回执](../../../publication-batch132.json)。写入限于本 unit，所有未声明叶在实际新鲜父树上保护。本文仅作已审证明的采用与说明，原目标 **OPEN**。

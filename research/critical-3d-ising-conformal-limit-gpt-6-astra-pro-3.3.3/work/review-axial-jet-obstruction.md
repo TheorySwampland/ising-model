@@ -19,12 +19,12 @@ and Git blob
 f10e7a5cb2e06bef633f12af60c7d0711cb4fcbb.
 
 The source comparison is to the explicitly pinned commit
-[ebb004c0d9f62e2e27cd89c79249941493201241](https://github.com/ACACIA0047/ising-model/commit/ebb004c0d9f62e2e27cd89c79249941493201241). A newer remote main was reported during this review; its changes are outside this review's source scope.
+[ebb004c0d9f62e2e27cd89c79249941493201241](https://github.com/TheorySwampland/ising-model/commit/ebb004c0d9f62e2e27cd89c79249941493201241). A newer remote main was reported during this review; its changes are outside this review's source scope.
 
 | Source | Exact content checked | Read and dependency scope |
 |---|---|---|
-| Unit 3.3.4, [bond-reflection.md](https://github.com/ACACIA0047/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/bond-reflection.md) | Git blob 73ad69adb4c941fdcd623bc95f6d8df875e08a27 | Full 460-line note read. Recomputed the GFF multiplier, support/reflection scope, decay and positive-gap norm used from §§3–5. The original Hessian construction remains attributed to this peer. |
-| Unit 2, [anisotropic-contact-covariance.md](https://github.com/ACACIA0047/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md) | Git blob b40f98171767a6d13992d307873b901de4184b8b | Full 628-line note, (1)–(60), read. Checked the actual field conventions, lag-two positive measure, inverse-third kernels, canonical axial jet and retained joint-Taylor gap against the present comparison. This is not a new independent certification of every proof in that peer note. |
+| Unit 3.3.4, [bond-reflection.md](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/bond-reflection.md) | Git blob 73ad69adb4c941fdcd623bc95f6d8df875e08a27 | Full 460-line note read. Recomputed the GFF multiplier, support/reflection scope, decay and positive-gap norm used from §§3–5. The original Hessian construction remains attributed to this peer. |
+| Unit 2, [anisotropic-contact-covariance.md](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md) | Git blob b40f98171767a6d13992d307873b901de4184b8b | Full 628-line note, (1)–(60), read. Checked the actual field conventions, lag-two positive measure, inverse-third kernels, canonical axial jet and retained joint-Taylor gap against the present comparison. This is not a new independent certification of every proof in that peer note. |
 
 The shared scratch copies of these two sources reproduce their advertised Git blobs exactly, including their final newline. No source byte was changed.
 

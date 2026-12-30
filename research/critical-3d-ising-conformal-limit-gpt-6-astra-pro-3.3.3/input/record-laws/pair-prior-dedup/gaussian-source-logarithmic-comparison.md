@@ -1,10 +1,10 @@
 # Gaussian-source comparison along logarithmic scale
 
-Date: 2026-10-07. Unit: Ising 3.3.3. The model is the original three-dimensional nearest-neighbor, unit-coupling, zero-field critical free Ising state specified in [the problem](../input/problem.md). Every scale below is an actual real \(N\ge1\).
+Date: 2026-10-07. Unit: Ising 3.3.3. The model is the original three-dimensional nearest-neighbor, unit-coupling, zero-field critical free Ising state specified in the problem. Every scale below is an actual real \(N\ge1\).
 
 Using the actual integer-translation balance of Ising 3.3.2, this note proves a fourth-defect upper bound for its complete lattice dissipation and uniform comparison of the original Gaussian log-MGF deficit and Binder defect along logarithmic scale. The proof uses a common deterministic source envelope at the original variance normalization. It does not assume a comparison of Binder defects at different Gaussian widths.
 
-The exact lattice balance, positive-source convexity and covariance inequalities are imported and reconstructed below, with fixed source [091f624db172fa13f313a83af0057b9e04fabb20](https://github.com/ACACIA0047/ising-model/commit/091f624db172fa13f313a83af0057b9e04fabb20). Their construction and priority belong to their sources. The optional surviving-pair response consequence in §4 also follows directly from the already published AP36 bound; its first proof is not attributed to the new logarithmic comparison.
+The exact lattice balance, positive-source convexity and covariance inequalities are imported and reconstructed below, with fixed source [091f624db172fa13f313a83af0057b9e04fabb20](https://github.com/TheorySwampland/ising-model/commit/091f624db172fa13f313a83af0057b9e04fabb20). Their construction and priority belong to their sources. The optional surviving-pair response consequence in §4 also follows directly from the already published AP36 bound; its first proof is not attributed to the new logarithmic comparison.
 
 No signed macroscopic dissipation budget, positive limiting Binder defect, fixed-power full-field limit or special conformal covariance is proved.
 
@@ -16,13 +16,13 @@ The complete main files and their independent reviews were read:
 
 | Main source in Ising 3.3.2/work | Git blob |
 |---|---|
-| [lattice-deficit-dissipation.md](https://github.com/ACACIA0047/ising-model/blob/091f624db172fa13f313a83af0057b9e04fabb20/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lattice-deficit-dissipation.md) | 787a49a5d5a88e361ecab75806f2f246ed63573f |
-| [gaussian-dissipation-sign-gap.md](https://github.com/ACACIA0047/ising-model/blob/091f624db172fa13f313a83af0057b9e04fabb20/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-dissipation-sign-gap.md) | 7efc506510c3527211e8311af8ddf42653f2c97a |
-| [true-deletion-horizon.md](https://github.com/ACACIA0047/ising-model/blob/091f624db172fa13f313a83af0057b9e04fabb20/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/true-deletion-horizon.md) | b3821c8aba4263f28fd7b7e0d9e748d979b0797a |
-| [review-lattice-deficit-dissipation.md](https://github.com/ACACIA0047/ising-model/blob/091f624db172fa13f313a83af0057b9e04fabb20/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-lattice-deficit-dissipation.md) | e711b9dc417b930ede5fb650c61b39a76333d9cb |
-| [review-gaussian-dissipation-sign-gap.md](https://github.com/ACACIA0047/ising-model/blob/091f624db172fa13f313a83af0057b9e04fabb20/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-dissipation-sign-gap.md) | f52a4a6538bf8f18e8b9fcd1ba6c6c357e4531c9 |
-| [review-true-deletion-horizon.md](https://github.com/ACACIA0047/ising-model/blob/091f624db172fa13f313a83af0057b9e04fabb20/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-true-deletion-horizon.md) | 32b25db90d51e6dfcaaf61d1229bd0c48c3af815 |
-| [review-nineteenth-batch-root.md](https://github.com/ACACIA0047/ising-model/blob/091f624db172fa13f313a83af0057b9e04fabb20/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-nineteenth-batch-root.md) | f555b0722dd541691ed00ce419be2eacd26ecc05 |
+| [lattice-deficit-dissipation.md](https://github.com/TheorySwampland/ising-model/blob/091f624db172fa13f313a83af0057b9e04fabb20/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lattice-deficit-dissipation.md) | 787a49a5d5a88e361ecab75806f2f246ed63573f |
+| [gaussian-dissipation-sign-gap.md](https://github.com/TheorySwampland/ising-model/blob/091f624db172fa13f313a83af0057b9e04fabb20/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-dissipation-sign-gap.md) | 7efc506510c3527211e8311af8ddf42653f2c97a |
+| [true-deletion-horizon.md](https://github.com/TheorySwampland/ising-model/blob/091f624db172fa13f313a83af0057b9e04fabb20/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/true-deletion-horizon.md) | b3821c8aba4263f28fd7b7e0d9e748d979b0797a |
+| [review-lattice-deficit-dissipation.md](https://github.com/TheorySwampland/ising-model/blob/091f624db172fa13f313a83af0057b9e04fabb20/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-lattice-deficit-dissipation.md) | e711b9dc417b930ede5fb650c61b39a76333d9cb |
+| [review-gaussian-dissipation-sign-gap.md](https://github.com/TheorySwampland/ising-model/blob/091f624db172fa13f313a83af0057b9e04fabb20/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-dissipation-sign-gap.md) | f52a4a6538bf8f18e8b9fcd1ba6c6c357e4531c9 |
+| [review-true-deletion-horizon.md](https://github.com/TheorySwampland/ising-model/blob/091f624db172fa13f313a83af0057b9e04fabb20/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-true-deletion-horizon.md) | 32b25db90d51e6dfcaaf61d1229bd0c48c3af815 |
+| [review-nineteenth-batch-root.md](https://github.com/TheorySwampland/ising-model/blob/091f624db172fa13f313a83af0057b9e04fabb20/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-nineteenth-batch-root.md) | f555b0722dd541691ed00ce419be2eacd26ecc05 |
 
 Also read: the complete fourth-cumulant-matrix-and-field-comparison.md (0737ca3d32e3fbb2078b86e61830b2560bdb92c7); uniform-real-tilt-cumulant-control.md §§1–3, UC1–UC15 (270f374874618814535de6ba772aaec37ca1dda6); finite-tilt-endpoint-response.md §§1–2 and the specific adopted operator identity (415f7e1f84f41b008b0abd9bc1652aef60f71051); and gaussian-pinning-residual.md's precise AP5–AP8 and AP36–AP39 hypotheses and proof scope (0c6f58edae860f97418ff68417417b3cfd7210f9). A fresh reconstruction of every historical input to AP36 is not claimed.
 

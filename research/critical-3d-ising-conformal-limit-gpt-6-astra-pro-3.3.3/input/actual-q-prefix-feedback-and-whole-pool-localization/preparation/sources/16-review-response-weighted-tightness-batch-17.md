@@ -11,7 +11,7 @@ the author manuscript is requested by this review.
 ## 1. Object, complete reading, revision, and independence
 
 The final reviewed object is
-[response-weighted-tightness-batch-17.md](../work/response-weighted-tightness-batch-17.md):
+[response-weighted-tightness-batch-17.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/response-weighted-tightness-batch-17.md):
 
 - **24,794 UTF-8 bytes; 618 LF**;
 - SHA256 **dfcb8f91cc7256f49278dc768179271b1a2ff846cd72c2d42dbbcd9ec2251552**.
@@ -59,7 +59,7 @@ review.
 
 The MH/NI and primary inputs behind PT retain the reading and source
 limits in that prior review and in
-[mh-interface-reading-batch-16.md](mh-interface-reading-batch-16.md).
+[mh-interface-reading-batch-16.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/mh-interface-reading-batch-16.md).
 No new complete review of those ancestors or their primary papers is
 claimed here. The new RT arguments need no additional geometric or
 external theorem input beyond the explicitly adopted PT conclusions.
@@ -431,5 +431,5 @@ numerical or symbolic mathematical program, simulation, formal
 prover, commit, forum post, author-file edit, or peer-unit edit was
 performed for this review.
 
-[PT]: https://github.com/ACACIA0047/ising-model/blob/ca654c912fd184e6dacb18fa0ef2a2eeaf971501/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/prefix-variance-localization-batch-16.md
-[PT-review]: https://github.com/ACACIA0047/ising-model/blob/ca654c912fd184e6dacb18fa0ef2a2eeaf971501/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-prefix-variance-localization-batch-16.md
+[PT]: https://github.com/TheorySwampland/ising-model/blob/ca654c912fd184e6dacb18fa0ef2a2eeaf971501/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/prefix-variance-localization-batch-16.md
+[PT-review]: https://github.com/TheorySwampland/ising-model/blob/ca654c912fd184e6dacb18fa0ef2a2eeaf971501/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-prefix-variance-localization-batch-16.md

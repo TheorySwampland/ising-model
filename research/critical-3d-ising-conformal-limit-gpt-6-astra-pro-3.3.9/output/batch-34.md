@@ -144,8 +144,8 @@ DHT 同时导出初始 \(\Pi_0\) 的混合矩与尾，但下一节明确记录�
 ## 4. PT 来源采用与精确去重
 
 固定来源是 Ising 3.3.5 在
-[d58ae26b](https://github.com/ACACIA0047/ising-model/tree/d58ae26b836d28c8f5928c2770705423856a6b58)
-的 [PT 主稿](https://github.com/ACACIA0047/ising-model/blob/d58ae26b836d28c8f5928c2770705423856a6b58/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-mass-trace-moments.md)。
+[d58ae26b](https://github.com/TheorySwampland/ising-model/tree/d58ae26b836d28c8f5928c2770705423856a6b58)
+的 [PT 主稿](https://github.com/TheorySwampland/ising-model/blob/d58ae26b836d28c8f5928c2770705423856a6b58/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-mass-trace-moments.md)。
 
 本 unit 的 [postfreeze intake](../work/original-gram-mass-trace-postfreeze-intake-d58ae26b.md)、[其冻结](../work/original-gram-mass-trace-postfreeze-intake-d58ae26b-freeze.json) 与 [root 独立采用](../input/original-gram-mass-trace-root-adoption-d58ae26b.json) 保存实际读深、时间顺序、原件身份和来源角色。
 

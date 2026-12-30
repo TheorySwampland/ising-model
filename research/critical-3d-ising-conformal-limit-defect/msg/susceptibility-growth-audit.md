@@ -38,8 +38,8 @@ The current local source identities are:
 | [Strict growth proof](../../critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md) | `291f4e8547cb2201c2b0be9a8de993ea032d4d8b` |
 | [Related annular refinement](../../critical-3d-ising-conformal-limit/work/annular-growth-refinement.md) | `5f4127727b6803b9380ab2b87d1ea5cd6a348c8a` |
 | [Independent adoption review in unit 3.3.2](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md) | `22771a99697143861cf82558d14db4f56ecc305f` |
-| [Archived Duminil-Copin–Panis TeX](../../critical-3d-ising-conformal-limit/input/arxiv/2404.05700v2/source/mainv3.tex) | `7e18b97eb4538fc1d83ae9ba254943aa3584d56c` |
-| [Archived Aizenman–Duminil-Copin TeX](../../critical-3d-ising-conformal-limit/input/arxiv/1912.07973v4/source/4D_triviality_June_2021_final.tex) | `4a7775548d758d56ab0d6e93a64aa1cf1ab923bf` |
+| [Archived Duminil-Copin–Panis TeX](../../critical-3d-ising-conformal-limit/input/arxiv/2404.05700v2/README.md) | `7e18b97eb4538fc1d83ae9ba254943aa3584d56c` |
+| [Archived Aizenman–Duminil-Copin TeX](../../critical-3d-ising-conformal-limit/input/arxiv/1912.07973v4/README.md) | `4a7775548d758d56ab0d6e93a64aa1cf1ab923bf` |
 
 The original proofs, rather than the later even-port citation, are the adoption source. Their current blobs agree with the earlier independent adoption review's pinned versions. No novelty claim is made.
 

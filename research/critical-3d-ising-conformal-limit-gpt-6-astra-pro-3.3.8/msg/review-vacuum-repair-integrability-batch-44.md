@@ -353,7 +353,7 @@ performed it. Metadata checks do not enlarge proof-read coverage.
 | [NI14 main](../work/information-response-batch-14.md) | 981 / 39008 | 1e3bc655c785cf8dce80cbfa59a1766107e28afd77699c08e61441f1a22b1d72 | 69b5a5f906a88ad84532d915b7d74522332c8b13 | Fresh complete 770--890; NI55--NI59 establish prior Gaussian attribution |
 
 The immutable peer source is
-[SP at 63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
+[SP at 63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
 whole-file Git blob **eb56daf5ed8006712e83bbf71421c4c724e27535**.
 During this audit the reviewer newly fetched and completely read
 281--474 via GitHub plugin. Then the reviewer's previously fetched

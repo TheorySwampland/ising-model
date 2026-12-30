@@ -10,10 +10,10 @@ The fixed new intake is ACACIA0047/ising-model at f1c2534a665ed02c2f17a0fa838408
 
 | Object | Its actual probability and paid statement | Relation to this note |
 | --- | --- | --- |
-| [CTR](sources/ctr-main.md), [complete review](sources/ctr-review.md) | The magnetic response-root law, augmented by its actual marked ghost occurrence, has an exact shape-conditional lattice Gaussian barycenter. A fixed barycenter window retains a fixed fraction of a translation-invariant contact event. | The shape includes the complete rooted single current and relative occurrences. It is not our two-prior ordinary record or its Gaussian observer. |
-| [CRB](sources/relative-scout.md), [CRS](sources/relative-main.md), [complete review](sources/relative-review.md) | Actual contact has a microscopic lower bound; whole marked occurrence tails then give a relative block of radius \(R\,O(\sqrt{\log R})\), uniformly over the stated bounded magnetic field parameter. | This localizes ghost occurrences about their barycenter. It does not bound physical path diameter or identify a same-\(j\) terminal response. |
-| [CPG](sources/cpg-main.md), [complete review](sources/cpg-review.md) | A four-occurrence repeated-root subseries pays growing two-source path mass under the original Gaussian pair prior. Its isolated subevent itself has probability tending to zero uniformly over bounded positive field intervals. | We use its pair estimates and initial-segment argument, then separately prove the ordinary-record and actual-\(j\) connection. We do not transfer its contact probability. |
-| [GHSC](sources/ghsc-main.md), [complete review](sources/ghsc-review.md) | Original homogeneous Gaussian convolution, source sums, variance widening and pair law. | Only GHSC2,4, the variance part of6–7, and GHSC8's pair-law credit are used. No defect-weighted law or heat conclusion is transplanted. |
+| [CTR](../../completed-path-growth-and-native-gaussian-response/author/sources/ctr-main.md), [complete review](../../completed-path-growth-and-native-gaussian-response/author/sources/ctr-review.md) | The magnetic response-root law, augmented by its actual marked ghost occurrence, has an exact shape-conditional lattice Gaussian barycenter. A fixed barycenter window retains a fixed fraction of a translation-invariant contact event. | The shape includes the complete rooted single current and relative occurrences. It is not our two-prior ordinary record or its Gaussian observer. |
+| [CRB](../../completed-path-growth-and-native-gaussian-response/author/sources/relative-scout.md), [CRS](../../completed-path-growth-and-native-gaussian-response/author/sources/relative-main.md), [complete review](../../completed-path-growth-and-native-gaussian-response/author/sources/relative-review.md) | Actual contact has a microscopic lower bound; whole marked occurrence tails then give a relative block of radius \(R\,O(\sqrt{\log R})\), uniformly over the stated bounded magnetic field parameter. | This localizes ghost occurrences about their barycenter. It does not bound physical path diameter or identify a same-\(j\) terminal response. |
+| [CPG](../../completed-path-growth-and-native-gaussian-response/author/sources/cpg-main.md), [complete review](../../completed-path-growth-and-native-gaussian-response/author/sources/cpg-review.md) | A four-occurrence repeated-root subseries pays growing two-source path mass under the original Gaussian pair prior. Its isolated subevent itself has probability tending to zero uniformly over bounded positive field intervals. | We use its pair estimates and initial-segment argument, then separately prove the ordinary-record and actual-\(j\) connection. We do not transfer its contact probability. |
+| [GHSC](../../completed-path-growth-and-native-gaussian-response/author/sources/ghsc-main.md), [complete review](../../completed-path-growth-and-native-gaussian-response/author/sources/ghsc-review.md) | Original homogeneous Gaussian convolution, source sums, variance widening and pair law. | Only GHSC2,4, the variance part of6–7, and GHSC8's pair-law credit are used. No defect-weighted law or heat conclusion is transplanted. |
 
 For specificity, with the original source/variance in Section 2 and \(L(u)=\mu\exp(uM/\sqrt V)\), peer CTR3 has marked count \(J_{\rm gh}\ge2\) even and density
 \[
@@ -53,7 +53,7 @@ Given the generating marks, the two initial current draws are independent. All f
  H_\beta=\mathbb Z^3\setminus F_\beta,\quad N=n_1+n_2 .
  \tag{PGR4}
 \]
-The old [SP1–5](sources/sp-main.md), [complete review](sources/sp-review.md), and [SSG7](sources/ssg-main.md) imply ordinary completion is finite almost surely and
+The old SP1–5, complete review, and SSG7 imply ordinary completion is finite almost surely and
 \[
  \partial z_1=a\triangle b,\qquad \partial z_2=\varnothing.
  \tag{PGR5}
@@ -67,7 +67,7 @@ Let \(0\le j\le B<\infty\) be measurable before raw component colors, augmentati
 \]
 The actual IRM use is the original completed-record projected density; Section 7 states its restricted mass and cap contract. We neither choose a new density nor replace an actual answered loss by its compensator against a future score.
 
-Append exactly \(K_{\mathbb Z^3}(N)\): independent fair signs \(q_K\) on complete positive-support \(N\)-components, including isolated vertices, the original independent Bernoulli \(1-e^{-2\beta_c}\) augmentation coins retained on equal-\(q\) edges, and independent fair first-spin signs on the resulting augmented components. The second spin is their product with \(q\). This is the old [CFK](sources/cfk-main.md)/[complete review](sources/cfk-review.md) and SSG law. In particular it is not a freshly drawn \(\mu_{H_\beta}^{\otimes2}\).
+Append exactly \(K_{\mathbb Z^3}(N)\): independent fair signs \(q_K\) on complete positive-support \(N\)-components, including isolated vertices, the original independent Bernoulli \(1-e^{-2\beta_c}\) augmentation coins retained on equal-\(q\) edges, and independent fair first-spin signs on the resulting augmented components. The second spin is their product with \(q\). This is the old CFK/complete review and SSG law. In particular it is not a freshly drawn \(\mu_{H_\beta}^{\otimes2}\).
 
 Given \(\beta\), the selected physical posterior on positive denominators is
 \[
@@ -140,7 +140,7 @@ For fixed pre-color \(N,\beta\), let
  \mathcal T_N(w,v)=E_{K_{\mathbb Z^3}(N)}
            [M_w^1M_w^2M_v^1M_v^2],\qquad W_E=\sum_{z\in E_\beta}w_z .
 \]
-The old [MPC11](sources/mpc-main.md), [complete review](sources/mpc-review.md), gives
+The old MPC11, complete review, gives
 \[
  \mathcal T_N(w,w1_E)\ge
  \left(\sum_{K}W_KW_{K\cap E}\right)^2\ge0,\qquad
@@ -150,7 +150,7 @@ The old [MPC11](sources/mpc-main.md), [complete review](sources/mpc-review.md), 
 \]
 The last step keeps just \(K_a\), which contains \(\mathcal B_\beta\) both as full-source mass and as observed mass. The old mixed inequality is an average over the original raw colors and coins; no positivity is asserted after fixing the augmented graph. It is valid for the record-dependent nonnegative source because that source is fixed before those colors are drawn.
 
-Use the exact coefficient of [PPD23](sources/ppd-main.md), [complete review](sources/ppd-review.md):
+Use the exact coefficient of PPD23, complete review:
 \[
  \mathcal J_R=E_{\mathbf P_R}
        \left[\frac{j\,\mathcal T_N(w,w1_E)}
@@ -294,7 +294,7 @@ Both conclusions apply to every sufficiently large real radius in the stated fam
 
 ## 7. Actual IRM application and the remaining comparison
 
-Use precisely [IRM15,17–18](sources/irm-main.md) and its [complete review](sources/irm-review.md), with the original \(\delta_R=(3V_R^2-\mu M_R^4)/(2V_R^2)\). On its one fixed original SQ corridor \(\mathcal U_D\), the original preceding image \(s(R)\), separated sector \(A_{s(R)}\), cap/guard and late retained mask remain as defined there. The actual whole-\(\chi\) completion or minimum-hit projection has \(j\le1_{A_{s(R)}}\xi\le K\). Along any given divergent family in that corridor with positive \(\delta_R\to0\), IRM17 pays a fixed positive mass liminf, at least its stated \(A_D^{-12}b_*>0\). Therefore choose any smaller \(m_0>0\), take \(B_0=K\), and PGR24–25 hold eventually on that same family.
+Use precisely IRM15,17–18 and its complete review, with the original \(\delta_R=(3V_R^2-\mu M_R^4)/(2V_R^2)\). On its one fixed original SQ corridor \(\mathcal U_D\), the original preceding image \(s(R)\), separated sector \(A_{s(R)}\), cap/guard and late retained mask remain as defined there. The actual whole-\(\chi\) completion or minimum-hit projection has \(j\le1_{A_{s(R)}}\xi\le K\). Along any given divergent family in that corridor with positive \(\delta_R\to0\), IRM17 pays a fixed positive mass liminf, at least its stated \(A_D^{-12}b_*>0\). Therefore choose any smaller \(m_0>0\), take \(B_0=K\), and PGR24–25 hold eventually on that same family.
 
 This uses the actual completion projection after its normalized LH auxiliary kernel, with both actual residual source sectors and the complete original future retained. In particular the second residual source at an earlier LH prefix is not reset to vacuum; PGR5 refers to the later ordinary terminal record. No auxiliary resummation or target prior is replaced. The proof does not multiply a current-dependent future score by a prospective loss compensator. The whole-prior IRM16 has no global \(K\) bound and is not silently substituted here. Nor is existence of a collapse family asserted.
 

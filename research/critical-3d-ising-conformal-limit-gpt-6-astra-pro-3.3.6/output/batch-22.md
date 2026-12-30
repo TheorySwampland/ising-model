@@ -2,7 +2,7 @@
 
 Unit **Ising 3.3.6**, 2026-10-12 UTC. Both complete analytic manuscripts are adopted after separate complete nonauthor PASS reviews. The original non-Gaussian conformal scaling-limit proposition remains **OPEN**.
 
-This batch continues [published B21](https://github.com/ACACIA0047/ising-model/commit/2b3be30e2139654fd5ad7ad4953d7534b76b66e0). Its two analytic manuscripts address the actual homogeneous magnetic response and a separate finite-source conformal interface:
+This batch continues [published B21](https://github.com/TheorySwampland/ising-model/commit/2b3be30e2139654fd5ad7ad4953d7534b76b66e0). Its two analytic manuscripts address the actual homogeneous magnetic response and a separate finite-source conformal interface:
 
 * [TF: tilted complete-current flow](../work/batch22-tilted-current-flow.md), with its [complete nonauthor review](../msg/batch22-review-tilted-current-flow.md).
 * [OS: exact finite-star OS vectors](../work/batch22-finite-star-os-bridge.md), with its [complete nonauthor review](../msg/batch22-review-finite-star-os.md).

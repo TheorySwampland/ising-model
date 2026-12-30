@@ -167,7 +167,7 @@ For the actual critical free state on \(\mathbb Z^3\), first fix all six sites a
 
 ## 5. Interface to the thermal decomposition and remaining gap
 
-The verified input is exactly S6, equation (TD12), in [the thermal decomposition](../work/source-cumulant-thermal-decomposition.md). The original normalization \(C=\langle X^2\rangle\), the original allocation law, and the observation admissibility \(M\preceq I\) are untouched. Combining S6 with that manuscript's separately reviewed algebra gives its entrywise negative-part bound
+The verified input is exactly S6, equation (TD12), in [the thermal decomposition](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/source-cumulant-thermal-decomposition.md). The original normalization \(C=\langle X^2\rangle\), the original allocation law, and the observation admissibility \(M\preceq I\) are untouched. Combining S6 with that manuscript's separately reviewed algebra gives its entrywise negative-part bound
 
 \[
 \boxed{\quad \|L_-\|_{\rm HS}^2\le2304A.\quad}
@@ -178,7 +178,7 @@ Precisely, its \(L=P+R\), \(P\ge0\), \(-R\le2S\), and \(\|S\|_{\rm HS}\le24\sqrt
 
 The additional statement M4, \(D_XU_4\le0\), is **not** established by this intake. Accordingly neither the full bound \(\|L\|_{\rm HS}^2\le2304A\) nor \(V_m''''(0)\le2496A\) is restored unconditionally here. The nonnegative coefficients of \(Z^3U_6\) do not provide normalized fourth-cumulant monotonicity.
 
-The CJN auxiliary-lemma obstruction is not rechecked in this task. Its scope is a failure of Proposition 2, equation (43), in the cited proof, not a counterexample to the main monotonicity theorem. The [unit's source audit](source-cumulant-thermal-decomposition-review.md) and [independent obstruction review](cjn-proposition2-independent-review.md) preserve the actual certificate and the subsequently identified prior source. None of that restricted lemma is used in (SI1)–(SI13).
+The CJN auxiliary-lemma obstruction is not rechecked in this task. Its scope is a failure of Proposition 2, equation (43), in the cited proof, not a counterexample to the main monotonicity theorem. The [unit's source audit](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/source-cumulant-thermal-decomposition-review.md) and [independent obstruction review](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/cjn-proposition2-independent-review.md) preserve the actual certificate and the subsequently identified prior source. None of that restricted lemma is used in (SI1)–(SI13).
 
 ## 6. Evidence classification and review handoff
 

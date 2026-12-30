@@ -54,7 +54,7 @@ SE、KS 和操作备忘由未参与推导的审阅者作 [完整非作者审阅]
 
 ## 5. 实际发布回执
 
-本批数学内容已发布为 [`3c03d032e72079533c8195732ca8dea93467ac63`](https://github.com/ACACIA0047/ising-model/commit/3c03d032e72079533c8195732ca8dea93467ac63)。实际父提交 `7c0eec72085760dc2ec7053dbd46256e0428b052`，其真实 base tree 为 `782ad22a724fbe5a1578efc710da4759b80cd5d2`，新 tree 为 `c735587541c0d790eef02504540b8d829b1c76fa`。`main` 的 non-forced、expected-head 更新实际成功。
+本批数学内容已发布为 [`3c03d032e72079533c8195732ca8dea93467ac63`](https://github.com/TheorySwampland/ising-model/commit/3c03d032e72079533c8195732ca8dea93467ac63)。实际父提交 `7c0eec72085760dc2ec7053dbd46256e0428b052`，其真实 base tree 为 `782ad22a724fbe5a1578efc710da4759b80cd5d2`，新 tree 为 `c735587541c0d790eef02504540b8d829b1c76fa`。`main` 的 non-forced、expected-head 更新实际成功。
 
 完整树逐项比较通过：本 unit 内 23 个变更文件，其中 19 个新增、4 个既有文件更新；1,051 个未改 own entries 和实际父树全部 3,515 个 outside-unit non-tree entries 的 SHA/type/mode 保全，零删除。内容批次 own 文件总数 1,074。原题和旧数学正文均保持原字节。80 份 current source records 的 282 处 peer pins、179 个不同路径与本次实际父树匹配，零漂移。
 

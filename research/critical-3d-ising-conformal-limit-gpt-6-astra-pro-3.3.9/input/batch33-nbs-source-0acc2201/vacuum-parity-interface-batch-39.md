@@ -826,35 +826,35 @@ are the all-real Gaussian estimates and their N limits taken.
 
 The mathematical input boundaries are as follows:
 
-- [IE30 main](interface-completed-entropy-batch-30.md) and its
-  [complete review](../msg/review-interface-completed-entropy-batch-30.md):
+- [IE30 main](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/interface-completed-entropy-batch-30.md) and its
+  [complete review](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-interface-completed-entropy-batch-30.md):
   the existing mixed-pair plaquette geometry and completed-entropy
   comparison through this exact b(K). Their FK KL bounds do not
   themselves prove the new vacuum conditional law.
-- [PM36 main](parity-cluster-matching-response-batch-36.md) and its
-  [complete review](../msg/review-parity-cluster-matching-batch-36.md):
+- [PM36 main](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md) and its
+  [complete review](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-parity-cluster-matching-batch-36.md):
   the true q_K, canonical vacuum finite-pattern limit, same-H response
   certificate and fixed-source/history passage.
-- [PMB main](linear-parity-matching-budget-candidate.md) and its
-  [complete review](../msg/review-linear-parity-matching-budget-candidate.md),
-  followed by [PW38 main](parity-window-matching-budget-batch-38.md) and its
-  [complete review](../msg/review-parity-window-matching-budget-batch-38.md):
+- [PMB main](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/linear-parity-matching-budget-candidate.md) and its
+  [complete review](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-linear-parity-matching-budget-candidate.md),
+  followed by [PW38 main](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-window-matching-budget-batch-38.md) and its
+  [complete review](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-parity-window-matching-budget-batch-38.md):
   the linear and reciprocal full matching costs and the original
   q-averaged mixed response comparison. Their reciprocal FK odd-cluster
   count is a different random variable from the vacuum k here.
-- [PB18](pinned-prefix-budget-batch-18.md):
+- [PB18](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pinned-prefix-budget-batch-18.md):
   the exact full-covariance Gaussian field maximum, all-real convolution
   bound and infrared Gamma upper bound.
-- [NG24](native-gaussian-prefix-entropy-batch-24.md) and its
-  [complete review](../msg/review-native-gaussian-prefix-entropy-batch-24.md):
+- [NG24](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/native-gaussian-prefix-entropy-batch-24.md) and its
+  [complete review](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-native-gaussian-prefix-entropy-batch-24.md):
   the actual proper-history setting and credited critical
   Gamma_N>=c_chi N^(4/3), used only where stated.
-- [LE27](fair-low-prefix-entropy-batch-27.md):
+- [LE27](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fair-low-prefix-entropy-batch-27.md):
   the prior completed-entropy sqrt(Gamma_N) lower rate and the
   observer/complete-record qualifications. VI47 rederives that
   rate from the new interface lower-tail bound; it is not presented
   as an improvement over LE3/LE35.
-- The direct [SP source at its immutable pin](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md)
+- The direct [SP source at its immutable pin](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md)
   records the exact odd-trail/query distinction, diagonal convention
   and adopted HC completion. The new direct reading was its full
   LF70--180 range, not a new full reading of all SP or HC.
@@ -862,7 +862,7 @@ The mathematical input boundaries are as follows:
 The two authors' convergent geometry/vacuum formation and their
 subsequent distinct contributions, actual source reading ranges,
 and later review/acceptance chronology are recorded in the
-[formation record](../msg/formation-vacuum-parity-interface-batch-39.md).
+[formation record](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-vacuum-parity-interface-batch-39.md).
 The prior IE, NG and LE authorship of /root/remote_intake, and PM/PMB/PW
 authorship of /root/linear_response, are author source relationships,
 not independent votes on this new batch.

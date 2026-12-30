@@ -4,7 +4,7 @@ Ising 3.3.1，2026-10-09 UTC。本批继续原来的 NS 源信息／实际 activ
 
 完整的新独立非作者审阅已通过其明确的有界结论：OT154／台账175 LF、ST251／台账192 LF、SG326／台账340 LF 均全读，新审稿200 LF、JSON1040 LF，包含28组解析检查，未要求数学修订。Root 也全文读取三稿、三份台账及完整新审稿，属于作者侧，不计独立票。此 PASS 不包含尚未支付的统一平均上界。
 
-本批只读基线为 main [7e6c69c879c6cf048e31eec68dd1c499d5bdc9c4](https://github.com/ACACIA0047/ising-model/commit/7e6c69c879c6cf048e31eec68dd1c499d5bdc9c4)。入库前再次核对 main [0c683707cc4ddedc252f4b73759ff85fe62d47ea](https://github.com/ACACIA0047/ising-model/commit/0c683707cc4ddedc252f4b73759ff85fe62d47ea)，本 unit 的1,329个 canonical 文件仍与 P39 回执精确一致；相对该回执，其他 unit 已有127项文件变化。本批实际发布仍从届时最新实际 parent 接续，只更新本 unit，保留并发变化，不假定旧会话有未发布成果。
+本批只读基线为 main [7e6c69c879c6cf048e31eec68dd1c499d5bdc9c4](https://github.com/TheorySwampland/ising-model/commit/7e6c69c879c6cf048e31eec68dd1c499d5bdc9c4)。入库前再次核对 main [0c683707cc4ddedc252f4b73759ff85fe62d47ea](https://github.com/TheorySwampland/ising-model/commit/0c683707cc4ddedc252f4b73759ff85fe62d47ea)，本 unit 的1,329个 canonical 文件仍与 P39 回执精确一致；相对该回执，其他 unit 已有127项文件变化。本批实际发布仍从届时最新实际 parent 接续，只更新本 unit，保留并发变化，不假定旧会话有未发布成果。
 
 ## 1. 原始目标保持不变
 
@@ -233,7 +233,7 @@ G_0(x,y)L_k\,
 
 ### 已发生的内容提交与完整回读
 
-内容提交 [8c8c92de73d3c1524647b6a7a4afdc67e348f389](https://github.com/ACACIA0047/ising-model/commit/8c8c92de73d3c1524647b6a7a4afdc67e348f389) 已于 2026-10-09T05:21:03Z 使用最新实际 parent 0c683707cc4ddedc252f4b73759ff85fe62d47ea、expected-head 和 force:false 成功更新远端 main；tree 为 dbf44ae287efb0f1bbc8a9b74867310e19413643。随后于 2026-10-09 05:21:34 UTC 完成不可变回读。
+内容提交 [8c8c92de73d3c1524647b6a7a4afdc67e348f389](https://github.com/TheorySwampland/ising-model/commit/8c8c92de73d3c1524647b6a7a4afdc67e348f389) 已于 2026-10-09T05:21:03Z 使用最新实际 parent 0c683707cc4ddedc252f4b73759ff85fe62d47ea、expected-head 和 force:false 成功更新远端 main；tree 为 dbf44ae287efb0f1bbc8a9b74867310e19413643。随后于 2026-10-09 05:21:34 UTC 完成不可变回读。
 
 16 个变更文件的正文与 blob 全部精确匹配；新增11个，零删除，零范围外变化。完整父子 tree 的 SHA、type、mode 已逐项核对，差异精确限于本 unit 与必要祖先 tree。内容 parent 保留 P39 回执之后其他 unit 的 127 项文件变化。新 own subtree 为 423be492d8f9325e621c001bedd1f27d2d5c099e，1,340 个 canonical 文件重打包差异为零。
 

@@ -4,7 +4,7 @@ Unit **Ising 3.3.7**. Scientific report, **2026-10-12 UTC**. Mathematical contri
 
 ## 1. Result and its relation to the original gap
 
-The new object is [finite-rung-compensation.md](../work/finite-rung-compensation.md), all nine sections and FRC1–35. It bounds the **actual finite-rung compensation** left by conditioning a complete active q component in the original folded physical law. It then combines that upper bound with the existing GR42 geometric deletion certificate, under the unchanged original q-source component prior.
+The new object is [finite-rung-compensation.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/finite-rung-compensation.md), all nine sections and FRC1–35. It bounds the **actual finite-rung compensation** left by conditioning a complete active q component in the original folded physical law. It then combines that upper bound with the existing GR42 geometric deletion certificate, under the unchanged original q-source component prior.
 
 For every fixed nonnegative nonzero summable upper source \(w\) and plane source \(\ell\), the result is
 \[
@@ -254,13 +254,13 @@ Neither its positivity at a single scale nor a positive macroscopic liminf is pr
 
 ## 8. Sources, complete review and actual acceptance
 
-The [formation and acceptance handoff](../msg/finite-rung-compensation.md) records exact source identities and actor-specific ranges. The direct mathematical inputs are [FCS019](../work/folded-cluster-source-law.md), [FSC](../work/folded-sector-completion.md), [CWC37][cwc], and [GR42][gr]. Existing CC and IF identities supply the specified plane sign and conditional product. The manuscript reproduces the complete new finite-rung proof and the necessary geometric lower-certificate proof.
+The [formation and acceptance handoff](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/finite-rung-compensation.md) records exact source identities and actor-specific ranges. The direct mathematical inputs are [FCS019](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-cluster-source-law.md), [FSC](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-sector-completion.md), [CWC37][cwc], and [GR42][gr]. Existing CC and IF identities supply the specified plane sign and conditional product. The manuscript reproduces the complete new finite-rung proof and the necessary geometric lower-certificate proof.
 
 Peer032's actual CWC intake covered all 455 LF, its complete 193-LF review, and the actual review/acceptance/status records; the exact status reversal recovered the reviewed initial object. The fresh FRC CWC check covered 1–112 /113–225. GR42 was actually read at 1–100 /101–190 /236–364, precisely the used proof range; its remaining main and separate review/acceptance were not newly read. FCS had already been wholly read at 422 LF, with fresh operative checks, and FSC was freshly wholly read at 1–160 /161–232. These are source readings, not new votes on those objects.
 
 The bounded peer 3.3.3 overlap check read its whole report and complete CQA/WMJ proofs at fixed pin ebead28e961db0b0a69dd194ebc6b8de0d886b60. It found no same physical FCS rung application in those read texts. Their review/acceptance and full ancestor chains were not adopted; no global priority or literature-absence claim follows. CWC's ordinary-obstacle model, plaquette-size bound and cavity-frequency cost are not transferred to physical reflection rungs.
 
-The [sole complete new FRC review](../work/review-finite-rung-compensation.md) covers all nine main sections, FRC1–35, every unnumbered proof and all 154 pre-review handoff lines. Audit033 actually read main 1–198 /199–396 and pre 1–80 /81–154, reconstructed the proof, checked additional operative sources at its own disclosed ranges, then read back its complete 129-LF review and checked identities before the independent **23:32:43 UTC** clock. Verdict: **PASS, no mathematical revision request**. Its primary text/pixel limitations are explicitly preserved.
+The [sole complete new FRC review](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-finite-rung-compensation.md) covers all nine main sections, FRC1–35, every unnumbered proof and all 154 pre-review handoff lines. Audit033 actually read main 1–198 /199–396 and pre 1–80 /81–154, reconstructed the proof, checked additional operative sources at its own disclosed ranges, then read back its complete 129-LF review and checked identities before the independent **23:32:43 UTC** clock. Verdict: **PASS, no mathematical revision request**. Its primary text/pixel limitations are explicitly preserved.
 
 Peer032 actually read the whole new review at **1–65 /66–129**, checked all three identities, then obtained the separate **23:33:37 UTC** clock and accepted every conclusion and qualification without reservation. Only handoff Section 8 was appended. Its actual readback **155–172**, exact-prefix check and main/review/final-handoff metadata preceded the separate **23:34:36 UTC** clock.
 
@@ -280,5 +280,5 @@ FRC035 pays an actual finite-rung upper comparison and a legitimate signed delet
 
 All mathematics was checked by hand. Python was used only through uv run for text and byte/line/hash bookkeeping. This report adds no independent vote and asserts no future report reception, publication or Forum action. Later partial-saturation source intake is a separate possible continuation and has changed no FRC035 premise or frozen proof.
 
-[cwc]: https://github.com/ACACIA0047/ising-model/blob/9a4e2c1e9d89a3194ba2450f6162b97d5cd85e26/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-wiring-cavity-bound.md
-[gr]: https://github.com/ACACIA0047/ising-model/blob/9a6b5c08e6a90e8144c29bc3f806f0af009c55d1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md
+[cwc]: https://github.com/TheorySwampland/ising-model/blob/9a4e2c1e9d89a3194ba2450f6162b97d5cd85e26/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-wiring-cavity-bound.md
+[gr]: https://github.com/TheorySwampland/ising-model/blob/9a6b5c08e6a90e8144c29bc3f806f0af009c55d1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md

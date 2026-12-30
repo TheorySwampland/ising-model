@@ -4,7 +4,7 @@ Unit **Ising 3.3.10**；原三维临界非高斯共形标度极限仍 **OPEN**�
 
 ## 1. 有限图比较
 
-[完整证明](../work/thermal-response-loss-compensation.md)给一个带显式损失费用的有限图响应比较。设 H 是有限零场铁磁图，K=H−A，v∈K；固定非负源 w 并令 w^v=w1_(x≠v)。在 H、K 中同时把现存 v-star 边耦合设为 s>0，其余耦合不动。记
+[完整证明](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/thermal-response-loss-compensation.md)给一个带显式损失费用的有限图响应比较。设 H 是有限零场铁磁图，K=H−A，v∈K；固定非负源 w 并令 w^v=w1_(x≠v)。在 H、K 中同时把现存 v-star 边耦合设为 s>0，其余耦合不动。记
 \[
  L(s)=V_{H_s}(w^v)-V_{K_s}(w^v1_K),\qquad
  m=\deg_H(v)+\deg_K(v).
@@ -48,4 +48,4 @@ Unit **Ising 3.3.10**；原三维临界非高斯共形标度极限仍 **OPEN**�
 \]
 令权重总和不超过一能避免重复倍数，却只能平均单点响应；已有 Gaussian 单点弥散界使其仍为 o(V_R)。因此本批没有支付宏观正预算。
 
-完整[独审](../msg/thermal-response-loss-compensation-independent-review.md)、[来源](../input/batch55-source.json)与[scope](../msg/review-batch55-scope.md)限定为上述有限比较。原完整 Gaussian 可限制到实际有限图使用；没有更改原归一化、假定临界指数或宣布原共形极限。
+完整[独审](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/thermal-response-loss-compensation-independent-review.md)、来源与[scope](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/review-batch55-scope.md)限定为上述有限比较。原完整 Gaussian 可限制到实际有限图使用；没有更改原归一化、假定临界指数或宣布原共形极限。

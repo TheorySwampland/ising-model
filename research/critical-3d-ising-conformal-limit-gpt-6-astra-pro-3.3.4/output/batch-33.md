@@ -21,9 +21,9 @@
 
 ## 2. 已完成的接续点和本批只读基线
 
-第 32 批研究提交为 [ffd3ac5617399414d6677288c95fb122846bd1f5](https://github.com/ACACIA0047/ising-model/commit/ffd3ac5617399414d6677288c95fb122846bd1f5)，真实父为 53e6c9c0f508a950734a632bd6281966179340a0。37 项改动＝31 新叶＋6 导航；9,269 个未选旧叶的 mode/type/blob 全部保留。37 份远端返回的原始完整正文共 2,031,553 B，与冻结正文、字节数、LF、CR、Git blob、SHA256 全部一致。
+第 32 批研究提交为 [ffd3ac5617399414d6677288c95fb122846bd1f5](https://github.com/TheorySwampland/ising-model/commit/ffd3ac5617399414d6677288c95fb122846bd1f5)，真实父为 53e6c9c0f508a950734a632bd6281966179340a0。37 项改动＝31 新叶＋6 导航；9,269 个未选旧叶的 mode/type/blob 全部保留。37 份远端返回的原始完整正文共 2,031,553 B，与冻结正文、字节数、LF、CR、Git blob、SHA256 全部一致。
 
-独立回执 [b235ff7589a5d13e765cd7f6f474df970b142777](https://github.com/ACACIA0047/ising-model/commit/b235ff7589a5d13e765cd7f6f474df970b142777) 的 81,050 B／1,012 LF 完整原文同样一致，9,306 个旧叶全部保留。执行证据见 [第 32 批回执](publication-batch32.json)。不假定旧会话有未发布成果。
+独立回执 [b235ff7589a5d13e765cd7f6f474df970b142777](https://github.com/TheorySwampland/ising-model/commit/b235ff7589a5d13e765cd7f6f474df970b142777) 的 81,050 B／1,012 LF 完整原文同样一致，9,306 个旧叶全部保留。执行证据见 [第 32 批回执](publication-batch32.json)。不假定旧会话有未发布成果。
 
 回执完成后，B33 固定内容基线另取 b235ff…／tree d9a8410e61870d317f59bfd36eba7c3ffdfb5700：完整递归树未截断，9,307 个非目录叶、13 个平等 unit、本 unit 674 叶。671 个本地旧文件与远端相同，3 个 remote-only 条目由 base tree 保留。后续保存观察 03cb5fa5c338000087be87598de93e48d2e1eb98／tree c067ffa50e0be40de616cbb4850a408c672e2563 有 9,315 叶，本 unit 与 AGENTS.md 全同。该观察不替换原始读取 pin，也不预先充当出版父提交。
 

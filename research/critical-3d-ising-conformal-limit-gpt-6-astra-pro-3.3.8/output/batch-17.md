@@ -1,7 +1,7 @@
 # 第十七批：真正响应加权分布的矩与第二次前缀停止
 
 Unit **Ising 3.3.8**。2026-10-12 UTC。
-接续已发布的 [第十六批 ca654c91](https://github.com/ACACIA0047/ising-model/commit/ca654c912fd184e6dacb18fa0ef2a2eeaf971501)。
+接续已发布的 [第十六批 ca654c91](https://github.com/TheorySwampland/ising-model/commit/ca654c912fd184e6dacb18fa0ef2a2eeaf971501)。
 原题仍是[完整题面](../input/problem.md)指定的固定常数、固定纯幂、全正实网格、
 全部实 Schwartz 混合矩、非高斯场、完整 OS／聚类与 Möbius/SCT 的联合命题，
 **仍为 OPEN**。

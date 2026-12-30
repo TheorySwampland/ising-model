@@ -17,7 +17,7 @@ The author correctly attributes the common reference-cluster identity and the ex
 
 The author, parent, source-multiplicity investigator, and I discussed parts of the argument before the manuscript was written. I had independently checked the raw records, the port multiplicity, zero sectors, exterior measurability, fixed-source passage, and radius hierarchy. The source-multiplicity investigator supplied the cut-kernel and corridor calculation. I reconstructed those calculations when reading the final manuscript. The present full read is an additional mathematical review within that collaboration; it is not external certification.
 
-I verified all eight dependency blobs in the author's table by read-only GitHub fetch at [dd9339ece1da808d4b62cc8e0d4a739f8e8a7ed3](https://github.com/ACACIA0047/ising-model/commit/dd9339ece1da808d4b62cc8e0d4a739f8e8a7ed3). Their local byte hashes also match the author's table.
+I verified all eight dependency blobs in the author's table by read-only GitHub fetch at [dd9339ece1da808d4b62cc8e0d4a739f8e8a7ed3](https://github.com/TheorySwampland/ising-model/commit/dd9339ece1da808d4b62cc8e0d4a739f8e8a7ed3). Their local byte hashes also match the author's table.
 
 | Dependency | Git blob at the fixed snapshot | Relevant reading |
 |---|---|---|

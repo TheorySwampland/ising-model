@@ -5,7 +5,7 @@
 ## 发布状态
 
 <!-- P28_PUBLICATION_START -->
-本批数学内容已发布为 [608d4b0](https://github.com/ACACIA0047/ising-model/commit/608d4b0c7548a225b38057faef6b4ed588ec7d8a)，实际父提交为 b22e10ade123c367ce992ae387a661b27893cca7，tree 为 45b601ba9862ae50ba3e0cbd6b61662484b2b8b6。提交时间 2026-10-09T00:27:45Z；以 expected-head 检查作非强制更新。全部 18 个变动文件（13 新增、5 更新）已于 2026-10-09 00:28:02 UTC 完成逐字内容与 Git blob 回读。父子完整 tree 比较确认零删除、零其他 unit 改动；本地全部 1,222 个本 unit 文件与该内容提交完全一致。
+本批数学内容已发布为 [608d4b0](https://github.com/TheorySwampland/ising-model/commit/608d4b0c7548a225b38057faef6b4ed588ec7d8a)，实际父提交为 b22e10ade123c367ce992ae387a661b27893cca7，tree 为 45b601ba9862ae50ba3e0cbd6b61662484b2b8b6。提交时间 2026-10-09T00:27:45Z；以 expected-head 检查作非强制更新。全部 18 个变动文件（13 新增、5 更新）已于 2026-10-09 00:28:02 UTC 完成逐字内容与 Git blob 回读。父子完整 tree 比较确认零删除、零其他 unit 改动；本地全部 1,222 个本 unit 文件与该内容提交完全一致。
 
 发布父提交相对本批初始只读基线的 64 个 peer blob 变化由最新父 tree 原样保留。这里只核对并行保存，不声称已阅读全文证明。
 
@@ -16,7 +16,7 @@
 
 [原始题面](../input/problem.md)固定临界自由态、最近邻单位耦合的三维 Ising 模型，要求同一个固定指数 \(1/2<\Delta_\sigma<1\) 和固定正幅度，使纯幂归一化场沿全部实数细网格收敛，包含全部 Schwartz 混合矩；同一极限必须非高斯，并满足完整标量 OS 公理、聚类、分离点光滑相关函数、精确二点归一化以及所有允许的 Möbius 协变，特别是特殊共形变换。本批没有把子序列、方差归一化、局部信息界或条件化推论提升为这些联合结论。
 
-P27 已发布为[内容 a8597ad](https://github.com/ACACIA0047/ising-model/commit/a8597ad04857ea135b394d574afd3aea50d1b4d9)及[回执 a6834b8](https://github.com/ACACIA0047/ising-model/commit/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33)。全部 19 个内容变动文件、4 个回执变动文件已逐字及 blob 回读；本地 1,209 个本 unit 文件与回执版本完全一致。P28 开始时再次只读确认 main 为该回执。
+P27 已发布为[内容 a8597ad](https://github.com/TheorySwampland/ising-model/commit/a8597ad04857ea135b394d574afd3aea50d1b4d9)及[回执 a6834b8](https://github.com/TheorySwampland/ising-model/commit/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33)。全部 19 个内容变动文件、4 个回执变动文件已逐字及 blob 回读；本地 1,209 个本 unit 文件与回执版本完全一致。P28 开始时再次只读确认 main 为该回执。
 
 第一次装配前，实际 main 已到 f765fc2d8608ebb10daf02ee41620d5db431b3ac，tree 为 aca8f70655e830eb0268e2d0fdb47c3b98c9bd61。本 unit tree 仍为 37f7210a1aeabcf0305fcbeb1e808ddb71ed0280，所有 1,209 个文件再次匹配；相对本批初始基线的 51 个 blob 变化全部属于其他 unit、没有删除。它们的后续证明没有在本批新采用；发布时还会再次取最新实际父 tree。
 

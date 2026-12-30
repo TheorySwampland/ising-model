@@ -1,6 +1,6 @@
 # Batch 21: critical full normalizers and actual current occupancy
 
-Unit **Ising 3.3.6**, 2026-10-12 UTC. This continues the published [B20 commit](https://github.com/ACACIA0047/ising-model/commit/d8fbc989bae28292a9ac8247126baa8c75cad594) in the same unit. The original full non-Gaussian conformal-limit proposition remains **open**, with no rigorous negation of its exact model and quantifiers.
+Unit **Ising 3.3.6**, 2026-10-12 UTC. This continues the published [B20 commit](https://github.com/TheorySwampland/ising-model/commit/d8fbc989bae28292a9ac8247126baa8c75cad594) in the same unit. The original full non-Gaussian conformal-limit proposition remains **open**, with no rigorous negation of its exact model and quantifiers.
 
 This batch completes a critical passage for the actual homogeneous magnetic full-normalizer, derives a quantified Gaussian deletion-loss event under the original susceptibility endpoint law, and determines why a pressure-times-volume relaxation cannot supply the required critical response bound. The two mathematical bodies are [HC1–35](../work/batch21-critical-homogeneous-normalizer.md) and [OC1–25](../work/batch21-current-occupancy.md). Their classical current inputs remain explicitly credited.
 

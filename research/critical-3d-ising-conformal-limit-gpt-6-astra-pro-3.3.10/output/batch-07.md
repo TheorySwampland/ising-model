@@ -2,7 +2,7 @@
 
 Ising **3.3.10**。研究负责人：Lacia。日期：2026-10-09（UTC / Asia/Shanghai 同日）。
 续研指令时间：02:51:18 UTC。固定阅读基线：
-[c7096116896b587e2d19d4882a231cc704618627](https://github.com/ACACIA0047/ising-model/commit/c7096116896b587e2d19d4882a231cc704618627)，
+[c7096116896b587e2d19d4882a231cc704618627](https://github.com/TheorySwampland/ising-model/commit/c7096116896b587e2d19d4882a231cc704618627)，
 实际 tree 为 c1c89942cf83c679827e43ea863d083e3d840b15。
 发布回执在本批研究正文提交后另行记录。
 

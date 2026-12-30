@@ -8,14 +8,14 @@
 
 ### 已发生的内容提交与完整回读
 
-内容提交 [108d3385d76dc0d59ef731bce770c96f4045f1fd](https://github.com/ACACIA0047/ising-model/commit/108d3385d76dc0d59ef731bce770c96f4045f1fd) 已于 2026-10-09T04:48:44Z 使用最新实际 parent 9d7a97e419f894315d7f5bdb63cc441cda47dfc8、expected-head 和 force:false 成功更新远端 main；tree 为 7d18ce096fb50a51e1ca11fb9614f847eda80a30。随后于 2026-10-09 04:49:11 UTC 完成不可变回读。
+内容提交 [108d3385d76dc0d59ef731bce770c96f4045f1fd](https://github.com/TheorySwampland/ising-model/commit/108d3385d76dc0d59ef731bce770c96f4045f1fd) 已于 2026-10-09T04:48:44Z 使用最新实际 parent 9d7a97e419f894315d7f5bdb63cc441cda47dfc8、expected-head 和 force:false 成功更新远端 main；tree 为 7d18ce096fb50a51e1ca11fb9614f847eda80a30。随后于 2026-10-09 04:49:11 UTC 完成不可变回读。
 
 14 个变更文件的正文与 blob 全部精确匹配；新增 9 个，零删除，零范围外变化。完整父子 tree 的 SHA、type、mode 已逐项核对，差异精确限于本 unit 与必要祖先 tree。内容 parent 保留 P37 回执之后其他 unit 的 15 项文件变化。新 own subtree 为 2a0154d68fa3dbc45c937a45e043f9d1adc83ff2，1,320 个 canonical 文件重打包差异为零。
 
 当前回执只登记已经发生的内容发布和验证事实，其自身的承载提交与后续回读待实际发生后另记，不预填未来 hash。见[机器回执](ns-local-source-mixing-and-second-query-2026-10-09.json)。原始 O1–O5 仍全部开放。
 
 
-写入前只读核对远端 main [9d7a97e419f894315d7f5bdb63cc441cda47dfc8](https://github.com/ACACIA0047/ising-model/commit/9d7a97e419f894315d7f5bdb63cc441cda47dfc8)；本 unit 的 1,311 个 canonical 文件仍与 P37 回执精确相同，其间其他 unit 的 15 项文件变化均保留。没有假定旧会话有缺失未发布成果。实际发布仍使用届时最新 parent 和非 force expected-head 更新。
+写入前只读核对远端 main [9d7a97e419f894315d7f5bdb63cc441cda47dfc8](https://github.com/TheorySwampland/ising-model/commit/9d7a97e419f894315d7f5bdb63cc441cda47dfc8)；本 unit 的 1,311 个 canonical 文件仍与 P37 回执精确相同，其间其他 unit 的 15 项文件变化均保留。没有假定旧会话有缺失未发布成果。实际发布仍使用届时最新 parent 和非 force expected-head 更新。
 
 完整证明为 [固定局部奇源比值 LM](../work/fixed-local-odd-source-ratios.md) 与 [实际第二次查询 SQ](../work/ns-second-query-source-disagreement.md)；完整审阅、来源量词与冻结身份分别见 [P38 审稿](../work/review-p38-local-mixing-and-second-query.md)、[review JSON](../input/peer-audits/p38-proof-review.json) 和 [本批来源记录](../input/sources/p38-local-mixing-and-second-query.json)。旧作者稿中的当时待审状态、旧文件名和日期按原字节保留，当前采用结论由这些独立记录覆盖。
 

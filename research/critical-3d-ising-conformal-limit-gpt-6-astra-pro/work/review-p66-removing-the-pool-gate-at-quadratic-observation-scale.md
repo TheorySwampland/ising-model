@@ -193,11 +193,11 @@ P64保留其完整projection和phase证明归属；ACW保留source-biased因子�
 
 **最终处置：完整UQE-v1 stated-scope PASS，一张新的完整非作者UQE票；零新增祖先票，零proof repair。原题仍OPEN，作者/root接收与出版须另按实际事件记录。**
 
-[OPRM]: https://github.com/ACACIA0047/ising-model/blob/a76c365c7d09a7741ee649b47d452f832ab7057f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/original-p-two-source-gaussian-root-moments.md
-[OPRM review]: https://github.com/ACACIA0047/ising-model/blob/a76c365c7d09a7741ee649b47d452f832ab7057f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-original-p-two-source-gaussian-root-moments.md
-[PRT]: https://github.com/ACACIA0047/ising-model/blob/a76c365c7d09a7741ee649b47d452f832ab7057f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/original-p-moments-and-actual-attachment-response-tails.md
-[PRT review]: https://github.com/ACACIA0047/ising-model/blob/a76c365c7d09a7741ee649b47d452f832ab7057f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-original-p-moments-and-actual-attachment-response-tails.md
-[P64]: https://github.com/ACACIA0047/ising-model/blob/b3549e13a19c56a3318d9d6ac78fcb5955aa8545/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/prediction-at-weak-observation-strength.md
-[P64 review]: https://github.com/ACACIA0047/ising-model/blob/b3549e13a19c56a3318d9d6ac78fcb5955aa8545/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p64-prediction-at-weak-observation-strength.md
-[ACW]: https://github.com/ACACIA0047/ising-model/blob/d394b468641caeaa31a61717b5d155dcf876d1f5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-attachment-cost-and-whole-pool-variance.md
-[ACW review]: https://github.com/ACACIA0047/ising-model/blob/d394b468641caeaa31a61717b5d155dcf876d1f5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-actual-attachment-cost-and-whole-pool-variance.md
+[OPRM]: https://github.com/TheorySwampland/ising-model/blob/a76c365c7d09a7741ee649b47d452f832ab7057f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/original-p-two-source-gaussian-root-moments.md
+[OPRM review]: https://github.com/TheorySwampland/ising-model/blob/a76c365c7d09a7741ee649b47d452f832ab7057f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-original-p-two-source-gaussian-root-moments.md
+[PRT]: https://github.com/TheorySwampland/ising-model/blob/a76c365c7d09a7741ee649b47d452f832ab7057f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/original-p-moments-and-actual-attachment-response-tails.md
+[PRT review]: https://github.com/TheorySwampland/ising-model/blob/a76c365c7d09a7741ee649b47d452f832ab7057f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-original-p-moments-and-actual-attachment-response-tails.md
+[P64]: https://github.com/TheorySwampland/ising-model/blob/b3549e13a19c56a3318d9d6ac78fcb5955aa8545/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/prediction-at-weak-observation-strength.md
+[P64 review]: https://github.com/TheorySwampland/ising-model/blob/b3549e13a19c56a3318d9d6ac78fcb5955aa8545/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p64-prediction-at-weak-observation-strength.md
+[ACW]: https://github.com/TheorySwampland/ising-model/blob/d394b468641caeaa31a61717b5d155dcf876d1f5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-attachment-cost-and-whole-pool-variance.md
+[ACW review]: https://github.com/TheorySwampland/ising-model/blob/d394b468641caeaa31a61717b5d155dcf876d1f5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-actual-attachment-cost-and-whole-pool-variance.md

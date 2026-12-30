@@ -8,12 +8,12 @@ Unit：**Ising 3.3.8**。只读摄取者：**audit_geometry**。2026-10-12 UTC�
 
 ## 1. 固定快照、精确来源与实际读取
 
-本次固定 root 已取得的 main [354c85128888d7f3209c3daeb93a1d005400b5ff](https://github.com/ACACIA0047/ising-model/commit/354c85128888d7f3209c3daeb93a1d005400b5ff)。通过 GitHub plugin fetch_file，显式以此完整 ref 只读两个路径：
+本次固定 root 已取得的 main [354c85128888d7f3209c3daeb93a1d005400b5ff](https://github.com/TheorySwampland/ising-model/commit/354c85128888d7f3209c3daeb93a1d005400b5ff)。通过 GitHub plugin fetch_file，显式以此完整 ref 只读两个路径：
 
 | 文件完整路径 | 实际语义读取范围 | UTF-8 bytes / LF | Git blob |
 | --- | --- | --- | --- |
-| [research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-mixed-source-pool-current-decay-2026-10-12.md](https://github.com/ACACIA0047/ising-model/blob/354c85128888d7f3209c3daeb93a1d005400b5ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-mixed-source-pool-current-decay-2026-10-12.md) | **全文 LF1–82** | **7,171 / 82** | **0a2fec70a30dfafd41eac9810cb891d714b61f8d** |
-| [research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/mixed-source-pool-prediction-and-current-certificate-decay.md](https://github.com/ACACIA0047/ising-model/blob/354c85128888d7f3209c3daeb93a1d005400b5ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/mixed-source-pool-prediction-and-current-certificate-decay.md) | **全文 LF1–390**，分 LF1–180、181–390 读完 | **35,224 / 390** | **9944565c63581cc78e7e9cae5fb3650603d08706** |
+| [research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-mixed-source-pool-current-decay-2026-10-12.md](https://github.com/TheorySwampland/ising-model/blob/354c85128888d7f3209c3daeb93a1d005400b5ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-mixed-source-pool-current-decay-2026-10-12.md) | **全文 LF1–82** | **7,171 / 82** | **0a2fec70a30dfafd41eac9810cb891d714b61f8d** |
+| [research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/mixed-source-pool-prediction-and-current-certificate-decay.md](https://github.com/TheorySwampland/ising-model/blob/354c85128888d7f3209c3daeb93a1d005400b5ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/mixed-source-pool-prediction-and-current-certificate-decay.md) | **全文 LF1–390**，分 LF1–180、181–390 读完 | **35,224 / 390** | **9944565c63581cc78e7e9cae5fb3650603d08706** |
 
 报告 SHA256：**c9b2c57502bceb7026aa38c0e52c52da4c9436efbbec60d0c7e94aafa9b1af41**。
 

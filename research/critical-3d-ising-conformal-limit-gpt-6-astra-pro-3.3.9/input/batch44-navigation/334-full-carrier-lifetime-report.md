@@ -1,8 +1,8 @@
 # 完整附件密度：普通查询寿命的分数矩应用
 
-Unit：Ising 3.3.4。**本批是完整作者候选，尚无新的独立审查；原始非高斯共形标度极限问题仍 OPEN。** [LDC1-15 主稿](../work/full-carrier-lifetime-2026-10-13.md)与[来源及作者检查记录](../input/full-carrier-lifetime-source-2026-10-13.md)保存完整论证与实际读域。此前已审 GPC 与其他冻结材料不改。
+Unit：Ising 3.3.4。**本批是完整作者候选，尚无新的独立审查；原始非高斯共形标度极限问题仍 OPEN。** [LDC1-15 主稿](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/full-carrier-lifetime-2026-10-13.md)与[来源及作者检查记录](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/full-carrier-lifetime-source-2026-10-13.md)保存完整论证与实际读域。此前已审 GPC 与其他冻结材料不改。
 
-**提交前来源更新：** 刷新 main 后发现 3.3.1 已发表 AFC，明确包含相同的完整密度—普通寿命归约及初始矩 Holder 付款。共同结论保留 AFC 的先行归属；本批是独立推导、同一 H 上的尺度细化、边界阶密度尾和 GPC 联合限制，不认领首次全空间密度定理。须合读 [AFC 归属补记](../input/full-carrier-lifetime-afc-attribution-2026-10-13.md)。
+**提交前来源更新：** 刷新 main 后发现 3.3.1 已发表 AFC，明确包含相同的完整密度—普通寿命归约及初始矩 Holder 付款。共同结论保留 AFC 的先行归属；本批是独立推导、同一 H 上的尺度细化、边界阶密度尾和 GPC 联合限制，不认领首次全空间密度定理。须合读 [AFC 归属补记](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/full-carrier-lifetime-afc-attribution-2026-10-13.md)。
 
 ## 核心推进
 

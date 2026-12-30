@@ -30,7 +30,7 @@
 
 ### OP 正文
 
-[fixed-odd-positive-source-audit.md](https://github.com/ACACIA0047/ising-model/blob/382b3989a70285297ff94b973c20ebdf05b0f181/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/fixed-odd-positive-source-audit.md)
+[fixed-odd-positive-source-audit.md](https://github.com/TheorySwampland/ising-model/blob/382b3989a70285297ff94b973c20ebdf05b0f181/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/fixed-odd-positive-source-audit.md)
 
 - 31,717 bytes，394 LF。
 - SHA256：bff3395a9092b6df6f73ed7cc7a3d7d62de184e78d68b655004f59ecfb8b29e5。
@@ -41,7 +41,7 @@
 
 ### 对应独审
 
-[review-positive-source-combinations.md](https://github.com/ACACIA0047/ising-model/blob/382b3989a70285297ff94b973c20ebdf05b0f181/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-positive-source-combinations.md)
+[review-positive-source-combinations.md](https://github.com/TheorySwampland/ising-model/blob/382b3989a70285297ff94b973c20ebdf05b0f181/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-positive-source-combinations.md)
 
 - 9,716 bytes，178 LF。
 - SHA256：2f7d8b612b3920c85bbaa6433e6df921d951827ae1c1dd6b405cd3fd3c66a2ea。

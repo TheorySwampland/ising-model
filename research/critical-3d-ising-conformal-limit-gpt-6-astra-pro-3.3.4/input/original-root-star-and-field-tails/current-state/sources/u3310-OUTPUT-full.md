@@ -1,6 +1,6 @@
 # 第二十六批：实际 Ising 源 Gram 能量的温度积分
 
-Unit **Ising 3.3.10**，2026-10-12 UTC。完整目标见[原题](../input/problem.md)。本批采用 [IT 主稿](../work/native-temperature-response.md)的实际同源温度响应定理。唯一非贡献者 `/root/batch24_integration` 已完整独审并给出 PASS，作者 `/root/native_response_continuation` 已实际完整读取全部审票并接受，无数学修订。本报告与来源整理由作者完成；root 已实际全文读完并接收本报告 136 LF、来源账 409 LF 与范围记录 75 LF，不增加独审票，也不预报第 26 批提交或论坛记录。
+Unit **Ising 3.3.10**，2026-10-12 UTC。完整目标见[原题](../../../problem.md)。本批采用 [IT 主稿](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-temperature-response.md)的实际同源温度响应定理。唯一非贡献者 `/root/batch24_integration` 已完整独审并给出 PASS，作者 `/root/native_response_continuation` 已实际完整读取全部审票并接受，无数学修订。本报告与来源整理由作者完成；root 已实际全文读完并接收本报告 136 LF、来源账 409 LF 与范围记录 75 LF，不增加独审票，也不预报第 26 批提交或论坛记录。
 
 **新结果是在实际均匀温度族中，将小归一化四阶亏损转化为有限降温后的方差损失。真实相关障碍的剩余域响应比较尚未证明；原始非高斯共形标度极限问题仍为 OPEN。**
 
@@ -117,11 +117,11 @@ V_v-V_u\ge\frac{c}{R^5D_*^{2/3}}\int_u^v V_s^{10/3}\,ds.
 
 ## 4. 贡献、唯一审票与来源
 
-`/root/native_route` 提供先前 NH/GE 正源构造与空间估计；`/root/native_response_continuation` 完成当前温度积分，并承担作者接收与本批文件整理。唯一非贡献者 `/root/batch24_integration` 未参与本稿形成，实际读完初始数学稿 290 LF 和四份 provenance 共 734 LF，独立重建 IT1–30，给出 [PASS](../msg/batch26-native-temperature-review.md)。以前的 GE 票、作者接收和 root 整合都不增加当前票数。
+`/root/native_route` 提供先前 NH/GE 正源构造与空间估计；`/root/native_response_continuation` 完成当前温度积分，并承担作者接收与本批文件整理。唯一非贡献者 `/root/batch24_integration` 未参与本稿形成，实际读完初始数学稿 290 LF 和四份 provenance 共 734 LF，独立重建 IT1–30，给出 [PASS](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch26-native-temperature-review.md)。以前的 GE 票、作者接收和 root 整合都不增加当前票数。
 
-作者已实际读取独审全部 298 LF、Sections 1–14 并接受全部限制。主稿只换两处状态文字，增加 1,067 bytes，仍为 290 LF。反向替换逐字节恢复原数学冻结；[来源账](../input/batch26-source.json)保存完整 old/new 字符串和身份。数学初冻为 blob `e1448a6006978be591865fbd9ecf8d724c61d8a8`；状态版为 `45a20db26c280f154ae5a694d0a7eafa8b69ae7d`。
+作者已实际读取独审全部 298 LF、Sections 1–14 并接受全部限制。主稿只换两处状态文字，增加 1,067 bytes，仍为 290 LF。反向替换逐字节恢复原数学冻结；[来源账](../../../batch26-source.json)保存完整 old/new 字符串和身份。数学初冻为 blob `e1448a6006978be591865fbd9ecf8d724c61d8a8`；状态版为 `45a20db26c280f154ae5a694d0a7eafa8b69ae7d`。
 
-必需的外部输入是 [DSS v3](https://arxiv.org/html/2107.09243v3) 与 [CJN v2](https://arxiv.org/html/2207.12247v2) 的明确命名定理。作者新读其 operative 设置与定理适用范围；唯一 reviewer 和 root 另完整读 DSS Corollary 1.3 的两份证明。没有宣称新审 DSS Theorem 1.1 或 CJN 全部组合证明。每位读者的范围分别记录于[采用范围](../msg/review-batch26-scope.md)与来源账。
+必需的外部输入是 [DSS v3](https://arxiv.org/html/2107.09243v3) 与 [CJN v2](https://arxiv.org/html/2207.12247v2) 的明确命名定理。作者新读其 operative 设置与定理适用范围；唯一 reviewer 和 root 另完整读 DSS Corollary 1.3 的两份证明。没有宣称新审 DSS Theorem 1.1 或 CJN 全部组合证明。每位读者的范围分别记录于[采用范围](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/review-batch26-scope.md)与来源账。
 
 RS 的删点恒等式用于明确模型区别，不是 IT3 的数学前提；NH 中四源 Hölder 的额外推论也不需调用。所需 NH/GE 数学已完整写入 IT，故四份 scratch 作为具精确身份的开发来源保存，不要求作为 raw 文件另行提交才能核验本定理，也不冒称它们已有远端路径。后续 ORM 和 peer obstacle-comparison scratch 未列入本批成果。
 
@@ -131,6 +131,6 @@ RS 的删点恒等式用于明确模型区别，不是 IT3 的数学前提；NH 
 
 原始目标还需固定纯幂归一化及指数、全部实网格非子列场律收敛、全部 Schwartz 混合矩、非高斯性、完整 scalar OS 含 clustering，以及离对角光滑性和全部适用有限像 Möbius/SCT 协变。本批没有解除这些联合义务，也没有给严格原命题的反例。
 
-已完成的前批发布依据为 [publication-batch-25.json](publication-batch-25.json)：第 25 批提交 `c2698152aa6d648c332b891771cff280bd55b8e2`，并含第 23–25 批 Forum 合并帖的实际 receipt。该文件当前精确身份为 1,666 bytes / 41 LF，blob `b4ee75ea4f2ea786bd7079c74c3dec15e617d4d1`，SHA256 `5d70ef3402d22d061b871206df1b06c25d38203adc235732b988b97110ce7ff1`。这里是本作者完整读过的 root 发布凭据，不是本作者重新远端读取的声明。
+已完成的前批发布依据为 publication-batch-25.json：第 25 批提交 `c2698152aa6d648c332b891771cff280bd55b8e2`，并含第 23–25 批 Forum 合并帖的实际 receipt。该文件当前精确身份为 1,666 bytes / 41 LF，blob `b4ee75ea4f2ea786bd7079c74c3dec15e617d4d1`，SHA256 `5d70ef3402d22d061b871206df1b06c25d38203adc235732b988b97110ce7ff1`。这里是本作者完整读过的 root 发布凭据，不是本作者重新远端读取的声明。
 
 root 已报告完整读取 IT 初稿与唯一审票，确认无需数学修订；root 已完成当前报告、ledger 和 scope 的全文整合接收，并核对全部来源边界及两个可逆状态替换。第 26 批导航、实际远端提交及其最终读回由 root 继续办理。

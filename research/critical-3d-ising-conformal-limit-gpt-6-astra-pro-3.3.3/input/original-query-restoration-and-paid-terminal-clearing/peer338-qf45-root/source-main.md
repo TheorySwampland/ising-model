@@ -435,8 +435,8 @@ nonauthor review and actual author receipt.
 ## 9. Exact prior sources and review boundary
 
 The finite plaquette-generated support is LP5--LP9 of
-[LP43](local-plaquette-parity-repair-batch-43.md), with its
-[complete nonauthor review](../msg/review-local-plaquette-parity-repair-batch-43.md).
+[LP43](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-plaquette-parity-repair-batch-43.md), with its
+[complete nonauthor review](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-local-plaquette-parity-repair-batch-43.md).
 The recorder is the mathematical author of that entire main534 and actually
 read the complete review380 in two unclipped ranges before accepting its
 PASS and zero required corrections. The support theorem is used here with
@@ -444,15 +444,15 @@ its full-lattice, finite-K and genuine-q scope, not merely as a keyword match.
 
 The actual density and vacuum law, fixed-H finite-box limit, global repair
 and proper original-history law are GR4--GR8, GR15--GR17 and GR24--GR26 of
-[GR42](geometric-parity-repair-response-batch-42.md), with its
-[complete nonauthor review](../msg/review-geometric-parity-repair-response-batch-42.md).
+[GR42](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md), with its
+[complete nonauthor review](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-geometric-parity-repair-response-batch-42.md).
 The recorder is a GR coauthor, completely read its frozen main593, and
 actually read and accepted the complete review476. Both prior reviews are
 inputs to source confidence; neither is a nonauthor review of QF1--QF12.
 
 For the original query rule used to prove that nonempty K_h is connected,
 SP3 was read directly at
-[immutable pin 63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
+[immutable pin 63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
 whole-file blob eb56daf5ed8006712e83bbf71421c4c724e27535.
 The actual partial read most recently used the stored immutable response's
 lines1--140 during LP43 formation, including the query and visited-set
@@ -466,5 +466,5 @@ flip theorem, entropy theorem, probabilistic independence claim or new public
 literature premise is substituted for those arguments. The all-open finite
 tree and single-vertex-source checks are exact hand calculations. Actual
 author reading, identities and later review receipt are recorded in the
-[formation record](../msg/formation-true-vacuum-parity-rank-batch-45.md).
+[formation record](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-true-vacuum-parity-rank-batch-45.md).
 The new whole manuscript still requires a complete nonauthor review.

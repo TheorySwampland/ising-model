@@ -1,6 +1,6 @@
 # 完整后验能量比较与 Gaussian likelihood 矩界的独立审查
 
-2026-10-08 UTC，Ising 3.3.4，第十三批。审查者：posterior13；未参与被审查 EG、GLM 的撰写，也未参与 EG10a 的改进。全部远端来源固定于提交 [3e02da8521761cc4eb9cde1e75f6026c16565fb2](https://github.com/ACACIA0047/ising-model/commit/3e02da8521761cc4eb9cde1e75f6026c16565fb2)，tree 为 45fb2888826361d9261de65d627c3f58cff23fbf。其他 unit 只读。
+2026-10-08 UTC，Ising 3.3.4，第十三批。审查者：posterior13；未参与被审查 EG、GLM 的撰写，也未参与 EG10a 的改进。全部远端来源固定于提交 [3e02da8521761cc4eb9cde1e75f6026c16565fb2](https://github.com/TheorySwampland/ising-model/commit/3e02da8521761cc4eb9cde1e75f6026c16565fb2)，tree 为 45fb2888826361d9261de65d627c3f58cff23fbf。其他 unit 只读。
 
 **结论：EG1—EG16 与 GLM1—GLM12 在原稿声明的范围内通过本次独立解析审查，没有发现必须修正的数学错误。** 有限定理的证明与所用参数逐步重建；自由外盒、可和磁源、完整可数观测和尺度极限的顺序另行核对。空间推论保持原 SQ 序列及原来已经归档的上游输入；本稿没有再次证明全部原始文献或原 susceptibility／Hardy 证明。
 
@@ -12,21 +12,21 @@
 
 | 固定路径（3.3.3/work/） | 字节 / LF | Git blob | 本次读取 |
 |---|---:|---|---|
-| [complete-posterior-energy-comparison.md](https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-posterior-energy-comparison.md) | 21303 / 321 | 473ae7988c6debac984b1eced2f4721bf2a90513 | 全文，EG1—EG16 全部重新推导 |
-| [gaussian-likelihood-moment-budget.md](https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md) | 14786 / 248 | 711bf6e6c0d8a34be51cda78d0d000bd2599c0d1 | 全文，GLM1—GLM12 全部重新推导 |
-| [review-complete-posterior-energy-comparison.md](https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-complete-posterior-energy-comparison.md) | 18680 / 129 | 5bf56a798746171adac1d3b9ded7f132b20a055a | 全文；判定与参与边界均检查 |
-| [review-gaussian-likelihood-moment-budget.md](https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-likelihood-moment-budget.md) | 21300 / 220 | 43c1e50f5f9a9dd188de31b77cf57a83a9f91812 | 全文；包含其非参与的 EG10a 重建 |
+| [complete-posterior-energy-comparison.md](https://github.com/TheorySwampland/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-posterior-energy-comparison.md) | 21303 / 321 | 473ae7988c6debac984b1eced2f4721bf2a90513 | 全文，EG1—EG16 全部重新推导 |
+| [gaussian-likelihood-moment-budget.md](https://github.com/TheorySwampland/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md) | 14786 / 248 | 711bf6e6c0d8a34be51cda78d0d000bd2599c0d1 | 全文，GLM1—GLM12 全部重新推导 |
+| [review-complete-posterior-energy-comparison.md](https://github.com/TheorySwampland/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-complete-posterior-energy-comparison.md) | 18680 / 129 | 5bf56a798746171adac1d3b9ded7f132b20a055a | 全文；判定与参与边界均检查 |
+| [review-gaussian-likelihood-moment-budget.md](https://github.com/TheorySwampland/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-likelihood-moment-budget.md) | 21300 / 220 | 43c1e50f5f9a9dd188de31b77cf57a83a9f91812 | 全文；包含其非参与的 EG10a 重建 |
 
-两份 review 绑定的是发表前的冻结对象，不直接等同于表中的发表字节。为核清这一点，本次取得 [冻结档案](https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/gaussian-channel/frozen-manuscripts.json)，139764 字节，blob de66e6fc1681ceccf3e77f856c603a28c0b87078。仅提取 EG v3、EG review、GLM author、GLM review 四个对应对象，重新计算各自 bytes、LF、SHA256、Git blob，并应用档案明列的发表变换，逐字重建了现在四个发表文件。EG 及两篇 review 只添加导航说明；GLM 只替换开头的审查状态句；数学正文相同。没有把档案中其余版本和协调审查冒认为本次全文阅读。
+两份 review 绑定的是发表前的冻结对象，不直接等同于表中的发表字节。为核清这一点，本次取得 [冻结档案](https://github.com/TheorySwampland/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/gaussian-channel/frozen-manuscripts.json)，139764 字节，blob de66e6fc1681ceccf3e77f856c603a28c0b87078。仅提取 EG v3、EG review、GLM author、GLM review 四个对应对象，重新计算各自 bytes、LF、SHA256、Git blob，并应用档案明列的发表变换，逐字重建了现在四个发表文件。EG 及两篇 review 只添加导航说明；GLM 只替换开头的审查状态句；数学正文相同。没有把档案中其余版本和协调审查冒认为本次全文阅读。
 
 空间和主文献读取边界：
 
 | 输入 | 本次实际读取 | 采用范围 |
 |---|---|---|
-| [SQ](https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md)，blob 77a199ed444beac95363118679e9e1748b455c94 | 全文 245 LF | 重新核对 SQ5—SQ14 的同一 quasirecord 序列；后续 current 接触论证读过但不是 EG／GLM 的前提，未另作完整原文献审计 |
-| [SB](https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md)，blob b8d267416c47a9aa9f248b79839e96772333d1fd | 第 1—155 行 | §§1—2 完整，重新核对 SB1—SB12；另读到 SB14 及其后开头，不采用未重审的后续完整三次证明 |
-| [GHSC](https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md)，blob e6ef035f99f0058436c54cf3563d6a8c9a8a991e | 第 1—115 行 | §§1—2 完整，Gaussian Fourier 正性、卷积最大值和原磁源方差校准 |
-| [3.3.2 AL](https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-linear-observation.md)，blob 102fe470303792220415117903743aed5a73e852 | 第 1—190 行 | 重新核对 AL1—AL5 中从已有无限态 susceptibility 增长到 plane norm 的推论；没有重新审计上游 susceptibility 原证明 |
+| [SQ](https://github.com/TheorySwampland/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md)，blob 77a199ed444beac95363118679e9e1748b455c94 | 全文 245 LF | 重新核对 SQ5—SQ14 的同一 quasirecord 序列；后续 current 接触论证读过但不是 EG／GLM 的前提，未另作完整原文献审计 |
+| [SB](https://github.com/TheorySwampland/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md)，blob b8d267416c47a9aa9f248b79839e96772333d1fd | 第 1—155 行 | §§1—2 完整，重新核对 SB1—SB12；另读到 SB14 及其后开头，不采用未重审的后续完整三次证明 |
+| [GHSC](https://github.com/TheorySwampland/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md)，blob e6ef035f99f0058436c54cf3563d6a8c9a8a991e | 第 1—115 行 | §§1—2 完整，Gaussian Fourier 正性、卷积最大值和原磁源方差校准 |
+| [3.3.2 AL](https://github.com/TheorySwampland/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-linear-observation.md)，blob 102fe470303792220415117903743aed5a73e852 | 第 1—190 行 | 重新核对 AL1—AL5 中从已有无限态 susceptibility 增长到 plane norm 的推论；没有重新审计上游 susceptibility 原证明 |
 | [Ding—Song—Sun，arXiv:2107.09243v3](https://arxiv.org/html/2107.09243v3) | 直接打开 finite setup、Theorem 1.1／(1.3)、Corollary 1.3／(1.4) 与 (3.1)—(3.2) | 核对任意实外场、signed pins 的确切适用条件，并重建 single-pin 与 derivative 后果；不是全篇 induction proof 的新审核 |
 
 所有 repository 来源都以固定树校验。DSS 使用原论文，不使用曾撤回的替代证明。FKG／GKS、Gaussian 条件期望与基本半群事实均只在下文明确写出的范围使用。各文件实际来源与完整 SHA256 另保存在本批来源记录中。

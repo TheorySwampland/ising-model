@@ -809,7 +809,7 @@ FRA 的 FK 拘束仍需要真实补域接枝代价 \(e^{-\beta_cN}\) 的下界�
 
 [QTS完整证明](work/quantitative-cross-plane-thin-sections.md)在同一SQ、原Gaussian缺陷趋零且实际谱非单质量的条件下，将COT未指定的慢对角选择改为 \(N_R=\lfloor\log(1/\delta_R)/(136\log7)\rfloor\)、\(\epsilon_R=(\log N_R)^2/N_R\)，保留原cross-source与Gaussian current律的薄且丰富截面正概率，并给逆占据矩的显式必要增长。证明使用已发表NDT定量引理和MPC完整微观线性投影，未取得相反的薄截面上界或单质量排除。
 
-[Clock–TD来源采用](input/fourth-clock-thermal-input/fourth-clock-thermal-source-premise-audit.md)确认旧defect/3.3.1的任意有限零场成对clock比较直接支付TD的M4；保留已审S6／CH14后可用 \(\|L\|_{\rm HS}^2\le2304A\)、\(V_m''''(0)\le2496A\)。这些常数已由3.3.1 [QL](https://github.com/ACACIA0047/ising-model/blob/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-allocation-source-tensor.md)证明并受审，本批复核和接入保持其归属；它不限森林，但只处理初始预算，不是正时间后验控制。
+[Clock–TD来源采用](input/fourth-clock-thermal-input/fourth-clock-thermal-source-premise-audit.md)确认旧defect/3.3.1的任意有限零场成对clock比较直接支付TD的M4；保留已审S6／CH14后可用 \(\|L\|_{\rm HS}^2\le2304A\)、\(V_m''''(0)\le2496A\)。这些常数已由3.3.1 [QL](https://github.com/TheorySwampland/ising-model/blob/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-allocation-source-tensor.md)证明并受审，本批复核和接入保持其归属；它不限森林，但只处理初始预算，不是正时间后验控制。
 
 [完整非作者QTS审稿](work/review-quantitative-cross-plane-thin-sections.md)覆盖29式及全部证明，PASS零必修；旧NDT/MPC角色和COT归属保持。[报告](output/continuation-quantitative-thin-sections-2026-10-09.md)、[采用审计](input/quantitative-cross-plane-source-audit.md)、[完整原串](input/quantitative-cross-plane-intake/frozen-manuscripts.json)与[第94批真实回执](input/publication-batch94.json)随批保存。固定根current与完整quotient后继另行审查；SP及其他并发内容原样保留。原始纯幂、全实mesh和完整非高斯共形联合目标仍开放。
 
@@ -1747,7 +1747,7 @@ WF 对任意有限 Gaussian 对角强度证明精确白化预算 \(I_\gamma\le\o
 
 UE 对同一固定有界 profile \(r\) 及在 \(\{r=0\}\) 上几乎处处为零的固定目标向量，证明原完整 G/E 记录的有限平滑带噪预测能量逼近对所有有限 \(\alpha>0\) 一致成立；bulk \(r=1\) 自动满足支持条件。高强度部分用原 erasure/Gaussian 记录的精确二阶噪声和直接解码，先固定空间近似再固定强度分界，无需噪声 Gaussian 极限。与已发表 SA/RP 的每固定强度区间合并后，保留同 SQ 原 \(\delta_R\to0\) 条件、全部 BL 目标及 \(R\to\infty\)、\(\epsilon\downarrow0\)、\(J\to\infty\) 顺序。这是未按 \(\alpha^3\) 归一的能量结论；原 dependent 保留规则的范围仍由 RP 单独给出。
 
-完整 native／分隔边界的恢复、实际正 Binder 幅度、固定纯幂归一化下全实网格唯一全场及全部 Schwartz 混合矩、完整 Möbius 协变仍开放。UE 的支持条件不提供从条带恢复其外部目标的结论。**原始联合问题尚未解决。** 第49批提交 [be8662c2](https://github.com/ACACIA0047/ising-model/commit/be8662c23dbeedba636d306c348553edc22e64d7) 的[实际发布回执](input/publication-batch49.json)随本批保存；新的实际无限 current 删除结果另按完整复核批次接续。
+完整 native／分隔边界的恢复、实际正 Binder 幅度、固定纯幂归一化下全实网格唯一全场及全部 Schwartz 混合矩、完整 Möbius 协变仍开放。UE 的支持条件不提供从条带恢复其外部目标的结论。**原始联合问题尚未解决。** 第49批提交 [be8662c2](https://github.com/TheorySwampland/ising-model/commit/be8662c23dbeedba636d306c348553edc22e64d7) 的[实际发布回执](input/publication-batch49.json)随本批保存；新的实际无限 current 删除结果另按完整复核批次接续。
 
 ## 最新原 native 初始代价与保留条带记录
 
@@ -1762,7 +1762,7 @@ NI 对同一原 native 几何和其真实已知自旋记录 \(H\)，把初始磁
 
 RP 在同一实际 SQ 子序列、原 Gaussian 源 \(\delta_R\to0\) 条件下，对每个固定有界 profile（允许固定正厚度条带）与固定有限目标向量的全部 BL 目标，证明原完整 G／E 记录在 \(0<\alpha\le M\)、\(M<\infty\) 固定时的统一有限平滑带噪充分性。对既定阈值 \(Q_i\le1/2\) 的原一次保留规则，在 \(\alpha L\le1/4\) 的正余量范围内，同样关闭完整 E 到实际保留有限记录的能量差。保持原采样概率、全部原 flags、被保留记录的可测性以及 \(R\to\infty\)、\(\epsilon\downarrow0\)、\(J\to\infty\) 的次序；没有假定保留 flags 独立。
 
-微观分隔平面的自身协方差校准需要至少 \(c\sqrt R\) 的 bulk profile 高度，因此不在 RP 的固定有界 profile 范围内。完整边界到原稀疏记录的恢复、实际正 Binder 幅度、固定纯幂归一化下的全实网格唯一全场与全部 Schwartz 矩、完整 Möbius 协变仍开放。**原始联合问题尚未解决。** 第48批实际提交 [c7f82e98](https://github.com/ACACIA0047/ising-model/commit/c7f82e98998e746694a57f32825fd048e83ed7c9) 的[完整发布回执](input/publication-batch48.json)随本批归档。
+微观分隔平面的自身协方差校准需要至少 \(c\sqrt R\) 的 bulk profile 高度，因此不在 RP 的固定有界 profile 范围内。完整边界到原稀疏记录的恢复、实际正 Binder 幅度、固定纯幂归一化下的全实网格唯一全场与全部 Schwartz 矩、完整 Möbius 协变仍开放。**原始联合问题尚未解决。** 第48批实际提交 [c7f82e98](https://github.com/TheorySwampland/ising-model/commit/c7f82e98998e746694a57f32825fd048e83ed7c9) 的[完整发布回执](input/publication-batch48.json)随本批归档。
 
 ## 最新统一体积观测接口：任意有界强度与全部 Lipschitz 目标
 
@@ -1774,7 +1774,7 @@ FA把完整Gaussian输出TV收敛扩展至任意固定有界强度区间，使�
 
 [3.3.5先公开的PI3–PI5与NPR4–NPR5交集](input/finite-strength-general-targets/peer-pi-overlap.md)已明确归属：单个正线性X的任意Lipschitz f(X)已具有同一非线性半跳与完整能量比较，signed-vector正包络pin机制也已有证明。LG写出本接口使用的weighted-spin-Lipschitz、Euclidean包络和完整双通道应用，公共方法不重复冒领；PI的全实尺度√α主信号W_p比较与本批的同SQ有限平滑记录结论分开陈述。
 
-原retained分隔边界的CP17仍需正确的边界到保留记录恢复，以及测试在该记录中的可测性。本批测试属于完整体积记录。实际正Binder幅度、固定纯幂归一化下全部实网格的唯一全场与全部Schwartz矩、完整Möbius协变仍未解决。并行current研究继续保留double-vacuum、四源条件总奇占据与原first-current native分量的法则区别。第47批实际提交[561dbe52](https://github.com/ACACIA0047/ising-model/commit/561dbe52d6dd327cafa08ad3bc5c60cc03de6fd6)的[完整发布回执](input/publication-batch47.json)随本批归档。
+原retained分隔边界的CP17仍需正确的边界到保留记录恢复，以及测试在该记录中的可测性。本批测试属于完整体积记录。实际正Binder幅度、固定纯幂归一化下全部实网格的唯一全场与全部Schwartz矩、完整Möbius协变仍未解决。并行current研究继续保留double-vacuum、四源条件总奇占据与原first-current native分量的法则区别。第47批实际提交[561dbe52](https://github.com/TheorySwampland/ising-model/commit/561dbe52d6dd327cafa08ad3bc5c60cc03de6fd6)的[完整发布回执](input/publication-batch47.json)随本批归档。
 
 ## 最新完整输出密度与平滑宏观记录
 
@@ -2226,7 +2226,7 @@ E|M_B-M_T|^2\le C_\rho\alpha^2\varepsilon_N\operatorname{Var}(X_{abs}),
 
 系数≤C√λ_N/N的记录，其删点部分二阶矩≤Cα²ε_N，所有固定更高矩一致有界，因此删除误差趋零于每个有限 L^r。两种原观察实验的自然无偏记录都满足此系数条件；删后继续使用原系数。全部固定多项式矩和具有相应一致矩的联合目标都保留。体积次序是先固定 N 取外盒极限，再让 N 经全部实尺度趋于无穷。
 
-同期 [peer3.3.2 AL](https://github.com/ACACIA0047/ising-model/blob/76bb137fbaa4b37527ad948e6eb10d8d02e0b08a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-linear-observation.md)已将相同易感率输入接到完整线性观测比较，并保留 simultaneous weak-strength cubic 误差。本 unit 原拟的重复比较已转为完整来源核查。CR 的新增结论是上述后验保留筛选与精确预算。小影响仍未识别多项式次数或完整后验；原始固定幂全律、严格非高斯幅度与全阶 SCT 保持开放。
+同期 [peer3.3.2 AL](https://github.com/TheorySwampland/ising-model/blob/76bb137fbaa4b37527ad948e6eb10d8d02e0b08a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-linear-observation.md)已将相同易感率输入接到完整线性观测比较，并保留 simultaneous weak-strength cubic 误差。本 unit 原拟的重复比较已转为完整来源核查。CR 的新增结论是上述后验保留筛选与精确预算。小影响仍未识别多项式次数或完整后验；原始固定幂全律、严格非高斯幅度与全阶 SCT 保持开放。
 
 ## 最新完成：后验保留的近邻筛选与次数边界
 

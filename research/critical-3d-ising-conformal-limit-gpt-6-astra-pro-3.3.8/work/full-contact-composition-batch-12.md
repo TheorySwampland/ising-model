@@ -50,9 +50,9 @@ the rescaled principal torus. No assumption \(L_c>0\) is made.
 
 CP2 is the Fourier form of the actual classical covariance limit in
 unit 3's
-[native-momentum-response.md](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md),
+[native-momentum-response.md](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md),
 the critical-axis/axis-to-bulk sections, and
-[classical-field-limit.md](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md).
+[classical-field-limit.md](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md).
 Their convention is \(G_c(x)\sim A_c/|x|\) in the sense
 \(|x|G_c(x)\to A_c=L_c/(4\pi)\), including \(A_c=0\).
 The Fourier transform of \(1/(4\pi|x|)\) is \(1/|q|^2\) with the present

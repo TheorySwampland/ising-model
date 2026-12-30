@@ -25,10 +25,10 @@ LD 主稿与 review 的六个原相对链接按原来源目录解释，本目录
 
 | 原链接目标 | 固定来源入口 |
 |---|---|
-| LD 主稿 | [原主稿](https://github.com/ACACIA0047/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/low-dimensional-allocation-observation.md) |
-| LD review | [原审稿](https://github.com/ACACIA0047/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/low-dimensional-allocation-observation-review.md) |
-| Query bridge | [原文件](https://github.com/ACACIA0047/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md) |
-| Allocation directional Laplace | [原文件](https://github.com/ACACIA0047/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/allocation-directional-laplace.md) |
+| LD 主稿 | [原主稿](https://github.com/TheorySwampland/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/low-dimensional-allocation-observation.md) |
+| LD review | [原审稿](https://github.com/TheorySwampland/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/low-dimensional-allocation-observation-review.md) |
+| Query bridge | [原文件](https://github.com/TheorySwampland/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md) |
+| Allocation directional Laplace | [原文件](https://github.com/TheorySwampland/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/allocation-directional-laplace.md) |
 
 ## 保存的筛查究竟做了什么
 

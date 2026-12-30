@@ -13,7 +13,7 @@
 | [channel-mass.md](../work/channel-mass.md)，CM1–CM31 | 原可用接触子集的空间分散与容量；真实余域不同簇质量的两矩归约 | [cycle_remainder 审查](../msg/review-channel-mass.md) |
 | [cycle-response.md](../work/cycle-response.md)，CY1–CY33 | 任意核心的精确叶消去；异质单环与任意附树的统一同源交叠比较 | [complement_mass 审查](../msg/review-cycle-response.md) |
 
-首次采用的关键 peer 输入是 Defect 的有限零场四阶 Ursell 耦合次序。其 [signed-energy-product.md](https://github.com/ACACIA0047/ising-model/blob/c70b75741b7c07cd559acbfcfb434bf24c40c240/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md) 及 [审查](https://github.com/ACACIA0047/ising-model/blob/c70b75741b7c07cd559acbfcfb434bf24c40c240/research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md) 已按不可变版本完整核读。Root 与 cycle_remainder 分别重构有限 clock 证明；FT 又有指定非作者的完整推导审查。原作者保留该定理的全部归属。无限有符号态唯一性、条件电流相位结论和一般高阶次序没有一并采用。
+首次采用的关键 peer 输入是 Defect 的有限零场四阶 Ursell 耦合次序。其 [signed-energy-product.md](https://github.com/TheorySwampland/ising-model/blob/c70b75741b7c07cd559acbfcfb434bf24c40c240/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md) 及 [审查](https://github.com/TheorySwampland/ising-model/blob/c70b75741b7c07cd559acbfcfb434bf24c40c240/research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md) 已按不可变版本完整核读。Root 与 cycle_remainder 分别重构有限 clock 证明；FT 又有指定非作者的完整推导审查。原作者保留该定理的全部归属。无限有符号态唯一性、条件电流相位结论和一般高阶次序没有一并采用。
 
 复磁场局部半平面正性采用 Barry Simon 对 Newman 不等式的自含证明：[arXiv:2111.00650v1](https://arxiv.org/pdf/2111.00650)，Lemma 2.4、Theorem 2.5 与式 (2.19)。作者与 root 各自打开原始 PDF 并核读关键证明；没有声称完整阅读全文或 Newman 原始论文。本批另外完整核读若干相关 peer 证明，但仅采用明确重构的接口。详见 [入口与决策](../msg/intake-07.md)、四份作者交接、[批次审查](../msg/review-batch-07.md) 和 [来源索引](../input/source-07.json)。
 

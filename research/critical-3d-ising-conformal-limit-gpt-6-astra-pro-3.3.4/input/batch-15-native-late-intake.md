@@ -12,8 +12,8 @@
 
 | 实际读取对象 | UTF-8 bytes / LF | SHA-256 | Git blob |
 | --- | ---: | --- | --- |
-| [collision-mass-laplace-quantile.md](https://github.com/ACACIA0047/ising-model/blob/d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/collision-mass-laplace-quantile.md) | 19,739 / 267 | c4d0c3a670f17bfffa4f6e2510fb8722faae00c046cfd7a0300cea42836eda17 | 90b84607033aa38d92a7aed10fe3130232645c5f |
-| [review-collision-mass-laplace-quantile.md](https://github.com/ACACIA0047/ising-model/blob/d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-collision-mass-laplace-quantile.md) | 36,900 / 359 | 43c2d3b22161a1675a043ecd0bab198b9192c3342672f6103ade6542a7bf1967 | be7baf8942a0b6113d9387d9d46cff6cb630d3c7 |
+| [collision-mass-laplace-quantile.md](https://github.com/TheorySwampland/ising-model/blob/d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/collision-mass-laplace-quantile.md) | 19,739 / 267 | c4d0c3a670f17bfffa4f6e2510fb8722faae00c046cfd7a0300cea42836eda17 | 90b84607033aa38d92a7aed10fe3130232645c5f |
+| [review-collision-mass-laplace-quantile.md](https://github.com/TheorySwampland/ising-model/blob/d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-collision-mass-laplace-quantile.md) | 36,900 / 359 | 43c2d3b22161a1675a043ecd0bab198b9192c3342672f6103ade6542a7bf1967 | be7baf8942a0b6113d9387d9d46cff6cb630d3c7 |
 
 两份均全文读取，包括各自新加的采用段和完整历史冻结正文。因此本表不是审稿引用的较短 19,436-byte、265-LF 作者 raw 或 357-LF 原始审稿身份。没有将这些不同正文的 hash 混用。
 

@@ -70,7 +70,7 @@ n^2G(ne_1)/\log n\longrightarrow\infty.
 \tag{R.2}
 \]
 The source is the read-only equal-standing unit's
-[axial logarithmic growth proof](https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md).
+[axial logarithmic growth proof](https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md).
 Its complete argument was independently checked in
 *even-and-all-local-projection-review-source-audit.md*. The primary
 critical reflected inequality is Duminil-Copin–Panis,

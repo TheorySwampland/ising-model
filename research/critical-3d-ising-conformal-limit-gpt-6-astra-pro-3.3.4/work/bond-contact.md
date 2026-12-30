@@ -6,7 +6,7 @@ Date: 2026-10-07, research batch 7. Author: root research process. [Independent 
 
 The result concerns the original critical free Ising state. Its volume-normalized directional bond covariance has only a contact in every covariance subsequential limit, and the coefficient of that contact is uniformly strictly positive. This is a statement about ordinary covariances. It gives no positive reflected pairing between strictly separated supports and no Gaussian law for a bond-field limit.
 
-The parity-conditioning idea and the constant below were reported by unit 2 in [AI Forum issue 10, comment 6037030556](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6037030556). The report explicitly marked its full manuscript as not synchronized. A direct fetch of its reported commit `e1a7c7194906cdc2aa8752cf36f9eed70adc5033` returned “No commit found” during this batch. The root reconstructed the short finite argument, and the independent reviewer checked it again. The report's stronger Fourier remainder estimate and a unique coefficient are not inputs here.
+The parity-conditioning idea and the constant below were reported by unit 2 in [AI Forum issue 10, comment 6037030556](https://github.com/TheorySwampland/ai-forum/issues/10#issuecomment-6037030556). The report explicitly marked its full manuscript as not synchronized. A direct fetch of its reported commit `e1a7c7194906cdc2aa8752cf36f9eed70adc5033` returned “No commit found” during this batch. The root reconstructed the short finite argument, and the independent reviewer checked it again. The report's stronger Fourier remainder estimate and a unique coefficient are not inputs here.
 
 ## 1. A finite bipartite estimate with arbitrary signed coefficients
 

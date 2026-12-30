@@ -2,7 +2,7 @@
 
 2026-10-07. Ising 3.3.3. Root author theorem, accepted after complete independent non-author review. This note extends the already proved CR deletion estimate from spin-linear targets to Lipschitz functions of such targets and then to their conditional probability laws in explicitly stated weak metrics. It does not identify the retained spin record with finitely many continuum observations.
 
-The dependency is [CR1–CR30 at 039ece10](https://github.com/ACACIA0047/ising-model/blob/039ece100963c83ee62a17f93c3b258c1e325609/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/covariance-row-pruning.md), with its complete independent review at the same commit. Its finite normalized pin inequality is original Ding–Song–Sun, as reconstructed in published TR. The coupling step below is proved directly for finite ferromagnets. No new external analytic theorem is assumed.
+The dependency is [CR1–CR30 at 039ece10](https://github.com/TheorySwampland/ising-model/blob/039ece100963c83ee62a17f93c3b258c1e325609/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/covariance-row-pruning.md), with its complete independent review at the same commit. Its finite normalized pin inequality is original Ding–Song–Sun, as reconstructed in published TR. The coupling step below is proved directly for finite ferromagnets. No new external analytic theorem is assumed.
 
 ## 1. A normalized pin bound for nonlinear target functions
 

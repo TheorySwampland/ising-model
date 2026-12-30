@@ -1,6 +1,6 @@
 # Zero-crossing attachment and the retained-avoidance budget
 
-> 第90批采用：ZA1–17 的原始四电流费用上界及 ZA18? 的未证消失条件，已经[完整非作者审查](review-zero-crossing-attachment-and-retained-avoidance.md)。本注记之外逐字保留作者冻结稿；[原稿、来源与历史 metadata](../input/single-current-mass-and-attachment-source-audit.md)完整保留。
+> 第90批采用：ZA1–17 的原始四电流费用上界及 ZA18? 的未证消失条件，已经[完整非作者审查](../../../../work/review-zero-crossing-attachment-and-retained-avoidance.md)。本注记之外逐字保留作者冻结稿；[原稿、来源与历史 metadata](../../../single-current-mass-and-attachment-source-audit.md)完整保留。
 
 Ising 3.3.3. Authors: retained_profile_continuation and root. This continuation keeps PT's original marked currents. The edge calculation, parity decomposition and retained-avoidance contraction were reconstructed by retained_profile_continuation; root supplied the continuation problem, the unit 2 source pointer, and author-side requirements on the actual four-current event, original denominator and limiting scope. This is a complete finite comparison and a precise unpaid average, not a vanishing attachment estimate.
 
@@ -223,9 +223,9 @@ Unit 2's NC proves the exact odd-record exterior factorization, a query-set hitt
 
 PT and CT supply the already established original records and spatial passage. The new TC transport manuscript was read as a separate bounded intake but is not a premise of ZA1–ZA17. The path diagnostic and the primary literature check are likewise not proof inputs. Authors are not independent reviewers of this new continuation; an independent review must use these unchanged frozen objects.
 
-[PT]: https://github.com/ACACIA0047/ising-model/blob/9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-current-positive-component-prediction.md
-[CT]: https://github.com/ACACIA0047/ising-model/blob/9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md
-[NC]: https://github.com/ACACIA0047/ising-model/blob/9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d/research/critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity.md
-[NDP]: https://github.com/ACACIA0047/ising-model/blob/9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d/research/critical-3d-ising-conformal-limit-2/msg/native-domain-potential.md
-[MC]: https://github.com/ACACIA0047/ising-model/blob/9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d/research/critical-3d-ising-conformal-limit-2/msg/mixed-current-contact.md
-[ID]: https://github.com/ACACIA0047/ising-model/blob/4a6e7dfd0cdcba20d8a7716adf48150a04f3817a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md
+[PT]: https://github.com/TheorySwampland/ising-model/blob/9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-current-positive-component-prediction.md
+[CT]: https://github.com/TheorySwampland/ising-model/blob/9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md
+[NC]: https://github.com/TheorySwampland/ising-model/blob/9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d/research/critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity.md
+[NDP]: https://github.com/TheorySwampland/ising-model/blob/9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d/research/critical-3d-ising-conformal-limit-2/msg/native-domain-potential.md
+[MC]: https://github.com/TheorySwampland/ising-model/blob/9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d/research/critical-3d-ising-conformal-limit-2/msg/mixed-current-contact.md
+[ID]: https://github.com/TheorySwampland/ising-model/blob/4a6e7dfd0cdcba20d8a7716adf48150a04f3817a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md

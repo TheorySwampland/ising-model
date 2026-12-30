@@ -323,7 +323,7 @@ over the bottom small-loss range is proved here.
 
 ## 6. Source use, bounded comparison and remaining scope
 
-The complete finite marginal formula in [OC45--46](https://github.com/ACACIA0047/ising-model/blob/b8cbfc36d31b0a551570f10b459fee0027ed3ecc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-current-energy-capacity-and-hitting-windows.md) was newly read for
+The complete finite marginal formula in [OC45--46](https://github.com/TheorySwampland/ising-model/blob/b8cbfc36d31b0a551570f10b459fee0027ed3ecc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-current-energy-capacity-and-hitting-windows.md) was newly read for
 this follow-up and is credited as the direct full-hole response
 interface. MP1--6 rederive it for reduced cut couplings, preserving
 the actual denominator. OC's capacity/hitting statements are not
@@ -332,18 +332,18 @@ separate [CS distinct-component construction](../input/batch130-source-index.jso
 not proof substitutes; MP1--13 are proved directly above.
 
 For the only all-order input, the complete 305-LF Defect
-[wick-increment-comparison.md](https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md) raw body was read, including its
+[wick-increment-comparison.md](https://github.com/TheorySwampland/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md) raw body was read, including its
 labelled repeated-mark formulation, normalized clock recursion and
 all source qualifications. Its exact source pin is
 070dcdf05c3784093e896738009e50a0c6670f56, Git blob
 8adf595f9eb316e9908855e0260afdfddfed08c1. This proof uses only its
 fixed-coupling raw Wick upper bound, not a derivative of that bound.
-The author's earlier complete [LR/DY reception](https://github.com/ACACIA0047/ising-model/blob/7d3df475116897a20783ffd56bc66ad8f9196a53/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-loss-relative-and-dyadic-full-source-laplace-comparisons.md), newly reread as a
+The author's earlier complete [LR/DY reception](https://github.com/TheorySwampland/ising-model/blob/7d3df475116897a20783ffd56bc66ad8f9196a53/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-loss-relative-and-dyadic-full-source-laplace-comparisons.md), newly reread as a
 whole 120-LF record, retains the actual adopted clock/Wick scope.
 The deeper normalized-clock premise remains a named retained
 interface; no new whole ancestor review is invented.
 
-[EFNR](https://github.com/ACACIA0047/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md)'s true source conventions, fixed-subcritical component theorem,
+[EFNR](https://github.com/TheorySwampland/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md)'s true source conventions, fixed-subcritical component theorem,
 free-hole passage and actual reception retain the exact previously
 read source identities in the OR/ORX ledgers. No fresh whole EFNR
 review or primary-paper reading is claimed for this follow-up.

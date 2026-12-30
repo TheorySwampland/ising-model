@@ -2,7 +2,7 @@
 
 日期：2026-10-08 UTC。Ising 3.3.5，第十七批。作者：本轮 root。本文把原删除恒等式、真实完整输出控制和正算子谱接在一起；全文非作者审查已完成。原题仍未解决。
 
-**同期独立推导与先发表归属。** 本稿及其完整独审在本轮首次读取 3.3.2 第67批 MS 之前已经完成。晚到筛查发现，3.3.2 已在研究提交 877cf23794e384eadc7dc4a896eba26bdcf9388e 先发表 [MS](https://github.com/ACACIA0047/ising-model/blob/9917587321b201b817b3a1730c841a8afab7d2fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-component-mass-spectral-mixture.md) 及完整独审，核心原 law、谱测度、Laplace 识别和 \(W_3\) 结论与本稿直接重合。MS 还已给全时间半轴的绝对规范化非线性余量加阻尼 likelihood 成本趋零。本稿保留为同期独立重构，不将这些结论申领为本 unit 首次结果；源时间、完整读取角色和重合范围见 [late screen](../input/batch17-late-screen.json)。本轮后续的新全过程连接另见 [NPG](native-process-globalization.md)。
+**同期独立推导与先发表归属。** 本稿及其完整独审在本轮首次读取 3.3.2 第67批 MS 之前已经完成。晚到筛查发现，3.3.2 已在研究提交 877cf23794e384eadc7dc4a896eba26bdcf9388e 先发表 [MS](https://github.com/TheorySwampland/ising-model/blob/9917587321b201b817b3a1730c841a8afab7d2fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-component-mass-spectral-mixture.md) 及完整独审，核心原 law、谱测度、Laplace 识别和 \(W_3\) 结论与本稿直接重合。MS 还已给全时间半轴的绝对规范化非线性余量加阻尼 likelihood 成本趋零。本稿保留为同期独立重构，不将这些结论申领为本 unit 首次结果；源时间、完整读取角色和重合范围见 [late screen](../input/batch17-late-screen.json)。本轮后续的新全过程连接另见 [NPG](native-process-globalization.md)。
 
 ## 1. 结论与准确范围
 
@@ -77,9 +77,9 @@
 | 本 unit [NW](native-witness-response.md)，NW5–8、NW18–25 | 原 law 的完整协方差分量恒等式；零信号删除；两次访问和平均删除平方 \(m_R\le C\sqrt{\delta_R}\) |
 | 本 unit [DE](deletion-energy-response.md)，DE5–7、DE19–25 | 原质量前三阶身份、全实尺度 \(E M_R^2\le2\)、\(E M_R^3\le10\)、与 \(J_3\) 的三阶连接；固定 \(R\) 的完整分量 passage |
 | 本 unit [TE](three-pin-response.md)，TE6 | 同一 SQ 的 \(J_3(R)\le C\delta_R^{2/3}\) |
-| 3.3.3 [SHF](https://github.com/ACACIA0047/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/strength-homogeneous-fisher-and-subset-prediction.md)，SHF21–25 | 完整真实 Gaussian 后验与最优确定线性的差，至多 \(C t^3 e_R\) 乘原加权目标范数；同 SQ、固定小强度、\(e_R\to0\) 需原 \(\delta_R\to0\) |
-| 3.3.2 [GX](https://github.com/ACACIA0047/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-reference-gluing-actual-deletion-likelihoods.md)，GX6、GX18–21 | 原 \(\mathcal Q_R\) 下完整真实输出 \(\chi^2\) 预算；保留 rate \(q\)、真实分母、固定 \(R\) 先行的极限次序 |
-| 3.3.2 [GE](https://github.com/ACACIA0047/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/static-exponential-covariance-deletion-tails.md)，GE11–12 | 原删除平方 \(\Gamma_C\) 的指数一阶尾与均值敏感二阶界；完整无限记录 passage 采用 GX 的固定 \(R\) 证明 |
+| 3.3.3 [SHF](https://github.com/TheorySwampland/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/strength-homogeneous-fisher-and-subset-prediction.md)，SHF21–25 | 完整真实 Gaussian 后验与最优确定线性的差，至多 \(C t^3 e_R\) 乘原加权目标范数；同 SQ、固定小强度、\(e_R\to0\) 需原 \(\delta_R\to0\) |
+| 3.3.2 [GX](https://github.com/TheorySwampland/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-reference-gluing-actual-deletion-likelihoods.md)，GX6、GX18–21 | 原 \(\mathcal Q_R\) 下完整真实输出 \(\chi^2\) 预算；保留 rate \(q\)、真实分母、固定 \(R\) 先行的极限次序 |
+| 3.3.2 [GE](https://github.com/TheorySwampland/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/static-exponential-covariance-deletion-tails.md)，GE11–12 | 原删除平方 \(\Gamma_C\) 的指数一阶尾与均值敏感二阶界；完整无限记录 passage 采用 GX 的固定 \(R\) 证明 |
 
 SHF、GX 及其非作者复核的数学证明在本轮读取和重构；GE 的尾引理和定量二阶界亦直接读取。它们的 DO、ID、SQ 和原 current 构造祖先链保留各自明确的前提与来源，不把这种采用记作本轮重新证明整条链。
 

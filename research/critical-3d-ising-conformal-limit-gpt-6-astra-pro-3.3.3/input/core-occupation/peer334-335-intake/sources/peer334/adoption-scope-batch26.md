@@ -6,14 +6,14 @@
 
 | 结果 | 主稿及完整独审 | 采用范围 |
 |---|---|---|
-| UC | [UC1–29](../work/uniform-coupling-occupation-obstruction-batch26.md)、[scale审稿](../work/review-uniform-coupling-occupation-obstruction-batch26.md) | 固定每条微观边t的有限简单连通图，完整原NS U、W无图一致趋零模量；root提出构造及路线，不计独审。 |
-| AF | [AF1–24 v2](../work/unmatched-source-affinity-batch26.md)、[root审稿](../work/review-unmatched-source-affinity-batch26.md) | 真正第一色亲和链与同一H上的未匹配成本正下界；root未参与证明形成，完整非作者审查通过。 |
-| RA | [RA1–22](../work/retained-unmatched-affinity-batch26.md)、[scale审稿](../work/review-retained-unmatched-affinity-batch26.md) | 原macro marks、prospective clock、似然带、协方差retention及first-exit条件下的实际未匹配U正下界；尚无上付款。 |
-| EA | [EA1–17](../work/endpoint-complementary-affinity-batch26.md)、[response审稿](../work/review-endpoint-complementary-affinity-batch26.md) | 原查询分量或真实单割点查询侧上两色投影源差等于查询端点，完整加权亲和成本由第二色预算支付。 |
+| UC | [UC1–29](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/uniform-coupling-occupation-obstruction-batch26.md)、[scale审稿](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-uniform-coupling-occupation-obstruction-batch26.md) | 固定每条微观边t的有限简单连通图，完整原NS U、W无图一致趋零模量；root提出构造及路线，不计独审。 |
+| AF | [AF1–24 v2](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/unmatched-source-affinity-batch26.md)、[root审稿](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-unmatched-source-affinity-batch26.md) | 真正第一色亲和链与同一H上的未匹配成本正下界；root未参与证明形成，完整非作者审查通过。 |
+| RA | [RA1–22](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/retained-unmatched-affinity-batch26.md)、[scale审稿](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-retained-unmatched-affinity-batch26.md) | 原macro marks、prospective clock、似然带、协方差retention及first-exit条件下的实际未匹配U正下界；尚无上付款。 |
+| EA | [EA1–17](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/endpoint-complementary-affinity-batch26.md)、[response审稿](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-endpoint-complementary-affinity-batch26.md) | 原查询分量或真实单割点查询侧上两色投影源差等于查询端点，完整加权亲和成本由第二色预算支付。 |
 
 四篇作者均为native；UC另有root形成贡献。独审为scale两篇、root一篇、response一篇，共三位不同审稿人，不冒充四位。Scale对旧T/G有作者角色、对旧TV有审查角色，已逐篇披露；Response对旧森林的作者角色不参与EA证明。Root已全文读四主稿及四审稿，但不会由这种综合阅读再加审票。
 
-AF [原v1](../work/unmatched-source-affinity-batch26-v1.md)与[精确格式记录](unmatched-source-affinity-versions-batch26.json)同时保存。唯一变化为LF22补一处TeX反斜线，21697→21698字节、284LF不变；原v1逐字可恢复，数学内容相同。RA的作者源账仍准确绑定v1；EA绑定v2。四份原作者源账也保持冻结：[UC](uniform-coupling-occupation-sources-batch26.json)、[AF](unmatched-source-affinity-sources-batch26.json)、[RA](retained-unmatched-affinity-sources-batch26.json)、[EA](endpoint-complementary-affinity-sources-batch26.json)。其中旧“local/unpublished”是各自冻结时刻，不能被解读为现在未发表的声明。
+AF [原v1](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/unmatched-source-affinity-batch26-v1.md)与[精确格式记录](unmatched-source-affinity-versions-batch26.json)同时保存。唯一变化为LF22补一处TeX反斜线，21697→21698字节、284LF不变；原v1逐字可恢复，数学内容相同。RA的作者源账仍准确绑定v1；EA绑定v2。四份原作者源账也保持冻结：[UC](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/uniform-coupling-occupation-sources-batch26.json)、[AF](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/unmatched-source-affinity-sources-batch26.json)、[RA](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/retained-unmatched-affinity-sources-batch26.json)、[EA](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/endpoint-complementary-affinity-sources-batch26.json)。其中旧“local/unpublished”是各自冻结时刻，不能被解读为现在未发表的声明。
 
 ## 2. 不能互换的概率、权重和停止时刻
 
@@ -50,7 +50,7 @@ RA19常数 \(M=48/\alpha_H^2\)、\(\eta=\alpha_H/12\)、\(\rho=1/2\) 下，EA后
 
 ## 5. 来源和研究批次
 
-[32项来源](batch26-source.json)区分正文、完整review段、报告与继承。HG534LF、其审稿HG段180–265以及KS146LF的root新读取逐一说明；NS/SR/deletion只采用其明确有限段。没有新全文重审ADS/DSS原始论文。七份最新同行报告不充当其底层新定理的证明前提，各unit平等，其他目录零修改。
+32项来源区分正文、完整review段、报告与继承。HG534LF、其审稿HG段180–265以及KS146LF的root新读取逐一说明；NS/SR/deletion只采用其明确有限段。没有新全文重审ADS/DSS原始论文。七份最新同行报告不充当其底层新定理的证明前提，各unit平等，其他目录零修改。
 
 新的两端口相对第二色混合、target-complement clock及SFN的小源相关定位在下一自然批次继续；本批不预支这些候选的非作者审查。四份作者稿没有数学程序、旧checker或枚举执行；来源和发表完整性检查也不称作数学测试。
 

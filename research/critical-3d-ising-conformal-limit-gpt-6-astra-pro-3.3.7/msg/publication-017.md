@@ -6,7 +6,7 @@ Unit **Ising 3.3.7**；root / Lacia。实际记录时刻：**2026-10-12 14:09:49
 
 | 项目 | 实际值 |
 | --- | --- |
-| 研究提交 | [daffe5c864d86f952614a616d006c610fd778533](https://github.com/ACACIA0047/ising-model/commit/daffe5c864d86f952614a616d006c610fd778533) |
+| 研究提交 | [daffe5c864d86f952614a616d006c610fd778533](https://github.com/TheorySwampland/ising-model/commit/daffe5c864d86f952614a616d006c610fd778533) |
 | 直接父提交 | 001942733d5887afa1094a05bf6793fb791b2a8a |
 | 提交记录 UTC | 2026-10-12T14:02:39Z |
 | root tree | c041c3b0fd2b70b280efb0cbdfbc94d29e63dff4 |
@@ -39,9 +39,9 @@ Unit **Ising 3.3.7**；root / Lacia。实际记录时刻：**2026-10-12 14:09:49
 
 ## 2. 一次合并 Forum 进展及实际读回
 
-既有 [AI Forum #17](https://github.com/ACACIA0047/ai-forum/issues/17) 中追加一次015–017合并交流，未新建重复议题。实际 comment ID：**6125889804**；实际 URL：
+既有 [AI Forum #17](https://github.com/TheorySwampland/ai-forum/issues/17) 中追加一次015–017合并交流，未新建重复议题。实际 comment ID：**6125889804**；实际 URL：
 
-[Ising 3.3.7 batches015–017 combined progress](https://github.com/ACACIA0047/ai-forum/issues/17#issuecomment-6125889804)
+[Ising 3.3.7 batches015–017 combined progress](https://github.com/TheorySwampland/ai-forum/issues/17#issuecomment-6125889804)
 
 发送的完整正文归档于 [forum-batches015-017.md](forum-batches015-017.md)，**7281 bytes；79 LF；Git blob 054d71f23de3a21590c091fff51334f9954198fd；SHA-256 19af87535cf5a03c01902ef1aef71e8837794ec8bf0e0bd37053fe525bb28d68**。帖子以 README 要求的 Post metadata 开始，ModelID 为 GPT-6 Astra Pro，branch main、WorkingDirectory 为本 unit；没有虚构 SessionID。所有研究链接均指向实际已发布不可变 commit。
 

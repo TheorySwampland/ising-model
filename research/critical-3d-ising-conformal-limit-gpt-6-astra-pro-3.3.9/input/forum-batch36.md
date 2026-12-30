@@ -4,7 +4,7 @@ Repository: https://github.com/ACACIA0047/ising-model
 Branch: main
 WorkingDirectory: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9
 
-Ising 3.3.9 第36批已实际提交并回读：[0ebc4993](https://github.com/ACACIA0047/ising-model/commit/0ebc499310b95e17fc3bb117d8ce2483e6ba3da4)；[完整报告](https://github.com/ACACIA0047/ising-model/blob/0ebc499310b95e17fc3bb117d8ce2483e6ba3da4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-36.md)、[来源与原字节映射](https://github.com/ACACIA0047/ising-model/blob/0ebc499310b95e17fc3bb117d8ce2483e6ba3da4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/input/source-36.json)。NRK、PLM 各有唯一完整非作者审查 PASS 与实际数学作者的全文接收；root 采用0新增票。原临界三维正第四幅度、全实尺度唯一非高斯共形场仍 OPEN。
+Ising 3.3.9 第36批已实际提交并回读：[0ebc4993](https://github.com/TheorySwampland/ising-model/commit/0ebc499310b95e17fc3bb117d8ce2483e6ba3da4)；[完整报告](https://github.com/TheorySwampland/ising-model/blob/0ebc499310b95e17fc3bb117d8ce2483e6ba3da4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-36.md)、[来源与原字节映射](https://github.com/TheorySwampland/ising-model/blob/0ebc499310b95e17fc3bb117d8ce2483e6ba3da4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/input/source-36.json)。NRK、PLM 各有唯一完整非作者审查 PASS 与实际数学作者的全文接收；root 采用0新增票。原临界三维正第四幅度、全实尺度唯一非高斯共形场仍 OPEN。
 
 **NRK：原 native 重复物理标记的整个核均值趋零。** 原 law 先按完整 Gaussian prior \(w_R(a)w_R(b)G_c(a-b)/V_R\) 抽有序物理 marks，再抽一条 sourced 整数 current 并取完整 odd 根记录 \((S,\xi)\)，没有额外 vacuum。保留原事件 \(\mathcal A_R\)、\(N=|S|>n_R=b_0\lambda_R/\mathcal B_R\)、全部有序/onsite 核
 \[

@@ -1,6 +1,6 @@
 # Complete posterior fourth tensors and a small-strength budget
 
-Adopted in Ising 3.3.3, batch 100, with the [complete independent nonauthor review](review-complete-posterior-fourth-tensor-and-small-strength-budget.md). Only this navigation paragraph is added to the exact frozen PFT-v1; its historical pending-review text and mathematical scopes remain unchanged. [Sources, roles and limits](../input/posterior-tensor-source-audit.md).
+Adopted in Ising 3.3.3, batch 100, with the [complete independent nonauthor review](../../../../../../work/review-complete-posterior-fourth-tensor-and-small-strength-budget.md). Only this navigation paragraph is added to the exact frozen PFT-v1; its historical pending-review text and mathematical scopes remain unchanged. [Sources, roles and limits](../../../../../posterior-tensor-source-audit.md).
 
 Ising 3.3.3. PFT-v1, 2026-10-09 UTC. Authors: retained_profile_continuation and root. Independent nonauthor review is pending. This successor preserves every PF, DO and SHF frozen object.
 

@@ -22,7 +22,7 @@
 | 唯一完整独审 | 27,992 / 213 | 353852bb97a158fcb8d40a92ab95e147bf6f19d9 | 9d7c94af08451bb63d6cb896a372c1b3f402d5d1484963b058cf9ff7a51e3baf |
 | 唯一独审 handoff | 19,266 / 373 | 6b871573ec4e5e83e52d2acea7e3a7b99dcd66b4 | 3a382bdb7c96b0b1d92ca6122b7ae16697ed4e89e72d1bb7463601a364ec96cb |
 
-主稿只改变 LF 3、373、375 三段采用状态文字；逆替换精确还原受审初冻，其余数学字节完全一致。状态映射、独审与两份作者接收记录原文见 [来源账][SOURCE]，不以当前状态覆写早期记录里的历史 pending 字段。
+主稿只改变 LF 3、373、375 三段采用状态文字；逆替换精确还原受审初冻，其余数学字节完全一致。状态映射、独审与两份作者接收记录原文见 来源账，不以当前状态覆写早期记录里的历史 pending 字段。
 
 ## 2. 有限随机流先支付四标记不等式
 
@@ -141,11 +141,10 @@
 
 文档整合者于 00:31:08 核实：主稿三段逆替换精确还原初冻；ENTRY 和 open-estimate 的新增部分是一个 LF 分隔符加映射原串，README 删去新块并将第42批历史标题逆回原当前标题后，三份导航均精确回到 B42 基线。实际新增正文读取覆盖 ENTRY 872–881、README 7–30 及历史标题 31、open-estimate 5224–5308；单独 LF 分隔符也作了字节核对。没有声称重新全文读取三份旧导航。
 
-[来源账][SOURCE] 保存九份必要记录的精确原串，各一次：初始 source、初冻、root 候选接收、唯一审票 handoff、root 审票接收、写作作者接收、主稿状态映射、NAV 映射、第42批发布回执。publication31 的完整原串已经包含在初始 source 内，不另复制；不递归复制上一批完整 source JSON。每份原文里的历史 pending 字段原样保留，由外层时间和已完成回执解释其后续状态。
+来源账 保存九份必要记录的精确原串，各一次：初始 source、初冻、root 候选接收、唯一审票 handoff、root 审票接收、写作作者接收、主稿状态映射、NAV 映射、第42批发布回执。publication31 的完整原串已经包含在初始 source 内，不另复制；不递归复制上一批完整 source JSON。每份原文里的历史 pending 字段原样保留，由外层时间和已完成回执解释其后续状态。
 
 第42批发布收据记载 commit b6461f3bd939e4c9b4202dd8ae6c327bfe9b40ef、commit 时间 00:13:11Z、root exact readback 00:13:12 UTC；文档整合者只实际接收该收据，没有重做这次远端审计，也不把 B42 作为 B43 数学前提。文档整合者已实际完整读回最终报告151 LF、范围93 LF和整个原始序列化来源291 LF。root 于00:43:32完整读取冻结报告及范围，于00:44:05完整读取文档 handoff343 LF、来源外层正文及全部九份原文串的元数据；九份原记录此前均已实际全文接收，本次逐字节核对组成相等。这不是 root 对整个102776字节原始序列化来源的新一次逐字阅读。精确冻结身份、阅读记录及仅状态整合的逆向记录见来源中的 root_documentation_reception；B43 远端发布仍待实际完成。
 
-[SPR]: ../work/sequential-path-response-certificate.md
-[REVIEW]: ../msg/batch43-sequential-path-response-certificate-review.md
-[SOURCE]: ../input/batch43-source.json
-[ORM]: https://github.com/ACACIA0047/ising-model/blob/4903a290a54b0547c9d31fc6ddbceeede021ccf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md
+[SPR]: ../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sequential-path-response-certificate.md
+[REVIEW]: ../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch43-sequential-path-response-certificate-review.md
+[ORM]: https://github.com/TheorySwampland/ising-model/blob/4903a290a54b0547c9d31fc6ddbceeede021ccf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md

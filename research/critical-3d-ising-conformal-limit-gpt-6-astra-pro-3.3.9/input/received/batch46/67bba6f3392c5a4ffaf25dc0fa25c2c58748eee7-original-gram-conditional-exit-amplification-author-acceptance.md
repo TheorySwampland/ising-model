@@ -14,9 +14,9 @@ remains **OPEN**.
 
 I received the final handoff from `/root/resume_cdf_reception` after its
 actual final review reads. I then personally read the complete final
-[review](review-original-gram-conditional-exit-amplification.md), 321 LF,
+[review](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-conditional-exit-amplification.md), 321 LF,
 in untruncated output `6121d1`, and the complete final
-[evidence](review-original-gram-conditional-exit-amplification-evidence.json),
+[evidence](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-conditional-exit-amplification-evidence.json),
 358 LF, plus its separate actual final gate, 121 LF, in `e066b7`.
 These reads were completed by 2026-10-13 03:21:43 UTC.
 They are actual root reads, not a signature on behalf of another agent.

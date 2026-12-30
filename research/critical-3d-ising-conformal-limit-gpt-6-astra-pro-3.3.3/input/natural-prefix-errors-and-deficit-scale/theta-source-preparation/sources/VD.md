@@ -62,7 +62,7 @@ For specificity, the Fourier formula retaining every Poisson term is
 \tag{VE6}
 \]
 
-It is a decreasing positive Laplace transform in s. Differentiation at positive s is justified using a smaller positive exponential parameter. The nonnegative real-space derivative gives the lower half of (VE5). These arguments, including the differentiated error in (VE4), are written completely in GM9–GM15 of [the radius-memory proof](https://github.com/ACACIA0047/ising-model/blob/e9edc94d1622c33f8b807ad1bb9c20044298184e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-radius-memory.md).
+It is a decreasing positive Laplace transform in s. Differentiation at positive s is justified using a smaller positive exponential parameter. The nonnegative real-space derivative gives the lower half of (VE5). These arguments, including the differentiated error in (VE4), are written completely in GM9–GM15 of [the radius-memory proof](https://github.com/TheorySwampland/ising-model/blob/e9edc94d1622c33f8b807ad1bb9c20044298184e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-radius-memory.md).
 
 Second, put \(\chi_R=\sum_{|x|_\infty\le R}G(x)\). Aizenman–Duminil-Copin, arXiv:1912.07973v4, Theorem 5.6, equation (5.24), gives
 
@@ -117,7 +117,7 @@ Its widths below one contribute a bounded term to K_N, retained in z_0. For widt
 K_{e^t}e^{-t/2}\le C[y(t)+Z(t)],
 \]
 
-and (VE10) yields (VE9). The complete derivation and its source-partition and off-axis transfer-matrix check are retained in GM16–GM29 and [the independent memory review](https://github.com/ACACIA0047/ising-model/blob/e9edc94d1622c33f8b807ad1bb9c20044298184e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-radius-memory.md). No replacement stochastic model is being introduced by the deterministic envelopes below.
+and (VE10) yields (VE9). The complete derivation and its source-partition and off-axis transfer-matrix check are retained in GM16–GM29 and [the independent memory review](https://github.com/TheorySwampland/ising-model/blob/e9edc94d1622c33f8b807ad1bb9c20044298184e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-radius-memory.md). No replacement stochastic model is being introduced by the deterministic envelopes below.
 
 ## 3. From sliding infrared to an actual future envelope
 

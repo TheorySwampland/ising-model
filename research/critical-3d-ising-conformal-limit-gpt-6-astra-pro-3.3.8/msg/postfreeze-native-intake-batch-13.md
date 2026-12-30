@@ -7,7 +7,7 @@ Unit：**Ising 3.3.8**。记录人：**audit_base**。2026-10-12 UTC。
 ## 1. 快照与审查身份
 
 本次所有远端读取均固定于 main 提交
-[`7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6`](https://github.com/ACACIA0047/ising-model/tree/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6)。root 提供的发布前比较记录为：该提交比本批初始快照 `f6a7a55ef8675b83486f9123b1b1ed530279616f` 前进五个提交，plain-3 subtree 为 `3316989107a37777c3e8ab2f5ce5dace73aaca6d`。本文没有自行重作这五个提交的完整 compare 或十四个 unit 的目录审计。
+[`7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6`](https://github.com/TheorySwampland/ising-model/tree/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6)。root 提供的发布前比较记录为：该提交比本批初始快照 `f6a7a55ef8675b83486f9123b1b1ed530279616f` 前进五个提交，plain-3 subtree 为 `3316989107a37777c3e8ab2f5ce5dace73aaca6d`。本文没有自行重作这五个提交的完整 compare 或十四个 unit 的目录审计。
 
 初始快照的完整范围见 [concurrent-intake-batch-13.md](concurrent-intake-batch-13.md)。本文是其后置补充，不能把初始快照上 plain-3 的“无变化”改写成发布前仍无变化。
 
@@ -26,13 +26,13 @@ Unit：**Ising 3.3.8**。记录人：**audit_base**。2026-10-12 UTC。
 
 | 固定快照文件 | Git blob | 本次实际范围 |
 | --- | --- | --- |
-| [work/native-spectral-response.md](https://github.com/ACACIA0047/ising-model/blob/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6/research/critical-3d-ising-conformal-limit-3/work/native-spectral-response.md) | `bad55ad1a0298e84e03c4f97164a04f7547506f5` | **完整读取全部 206 LF**；核算新增标量核比较、两分支组合与端点概率推论 |
-| [README.md](https://github.com/ACACIA0047/ising-model/blob/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6/research/critical-3d-ising-conformal-limit-3/README.md) | `cd7204b5698d1f2e65814872d38fbc4867805160` | 完整读取全部 94 LF，作为导航与报告范围 |
-| [output/status.md](https://github.com/ACACIA0047/ising-model/blob/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6/research/critical-3d-ising-conformal-limit-3/output/status.md) | `ada842a7e672744d468e14b9fbccda940ef350c1` | 取回全文件并检索标题；实际读取 LF1–168 的完成条件及全部第十二批新增章节、LF1327–1366 的来源与接续方向；**没有全文读取其 1366 LF 历史正文** |
-| [work/collective-composite-response.md](https://github.com/ACACIA0047/ising-model/blob/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6/research/critical-3d-ising-conformal-limit-3/work/collective-composite-response.md) | `cc8fd89a2bd5e86630cd745e551df76ad4d42341` | 取回全部 551 LF；实际读取 LF1–375：原冷却律、交叉尺度、Gaussian 通道、能量滤波与低频缺口；**未读 LF376–551 的局部偶插入正文** |
-| [work/conditional-shape-response.md](https://github.com/ACACIA0047/ising-model/blob/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6/research/critical-3d-ising-conformal-limit-3/work/conditional-shape-response.md) | `8af3afee93a912a3f8b39122c966084cdc609a90` | 目录身份与 README/status 摘要；未取回、未读其数学正文 |
-| [work/deletion-weighted-response.md](https://github.com/ACACIA0047/ising-model/blob/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6/research/critical-3d-ising-conformal-limit-3/work/deletion-weighted-response.md) | `c16d164dedaa329ec803bfcd9328d5cfd4a12c8c` | 目录身份与 README/status 摘要；未取回、未读其数学正文 |
-| [work/native-loop-capacity.md](https://github.com/ACACIA0047/ising-model/blob/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6/research/critical-3d-ising-conformal-limit-3/work/native-loop-capacity.md) | `cff6c0ebf1cecd16f8fcead21452be028469d660` | 目录身份与 README/status 摘要；未取回、未读其数学正文 |
+| [work/native-spectral-response.md](https://github.com/TheorySwampland/ising-model/blob/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6/research/critical-3d-ising-conformal-limit-3/work/native-spectral-response.md) | `bad55ad1a0298e84e03c4f97164a04f7547506f5` | **完整读取全部 206 LF**；核算新增标量核比较、两分支组合与端点概率推论 |
+| [README.md](https://github.com/TheorySwampland/ising-model/blob/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6/research/critical-3d-ising-conformal-limit-3/README.md) | `cd7204b5698d1f2e65814872d38fbc4867805160` | 完整读取全部 94 LF，作为导航与报告范围 |
+| [output/status.md](https://github.com/TheorySwampland/ising-model/blob/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6/research/critical-3d-ising-conformal-limit-3/output/status.md) | `ada842a7e672744d468e14b9fbccda940ef350c1` | 取回全文件并检索标题；实际读取 LF1–168 的完成条件及全部第十二批新增章节、LF1327–1366 的来源与接续方向；**没有全文读取其 1366 LF 历史正文** |
+| [work/collective-composite-response.md](https://github.com/TheorySwampland/ising-model/blob/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6/research/critical-3d-ising-conformal-limit-3/work/collective-composite-response.md) | `cc8fd89a2bd5e86630cd745e551df76ad4d42341` | 取回全部 551 LF；实际读取 LF1–375：原冷却律、交叉尺度、Gaussian 通道、能量滤波与低频缺口；**未读 LF376–551 的局部偶插入正文** |
+| [work/conditional-shape-response.md](https://github.com/TheorySwampland/ising-model/blob/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6/research/critical-3d-ising-conformal-limit-3/work/conditional-shape-response.md) | `8af3afee93a912a3f8b39122c966084cdc609a90` | 目录身份与 README/status 摘要；未取回、未读其数学正文 |
+| [work/deletion-weighted-response.md](https://github.com/TheorySwampland/ising-model/blob/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6/research/critical-3d-ising-conformal-limit-3/work/deletion-weighted-response.md) | `c16d164dedaa329ec803bfcd9328d5cfd4a12c8c` | 目录身份与 README/status 摘要；未取回、未读其数学正文 |
+| [work/native-loop-capacity.md](https://github.com/TheorySwampland/ising-model/blob/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6/research/critical-3d-ising-conformal-limit-3/work/native-loop-capacity.md) | `cff6c0ebf1cecd16f8fcead21452be028469d660` | 目录身份与 README/status 摘要；未取回、未读其数学正文 |
 
 目录与正文均经 GitHub 只读接口读取并固定 commit；“取回”与“完整读取”按上表区分。后三稿的概述不能用于宣称其证明已经本记录人完整核实。
 

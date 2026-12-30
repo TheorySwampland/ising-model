@@ -3,7 +3,7 @@
 Research date: 2026-10-08. Unit: **Ising 3.3.1**.
 
 The preceding entropy/straight-support batch is published on main as
-[1c11cc551e54a8b81d6dbb12edce0313979dc548](https://github.com/ACACIA0047/ising-model/commit/1c11cc551e54a8b81d6dbb12edce0313979dc548).
+[1c11cc551e54a8b81d6dbb12edce0313979dc548](https://github.com/TheorySwampland/ising-model/commit/1c11cc551e54a8b81d6dbb12edce0313979dc548).
 Its parent is `67c8b2cc5939459aa2e53f5789241954927905c4`; its tree is
 `48692c9513d5f015f905dead02306bcf4854a8dc`.
 

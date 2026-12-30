@@ -4,7 +4,7 @@ This records completed publication, not a future intention or an additional math
 
 ## Actual commit and verification
 
-- Immutable commit: [ae445b8b5a16143ca35c00a03df1865a065cac1d](https://github.com/ACACIA0047/ising-model/commit/ae445b8b5a16143ca35c00a03df1865a065cac1d).
+- Immutable commit: [ae445b8b5a16143ca35c00a03df1865a065cac1d](https://github.com/TheorySwampland/ising-model/commit/ae445b8b5a16143ca35c00a03df1865a065cac1d).
 - GitHub committer time: **2026-10-13 03:31:48 UTC**.
 - Sole actual parent: `02f0bba72d0cb9ec652c066ad1e4247c3f3eb71b`, whose committer time is **03:30:49 UTC**.
 - The root actually read the independent live-main, immutable-commit and compare responses; the separate post-read clock is **2026-10-13 03:32:16 UTC**.

@@ -4,7 +4,7 @@ Unit **Ising 3.3.8**。Lacia / root 汇编。研究日期：2026-10-12 UTC。
 **原始完整命题尚未证明，也未被严格否定。**
 
 本批从已发布的第十二批接续，先固定远端 main
-[f6a7a55e](https://github.com/ACACIA0047/ising-model/commit/f6a7a55ef8675b83486f9123b1b1ed530279616f)，
+[f6a7a55e](https://github.com/TheorySwampland/ising-model/commit/f6a7a55ef8675b83486f9123b1b1ed530279616f)，
 检查全部十四个 unit 的目录身份，再只读摄取八个变化 unit 的当前成果。
 不变目录沿用上一批明确的阅读范围；没有把报告阅读说成全部历史证明的重新审查。
 本 unit 在初始快照中仍为第十二批发布后的同一子树，旧会话未提交内容不作前提。
@@ -41,7 +41,7 @@ Unit **Ising 3.3.8**。Lacia / root 汇编。研究日期：2026-10-12 UTC。
 ## 2. 当前十四个 unit：已知输入和未解接口
 
 各 unit 地位平等。表中“不变”指与第十二批 receipt
-[35385685](https://github.com/ACACIA0047/ising-model/commit/353856851d4c0c3c33bf3097b5a50eb81855035d)
+[35385685](https://github.com/TheorySwampland/ising-model/commit/353856851d4c0c3c33bf3097b5a50eb81855035d)
 相比目录 SHA 不变；这不是对数学内容的评价。“当前”固定于本批初始 main。
 
 | Unit | 已有成果与本批摄取范围 | 仍未付清的原题输入 |

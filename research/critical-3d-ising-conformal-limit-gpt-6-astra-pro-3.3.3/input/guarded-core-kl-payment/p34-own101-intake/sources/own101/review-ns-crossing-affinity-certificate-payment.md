@@ -1,6 +1,6 @@
 # Independent review of AEC: affinity certificate payment for the original NS crossing observation
 
-Publication navigation: [reviewed main](ns-crossing-affinity-certificate-payment.md) · [batch report](../output/continuation-retained-query-information-2026-10-09.md) · [exact frozen originals](../input/retained-query-information-intake/frozen-manuscripts.json). The independent verdict below concerns the exact author freeze named in its text.
+Publication navigation: [reviewed main](ns-crossing-affinity-certificate-payment.md) · [batch report](../../../../../output/continuation-retained-query-information-2026-10-09.md) · [exact frozen originals](../../../../retained-query-information-intake/frozen-manuscripts.json). The independent verdict below concerns the exact author freeze named in its text.
 
 Ising 3.3.3. Reviewer: /root/review_native_initial_cost (NI). Date: 2026-10-09 UTC. This is a complete nonauthor review of the actual frozen AEC v1, not a new review vote for its ancestors or a theorem about another exploration policy.
 

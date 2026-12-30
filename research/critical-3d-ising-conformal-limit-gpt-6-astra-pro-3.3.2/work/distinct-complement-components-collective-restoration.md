@@ -110,7 +110,7 @@ nu=lambda_R^(-1) sum_y G_beta(0,y) P^{empty,0 triangle y}, define
 \tag{CS7}
 \]
 Then the actual inverse row is at most mathcal B_comp. The physical-root
-diagonal bounds the inverse observable by sqrt(C_R). The [accepted EFNR20](https://github.com/ACACIA0047/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md)
+diagonal bounds the inverse observable by sqrt(C_R). The [accepted EFNR20](https://github.com/TheorySwampland/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md)
 complete-component total variation and the summable endpoint majorant
 sqrt(C_R)G_beta(0,y)/lambda_R pass the entire finite row at these fixed
 parameters. The probability Q is nu divided by its original mass
@@ -144,7 +144,7 @@ For p_M=0 the bound is zero and no conditional law is required. For
 p_M>0, its proof is simply E_Q[1_{E_M}(T_S+c_S)]<=
 [2+M(M-1)p_M]F_0^2 followed by Jensen under Q conditioned on E_M.
 
-Using the same [already accepted GT5/29 constants](https://github.com/ACACIA0047/ising-model/blob/4c14d330620cd5d8a42b44c25f04377767e7d44c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md) and the explicit
+Using the same [already accepted GT5/29 constants](https://github.com/TheorySwampland/ising-model/blob/4c14d330620cd5d8a42b44c25f04377767e7d44c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md) and the explicit
 susceptibility normalization proved in ORX, CS9 has a scale cost of
 at least a constant times sqrt(R)/M on a fixed-s tail if p_M stays
 bounded away from zero. In particular a positive uniform mass of original

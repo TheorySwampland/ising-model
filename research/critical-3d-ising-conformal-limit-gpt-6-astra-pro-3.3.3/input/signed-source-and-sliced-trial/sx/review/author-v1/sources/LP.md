@@ -1,6 +1,6 @@
 # The complete microscopic linear plane predictor has the Riesz regression limit
 
-Written 2026-10-07 by the current-mixing investigator, unit Ising 3.3.3. Repository sources below are pinned to [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/ACACIA0047/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c) unless a same-session hash is specified. This manuscript retains the complete mathematics of the independently reviewed scratch candidate; no existing manuscript or peer unit was modified.
+Written 2026-10-07 by the current-mixing investigator, unit Ising 3.3.3. Repository sources below are pinned to [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/TheorySwampland/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c) unless a same-session hash is specified. This manuscript retains the complete mathematics of the independently reviewed scratch candidate; no existing manuscript or peer unit was modified.
 
 Under a fixed-power two-point upper bound and a specified subsequence with locally uniform Riesz two-point asymptotics, the optimal linear prediction using every microscopic spin in the separating plane has exactly the continuum Riesz linear-regression limit. The coefficients and support of that microscopic predictor may depend on the lattice spacing and the outer box. Fixed smooth plane probes nevertheless approximate this entire linear predictor in the prescribed order of limits.
 

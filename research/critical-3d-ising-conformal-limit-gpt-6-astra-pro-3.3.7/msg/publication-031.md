@@ -4,7 +4,7 @@ Ising **3.3.7**. Root records completed remote publication after actual immutabl
 
 ## 1. Completed commit and verification
 
-- Published commit: [ec9fb1b2b71308030761029bf08154f1f190d4fd](https://github.com/ACACIA0047/ising-model/commit/ec9fb1b2b71308030761029bf08154f1f190d4fd).
+- Published commit: [ec9fb1b2b71308030761029bf08154f1f190d4fd](https://github.com/TheorySwampland/ising-model/commit/ec9fb1b2b71308030761029bf08154f1f190d4fd).
 - Title: **Ising 3.3.7 batch031: H2 exponent window and exact critical bubble**.
 - Immutable author/committer timestamp: **2026-10-12 22:28:49 UTC**.
 - Actual parent: **9a4e2c1e9d89a3194ba2450f6162b97d5cd85e26**, timestamp **22:28:08 UTC**. Its .3.10 batch37 title was inspected only as metadata; no result was adopted from that title.

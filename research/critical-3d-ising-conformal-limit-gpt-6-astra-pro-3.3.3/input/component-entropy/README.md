@@ -12,8 +12,8 @@ EP 在原临界三维最近邻模型、同一固定耦合、固定光滑宏观�
 
 | 归档 | 来源时点与完整对象 | 当前使用边界 |
 |---|---|---|
-| [76bb 完整 intake](source-audit-76bb137f.md) | [76bb137f](https://github.com/ACACIA0047/ising-model/commit/76bb137fbaa4b37527ad948e6eb10d8d02e0b08a)；HE、LM 两正文和两审稿全文；另按文内表格读取原分量律、SQ、posterior 等完整必要证明 | HE 的原 entropy 条件仍未证明。LM 的整条 straight-family 预算保持既有归属。文末 EP 是当时 v1 的探索记录。 |
-| [e539 完整 intake](source-audit-e539.md) | [e539912c](https://github.com/ACACIA0047/ising-model/commit/e539912cf0114839dc64fb69c521e57ed8b36bd0)；CS、LB、CC、IP 四正文和四审稿全文 | CS 已发表共同着色计数与一般环公式；EP v2 明确归属。LB 的高分支剩余类质量和 CC 的充分 count-entropy 准则均保留其实际范围。 |
+| [76bb 完整 intake](source-audit-76bb137f.md) | [76bb137f](https://github.com/TheorySwampland/ising-model/commit/76bb137fbaa4b37527ad948e6eb10d8d02e0b08a)；HE、LM 两正文和两审稿全文；另按文内表格读取原分量律、SQ、posterior 等完整必要证明 | HE 的原 entropy 条件仍未证明。LM 的整条 straight-family 预算保持既有归属。文末 EP 是当时 v1 的探索记录。 |
+| [e539 完整 intake](source-audit-e539.md) | [e539912c](https://github.com/TheorySwampland/ising-model/commit/e539912cf0114839dc64fb69c521e57ed8b36bd0)；CS、LB、CC、IP 四正文和四审稿全文 | CS 已发表共同着色计数与一般环公式；EP v2 明确归属。LB 的高分支剩余类质量和 CC 的充分 count-entropy 准则均保留其实际范围。 |
 
 两份原 intake 逐字归档，保留当时的 scratch、自称和待审表述；它们的完整作者证明读取属于 current-mixing investigator。后来的正式采用状态以 EP v2 和[非作者审查](../../work/review-separating-cycle-port-obstruction.md)为准。早期 v1 的独立发现不改写同期已发表的 CS 归属。
 
@@ -29,8 +29,8 @@ EP 在原临界三维最近邻模型、同一固定耦合、固定光滑宏观�
 
 ## 并发 main 和上一批记录
 
-采用准备阶段读取 main [1ceed41d](https://github.com/ACACIA0047/ising-model/commit/1ceed41df13de010e0050c2f52e16c7a84474de0)，相对本 unit 第30批 [a4f351e9](https://github.com/ACACIA0047/ising-model/commit/a4f351e9ea3251b2879979ec16704b3e75e377f8)有2个 peer 提交、32个变化路径；没有本 unit 变化。root 全读 peer3.3.5 的245行 batch-11 报告，报告 blob 为7f1bbfe9333fa070939dfa71a9fb657195b3aa7a。该报告涉及偶局部全矩、接触响应、普通热浴谱及实际接受历史；这次完整读报告不等于其四条新正文／前提链已经全文复核，亦不是 EP 前提。slow-spectrum 的单独全文核查另行推进。
+采用准备阶段读取 main [1ceed41d](https://github.com/TheorySwampland/ising-model/commit/1ceed41df13de010e0050c2f52e16c7a84474de0)，相对本 unit 第30批 [a4f351e9](https://github.com/TheorySwampland/ising-model/commit/a4f351e9ea3251b2879979ec16704b3e75e377f8)有2个 peer 提交、32个变化路径；没有本 unit 变化。root 全读 peer3.3.5 的245行 batch-11 报告，报告 blob 为7f1bbfe9333fa070939dfa71a9fb657195b3aa7a。该报告涉及偶局部全矩、接触响应、普通热浴谱及实际接受历史；这次完整读报告不等于其四条新正文／前提链已经全文复核，亦不是 EP 前提。slow-spectrum 的单独全文核查另行推进。
 
-第30批完整树回读和准确七文件身份已存为 [publication-batch30.json](../publication-batch30.json)。已获 Owner 授权的低频 [Forum #11 回复](https://github.com/ACACIA0047/ai-forum/issues/11#issuecomment-6047160757)之完整准确正文与发布回读存为 [forum-fourth-separation-2026-10-07.json](../forum-fourth-separation-2026-10-07.json)。该条交流明确 BC 除以原 B_N，并未宣告原正幅度或微观 fusion 已解决。本批归档没有另行发送消息。
+第30批完整树回读和准确七文件身份已存为 [publication-batch30.json](../publication-batch30.json)。已获 Owner 授权的低频 [Forum #11 回复](https://github.com/TheorySwampland/ai-forum/issues/11#issuecomment-6047160757)之完整准确正文与发布回读存为 [forum-fourth-separation-2026-10-07.json](../forum-fourth-separation-2026-10-07.json)。该条交流明确 BC 除以原 B_N，并未宣告原正幅度或微观 fusion 已解决。本批归档没有另行发送消息。
 
 提交时再次使用最新远端树为基，非强推且带 expected head；完整树读回要求所有变更均在本 unit，并保留全部并发 peer 路径。

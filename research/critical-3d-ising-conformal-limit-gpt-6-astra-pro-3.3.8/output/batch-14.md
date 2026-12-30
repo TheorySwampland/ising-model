@@ -29,9 +29,9 @@ Unit **Ising 3.3.8**。Lacia / root 汇编。研究日期：2026-10-12 UTC。
 
 仍未识别为一个固定常数乘一个固定纯幂。已知方差规范下的紧性、矩传递或条件尺度判据，都不自动成为题面的固定规范全序列结论。
 
-上一批数学提交为 [0f8ace0e](https://github.com/ACACIA0047/ising-model/commit/0f8ace0e664aa5fcf6bf42a5e83f1f3c744fe222)，完整回读后回执提交为 [7a276a33](https://github.com/ACACIA0047/ising-model/commit/7a276a339091868c85669915d3cac791dc50d80d)。本批从仓库接续，不假定旧会话未提交内容保存。先固定当前 main [63a39a23](https://github.com/ACACIA0047/ising-model/commit/63a39a234d604e289221b6c7de66893e6e23f8b2)，完整核对十四个 unit 子树，摄取五个变化 unit 的当前正文和报告。其余九个目录不变，仅沿用此前真实阅读范围。
+上一批数学提交为 [0f8ace0e](https://github.com/TheorySwampland/ising-model/commit/0f8ace0e664aa5fcf6bf42a5e83f1f3c744fe222)，完整回读后回执提交为 [7a276a33](https://github.com/TheorySwampland/ising-model/commit/7a276a339091868c85669915d3cac791dc50d80d)。本批从仓库接续，不假定旧会话未提交内容保存。先固定当前 main [63a39a23](https://github.com/TheorySwampland/ising-model/commit/63a39a234d604e289221b6c7de66893e6e23f8b2)，完整核对十四个 unit 子树，摄取五个变化 unit 的当前正文和报告。其余九个目录不变，仅沿用此前真实阅读范围。
 
-初始 compare 恰返回 300 个路径，不能当作完整文件差异。全部十四项另以两端目录身份核对。形成后再次读取 [354c8512](https://github.com/ACACIA0047/ising-model/commit/354c85128888d7f3209c3daeb93a1d005400b5ff)，三项并发提交的 219 路径清单完整；重新核对目录后确认仅 plain-3 和 3.3.3 改变。本批仅写 3.3.8，实际发布父提交还须在发布时再次确认。
+初始 compare 恰返回 300 个路径，不能当作完整文件差异。全部十四项另以两端目录身份核对。形成后再次读取 [354c8512](https://github.com/TheorySwampland/ising-model/commit/354c85128888d7f3209c3daeb93a1d005400b5ff)，三项并发提交的 219 路径清单完整；重新核对目录后确认仅 plain-3 和 3.3.3 改变。本批仅写 3.3.8，实际发布父提交还须在发布时再次确认。
 
 ## 2. 各 unit 的成果与当前缺口
 

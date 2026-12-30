@@ -1,5 +1,5 @@
 # Source-tail control of all-strength posterior tensors in partial windows
-Publication navigation: [batch report](../output/continuation-all-strength-source-tails-and-variance-2026-10-09.md) · [complete nonauthor review](review-source-tail-posterior-tensors-in-partial-windows.md) · [exact frozen originals](../input/all-strength-tail-intake/frozen-manuscripts.json). Historical freeze statements below retain their original scope; the reviewed mathematical body is unchanged.
+Publication navigation: [batch report](../../../../all-strength-even-continuation/own106-107-intake/sources/output/continuation-all-strength-source-tails-and-variance-2026-10-09.md) · [complete nonauthor review](../../../../all-strength-even-continuation/own106-107-intake/sources/work/review-source-tail-posterior-tensors-in-partial-windows.md) · exact frozen originals. Historical freeze statements below retain their original scope; the reviewed mathematical body is unchanged.
 
 
 Ising 3.3.3. WTC-v1, 2026-10-09 UTC. Author: retained_profile_continuation. Independent nonauthor review is pending. PAT, PFT, PQC and all peer objects remain unchanged.

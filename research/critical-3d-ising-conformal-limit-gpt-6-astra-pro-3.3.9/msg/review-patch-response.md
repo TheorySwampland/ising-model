@@ -26,7 +26,7 @@ The revised paragraphs were read. Reversing exactly the two wording replacements
 
 ## 1. Actual finite source-star input
 
-The complete Defect [collective-response-transfer.md](https://github.com/ACACIA0047/ising-model/blob/3b9e1c32f0f16780ef15d6362e03fcaba241851e/research/critical-3d-ising-conformal-limit-defect/work/collective-response-transfer.md), blob `f6de60cf919603ecba5d9536c538a88cbf82f4fc`, was read directly for the adopted endpoint-star theorem. Its source-domain and attribution match PR3.
+The complete Defect [collective-response-transfer.md](https://github.com/TheorySwampland/ising-model/blob/3b9e1c32f0f16780ef15d6362e03fcaba241851e/research/critical-3d-ising-conformal-limit-defect/work/collective-response-transfer.md), blob `f6de60cf919603ecba5d9536c538a88cbf82f4fc`, was read directly for the adopted endpoint-star theorem. Its source-domain and attribution match PR3.
 
 The finite normalization can be verified without its unrelated critical estimates. Remove the star edges of \(x\), keeping an exterior FK configuration. Give its clusters independent fair colors and sum the added center spin. The exterior-dependent partition multiplier is \(\prod_C\cosh(\beta m_C)\); the remaining edge-normalization factor depends on the star degree but not on that exterior configuration and cancels. The conditional correlation of the center with the cluster containing \(y\) is \(\tanh(\beta m_{C_y})\).
 

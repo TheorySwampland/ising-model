@@ -1,6 +1,6 @@
 # Complete reconstruction of the summable critical-current deletion theorem
 
-Adopted in Ising 3.3.3, batch 51. The complete 258-LF author, this complete 144-LF review and both source ledgers were read back. The disclosed preparatory-scope contact does not include authorship of the new construction or limit proofs. [Exact originals](../input/critical-current-deletion/frozen-manuscripts.json) and [source audit](../input/critical-current-deletion-source-audit.md).
+Adopted in Ising 3.3.3, batch 51. The complete 258-LF author, this complete 144-LF review and both source ledgers were read back. The disclosed preparatory-scope contact does not include authorship of the new construction or limit proofs. [Exact originals](../../../../../../critical-current-deletion/frozen-manuscripts.json) and [source audit](../../../../../../critical-current-deletion-source-audit.md).
 
 2026-10-08 UTC. Ising 3.3.3. Reviewer: root. Reviewed author: current_six_degree_continuation. Root assigned the actual-current continuation, identified the peer DS source, and before freeze requested a proof for the complete observed history rather than an assertion from a one-time partition marginal. This limited preparatory scope comment is disclosed. Root did not write ID1--ID17 or supply the finite-hole conditioning, complete-history TV, or nonlinear descendant-limit proofs. This is a complete nonauthor reconstruction, not a claim of having had no contact with the author or the upstream program.
 

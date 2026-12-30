@@ -347,8 +347,8 @@ Actual folded disagreement domains, complete-source-biased clusters, native curr
 
 Only analytical proofs, original-source reading and document/identity bookkeeping were used. No mathematical program, CAS, simulation or numerical check underlies any assertion. Only the two new IDU author paths were created; previously frozen files, other units and shared files were not changed. This v2 is awaiting the same reviewer's final complete reassessment, not an adoption record.
 
-[IID]: https://github.com/ACACIA0047/ising-model/blob/ebf4cedc367189b9a986ad778e154d7a9c007c38/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/iid-dilution-calibration.md
-[IIDR]: https://github.com/ACACIA0047/ising-model/blob/ebf4cedc367189b9a986ad778e154d7a9c007c38/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch28-iid-dilution-review.md
-[IF]: https://github.com/ACACIA0047/ising-model/blob/fb22c4ebe822a3ba4c148fbdf56de3b2516a333e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/information-flow.md
+[IID]: https://github.com/TheorySwampland/ising-model/blob/ebf4cedc367189b9a986ad778e154d7a9c007c38/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/iid-dilution-calibration.md
+[IIDR]: https://github.com/TheorySwampland/ising-model/blob/ebf4cedc367189b9a986ad778e154d7a9c007c38/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch28-iid-dilution-review.md
+[IF]: https://github.com/TheorySwampland/ising-model/blob/fb22c4ebe822a3ba4c148fbdf56de3b2516a333e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/information-flow.md
 [GR]: https://arxiv.org/pdf/0901.1625
 [FV]: https://www.unige.ch/math/folks/velenik/smbook/Ising_Model.pdf

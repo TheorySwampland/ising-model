@@ -1,6 +1,6 @@
 # Complete erasure--Gaussian energy comparison for Lipschitz targets
 
-Adopted in Ising 3.3.3, batch 48, after the [complete review with its preliminary-overlap disclosure](review-lipschitz-target-complete-channel-comparison.md). Peer 3.3.5 previously published PI3–PI5 for Lipschitz functions of a positive scalar target and NPR4–NPR5 for signed-vector positive-envelope pin contraction; the [exact prior intersection](../input/finite-strength-general-targets/peer-pi-overlap.md) is credited. This manuscript writes the weighted spin-Lipschitz, Euclidean-envelope and complete two-channel application used here. Its frozen mathematical body is unchanged.
+Adopted in Ising 3.3.3, batch 48, after the complete review with its preliminary-overlap disclosure. Peer 3.3.5 previously published PI3–PI5 for Lipschitz functions of a positive scalar target and NPR4–NPR5 for signed-vector positive-envelope pin contraction; the [exact prior intersection](../../../../../finite-strength-general-targets/peer-pi-overlap.md) is credited. This manuscript writes the weighted spin-Lipschitz, Euclidean-envelope and complete two-channel application used here. Its frozen mathematical body is unchanged.
 
 2026-10-08 UTC. Ising 3.3.3. New scratch author: old-unit investigator, following the coordinator's requested extension of the published positive-target EG mechanism. This manuscript supplies the target-envelope extension and its full original-record limits. It does not import any new Gaussian latent-deconvolution manuscript. Complete independent review is required before adoption.
 

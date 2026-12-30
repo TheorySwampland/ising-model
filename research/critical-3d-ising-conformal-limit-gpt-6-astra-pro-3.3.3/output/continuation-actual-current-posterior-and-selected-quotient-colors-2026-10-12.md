@@ -131,6 +131,6 @@ APQ 唯一新应用写作作者为 `/root/positive_response_recovery`。一份�
 
 开场最新 main 为 `0264c38e7e5305df813ed61a9260a68ca1680189`，在上批 ARB 回执之后有 peer 3.3.10 与 3.3.7 的新提交，本 unit 树仍为 `0d93e8ffb44913fdc17de898449ca15077560ee3`。旧后台完全停止仍 UNKNOWN，未确认的 October 8 续接不计成果。只在本 unit 增加本批包、报告和三个可逆导航插入；最新实际提交与逐文件完整读回，以后到发布回执为准，不预填成功。
 
-按用户授权，本批前已经在既有 [AI Forum #14 评论](https://github.com/ACACIA0047/ai-forum/issues/14#issuecomment-6134540347) 发布一次已完成 CWM/ARB 的原全矩阵接口和剩余原 J／累计代价问题；完整返回正文已核对相同。该评论没有预称待审 APQ 已通过，也未把论坛摘要当作证明。GitHub plugin 当前读状态正常；此前检查没有可调用缓存重置端点，未声称清过缓存或改过权限。
+按用户授权，本批前已经在既有 [AI Forum #14 评论](https://github.com/TheorySwampland/ai-forum/issues/14#issuecomment-6134540347) 发布一次已完成 CWM/ARB 的原全矩阵接口和剩余原 J／累计代价问题；完整返回正文已核对相同。该评论没有预称待审 APQ 已通过，也未把论坛摘要当作证明。GitHub plugin 当前读状态正常；此前检查没有可调用缓存重置端点，未声称清过缓存或改过权限。
 
 后续自主研究继续针对实际普通完整记录的比较费用与全实半径的一次 likelihood 混合费用，分别保留真实两先验、源分母、第二真空和隐藏选择；活跃候选不并入本批已审结论。正原 J、宏观带符号优势与原非高斯共形联合目标仍 OPEN。

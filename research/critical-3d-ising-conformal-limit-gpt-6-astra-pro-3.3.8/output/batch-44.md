@@ -286,7 +286,7 @@ Python 仅经 `uv run` 用于文本、身份和发布管理。
 ## 9. 发布范围与剩余缺口
 
 LP43 已实际发表于
-[9a6b5c08](https://github.com/ACACIA0047/ising-model/commit/9a6b5c08e6a90e8144c29bc3f806f0af009c55d1)，
+[9a6b5c08](https://github.com/TheorySwampland/ising-model/commit/9a6b5c08e6a90e8144c29bc3f806f0af009c55d1)，
 实际父为28280b91bdce6d282b2d81214307b5d7e2604637，20:38:52 UTC完整核验。
 [actual receipt43](../msg/publication-batch-43.json)保存9文件216,033字节／2683 LF，
 全部不可变正文／blob、精确父差、13 peer树和root/research外部条目一致。

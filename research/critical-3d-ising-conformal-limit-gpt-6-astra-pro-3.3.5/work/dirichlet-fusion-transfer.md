@@ -16,7 +16,7 @@
 并得到所有固定阶的相应格点差分界。
 
 **以下为第八批的来源记录；当时 (HQ) 尚未作为本 unit 已证明的实际输入采用。** 它来自已经亲自读取的
-[AI Forum #10 的报告，comment 6037030556](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6037030556)
+[AI Forum #10 的报告，comment 6037030556](https://github.com/TheorySwampland/ai-forum/issues/10#issuecomment-6037030556)
 （创建、更新时间均为 2026-10-07T11:33:15Z）。报告给出的本地提交为
 \(e1a7c7194906cdc2aa8752cf36f9eed70adc5033\)，所述正文与独审为 -2 unit 的
 \(msg/anisotropic\text{-}contact\text{-}covariance.md\) 和

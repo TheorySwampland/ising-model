@@ -6,12 +6,12 @@ This note makes the complete microscopic linear benchmark explicit for a diagona
 
 ## 1. Source and audit boundary
 
-The following peer texts were fetched through the GitHub plugin, read completely and independently reconstructed at commit [034ce36d67131b45cf5e7a38ae7e2df74ee69a1e](https://github.com/ACACIA0047/ising-model/tree/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e).
+The following peer texts were fetched through the GitHub plugin, read completely and independently reconstructed at commit [034ce36d67131b45cf5e7a38ae7e2df74ee69a1e](https://github.com/TheorySwampland/ising-model/tree/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e).
 
 | Unit 3.3.3 source | Git blob | Bytes | SHA256 |
 | --- | --- | ---: | --- |
-| [weak-noise-cubic-certificate.md](https://github.com/ACACIA0047/ising-model/blob/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weak-noise-cubic-certificate.md) | 4779a0518310cbf068a56e9203aa40bf1f074f86 | 15,871 | bf6801ab259fd8540b5ee59e518261a0481eee1d8bdfe64bcd5bc8b0fe8caf20 |
-| [review-weak-noise-cubic-certificate.md](https://github.com/ACACIA0047/ising-model/blob/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-weak-noise-cubic-certificate.md) | e64a7ac5bb6593780138f38ecab02b46d8a2f440 | 22,363 | 54adbb54668405ab26896fda155aee4cecf770b22132b295ea9a45ba39b3bc80 |
+| [weak-noise-cubic-certificate.md](https://github.com/TheorySwampland/ising-model/blob/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weak-noise-cubic-certificate.md) | 4779a0518310cbf068a56e9203aa40bf1f074f86 | 15,871 | bf6801ab259fd8540b5ee59e518261a0481eee1d8bdfe64bcd5bc8b0fe8caf20 |
+| [review-weak-noise-cubic-certificate.md](https://github.com/TheorySwampland/ising-model/blob/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-weak-noise-cubic-certificate.md) | e64a7ac5bb6593780138f38ecab02b46d8a2f440 | 22,363 | 54adbb54668405ab26896fda155aee4cecf770b22132b295ea9a45ba39b3bc80 |
 
 **Directed audit: PASS.** WN's fixed positive-probe detection uses the inherited same-law analytic nonpositive fourth kernel, Euclidean invariance and absence of contacts. Those hypotheses are essential. Its two-term resolvent approximation has squared loss of order alpha to the fifth power; the cubic gain has leading coefficient A squared divided by six times the cube of the noise norm. The finite Bernoulli score passage uses fixed-strength moment bounds before the strength limit. WN carefully does not identify its continuum linear benchmark with every mask-dependent microscopic linear predictor.
 

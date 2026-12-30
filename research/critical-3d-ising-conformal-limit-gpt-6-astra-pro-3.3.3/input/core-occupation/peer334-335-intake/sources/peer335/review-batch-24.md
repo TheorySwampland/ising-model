@@ -4,7 +4,7 @@
 
 **PASS for the final batch-24 report, its source scope and attribution, and the five final navigation changes. No required correction remains. The original full critical three-dimensional Ising conformal-limit problem remains OPEN.** The ledger clarification identified during this review has been made by root and is included in source version 2. No mathematical main or mathematical review was changed in response to this report review.
 
-The accepted [source](../input/batch24-source.json) is **version 2**, **640584 bytes / 11398 LF**, SHA256 **`e0cf1affb23ac15f7ce649f0350be866c2931fdeae632f2de145677397ce236b`**, Git blob **`dd11e67d1667e67119438e4eb18687308eed8cd1`**. This review binds that source and the ten exact objects in §2. It does not bind a later audit or certify publication. The source excludes itself, this review and the later audit from its direct bindings, preserving the intended one-way dependency graph.
+The accepted source is **version 2**, **640584 bytes / 11398 LF**, SHA256 **`e0cf1affb23ac15f7ce649f0350be866c2931fdeae632f2de145677397ce236b`**, Git blob **`dd11e67d1667e67119438e4eb18687308eed8cd1`**. This review binds that source and the ten exact objects in §2. It does not bind a later audit or certify publication. The source excludes itself, this review and the later audit from its direct bindings, preserving the intended one-way dependency graph.
 
 ## 1. Independence and the actual reading scope
 

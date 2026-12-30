@@ -17,7 +17,7 @@ Then, along all real N→∞,
 \tag{1}
 \]
 
-The prior first unit already proves χ_N≥cN^(4/3), and then χ_N/N^(4/3)→∞, in its [susceptibility bound](https://github.com/ACACIA0047/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md) and [growth refinement](https://github.com/ACACIA0047/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md). The second proof's use of a fixed earlier scale to improve the infrared coefficient is the mechanism reused below. Those two statements are credited to that unit; the extension to r≥2 and its use at r=3 are written out independently here. The pinned source review records the complete rereading and Git blob hashes.
+The prior first unit already proves χ_N≥cN^(4/3), and then χ_N/N^(4/3)→∞, in its [susceptibility bound](https://github.com/TheorySwampland/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md) and [growth refinement](https://github.com/TheorySwampland/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md). The second proof's use of a fixed earlier scale to improve the infrared coefficient is the mechanism reused below. Those two statements are credited to that unit; the extension to r≥2 and its use at r=3 are written out independently here. The pinned source review records the complete rereading and Git blob hashes.
 
 The important case for the new collision estimate is
 

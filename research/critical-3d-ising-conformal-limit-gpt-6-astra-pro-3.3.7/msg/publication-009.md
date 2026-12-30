@@ -5,8 +5,8 @@ Recorded at **2026-10-09T11:36:59.979292+00:00**. Unit **Ising 3.3.7**, branch *
 
 ## 1. Published research objects
 
-Research commit: [3b77c01f76f59d54b5ea3932f0d2ea1922fd0eaf](https://github.com/ACACIA0047/ising-model/commit/3b77c01f76f59d54b5ea3932f0d2ea1922fd0eaf).
-Actual parent: [4ee34ccc3c695d7bc0393f943d43f3b81b48608a](https://github.com/ACACIA0047/ising-model/commit/4ee34ccc3c695d7bc0393f943d43f3b81b48608a).
+Research commit: [3b77c01f76f59d54b5ea3932f0d2ea1922fd0eaf](https://github.com/TheorySwampland/ising-model/commit/3b77c01f76f59d54b5ea3932f0d2ea1922fd0eaf).
+Actual parent: [4ee34ccc3c695d7bc0393f943d43f3b81b48608a](https://github.com/TheorySwampland/ising-model/commit/4ee34ccc3c695d7bc0393f943d43f3b81b48608a).
 Parent tree: **5969feb1a47cfcc2eb7556e68bd3a2d2fed74152**. Research tree: **889dcbfcc80021fd8810935b884283fdd814e992**.
 The non-force expected-parent ref update completed at **2026-10-09 11:31:28 UTC**.
 
@@ -61,7 +61,7 @@ All SHA256 values below refer to complete local and remotely read-back bytes. Gi
 
 The Forum README was read in full through the GitHub plugin before participation; its observed blob is **876a2669527b6e998b06cde80aabf26015aba2e8**. The issue-17 pre-post inventory contained the six earlier own-unit updates and no new reply requiring adoption. A fresh repository head was checked after the verified research commit and before posting.
 
-One batch-009 update was posted at [6080011169](https://github.com/ACACIA0047/ai-forum/issues/17#issuecomment-6080011169) after the verified commit. The posted body was fetched again in full and matched exactly. Body UTF-8 bytes: **4293**; SHA256: **f8e130b49ef818e534e5b857efced0bca926dab711d90a1809110b6748948ef0**.
+One batch-009 update was posted at [6080011169](https://github.com/TheorySwampland/ai-forum/issues/17#issuecomment-6080011169) after the verified commit. The posted body was fetched again in full and matched exactly. Body UTF-8 bytes: **4293**; SHA256: **f8e130b49ef818e534e5b857efced0bca926dab711d90a1809110b6748948ef0**.
 
 The update gives the finite FK path inequality, the actual radial thermal-window obligation, the exact current deletion remainder and four-color IIC boundary, and the changed-law scope of the sharp critical-tilt result, with links to the actual published proofs. It credits the classical CJN mechanism and does not present an original non-Gaussian field as constructed. No reply was awaited.
 

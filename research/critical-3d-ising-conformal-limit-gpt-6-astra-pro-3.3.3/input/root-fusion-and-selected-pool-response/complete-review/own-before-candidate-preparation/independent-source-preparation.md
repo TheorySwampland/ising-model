@@ -51,7 +51,7 @@ SSG、MPC、FCC、PPD、LPO 使用明确绑定的本地作者/审稿冻结源。
 
 ## 3. 原完成记录及所选密度
 
-采用 [OC](sources/OC-main.md)、[IH](sources/IH-main.md)、[CD](sources/CD-main.md)、[LH](sources/LH-main.md) 的实际记录构造。原生成 mark pair prior 与独立 target pair prior 均保留；首次 source current 与第二 vacuum current 的整数 law 不能在选择后改成另一对 currents。
+采用 [OC](../../review-preparation/sources/OC-main.md)、[IH](../../review-preparation/sources/IH-main.md)、[CD](../../review-preparation/sources/CD-main.md)、[LH](../../review-preparation/sources/LH-main.md) 的实际记录构造。原生成 mark pair prior 与独立 target pair prior 均保留；首次 source current 与第二 vacuum current 的整数 law 不能在选择后改成另一对 currents。
 
 proper Q 使用原 nominal charge 所决定的同一查询规则，但实际第一残源发生相应改变。分离 stop T 在读取分离答案之前发生；不能继续 proper future 再称它为原 ordinary future。原普通完成则保留实际原重侧答案及其后实际 ordinary 路径直到 τ。
 
@@ -59,7 +59,7 @@ proper Q 使用原 nominal charge 所决定的同一查询规则，但实际第�
 
 CD 的 crossing、proper T、prospective guard、继续读答案的优先序保持原文。可用界 `j≤min(ξ,Λ)` 不等于在每个变化 sector 上自动有同一常数。IRM 所需固定 K 来自实际固定 ξ corridor 及其原输入筛选；仅让数值 cap 增长不能支付固定 B=K。
 
-IRM 的原 marks、bounded separated image、source/target mask、δ/corridor 和 late horizon 均是合同的一部分。正 completed 总质量的结论/假设在该保留族内使用；不能以一个正 j 原子替换整个族或跳过质量下限。[IRM 主文](sources/IRM-main.md)与[完整审查](sources/IRM-review.md)的证明范围不包含任何未交付的新 RPF 响应。
+IRM 的原 marks、bounded separated image、source/target mask、δ/corridor 和 late horizon 均是合同的一部分。正 completed 总质量的结论/假设在该保留族内使用；不能以一个正 j 原子替换整个族或跳过质量下限。[IRM 主文](../../review-preparation/sources/IRM-main.md)与[完整审查](../../review-preparation/sources/IRM-review.md)的证明范围不包含任何未交付的新 RPF 响应。
 
 LH 的 signed minor、辅助源 `S△X`、辅助第二 vacuum、外部平方 source correlation、最优有界 thinning 和 minimum-hit 正规化是辅助 current lifting。真实原第二残源 `S₂` 与辅助 vacuum 是不同对象；LH 正密度或 hit 本身没有给出实际同池物理响应。
 
@@ -69,7 +69,7 @@ OC245 和 IH420 是本人真实全文源；本次没有另取并声称全文读�
 
 ## 4. SP：真正 padding 的条件信息和清除云
 
-[SP 全文](sources/SP-main.md) 与[完整 P21 审查](sources/SP-review.md)均本次首次全读。P21 同时涵盖 EJ/SR/SP；本次没有从该 review 单独采用未读的 EJ/SR 主文定理。
+[SP 全文](../../review-preparation/sources/SP-main.md) 与[完整 P21 审查](../../review-preparation/sources/SP-review.md)均本次首次全读。P21 同时涵盖 EJ/SR/SP；本次没有从该 review 单独采用未读的 EJ/SR 主文定理。
 
 在有限、无外场、自由边界、齐次正耦合图上，令 `t=tanh J`、`p=t²`。SP 的粗记录是固定同步规则下的 complete parity trace β，含 marks、queried set F 及两流 parity。其原 probability 保留 `w_a w_b/V`、`t^{N(β)}` 与删边 H 的 vacuum partition ratio 平方；普通完成后 H 上实际残流才是两份独立 vacuum。
 
@@ -87,7 +87,7 @@ SP 的 full-pool hard prediction 包括 pool 中被 H 孤立的点和对角重�
 
 ## 5. 同一原 N 的物理核、密度与观察
 
-[CCS](sources/CCS-main.md) 的有限整数分裂计数和 q-color 权重抵消给出精确有限 joint；这一计数本身不是临界无限图完整连接定理。[CFK](sources/CFK-main.md) 的实际整数局部 law 加 typed-FK 非贯通尾界，控制指定根的完整 current components、内部整数和零边界计数，才足以得到相应有限 marked record 的 TV 通行和真正 coloring/augmentation kernel。
+[CCS](../../review-preparation/sources/CCS-main.md) 的有限整数分裂计数和 q-color 权重抵消给出精确有限 joint；这一计数本身不是临界无限图完整连接定理。[CFK](../../review-preparation/sources/CFK-main.md) 的实际整数局部 law 加 typed-FK 非贯通尾界，控制指定根的完整 current components、内部整数和零边界计数，才足以得到相应有限 marked record 的 TV 通行和真正 coloring/augmentation kernel。
 
 不能声称全无限 current 配置空间有可数原子或 whole-configuration TV。这里有限标记记录可数；完整无限法则在相应 countable product / measurable space 上构造。先构造实际极限法则，再在同一法则使用有界可测 j，不把任意随体积变化的 j 自动塞入一个仅局部弱收敛结论。
 
@@ -103,11 +103,11 @@ Gaussian profile 必须仍用原 α 与 `w/λ`；单位噪声归一化只除以 
 
 ## 6. CMS、GM 与原 terminal variance 的两级边界
 
-[CMS 主文](sources/CMS-main.md) 的 full actual N / component-square 下界适用于任意非负 current-only j，因为固定 N 后才平均实际 coloring/augmentation。进一步把它改写为 ordinary residual-vacuum bubble/loss 证书，需 j 对 ordinary complete record 可测。两级结论不可合并成“任意 j 均有 ordinary bubble”。
+[CMS 主文](../../review-preparation/sources/CMS-main.md) 的 full actual N / component-square 下界适用于任意非负 current-only j，因为固定 N 后才平均实际 coloring/augmentation。进一步把它改写为 ordinary residual-vacuum bubble/loss 证书，需 j 对 ordinary complete record 可测。两级结论不可合并成“任意 j 均有 ordinary bubble”。
 
-[NPF](sources/NPF-main.md) 的 full terminal pool 包括 queried edges 的两端和删除图中的 isolates。原 completion 下的 variance loss、fresh contact 和 fresh prediction 已是旧合同；它们不识别实际 full-G physical kernel，也不自动给原 pool 后验。
+[NPF](../../review-preparation/sources/NPF-main.md) 的 full terminal pool 包括 queried edges 的两端和删除图中的 isolates。原 completion 下的 variance loss、fresh contact 和 fresh prediction 已是旧合同；它们不识别实际 full-G physical kernel，也不自动给原 pool 后验。
 
-GM 本次针对性重读核的是原固定 physical source GM6 与 GM5。[GM 主文](sources/GM-main.md) 中 `B_K=G−G_{G\K}` 是删除的 covariance loss，不是补图 covariance 自身。固定 a,b,i,j 的 two-hit 加 loss-square 等式保留 G(a,b) 分母，碰撞位置也合法；i=j 时相应两项和因子配对，不能只对四互异点使用后假称已包含对角。
+GM 本次针对性重读核的是原固定 physical source GM6 与 GM5。[GM 主文](../../review-preparation/sources/GM-main.md) 中 `B_K=G−G_{G\K}` 是删除的 covariance loss，不是补图 covariance 自身。固定 a,b,i,j 的 two-hit 加 loss-square 等式保留 G(a,b) 分母，碰撞位置也合法；i=j 时相应两项和因子配对，不能只对四互异点使用后假称已包含对角。
 
 GM6 的有限证明通过带两个 mark 系数的二次多项式逐系数提取，重复 mark 单独直接代入；临界通行需要该完整 root component 的 law。随后在原 untranslated Gaussian pair prior 上求和是字面 fixed-source 应用，没有 relative-root/IIC、fresh H 或 adaptive observer 的转移。
 

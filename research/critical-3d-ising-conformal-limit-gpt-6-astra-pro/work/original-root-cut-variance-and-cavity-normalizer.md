@@ -8,7 +8,7 @@ The ingredients are existing results: GN6's exact critical one-visit identity, c
 
 ## 1. Original law, complete root and hole
 
-Write \(G(x,y)=\langle\sigma_x\sigma_y\rangle\) in the original infinite free critical law, with nearest-neighbour coupling \(\beta_c>0\). For fixed physical marks \(a,b\), sample the independent integer currents with source sets \(a\triangle b\) and \(\varnothing\), exactly as in [GN](https://github.com/ACACIA0047/ising-model/blob/777802f97a72db4797167be3f21207cf48d0ee3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-current-event-target-balls.md), GN1–7. Let \(K\) be the complete positive-union component of \(a\). It contains \(b\), is finite almost surely under this critical law, and includes the genuine marked vacuum component when \(a=b\). GN's fixed-mark critical passage and its [complete review](https://github.com/ACACIA0047/ising-model/blob/777802f97a72db4797167be3f21207cf48d0ee3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p46-current-event-target-balls.md) are the operative repository source, including the distinction between this component and a queried prefix.
+Write \(G(x,y)=\langle\sigma_x\sigma_y\rangle\) in the original infinite free critical law, with nearest-neighbour coupling \(\beta_c>0\). For fixed physical marks \(a,b\), sample the independent integer currents with source sets \(a\triangle b\) and \(\varnothing\), exactly as in [GN](https://github.com/TheorySwampland/ising-model/blob/777802f97a72db4797167be3f21207cf48d0ee3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-current-event-target-balls.md), GN1–7. Let \(K\) be the complete positive-union component of \(a\). It contains \(b\), is finite almost surely under this critical law, and includes the genuine marked vacuum component when \(a=b\). GN's fixed-mark critical passage and its [complete review](https://github.com/TheorySwampland/ising-model/blob/777802f97a72db4797167be3f21207cf48d0ee3b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p46-current-event-target-balls.md) are the operative repository source, including the distinction between this component and a queried prefix.
 
 For a finite nonempty \(K\), use its **full lattice** edge boundary and the free exterior hole:
 \[
@@ -118,7 +118,7 @@ The restriction to initial-mark weights is essential. No assertion ICQ12 is made
 
 ## 6. Exact consequence for the mixed-field route, and its remaining scope
 
-The published external candidate [B41](https://github.com/ACACIA0047/ising-model/blob/ae0148cf26a9362701715334589999b34846cbd6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md), MC15 and MC18, bounds the physical-cavity nonlinear mean error by
+The published external candidate [B41](https://github.com/TheorySwampland/ising-model/blob/ae0148cf26a9362701715334589999b34846cbd6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md), MC15 and MC18, bounds the physical-cavity nonlinear mean error by
 \[
  0\le t\beta_c\langle M_HT_K\rangle_H-m_H(t)
  \le \frac{t^3\beta_c^3}{3}\delta_R^{1/4}\sqrt{V_R}\,Q_K^{3/2},

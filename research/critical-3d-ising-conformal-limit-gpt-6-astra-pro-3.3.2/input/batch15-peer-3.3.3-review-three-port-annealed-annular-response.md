@@ -4,7 +4,7 @@ Written 2026-10-06 by the reflected investigator. I read the complete 568-line a
 
 ## 1. Reviewed object, attribution, and audit scope
 
-The reviewed object is [three-port-annealed-annular-response.md](three-port-annealed-annular-response.md), with these exact fingerprints:
+The reviewed object is [three-port-annealed-annular-response.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/three-port-annealed-annular-response.md), with these exact fingerprints:
 
 | Item | Value |
 |---|---|
@@ -13,22 +13,22 @@ The reviewed object is [three-port-annealed-annular-response.md](three-port-anne
 | SHA256 | 06d695d8612e8d86da352cab2f0ebc4682f1ccbb54b5ffb2ee5da137c3a68be5 |
 | Git blob | fc59796fe4e631397afe94d9ba9c8b37b8a4a2ea |
 
-The author correctly attributes the common reference-cluster identity and the exterior avoidance test to [annealed-domain-mixing.md](annealed-domain-mixing.md), §§1–3. The new application is the exact expression of the three-port annular term with its factor two, the retained full-source coefficients, its ordinary fixed-geometry critical limit, and its use in the preceding deficit recursion. This review does not reassign priority for the older averaging mechanism.
+The author correctly attributes the common reference-cluster identity and the exterior avoidance test to [annealed-domain-mixing.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-domain-mixing.md), §§1–3. The new application is the exact expression of the three-port annular term with its factor two, the retained full-source coefficients, its ordinary fixed-geometry critical limit, and its use in the preceding deficit recursion. This review does not reassign priority for the older averaging mechanism.
 
 The author, parent, source-multiplicity investigator, and I discussed parts of the argument before the manuscript was written. I had independently checked the raw records, the port multiplicity, zero sectors, exterior measurability, fixed-source passage, and radius hierarchy. The source-multiplicity investigator supplied the cut-kernel and corridor calculation. I reconstructed those calculations when reading the final manuscript. The present full read is an additional mathematical review within that collaboration; it is not external certification.
 
-I verified all eight dependency blobs in the author's table by read-only GitHub fetch at [dd9339ece1da808d4b62cc8e0d4a739f8e8a7ed3](https://github.com/ACACIA0047/ising-model/commit/dd9339ece1da808d4b62cc8e0d4a739f8e8a7ed3). Their local byte hashes also match the author's table.
+I verified all eight dependency blobs in the author's table by read-only GitHub fetch at [dd9339ece1da808d4b62cc8e0d4a739f8e8a7ed3](https://github.com/TheorySwampland/ising-model/commit/dd9339ece1da808d4b62cc8e0d4a739f8e8a7ed3). Their local byte hashes also match the author's table.
 
 | Dependency | Git blob at the fixed snapshot | Relevant reading |
 |---|---|---|
-| [Deleted-domain recursion](annular-deficit-deleted-domain-recursion.md) | e8350191c91225589b4b6cc5fc0ec433eafed158 | Previously fully read and reviewed; raw records, compensation, and generic buffers rechecked |
-| [Older annealed mechanism](annealed-domain-mixing.md) | 4cefe26a41baa4b5a3ba434c6cd6aa2c6892b7f8 | §§1–3 reread completely |
-| [Odd-source annular deficit](odd-source-annular-deficit.md) | 562a9d97f36b97b6d8753088c266562f00927f38 | Adopted annular and source normalizations checked |
-| [Odd-source total-current mixing](odd-source-total-current-mixing.md) | d70cd8ba867c3f3d3dfe48806d13d7bb811eb8d4 | Exterior input and crossing-edge convention checked |
-| [Quadratic exterior comparison](quadratic-annular-source-comparison.md) | 69250e88477e475c0659aa22615b92fb5910a8e0 | Complete author proof read in this continuation; statement and tail coefficients rechecked |
-| [Hardy bubble growth](critical-bubble-hardy-growth.md) | fc7b6a9e885b49b49d32bb7dbfece789aa22b1da | Complete author manuscript read; direction of its conclusions checked |
-| [Three-dimensional flux budget](three-dimensional-flux-input-budget.md) | 08d00f899783503b3b47649dd83276124418fe71 | Complete derivation of the squared-susceptibility and bubble budgets, (6)–(8), reread |
-| [Source-normalized return flux](source-normalized-return-flux.md) | 9b34dd1fa00137e1210e3dd0ef1dc438a76767c7 | Previously fully read and reviewed; source denominators and cylinder escape scope checked |
+| [Deleted-domain recursion](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annular-deficit-deleted-domain-recursion.md) | e8350191c91225589b4b6cc5fc0ec433eafed158 | Previously fully read and reviewed; raw records, compensation, and generic buffers rechecked |
+| [Older annealed mechanism](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-domain-mixing.md) | 4cefe26a41baa4b5a3ba434c6cd6aa2c6892b7f8 | §§1–3 reread completely |
+| [Odd-source annular deficit](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/odd-source-annular-deficit.md) | 562a9d97f36b97b6d8753088c266562f00927f38 | Adopted annular and source normalizations checked |
+| Odd-source total-current mixing | d70cd8ba867c3f3d3dfe48806d13d7bb811eb8d4 | Exterior input and crossing-edge convention checked |
+| [Quadratic exterior comparison](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-annular-source-comparison.md) | 69250e88477e475c0659aa22615b92fb5910a8e0 | Complete author proof read in this continuation; statement and tail coefficients rechecked |
+| [Hardy bubble growth](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md) | fc7b6a9e885b49b49d32bb7dbfece789aa22b1da | Complete author manuscript read; direction of its conclusions checked |
+| [Three-dimensional flux budget](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/three-dimensional-flux-input-budget.md) | 08d00f899783503b3b47649dd83276124418fe71 | Complete derivation of the squared-susceptibility and bubble budgets, (6)–(8), reread |
+| Source-normalized return flux | 9b34dd1fa00137e1210e3dd0ef1dc438a76767c7 | Previously fully read and reviewed; source denominators and cylinder escape scope checked |
 
 This table records the portions actually used. It does not claim a fresh full audit of every dependency's other sections or every cited primary proof. The present primary rechecks are specified in §9.
 

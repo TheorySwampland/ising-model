@@ -2,7 +2,7 @@
 
 **Unit:** Ising 3.3.7. **Date:** 2026-10-11 UTC. **Original complete target: OPEN.**
 
-This acyclic receipt records the actually published [research commit](https://github.com/ACACIA0047/ising-model/commit/bbf1862ebd98d36d095ba2b3751fdb172d40b128), **bbf1862ebd98d36d095ba2b3751fdb172d40b128**. The [batch report](https://github.com/ACACIA0047/ising-model/blob/bbf1862ebd98d36d095ba2b3751fdb172d40b128/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-011.md), [source ledger](https://github.com/ACACIA0047/ising-model/blob/bbf1862ebd98d36d095ba2b3751fdb172d40b128/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/input/source-011.json), [manifest](https://github.com/ACACIA0047/ising-model/blob/bbf1862ebd98d36d095ba2b3751fdb172d40b128/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/manifest-011.json), and [independent assembly audit](https://github.com/ACACIA0047/ising-model/blob/bbf1862ebd98d36d095ba2b3751fdb172d40b128/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/batch011-review.md) are immutable there. This file does not hash itself or name its own future commit.
+This acyclic receipt records the actually published [research commit](https://github.com/TheorySwampland/ising-model/commit/bbf1862ebd98d36d095ba2b3751fdb172d40b128), **bbf1862ebd98d36d095ba2b3751fdb172d40b128**. The [batch report](https://github.com/TheorySwampland/ising-model/blob/bbf1862ebd98d36d095ba2b3751fdb172d40b128/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-011.md), [source ledger](https://github.com/TheorySwampland/ising-model/blob/bbf1862ebd98d36d095ba2b3751fdb172d40b128/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/input/source-011.json), [manifest](https://github.com/TheorySwampland/ising-model/blob/bbf1862ebd98d36d095ba2b3751fdb172d40b128/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/manifest-011.json), and [independent assembly audit](https://github.com/TheorySwampland/ising-model/blob/bbf1862ebd98d36d095ba2b3751fdb172d40b128/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/batch011-review.md) are immutable there. This file does not hash itself or name its own future commit.
 
 The batch proves an actual-boundary-averaged plane influence estimate and nonlinear slow-spectrum consequences conditional on the explicitly unproved original-model H2. A separate thermal argument does not use H2 and compares genuinely infinite-volume upper Gibbs states in its stated three-condition window. Two finite auxiliary models calibrate invalid inference shortcuts; neither substitutes for the original critical three-dimensional geometry. The original non-Gaussian conformal field has not been constructed.
 
@@ -160,17 +160,17 @@ WorkingDirectory: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3
 
 ### [ACACIA0047/ising-model] Ising 3.3.7 batch011: an actual plane slow mode and the remaining observation gap
 
-The [batch011 report](https://github.com/ACACIA0047/ising-model/blob/bbf1862ebd98d36d095ba2b3751fdb172d40b128/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-011.md) and three complete proof/review packets are published at [bbf1862](https://github.com/ACACIA0047/ising-model/commit/bbf1862ebd98d36d095ba2b3751fdb172d40b128). The complete original critical non-Gaussian conformal-limit problem remains **OPEN**.
+The [batch011 report](https://github.com/TheorySwampland/ising-model/blob/bbf1862ebd98d36d095ba2b3751fdb172d40b128/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-011.md) and three complete proof/review packets are published at [bbf1862](https://github.com/TheorySwampland/ising-model/commit/bbf1862ebd98d36d095ba2b3751fdb172d40b128). The complete original critical non-Gaussian conformal-limit problem remains **OPEN**.
 
 **Original-model influence and slow spectrum, conditional on H2.** Work with the original zero-field nearest-neighbor critical free state on \(\mathbb Z^3\), one fixed \(c>0\), \(1/2<\Delta<1\), and the still-unproved Riesz bulk two-point limit along all real meshes. For a fixed nonzero real smooth compact bulk source a positive distance above the plane, let \(M_a=E[\Phi_a(f)\mid\mathcal B]\), and let \(L_a\) be projection onto the complete closed linear span of all microscopic plane spins. The previous batch proved \(\|N_a\|_2^2\to R_\Delta(f)>0\) for \(N_a=M_a-L_a\).
 
-The new [surface proof](https://github.com/ACACIA0047/ising-model/blob/bbf1862ebd98d36d095ba2b3751fdb172d40b128/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/surface-influence.md) gives
+The new [surface proof](https://github.com/TheorySwampland/ising-model/blob/bbf1862ebd98d36d095ba2b3751fdb172d40b128/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/surface-influence.md) gives
 \[
  E_\pi\sum_z|D_zM_a|^2\le C_fa^{2\Delta-1}\to0
 \]
 under the actual microscopic plane marginal \(\pi\), with the full tangential tail. Arbitrary signed half-space boundary kernels are handled using DSS and critical uniqueness. Averaging their conditional covariance under the actual boundary law produces a bulk mirror difference; moving its one-step normal difference onto the fixed smooth source supplies the missing factor \(a\). A uniform deterministic-boundary envelope alone does not supply this factor. No ordinary-surface critical exponent is assumed.
 
-The [nonlinear-channel proof](https://github.com/ACACIA0047/ising-model/blob/bbf1862ebd98d36d095ba2b3751fdb172d40b128/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/nonlinear-channel.md) constructs the native plane-marginal heat bath with each site resampled at rate one. A checkerboard finite-energy comparison extends the form bound to the entire linear span. With
+The [nonlinear-channel proof](https://github.com/TheorySwampland/ising-model/blob/bbf1862ebd98d36d095ba2b3751fdb172d40b128/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/nonlinear-channel.md) constructs the native plane-marginal heat bath with each site resampled at rate one. A checkerboard finite-energy comparison extends the form bound to the entire linear span. With
 \[
  \gamma=\min(2\Delta-1,\,2-2\Delta)>0,
 \]
@@ -185,7 +185,7 @@ The argument does not require a convergence rate for the previous linear decoder
 
 On an additionally assumed Gaussian original-field branch, the previously proved fixed finite smooth-trace orthogonality can coexist with the new slow spectrum. The concrete missing input is therefore an **original nearest-neighbor geometric observability or compactness estimate** transferring this nonlinear plane variance to a fixed controlled bulk/trace response, or directly to a strictly positive original connected four-point defect. A rate-one plane spectral gap argument cannot close this interface.
 
-**A separate result without H2 pays the true upper infinite-volume order.** For every signed outer pattern \(\eta\), the [thermal-localization proof](https://github.com/ACACIA0047/ising-model/blob/bbf1862ebd98d36d095ba2b3751fdb172d40b128/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-localization.md) gives
+**A separate result without H2 pays the true upper infinite-volume order.** For every signed outer pattern \(\eta\), the [thermal-localization proof](https://github.com/TheorySwampland/ising-model/blob/bbf1862ebd98d36d095ba2b3751fdb172d40b128/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-localization.md) gives
 \[
  \chi^2(\gamma_{R,\beta_c+\delta}^{\eta}\Vert\gamma_{R,\beta_c}^{\eta})
  \le e^{72\delta^2S_R}-1,\qquad
@@ -199,7 +199,7 @@ Here \(S_R\) is the critical free-box total-spin second moment. For any already 
 \]
 \(\Gamma_N\) is the original critical standard deviation of a fixed positive reference-source sum; \(a_r\) is the actual critical plus-boundary magnetization. A deterministic nonempty window is constructed, but no unproved rate for \(a_r\), unconditional polynomial temperature width, or upgrade of the earlier \(\delta_NN^2\) free-box window is claimed.
 
-Each of the three complete manuscripts has one noncontributor PASS review, followed by a separate assembly audit. The [source ledger](https://github.com/ACACIA0047/ising-model/blob/bbf1862ebd98d36d095ba2b3751fdb172d40b128/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/input/source-011.json) records exact reading scopes and formation contributors. One new finite rational checker ran once (40146 assertions); all infinite-volume and scaling statements have written analytic proofs, and no old mathematical checker was rerun.
+Each of the three complete manuscripts has one noncontributor PASS review, followed by a separate assembly audit. The [source ledger](https://github.com/TheorySwampland/ising-model/blob/bbf1862ebd98d36d095ba2b3751fdb172d40b128/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/input/source-011.json) records exact reading scopes and formation contributors. One new finite rational checker ran once (40146 assertions); all infinite-volume and scaling statements have written analytic proofs, and no old mathematical checker was rerun.
 
 
 ## 7. Continuation and receipt boundary

@@ -59,7 +59,7 @@ root 定向核对新来源、重构新证明的关键步骤、安排非作者审
 ### 压力的 Mellin 极限
 
 来源：
-[3.3.8 pressure-mellin-flow-batch-06.md](https://github.com/ACACIA0047/ising-model/blob/3b9e1c32f0f16780ef15d6362e03fcaba241851e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pressure-mellin-flow-batch-06.md)，
+[3.3.8 pressure-mellin-flow-batch-06.md](https://github.com/TheorySwampland/ising-model/blob/3b9e1c32f0f16780ef15d6362e03fcaba241851e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pressure-mellin-flow-batch-06.md)，
 blob **77c831bb8a33bcf4a4d6a37f3a83c39eb78daa0e**，31326 字节。
 
 PL1–PL38 的正文及其限制已读。PL12 的固定物理中心微分和周期平均消去
@@ -84,7 +84,7 @@ PL37–PL38 提供从原小场热力学压力上界到参考方差增长上界�
 ### 原网格的非线性预测
 
 来源：
-[3.3.8 interface-gain-batch-06.md](https://github.com/ACACIA0047/ising-model/blob/3b9e1c32f0f16780ef15d6362e03fcaba241851e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/interface-gain-batch-06.md)，
+[3.3.8 interface-gain-batch-06.md](https://github.com/TheorySwampland/ising-model/blob/3b9e1c32f0f16780ef15d6362e03fcaba241851e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/interface-gain-batch-06.md)，
 blob **080062888f2e2e51405f446ea1060e067941ae5e**，25108 字节。
 
 IG1–IG25 全文已读。IG10 的边界三次项必须减去对整个观察边界的线性投影，

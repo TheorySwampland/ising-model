@@ -184,12 +184,12 @@ AMJ 连续交叠能量控制的范围为 \(s<3-4\Delta<1\)。它不能直接提�
 
 本票冻结交接时，作者对**这份最终完整审票**的实际全文接收仍待发生，未预填接收或远端发布。允许作者在真实完整阅读并接受后做可逆 status-only 更新，保留本票绑定的数学初冻。后续作者接收、来源记录、NAV 或 publication integration 均增加零张独审票。本票的最终字节身份及实际完整读回另记在 scratch handoff，避免自引用哈希。原始问题继续 **OPEN**。
 
-[AMJ]: https://github.com/ACACIA0047/ising-model/blob/c436a282bd67687ab5ae9d507c321c206772d59b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/actual-marked-joint-limit.md
-[AMJR]: https://github.com/ACACIA0047/ising-model/blob/c436a282bd67687ab5ae9d507c321c206772d59b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-actual-marked-joint-limit.md
-[CC]: https://github.com/ACACIA0047/ising-model/blob/c436a282bd67687ab5ae9d507c321c206772d59b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md
-[FPO]: https://github.com/ACACIA0047/ising-model/blob/c436a282bd67687ab5ae9d507c321c206772d59b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-product-domination-obstruction.md
-[MIO]: https://github.com/ACACIA0047/ising-model/blob/c436a282bd67687ab5ae9d507c321c206772d59b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-independent-overlap.md
-[FCS]: https://github.com/ACACIA0047/ising-model/blob/c436a282bd67687ab5ae9d507c321c206772d59b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-cluster-source-law.md
-[FSC]: https://github.com/ACACIA0047/ising-model/blob/c436a282bd67687ab5ae9d507c321c206772d59b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-sector-completion.md
-[WI]: https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md
-[SEP]: https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+[AMJ]: https://github.com/TheorySwampland/ising-model/blob/c436a282bd67687ab5ae9d507c321c206772d59b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/actual-marked-joint-limit.md
+[AMJR]: https://github.com/TheorySwampland/ising-model/blob/c436a282bd67687ab5ae9d507c321c206772d59b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-actual-marked-joint-limit.md
+[CC]: https://github.com/TheorySwampland/ising-model/blob/c436a282bd67687ab5ae9d507c321c206772d59b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md
+[FPO]: https://github.com/TheorySwampland/ising-model/blob/c436a282bd67687ab5ae9d507c321c206772d59b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-product-domination-obstruction.md
+[MIO]: https://github.com/TheorySwampland/ising-model/blob/c436a282bd67687ab5ae9d507c321c206772d59b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-independent-overlap.md
+[FCS]: https://github.com/TheorySwampland/ising-model/blob/c436a282bd67687ab5ae9d507c321c206772d59b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-cluster-source-law.md
+[FSC]: https://github.com/TheorySwampland/ising-model/blob/c436a282bd67687ab5ae9d507c321c206772d59b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-sector-completion.md
+[WI]: https://github.com/TheorySwampland/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md
+[SEP]: https://github.com/TheorySwampland/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md

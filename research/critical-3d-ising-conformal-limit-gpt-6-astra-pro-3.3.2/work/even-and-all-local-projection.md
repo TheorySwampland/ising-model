@@ -170,7 +170,7 @@ The separately reviewed strict axial lower growth is
 \tag{3.5}
 \]
 
-Its proof and sources were checked in the read-only unit [the pinned axial-logarithmic-growth proof](https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md), and the exact-source discussion is retained in this unit’s [local odd projection note](local-odd-field-projection.md). MMS gives \(G(x)\ge q(3n)\) for \(|x|_\infty\le n\), so
+Its proof and sources were checked in the read-only unit [the pinned axial-logarithmic-growth proof](https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md), and the exact-source discussion is retained in this unit’s [local odd projection note](local-odd-field-projection.md). MMS gives \(G(x)\ge q(3n)\) for \(|x|_\infty\le n\), so
 
 \[
 \chi_n\ge(2n+1)^3q(3n),

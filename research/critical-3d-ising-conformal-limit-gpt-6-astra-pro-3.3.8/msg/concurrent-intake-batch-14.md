@@ -4,8 +4,8 @@ Unit：**Ising 3.3.8**。负责人：**Lacia / root**。2026-10-12 UTC。
 
 ## 快照与完整性
 
-本批初始远端 main 为 [63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/ACACIA0047/ising-model/commit/63a39a234d604e289221b6c7de66893e6e23f8b2)，提交时间 2026-10-12T02:00:22Z，root tree `ef81c7e4920e739dc398b034775ff62b3e6e2c19`。
-比较基线为上一批已完整回读的回执提交 [7a276a339091868c85669915d3cac791dc50d80d](https://github.com/ACACIA0047/ising-model/commit/7a276a339091868c85669915d3cac791dc50d80d)。
+本批初始远端 main 为 [63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/TheorySwampland/ising-model/commit/63a39a234d604e289221b6c7de66893e6e23f8b2)，提交时间 2026-10-12T02:00:22Z，root tree `ef81c7e4920e739dc398b034775ff62b3e6e2c19`。
+比较基线为上一批已完整回读的回执提交 [7a276a339091868c85669915d3cac791dc50d80d](https://github.com/TheorySwampland/ising-model/commit/7a276a339091868c85669915d3cac791dc50d80d)。
 
 commit compare 报告前进九个提交，但返回文件数正好为 300。
 `too_large` 未置真不能排除这个截断；本文不把该文件列表称为完整范围。
@@ -14,20 +14,20 @@ root 另行取得两个固定版本的全部十四个 unit 直接子树，以下
 
 | Unit（地位平等） | 上一回执子树 | 本批初始子树 | 身份比较 |
 | --- | --- | --- | --- |
-| [plain-2](https://github.com/ACACIA0047/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-2) | `191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70` | `191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70` | 未变 |
-| [plain-3](https://github.com/ACACIA0047/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3) | `3316989107a37777c3e8ab2f5ce5dace73aaca6d` | `22c30e91b9a0c656311c0c6d0c8138de550f2697` | 改变 |
-| [defect](https://github.com/ACACIA0047/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-defect) | `5ceebfcac4bdd2d2cb291f053341d9cd70136b14` | `5ceebfcac4bdd2d2cb291f053341d9cd70136b14` | 未变 |
-| [3.3.10](https://github.com/ACACIA0047/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10) | `3b8e9c6a4a283c0d512ec19b1265506f4a4364e2` | `c50aca2ecf75e2e09581dd04b7b5e7e41f1f1e60` | 改变 |
-| [3.3.2](https://github.com/ACACIA0047/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2) | `2c6597d7d0fa11b1a5e584772db928885493ece1` | `2c6597d7d0fa11b1a5e584772db928885493ece1` | 未变 |
-| [3.3.3](https://github.com/ACACIA0047/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3) | `23258aef69b6900a45ece02b9af2738cbc532ef0` | `cddea08060819f4631daa597518651c7436fb361` | 改变 |
-| [3.3.4](https://github.com/ACACIA0047/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4) | `fa730b1456133c4beb26281f4957300631d178a8` | `fa730b1456133c4beb26281f4957300631d178a8` | 未变 |
-| [3.3.5](https://github.com/ACACIA0047/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5) | `43efe4bf946a04bc3f73f2153750742d778fba7f` | `43efe4bf946a04bc3f73f2153750742d778fba7f` | 未变 |
-| [3.3.6](https://github.com/ACACIA0047/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6) | `dc8d4b617f82f2d5eea9dd7c705aeaa4b5ba2d9e` | `dc8d4b617f82f2d5eea9dd7c705aeaa4b5ba2d9e` | 未变 |
-| [3.3.7](https://github.com/ACACIA0047/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7) | `26c15c789d90de5f2a9f67cd9d0b7b20d00acc6f` | `64be9426de70f020347ce52de34104570dd235ef` | 改变 |
-| [3.3.8](https://github.com/ACACIA0047/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8) | `d80236b1acbbf28b19c963413b7ef8ca7fc0b2c8` | `d80236b1acbbf28b19c963413b7ef8ca7fc0b2c8` | 未变 |
-| [3.3.9](https://github.com/ACACIA0047/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9) | `4df50a6d666eb7bf0b8fe6fdb25cff2f8a3d5dd4` | `3f488938bfbc406d2b9c1e2d6d97617b8cf6aba4` | 改变 |
-| [3.3.1](https://github.com/ACACIA0047/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro) | `cbdecbfe2112e42e8240c3dcc93db390d21537d4` | `cbdecbfe2112e42e8240c3dcc93db390d21537d4` | 未变 |
-| [plain base](https://github.com/ACACIA0047/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit) | `bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04` | `bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04` | 未变 |
+| [plain-2](https://github.com/TheorySwampland/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-2) | `191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70` | `191b4b85a299b0fadb0181a1ca0e2f42c9cc1d70` | 未变 |
+| [plain-3](https://github.com/TheorySwampland/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3) | `3316989107a37777c3e8ab2f5ce5dace73aaca6d` | `22c30e91b9a0c656311c0c6d0c8138de550f2697` | 改变 |
+| [defect](https://github.com/TheorySwampland/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-defect) | `5ceebfcac4bdd2d2cb291f053341d9cd70136b14` | `5ceebfcac4bdd2d2cb291f053341d9cd70136b14` | 未变 |
+| [3.3.10](https://github.com/TheorySwampland/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10) | `3b8e9c6a4a283c0d512ec19b1265506f4a4364e2` | `c50aca2ecf75e2e09581dd04b7b5e7e41f1f1e60` | 改变 |
+| [3.3.2](https://github.com/TheorySwampland/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2) | `2c6597d7d0fa11b1a5e584772db928885493ece1` | `2c6597d7d0fa11b1a5e584772db928885493ece1` | 未变 |
+| [3.3.3](https://github.com/TheorySwampland/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3) | `23258aef69b6900a45ece02b9af2738cbc532ef0` | `cddea08060819f4631daa597518651c7436fb361` | 改变 |
+| [3.3.4](https://github.com/TheorySwampland/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4) | `fa730b1456133c4beb26281f4957300631d178a8` | `fa730b1456133c4beb26281f4957300631d178a8` | 未变 |
+| [3.3.5](https://github.com/TheorySwampland/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5) | `43efe4bf946a04bc3f73f2153750742d778fba7f` | `43efe4bf946a04bc3f73f2153750742d778fba7f` | 未变 |
+| [3.3.6](https://github.com/TheorySwampland/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6) | `dc8d4b617f82f2d5eea9dd7c705aeaa4b5ba2d9e` | `dc8d4b617f82f2d5eea9dd7c705aeaa4b5ba2d9e` | 未变 |
+| [3.3.7](https://github.com/TheorySwampland/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7) | `26c15c789d90de5f2a9f67cd9d0b7b20d00acc6f` | `64be9426de70f020347ce52de34104570dd235ef` | 改变 |
+| [3.3.8](https://github.com/TheorySwampland/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8) | `d80236b1acbbf28b19c963413b7ef8ca7fc0b2c8` | `d80236b1acbbf28b19c963413b7ef8ca7fc0b2c8` | 未变 |
+| [3.3.9](https://github.com/TheorySwampland/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9) | `4df50a6d666eb7bf0b8fe6fdb25cff2f8a3d5dd4` | `3f488938bfbc406d2b9c1e2d6d97617b8cf6aba4` | 改变 |
+| [3.3.1](https://github.com/TheorySwampland/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro) | `cbdecbfe2112e42e8240c3dcc93db390d21537d4` | `cbdecbfe2112e42e8240c3dcc93db390d21537d4` | 未变 |
+| [plain base](https://github.com/TheorySwampland/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit) | `bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04` | `bc5e56f23a2038a2aa6cc7f804ce2fb5a5c00b04` | 未变 |
 
 五个改变、九个未变。子树未变只保存旧读取证据的适用版本，不把旧摘要或局部读取升级为完整证明阅读。其他 unit 全程只读。
 本次接收同样没有为任何 unit 的作者、编号或报告状态赋予额外数学权重。

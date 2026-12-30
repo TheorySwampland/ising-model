@@ -1,6 +1,6 @@
 # 第49批：原输出局部先验密度与双pin完整normalizer支付
 
-Unit **Ising 3.3.9**，2026-10-13 UTC。承接已实际发表的[第48批](batch-48.md)及提交[813ff258](https://github.com/ACACIA0047/ising-model/commit/813ff258be588d98a4890ea5834e329d67759e72)。本批GPL、DGN均已完成唯一指定完整非作者、非盲审查与实际作者接收；root的范围采用各新增0票。**原始三维临界非高斯共形标度极限问题仍OPEN。**
+Unit **Ising 3.3.9**，2026-10-13 UTC。承接已实际发表的[第48批](batch-48.md)及提交[813ff258](https://github.com/TheorySwampland/ising-model/commit/813ff258be588d98a4890ea5834e329d67759e72)。本批GPL、DGN均已完成唯一指定完整非作者、非盲审查与实际作者接收；root的范围采用各新增0票。**原始三维临界非高斯共形标度极限问题仍OPEN。**
 
 ## 1. 原题与本批位置
 

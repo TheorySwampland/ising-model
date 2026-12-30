@@ -4,7 +4,7 @@ Unit **Ising 3.3.10**。原非高斯共形标度极限仍 **OPEN**。
 
 ## 1. 新的已证概率事件
 
-[完整证明](../work/isolated-ri-trajectory-leading-witness.md)强化第51批的条件采样事件。设 D 是由整个过去确定的真实存活域，完整 Gaussian 方差为 V_R，损失 L_D≤ε0V_R；独立新增量 I 的 level 为 θ/R。
+[完整证明](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/isolated-ri-trajectory-leading-witness.md)强化第51批的条件采样事件。设 D 是由整个过去确定的真实存活域，完整 Gaussian 方差为 V_R，损失 L_D≤ε0V_R；独立新增量 I 的 level 为 θ/R。
 
 沿用第51批高势点集合 A_D、固定保留邻点 b_v，以及在加入 I 之前的真实 D 上计算的标记
 \[
@@ -83,4 +83,4 @@ R0=max(2,θ/γ,48/a²)。
 
 **尚未证明该积分达到 V_R 量级。**成功标记 X_D 是预增量二点势乘积，并不自动下界 J_R；四点抵消和单条轨迹内的实际图更新仍须控制。已有有限 restoration-path 证书也不能未经论证替代这里可能不连通的盒内迹。
 
-完整[独审](../msg/isolated-ri-trajectory-leading-witness-independent-review.md)、[来源](../input/batch54-source.json)、[scope](../msg/review-batch54-scope.md)保持这一边界。新方向首先由本稿作者提出，root随后讨论提取与适用范围，作者最终采用Campbell精化；形成者均不贡献独审票。
+完整[独审](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/isolated-ri-trajectory-leading-witness-independent-review.md)、来源、[scope](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/review-batch54-scope.md)保持这一边界。新方向首先由本稿作者提出，root随后讨论提取与适用范围，作者最终采用Campbell精化；形成者均不贡献独审票。

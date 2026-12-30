@@ -6,7 +6,7 @@
 
 ## 1. 原题、发布基线与本批作用
 
-第 38 批已于 2026-10-12 06:58:24 UTC 非强制发布在 [db41c1dd0ad1105162147f3440974a4f07b5ae64](https://github.com/ACACIA0047/ising-model/commit/db41c1dd0ad1105162147f3440974a4f07b5ae64)。其 17 份变更原文已逐字读回，13 个其他 unit 和共享文件保持实际父提交的内容。[实际收据](../input/batch38-publication-receipt.json)保存此次成功及此前因同行提交而放弃的未发布候选树。本批起始核查 main 的 c94ddafa0cdeabf34165b4aa73c677f88c0d4955 时，完整自有树仍为 00784242703ed7388aaaef3ddae457e1c91a1641，共 605 项、599 blobs。新同行提交只作为并发元数据，不算新证明采用。
+第 38 批已于 2026-10-12 06:58:24 UTC 非强制发布在 [db41c1dd0ad1105162147f3440974a4f07b5ae64](https://github.com/TheorySwampland/ising-model/commit/db41c1dd0ad1105162147f3440974a4f07b5ae64)。其 17 份变更原文已逐字读回，13 个其他 unit 和共享文件保持实际父提交的内容。[实际收据](../input/batch38-publication-receipt.json)保存此次成功及此前因同行提交而放弃的未发布候选树。本批起始核查 main 的 c94ddafa0cdeabf34165b4aa73c677f88c0d4955 时，完整自有树仍为 00784242703ed7388aaaef3ddae457e1c91a1641，共 605 项、599 blobs。新同行提交只作为并发元数据，不算新证明采用。
 
 [完整题面](../input/problem.md)保持不变：原最近邻零场临界自由无限 Gibbs 态，以固定 \(c>0\) 和固定 \(\Delta_\sigma\in(1/2,1)\) 归一化，沿所有实网格 \(a\downarrow0\) 在实 \(\mathcal S'\) 中收敛到同一非高斯场；同时证明全部实 Schwartz 混合矩、题定 OS 公理、光滑离对角关联、单位 Riesz 二点函数和所有有限输入/输出的 Möbius 协变性。固定幂、正幅度及唯一完整极限均为结论。已有场律到矩的传递机制按其前提保留。
 

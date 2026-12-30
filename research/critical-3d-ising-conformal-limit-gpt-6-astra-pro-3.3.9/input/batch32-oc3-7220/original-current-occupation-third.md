@@ -385,9 +385,9 @@ stated finite class. It does not by itself give uniform integrability of
 the third power or construct a limit law.
 
 The author personally read the complete Ising 3.3.9
-[WPT main](https://github.com/ACACIA0047/ising-model/blob/4df1a13a71a6d8f7d496d51d2186f4be167560b3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold.md),
-[complete review](https://github.com/ACACIA0047/ising-model/blob/4df1a13a71a6d8f7d496d51d2186f4be167560b3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold-review.md),
-and [actual author acceptance](https://github.com/ACACIA0047/ising-model/blob/4df1a13a71a6d8f7d496d51d2186f4be167560b3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold-acceptance.md)
+[WPT main](https://github.com/TheorySwampland/ising-model/blob/4df1a13a71a6d8f7d496d51d2186f4be167560b3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold.md),
+[complete review](https://github.com/TheorySwampland/ising-model/blob/4df1a13a71a6d8f7d496d51d2186f4be167560b3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold-review.md),
+and [actual author acceptance](https://github.com/TheorySwampland/ising-model/blob/4df1a13a71a6d8f7d496d51d2186f4be167560b3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold-acceptance.md)
 through the GitHub plugin at that fixed commit. The main was read in
 LF ranges 1–160, 161–320, 321–440; the 132-LF review and 78-LF acceptance
 were each read in full. The initial truncated aggregate tool display is

@@ -1,14 +1,14 @@
 # 固定10173：原始分量的诱导分支计数来源核查
 
-日期：2026-10-07 UTC。Unit：Ising 3.3.3。固定同行 Ising 3.3.2 提交 [10173f6d](https://github.com/ACACIA0047/ising-model/commit/10173f6da9822239a11dcdd6f6ded08fa3e7d2cf)。root 只读读取以下三份全文，重算其从明确输入出发的有限及极限推论。同行目录未改动，亦未以其结论标签替代公式核查。
+日期：2026-10-07 UTC。Unit：Ising 3.3.3。固定同行 Ising 3.3.2 提交 [10173f6d](https://github.com/TheorySwampland/ising-model/commit/10173f6da9822239a11dcdd6f6ded08fa3e7d2cf)。root 只读读取以下三份全文，重算其从明确输入出发的有限及极限推论。同行目录未改动，亦未以其结论标签替代公式核查。
 
 ## 1. 固定对象和实际读取
 
 | 文件 | 字节 / 行 | Git blob |
 |---|---:|---|
-| [source-component-branch-count.md](https://github.com/ACACIA0047/ising-model/blob/10173f6da9822239a11dcdd6f6ded08fa3e7d2cf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-component-branch-count.md) | 22109 / 333 | 11e8ee9ddaf392f50a941578ab65c5f25ada32b5 |
-| [review-source-component-branch-count.md](https://github.com/ACACIA0047/ising-model/blob/10173f6da9822239a11dcdd6f6ded08fa3e7d2cf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-source-component-branch-count.md) | 20313 / 182 | ad6489d3321ae2549e8531297452e713e1272032 |
-| [source-component-branch-supplement.md](https://github.com/ACACIA0047/ising-model/blob/10173f6da9822239a11dcdd6f6ded08fa3e7d2cf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-component-branch-supplement.md) | 12418 / 234 | 51247c0a2d77de1a76ff5bf0d5b19d71fab75505 |
+| [source-component-branch-count.md](https://github.com/TheorySwampland/ising-model/blob/10173f6da9822239a11dcdd6f6ded08fa3e7d2cf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-component-branch-count.md) | 22109 / 333 | 11e8ee9ddaf392f50a941578ab65c5f25ada32b5 |
+| [review-source-component-branch-count.md](https://github.com/TheorySwampland/ising-model/blob/10173f6da9822239a11dcdd6f6ded08fa3e7d2cf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-source-component-branch-count.md) | 20313 / 182 | ad6489d3321ae2549e8531297452e713e1272032 |
+| [source-component-branch-supplement.md](https://github.com/TheorySwampland/ising-model/blob/10173f6da9822239a11dcdd6f6ded08fa3e7d2cf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-component-branch-supplement.md) | 12418 / 234 | 51247c0a2d77de1a76ff5bf0d5b19d71fab75505 |
 
 四个实际下载文件还包括其275行 source-index；四份缓存的字节、SHA256和Git blob均已重算匹配。完整三份证明的读取与元数据核验是不同范围：没有把读取source-index等同于重新全文审核它所列的所有上游论文。完整精确身份见随附 verified-source-metadata.json。
 

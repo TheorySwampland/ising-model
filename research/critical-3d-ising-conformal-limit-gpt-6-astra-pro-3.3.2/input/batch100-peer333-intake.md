@@ -1,6 +1,6 @@
 # Ising 3.3.2：2026-10-11 P333 只读接入
 
-本记录由 /root/oct11_peer333 为 Ising 3.3.2 接续任务形成。固定读取提交为 [10ca00b79a25321da9d5e850f9a72963e11e7dde](https://github.com/ACACIA0047/ising-model/commit/10ca00b79a25321da9d5e850f9a72963e11e7dde)。P333、P337 仅作来源读取；本记录不修改它们，也不继承其作者、root 或审者的个人阅读史和独审票。
+本记录由 /root/oct11_peer333 为 Ising 3.3.2 接续任务形成。固定读取提交为 [10ca00b79a25321da9d5e850f9a72963e11e7dde](https://github.com/TheorySwampland/ising-model/commit/10ca00b79a25321da9d5e850f9a72963e11e7dde)。P333、P337 仅作来源读取；本记录不修改它们，也不继承其作者、root 或审者的个人阅读史和独审票。
 
 **判断：P333 增加了原输入 retained 费用支付、同一严格记录公式的参数扩展，以及原两副本自旋与可见臂掩码的响应比较；原 native 正捕获、原 P 完成后的物理响应、任意给定塌缩族的尺度放置和完整共形极限仍未闭合。** 本次完整阅读新增的四份主稿、四份现存全审及三份报告，随后为一个初等尺度集合衔接完整读取 SD/SIE 两组主稿与现存全审。这里只作有边界的正文和来源接入，不签发新的全链独立 PASS。
 
@@ -27,7 +27,7 @@ VSE、SQE/IRI、FVP、CET、SRP、NPF 的旧 P333 工作路径均原样保留。
 
 ## 2. IRM：原输入处此前未付的 retained 标记费现在有界
 
-主稿 [original-input-retention-on-sq-corridors.md](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-input-retention-on-sq-corridors.md) 和 [完整现存审稿](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-input-retention-on-sq-corridors.md)，分别198/95 LF，均全文读完。
+主稿 [original-input-retention-on-sq-corridors.md](https://github.com/TheorySwampland/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-input-retention-on-sq-corridors.md) 和 [完整现存审稿](https://github.com/TheorySwampland/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-input-retention-on-sq-corridors.md)，分别198/95 LF，均全文读完。
 
 这里固定原 SQ 列表的一个固定倍率邻域 \(\mathcal U_D\)。原 source、\(V_u\)、\(\delta_u=(3V_u^2-E X^4)/(2V_u^2)\)、\(c_u=3-2\delta_u\)、四个有序物理标记、原 \(P_u\)、有限 \(N_u=c_uQ_u\)、两色 NS 停止与 ordinary completion 都保留。
 
@@ -56,7 +56,7 @@ LH 最小辅助命中质量的正下界和这一终端 fresh-spin 预测的小�
 
 ## 3. CC：明确了一个仍未付的跨图预测正部
 
-主稿 [conditional-completion-and-unpaid-prediction-contrast.md](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditional-completion-and-unpaid-prediction-contrast.md) 和 [完整现存审稿](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-conditional-completion-and-unpaid-prediction-contrast.md)，分别91/69 LF，均全文读完。这里的 PASS 仅接受其作为有明确未解项的检查点。
+主稿 [conditional-completion-and-unpaid-prediction-contrast.md](https://github.com/TheorySwampland/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditional-completion-and-unpaid-prediction-contrast.md) 和 [完整现存审稿](https://github.com/TheorySwampland/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-conditional-completion-and-unpaid-prediction-contrast.md)，分别91/69 LF，均全文读完。这里的 PASS 仅接受其作为有明确未解项的检查点。
 
 定义每个实际图 \(H\) 上新抽自由零场自旋的归一化预测/剩余方差 \(Q_H(B),W_H(B)\)。终端 \(q_\tau\) 的条件期望 \(Z_k=E_P[q_\tau\mid\mathcal F_k]\) 有标准 bounded Doob 预算，故对 pathwise 总质量至多 \(K\) 的原 completed weights，\(\sum a_k Z_k\) 很小。但 \(Z_k\) 并不等于 \(Q_{H_k}(E_k)\)。
 
@@ -75,7 +75,7 @@ E_P\sum_k a_kQ_{H_k}(E_k)
 
 ## 4. GRC：同一严格记录公式的扩参及高clock误差
 
-主稿 [susceptibility-growth-and-completed-clock-powers.md](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-growth-and-completed-clock-powers.md) 和 [完整现存审稿](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-susceptibility-growth-and-completed-clock-powers.md)，分别369/137 LF，均全文读完。旧 raw main367 LF加两行 publication prefix 的历史明确保留。
+主稿 [susceptibility-growth-and-completed-clock-powers.md](https://github.com/TheorySwampland/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-growth-and-completed-clock-powers.md) 和 [完整现存审稿](https://github.com/TheorySwampland/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-susceptibility-growth-and-completed-clock-powers.md)，分别369/137 LF，均全文读完。旧 raw main367 LF加两行 publication prefix 的历史明确保留。
 
 GRC 没有新证更强的磁化率增长。它使用旧全尺度 \(\chi_N\ge cN^{4/3}\) 和旧 \(\limsup\log\chi_N/\log N\ge3/2\)，把与 SD 完全相同的严格记录公式扩展到固定 \(0<\eta<3/2\)。关键补项是原点：将该记录比较取 \(r=1\)，取得同一 selected \(R\) 上 \(\lambda_R\ge c_\eta R^\eta\)，从而正确处理 \(\eta>1\) 时 \(G(0)=1\) 的包络。
 
@@ -103,7 +103,7 @@ q<2+\frac{2\eta}{3-2\eta}.
 
 ## 5. VSR：确实涉及原自旋，但保留实际臂概率系数
 
-主稿 [original-spin-response-on-visible-domain-arms.md](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-spin-response-on-visible-domain-arms.md) 和 [完整现存审稿](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-spin-response-on-visible-domain-arms.md)，分别220/150 LF，均全文读完。
+主稿 [original-spin-response-on-visible-domain-arms.md](https://github.com/TheorySwampland/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-spin-response-on-visible-domain-arms.md) 和 [完整现存审稿](https://github.com/TheorySwampland/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-spin-response-on-visible-domain-arms.md)，分别220/150 LF，均全文读完。
 
 在原无权独立两副本 \(\eta=\mu\otimes\mu\) 下，\(D\) 保留两副本各自同色的边；不是 equal-overlap 图。\(I_{v,L}\) 是原四颜色图的立方体臂事件，\(a_L=E_\eta I_{v,L}\downarrow\Theta\)。
 
@@ -125,7 +125,7 @@ E_\eta[X_wY_{w,L}]\ge a_LV_w,\qquad E_\eta Y_{w,L}^2\ge a_L^2V_w .
 
 **状态：本接入作者的推论，待 root 检查；不是又一份已刊定理或独立全审票。**
 
-为核对这个衔接，另行全文读取 [SD main358 LF](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/scale-density.md)、[SD现存review65 LF](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/scale-density-review.md)、[SIE main499 LF](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-original-gaussian-scales-and-positive-initial-overlap.md)、[SIE现存review188 LF](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-selected-original-gaussian-scales-and-positive-initial-overlap.md)。实际确认 SD9/16/19、SIE24 与 GRC1/3 的 \(\Xi\)、\(s_j\)、起始索引0、严格运行最大值以及半开实区间全部相同。
+为核对这个衔接，另行全文读取 [SD main358 LF](https://github.com/TheorySwampland/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/scale-density.md)、[SD现存review65 LF](https://github.com/TheorySwampland/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/scale-density-review.md)、[SIE main499 LF](https://github.com/TheorySwampland/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-original-gaussian-scales-and-positive-initial-overlap.md)、[SIE现存review188 LF](https://github.com/TheorySwampland/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-selected-original-gaussian-scales-and-positive-initial-overlap.md)。实际确认 SD9/16/19、SIE24 与 GRC1/3 的 \(\Xi\)、\(s_j\)、起始索引0、严格运行最大值以及半开实区间全部相同。
 
 取同一固定序列
 \[

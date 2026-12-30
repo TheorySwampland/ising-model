@@ -2,11 +2,11 @@
 
 日期：2026-10-09 UTC。**SA、HC 两份完整数学稿均已通过独立非作者审阅；本文件初次写入时尚未发布。原始 O1–O5 全部开放。**
 
-本批接续 [P32](ns-guarded-information-ceiling-2026-10-09.md) 的原 NS 实际 source-information 路线。P32 已证明 covariance guard 下整段成本有限，并给出同一 H 假设族上的尺度对数上界。本批进一步支付两个明确部分：不增加 H 假设的目标邻接源抵消成本，以及同一 H 假设族上高原始目标相关区域的完整历史成本。后者在假设的 deficit collapse 情形下趋于零，并覆盖原 CR 中不要求目标邻接的全部源抵消查询及一类一般多源配置。
+本批接续 [P32](../../../../core-occupation/p32-intake/sources/output/ns-guarded-information-ceiling-2026-10-09.md) 的原 NS 实际 source-information 路线。P32 已证明 covariance guard 下整段成本有限，并给出同一 H 假设族上的尺度对数上界。本批进一步支付两个明确部分：不增加 H 假设的目标邻接源抵消成本，以及同一 H 假设族上高原始目标相关区域的完整历史成本。后者在假设的 deficit collapse 情形下趋于零，并覆盖原 CR 中不要求目标邻接的全部源抵消查询及一类一般多源配置。
 
 ## 1. 原始问题、已有成果与未完成项
 
-[原问题](../input/problem.md) 要求对实际三维最近邻临界零场 Ising 模型找到固定 \(\Delta_\sigma\) 和常数 c，使
+原问题 要求对实际三维最近邻临界零场 Ising 模型找到固定 \(\Delta_\sigma\) 和常数 c，使
 \[
  \Phi_a(f)=c\,a^{3-\Delta_\sigma}
        \sum_{x\in\mathbb Z^3}\sigma_x f(ax)
@@ -21,13 +21,13 @@
 | O4：全套 OS、欧氏不变性及 clustering | 归一化切向极限已有直接欧氏对称、全平面反射正性论证 | 规定完整场尚未构造，全目标的合取尚未建立 |
 | O5：分离点光滑层级、归一化 S2、全部 Möbius 协变 | 归一化切向极限已有分离解析矩代表 | 未证明规定固定幂场的特殊共形协变及完整层级 |
 
-详见 [当前计划](../input/research-plan.json)。条件定理、局部核算、改策略后的记录法、有限图回归和独立审阅标签，均不能替代上述最终义务。
+详见 [当前计划](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json)。条件定理、局部核算、改策略后的记录法、有限图回归和独立审阅标签，均不能替代上述最终义务。
 
-各 unit 地位平等。开始接续时的 [13-unit 只读图谱](../work/continuation-frontier-p26-2026-10-08.md) 及 [P32 有界导航](../input/peer-audits/p32-bounded-peer-navigation.md.txt) 保留各自实际阅读范围。本批对 .3.3.2 的 TIP 作有界但完整的指定来源接入，不声称重新全文审计所有 unit 或所有后续提交。
+各 unit 地位平等。开始接续时的 [13-unit 只读图谱](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/continuation-frontier-p26-2026-10-08.md) 及 [P32 有界导航](../../../../core-occupation/p32-intake/sources/input/peer-audits/p32-bounded-peer-navigation.md.txt) 保留各自实际阅读范围。本批对 .3.3.2 的 TIP 作有界但完整的指定来源接入，不声称重新全文审计所有 unit 或所有后续提交。
 
 ## 2. 第一项支付：原 NS 的目标邻接源抵消 sector
 
-完整稿：[SA](../work/ns-source-annihilation-information.md)，244 LF。沿原 NS 和原 CR 观察时间 \(\nu\)，保留完整 Gaussian 四标记、原 target prior 与实际密度
+完整稿：[SA](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-annihilation-information.md)，244 LF。沿原 NS 和原 CR 观察时间 \(\nu\)，保留完整 Gaussian 四标记、原 target prior 与实际密度
 \[
  R_{1,k}=\frac{g_{H_k}(S_{1,k}\triangle xy)}
                     {g_{H_k}(S_{1,k})G_0(x,y)}.
@@ -55,7 +55,7 @@
 
 ## 3. 第二项支付：高原始协方差目标承载的完整历史
 
-完整稿：[HC](../work/ns-high-covariance-target-information.md)，318 LF。定义原完整 Gaussian 的
+完整稿：[HC](../../../../minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-high-covariance-target-information.md)，318 LF。定义原完整 Gaussian 的
 \[
  a_R=\Theta_R/R^3,\qquad
  \pi_R(x,y)=w_xw_yG_0(x,y)/V_R,\qquad
@@ -101,7 +101,7 @@ P32 的 GI 已在任意实际 terminal covariance 至少为 \(\rho G_0\) 的原�
 
 ## 4. 磁饱和来源与趋于零的实际成本
 
-既有 [磁饱和稿](../work/magnetic-saturation-mesoscopic-defect.md) 的通用式 (6) 是
+既有 [磁饱和稿](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-saturation-mesoscopic-defect.md) 的通用式 (6) 是
 \[
  \delta_w\ge\frac{3V_w}{4W_w^2}.
 \]
@@ -188,9 +188,9 @@ TIP 固定来源 commit 为 1234c931550c853691e306f335d25ef4360f3d4b。其 .3.3.
 
 TIP 确实已证明新的 first-priority 记录法、proper shifted laws、critical passage 及源质量恒等式。SA 的次应用使用它的独立记录法和 empty-or-pair 不变量，得到整个 source-annihilation sector 的 guarded 常数支付；无 guard 的 normalized overlap local-TV 至多 12，对应 overlap transverse 部分至多 24。这个 24 不是 TIP 的完整 transverse occupation 上界。原 CR 的 capture 不因初始 currents 相同就转移给 TIP。HC 的主证明不依赖 TIP，也不依赖 SA。
 
-本批 [完整独立审阅](../work/review-p33-information-payments.md) 共 117 LF，[审阅身份与范围](../input/peer-audits/p33-proof-review.json) 共 321 LF，逐一覆盖 SA1–21、HC1–29、全部未编号推论、critical passage 和源使用边界。两稿作者均为 root、native；唯一非作者审阅者为 p26_review。没有数学或来源措辞修订。审阅、作者检查、文件 hash、结构 checker 和发布回读各记实际完成事实，不互相替代。
+本批 [完整独立审阅](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p33-information-payments.md) 共 117 LF，[审阅身份与范围](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p33-proof-review.json) 共 321 LF，逐一覆盖 SA1–21、HC1–29、全部未编号推论、critical passage 和源使用边界。两稿作者均为 root、native；唯一非作者审阅者为 p26_review。没有数学或来源措辞修订。审阅、作者检查、文件 hash、结构 checker 和发布回读各记实际完成事实，不互相替代。
 
-Root 本批 primary 阅读为官方 Newman–Wu v3 的 weighted-Ising 概述、Definition 6、Theorem 7 陈述及完整 Proposition 13 product 论证，以及 ADS v3、ADC v4 的明确指定片段。没有声称全文审计这些论文，没有把同行或作者的 primary 阅读归给独立审阅者。具体范围、原始不可变身份与历史账本保存在 [P33 总来源记录](../input/sources/p33-source-information-payments.json) 及其链接记录。
+Root 本批 primary 阅读为官方 Newman–Wu v3 的 weighted-Ising 概述、Definition 6、Theorem 7 陈述及完整 Proposition 13 product 论证，以及 ADS v3、ADC v4 的明确指定片段。没有声称全文审计这些论文，没有把同行或作者的 primary 阅读归给独立审阅者。具体范围、原始不可变身份与历史账本保存在 [P33 总来源记录](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/p33-source-information-payments.json) 及其链接记录。
 
 ## 8. 远端连续性、验证与发布状态
 
@@ -198,7 +198,7 @@ Root 本批 primary 阅读为官方 Newman–Wu v3 的 weighted-Ising 概述、D
 
 只写 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro。每次内容提交和 receipt 提交都须重新读取真正远端父提交，检查 own subtree 和逐文件旧 blob，基于其完整 tree 创建提交，以 expected head 非 force 推进 main。不能用本地物化快照伪造 parent，不能覆盖相同 unit 的并发成果，不能复跑历史集成或 receipt 脚本。
 
-本内容的数学证明无需数值、枚举或模拟程序。结构验证已通过：1281 个 canonical 文件、114 个当前记录、235 个 claim、65 个 source；764 个当前来源路径及 759 个 blob pin，3028 个本地 Markdown 链接、498 个 Markdown 文件，661 条依赖边、840 个声明路径，13 个负控制、10 组／46 项精确恢复材料。它只检查声明依赖、固定源字节、实际文件与链接、负例和恢复组，不构成证明。验证结果已写入 [机器记录](ns-high-covariance-information-payments-2026-10-09.json)；内容提交、逐文件 immutable readback、全树差异和后续 receipt 状态只按实际发生的结果登记。
+本内容的数学证明无需数值、枚举或模拟程序。结构验证已通过：1281 个 canonical 文件、114 个当前记录、235 个 claim、65 个 source；764 个当前来源路径及 759 个 blob pin，3028 个本地 Markdown 链接、498 个 Markdown 文件，661 条依赖边、840 个声明路径，13 个负控制、10 组／46 项精确恢复材料。它只检查声明依赖、固定源字节、实际文件与链接、负例和恢复组，不构成证明。验证结果已写入 [机器记录](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-high-covariance-information-payments-2026-10-09.json)；内容提交、逐文件 immutable readback、全树差异和后续 receipt 状态只按实际发生的结果登记。
 
 紧邻集成前的再次只读核查 main 为 c09e02d03b9eaff525c1b4a86efbad2700c62493（02:48:52 UTC），own subtree 仍与上述 P32 receipt 完全相同。首次集成在写入前发现报告名与旧报告重名，零文件变更后改用本批独立名称；旧报告未覆盖。最终新增 13 个文件，数学正文与完整审阅字节均保持冻结身份。
 

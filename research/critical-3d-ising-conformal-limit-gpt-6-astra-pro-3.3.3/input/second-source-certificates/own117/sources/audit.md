@@ -1,6 +1,6 @@
 # TGT 与 SEP 来源、冻结和阅读审计
 
-Ising 3.3.3 · 2026-10-09 UTC。本文件是root的来源与整合记录，不增加数学独审票。[第117批报告](../output/continuation-source-tails-and-endpoint-query-payment-2026-10-09.md)采用TGT1–17和SEP1–9，均包括未编号推导、限序、例子及适用范围；两项完整非作者结论都是PASS、零必修。原始联合目标仍OPEN。
+Ising 3.3.3 · 2026-10-09 UTC。本文件是root的来源与整合记录，不增加数学独审票。[第117批报告](../../../../output/continuation-source-tails-and-endpoint-query-payment-2026-10-09.md)采用TGT1–17和SEP1–9，均包括未编号推导、限序、例子及适用范围；两项完整非作者结论都是PASS、零必修。原始联合目标仍OPEN。
 
 ## 冻结原件和首次接触
 
@@ -8,7 +8,7 @@ TGT新证明唯一作者为root。retained在冻结前核对了root已提供的�
 
 SEP新证明作者为NI；root仅任务与来源导航，无新增证明步骤。作者125+404 LF于07:53:27终核，native于07:56:03首次取得冻结原文。完整审稿135 LF和元数据773 LF于08:08:25/28创建，08:08:38核同四件、08:08:51完成两审件全文重读，PASS、零必修。native为上游QVL作者、NI为上游QVL审者；这不构成SEP共同作者，也不增加任何祖先的独审票。
 
-root已完整读TGT四件1154 LF（08:20:03完成）和SEP四件1437 LF（08:12:14完成），总2591 LF。八件的完整字符串、UTF-8字节、LF、SHA256及Git blob身份保存于[冻结档案](source-tail-endpoint-intake/frozen-manuscripts.json)和[身份账](source-tail-endpoint-intake/source-identities.json)。四个canonical正文只在标题后插入导航；逆删须精确恢复冻结原文，所有显示公式逐字相同。历史candidate说明保留，不改写为后来时态。
+root已完整读TGT四件1154 LF（08:20:03完成）和SEP四件1437 LF（08:12:14完成），总2591 LF。八件的完整字符串、UTF-8字节、LF、SHA256及Git blob身份保存于[冻结档案](../../../source-tail-endpoint-intake/frozen-manuscripts.json)和[身份账](../../../source-tail-endpoint-intake/source-identities.json)。四个canonical正文只在标题后插入导航；逆删须精确恢复冻结原文，所有显示公式逐字相同。历史candidate说明保留，不改写为后来时态。
 
 ## 底层来源与精确读取范围
 
@@ -26,6 +26,6 @@ SEP在真正剩余自由图上保留非负端点贡献，借已有精确单边ti
 
 ## 未独审卡与发布边界
 
-[NI的B15卡](peer-audits/batch15-magnetic-intake-2026-10-09/b15-magnetic-response-and-actual-query-scope.md)与[来源账](peer-audits/batch15-magnetic-intake-2026-10-09/source-and-freeze.json)原样安装。root只全文读这两件213 LF卡；NI底层MR/LC正文及旧完整审稿1419 LF、来源记录309 LF和ADS选段不转成root阅读。卡§3有限前缀组合明确未独审，既非TGT/SEP前提也无新票；§4上界证书的计算不转写成实际费用下界。
+[NI的B15卡](../../../peer-audits/batch15-magnetic-intake-2026-10-09/b15-magnetic-response-and-actual-query-scope.md)与[来源账](../../../peer-audits/batch15-magnetic-intake-2026-10-09/source-and-freeze.json)原样安装。root只全文读这两件213 LF卡；NI底层MR/LC正文及旧完整审稿1419 LF、来源记录309 LF和ADS选段不转成root阅读。卡§3有限前缀组合明确未独审，既非TGT/SEP前提也无新票；§4上界证书的计算不转写成实际费用下界。
 
-[第116批实际收据](publication-batch116.json)仅记录已发生的提交、完整正文回读和未声明叶保留。新批以最新实际main为父，三个旧索引只插入本批段落；其余同unit与所有peer叶逐项保留。所有冻结作者/审者字符串保持原样。只运行root自写文本身份、路径和Git行政操作，无数学程序、枚举、收到的helper或shell；未读AGENTS2。发布前对象不声称未来CAS或不可变提交正文回读已发生。
+[第116批实际收据](../../../publication-batch116.json)仅记录已发生的提交、完整正文回读和未声明叶保留。新批以最新实际main为父，三个旧索引只插入本批段落；其余同unit与所有peer叶逐项保留。所有冻结作者/审者字符串保持原样。只运行root自写文本身份、路径和Git行政操作，无数学程序、枚举、收到的helper或shell；未读AGENTS2。发布前对象不声称未来CAS或不可变提交正文回读已发生。

@@ -80,7 +80,7 @@ g_m(|x|_1e_1)\le g_m(x)\le g_m(|x|_\infty e_1),
 \tag{6}
 \]
 
-One can obtain (6) from the standard finite-volume MMS inequality by adding a positive term \(\varepsilon\sum_x\phi_x^4\) to the massive Gaussian action, letting \(\varepsilon\downarrow0\) in each finite Dirichlet box symmetric under the comparison reflection, and then increasing those boxes. The finite-volume limit is dominated by the integrable massive Gaussian density. The resulting Dirichlet Green kernels increase to (1), by the killed-walk representation. This avoids assuming that a Gaussian single-site density satisfies the stronger-than-Gaussian integrability hypothesis in one formulation of MMS. The primary MMS statement and its geometric comparisons are recorded in [Aizenman–Duminil-Copin, Section 5.1](https://arxiv.org/abs/1912.07973v4), with the [exact TeX archived locally](../input/arxiv/1912.07973v4/source/4D_triviality_June_2021_final.tex).
+One can obtain (6) from the standard finite-volume MMS inequality by adding a positive term \(\varepsilon\sum_x\phi_x^4\) to the massive Gaussian action, letting \(\varepsilon\downarrow0\) in each finite Dirichlet box symmetric under the comparison reflection, and then increasing those boxes. The finite-volume limit is dominated by the integrable massive Gaussian density. The resulting Dirichlet Green kernels increase to (1), by the killed-walk representation. This avoids assuming that a Gaussian single-site density satisfies the stronger-than-Gaussian integrability hypothesis in one formulation of MMS. The primary MMS statement and its geometric comparisons are recorded in [Aizenman–Duminil-Copin, Section 5.1](https://arxiv.org/abs/1912.07973v4), with the [exact TeX archived locally](../input/arxiv/1912.07973v4/README.md).
 
 ## Fixed covariance and mirror positivity
 
@@ -193,7 +193,7 @@ B_{R_j}:=\sum_{|x|_\infty\le R_j}G(x)^2
 
 ## The unsimplified reflected inequality
 
-The construction also satisfies the original reflected sum used in [Duminil-Copin–Panis, Theorem 1.2](https://arxiv.org/abs/2404.05700v2), rather than only its consequence (15). The [archived source](../input/arxiv/2404.05700v2/source/mainv3.tex) labels that theorem `prop: intermediate step lower bound`. Let \(\mathcal R_n(x_1,x_2,x_3)=(2n-x_1,x_2,x_3)\), and define
+The construction also satisfies the original reflected sum used in [Duminil-Copin–Panis, Theorem 1.2](https://arxiv.org/abs/2404.05700v2), rather than only its consequence (15). The [archived source](../input/arxiv/2404.05700v2/README.md) labels that theorem `prop: intermediate step lower bound`. Let \(\mathcal R_n(x_1,x_2,x_3)=(2n-x_1,x_2,x_3)\), and define
 
 \[
 D_n(G)=\sum_{\substack{x,y\in[-n,n]^3\cap\mathbb Z^3\\y\sim x}}

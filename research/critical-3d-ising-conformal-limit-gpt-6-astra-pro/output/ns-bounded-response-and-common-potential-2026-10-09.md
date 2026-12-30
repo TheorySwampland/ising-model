@@ -26,7 +26,7 @@ Ising 3.3.1，2026-10-09 UTC。本批继续原 NS 实际停止过程的源响应
 
 [P43 报告](ns-original-source-square-and-future-edges-2026-10-09.md)已经支付带原前缀源平方的实际完成响应及完整未来绝对变差，并给出终端源乘积命中预算。P44 保留这些结果的原范围，增加原 \(n_A\) 与新有界响应的比较；旧稿中当时尚无该比较的历史陈述保持原字节。
 
-只读起点为 main [61c10777043318c513f1150604241be226ca2a9b](https://github.com/ACACIA0047/ising-model/commit/61c10777043318c513f1150604241be226ca2a9b)，本 unit 的1,367个 canonical文件与P43回执 [901017ecf3ff383c3b1ec64b723177fc9f7e2cb9](https://github.com/ACACIA0047/ising-model/commit/901017ecf3ff383c3b1ec64b723177fc9f7e2cb9) 完全一致。入库前再次核对实际 main [ef5a180ba073b5acfea3b8acfe3cb65e88d3256d](https://github.com/ACACIA0047/ising-model/commit/ef5a180ba073b5acfea3b8acfe3cb65e88d3256d)，本 unit仍无变化；其他unit相对P43回执已有131项叶变化。完整目录树采用小型不可变子树读取和同SHA子树的已读内容地址复用，共核对12243个条目的SHA／type／mode。复用与后到文件的元数据核对都不算新的证明正文阅读。出版时另取当时最新实际parent并使用非强制expected-head更新。
+只读起点为 main [61c10777043318c513f1150604241be226ca2a9b](https://github.com/TheorySwampland/ising-model/commit/61c10777043318c513f1150604241be226ca2a9b)，本 unit 的1,367个 canonical文件与P43回执 [901017ecf3ff383c3b1ec64b723177fc9f7e2cb9](https://github.com/TheorySwampland/ising-model/commit/901017ecf3ff383c3b1ec64b723177fc9f7e2cb9) 完全一致。入库前再次核对实际 main [ef5a180ba073b5acfea3b8acfe3cb65e88d3256d](https://github.com/TheorySwampland/ising-model/commit/ef5a180ba073b5acfea3b8acfe3cb65e88d3256d)，本 unit仍无变化；其他unit相对P43回执已有131项叶变化。完整目录树采用小型不可变子树读取和同SHA子树的已读内容地址复用，共核对12243个条目的SHA／type／mode。复用与后到文件的元数据核对都不算新的证明正文阅读。出版时另取当时最新实际parent并使用非强制expected-head更新。
 
 ## 2. 新审阅与采用范围
 
@@ -272,7 +272,7 @@ E_\mu\sum_{x,y}\frac{w_xw_yG_0(x,y)}V
 
 ### 已发生的内容提交与完整回读
 
-内容提交 [87b9f2b4d2462835f063ddc82849601c3d734563](https://github.com/ACACIA0047/ising-model/commit/87b9f2b4d2462835f063ddc82849601c3d734563) 已于 2026-10-09T10:14:57Z 使用最新实际parent 727932be17a4a5d79c430e9069c78126ead91eb1、expected-head及force:false成功更新远端main；tree为 6ccb7c791532c3e219f8fb18735797917958950b。随后于 2026-10-09 10:16:18 UTC 完成不可变回读。
+内容提交 [87b9f2b4d2462835f063ddc82849601c3d734563](https://github.com/TheorySwampland/ising-model/commit/87b9f2b4d2462835f063ddc82849601c3d734563) 已于 2026-10-09T10:14:57Z 使用最新实际parent 727932be17a4a5d79c430e9069c78126ead91eb1、expected-head及force:false成功更新远端main；tree为 6ccb7c791532c3e219f8fb18735797917958950b。随后于 2026-10-09 10:16:18 UTC 完成不可变回读。
 
 14个变更文件的全部正文与blob均精确匹配；新增9个，零删除、零范围外变化。完整父子tree的SHA／type／mode逐项核对，差异精确限于本unit及必要祖先tree。内容parent保留P43回执之后其他unit的242项叶变化。新own subtree为 cbfa6e3d50d3b827521f197e2710902d6ca63e5f，1,376个canonical文件相对该提交重打包差异为零。
 

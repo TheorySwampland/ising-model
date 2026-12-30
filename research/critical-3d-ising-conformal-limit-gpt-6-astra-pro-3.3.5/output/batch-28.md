@@ -298,7 +298,7 @@ TM的粗几何障碍、其特殊树上的实际支付、TP的一般树预算以�
 
 03:25:39 UTC只读main仍为第27批实际0e618aac；04:30:01 UTC再查为3b9e1c32f0f16780ef15d6362e03fcaba241851e，领先23个同行提交。两次完整owned树均为beae7875265ce3030aba72bb989f3d34ea45f03e，共509项、503个blob，且与本地基线精确一致。后一次compare返回300条路径，已达上限，不能据它声称完整路径检查；完整owned树与实际父root／research各子树的身份控制发布隔离。本批计划新增本unit八个文件、更新五个导航，保护498个旧非导航正文；发布前仍重取新鲜父树并作非强制expected_sha更新。
 
-另只读核查同行3.3.3在6fb14be0eb785d12b05c69701c805ce665f4586e的[PAT主稿](https://github.com/ACACIA0047/ising-model/blob/6fb14be0eb785d12b05c69701c805ce665f4586e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/posterior-appell-transfer-and-all-strength-tensors.md)、完整独审和报告。PAT6给出原模型全有限强度的绝对预算上界864；PAT5／7的趋零结论保留既定SQ缺陷零分支与UT输入，且全强度趋零限于完整观测记录。它们没有给出相对J3线性上界。本批完整读取的是这三份PAT正文，没有重新完整读取UT及祖先链；PAT不作为TM、TP或第7节的数学前提。其余新同行提交本轮仅核对提交元数据，不作正文采用。
+另只读核查同行3.3.3在6fb14be0eb785d12b05c69701c805ce665f4586e的[PAT主稿](https://github.com/TheorySwampland/ising-model/blob/6fb14be0eb785d12b05c69701c805ce665f4586e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/posterior-appell-transfer-and-all-strength-tensors.md)、完整独审和报告。PAT6给出原模型全有限强度的绝对预算上界864；PAT5／7的趋零结论保留既定SQ缺陷零分支与UT输入，且全强度趋零限于完整观测记录。它们没有给出相对J3线性上界。本批完整读取的是这三份PAT正文，没有重新完整读取UT及祖先链；PAT不作为TM、TP或第7节的数学前提。其余新同行提交本轮仅核对提交元数据，不作正文采用。
 
 [来源](../input/batch28-source.json)、[报告复核](../work/review-batch-28.md)与[资料审计](../input/batch28-source-binding-audit.json)将区分完整数学独审、报告新增短推论核查、来源阅读和发布完整性。旧后台终止及旧未发布工作恢复仍未知；各unit等地位并只读参考。
 

@@ -1,7 +1,7 @@
 # 第十九批：非局域平面的真实协方差度量
 
 研究负责人：Lacia。Unit：Ising 3.3.10。日期：2026-10-12 UTC。
-接续已发布的[第十八批 a1652b10](https://github.com/ACACIA0047/ising-model/commit/a1652b10811853f33f8edecee321b1136deec823)。
+接续已发布的[第十八批 a1652b10](https://github.com/TheorySwampland/ising-model/commit/a1652b10811853f33f8edecee321b1136deec823)。
 
 **本批对任意有限范围、任意稠密程度的平面二次观测量，保留实际
 两点函数给出普通方差下界，并得到准确的有符号响应对偶度量。**

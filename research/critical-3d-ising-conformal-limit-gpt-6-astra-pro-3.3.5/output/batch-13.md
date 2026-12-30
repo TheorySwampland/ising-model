@@ -3,7 +3,7 @@
 日期：2026-10-08。研究单元：
 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5。
 本批从固定 main
-[70e34b605c38eb19655a9b235adc11d8d1caf010](https://github.com/ACACIA0047/ising-model/tree/70e34b605c38eb19655a9b235adc11d8d1caf010)
+[70e34b605c38eb19655a9b235adc11d8d1caf010](https://github.com/TheorySwampland/ising-model/tree/70e34b605c38eb19655a9b235adc11d8d1caf010)
 接续，第十二批数学与发布记录均保持。
 全部研究仍针对 [原完整题面](../input/problem.md)。
 
@@ -499,7 +499,7 @@ ST 的红外包络下界明确只在充分大 \(N\) 成立，
 未发现可以据此宣布原题已解的理由。
 
 发布前另固定读取 main
-[33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a](https://github.com/ACACIA0047/ising-model/tree/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a)。
+[33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a](https://github.com/TheorySwampland/ising-model/tree/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a)。
 该快照相对本批起点有 116 项其他路径 blob 变化，本单元原有 210 项均保持；
 这只是该次快照计数，最终并发保全量另记发布回执。
 [晚期筛查记录](../input/batch13-late-screen.md) 分别保存四份相关材料的读取范围。

@@ -4,7 +4,7 @@
 
 ## 1. 开始时先核对远端
 
-第二十一批数学提交为 e8976f96589cc0e1b0c1a08493aaf17ca8022faf，实际收据提交为 ce8a234db67983e3407ae4cd3a47b76c571f28b7；21 个数学批次变更文件和收据都已经从各自固定提交完整取回并比较原字节。第二十一批首次 prepared commit 的 ref 更新错误和随后在新实际 parent 上重建的经过，保留在其 [真实发布收据](../output/publication-batch21.json)，没有把失败响应推断为成功。
+第二十一批数学提交为 e8976f96589cc0e1b0c1a08493aaf17ca8022faf，实际收据提交为 ce8a234db67983e3407ae4cd3a47b76c571f28b7；21 个数学批次变更文件和收据都已经从各自固定提交完整取回并比较原字节。第二十一批首次 prepared commit 的 ref 更新错误和随后在新实际 parent 上重建的经过，保留在其 [真实发布收据](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/publication-batch21.json)，没有把失败响应推断为成功。
 
 第二十二批先只读取得 main ref、其对应 commit 及真实 recursive tree：
 
@@ -20,7 +20,7 @@
 
 ## 2. 各现有 unit 的同级差分核对
 
-完整原始接续的逐 unit 目标与成果审读见 [第二十批全 unit 核查](remote-main-unit-audit-batch20.md)，后续准确采用边界见 [第二十一批 intake](remote-main-intake-batch21.md) 及其发布前补读。没有将本轮未重读的全部旧证明说成重新完成全文审查。
+完整原始接续的逐 unit 目标与成果审读见 [第二十批全 unit 核查](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/remote-main-unit-audit-batch20.md)，后续准确采用边界见 [第二十一批 intake](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/remote-main-intake-batch21.md) 及其发布前补读。没有将本轮未重读的全部旧证明说成重新完成全文审查。
 
 | 现有 unit 目录简称 | 上批收据叶数 | 本次 main 叶数 | 本次差分路径 | 此次处理 |
 |---|---:|---:|---:|---|
@@ -42,7 +42,7 @@
 
 ## 3. 原题和已经取得的结构
 
-完整固定题面 [problem.md](problem.md) 本轮重新全文读过。需证明指定 \(\mathbb Z^3\) 最近邻、零场、临界自由极限态存在固定 \(c>0\) 与 \(\Delta_\sigma\in(1/2,1)\)，使
+完整固定题面 problem.md 本轮重新全文读过。需证明指定 \(\mathbb Z^3\) 最近邻、零场、临界自由极限态存在固定 \(c>0\) 与 \(\Delta_\sigma\in(1/2,1)\)，使
 \[
  \Phi_a(f)=c\,a^{3-\Delta_\sigma}\sum_{x\in\mathbb Z^3}\sigma_xf(ax)
 \]

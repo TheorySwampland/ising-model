@@ -2,7 +2,7 @@
 
 Date: 2026-10-06. **Verdict: accepted as stated.** I read all 595 lines of the frozen author manuscript and independently checked the complete current weights, source normalizers, conditional expectations, limiting measures, cube geometry, and remaining scale issue. The bounded boundary likelihood and the all-walk conditional identity hold under the stated finite hypotheses. The actual critical IIC passage, qualitative \(L^2\) limit, orthogonal annular budget, full support of the finite odd cut, and finite-cut \(\chi^2\) pairing are valid. They do not supply a first-order spatial response estimate.
 
-The reviewed object is [boundary-parity-source-martingale.md](boundary-parity-source-martingale.md).
+The reviewed object is [boundary-parity-source-martingale.md](../../../../../work/boundary-parity-source-martingale.md).
 
 | Property | Frozen value |
 | --- | --- |
@@ -149,7 +149,7 @@ Nonnegativity makes this argument valid before integrability has been establishe
 
 ## 3. The actual IIC conditional law is obtained from local identities
 
-The passage to infinite volume is made in the prescribed homogeneous nearest-neighbor critical state on \(\mathbb Z^3\). It does not assert finite-volume-uniform mixing for arbitrary graphs. The local source-channel theorem already established in [local-odd-cluster-source-channel.md](local-odd-cluster-source-channel.md) supplies the finite-count local convergence and \(r_P\to1\) in author (22), uniformly for a fixed odd number of escaping ports. I previously read and reviewed that complete proof; it does not require mutual separation among the remote ports.
+The passage to infinite volume is made in the prescribed homogeneous nearest-neighbor critical state on \(\mathbb Z^3\). It does not assert finite-volume-uniform mixing for arbitrary graphs. The local source-channel theorem already established in local-odd-cluster-source-channel.md supplies the finite-count local convergence and \(r_P\to1\) in author (22), uniformly for a fixed odd number of escaping ports. I previously read and reviewed that complete proof; it does not require mutual separation among the remote ports.
 
 For fixed \(W\), take a bounded internal function \(U\) and an exterior cylinder function \(V\). The finite identity to pass is
 
@@ -470,11 +470,11 @@ The author's comparison with existing unit work is accurate. I reread the indica
 
 | Existing object | Result already present | Role in the reviewed manuscript |
 | --- | --- | --- |
-| [port-buffer-occupation-response.md](port-buffer-occupation-response.md), (5)–(6) | Conditional projection of the occupation score onto an exterior sigma field, with a qualitative estimate | Establishes that the general projection idea is not newly introduced here |
-| [review-deterministic-window-augmentation-modulus.md](review-deterministic-window-augmentation-modulus.md), (R4)–(R6) | Exact exterior-count factorization for an even source insertion against vacuum | Antecedent of the boundary-parity partition factorization |
-| [current-endpoint-response.md](current-endpoint-response.md), (5)–(6) | Arbitrary-walk factorial source transport, including repeated edges | Supplies the already established raw Palm identity |
-| [root-source-palm-and-spatial-obstruction.md](root-source-palm-and-spatial-obstruction.md) | One-edge IIC law, factorial moments, and the full path-weight obstruction | Distinguishes the raw tilt from its new common bounded projection |
-| [local-odd-cluster-source-channel.md](local-odd-cluster-source-channel.md) | Fixed-count local source-color IIC convergence and root ratio convergence | Supplies the actual critical finite-source-to-IIC input |
+| [port-buffer-occupation-response.md](../../../../../work/port-buffer-occupation-response.md), (5)–(6) | Conditional projection of the occupation score onto an exterior sigma field, with a qualitative estimate | Establishes that the general projection idea is not newly introduced here |
+| [review-deterministic-window-augmentation-modulus.md](../../../../../work/review-deterministic-window-augmentation-modulus.md), (R4)–(R6) | Exact exterior-count factorization for an even source insertion against vacuum | Antecedent of the boundary-parity partition factorization |
+| [current-endpoint-response.md](../../../../../work/current-endpoint-response.md), (5)–(6) | Arbitrary-walk factorial source transport, including repeated edges | Supplies the already established raw Palm identity |
+| [root-source-palm-and-spatial-obstruction.md](../../../../../work/root-source-palm-and-spatial-obstruction.md) | One-edge IIC law, factorial moments, and the full path-weight obstruction | Distinguishes the raw tilt from its new common bounded projection |
+| local-odd-cluster-source-channel.md | Fixed-count local source-color IIC convergence and root ratio convergence | Supplies the actual critical finite-source-to-IIC input |
 
 The additions accepted here are the explicit odd-boundary source likelihood, the common bounded conditional mean of all internal walks, its reverse-martingale and exact square-function identities, and the finite cube-cut support and transfer budget. This is a checked comparison with the specified local work, not a claim of exhaustive literature priority.
 

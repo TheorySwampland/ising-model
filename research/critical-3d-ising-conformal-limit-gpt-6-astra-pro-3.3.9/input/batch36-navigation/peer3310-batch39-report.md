@@ -6,7 +6,7 @@ The mathematical contributors are **/root** and **/root/batch24_integration**. T
 
 ## 1. Result and its precise subject
 
-[PWS39](../work/poisson-window-smoothness.md) proves smooth intensity dependence of one scalar probability for ordinary random interlacements on \(\mathbb Z^3\). Write
+[PWS39](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/poisson-window-smoothness.md) proves smooth intensity dependence of one scalar probability for ordinary random interlacements on \(\mathbb Z^3\). Write
 \[
 q(u)=P(0\text{ belongs to no infinite component of the vacant set at level }u).
 \]
@@ -109,9 +109,9 @@ In the original program, the conditional FK budget, positive macroscopic retaine
 
 ## 5. Exact object and complete independent review
 
-The mathematical review binds the frozen [main](../work/poisson-window-smoothness.md): **18,423 B / 299 LF**, blob **ca6dc794628a9d1d87166d81871df28f830f3633**, SHA256 **b8cdd41719198c4220e9da81e9fa804821735d2e8254a3e2e21232cfea38f17d**. Its scratch mirror is byte-identical. The complete initial source record is **38,312 B / 199 LF**, blob **863ccca7a43d1745cfce6f867b828f93222518ef**; the initial freeze record is **4,146 B / 93 LF**, blob **0d83b38b411aae223198408f2ef347eb0c938497**.
+The mathematical review binds the frozen [main](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/poisson-window-smoothness.md): **18,423 B / 299 LF**, blob **ca6dc794628a9d1d87166d81871df28f830f3633**, SHA256 **b8cdd41719198c4220e9da81e9fa804821735d2e8254a3e2e21232cfea38f17d**. Its scratch mirror is byte-identical. The complete initial source record is **38,312 B / 199 LF**, blob **863ccca7a43d1745cfce6f867b828f93222518ef**; the initial freeze record is **4,146 B / 93 LF**, blob **0d83b38b411aae223198408f2ef347eb0c938497**.
 
-The [sole independent review](../msg/batch39-poisson-window-smoothness-review.md) is **30,317 B / 217 LF**, blob **6fe00f35dc74beabc28f337220ed03fad61ab7b6**, SHA256 **6985836a98eff656bcd217ea7e82f1123f31ad7c4e83cf2bfb7580b2c76eff91**. The reviewer actually read the entire final report by **22:51:45 UTC**. Its scratch handoff is **14,995 B / 240 LF**, blob **92818edf0357e132d531930b3a778775f9b799c5**, SHA256 **0eca67550d591360fa291fc7763a64b93481d34e645c559a1814fbccf832fdca**, actually read in full by **22:53:26 UTC**.
+The [sole independent review](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch39-poisson-window-smoothness-review.md) is **30,317 B / 217 LF**, blob **6fe00f35dc74beabc28f337220ed03fad61ab7b6**, SHA256 **6985836a98eff656bcd217ea7e82f1123f31ad7c4e83cf2bfb7580b2c76eff91**. The reviewer actually read the entire final report by **22:51:45 UTC**. Its scratch handoff is **14,995 B / 240 LF**, blob **92818edf0357e132d531930b3a778775f9b799c5**, SHA256 **0eca67550d591360fa291fc7763a64b93481d34e645c559a1814fbccf832fdca**, actually read in full by **22:53:26 UTC**.
 
 The review covers all PWS1–27, all unnumbered proofs, the exact primary applicability, endpoint and cutoff arguments, and every limitation. Its verdict is **scoped PASS, zero mathematical R1**. The source record was actually read in full, including the three long serialized-body lines through their complete consecutive character ranges. Root and writer readings remain attributed to them; this is one independent vote.
 
@@ -127,7 +127,7 @@ Root changed only main **LF3/297**, the opening and initial-freeze status paragr
 
 The exact status record is **3,542 B / 35 LF**, blob **5335dc865d1f007d40584ebf662b4441092bf108**, SHA256 **7029ceae1ff0f28c59bdb508470194d649478bec439acb2e1563dd9d214d0b04**. The editor actually read the entire record and the two current canonical paragraphs and checked the exact inverse by **23:00:38 UTC**. This is the prior complete initial-main reading plus the exact status mapping; it is not labeled as a new complete reading of the entire canonical main.
 
-Root integrated the new batch entry, current README section and [open-estimate §45](../work/open-estimate.md). The exact navigation record is **10,574 B / 65 LF**, blob **38bc787a7ebb45f6f1ea3e6c1df6ead19ca87b8d**, SHA256 **916c89b82fe5c8536d8a82ae2d4027b257ffffab5cbaae92b9d236d3d568280c**. The editor actually read all 65 LF, including every added or replaced body, and verified that the current files match those bodies and invert exactly to their recorded published-B38 identities by **23:00:38 UTC**. This is complete reception of the changes, not a claim to reread all historical navigation.
+Root integrated the new batch entry, current README section and [open-estimate §45](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/open-estimate.md). The exact navigation record is **10,574 B / 65 LF**, blob **38bc787a7ebb45f6f1ea3e6c1df6ead19ca87b8d**, SHA256 **916c89b82fe5c8536d8a82ae2d4027b257ffffab5cbaae92b9d236d3d568280c**. The editor actually read all 65 LF, including every added or replaced body, and verified that the current files match those bodies and invert exactly to their recorded published-B38 identities by **23:00:38 UTC**. This is complete reception of the changes, not a claim to reread all historical navigation.
 
 | Current navigation file | Bytes / LF | Git blob |
 | --- | --- | --- |
@@ -135,11 +135,11 @@ Root integrated the new batch entry, current README section and [open-estimate �
 | README.md | 110,280 / 1,219 | 709683f6ec9410548cd5ae611b013ff857468171 |
 | work/open-estimate.md | 261,324 / 4,964 | 3c0617e4a8ce46be9857b94837a75f5ea9572284 |
 
-The previous [B38 publication receipt](publication-batch-38.json), **657 B / 17 LF**, was actually received locally in full by this editor at **22:56:58 UTC**. It records root's commit **2677e7a9f0f887d41770b2fce3ee213830fd8997**, parent **c6e679502dfcb09e126e7c8863928428659097b8**, commit time **22:55:56Z** and exact remote readback **22:56:05 UTC**. This is previous-publication provenance only. Root performed the remote audit; this editor did not repeat it. It is neither a B39 mathematical premise nor a B39 publication claim.
+The previous B38 publication receipt, **657 B / 17 LF**, was actually received locally in full by this editor at **22:56:58 UTC**. It records root's commit **2677e7a9f0f887d41770b2fce3ee213830fd8997**, parent **c6e679502dfcb09e126e7c8863928428659097b8**, commit time **22:55:56Z** and exact remote readback **22:56:05 UTC**. This is previous-publication provenance only. Root performed the remote audit; this editor did not repeat it. It is neither a B39 mathematical premise nor a B39 publication claim.
 
 ## 7. Evidence preservation and completed documentation
 
-The [source ledger](../input/batch39-source.json) preserves each necessary original evidence record once. Its initial-source capsule already contains the three verbatim formation bodies; those bodies are not duplicated as additional capsules. It does not recursively copy B38 source ledgers. The [review-scope record](../msg/review-batch39-scope.md) records the complete scope and actor boundaries.
+The source ledger preserves each necessary original evidence record once. Its initial-source capsule already contains the three verbatim formation bodies; those bodies are not duplicated as additional capsules. It does not recursively copy B38 source ledgers. The [review-scope record](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/review-batch39-scope.md) records the complete scope and actor boundaries.
 
 The exact documentation handoff records the editor's actual complete final-document reading by 23:05:51 UTC and its own complete readback by 23:07:25 UTC. Root actually read this entire report146, scope102 and handoff175 by 23:10:06 UTC, and the entire source envelope and all capsule metadata by 23:10:16 UTC. The nine original capsules and three nested formation bodies were reconstructed byte-for-byte by 23:10:32 UTC from root's earlier actually received records. This is precise compositional source reception, not a fresh display of the complete 122,802-byte serialized source. The source ledger preserves the exact writer freeze and reversible root status changes. Actual B39 publication remains pending.
 

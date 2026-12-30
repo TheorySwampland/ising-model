@@ -32,7 +32,7 @@ where \(A\) is diagonal and nonnegative and \(U\) is the unchanged centered bulk
 \tag{1}
 \]
 
-These are the native inputs already used in the [matched audit at the baseline](https://github.com/ACACIA0047/ising-model/blob/aa4b5d81f1a492f187cbe9f315c20b46a1846d06/research/critical-3d-ising-conformal-limit-2/msg/matched-sobolev-audit.md). In particular, (1) does not assert the generally false matrix inequality \(D(Y)\preceq K\).
+These are the native inputs already used in the [matched audit at the baseline](https://github.com/TheorySwampland/ising-model/blob/aa4b5d81f1a492f187cbe9f315c20b46a1846d06/research/critical-3d-ising-conformal-limit-2/msg/matched-sobolev-audit.md). In particular, (1) does not assert the generally false matrix inequality \(D(Y)\preceq K\).
 
 Let \(P\) be any orthogonal projection onto finitely many observation directions. The output density satisfies
 

@@ -1,6 +1,6 @@
-**Publication record, batch122:** CQT-v2 passed the [complete nonauthor review](review-complete-proper-q-critical-records-and-terminal-transport.md). V1 had one required wording/units clarification, resolved in v2; zero mandatory corrections remain. The frozen v2 proof below is unchanged, and both v1 objects remain in the historical archive.
+**Publication record, batch122:** CQT-v2 passed the [complete nonauthor review](../../../../../work/review-complete-proper-q-critical-records-and-terminal-transport.md). V1 had one required wording/units clarification, resolved in v2; zero mandatory corrections remain. The frozen v2 proof below is unchanged, and both v1 objects remain in the historical archive.
 
-**Post-freeze source scope:** The [later source check](../input/complete-proper-q-critical-records/postfreeze-terminal-source-scope.md) credits IH's existing proper-Q finite stop and the overlapping Ising 3.3.4 QST full-query fresh-spin completion, counted once. CQT's complete-component identity and joint complete-record passage retain their separate scope.
+**Post-freeze source scope:** The [later source check](../../../../complete-proper-q-critical-records/postfreeze-terminal-source-scope.md) credits IH's existing proper-Q finite stop and the overlapping Ising 3.3.4 QST full-query fresh-spin completion, counted once. CQT's complete-component identity and joint complete-record passage retain their separate scope.
 
 # Complete proper-Q critical records and terminal fresh-spin transport
 

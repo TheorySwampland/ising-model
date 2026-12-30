@@ -2,7 +2,7 @@
 
 Unit: Ising 3.3.7. Batch: 004. Reviewer: cluster-flow contributor. Author under review: root. Verdict: **PASS**.
 
-Reviewed manuscript: [scale-density.md](../work/scale-density.md), complete Sections 1–8, including (SD1)–(SD26). SHA-256 checked after the complete reading:
+Reviewed manuscript: [scale-density.md](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/scale-density.md), complete Sections 1–8, including (SD1)–(SD26). SHA-256 checked after the complete reading:
 
 ```text
 09edb7eedf675c58345d5af7d7517c31c1c6c40858647bfaafeb15703f4b40d1

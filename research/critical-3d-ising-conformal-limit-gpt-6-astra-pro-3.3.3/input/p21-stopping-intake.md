@@ -150,7 +150,7 @@ The plane-vacancy thermal experiment is a different law. No map from its forced 
 
 All P21 and other-unit objects are read-only. This checkpoint and its metadata are new Ising 3.3.3 orphan blobs only; no path, ref, tree, commit, Forum message or existing freeze is changed. No unfrozen FP proof was read or discussed. AS's completed four-object review and all earlier frozen objects remain unchanged.
 
-[SP]: https://github.com/ACACIA0047/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md
-[EJ]: https://github.com/ACACIA0047/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/exchangeable-source-shadow-bound.md
-[SR]: https://github.com/ACACIA0047/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sequential-stopping-retention.md
-[PR]: https://github.com/ACACIA0047/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p21-stopping-interfaces.md
+[SP]: https://github.com/TheorySwampland/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md
+[EJ]: https://github.com/TheorySwampland/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/exchangeable-source-shadow-bound.md
+[SR]: https://github.com/TheorySwampland/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sequential-stopping-retention.md
+[PR]: https://github.com/TheorySwampland/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p21-stopping-interfaces.md

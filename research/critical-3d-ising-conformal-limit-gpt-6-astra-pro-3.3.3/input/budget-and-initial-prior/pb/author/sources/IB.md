@@ -6,7 +6,7 @@
 
 ## 1. 原模型、两个记录及已采用的路径输入
 
-取题面规定的三维最近邻、零场、临界无限自由 Ising 态。沿 [RC 的原 SQ 列表](original-component-riesz-capacity.md)，记
+取题面规定的三维最近邻、零场、临界无限自由 Ising 态。沿 [RC 的原 SQ 列表](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-component-riesz-capacity.md)，记
 \[
  w_i=e^{-|i|_2^2/(2R^2)},\quad W=\sum_iw_i,\quad
  X=\sum_iw_i\sigma_i,\quad V=EX^2,\quad
@@ -41,7 +41,7 @@ SQ 同时给局部界
 \]
 RC8 显示了范围 2R 的版本。其证明实际上对 4R 仍适用：原 record 半径 n 满足 R=floor(n/16)，故 4R≤n；两处 MMS、record 比较及 λ≥cR³G(ne₁) 都不变。本文不把此局部界用于任意删域。
 
-更完整的同 SQ 版本以及本节以下的路径机制已见于 3.3.4 [PC 主稿](https://github.com/ACACIA0047/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-capacity-progress.md) PC20–29 和 [完整独审](https://github.com/ACACIA0047/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-native-capacity-progress.md) RN4–6。root 本轮全文读取二者；PC 顶部的历史 review-pending 行不覆盖其已发表独审。一般 native capacity 与径向截面路径归属更早的 3.3.2 [native path theorem](https://github.com/ACACIA0047/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md)；root 本轮直接读取其 §§1–3，未把后部历史尺度推导记作全文重审。
+更完整的同 SQ 版本以及本节以下的路径机制已见于 3.3.4 [PC 主稿](https://github.com/TheorySwampland/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-capacity-progress.md) PC20–29 和 [完整独审](https://github.com/TheorySwampland/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-native-capacity-progress.md) RN4–6。root 本轮全文读取二者；PC 顶部的历史 review-pending 行不覆盖其已发表独审。一般 native capacity 与径向截面路径归属更早的 3.3.2 [native path theorem](https://github.com/TheorySwampland/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md)；root 本轮直接读取其 §§1–3，未把后部历史尺度推导记作全文重审。
 
 准确采用的旧结论有两项。第一，在有限 free 图 H、同一原正源下，
 \[
@@ -193,14 +193,14 @@ RC 的原 mass/energy 共事件论证现在直接给
 
 一般 a_R 的增长只会相应缩短 bubble 的对数区间，未必把区间变成有界。例如 a_R=log R 的参数情形仍给 log R 级分母。IB17 是同一个试测度的上界改善，不是最优容量的上界或 sharpness 定理。
 
-还有一个同测度的准确诊断。3.3.4 [SR 主稿](https://github.com/ACACIA0047/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/shared-root-source-splitting-batch17.md) SR12 已证明，包括 i=j，
+还有一个同测度的准确诊断。3.3.4 [SR 主稿](https://github.com/TheorySwampland/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/shared-root-source-splitting-batch17.md) SR12 已证明，包括 i=j，
 \[
  \frac{F_iF_jG(i-j)}V
  \le P_{\cal Q}(i,j\in C)
  \le\frac{2F_iF_jG(i-j)}V.
  \tag{IB19}
 \]
-root 本轮直接读取其 §§1–4 并重建 shared-root avoidance 推导；[该稿完整独审](https://github.com/ACACIA0047/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-shared-root-source-splitting-batch17.md) 本轮全文读取。此处采用已发表的 sandwich，不申领新的两次访问定理。
+root 本轮直接读取其 §§1–4 并重建 shared-root avoidance 推导；[该稿完整独审](https://github.com/TheorySwampland/ising-model/blob/d6e49bf6cbf0a49368a5a4377ae7918d8b62261c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-shared-root-source-splitting-batch17.md) 本轮全文读取。此处采用已发表的 sandwich，不申领新的两次访问定理。
 
 将 IB19 乘上 q_iq_jVG(i-j)/(F_iF_j) 并在 B_R² 求和，全部系数非负且源势直接抵消，遂有
 \[
@@ -218,7 +218,7 @@ root 本轮直接读取其 §§1–4 并重建 shared-root avoidance 推导；[�
 
 IB14 可完全沿 PC26–29 的有限图证明。先固定原实 R。在大 free outer box H 中使用原 Gaussian 在 H 上的限制；IB6 涉及有限端点列表，IB7 的所有 query 点都在固定 B₂R。固定源 summability 和原 spin moment convergence 使所有充分大 H 同时满足 P_H(𝒜_R)≥η/2、F_H≥cλ 于 B₂R。有限 G_H≤G，V_H≤V，故 IB11 的非随机界统一适用。IB5 因而给同一 R 下的 δ_H lower bound。最后仅以二、四阶源矩收敛取 δ_H→δ_R。outer threshold 可以依赖 R，没有交换两种尺度。
 
-若要在原无限 native law 中表述 IB13，使用已经采用的固定源 complete-record 构造，见 RC §6 及本 unit [GN](native-gain-response.md)、[NPG](native-process-globalization.md) 的原 native 设置。原完整 positive component 几乎处处有限，故其中的 odd 标记分量也是有限图；a≠b 时其奇度约束迫使 a 与 b 相连。给每条有限记录一个确定路径规则即可得到 IB7。取样前的端点边缘正是 IB6，因而容量事件的概率下界是直接路径结论。也可先在包含记录的有限盒上取极限；不把 connectivity 无检查地当成 cylinder。
+若要在原无限 native law 中表述 IB13，使用已经采用的固定源 complete-record 构造，见 RC §6 及本 unit [GN](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-gain-response.md)、[NPG](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-process-globalization.md) 的原 native 设置。原完整 positive component 几乎处处有限，故其中的 odd 标记分量也是有限图；a≠b 时其奇度约束迫使 a 与 b 相连。给每条有限记录一个确定路径规则即可得到 IB7。取样前的端点边缘正是 IB6，因而容量事件的概率下界是直接路径结论。也可先在包含记录的有限盒上取极限；不把 connectivity 无检查地当成 cylinder。
 
 IB18 已使用 RC §6 支付的原 sourced-plus-vacuum complete-record passage。固定 R 时 μ 支持于有限 B_R，质量及能量均是有限个占据指标的有界函数；先恢复其真正完整记录 law，再作空间界。两种记录在各自 passage 中保持各自原 law。
 

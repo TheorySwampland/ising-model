@@ -51,7 +51,7 @@ For nonnegative weights, the last expression is the nonnegative marked connectiv
 
 For signed weights, (1) also gives an upper bound by \(\mathcal A_D(|w|;B)\).
 
-The reveal-more step is the linear-observable specialization of Galicza–Pete, [arXiv:2406.09232v2, Section 6.3, equation (6.10)](https://arxiv.org/html/2406.09232v2#S6.SS3). The primary source is archived at [SR2.revised.tex](../input/arxiv/2406.09232v2/source/SR2.revised.tex), lines 3520–3559. Equations (1)–(3) above include the direct proof so that their exact scope and inequality direction are explicit.
+The reveal-more step is the linear-observable specialization of Galicza–Pete, [arXiv:2406.09232v2, Section 6.3, equation (6.10)](https://arxiv.org/html/2406.09232v2#S6.SS3). The primary source is archived at [SR2.revised.tex](../input/arxiv/2406.09232v2/README.md), lines 3520–3559. Equations (1)–(3) above include the direct proof so that their exact scope and inequality direction are explicit.
 
 ## Closed boundary and white tangent
 

@@ -1,6 +1,6 @@
 # FPM-v1 complete formula, prose and request coverage
 
-Reviewer: /root/positive_response_recovery. This table is an index to the one complete [independent review](complete-independent-review.md), not a collection of partial votes. Each formula was read in its complete proof context and checked manually. All rows pass at the exact scope of that report; no row supplies an author repair or a stronger endpoint claim.
+Reviewer: /root/positive_response_recovery. This table is an index to the one complete [independent review](../spl-review/complete-independent-review.md), not a collection of partial votes. Each formula was read in its complete proof context and checked manually. All rows pass at the exact scope of that report; no row supplies an author repair or a stronger endpoint claim.
 
 ## 1. Every numbered formula
 

@@ -1,12 +1,12 @@
 # 第三十三批：原初始 Gram 权重的组件一阶与二阶质量矩
 
-2026-10-09 UTC。Unit：Ising 3.3.5。自然研究批次33；开发缓存40、41。作者：root。完整目标仍是 [原题](../input/problem.md)。
+2026-10-09 UTC。Unit：Ising 3.3.5。自然研究批次33；开发缓存40、41。作者：root。完整目标仍是 原题。
 
 **原题仍 OPEN。** 本报告汇集 GM40 与 HM41 的完整冻结主稿及各自的完整非作者独审，保持原有限模型、完整非负源、原方差与原观测率。新增的是原初始四阶能量所诱导的根对权重下的质量矩，不是原实际正时间后验预算的解决。
 
 本报告已通过完整采用审查；GM 与 HM 各有一份完整非作者数学 PASS，最终来源、冻结复制和导航另行复核。
 
-[本批来源](../input/batch33-source.json)、[报告独审](../work/review-batch-33.md)、[绑定审计](../input/batch33-source-binding-audit.json)将按来源、审稿、审计、完整树清单、实际收据的顺序绑定。冻结作者正文里的历史候选状态、开发编号和“排除自然32”文字均原样保留，不作回溯改写。
+本批来源、[报告独审](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-batch-33.md)、[绑定审计](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch33-source-binding-audit.json)将按来源、审稿、审计、完整树清单、实际收据的顺序绑定。冻结作者正文里的历史候选状态、开发编号和“排除自然32”文字均原样保留，不作回溯改写。
 
 ## 1. 原目标、旧接口与本批位置
 
@@ -16,21 +16,21 @@
 \]
 沿全部实数 \(a\downarrow0\) 收敛于同一个非平凡随机广义场，满足原题指定的全部实 Schwartz 混合矩、OS 条件、非高斯性、离开对角线的相关函数正则性、纯幂两点函数及完整 Möbius／SCT 共形协变。子列、预设 CFT、仅相似变换或只付有限体积预算均不作为原题完成。
 
-第31批 [RP](../work/root-pair-posterior-budget.md) 已把完整实际后验四阶预算写成
+第31批 [RP](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md) 已把完整实际后验四阶预算写成
 \[
  \frac{\mathcal Q_4(t)}J=E_{\Pi_0}\Psi(t),\qquad
  J=\frac{T_0}{6V}.
 \]
 其中 \(\Pi_0\) 精确保留原组件均值在平方内；它不是先对组件平方再平均的替代权重。旧逐根 \(Q_k\) 的质量矩和 score 抵消，不能直接充当 \(\Pi_0\) 的矩界。
 
-第32批 [SB](../work/single-observation-spectral-budget.md)、[端点短稿](../work/single-observation-endpoint-corollaries.md)、[EQ](../work/equal-pair-variance-payment.md) 已支付特定整个单点、独立乘积或平衡双点实验；这些结果没有给出增长相互作用记录的逐点分解。本批直接处理一般有限观测集合的原 \(\Pi_0\) 初始权重，不限制图度数、树结构或观测点数。
+第32批 [SB](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-observation-spectral-budget.md)、[端点短稿](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-observation-endpoint-corollaries.md)、[EQ](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/equal-pair-variance-payment.md) 已支付特定整个单点、独立乘积或平衡双点实验；这些结果没有给出增长相互作用记录的逐点分解。本批直接处理一般有限观测集合的原 \(\Pi_0\) 初始权重，不限制图度数、树结构或观测点数。
 
 本批只采用以下两份新数学对象及各自的完整非作者独审：
 
 | 对象 | 完整冻结正文 | 完整非作者独审 | 本批贡献 |
 |---|---|---|---|
-| GM40，245 LF | [初始 Gram 组件质量](../work/initial-gram-component-mass.md) | [GM 独审](../work/review-initial-gram-component-mass.md) | 原 \(\Pi_0\) 下的一阶质量及矩阵收缩的精确恒等式与一致上界 |
-| HM41，386 LF | [Gram 组件二阶矩](../work/gram-component-second-moment.md) | [HM 独审](../work/review-gram-component-second-moment.md) | 交叉质量矩、同一组件二阶矩、总质量二阶矩；显式采用 CJN 的四阶单调性前提 |
+| GM40，245 LF | [初始 Gram 组件质量](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/initial-gram-component-mass.md) | [GM 独审](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-initial-gram-component-mass.md) | 原 \(\Pi_0\) 下的一阶质量及矩阵收缩的精确恒等式与一致上界 |
+| HM41，386 LF | [Gram 组件二阶矩](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-component-second-moment.md) | [HM 独审](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-gram-component-second-moment.md) | 交叉质量矩、同一组件二阶矩、总质量二阶矩；显式采用 CJN 的四阶单调性前提 |
 
 两份主稿作者均为 root 与 complex_strip_author；完整非作者审阅者为 gram_pair_review40，但分别就两份完整对象给出独立的审查结论。HM 作者侧 child 的局部手核未读取最终 main/source，不计完整独审。报告采用与来源复核不增加 GM、HM 或祖先的数学票。
 
@@ -185,7 +185,7 @@ GM/HM 均为有限场导数论证。它们不依赖强度 \(t=0\) 的收敛 Tayl
 
 ## 6. 来源、实际发布基线与读取边界
 
-第32批已实际提交为 [632d3f605c360a20b414d7b67dc3151c57e766d4](https://github.com/ACACIA0047/ising-model/commit/632d3f605c360a20b414d7b67dc3151c57e766d4)，实际父提交为63307cc9e30dc2cd49854d19ecb8934f53028236。15个变更文件共1130110 bytes 已从该固定提交完整取回并逐字核对；实际本unit树为545 blobs、6 directories、551 entries。首次候选因 main 前进而在创建提交前放弃，随后一次提交和一次非强制 expected-parent 更新成功；完整实际收据将作为原文进入本批 source。
+第32批已实际提交为 [632d3f605c360a20b414d7b67dc3151c57e766d4](https://github.com/TheorySwampland/ising-model/commit/632d3f605c360a20b414d7b67dc3151c57e766d4)，实际父提交为63307cc9e30dc2cd49854d19ecb8934f53028236。15个变更文件共1130110 bytes 已从该固定提交完整取回并逐字核对；实际本unit树为545 blobs、6 directories、551 entries。首次候选因 main 前进而在创建提交前放弃，随后一次提交和一次非强制 expected-parent 更新成功；完整实际收据将作为原文进入本批 source。
 
 第33批初查于2026-10-09 08:08:14 UTC 观察到同一 main。13个unit的完整递归树均无截断取得，本unit全部551项与已发布32的清单一致。该 census 仅是目录与并发元数据；并非重新阅读全文证明。前面记录的完整跨unit证明调查仍按其原始范围保留，其他unit的地位平等且本批不修改它们。
 

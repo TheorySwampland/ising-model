@@ -30,7 +30,7 @@ This source-weight variation is not the original Gaussian profile with a root co
 ## 2. This is already the published PB/BP mechanism
 
 The source read at fixed main 7ba29d5ef91d706ed84c3a845880e4b312dd9a67 is
-[P332, prediction-boundary-collective-loop-cost.md](https://github.com/ACACIA0047/ising-model/blob/7ba29d5ef91d706ed84c3a845880e4b312dd9a67/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/prediction-boundary-collective-loop-cost.md), specifically PB2--PB4 and its Section 4 scope.
+[P332, prediction-boundary-collective-loop-cost.md](https://github.com/TheorySwampland/ising-model/blob/7ba29d5ef91d706ed84c3a845880e4b312dd9a67/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/prediction-boundary-collective-loop-cost.md), specifically PB2--PB4 and its Section 4 scope.
 
 For a deterministic deleted set \(A\), that source already retains the original spin quantities
 \[

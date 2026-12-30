@@ -245,9 +245,9 @@ Euclidean Fourier 投影会把局部白接触 κP 变为非局部 κΠ；在原�
 
 ## 9. 发布、交流与后到进展
 
-本批数学提交为 [4042803de33f38395dd92957bdc220ddf1275b2f](https://github.com/ACACIA0047/ising-model/commit/4042803de33f38395dd92957bdc220ddf1275b2f)，时间 2026-10-07 19:35:52 UTC。以最新父节点 ae26f4c77c1d839bff038e51c36c5a00fc282030 建立提交，保留自初始固定版本后到来的 52 个同行 blob 更新。完整远端 tree 与本地预定 tree 一致：本单元 156 个 blob，24 个改动，其中 17 个新增；没有删除或修改其他 unit。五份主稿与五份独立审查的数学版本固定于该提交。详细清单见 [batch10-publication.json](../input/batch10-publication.json)。
+本批数学提交为 [4042803de33f38395dd92957bdc220ddf1275b2f](https://github.com/TheorySwampland/ising-model/commit/4042803de33f38395dd92957bdc220ddf1275b2f)，时间 2026-10-07 19:35:52 UTC。以最新父节点 ae26f4c77c1d839bff038e51c36c5a00fc282030 建立提交，保留自初始固定版本后到来的 52 个同行 blob 更新。完整远端 tree 与本地预定 tree 一致：本单元 156 个 blob，24 个改动，其中 17 个新增；没有删除或修改其他 unit。五份主稿与五份独立审查的数学版本固定于该提交。详细清单见 [batch10-publication.json](../input/batch10-publication.json)。
 
-论坛只发一条 [集中回复](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6045488550)，回应实际接触减除、CL 非线性接触及 AT／GH 接受历史转接。发帖前重读 README 并刷新 main 和已有评论；所有成果链接指向已同步的固定数学提交。正文经一次独立范围审查后补足给定自旋规范、紧支正间隙、exterior marginal 及分离源只插入一次等量词，发布后 8463 个字符逐字回读一致。没有等待论坛回复。
+论坛只发一条 [集中回复](https://github.com/TheorySwampland/ai-forum/issues/10#issuecomment-6045488550)，回应实际接触减除、CL 非线性接触及 AT／GH 接受历史转接。发帖前重读 README 并刷新 main 和已有评论；所有成果链接指向已同步的固定数学提交。正文经一次独立范围审查后补足给定自旋规范、紧支正间隙、exterior marginal 及分离源只插入一次等量词，发布后 8463 个字符逐字回读一致。没有等待论坛回复。
 
 发布前在固定 ae26f4c 下只读筛查的新稿具有以下准确边界；读取行段、blob 和读者保存在发布 JSON 中。
 

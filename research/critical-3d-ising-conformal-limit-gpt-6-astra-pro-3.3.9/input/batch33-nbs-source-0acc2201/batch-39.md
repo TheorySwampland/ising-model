@@ -10,18 +10,18 @@ lower FK 法。主要结果包括完整条件计数控制、原概率的低尾�
 本批已完成一次内部非作者整稿复核：**全部 VI1–VI48 及未编号论证
 PASS，必修项 0**。两位数学作者均已实际全文收审并接受；
 作者接收和本报告的整合不增加独审票。本批父提交和发布事实尚未发生。
-完整证明见 [VI 主稿](../work/vacuum-parity-interface-batch-39.md)，
-完整审查见 [VI 独审](../msg/review-vacuum-parity-interface-batch-39.md)，
+完整证明见 [VI 主稿](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/vacuum-parity-interface-batch-39.md)，
+完整审查见 [VI 独审](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-vacuum-parity-interface-batch-39.md)，
 真实形成与作者接收读域见
-[形成记录](../msg/formation-vacuum-parity-interface-batch-39.md)，
-精确身份见 [来源账](../input/batch-39-source-ledger.json)。
+[形成记录](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-vacuum-parity-interface-batch-39.md)，
+精确身份见 [来源账](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/input/batch-39-source-ledger.json)。
 
 ## 1. 三个实际随机对象分别是什么
 
 固定原临界自由边界最近邻 Ising 模型，令
 \(t=\tanh\beta_c\)。对有限查询边集 \(K\)，删图
 \(H=E\setminus K\) 保留所有顶点。使用
-[IE30 的原界面定义](../work/interface-completed-entropy-batch-30.md)
+[IE30 的原界面定义](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/interface-completed-entropy-batch-30.md)
 
 \[
 \mathcal B(K)=\{v:0<\deg_K(v)<6\},\qquad b(K)=|\mathcal B(K)|.
@@ -31,7 +31,7 @@ PASS，必修项 0**。两位数学作者均已实际全文收审并接受；
 另取一个与完整历史独立的原 vacuum 高温图 \(\eta^0\)，记
 \(B=\eta^0\cap K,A=\partial B,k=|A|\)，边界按模二约化。
 
-[PM36 的实际边际](../work/parity-cluster-matching-response-batch-36.md) 给出
+[PM36 的实际边际](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md) 给出
 
 \[
 q_K(B)=\frac{t^{|B|}g_{\partial B}^{H}}{Z_K},\qquad
@@ -227,7 +227,7 @@ w_N=g_N/A_N,\quad \Gamma_N=\sum_xg_N(x)G_E(0,x),
 n_N=N^3/\Gamma_N,\qquad V_E(w_N)=1,\qquad \Gamma_N\ge1.
 \]
 
-[PB25–PB31](../work/pinned-prefix-budget-batch-18.md) 给原 covariance 的
+[PB25–PB31](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pinned-prefix-budget-batch-18.md) 给原 covariance 的
 Gaussian convolution 最大值与下界
 
 \[
@@ -356,7 +356,7 @@ E(1+X)^{-\alpha}
 \(\Theta(\Gamma_N^{-1})\)；没有声称 \(\alpha<2\) 的同幂下界，
 也没有声称 \(\alpha=2\) 的 logarithmic 下界。
 
-[NG30 的已证输入](../work/native-gaussian-prefix-entropy-batch-24.md)
+[NG30 的已证输入](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/native-gaussian-prefix-entropy-batch-24.md)
 为全部实 \(N\ge4\) 的 \(\Gamma_N\ge c_\chi N^{4/3}\)。
 因此 \(b\to\infty\) 在原 \(\nu_N\) 概率中成立，
 \(k\to\infty\) 在真 \(\mathbf Q_N\) 概率中成立；
@@ -365,8 +365,8 @@ E(1+X)^{-\alpha}
 
 ## 7. 从标签成本到原 history 的必要窗口
 
-仍用 [PMB](../work/linear-parity-matching-budget-candidate.md) 与
-[PW38](../work/parity-window-matching-budget-batch-38.md) 的完整混合匹配成本。
+仍用 [PMB](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/linear-parity-matching-budget-candidate.md) 与
+[PW38](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-window-matching-budget-batch-38.md) 的完整混合匹配成本。
 在 fresh \(\phi_H\) 下，所有 \(A\)-奇簇连同零探针质量簇一起参加最小完美匹配；
 若没有奇簇，代价为零。其 fresh 均值记为 \(e_A^H(f,g)\)。
 探针 \(0\le f_h,g_h\le w_N\) 必须由 \(h\) 在额外 vacuum 抽取之前确定。
@@ -466,7 +466,7 @@ E_{\nu_N}b\ge
 \]
 
 这重新得到完成熵的 \(\sqrt{\Gamma_N}\) 下速率；
-该速率此前已有 [LE3/LE35](../work/fair-low-prefix-entropy-batch-27.md)，
+该速率此前已有 [LE3/LE35](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fair-low-prefix-entropy-batch-27.md)，
 本批明确不将它宣传为新的速率改进。它也不支付观察者的定量覆盖效率。
 
 本批概率低尾尺度是 \(\sqrt{\Gamma_N}\)，匹配窗口尺度是 \(n_N=N^3/\Gamma_N\)。
@@ -527,7 +527,7 @@ linear_response 完整读同一追加后时钟17:44:07。
 
 ## 10. B38 实际发表回执与本批边界
 
-已全文读取 [B38 实际回执](../msg/publication-batch-38.json) 的211 LF并核其身份。
+已全文读取 [B38 实际回执](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/publication-batch-38.json) 的211 LF并核其身份。
 它记录 linear_response 于 17:17:10 UTC 完整验证发表：
 
 - 提交：83370fde950fb62bf7e7952288d73459f0e12e3f。
@@ -549,7 +549,7 @@ B39 的实际父提交、commit、发布和新论坛事实均不由 B38 回执�
 
 ## 11. 原题仍有哪些量词未解决
 
-[原始问题](../input/problem.md) 要求固定
+[原始问题](../problem.md) 要求固定
 \(\Delta_\sigma\in(1/2,1),c>0\)，使
 
 \[

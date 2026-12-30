@@ -13,12 +13,12 @@ unresolved input.
 
 The following two manuscripts were read completely through the GitHub
 plugin at fixed commit
-[db4d44703309c9d88a38273b44e4dd55c9b21060](https://github.com/ACACIA0047/ising-model/tree/db4d44703309c9d88a38273b44e4dd55c9b21060):
+[db4d44703309c9d88a38273b44e4dd55c9b21060](https://github.com/TheorySwampland/ising-model/tree/db4d44703309c9d88a38273b44e4dd55c9b21060):
 
 | Unit 3.3.1, plain GPT-6 Astra Pro path | Git blob | Read scope |
 | --- | --- | --- |
-| [iic-fixed-target-localization.md](https://github.com/ACACIA0047/ising-model/blob/db4d44703309c9d88a38273b44e4dd55c9b21060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/iic-fixed-target-localization.md) | 10affdedc74ddf3e680fca4ba5daa7f7bd809f10 | Complete §§1–8, IF1–IF17; local switching and ordered limits recomputed |
-| [review-iic-fixed-target-localization.md](https://github.com/ACACIA0047/ising-model/blob/db4d44703309c9d88a38273b44e4dd55c9b21060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-iic-fixed-target-localization.md) | 2c39a508a32d96a183a3a12bdb2e6c288d1ed8ad | Complete review, source and dimensional distinctions included |
+| [iic-fixed-target-localization.md](https://github.com/TheorySwampland/ising-model/blob/db4d44703309c9d88a38273b44e4dd55c9b21060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/iic-fixed-target-localization.md) | 10affdedc74ddf3e680fca4ba5daa7f7bd809f10 | Complete §§1–8, IF1–IF17; local switching and ordered limits recomputed |
+| [review-iic-fixed-target-localization.md](https://github.com/TheorySwampland/ising-model/blob/db4d44703309c9d88a38273b44e4dd55c9b21060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-iic-fixed-target-localization.md) | 2c39a508a32d96a183a3a12bdb2e6c288d1ed8ad | Complete review, source and dimensional distinctions included |
 
 The primary statements in [Panis, arXiv:2406.15243v1](https://arxiv.org/html/2406.15243v1)
 were additionally opened: Proposition 2.5, Theorem 3.1, Theorem 5.1,

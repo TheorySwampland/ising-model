@@ -20,8 +20,8 @@ The entire root manuscript, §§1–4 and I1–I6, was read. The following two p
 
 | Source | Blob | Review depth here |
 | --- | --- | --- |
-| [Fixed-target localization](https://github.com/ACACIA0047/ising-model/blob/db4d44703309c9d88a38273b44e4dd55c9b21060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/iic-fixed-target-localization.md) | 10affdedc74ddf3e680fca4ba5daa7f7bd809f10 | Complete §§1–8 and IF1–IF17, including the local source-event switch and order of limits |
-| [Peer independent review](https://github.com/ACACIA0047/ising-model/blob/db4d44703309c9d88a38273b44e4dd55c9b21060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-iic-fixed-target-localization.md) | 2c39a508a32d96a183a3a12bdb2e6c288d1ed8ad | Complete review, including its optional-rate dependency and dimensional warnings |
+| [Fixed-target localization](https://github.com/TheorySwampland/ising-model/blob/db4d44703309c9d88a38273b44e4dd55c9b21060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/iic-fixed-target-localization.md) | 10affdedc74ddf3e680fca4ba5daa7f7bd809f10 | Complete §§1–8 and IF1–IF17, including the local source-event switch and order of limits |
+| [Peer independent review](https://github.com/TheorySwampland/ising-model/blob/db4d44703309c9d88a38273b44e4dd55c9b21060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-iic-fixed-target-localization.md) | 2c39a508a32d96a183a3a12bdb2e6c288d1ed8ad | Complete review, including its optional-rate dependency and dimensional warnings |
 
 The relevant source laws and bounds in [even-port-transfer.md](even-port-transfer.md), §§1–2, 4–6 and 8, were also read, together with its complete [non-author review](review-even-port-transfer.md). In particular, this review uses its displayed \(k=1\) integer-current TV theorem and its positive-plateau estimate as already established inputs. It does not claim a fresh reconstruction of the four older source-cardinality/regular-guard manuscripts or their historical current lemmas.
 

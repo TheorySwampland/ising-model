@@ -287,5 +287,5 @@ The **PASS** binds only the 25,873-byte mathematical freeze identified in Sectio
 The author must read this entire report and expressly accept its model, source, normalization, parameter-domain, limit-order, conditionality and adoption boundaries before the parent performs publication integration. That acceptance does not add an independent vote. Reversible publication-status statements may subsequently identify this precise reviewed freeze; any mathematical alteration would require a new frozen identity and an appropriate rereview.
 
 [WOV]: ../work/walk-obstacle-variance.md
-[NCO]: https://github.com/ACACIA0047/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md
+[NCO]: https://github.com/TheorySwampland/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md
 [RI]: https://arxiv.org/html/0704.2560v3

@@ -12,11 +12,11 @@ Ising 3.3.4；/root/explore_occupation；2026-10-12 UTC。**仅作来源契约�
 
 | 来源 | 可以直接使用的已有结论 | 必须保留的范围 |
 |---|---|---|
-| [AFN 主文](../post-radm-fk-mass-exploration/physical-fk-normalization-of-actual-attachment-fees.md)；[完整审稿](../../activation/review-afn/review-physical-fk-normalization-of-actual-attachment-fees.md) | AFN14：\(\mathcal C(w\mathsf D_R)\le C_{\rm rel}\mathfrak m_R^{1/5}\)；AFN15：逆因子门内的原 weighted / local fee。 | 已固定的 \(E_{5/4}\)；门成本为 \(B\) 或 \(e^{u^2/2}B\)。门外实际 selected 质量未付。 |
-| [FM 主文](../post-radm-fk-mass-exploration/sources/FM-main.md)；[完整审稿](../post-radm-fk-mass-exploration/sources/FM-review.md) | FM4 的原 marked size bias，FM9 的 FK 质量下尾，FM15 的原 current 一访均值，FM16 的 first-current-only augmentation，FM20 的 Gaussian 比较。 | 原生成 pair 平均；FM 全实尺度可限制到既有 family。它没有给实际 residual 多源历史的统一条件矩。 |
-| [AGO 主文](../post-oprm-attachment-density/sources/AGO-main.md)；[完整审稿](../post-oprm-attachment-density/sources/AGO-review.md) | AGO15：\(\kappa_w=\mathcal C(aw)\le K_R=2\Delta c_R\lambda_B\)；AGO18：\(\mathcal C\{aw>H\}\le\min\{3,K_R/H\}\)；AGO25 支付整个低 \(a\) 扇区。 | 有真实 hit 的 fee 与删 hit 的 occupation 分开。完整未来限制不能经过 proper-Q 前缀换法。低 \(a\) 费用已有 \(HM_L\)，不重新署为成果。 |
-| [AD2 主文](../post-oprm-attachment-density/sources/AD2-main.md)；[完整审稿](../post-oprm-attachment-density/sources/AD2-review.md) | AD2.5：\(E_P(j_F^2/Z_0)\le\kappa_f\)，有限 cap 下 \(\|j_F\|_2^2\le\Lambda\kappa_f\)；AD2.7 初始有界扇区。 | 平方成本含两份 allocation。初始门仍用原 P，不删真实质量分母；权重或 cap 的增长不会自行消失。 |
-| [RADM 主文](../post-radm-fk-mass-exploration/sources/RADM-main.md)；[完整审稿](../post-radm-fk-mass-exploration/sources/RADM-review.md) | RAD8–10 的原粗投影与根时钟；RAD24 的同族 \(L^{3/2}\) 成本；RAD26 的 \(H\lambda_B\) 阈值 density tail；RAD30 的真实 \(\kappa\) 还原。 | \(\mathsf D_R\) 依赖 unread 第一流，不能固定在 RAD9 中。已付的大 density 尾不是大 inverse-D 尾。 |
+| AFN 主文；完整审稿 | AFN14：\(\mathcal C(w\mathsf D_R)\le C_{\rm rel}\mathfrak m_R^{1/5}\)；AFN15：逆因子门内的原 weighted / local fee。 | 已固定的 \(E_{5/4}\)；门成本为 \(B\) 或 \(e^{u^2/2}B\)。门外实际 selected 质量未付。 |
+| FM 主文；完整审稿 | FM4 的原 marked size bias，FM9 的 FK 质量下尾，FM15 的原 current 一访均值，FM16 的 first-current-only augmentation，FM20 的 Gaussian 比较。 | 原生成 pair 平均；FM 全实尺度可限制到既有 family。它没有给实际 residual 多源历史的统一条件矩。 |
+| AGO 主文；完整审稿 | AGO15：\(\kappa_w=\mathcal C(aw)\le K_R=2\Delta c_R\lambda_B\)；AGO18：\(\mathcal C\{aw>H\}\le\min\{3,K_R/H\}\)；AGO25 支付整个低 \(a\) 扇区。 | 有真实 hit 的 fee 与删 hit 的 occupation 分开。完整未来限制不能经过 proper-Q 前缀换法。低 \(a\) 费用已有 \(HM_L\)，不重新署为成果。 |
+| AD2 主文；完整审稿 | AD2.5：\(E_P(j_F^2/Z_0)\le\kappa_f\)，有限 cap 下 \(\|j_F\|_2^2\le\Lambda\kappa_f\)；AD2.7 初始有界扇区。 | 平方成本含两份 allocation。初始门仍用原 P，不删真实质量分母；权重或 cap 的增长不会自行消失。 |
+| RADM 主文；完整审稿 | RAD8–10 的原粗投影与根时钟；RAD24 的同族 \(L^{3/2}\) 成本；RAD26 的 \(H\lambda_B\) 阈值 density tail；RAD30 的真实 \(\kappa\) 还原。 | \(\mathsf D_R\) 依赖 unread 第一流，不能固定在 RAD9 中。已付的大 density 尾不是大 inverse-D 尾。 |
 
 这些是来源中已有的结论；本记录没有把表中公式重新证明或计作新结果。AGO / AD2 是本人与 root 的旧共同形成成果；RADM / AFN 的新作者为本人，独审为 activation；FM 作者和审者属于 peer 3.3.2，地位按其精确合同判断。
 

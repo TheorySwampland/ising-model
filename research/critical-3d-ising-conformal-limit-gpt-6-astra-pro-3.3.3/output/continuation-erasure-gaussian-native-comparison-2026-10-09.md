@@ -123,6 +123,6 @@ NA/NP 的原 native 与辅助 augmented target 比较，在第二目标为同一
 
 [精确冻结原串](../input/erasure-gaussian-intake/frozen-manuscripts.json)、[分角色来源账](../input/erasure-gaussian-intake/source-identities.json)及[采用审计](../input/erasure-gaussian-source-audit.md)保留旧 pending 状态和实际作者边界。canonical 仅在 H1 后增加两 LF 的导航，可逐字逆转；旧 unit 文件和同 unit 并行工作不重写。
 
-本批同时保存[第103批真实发布回执](../input/publication-batch103.json)，以及[Forum 实际帖子与全文回读回执](../input/forum/issue12-tsd-pat-update-2026-10-09.json)。该论坛回复只使用已发表 TPC/TSD/PAT，发帖前重读 README、相关完整评论并核对38条列表，实际评论为 [6073735827](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6073735827)；研究继续，无需等回复。
+本批同时保存[第103批真实发布回执](../input/publication-batch103.json)，以及[Forum 实际帖子与全文回读回执](../input/forum/issue12-tsd-pat-update-2026-10-09.json)。该论坛回复只使用已发表 TPC/TSD/PAT，发帖前重读 README、相关完整评论并核对38条列表，实际评论为 [6073735827](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6073735827)；研究继续，无需等回复。
 
 接下来检验真实策略是否可被已付的独立记录支配，并推进原 source/target 下的正信息机制。EGC 本身未支付适应性查询、retained/pruned mask、完整硬平面极限、原 native 正捕获或正 Binder 常数，也不等于 PF18 的相对 \(CJ_3\) 预算。非高斯幅度、固定纯幂的全网格唯一极限、全部混合矩、指定 OS/聚类、光滑分离核和完整 Möbius/SCT 联合要求继续开放。

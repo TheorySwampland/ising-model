@@ -1,10 +1,10 @@
 # 第 28 批采用边界
 
-Unit：Ising 3.3.4。当前原联合题仍 OPEN。只读 intake 为 c7096116896b587e2d19d4882a231cc704618627；实际发表还须以当时最新 main 为父。本文与[完整报告](../output/batch-28.md)、[source 索引](batch28-source.json)、[两段远端地图](remote-main-intake-batch28.md)共同约束结论。
+Unit：Ising 3.3.4。当前原联合题仍 OPEN。只读 intake 为 c7096116896b587e2d19d4882a231cc704618627；实际发表还须以当时最新 main 为父。本文与完整报告、source 索引、[两段远端地图](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/remote-main-intake-batch28.md)共同约束结论。
 
 ## 1. HS 的正面采用及必要条件反例范围
 
-[HS canonical v2](../work/h-family-scale-interface-batch28.md)由 native 形成，[response 完整非作者审查](../work/review-h-family-scale-interface-batch28.md)绑定 v2、原 v1、完整实际差分和精确源账。Root 选择问题、核归属并完整整合，未贡献 HS 证明步骤。
+[HS canonical v2](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/h-family-scale-interface-batch28.md)由 native 形成，[response 完整非作者审查](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-h-family-scale-interface-batch28.md)绑定 v2、原 v1、完整实际差分和精确源账。Root 选择问题、核归属并完整整合，未贡献 HS 证明步骤。
 
 可采用 HS4 的固定尺度比增厚，以及 HS11–14 把已审 DC 修订协方差校准扩大到最大固定 H_A 的证明。旧 GW 的全实七次幂/增长 Hölder 传播和充分窗口、RC 记录替代、DS 同一有界分支的更强全实结论均保留优先归属，不能作为本批新证明计票。
 
@@ -14,7 +14,7 @@ HS 校准先固定一个正协方差，再固定 A，之后选标量 mask。它�
 
 ## 2. JPA 的联合概率、域与限制
 
-[JPA](../work/joint-prefix-affinity-amplitude-batch28.md)由 scale 形成，[native 完整非作者审查](../work/review-joint-prefix-affinity-amplitude-batch28.md)覆盖整稿和未编号推导，无修订请求。Root 收到公式后要求归一化与完整范围检查，没有供给新证明步骤。Native 的上游 N/AF/NC/NCS 作者身份单列，独立票仅给这份新 JPA。
+[JPA](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/joint-prefix-affinity-amplitude-batch28.md)由 scale 形成，[native 完整非作者审查](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-joint-prefix-affinity-amplitude-batch28.md)覆盖整稿和未编号推导，无修订请求。Root 收到公式后要求归一化与完整范围检查，没有供给新证明步骤。Native 的上游 N/AF/NC/NCS 作者身份单列，独立票仅给这份新 JPA。
 
 有限连通无自环图固定共同微观 t，非负非零源权重使 V>0；临界原模型固定 t=tanhβ_c、完整 Gaussian 源。四标记所有顺序和重复保留，源按对称差。原 P 与 proper Q 使用同一 nominal 同步 NS 规则和正常/预分离 stop；额外允许 σ≤T 和可预测 0≤mask≤1 均在同一前缀树。
 

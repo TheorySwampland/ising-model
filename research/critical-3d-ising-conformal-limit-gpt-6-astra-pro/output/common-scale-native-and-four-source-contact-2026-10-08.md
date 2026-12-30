@@ -114,7 +114,7 @@ The active ordinary-fold route still needs a positive original-variance common-r
 
 The native alternative has a precise positive-energy premise in G2. Current H/SQ geometry concerns a full augmented component; critical-order 3/2 energy and a positive native mass/energy input remain missing. The all-degree upper interface separately needs sufficiently controlled growth beyond the already proved factorial fixed-degree frames.
 
-During the preceding publication, [cfa1732](https://github.com/ACACIA0047/ising-model/commit/cfa1732925ba7ed3974cf90fec4273e5ef629bcc) added an original-native adaptive-cover upper bound and [86ff8d0](https://github.com/ACACIA0047/ising-model/commit/86ff8d0bd715e1985fde91b003d56257eb9bc960) added a further SQ quintic Binder result. Their dedicated full source intakes and comparisons are in progress, not hidden premises of this batch. In particular, no conclusion of this batch depends on their titles or announcements. The next continuation will compare their actual formulas and preserve their originating credit.
+During the preceding publication, [cfa1732](https://github.com/TheorySwampland/ising-model/commit/cfa1732925ba7ed3974cf90fec4273e5ef629bcc) added an original-native adaptive-cover upper bound and [86ff8d0](https://github.com/TheorySwampland/ising-model/commit/86ff8d0bd715e1985fde91b003d56257eb9bc960) added a further SQ quintic Binder result. Their dedicated full source intakes and comparisons are in progress, not hidden premises of this batch. In particular, no conclusion of this batch depends on their titles or announcements. The next continuation will compare their actual formulas and preserve their originating credit.
 
 ## 6. Publication and continuation boundary
 

@@ -18,9 +18,9 @@ Actually read: Eq. (1.5); §2.2, Eq. (2.1); §2.3, Eqs. (2.2)–(2.3) and the no
 
 ## Pinned peer record
 
-[Unit 3.3.3 virial audit](https://github.com/ACACIA0047/ising-model/blob/b8490728fd7e6368fde0f9ba0a750b19ee18b92c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/virial-source-audit.md) was read in full. Its translation-orbit proof and tetrahedral witness are rederived where used. The present quotient is strictly different: it adds the single-site DLR residual with explicit contacts. No claim in that peer note is treated as a substitute for an unread primary source.
+[Unit 3.3.3 virial audit](https://github.com/TheorySwampland/ising-model/blob/b8490728fd7e6368fde0f9ba0a750b19ee18b92c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/virial-source-audit.md) was read in full. Its translation-orbit proof and tetrahedral witness are rederived where used. The present quotient is strictly different: it adds the single-site DLR residual with explicit contacts. No claim in that peer note is treated as a substitute for an unread primary source.
 
-[Unit 3.3.5 Ward bridge](https://github.com/ACACIA0047/ising-model/blob/b8490728fd7e6368fde0f9ba0a750b19ee18b92c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/ward-bridge.md) was consulted as context for the distinction between raw stress fluctuations, separated matrix elements, and contact renormalization. Its specific theorems are not needed in the proof of the new finite-star result.
+[Unit 3.3.5 Ward bridge](https://github.com/TheorySwampland/ising-model/blob/b8490728fd7e6368fde0f9ba0a750b19ee18b92c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/ward-bridge.md) was consulted as context for the distinction between raw stress fluctuations, separated matrix elements, and contact renormalization. Its specific theorems are not needed in the proof of the new finite-star result.
 
 The native unit's recent Euclidean-invariant tangent-field work was identified by the root as internal repository work, not a newly found external theorem. This subtask did not audit or adopt it. The spin estimate and moment hypotheses in the new theorem remain explicit until an applicable proof is connected to them.
 

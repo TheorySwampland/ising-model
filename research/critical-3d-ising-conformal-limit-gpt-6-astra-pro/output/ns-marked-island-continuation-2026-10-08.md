@@ -74,7 +74,7 @@ ME、FI 经 [完整非作者审阅](../work/review-p23-marked-island.md)，[身�
 
 ## 5. 实际发布回执
 
-本批数学内容已发布为 [`4825e9fab40d862f52de04ed085cb2b318fd624c`](https://github.com/ACACIA0047/ising-model/commit/4825e9fab40d862f52de04ed085cb2b318fd624c)。实际父提交 `344e8f441a9d840d777ef7e66f398122fcbebc2b`，其真实 base tree 为 `d38eae6ee252ddfd42b5b45c7a387675a502e56e`，新 tree 为 `ad7e901acfd8df2b0e477bc57e1ba19c9a4c7d4b`。`main` 的 non-forced、expected-head 更新实际成功。
+本批数学内容已发布为 [`4825e9fab40d862f52de04ed085cb2b318fd624c`](https://github.com/TheorySwampland/ising-model/commit/4825e9fab40d862f52de04ed085cb2b318fd624c)。实际父提交 `344e8f441a9d840d777ef7e66f398122fcbebc2b`，其真实 base tree 为 `d38eae6ee252ddfd42b5b45c7a387675a502e56e`，新 tree 为 `ad7e901acfd8df2b0e477bc57e1ba19c9a4c7d4b`。`main` 的 non-forced、expected-head 更新实际成功。
 
 完整真实树比较通过：本 unit 内22个变化文件，其中18个新增、4个既有导航/登记文件更新；1,073个未改 own entries 及实际父树全部 3,602 个 outside-unit non-tree entries 的 SHA/type/mode 保全，零删除。内容批次 own 文件共1,095。原题、旧数学正文与其它 unit 均未修改。83份 current source records 的 282 处 peer pins、179 个不同路径均与实际父树匹配，零漂移。
 

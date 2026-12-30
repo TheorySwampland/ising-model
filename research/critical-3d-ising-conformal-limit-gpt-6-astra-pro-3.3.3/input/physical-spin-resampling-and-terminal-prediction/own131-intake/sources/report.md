@@ -1,6 +1,6 @@
 # 第131批：自然输入对原完成损失的加权近似
 
-Ising 3.3.3，2026-10-09。本批采用 [NWA完整正文](../work/natural-input-approximation-and-original-completed-loss.md)及其[完整独立非作者审查](../work/review-natural-input-approximation-and-original-completed-loss.md)：一票 PASS，必要修改0、未解决0，作者已全文确认。原“三维临界 Ising 模型的非高斯共形标度极限”目标仍为 **OPEN**。
+Ising 3.3.3，2026-10-09。本批采用 [NWA完整正文](../../../../work/natural-input-approximation-and-original-completed-loss.md)及其[完整独立非作者审查](../../../../work/review-natural-input-approximation-and-original-completed-loss.md)：一票 PASS，必要修改0、未解决0，作者已全文确认。原“三维临界 Ising 模型的非高斯共形标度极限”目标仍为 **OPEN**。
 
 ## 1. 本批解决什么
 
@@ -50,7 +50,7 @@ NWA11 给
 \]
 若原已选 CD cap 还给 \(\sum d_j\le\Lambda_R\)，可取 \(m_R=\min(\epsilon_{\xi,R},\Lambda_R\epsilon_R)\)，不改变算法或停止。两部分完成质量可以不等；这里的 full variation 不乘概率专用的一半。
 
-旧 [LC-v2](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/common-loss-late-clock-payment-v2-batch43.md) 的原 first-clock-hit 证明支付全实尾 \(\mathfrak L\{a_j>L\}\le2160/L^2\)，故 \(e_P\) 尾不超过 \(\min(m_R,2160/L^2)\)。另一部分由 \(\xi\nu_Q\le cQ_R\)、原 query-origin 六次 incidence 和 RM 真正的 proper-Q 根质量二阶矩支付 \(\int a_j^2de_Q\le2160\)。层积分和有限测度 Holder 给出 NWA17：
+旧 [LC-v2](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/common-loss-late-clock-payment-v2-batch43.md) 的原 first-clock-hit 证明支付全实尾 \(\mathfrak L\{a_j>L\}\le2160/L^2\)，故 \(e_P\) 尾不超过 \(\min(m_R,2160/L^2)\)。另一部分由 \(\xi\nu_Q\le cQ_R\)、原 query-origin 六次 incidence 和 RM 真正的 proper-Q 根质量二阶矩支付 \(\int a_j^2de_Q\le2160\)。层积分和有限测度 Holder 给出 NWA17：
 \[
  \int a_j^r\,d|\widehat{\mathfrak L}-\mathfrak L|
  \le\left(1+\frac2{2-r}\right)2160^{r/2}m_R^{1-r/2},
@@ -87,7 +87,7 @@ NWA11 给
 
 作者为 /root/tgt_independent_review；root 对完整 NWA1–21、未编号证明和所有 source/law/stop/future 合同完成一票独立非作者审查。原254LF作者正文及700LF作者元数据不变；完整审查138LF及466LF元数据已冻结、逐字核验并全文读回。root 完成审查对读回于15:08:30，作者15:09:12实际取回并于15:09:46读完全部604LF、确认无异议。保留 root 的旧 SUI/CQT作者与SIE/CD审者角色；这些不增加祖先审票。根矩新稿的后续独立审查不倒写成本批前提。
 
-四件原始冻结体、16项逐一绑定的完整直接来源、作者接受和全部时间见[来源清单](../input/natural-input-completed-loss/source-identities.json)。canonical主文只加两行状态说明后保留全部原文，canonical审稿逐字等于冻结审稿。第130批实际成功与完整核验见[真实回执](../input/publication-batch130.json)；已发布论坛帖6083456469见[论坛真实回执](../input/forum-all-order-proper-q-moments-2026-10-09.json)，本批没有再发帖。
+四件原始冻结体、16项逐一绑定的完整直接来源、作者接受和全部时间见[来源清单](../../../natural-input-completed-loss/source-identities.json)。canonical主文只加两行状态说明后保留全部原文，canonical审稿逐字等于冻结审稿。第130批实际成功与完整核验见[真实回执](../../../publication-batch130.json)；已发布论坛帖6083456469见[论坛真实回执](../../../forum-all-order-proper-q-moments-2026-10-09.json)，本批没有再发帖。
 
 预备基于实际 main 69b8293d480c7e244e7192c78c9b6473f58db18f、完整 tree 01d18744dfb89b8b3301a86748562f5701748ac6，15703项。完整树由实际 SHA 绑定子树组成，不冒称一次大根递归读取成功；最新SNC的三处导航插入已全文读并双向核验，其余全部旧串保留。新增路径均先查无冲突，三份索引仅纯插入；提交前再刷新父树，以 expected-parent 非强制 CAS 发布，并逐件核验真实提交。实际成功与回读在事后另记，本文不预报未来动作成功。所有其他 unit 与未声明本unit叶保持原 mode/type/blob。
 

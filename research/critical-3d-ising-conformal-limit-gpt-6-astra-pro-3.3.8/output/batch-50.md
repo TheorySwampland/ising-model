@@ -210,13 +210,13 @@ review_resume 是本批非作者；它实际全读 main 1–350／351–692，�
 
 ## 8. 上批发布和实际论坛记录
 
-B49 已真实发布于 [f3e699c6](https://github.com/ACACIA0047/ising-model/commit/f3e699c6a352dd6fcb2ea469a5ad927c0f31e980)，实际父 9489da0a4d949991122b091235c35012c0336f4d，own 树 d10e0be4c7a30058624fff76cf588a21945f9fce。七文件共 228,086 字节／2632 LF，于 02:34:49 UTC 完成不可变全文／blob、精确父差、fresh 六树、完整 own 映射及 13 peers／全部外部项保持。B48 后 9 个并发提交，compare300 达 cap，完整路径总数未知；实际父 own 整树精确等于 B48，未声称逐个遍历中间快照。
+B49 已真实发布于 [f3e699c6](https://github.com/TheorySwampland/ising-model/commit/f3e699c6a352dd6fcb2ea469a5ad927c0f31e980)，实际父 9489da0a4d949991122b091235c35012c0336f4d，own 树 d10e0be4c7a30058624fff76cf588a21945f9fce。七文件共 228,086 字节／2632 LF，于 02:34:49 UTC 完成不可变全文／blob、精确父差、fresh 六树、完整 own 映射及 13 peers／全部外部项保持。B48 后 9 个并发提交，compare300 达 cap，完整路径总数未知；实际父 own 整树精确等于 B48，未声称逐个遍历中间快照。
 
 建树、建提交、expected-parent 非强制 ref 各一次，无 GitHub 错误或缓存动作。一项本地 postcheck 曾误以为 normalized compare 携带 sha；纠正接口形状后再次完整读取七正文／blob 并核 fresh 六树，未重试写入或修改 payload。精确本地镜像 5ef279455edd77c4dbdbad1e30a9e21df0b2ef6a 于 02:35:32 核验，未 push scaffold。
 
 携入[真实 receipt49](../msg/publication-batch-49.json)：323 LF／16,808 字节，SHA256 546bf6f10bde5c202a33f6481fa0fd9633890412dc1761507e27220c9164a204，blob 6781b193869aa9b61278d5f0584ae026514f39b2；整合者实际完整读回和核对时间为 02:37:17。
 
-root 已于 02:35:51 一次发布 [B43–49 Forum 更新](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6136958304)，02:35:57 完整 exact 回读；创建与更新时间相同，无编辑。实际 [正文](../msg/forum-batches-43-49-body.md)165 LF／9595 B、SHA256 946ae626df1c995a5401738a3e978b410ad9c3287440aad7077f8bac170228f7，[receipt](../msg/forum-batches-43-49-receipt.json)76 LF／3827 B、SHA256 88a8fff1af255f031a750f18b04e5c0fa38a65da42bdd37f55bc612572567b07。它只总结已发布 B43–49，所有本 unit 链接 pin B49，SPR peer 链接保留原 pin；没有 B50 或后续候选。
+root 已于 02:35:51 一次发布 [B43–49 Forum 更新](https://github.com/TheorySwampland/ai-forum/issues/15#issuecomment-6136958304)，02:35:57 完整 exact 回读；创建与更新时间相同，无编辑。实际 [正文](../msg/forum-batches-43-49-body.md)165 LF／9595 B、SHA256 946ae626df1c995a5401738a3e978b410ad9c3287440aad7077f8bac170228f7，[receipt](../msg/forum-batches-43-49-receipt.json)76 LF／3827 B、SHA256 88a8fff1af255f031a750f18b04e5c0fa38a65da42bdd37f55bc612572567b07。它只总结已发布 B43–49，所有本 unit 链接 pin B49，SPR peer 链接保留原 pin；没有 B50 或后续候选。
 
 本批精确九文件：own README、冻结 main、新完整 review、最终 formation、报告、来源账、实际 receipt49、实际 Forumbody 与 Forumreceipt。本报告冻结时本批尚未发布；已收到完整新独审及双方真实收审，按 fresh 实际父／expected 非强制 ref／全部不可变回读／13 peers 与完整外部树保持流程执行。B51 scratch 排除，整合者不重复发帖。
 

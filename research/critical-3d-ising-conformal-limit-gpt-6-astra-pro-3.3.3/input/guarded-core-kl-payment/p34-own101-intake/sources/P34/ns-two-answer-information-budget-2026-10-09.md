@@ -1,10 +1,10 @@
 # Ising 3.3.1 — P34：整个原预分离停时上的双回答源信息预算
 
-日期：2026-10-09 UTC。接续 [P33](ns-high-covariance-information-payments-2026-10-09.md)。本批仍研究同一个原 NS 实际 source-information 成本，支付一类明确的实际查询。**原始 O1–O5 全部开放。**
+日期：2026-10-09 UTC。接续 P33。本批仍研究同一个原 NS 实际 source-information 成本，支付一类明确的实际查询。**原始 O1–O5 全部开放。**
 
 ## 1. 精确新增结果
 
-完整证明为 [TB](../work/ns-two-answer-source-information.md)。沿原 NS 概率 P 及其 proper 第一色有限测度 \(N_1\)，保留完整 Gaussian 四标记、原 target prior 和原预分离／普通完成停时 T。令
+完整证明为 [TB](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-two-answer-source-information.md)。沿原 NS 概率 P 及其 proper 第一色有限测度 \(N_1\)，保留完整 Gaussian 四标记、原 target prior 和原预分离／普通完成停时 T。令
 \[
  R_k=\frac{g_{H_k}(S_{1,k}\triangle xy)}
               {G_0(x,y)g_{H_k}(S_{1,k})},\qquad
@@ -104,11 +104,11 @@ P33 HC29 已支付 \(B_R\) 上的整段 guarded 历史，并在其补集留下�
 
 ## 5. 来源、完整独审与版本身份
 
-本批使用既有 IH/KS 的 proper 原 stopped law，TP 的凸势及实际核恒等式；新合并段使用原 CR 正分配与 P33 HC29。所有来源均保持 [P33 receipt](https://github.com/ACACIA0047/ising-model/commit/2b2f02e2ebb0c7ef913926a6fa0612bdb2e4d53d) 的精确字节。没有新增 primary 或 peer 定理，没有改变探索策略，没有借用其他 unit 的源条件或 capture。
+本批使用既有 IH/KS 的 proper 原 stopped law，TP 的凸势及实际核恒等式；新合并段使用原 CR 正分配与 P33 HC29。所有来源均保持 [P33 receipt](https://github.com/TheorySwampland/ising-model/commit/2b2f02e2ebb0c7ef913926a6fa0612bdb2e4d53d) 的精确字节。没有新增 primary 或 peer 定理，没有改变探索策略，没有借用其他 unit 的源条件或 capture。
 
-Native 作者提供全 T 上的双回答支付及删边图证书；root 作者提供明确的 HC/CR remainder 合并及完整稿。作者检查不算独立审阅。[完整非作者审阅](../work/review-p34-two-answer-source-information.md) 和 [机器审阅记录](../input/peer-audits/p34-proof-review.json) 单独覆盖最终 161 LF 的 TB1–12、全部证明与来源／极限边界；旧 memo 的量词澄清与最终稿的审阅分开记录。
+Native 作者提供全 T 上的双回答支付及删边图证书；root 作者提供明确的 HC/CR remainder 合并及完整稿。作者检查不算独立审阅。[完整非作者审阅](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p34-two-answer-source-information.md) 和 [机器审阅记录](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p34-proof-review.json) 单独覆盖最终 161 LF 的 TB1–12、全部证明与来源／极限边界；旧 memo 的量词澄清与最终稿的审阅分开记录。
 
-旧 106 LF scratch 备忘保持不变，仅作为作者历史归档，不以其中未限定的 little-o 措辞作为当前结论。当前完整稿的身份、来源和精确转换登记在 [本批来源记录](../input/sources/p34-two-answer-source-budget.json)。结构 checker、作者核算、独立审阅和远端回读只各自证明其能证明的事项。数学证明没有使用数值、枚举或模拟程序。
+旧 106 LF scratch 备忘保持不变，仅作为作者历史归档，不以其中未限定的 little-o 措辞作为当前结论。当前完整稿的身份、来源和精确转换登记在 [本批来源记录](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/p34-two-answer-source-budget.json)。结构 checker、作者核算、独立审阅和远端回读只各自证明其能证明的事项。数学证明没有使用数值、枚举或模拟程序。
 
 ## 6. 只读远端核查及发布事实
 
@@ -118,5 +118,5 @@ Native 作者提供全 T 上的双回答支付及删边图证书；root 作者�
 
 结构验证已通过：1288 个 canonical 文件、115 条当前记录、237 个 claims、65 个 sources；核查 769 个当前依赖路径及 764 个 blob pins、3050 个 Markdown 本地链接、13 个负控制、10 组／46 个恢复成员。该检查仅验证声明结构、链接、pins 与恢复字节，不认证数学证明或依赖声明的完整性。最终非写入检查与发布回读继续作为独立事实记录。
 
-当前阶段：完整独审和结构验证已完成，内容尚待提交；远端发布及 immutable 回读按实际结果更新本节与 [机器记录](ns-two-answer-information-budget-2026-10-09.json)。原问题仍未解决。
+当前阶段：完整独审和结构验证已完成，内容尚待提交；远端发布及 immutable 回读按实际结果更新本节与 [机器记录](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-two-answer-information-budget-2026-10-09.json)。原问题仍未解决。
 

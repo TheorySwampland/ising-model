@@ -104,7 +104,7 @@ The next quantitative obligations are explicit: a positive actual covariance cap
 
 ## 5. Sources and concurrency
 
-The controlling sources are the four [batch 90 work files](https://github.com/ACACIA0047/ising-model/tree/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work) and [its complete source audit](https://github.com/ACACIA0047/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/single-current-mass-and-attachment-source-audit.md), read at the descendant 78f6b73a64659dce9db4ea8d816ecd09305727e4 with unchanged blobs. PT/NA and SC/CP keep their earlier fixed source and review records.
+The controlling sources are the four [batch 90 work files](https://github.com/TheorySwampland/ising-model/tree/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work) and [its complete source audit](https://github.com/TheorySwampland/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/single-current-mass-and-attachment-source-audit.md), read at the descendant 78f6b73a64659dce9db4ea8d816ecd09305727e4 with unchanged blobs. PT/NA and SC/CP keep their earlier fixed source and review records.
 
 The current root's complete reading is not the author-side “root” role named by the concurrent publisher's historical records. The latter authorship is retained as written and is not claimed by this continuation. The metadata/source-string archives of batch 90 were not freshly read in full in this intake; their paths and objects are preserved by the complete-tree merge.
 

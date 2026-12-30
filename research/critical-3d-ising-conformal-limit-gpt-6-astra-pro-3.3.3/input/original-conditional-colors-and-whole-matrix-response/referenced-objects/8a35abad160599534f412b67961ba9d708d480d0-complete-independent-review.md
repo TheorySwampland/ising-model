@@ -6,9 +6,9 @@
 
 **最终结论：PASS within stated scope。必改项 0，阻塞项 0，未解决的数学异议 0。** 本结论是一份当前非作者对当前完整 RPF-v1 的独立审查；不增加任何祖先的审查票，也不把作者自检、root 接收或其他人的来源阅读算作独立票。
 
-本文审查 [完整候选](received-rpf/root-fusion-and-parity-measurable-irm-pool-response.md) 的全部 294 LF、RPF1–20、未编号二元 Gaussian 后验、原池矩计算、完整旧 LPO6 特化、所有证明、边界和限序。候选主文为 34,247 B / 294 LF / 0 CR，SHA256 `f1daf3771fda1fb490795e2ba7d1c5bc35411da6af15d3239c92dcd5d74cfecc`，Git blob `f3680e0d0b93ed10293fb7de5b46c53077742c45`。
+本文审查 完整候选 的全部 294 LF、RPF1–20、未编号二元 Gaussian 后验、原池矩计算、完整旧 LPO6 特化、所有证明、边界和限序。候选主文为 34,247 B / 294 LF / 0 CR，SHA256 `f1daf3771fda1fb490795e2ba7d1c5bc35411da6af15d3239c92dcd5d74cfecc`，Git blob `f3680e0d0b93ed10293fb7de5b46c53077742c45`。
 
-[作者冻结](received-rpf/rpf-freeze.json) 为 11,895 B / 398 LF，SHA256 `cbac80213f3db59e26ab2149b2abc5474ad92699416eab46453a30d7aab3bcd6`，blob `0107c88075225be4c40b58ab9d320844ee76c265`；37 件绑定对象加冻结本身，共 38 件完整接收。全部字节核验一致。
+作者冻结 为 11,895 B / 398 LF，SHA256 `cbac80213f3db59e26ab2149b2abc5474ad92699416eab46453a30d7aab3bcd6`，blob `0107c88075225be4c40b58ab9d320844ee76c265`；37 件绑定对象加冻结本身，共 38 件完整接收。全部字节核验一致。
 
 已全文读取 73 LF 来源／贡献账、27 LF 十组请求、11 LF 作者实际读回。692 LF source-manifest 按全部头尾字段、32 个完整 source records、6 个旧 freeze rows 结构读取；没有声称连续逐行显示 692 LF。所有四份随包旧 JSON 的全部结构和当前冻结的 37 行也已读取，身份验证与数学阅读分别记账。
 
@@ -30,7 +30,7 @@
 
 本人此前是 MSB、QAC、ACM、MPC、FCC、LPO 的实际完整非作者 reviewer；是 SSG、CMS、PPD 主稿及实际完整 review 的来源读者。PPD 197 LF 完整独审是在本人 LPO 冻结之后、RPF 准备期间正式收到并读完，原 LPO 的接触史不回写。其他 reviewer 的票和其个人阅读不转给本人。
 
-本次 22 份数学 source bodies 共 5,159 LF，均能精确对应本人已完成的旧全文阅读。当前另按需重读 LH、IRM 全文及 IH/OC/CD、SP、CFK、GM、CMS、MPC、LPO、SSG 的明确证明范围；具体 LF 与固定 blob 见 [来源范围](source-reading-and-scope.md) 和 `source-object-coverage.json`。采用的是这些正文中的实际合同，不是 PASS 字样。
+本次 22 份数学 source bodies 共 5,159 LF，均能精确对应本人已完成的旧全文阅读。当前另按需重读 LH、IRM 全文及 IH/OC/CD、SP、CFK、GM、CMS、MPC、LPO、SSG 的明确证明范围；具体 LF 与固定 blob 见 [来源范围](../wmj-review/source-reading-and-scope.md) 和 `source-object-coverage.json`。采用的是这些正文中的实际合同，不是 PASS 字样。
 
 六份作者祖先冻结的 197 个绑定对象和本人旧准备的 72 个绑定对象均由本次 metadata 逐项核回；这些是当前真实身份核验，不是 269 次数学审查。没有新远端 GET 或新 primary 阅读；既有固定源与 primary 阅读边界保持原样。
 
@@ -38,7 +38,7 @@
 
 原概率 \(P\) 先取生成有序对 \((a,b)\sim\pi\)，另独立取目标有序对 \((x,y)\sim\pi\)，只抽原始 \((a\triangle b,\varnothing)\) 两 currents。重复物理标签不删除；仅 source boundary 使用 symmetric difference。所有 \(V,\lambda,w\) 都是原图／原 source 的量。有限图先用连通、loopless、零场、free、统一正 coupling；homogeneous Gaussian 的矩上界另在原临界格点应用。
 
-IH 的明确规则在第一 charged vertex 的第一 unread edge 同步查询两个颜色，以 nominal 原 charges 驱动；普通完成要求两个 residual source 都空。proper observation 在 prospective target separation 前停，原 cap/guard 按其固定优先顺序检查，造成 crossing 的允许答案被保留。RPF 保留了这些不同停止的语义。[IH1–8](own-old-source-support/IH-main.md)、[OC6–13](own-old-source-support/OC-main.md)、[CD3–7](own-old-source-support/CD-main.md) 给出实际来源合同。
+IH 的明确规则在第一 charged vertex 的第一 unread edge 同步查询两个颜色，以 nominal 原 charges 驱动；普通完成要求两个 residual source 都空。proper observation 在 prospective target separation 前停，原 cap/guard 按其固定优先顺序检查，造成 crossing 的允许答案被保留。RPF 保留了这些不同停止的语义。IH1–8、OC6–13、CD3–7 给出实际来源合同。
 
 对一个原 supported integer answer，原与 shifted 第一颜色概率均分解为 parity 概率乘同一条件 magnitude 核；第二颜色的 parity 与 magnitude 核都相同。因此答案似然比只取决于第一 parity。原 decrement 是
 \[
@@ -58,7 +58,7 @@ RPF 的 richer \(\beta\) 沿用 SSG5–8 的完整四标 integer record，并保
 
 ## 4. 固定原核的根系数与融合：RPF4–6
 
-固定实际 \(N\)，先平均独立 first-spin signs，得到 \(E_N[VU\mid q,\zeta]=b_N=\sum_Dq_DW_D^2\)。因此本稿 \(r_i=E_N[Uq_i]\) 恰为旧 CMS coefficient 除以原 \(V\)。旧 component flip 的两种 root-color 差给出 \(Vr_i\ge W_{K_i}^2\)，同时适用于任一 raw component。[CMS4–6](received-rpf/sources/cms-main.md)、[SSG17–19](received-rpf/sources/ssg-main.md) 的前提吻合。
+固定实际 \(N\)，先平均独立 first-spin signs，得到 \(E_N[VU\mid q,\zeta]=b_N=\sum_Dq_DW_D^2\)。因此本稿 \(r_i=E_N[Uq_i]\) 恰为旧 CMS coefficient 除以原 \(V\)。旧 component flip 的两种 root-color 差给出 \(Vr_i\ge W_{K_i}^2\)，同时适用于任一 raw component。CMS4–6、SSG17–19 的前提吻合。
 
 设原边连接不同 raw components \(i,j\)，在旧独立 color law 中记 \(H=\{q_i=q_j\}\)。则
 \[
@@ -75,7 +75,7 @@ SP 的所有 queried edge 都触碰 connected marked core \(A\)，所有 queried
 
 ## 5. 真 padding 支付与全池同核比较：RPF7–9
 
-旧 MPC 的 \(f_{ij}(q)=q_i1_{i\leftrightarrow j}\) 在固定 coins 下是 odd increasing function。独立 product colors 的 association 给 \(E f_{ij}f_{kl}\ge0\)，再平均 first-spin signs 后得到 mixed polynomial 的全部 source coefficients 非负。因此固定同一 \(N\)，把 \(w1_E\) 限制到 \(w1_T\) 是合法的 source 单调比较。[MPC5–12](received-rpf/sources/mpc-main.md) 的这个具体证明足够，无须对 CMS 对角不等式作非法 polarization。
+旧 MPC 的 \(f_{ij}(q)=q_i1_{i\leftrightarrow j}\) 在固定 coins 下是 odd increasing function。独立 product colors 的 association 给 \(E f_{ij}f_{kl}\ge0\)，再平均 first-spin signs 后得到 mixed polynomial 的全部 source coefficients 非负。因此固定同一 \(N\)，把 \(w1_E\) 限制到 \(w1_T\) 是合法的 source 单调比较。MPC5–12 的这个具体证明足够，无须对 CMS 对角不等式作非法 polarization。
 
 每副本在实际 queried positive block \(T\) 上同色，故 \(M_T^1M_T^2=W_T^2q_K\)。于是 RPF7 的右端恰为 \(V W_T^2r_K\)，其 \(\mathcal J\) 分母仍是 \(\lambda V W_E\)。没有将 full pool 假设为一个 monochromatic component。
 
@@ -195,6 +195,6 @@ SP/NS 的 actual padding、旧 LH/IRM completion、CFK/CCS physical kernel、SSG
 
 当前操作只有只读 source/candidate 接收、文本阅读、手工数学推导，以及自写 `uv run --no-project python` 的 UTF-8／hash／JSON／LF 账。没有执行或 import received helper，没有数学程序、模拟、枚举或 symbolic checker，没有修改远端或 peer unit。三个旧-source 导航显示的 clipping 已在执行账逐项记录；候选 294 LF 和所有实质采用段落均完整阅读，clipped 导航不计全文。
 
-逐 20 式、全部未编号论证和十组请求的判断见 `formula-and-request-coverage.json`；整个收到对象与精确旧来源阅读范围见 `source-object-coverage.json`、[来源范围](source-reading-and-scope.md)；[执行账](contact-and-execution.md) 与最终读回／freeze 给出实际完整包身份。材料数量与 SHA 一致不替代上述证明审查。
+逐 20 式、全部未编号论证和十组请求的判断见 `formula-and-request-coverage.json`；整个收到对象与精确旧来源阅读范围见 `source-object-coverage.json`、[来源范围](../wmj-review/source-reading-and-scope.md)；执行账 与最终读回／freeze 给出实际完整包身份。材料数量与 SHA 一致不替代上述证明审查。
 
 因此本完整非作者审查通过 RPF-v1 **已经声明并证明的范围**，不要求候选修订。严格正的 \(\mathcal X_R\)、正的全池 actual response 及原始 Z³ critical free-state 的固定纯幂唯一全实 mesh \(\mathcal S'\) 极限、全部 Schwartz mixed moments、OS/clustering、非 Gaussian 与全 Möbius 共形结论，均未由本稿闭合。

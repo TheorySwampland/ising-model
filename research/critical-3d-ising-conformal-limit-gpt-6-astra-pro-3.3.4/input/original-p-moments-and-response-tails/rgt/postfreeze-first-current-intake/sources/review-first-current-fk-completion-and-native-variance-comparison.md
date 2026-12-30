@@ -6,9 +6,9 @@
 
 **PASS within stated scope。必改项 0，阻塞项 0，未解决数学异议 0。** 这是当前完整 FNC-v1 的一张非作者审查票，不是祖先票的转移，也不是 root 或作者自读的追加票。
 
-[主文](received/first-current-fk-completion-and-native-variance-comparison.md) 为 33,832 B／336 LF／0 CR，SHA256 `d2bff12c6995a2cbfd4bfb71aaed0b39a729e2b73fda8586f703a752725e601d`，Git blob `a6d3c3a6b4c901790776c1dd62453d2c7a8b19a4`。全部 336 LF、FNC1–19、所有未编号证明与限制均已阅读并逐项核对；全文按 1–168／169–336 接收，形成结论前再用同样两段完整重读。
+[主文](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/first-current-fk-and-native-variance-comparison/complete-review/received/first-current-fk-completion-and-native-variance-comparison.md) 为 33,832 B／336 LF／0 CR，SHA256 `d2bff12c6995a2cbfd4bfb71aaed0b39a729e2b73fda8586f703a752725e601d`，Git blob `a6d3c3a6b4c901790776c1dd62453d2c7a8b19a4`。全部 336 LF、FNC1–19、所有未编号证明与限制均已阅读并逐项核对；全文按 1–168／169–336 接收，形成结论前再用同样两段完整重读。
 
-[作者 freeze](received/fnc-freeze.json) 为 10,870 B／356 LF，SHA256 `a28d7e3ed4529daed9501e030d50216c6b850642803e66d0cdc408730edbcddb`，blob `3d6d7ae49f96760fb0193d4cf2821883237f22fe`。其 32 个 bound objects 与 freeze 本身共 33 件全部接收核回。来源／贡献账 64 LF、十组完整请求 23 LF、作者读回 11 LF 全读；466 LF source manifest、926 LF execution/integrity 及作者先行 HV preparation 三件亦完整处理，精确范围见配套来源账。
+[作者 freeze](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/first-current-fk-and-native-variance-comparison/complete-review/received/fnc-freeze.json) 为 10,870 B／356 LF，SHA256 `a28d7e3ed4529daed9501e030d50216c6b850642803e66d0cdc408730edbcddb`，blob `3d6d7ae49f96760fb0193d4cf2821883237f22fe`。其 32 个 bound objects 与 freeze 本身共 33 件全部接收核回。来源／贡献账 64 LF、十组完整请求 23 LF、作者读回 11 LF 全读；466 LF source manifest、926 LF execution/integrity 及作者先行 HV preparation 三件亦完整处理，精确范围见配套来源账。
 
 成立的结果是：在原两 current、原双有序 prior、原 NS 普通完成、指定实际 parity 可测密度及原物理核不变时，将普通 FK 辅助完成附加到真实第一 current，并得到
 \[

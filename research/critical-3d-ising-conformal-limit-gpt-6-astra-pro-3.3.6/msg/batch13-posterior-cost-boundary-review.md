@@ -18,7 +18,7 @@ The following source boundaries were actually read; the byte hashes were recompu
 | [Gaussian allocation](../work/gaussian-allocation-observation.md) | Complete Section 1, especially GA1–GA3 and the actual allocation channel. | 11e330c27ac42e7e7aebde514a6883d0f0c1ac93cf928083429f2c649dec239c |
 | [Original allocation source](../work/query-bridge.md) | The normalization and delayed-mark construction, in particular (1)–(6); the later query-budget theorem is not needed here. | a9f3af045f852f2c87d4365bc8604020bc201e51a20cce74cce7cc3c7be43bca |
 
-The retained older unit sources belong to published checkpoint [009526ef8b64a2f777a3fdf6db9b485290c2c8dd](https://github.com/ACACIA0047/ising-model/commit/009526ef8b64a2f777a3fdf6db9b485290c2c8dd). No new independent review of an old source is claimed by rereading its used argument.
+The retained older unit sources belong to published checkpoint [009526ef8b64a2f777a3fdf6db9b485290c2c8dd](https://github.com/TheorySwampland/ising-model/commit/009526ef8b64a2f777a3fdf6db9b485290c2c8dd). No new independent review of an old source is claimed by rereading its used argument.
 
 The original source definitions give
 \[

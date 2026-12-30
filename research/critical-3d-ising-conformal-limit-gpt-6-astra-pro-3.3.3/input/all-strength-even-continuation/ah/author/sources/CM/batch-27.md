@@ -2,9 +2,9 @@
 
 2026-10-09 UTC。Unit **Ising 3.3.5**。接续已实际发表并完成13份变更文件精确回读的第26批ba331f4cfc94aa2237281fbc65d2e5bcce6d911d；其实际父提交为c7096116896b587e2d19d4882a231cc704618627。source完整保留真实收据，区分早先tree-only候选、一次返回GitHub服务错误且未进入main的commit候选与最终成功提交。
 
-原目标仍是 [input/problem.md](../input/problem.md) 的三维临界 Ising 非高斯共形全标度极限，**尚未解决**。本批回到原无限格点、原 Gaussian 空间源和原观测速率，完成固定尺度下完整移动源张量的构造，并把相对预算缺口压缩到一个明确的有限观测 cube 族。有限窗口中的自旋先验和源仍是完整原模型。
+原目标仍是 input/problem.md 的三维临界 Ising 非高斯共形全标度极限，**尚未解决**。本批回到原无限格点、原 Gaussian 空间源和原观测速率，完成固定尺度下完整移动源张量的构造，并把相对预算缺口压缩到一个明确的有限观测 cube 族。有限窗口中的自旋先验和源仍是完整原模型。
 
-[完整主稿 CM](../work/complete-moving-posterior-budget.md) / [完整独审](../work/review-complete-moving-posterior-budget.md)。CM不使用第26批星图预算作为前提；有限图闭合与原格点的观测补全是不同的研究步骤。
+[完整主稿 CM](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/complete-moving-posterior-budget.md) / [完整独审](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-complete-moving-posterior-budget.md)。CM不使用第26批星图预算作为前提；有限图闭合与原格点的观测补全是不同的研究步骤。
 
 ## 1. 本批证明与仍未证明的量
 
@@ -258,7 +258,7 @@ PFT的自包含26／75补全是直接采用的同行成果，按精确版本和�
 
 03:06:55 UTC只读取得main为ba331f4cfc94aa2237281fbc65d2e5bcce6d911d，与第26批实际提交完全相同。随后获取该提交的完整root／research／owned树；owned仍为74e8165a3ebb0bda349b0d7a2e5280c20ed00846，共503项，其中497个blob，全部与本地基线逐字节身份一致，无额外本地文件。此时提交差为零是由ref精确相同直接判定，未伪装成另一次API compare。本批只新增本unit六个文件并更新五个导航，保护492个旧非导航正文；发布前仍须重查新鲜父提交及完整owned树，并保留全部同行实际父树后作非强制expected_sha更新。旧后台是否完全终止、旧未发布内容是否恢复仍未知。另对当前ba331f4c中的PFT主稿／独审重新取得immutable raw并与已读1234c931版本逐字节比较，两份均完全相同；这是新身份核验，不冒称又完整重审其祖先证明。
 
-[来源](../input/batch27-source.json)、[报告独立复核](../work/review-batch-27.md)与[资料审计](../input/batch27-source-binding-audit.json)分开记录数学采用、原主稿／独审身份、实际发表收据及目录保护。没有数学程序、模拟、枚举或旧checker；字节、JSON、链接和Git树核验属于资料完整性。
+来源、[报告独立复核](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-batch-27.md)与[资料审计](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch27-source-binding-audit.json)分开记录数学采用、原主稿／独审身份、实际发表收据及目录保护。没有数学程序、模拟、枚举或旧checker；字节、JSON、链接和Git树核验属于资料完整性。
 
 原模型正时间线性相对预算、固定正Binder／\(J_3\)／native幅度，以及固定纯幂与正归一化下的全实mesh唯一非零场、全部混合Schwartz矩、同一场的非高斯性、OS、聚类、分离点光滑核及完整Möbius／SCT协变，仍需继续证明。本批明确缩小了预算对象和观测截断上的技术缺口，没有将原题标为解决。
 

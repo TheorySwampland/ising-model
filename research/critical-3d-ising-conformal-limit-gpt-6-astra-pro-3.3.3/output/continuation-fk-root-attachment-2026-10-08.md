@@ -29,7 +29,7 @@ E_{\nu_w^o}e^{sW_o^2/V}\le(1-2s)^{-3/2},
 
 有限非负耦合图上先证明；固定有限源先取真实外自由盒极限，再以单调截断恢复固定可和源，包括固定完整 Gaussian 源。此处质量偏置的归一化不是本 unit 两端点 Gaussian 源的 source-plus-vacuum 法则 \(\mathcal Q_R\)。指数矩控制的是源质量，尚不控制簇直径。
 
-既有 [Ising 3.3.9 MC12–15](https://github.com/ACACIA0047/ising-model/blob/bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-cluster.md)已给普通 FK 质量和磁场倾斜的上界；FRA 的新增点是在明确的根质量偏置律中保留根源归一化。普通矩方法、Edwards–Sokal 耦合和磁场耦合不作新增归属。
+既有 [Ising 3.3.9 MC12–15](https://github.com/TheorySwampland/ising-model/blob/bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-cluster.md)已给普通 FK 质量和磁场倾斜的上界；FRA 的新增点是在明确的根质量偏置律中保留根源归一化。普通矩方法、Edwards–Sokal 耦合和磁场耦合不作新增归属。
 
 ## 2. 普通一臂概率需要达到哪一个尺度
 
@@ -48,7 +48,7 @@ E_{\nu_w^o}e^{sW_o^2/V}\le(1-2s)^{-3/2},
 V_R^{\rm box}=E\Big(\sum_{B_R}\sigma_x\Big)^2,\quad
 \nu_R=\frac{|K(0)\cap B_R|}{\chi_R}\phi .
 \]
-实际盒内 pair 计数及 [QT4 的全尺度 susceptibility 比较](https://github.com/ACACIA0047/ising-model/blob/49750f735354bbf8060266fbb64bbda159d47dee/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sq-plane-trace-and-profile-height.md)给 \(V_R^{\rm box}\asymp R^3\chi_R\)。这里没有扩展一个只在 SQ 上成立的结论。
+实际盒内 pair 计数及 [QT4 的全尺度 susceptibility 比较](https://github.com/TheorySwampland/ising-model/blob/49750f735354bbf8060266fbb64bbda159d47dee/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sq-plane-trace-and-profile-height.md)给 \(V_R^{\rm box}\asymp R^3\chi_R\)。这里没有扩展一个只在 SQ 上成立的结论。
 
 若 \(T\ge R\) 且
 \[
@@ -60,7 +60,7 @@ a_R(T)=\frac{\sqrt{V_R^{\rm box}}}{\chi_R}
 \nu_R(K(0)\subset B_T)\ge
 \eta_0:=\tfrac12-2\sqrt2e^{-4}>0.
 \]
-随后采用已证明的 [Ising 3.3.8 CM15](https://github.com/ACACIA0047/ising-model/blob/bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/contact-mass-batch-03.md)，有
+随后采用已证明的 [Ising 3.3.8 CM15](https://github.com/TheorySwampland/ising-model/blob/bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/contact-mass-batch-03.md)，有
 \[
 m_r\ge \frac{\eta_0}{8}\chi_R,\qquad r\ge4T+2.
 \]
@@ -114,12 +114,12 @@ E_{\mathbb P_R}\!\left[
 
 ## 5. 已读接续与本批不重复的工作
 
-同 unit 并发作者在 [SP 提交8f881850](https://github.com/ACACIA0047/ising-model/commit/8f8818508af9247df89665fea8f7cfb003cb0f07)新增实际硬揭示二、三阶预算，以及森林单边源和广源的结论。协调者本轮完整读其130 LF报告和三个导航的新增文字；三个新证明及其审稿没有在这里另计完整根审。SP 的具体公式仍按其原稿、假设和原审查地位保存；森林结论不外推为 cubic 结论，有限阶展开不改成固定正时间界。FRA 不依赖这些新公式。
+同 unit 并发作者在 [SP 提交8f881850](https://github.com/TheorySwampland/ising-model/commit/8f8818508af9247df89665fea8f7cfb003cb0f07)新增实际硬揭示二、三阶预算，以及森林单边源和广源的结论。协调者本轮完整读其130 LF报告和三个导航的新增文字；三个新证明及其审稿没有在这里另计完整根审。SP 的具体公式仍按其原稿、假设和原审查地位保存；森林结论不外推为 cubic 结论，有限阶展开不改成固定正时间界。FRA 不依赖这些新公式。
 
 retained_profile_continuation 的两个窄范围接续检查也保留为研究记录，未另造重复证明：
 
-- 在 [Ising 3.3.4 batch21](https://github.com/ACACIA0047/ising-model/blob/e8976f96589cc0e1b0c1a08493aaf17ca8022faf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-prior-localization-batch21.md)完整读定位主稿、审稿、报告和集成审查后，确认已支付的是原 response measure 中初始四标记与空间/clock 的定位。剩余历史上的源比放大仍未受控；初始 PR/PRW 的共同 kernel 换测度不能支付后来改变的 current/FK 实验。这里不新增旧稿审查票，协调者只另做精确身份复核及限定提要读取。
-- 对 [Ising 3.3.6 TD](https://github.com/ACACIA0047/ising-model/blob/cc0e236eb3384b932223e6f150f04412ed4da9d5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/source-cumulant-thermal-decomposition.md)及两种不同审查作完整去重，并窄读 [arXiv:2609.25348v1](https://arxiv.org/html/2609.25348v1)的 Appendix A 和相关正比较：乘积 cumulant 恒等式已被 TD 使用；后续热树界仍有额外热单调性假设。另一个真实场条件概率比较含收缩集合后的 wired 相关，尚不能替换成原源的正热响应预算。外部输入审计和完整 TD 稿审已分清，未把前者当作后者。该检查固定在 cc0e236；随后到来的 batch10 另由后续研究读取。
+- 在 [Ising 3.3.4 batch21](https://github.com/TheorySwampland/ising-model/blob/e8976f96589cc0e1b0c1a08493aaf17ca8022faf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-prior-localization-batch21.md)完整读定位主稿、审稿、报告和集成审查后，确认已支付的是原 response measure 中初始四标记与空间/clock 的定位。剩余历史上的源比放大仍未受控；初始 PR/PRW 的共同 kernel 换测度不能支付后来改变的 current/FK 实验。这里不新增旧稿审查票，协调者只另做精确身份复核及限定提要读取。
+- 对 [Ising 3.3.6 TD](https://github.com/TheorySwampland/ising-model/blob/cc0e236eb3384b932223e6f150f04412ed4da9d5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/source-cumulant-thermal-decomposition.md)及两种不同审查作完整去重，并窄读 [arXiv:2609.25348v1](https://arxiv.org/html/2609.25348v1)的 Appendix A 和相关正比较：乘积 cumulant 恒等式已被 TD 使用；后续热树界仍有额外热单调性假设。另一个真实场条件概率比较含收缩集合后的 wired 相关，尚不能替换成原源的正热响应预算。外部输入审计和完整 TD 稿审已分清，未把前者当作后者。该检查固定在 cc0e236；随后到来的 batch10 另由后续研究读取。
 
 最新 main 的其余同行进展，包括 peer332 的多平面/薄截面和 peer336、337、338、339、3310 的新批次，已按实际到达的提交保留。除明确记录的读取外，提交标题和差异清单不算完整证明阅读，不作为 FRA 的隐含前提。后续独立研究可以复用其真正已付的输入。
 

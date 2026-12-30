@@ -160,11 +160,11 @@ e^{-2u/g(0)}\le {\cal P}_R(u)\le e^{-u/g(0)},\quad
 
 ## 7. 固定来源
 
-[CMU]: https://github.com/ACACIA0047/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md
-[CMUR]: https://github.com/ACACIA0047/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md
-[FEP]: https://github.com/ACACIA0047/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-coercivity-and-original-physical-source-projection.md
-[FEPR]: https://github.com/ACACIA0047/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-finite-energy-coercivity-and-original-physical-source-projection.md
-[NCO]: https://github.com/ACACIA0047/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md
-[NCOR]: https://github.com/ACACIA0047/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch22-native-capacity-review.md
-[WOV]: https://github.com/ACACIA0047/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/walk-obstacle-variance.md
-[WOVR]: https://github.com/ACACIA0047/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch23-walk-obstacle-review.md
+[CMU]: https://github.com/TheorySwampland/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md
+[CMUR]: https://github.com/TheorySwampland/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md
+[FEP]: https://github.com/TheorySwampland/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-coercivity-and-original-physical-source-projection.md
+[FEPR]: https://github.com/TheorySwampland/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-finite-energy-coercivity-and-original-physical-source-projection.md
+[NCO]: https://github.com/TheorySwampland/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md
+[NCOR]: https://github.com/TheorySwampland/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch22-native-capacity-review.md
+[WOV]: https://github.com/TheorySwampland/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/walk-obstacle-variance.md
+[WOVR]: https://github.com/TheorySwampland/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch23-walk-obstacle-review.md

@@ -119,7 +119,7 @@ The [Ding–Song–Sun covariance inequality, Corollary 1.3, equation (1.4)](htt
 \tag{10}
 \]
 
-for arbitrary signed external fields on a finite ferromagnetic graph. Its [archived source](../input/arxiv/2107.09243v3/source/main.tex), Corollary `C:corr`, supplies precisely this scope. No monotonicity along a mixed-sign field ray is required.
+for arbitrary signed external fields on a finite ferromagnetic graph. Its [archived source](../input/arxiv/2107.09243v3/README.md), Corollary `C:corr`, supplies precisely this scope. No monotonicity along a mixed-sign field ray is required.
 
 Combining (8)–(10), for \(A=\sum_e\delta_eB_e\), gives
 
@@ -262,7 +262,7 @@ The fixed inner radius in (2) matters. The argument does not allow adding arbitr
 
 ## Infrared endpoint
 
-The same proof is valid at \(\Delta=1/2\). At this endpoint, (1) is known for the specified critical model by the infrared bound and MMS comparison: see [Duminil-Copin–Panis, equation (1.6) and footnote 1](https://arxiv.org/html/2404.05700v2), or its [archived source](../input/arxiv/2404.05700v2/source/mainv3.tex), equation `eq: Infrared bound`. Thus for the normalization \(b_{jx}=c a^{5/2}r_j^{-5/2}f(ax/r_j)\), both relative entropies in (4) are unconditionally at most \(C_La\), uniformly over the countable outward annular sequence. This normalization may have a zero field limit; the endpoint observation theorem does not give a nonzero critical scaling limit or the stronger power bound assumed for \(\Delta>1/2\).
+The same proof is valid at \(\Delta=1/2\). At this endpoint, (1) is known for the specified critical model by the infrared bound and MMS comparison: see [Duminil-Copin–Panis, equation (1.6) and footnote 1](https://arxiv.org/html/2404.05700v2), or its [archived source](../input/arxiv/2404.05700v2/README.md), equation `eq: Infrared bound`. Thus for the normalization \(b_{jx}=c a^{5/2}r_j^{-5/2}f(ax/r_j)\), both relative entropies in (4) are unconditionally at most \(C_La\), uniformly over the countable outward annular sequence. This normalization may have a zero field limit; the endpoint observation theorem does not give a nonzero critical scaling limit or the stronger power bound assumed for \(\Delta>1/2\).
 
 ## Variance-normalized corollary
 

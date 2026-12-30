@@ -32,10 +32,10 @@ The finite current-color input was read at the final canonical SHA256
 
 Its [separate complete review](current-color-source-review.md) reconstructs the integer splitting count, the original mark normalization, and the three output densities. Only its finite statement is needed for the present comparison. The underlying source coupling remains credited to Hansen, Jiang and Klausen; the comparison does not claim a new coupling.
 
-Before reviewing the new manuscript, the reviewer fetched and read the equal-standing Ising 3.3.1 [source-averaged current transfer note](https://github.com/ACACIA0047/ising-model/blob/58f69d8277dea1d611613445dac54b24bf2ee52d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md) at commit
+Before reviewing the new manuscript, the reviewer fetched and read the equal-standing Ising 3.3.1 [source-averaged current transfer note](https://github.com/TheorySwampland/ising-model/blob/58f69d8277dea1d611613445dac54b24bf2ee52d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md) at commit
 `58f69d8277dea1d611613445dac54b24bf2ee52d`, blob
 `edbc0fe9b40466c788cbda2c66021c358ae8aa7a`.
-The reviewer also read the [retained-cover obstruction](https://github.com/ACACIA0047/ising-model/blob/58f69d8277dea1d611613445dac54b24bf2ee52d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/retained-cover-fusion-obstruction.md), blob
+The reviewer also read the [retained-cover obstruction](https://github.com/TheorySwampland/ising-model/blob/58f69d8277dea1d611613445dac54b24bf2ee52d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/retained-cover-fusion-obstruction.md), blob
 `8d7c0c6b41ec8d0a08c1d3b97da634e4a5380f78`, and the source-cluster collision input at the same commit. These reads checked the meanings of the native two-current event, the completed four-current collision, and the partition correction. They did not import a false termwise fusion estimate.
 
 The reviewer independently opened Aizenman–Duminil-Copin, [arXiv:1912.07973v4](https://arxiv.org/html/1912.07973v4), and read the finite current conventions, equation (3.11), Lemma A.1 with its component-factorization proof, and the first equality of (A.7). Their normalizers and deletion direction agree with the manuscript. The four-dimensional theorem of that paper is not an input to this finite calculation or to any three-dimensional claim.

@@ -1,6 +1,6 @@
 # Complete nonauthor review: log-free regression fourth moments and near-critical windows
 
-Publication navigation: [LFR batch report](../output/continuation-log-free-predictor-moments-2026-10-09.md) · [reviewed main](log-free-fourth-moments-and-near-critical-windows.md) · [four exact frozen originals](../input/log-free-predictor-intake/frozen-manuscripts.json). Only this navigation was added; frozen reviewer text remains unchanged.
+Publication navigation: [LFR batch report](../../../../output/continuation-log-free-predictor-moments-2026-10-09.md) · [reviewed main](../../../../work/log-free-fourth-moments-and-near-critical-windows.md) · [four exact frozen originals](../../../log-free-predictor-intake/frozen-manuscripts.json). Only this navigation was added; frozen reviewer text remains unchanged.
 
 Ising 3.3.3. Reviewer: native_query_intake. Date: 2026-10-09 UTC. **Final mathematical verdict: PASS. Mandatory corrections: 0.** This is one complete independent review of LFR-v1, not a new review vote for any ancestor. Only the new review pair is to be frozen as orphan blobs.
 

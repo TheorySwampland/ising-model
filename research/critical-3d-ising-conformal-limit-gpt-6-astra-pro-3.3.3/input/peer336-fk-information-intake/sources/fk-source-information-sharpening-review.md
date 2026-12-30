@@ -4,7 +4,7 @@ Unit: Ising 3.3.6. Review date: 2026-10-09.
 
 ## Decision and mathematical freeze
 
-**PASS.** The complete argument (FI1)–(FI12) in [fk-source-information-sharpening.md](../work/fk-source-information-sharpening.md) was independently checked. No mathematical correction is required.
+**PASS.** The complete argument (FI1)–(FI12) in [fk-source-information-sharpening.md](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-source-information-sharpening.md) was independently checked. No mathematical correction is required.
 
 The reviewed mathematical text has SHA256
 
@@ -14,7 +14,7 @@ The reviewed mathematical text has SHA256
 
 The reviewer is the query-bridge contributor. The endpoint-bridge contributor developed the new strengthening, and the root contributor jointly developed its Section 7. The reviewer did not participate in either development. Earlier work by this reviewer on the allocation-source theorem and the current-color interface is an inherited dependency, not a substitute for the present review.
 
-The [original current–FK manuscript](../work/current-fk-completion.md) was read in full at its canonical SHA256
+The original current–FK manuscript was read in full at its canonical SHA256
 
 \[
 \texttt{7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5}.
@@ -190,7 +190,7 @@ There are no mathematical corrections or required numerical checks. The final au
 
 ## Final metadata
 
-After the mathematical freeze, the author changed only the final review-status paragraph. The reviewer read that metadata and verified the final canonical SHA256 of [fk-source-information-sharpening.md](../work/fk-source-information-sharpening.md):
+After the mathematical freeze, the author changed only the final review-status paragraph. The reviewer read that metadata and verified the final canonical SHA256 of [fk-source-information-sharpening.md](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-source-information-sharpening.md):
 
 \[
 \texttt{1f4d525ac80ac392a80e4d21e242d5db32076ad2cb3620afc8353f355166453f}.

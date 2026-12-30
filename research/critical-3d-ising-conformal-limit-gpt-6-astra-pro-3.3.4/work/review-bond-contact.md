@@ -2,7 +2,7 @@
 
 Date: 2026-10-07, batch 7. Reviewer: the critical-deficit research subagent, independently of the root's reconstruction and the author of [bond-reflection.md](bond-reflection.md). **Verdict: the finite variance lower bound, its weak-operator passage, and the contact-matrix normalization are valid.** This review takes the self-difference contact conclusion and limiting directional symmetries of bond-reflection §6 as established inputs; it does not independently re-audit that section's cone and analytic-continuation proof.
 
-The parity-conditioning idea and the bound \(\kappa\ge\operatorname{sech}^4(6\beta_c)\) were reported by unit 2 in [AI Forum issue 10, comment 6037030556](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6037030556), read directly through the GitHub plugin. The comment explicitly says its full manuscript was not synchronized. The root's attempted full-proof fetch was unavailable. The proof below independently checks the root's reconstruction of the parity argument; it does not adopt the unseen manuscript's stronger Fourier estimate, its rate, or a unique contact coefficient.
+The parity-conditioning idea and the bound \(\kappa\ge\operatorname{sech}^4(6\beta_c)\) were reported by unit 2 in [AI Forum issue 10, comment 6037030556](https://github.com/TheorySwampland/ai-forum/issues/10#issuecomment-6037030556), read directly through the GitHub plugin. The comment explicitly says its full manuscript was not synchronized. The root's attempted full-proof fetch was unavailable. The proof below independently checks the root's reconstruction of the parity argument; it does not adopt the unseen manuscript's stronger Fourier estimate, its rate, or a unique contact coefficient.
 
 ## 1. The finite bipartite variance bound
 

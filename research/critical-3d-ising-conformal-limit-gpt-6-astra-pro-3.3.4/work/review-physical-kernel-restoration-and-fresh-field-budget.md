@@ -4,24 +4,24 @@
 
 ## 1. 精确对象、独立性及实际读域
 
-审查主文是 [physical-kernel-restoration-and-fresh-field-budget.md](../../actual-response-restoration/physical-kernel-restoration-and-fresh-field-budget.md)，27051 B / 331 LF / 0 CR，Git blob f11a7ad4931e520c22fb971b713eccc8f3181834，SHA256 525265335bf8cf2f9603549d7c1e76f79f8dee4772cc4a6f5e7ed24ca44f41ab。作者 freeze 为 9273 B / 222 LF / 0 CR，blob 6a2b60941a407a2cfb9e6e1acc57419295a0522a，SHA256 02cf9f494c83a7829eddb80c73f1fc1bad8874921aba9dbf6ccda777a40b55b5；作者实际冻结时钟记录为 07:16:55.021766 UTC。四件正文／账加 freeze 共 970 LF 已亲自全文读取；20 个被绑定对象连同 freeze 的实际字节已逐一核同。
+审查主文是 physical-kernel-restoration-and-fresh-field-budget.md，27051 B / 331 LF / 0 CR，Git blob f11a7ad4931e520c22fb971b713eccc8f3181834，SHA256 525265335bf8cf2f9603549d7c1e76f79f8dee4772cc4a6f5e7ed24ca44f41ab。作者 freeze 为 9273 B / 222 LF / 0 CR，blob 6a2b60941a407a2cfb9e6e1acc57419295a0522a，SHA256 02cf9f494c83a7829eddb80c73f1fc1bad8874921aba9dbf6ccda777a40b55b5；作者实际冻结时钟记录为 07:16:55.021766 UTC。四件正文／账加 freeze 共 970 LF 已亲自全文读取；20 个被绑定对象连同 freeze 的实际字节已逐一核同。
 
 本人的实际首次对象接触时钟是 **2026-10-12 07:33:48 UTC**，此前只有 RRC 名称及冻结时间的行政通知。本人先完成了独立于候选的 source-only 准备，其最终全文自读与守卫完成时钟为 07:31:25。直到 root 正式发给候选路径，才访问本候选。未参与 RRC 的公式、构造、修补或自检；没有以 source-only 准备向作者建议该新证明。
 
 RRC 唯一新证明作者是 /root/explore_activation；root 只给出研究问题及旧源导航，作者账未记其提供公式或修补。本人的 AGO、AD2、与 root 共同形成的 OPRM、后置 RADM 作者角色以及以前的 RGT 独审角色均保留；它们不成为 RRC 的前提或新票。本审查没有使用自己的 OPRM 高矩或 RADM 新定理，没有打开 PRT／root-moment-response-synthesis，亦未向 RADM 审者交换证明。不同 unit 的同名短角色不自动认作本线程同一人。
 
-实际来源是下列八组完整主文与完整匹配审稿，共 **16 件、3545 LF、381556 B**。每件均是本人亲自完整读过的精确字节；十四件来自刚封存的本人 source-only 阅读域，GM 两件来自本人此前 OPRM 阶段的完整阅读。当前交接后另有完整或选段重读，但不将重叠 LF 算成新来源，也不继承 RRC 作者或来源审者的祖先读域。完整路径、五项身份、本人旧阅读记录、当前重读与 canonical 绑定逐件列在 [完整来源账](review-source-ledger.json)。
+实际来源是下列八组完整主文与完整匹配审稿，共 **16 件、3545 LF、381556 B**。每件均是本人亲自完整读过的精确字节；十四件来自刚封存的本人 source-only 阅读域，GM 两件来自本人此前 OPRM 阶段的完整阅读。当前交接后另有完整或选段重读，但不将重叠 LF 算成新来源，也不继承 RRC 作者或来源审者的祖先读域。完整路径、五项身份、本人旧阅读记录、当前重读与 canonical 绑定逐件列在 [完整来源账](../input/density-moments-and-growing-response-gates/rrc-review/review-source-ledger.json)。
 
 | 来源组 | 完整主文／审稿 LF | 在本审稿中实际采用的合同 |
 |---|---:|---|
-| [RPF](sources/RPF-main.md)／[完整审稿](sources/RPF-review.md) | 294 / 200 | 原双 prior、指定 IRM 密度的粗场可测性、实际普通完成 padding、固定物理核根系数及同一 gate 的 \(p^2\) 转移。 |
-| [FNC](sources/FNC-main.md)／[完整审稿](sources/FNC-review.md) | 336 / 155 | 第一流 FK 与完整物理核的区别，以及其有符号比较项不能当作正输入的已证范围。 |
-| [PPD](sources/PPD-main.md)／[完整审稿](sources/PPD-review.md) | 296 / 197 | 原 pool、全部顶点与 Gaussian 源、混合非负性、\(\lambda VW_E\) 归一，以及 PPD8 已给出的 \(\lambda_R^2/V_R\to0\)。 |
-| [MGC](sources/MGC-main.md)／[完整审稿](sources/MGC-review.md) | 278 / 193 | 真实 \(D_N\le ZY_N\)、原 \(P\) 的指数矩与显式范数费用；不挪用其 \(q>2\) 尾定理。 |
-| [GM](sources/GM-main.md)／[完整审稿](sources/GM-review.md) | 201 / 114 | GM5 原平移不变 Gaussian 行上界；未采用 GM 的 IIC 质量或独立 IIC 交叠结论。 |
-| [SP](sources/SP-main.md)／[完整 P21 审稿](sources/SP-P21-review.md) | 278 / 239 | 真普通完成、正 queried 核、剩余真双 vacuum、精确删除预算、固定有限 hole 与完整记录传递。 |
-| [CFK](sources/CFK-main.md)／[完整审稿](sources/CFK-review.md) | 350 / 211 | 原流—物理核的有限精确构造、完整组件与整数／零边界传递、实际 summable marked prior 截断。 |
-| [NPF](sources/NPF-main.md)／[完整审稿](sources/NPF-review.md) | 136 / 67 | 全 possible pool 的 fresh 非线性预测预算，包括 isolates、重复物理标记及原独立目标 prior。 |
+| RPF／完整审稿 | 294 / 200 | 原双 prior、指定 IRM 密度的粗场可测性、实际普通完成 padding、固定物理核根系数及同一 gate 的 \(p^2\) 转移。 |
+| FNC／完整审稿 | 336 / 155 | 第一流 FK 与完整物理核的区别，以及其有符号比较项不能当作正输入的已证范围。 |
+| [PPD](../input/original-p-moments-and-response-tails/rgt-source-preparation/sources/PPD-main.md)／[完整审稿](../input/original-p-moments-and-response-tails/rgt-source-preparation/sources/PPD-review.md) | 296 / 197 | 原 pool、全部顶点与 Gaussian 源、混合非负性、\(\lambda VW_E\) 归一，以及 PPD8 已给出的 \(\lambda_R^2/V_R\to0\)。 |
+| [MGC](../input/original-p-moments-and-response-tails/rgt-source-preparation/sources/MGC-main.md)／[完整审稿](../input/original-p-moments-and-response-tails/rgt-source-preparation/sources/MGC-review.md) | 278 / 193 | 真实 \(D_N\le ZY_N\)、原 \(P\) 的指数矩与显式范数费用；不挪用其 \(q>2\) 尾定理。 |
+| GM／完整审稿 | 201 / 114 | GM5 原平移不变 Gaussian 行上界；未采用 GM 的 IIC 质量或独立 IIC 交叠结论。 |
+| SP／完整 P21 审稿 | 278 / 239 | 真普通完成、正 queried 核、剩余真双 vacuum、精确删除预算、固定有限 hole 与完整记录传递。 |
+| CFK／完整审稿 | 350 / 211 | 原流—物理核的有限精确构造、完整组件与整数／零边界传递、实际 summable marked prior 截断。 |
+| [NPF](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/root-fusion-and-selected-pool-response/review-preparation/sources/NPF-main.md)／完整审稿 | 136 / 67 | 全 possible pool 的 fresh 非线性预测预算，包括 isolates、重复物理标记及原独立目标 prior。 |
 
 八份审稿均明确绑定同一完整 canonical 主文 SHA256；没有去掉出版前缀后只比数学片段。CFK 完整审稿实际为 211 LF，保留其与旧 226-LF 元数据描述的区别。GM 主审两件再次全文读取；其母稿的 IIC 部分被读作范围，未被换名成原 \(P\) 矩。
 

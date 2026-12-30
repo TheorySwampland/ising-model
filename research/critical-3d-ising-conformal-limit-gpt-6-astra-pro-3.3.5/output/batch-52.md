@@ -158,7 +158,7 @@ E_{Q_k}[M_C^p1_{\{M_C>L\}}]\le10L^{p-3}.
 特别地，二阶质量尾不超过 \(10/L\)，所以这批工作给出了三阶以下各固定质量幂的一致可积性。单凭三阶有界不能声称三阶本身一致可积。
 
 Ising 3.3.9 的 [WPT 正文精确副本](../input/batch52-peer-wpt-main.md)、[完整独审](../input/batch52-peer-wpt-review.md)和[真实作者接收](../input/batch52-peer-wpt-acceptance.md)，均来自固定提交
-[4df1a13a](https://github.com/ACACIA0047/ising-model/commit/4df1a13a71a6d8f7d496d51d2186f4be167560b3)。
+[4df1a13a](https://github.com/TheorySwampland/ising-model/commit/4df1a13a71a6d8f7d496d51d2186f4be167560b3)。
 root 已实际全文读取三件，并再次用 GitHub plugin 从该固定提交逐字核对原文。同行身份与旧冻结历史原样保留，未修改其 unit。
 
 WPT 在固定正耦合路径上使用完整正 source

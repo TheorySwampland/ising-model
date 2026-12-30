@@ -4,7 +4,7 @@
 
 This note proves a plane-trace theorem with the existing SQ variance normalization, without an assumed all-scale two-point power law. It also identifies the exact order of the plane observation calibration and a direct information budget for thin observation profiles. These are lattice results on the already chosen SQ list. They neither make that list cofinal in all real scales nor establish conditional independence given the limiting trace.
 
-The normal-mollifier and joint-field argument is credited to the previously published [3.3.5 plane-trace theorem](https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/plane-trace.md), proved there under a fixed pure-power bound (P). Its [review](https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-plane-trace.md) correctly warns that a sparse variance bound alone cannot replace (P). The new input here is a complete spatial two-point and difference envelope at each original SQ radius, including the large-distance tail; the proof below performs that replacement.
+The normal-mollifier and joint-field argument is credited to the previously published [3.3.5 plane-trace theorem](https://github.com/TheorySwampland/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/plane-trace.md), proved there under a fixed pure-power bound (P). Its [review](https://github.com/TheorySwampland/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-plane-trace.md) correctly warns that a sparse variance bound alone cannot replace (P). The new input here is a complete spatial two-point and difference envelope at each original SQ radius, including the large-distance tail; the proof below performs that replacement.
 
 ## 1. One state, one existing scale list, and actual normalization
 
@@ -27,7 +27,7 @@ G(x)\le C\frac{\lambda_R}{R^3}
 \max\left\{1,\left(\frac{R}{1+|x|_\infty}\right)^{3/2}\right\}.
 \tag{QT3}
 \]
-They are stated with the same source and scales in [GLM §5](https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md), with the earlier SQ/SB construction explicitly credited there.
+They are stated with the same source and scales in [GLM §5](https://github.com/TheorySwampland/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md), with the earlier SQ/SB construction explicitly credited there.
 
 Two further established, all-scale inputs in the actual state are
 \[
@@ -36,9 +36,9 @@ Two further established, all-scale inputs in the actual state are
 \quad(|x|_\infty\ge r_0).
 \tag{QT4}
 \]
-The second is the absolute difference estimate proved in [two-point-kernel §1](two-point-kernel.md); it is valid also when the differentiated coordinate is not a largest coordinate. Finite distances are handled separately below. Its spectral/MMS derivation and critical free-volume passage are retained. This note does not replace it by an unproved relative Harnack inequality.
+The second is the absolute difference estimate proved in [two-point-kernel §1](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/two-point-kernel.md); it is valid also when the differentiated coordinate is not a largest coordinate. Finite distances are handled separately below. Its spectral/MMS derivation and critical free-volume passage are retained. This note does not replace it by an unproved relative Harnack inequality.
 
-We will use \(\lambda_R\asymp\chi_R\). The lower comparison follows because \(w_R\ge e^{-3/2}\) on the radius-\(R\) cube. For the upper comparison, split the Gaussian sum into that cube and dyadic outer annuli; QT4 bounds \(\chi_{2^{j+1}R}\) by \(C2^{2j}\chi_R\), while the Gaussian weight is at most \(e^{-4^j/2}\). The resulting series converges. In particular \(V_R\asymp R^3\chi_R\), and this normalization is uniformly comparable to the actual block variance used in [variance-field](variance-field.md).
+We will use \(\lambda_R\asymp\chi_R\). The lower comparison follows because \(w_R\ge e^{-3/2}\) on the radius-\(R\) cube. For the upper comparison, split the Gaussian sum into that cube and dyadic outer annuli; QT4 bounds \(\chi_{2^{j+1}R}\) by \(C2^{2j}\chi_R\), while the Gaussian weight is at most \(e^{-4^j/2}\). The resulting series converges. In particular \(V_R\asymp R^3\chi_R\), and this normalization is uniformly comparable to the actual block variance used in [variance-field](../../../../../near-complete-posterior-continuation/mf-source-synthesis/sources/variance-field.md).
 
 Define the actual bulk and parallel-plane fields
 \[
@@ -192,7 +192,7 @@ Its discrete total mass \(L_{R,\epsilon}=R^{-1}\sum_m\rho_\epsilon(m/R)\) tends 
 \]
 This retains the discrete mass error and proves QT7 in the declared order.
 
-For completeness, the compactness and law-identification steps can be carried out on the same probability space as each chosen bulk limit. The block-variance comparison after QT4 and the existing [variance-field theorem](variance-field.md) give tightness of \(\Phi_R\) in a separable negative Hermite space, uniform bounds for all Schwartz mixed moments, and nonzero limits; in this normalization \(E\Phi_R(w)^2=1\).
+For completeness, the compactness and law-identification steps can be carried out on the same probability space as each chosen bulk limit. The block-variance comparison after QT4 and the existing [variance-field theorem](../../../../../near-complete-posterior-continuation/mf-source-synthesis/sources/variance-field.md) give tightness of \(\Phi_R\) in a separable negative Hermite space, uniform bounds for all Schwartz mixed moments, and nonzero limits; in this normalization \(E\Phi_R(w)^2=1\).
 
 For the plane use the two-dimensional Hermite operator \(H=-\Delta+|z|_2^2+1\), its real product eigenfunctions \(h_\eta\) and eigenvalues \(\Lambda_\eta=2|\eta|+3\). Define
 \(\|u\|_{-q}^2=\sum_\eta\Lambda_\eta^{-2q}|u(h_\eta)|^2\).
@@ -230,7 +230,7 @@ Let
 K_R(x/R)=R^6V_R^{-1}G(x).
 \tag{QT25}
 \]
-QT10–11 give local uniform boundedness and equicontinuity of its interpolation away from zero. Along the specified bulk-field law subsequence, separated bulk test covariances identify the unique locally uniform limit \(K\), exactly as in the proof of [two-point-kernel §2–3](two-point-kernel.md). In the present SQ case the diagonal mass is uniformly negligible: the bulk covariance measure in a radius-\(\epsilon\) ball is at most \(C(\epsilon+R^{-1})^{3/2}\), by QT9 and \(V_R\asymp R^3\lambda_R\). Thus no covariance contact remains on this selected family.
+QT10–11 give local uniform boundedness and equicontinuity of its interpolation away from zero. Along the specified bulk-field law subsequence, separated bulk test covariances identify the unique locally uniform limit \(K\), exactly as in the proof of [two-point-kernel §2–3](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/two-point-kernel.md). In the present SQ case the diagonal mass is uniformly negligible: the bulk covariance measure in a radius-\(\epsilon\) ball is at most \(C(\epsilon+R^{-1})^{3/2}\), by QT9 and \(V_R\asymp R^3\lambda_R\). Thus no covariance contact remains on this selected family.
 
 The limiting bound is
 \[
@@ -278,7 +278,7 @@ C_\zeta\,\frac{\lambda_R}{R}.\qquad}
 \]
 For the upper bound, the rescaled support has bounded diameter. Each Schur row is bounded by a constant times the plane sum in a radius-\(C_\zeta R\) disk. QT10 and two-dimensional shells bound that sum by \(C_\zeta\lambda_R/R\), also when the support diameter exceeds one.
 
-The lower bound uses an already established all-scale comparison in [plane-susceptibility-lower-bound §2–3](plane-susceptibility-lower-bound.md). Here is its short proof in the needed form. Let \(q(k)=G(ke_1)\) and \(H_n=\sum_{k=0}^n(k+2)q(k)\). MMS gives
+The lower bound uses an already established all-scale comparison in [plane-susceptibility-lower-bound §2–3](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-susceptibility-lower-bound.md). Here is its short proof in the needed form. Let \(q(k)=G(ke_1)\) and \(H_n=\sum_{k=0}^n(k+2)q(k)\). MMS gives
 \[
 \chi_R\le CRH_R,\qquad
 \chi_n^{\rm pl}:=\sum_{|z|_\infty\le n}G((0,z))\ge cH_n.
@@ -338,7 +338,7 @@ For any previously revealed local Gaussian fields or signed pins, the normalized
 a_i^b:=\sum_xb_xG(x,i)\le B\lambda_R/\sqrt{V_R}.
 \tag{QT36}
 \]
-This is the ordered-coupling plus original Ding–Song–Sun mechanism proved for these targets in [LG2–LG3](https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/lipschitz-target-complete-channel-comparison.md); its scalar and signed-vector antecedents are explicitly credited there.
+This is the ordered-coupling plus original Ding–Song–Sun mechanism proved for these targets in [LG2–LG3](https://github.com/TheorySwampland/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/lipschitz-target-complete-channel-comparison.md); its scalar and signed-vector antecedents are explicitly credited there.
 
 For an erasure at \(i\), binary regression gives energy increment at most \(\pi_i(a_i^b)^2\). For a Gaussian coordinate of precision \(s_i\), the same binary regression and scalar posterior martingale give at most \(s_i(a_i^b)^2\). In the latter statement the scalar posterior variance gain obeys \(M(s,m)\le s(1-m^2)\le s\), at every \(s\ge0\). Sum the orthogonal martingale increments from the empty record. In either experiment their sum is at most
 \[
@@ -361,7 +361,7 @@ Consequently \(\alpha_RL_R(h_R+1)/R\to0\) forces the complete energies in QT35 t
 
 The new conclusions are QT6–QT8 on the original SQ list without (P), the same-list plane calibration QT30–QT33, and the direct profile-mass budget QT35. QT9–QT28 supply the spatial and joint-law steps that a selected variance statement by itself would not supply. The trace mechanism, Hermite realization, and normal-mollifier identification retain the prior 3.3.5 contribution. The observation half-jump mechanism retains LG/DSS and its disclosed antecedents. No priority claim over all literature is made.
 
-The recently published [RP retained-profile theorem](https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-profile-retained-smooth-sufficiency.md) supplies finite smooth sufficiency for each fixed bounded macroscopic profile under the same-SQ hypothesis \(\delta_R\to0\). Its original one-pass retained rule has the additional positive-row-margin range \(\alpha L\le1/4\). Its full author and review were read for this continuation, but the entire upstream FA/LP/SA proof chain was not freshly independently audited here. RP is used to identify the remaining interface, not as an input to the trace proof.
+The recently published [RP retained-profile theorem](https://github.com/TheorySwampland/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-profile-retained-smooth-sufficiency.md) supplies finite smooth sufficiency for each fixed bounded macroscopic profile under the same-SQ hypothesis \(\delta_R\to0\). Its original one-pass retained rule has the additional positive-row-margin range \(\alpha L\le1/4\). Its full author and review were read for this continuation, but the entire upstream FA/LP/SA proof chain was not freshly independently audited here. RP is used to identify the remaining interface, not as an input to the trace proof.
 
 QT8 constructs the actual trace. It does not show that the conditional mean of an interior observable given every microscopic separating spin is approximable by functions of this trace, or by a fixed-strength sparse record. Weak convergence and moment convergence do not pass conditional expectations without such an information estimate. QT33 and QT37 quantify why a bounded-height strip cannot simply be shrunk and renamed as the calibrated plane channel.
 

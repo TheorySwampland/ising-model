@@ -595,5 +595,5 @@ finite-image Mobius/SCT covariance is proved by this batch.
 [OF]: one-edge-response-floor-batch-21.md
 [CF]: cavity-one-query-response-floor-batch-23.md
 [PT]: prefix-variance-localization-batch-16.md
-[SP]: https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md
-[MH]: https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md
+[SP]: https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md
+[MH]: https://github.com/TheorySwampland/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md

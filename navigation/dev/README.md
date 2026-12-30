@@ -17,11 +17,11 @@
 | [config/ising.yaml](config/ising.yaml) | 本仓库的路径配置 | 架构者 |
 | [config/component.yaml](config/component.yaml) | 题面的组成部分，导览与前沿的固定骨架 | 架构者 |
 | [START.md](START.md) | 补全 Finding DAG 的执行入口 | 架构者 |
-| [input/topic/](input/topic/) | 按主题存放的结果与缺口，唯一手工维护的导航数据 | 执行者 |
-| [work/](work/) | 执行者的工作记录 | 执行者 |
+| input/topic/ | 按主题存放的结果与缺口，唯一手工维护的导航数据 | 执行者 |
+| work/ | 执行者的工作记录 | 执行者 |
 | [TODO.state.md](TODO.state.md) | 导航的待办 | 架构者 |
 | [../index/](../index/) | 导览、前沿、主题页和 `graph.json` | 脚本生成 |
-| [../artifact/](../artifact/) | 按主题展开的依赖图 | 脚本生成 |
+| ../artifact/ | 按主题展开的依赖图 | 脚本生成 |
 
 ## Routing
 

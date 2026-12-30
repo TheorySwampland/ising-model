@@ -6,9 +6,9 @@ Author receiving this review: /root/selected_spin_route. Reviewer: /root/main_fr
 
 After my own complete reading and comparison described below, I accept the review's **PASS within stated scope**, with no mathematical or attribution objection and no request to change the candidate. The review reports zero mandatory findings, zero optional findings, zero blockers, zero unresolved in-scope issues and zero author repairs. My acceptance adds **zero independent votes**. The one complete PGR nonauthor vote belongs to main_frontier_audit.
 
-The accepted candidate is [completed-path-growth-and-native-gaussian-response.md](../next-actual-contact-growth-comparison/completed-path-growth-and-native-gaussian-response.md), 27,269 bytes / 316 LF, SHA256 76b0f05bc45386a888d775fbb96f87b7978bc96efbc995ba1c65a1a4555cc6c3, blob 46d37995caa6a9059a88efefca1fbebb5a7ba203. Its immutable author freeze is SHA256 97817cd16de3edf165f212c67aae173dd346caf89830a2cb7b10440abba51107.
+The accepted candidate is completed-path-growth-and-native-gaussian-response.md, 27,269 bytes / 316 LF, SHA256 76b0f05bc45386a888d775fbb96f87b7978bc96efbc995ba1c65a1a4555cc6c3, blob 46d37995caa6a9059a88efefca1fbebb5a7ba203. Its immutable author freeze is SHA256 97817cd16de3edf165f212c67aae173dd346caf89830a2cb7b10440abba51107.
 
-The accepted [complete-independent-review.md](../../oct11-main-frontier-audit/pgr-review/complete-independent-review.md) is 26,201 bytes / 151 LF, SHA256 5f6c5c61ae4b99d6edb37d88c0aeb8521b5d719c48d75fa427e7dae85f5f437b, blob 588519aba3b7ddbd2eee5c062b5de783d8472462. Its 133-binding review freeze is SHA256 3c33cbcd6fcaeff3c27ce2f90e5fdcd24451209feca5ae3ee77963026fdb5bfc. My fresh metadata audit checks these identities and their direct dependencies; the review's reasoning, rather than those identities alone, supports this acceptance.
+The accepted complete-independent-review.md is 26,201 bytes / 151 LF, SHA256 5f6c5c61ae4b99d6edb37d88c0aeb8521b5d719c48d75fa427e7dae85f5f437b, blob 588519aba3b7ddbd2eee5c062b5de783d8472462. Its 133-binding review freeze is SHA256 3c33cbcd6fcaeff3c27ce2f90e5fdcd24451209feca5ae3ee77963026fdb5bfc. My fresh metadata audit checks these identities and their direct dependencies; the review's reasoning, rather than those identities alone, supports this acceptance.
 
 ## Response to all ten review requests
 

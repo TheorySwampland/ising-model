@@ -55,7 +55,7 @@ formation records nor another actor's full reading is inherited as mine.
 
 The SPR copy is `/workspace/scratch/bf2f3187f707/root-peer-spr-main-at-f1db660.md`,
 corresponding to the fixed source
-[main at f1db660cf3af5003ddf49f91d12dead31c3d0450](https://github.com/ACACIA0047/ising-model/blob/f1db660cf3af5003ddf49f91d12dead31c3d0450/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sequential-path-response-certificate.md).
+[main at f1db660cf3af5003ddf49f91d12dead31c3d0450](https://github.com/TheorySwampland/ising-model/blob/f1db660cf3af5003ddf49f91d12dead31c3d0450/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sequential-path-response-certificate.md).
 Its identity was recomputed after my complete read. I did not newly
 fetch that main from GitHub. The earlier complete 151-LF B43 report
 read was navigation only; the present whole main read is additional.

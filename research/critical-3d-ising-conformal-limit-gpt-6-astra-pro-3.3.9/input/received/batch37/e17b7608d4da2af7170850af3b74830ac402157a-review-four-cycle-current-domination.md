@@ -12,9 +12,9 @@ Unit：Ising 3.3.5。审查者：`/root/review_source_defect`。审查日期：2
 
 | 对象 | bytes / LF | SHA256 | Git blob |
 |---|---:|---|---|
-| [four-cycle-current-domination.md](four-cycle-current-domination.md) | 36237 / 604 | `f9f819279f162b36b3e9a3c3f66ba55249cd135a7d47b7d801c93be08b6bb1cf` | `738ebd9e701914d40cd3644722b098d3dcb59938` |
-| [four-cycle-current-domination-source.json](four-cycle-current-domination-source.json) | 20160 / 337 | `1a0da15d1a71f80e62eab0860a4ccd544228bbd34db19ef37fea16bdfe22ee4b` | `1ee4a0bbf7891e6cac6f4db0079606f04bec77a6` |
-| [four-cycle-current-domination-author-freeze.json](four-cycle-current-domination-author-freeze.json) | 5351 / 87 | `72a321ce11a2b17668c78888f70957a3c7e794ddfa418443092ccc3b090382b4` | `5bae06e4a1163b446be601372173eee8068ea074` |
+| [four-cycle-current-domination.md](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/four-cycle-current-domination.md) | 36237 / 604 | `f9f819279f162b36b3e9a3c3f66ba55249cd135a7d47b7d801c93be08b6bb1cf` | `738ebd9e701914d40cd3644722b098d3dcb59938` |
+| [four-cycle-current-domination-source.json](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/four-cycle-current-domination-source.json) | 20160 / 337 | `1a0da15d1a71f80e62eab0860a4ccd544228bbd34db19ef37fea16bdfe22ee4b` | `1ee4a0bbf7891e6cac6f4db0079606f04bec77a6` |
+| [four-cycle-current-domination-author-freeze.json](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/four-cycle-current-domination-author-freeze.json) | 5351 / 87 | `72a321ce11a2b17668c78888f70957a3c7e794ddfa418443092ccc3b090382b4` | `5bae06e4a1163b446be601372173eee8068ea074` |
 
 本轮完整读取正文 1–220、221–445、446–604 LF，之后以同样完整范围再次读回用于正式记录；完整读取并解析来源 337 LF、freeze 87 LF。原始 365 LF checkpoint 全文读取，只用于确认历史状态和本次新增范围，不作为已审定理。根 `AGENTS.md` 在本 FC 审查中全文读取 31 LF；没有读取 `AGENTS2`。原 `input/problem.md` 全部 20 LF 再读，核对原目标的精确量词。
 

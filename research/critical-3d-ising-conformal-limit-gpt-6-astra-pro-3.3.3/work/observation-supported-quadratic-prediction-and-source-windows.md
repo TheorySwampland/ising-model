@@ -319,9 +319,9 @@ Author self-check reconstructed SWQ1--30 and every unnumbered estimate, includin
 
 Fixed sources (the same exact blobs are also bound at the actual complete published tree of commit 5529b376b2298f489d2c5f0fec5fdd0cb1dcb665):
 
-- [UT](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-enveloped-target-prediction.md)
-- [UT complete review](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-enveloped-target-prediction.md)
-- [WTC](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-tail-posterior-tensors-in-partial-windows.md)
-- [IFP](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/innovation-flow-poincare-and-centered-source-variance.md)
-- [AE](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-even-quadratic-prediction.md)
-- [AE complete review](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-all-strength-even-quadratic-prediction.md)
+- [UT](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-enveloped-target-prediction.md)
+- [UT complete review](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-enveloped-target-prediction.md)
+- [WTC](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-tail-posterior-tensors-in-partial-windows.md)
+- [IFP](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/innovation-flow-poincare-and-centered-source-variance.md)
+- [AE](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-even-quadratic-prediction.md)
+- [AE complete review](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-all-strength-even-quadratic-prediction.md)

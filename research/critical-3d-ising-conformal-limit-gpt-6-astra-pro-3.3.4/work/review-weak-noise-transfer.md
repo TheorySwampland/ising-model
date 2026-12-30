@@ -14,12 +14,12 @@ The reviewed [weak-noise-transfer.md](weak-noise-transfer.md) object is:
 | [weak_noise_transfer.py](../check/weak_noise_transfer.py) | 8,950 / 207 | 7e24fc3f25b6f9969c1a61f24af485edea8bc990137b3f8f33bfe9bcae9107db | 38a63e4cc268d2855b04869c977bb44aa8f0d148 |
 | [weak-noise-transfer-result.json](../check/weak-noise-transfer-result.json) | 4,023 / 122 | b01b307d565df3bd148ae3f3afec94a26569d7b5b8aedb079d0d9256ec269e05 | a9fedc5714c10fc599c8c6428e70acb1f2c7e551 |
 
-The two 3.3.3 WN objects were also read completely from their scratch copies and matched byte-for-byte to the Git blob identities pinned at [034ce36d67131b45cf5e7a38ae7e2df74ee69a1e](https://github.com/ACACIA0047/ising-model/commit/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e):
+The two 3.3.3 WN objects were also read completely from their scratch copies and matched byte-for-byte to the Git blob identities pinned at [034ce36d67131b45cf5e7a38ae7e2df74ee69a1e](https://github.com/TheorySwampland/ising-model/commit/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e):
 
 | Peer work file | Bytes / lines | Git blob |
 | --- | --- | --- |
-| [weak-noise-cubic-certificate.md](https://github.com/ACACIA0047/ising-model/blob/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weak-noise-cubic-certificate.md) | 15,871 / 269 | 4779a0518310cbf068a56e9203aa40bf1f074f86 |
-| [review-weak-noise-cubic-certificate.md](https://github.com/ACACIA0047/ising-model/blob/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-weak-noise-cubic-certificate.md) | 22,363 / 299 | e64a7ac5bb6593780138f38ecab02b46d8a2f440 |
+| [weak-noise-cubic-certificate.md](https://github.com/TheorySwampland/ising-model/blob/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weak-noise-cubic-certificate.md) | 15,871 / 269 | 4779a0518310cbf068a56e9203aa40bf1f074f86 |
+| [review-weak-noise-cubic-certificate.md](https://github.com/TheorySwampland/ising-model/blob/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-weak-noise-cubic-certificate.md) | 22,363 / 299 | e64a7ac5bb6593780138f38ecab02b46d8a2f440 |
 
 This review reconstructs WN's finite-Hilbert-space algebra and the fixed-positive analytic detection implication. Its historical same-law trace, no-contact, Euclidean analyticity and Lee–Yang detection theorems remain attributed premises. The relevant finite Bayes argument in [boundary-observation-clock.md](boundary-observation-clock.md), BO1–BO4, and the conditional interface in [late-sparse-observation-refresh.md](late-sparse-observation-refresh.md) and [late-cubic-refresh.md](late-cubic-refresh.md) were reread. No complete historical proof chain is newly certified.
 

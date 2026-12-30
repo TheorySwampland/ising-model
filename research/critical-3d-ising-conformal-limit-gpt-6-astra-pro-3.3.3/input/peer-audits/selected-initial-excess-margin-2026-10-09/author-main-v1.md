@@ -469,19 +469,19 @@ The accompanying metadata records the full source paths and four-part identities
 
 All repository source links below are pinned to the actual source cutoff. The complete source identities, including the corresponding reviews, are in the metadata.
 
-[RA]: https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/regular-annuli-susceptibility-upgrade.md
-[RA-review]: https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-regular-annuli-susceptibility-upgrade.md
-[IM]: https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md
-[IM-review]: https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p25-source-localization.md
-[SL]: https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-prior-localization-batch21.md
-[SL-review]: https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-source-prior-localization-batch21.md
-[SD]: https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/scale-density.md
-[SD-review]: https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/scale-density-review.md
-[TV]: https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/nonbridge-total-variation-payment-batch24.md
-[TV-review]: https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-nonbridge-total-variation-payment-batch24.md
-[SBS]: https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/selected-bubble-source-scales.md
-[SBS-review]: https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-selected-bubble-scales.md
-[GPS]: https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-plane-selection.md
-[GPS-review]: https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-gaussian-plane-selection.md
+[RA]: https://github.com/TheorySwampland/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/regular-annuli-susceptibility-upgrade.md
+[RA-review]: https://github.com/TheorySwampland/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-regular-annuli-susceptibility-upgrade.md
+[IM]: https://github.com/TheorySwampland/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md
+[IM-review]: https://github.com/TheorySwampland/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p25-source-localization.md
+[SL]: https://github.com/TheorySwampland/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-prior-localization-batch21.md
+[SL-review]: https://github.com/TheorySwampland/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-source-prior-localization-batch21.md
+[SD]: https://github.com/TheorySwampland/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/scale-density.md
+[SD-review]: https://github.com/TheorySwampland/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/scale-density-review.md
+[TV]: https://github.com/TheorySwampland/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/nonbridge-total-variation-payment-batch24.md
+[TV-review]: https://github.com/TheorySwampland/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-nonbridge-total-variation-payment-batch24.md
+[SBS]: https://github.com/TheorySwampland/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/selected-bubble-source-scales.md
+[SBS-review]: https://github.com/TheorySwampland/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-selected-bubble-scales.md
+[GPS]: https://github.com/TheorySwampland/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-plane-selection.md
+[GPS-review]: https://github.com/TheorySwampland/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-gaussian-plane-selection.md
 
 Primary statement checked directly: Aizenman--Duminil-Copin, [arXiv:1912.07973v4, §5.1 and Theorem 5.6](https://arxiv.org/html/1912.07973v4#S5.SS3). The theorem (5.24), not an intermediate rendered formula, is the adopted relative bound. No full-paper or appendix audit is claimed here.

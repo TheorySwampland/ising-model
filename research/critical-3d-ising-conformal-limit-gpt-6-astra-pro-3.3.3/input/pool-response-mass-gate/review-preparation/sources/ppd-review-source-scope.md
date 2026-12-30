@@ -4,7 +4,7 @@ Reviewer: /root/source_response_route; Ising 3.3.3; 2026-10-12 UTC. This is the 
 
 ## 1. Independent preparation and first new candidate contact
 
-The old PPD preparation was separately frozen before any PPD body or formula arrived. Its exact freeze is [retained here](prior-preparation/preparation-freeze.json): SHA256 68f1609cf1d1964e1a7b4e7977ba817bd6481db60bf7e4aa22c6bfd03a363bd0, 159 bound objects. Root reported actual full receipt before formal candidate delivery; this review independently rehashed all 159 objects and found zero differences.
+The old PPD preparation was separately frozen before any PPD body or formula arrived. Its exact freeze is [retained here](../../complete-review/prior-preparation/preparation-freeze.json): SHA256 68f1609cf1d1964e1a7b4e7977ba817bd6481db60bf7e4aa22c6bfd03a363bd0, 159 bound objects. Root reported actual full receipt before formal candidate delivery; this review independently rehashed all 159 objects and found zero differences.
 
 The old preparation's 91 canonical records retain their exact categories: 33 current complete, 7 earlier own complete plus targeted rereading, 32 earlier own complete reused, and 19 identity/range-only. Copying that old classification does not convert its unread bodies into old reading. Six SWQ/SCPP/RP mathematical bodies were directly unread at that freeze.
 
@@ -25,7 +25,7 @@ Root's mass-gate direction, LPO, selected's IRM-J and other unhanded drafts were
 | Prior-integrity58 and SP-acquisition31 | Entire 58 and 31 LF | Author's reported checks/GETs; no inherited execution. |
 | Received ppd_metadata.py161 | 1–161 as text only | Never executed, imported, sourced or repurposed. |
 
-The exact bytes/LF/CR/final-LF/SHA256/Git-blob identities, source lineage and each reading category are recorded in [all-object coverage](source-object-coverage.json). Hashes establish identity; the semantic entries establish reading scope.
+The exact bytes/LF/CR/final-LF/SHA256/Git-blob identities, source lineage and each reading category are recorded in all-object coverage. Hashes establish identity; the semantic entries establish reading scope.
 
 ## 3. Central old sources reread completely in this review
 
@@ -47,7 +47,7 @@ After formal PPD handoff, I fully read SWQ327 in 1–170/171–327, its complete
 
 SWQ's deterministic original-mu source/support contract does not accept a sampled current-dependent E and j by renaming the record. Its asymptotic claims retain their separate SQ and supported-target hypotheses. SCPP/PT uses a single-current positive component and independently evaluated original-spin prediction; it does not identify the current-selected two-physical-spin posterior. Their complete reviews were read to verify those boundaries, not to inherit reviewers' ancestor or primary reading.
 
-The published SWQ main has 327 LF while its historical complete review binds the 325-LF frozen original; SCPP similarly has 241 versus 239 LF. Reviewer-written text metadata removed only each main's explicit publication-navigation LF3 and following blank LF4 in memory. Both exact original byte sizes, LF counts, SHA256 and Git blobs then matched the original identities quoted by the corresponding complete reviews. No received source was edited. The full result is [post-handoff intake](posthandoff-source-intake.json).
+The published SWQ main has 327 LF while its historical complete review binds the 325-LF frozen original; SCPP similarly has 241 versus 239 LF. Reviewer-written text metadata removed only each main's explicit publication-navigation LF3 and following blank LF4 in memory. Both exact original byte sizes, LF counts, SHA256 and Git blobs then matched the original identities quoted by the corresponding complete reviews. No received source was edited. The full result is [post-handoff intake](../../complete-review/prior-ppd-review/posthandoff-source-intake.json).
 
 The two RP bodies remain directly unread and were not delivered in PPD's 48-object packet. No role, fact or proof of RP is adopted. No new external primary source was opened in this phase.
 

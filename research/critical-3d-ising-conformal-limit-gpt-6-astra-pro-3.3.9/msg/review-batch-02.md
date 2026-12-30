@@ -67,7 +67,7 @@ The independent dimers are a common-boundary conditional projection, not a sum o
 
 ### Grid adoption
 
-The root separately fetched and read the complete Ising 3.3.8 [amplitude-mechanism.md](https://github.com/ACACIA0047/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md), Git blob 0641ddbb052f865b888ba03927bf1573dc36a0a0. The part adopted here is its DLR cell product structure, conditional concentration, pressure comparison and source-variance scale estimate (§§2–4 and 6).
+The root separately fetched and read the complete Ising 3.3.8 [amplitude-mechanism.md](https://github.com/TheorySwampland/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md), Git blob 0641ddbb052f865b888ba03927bf1573dc36a0a0. The part adopted here is its DLR cell product structure, conditional concentration, pressure comparison and source-variance scale estimate (§§2–4 and 6).
 
 For a direct check, each cell has max-norm diameter below \(R\); its finite free two-point function is at most the actual infinite one. The row sum is at most \(\chi_R\), so \(C_{N,R}\le\chi_R\sum_xw_N(x)^2\). Combined with the already audited \(V_N\asymp_f N^3\chi_N\), \(\chi_R\le CR^2\), and \(\chi_N\ge cN^{4/3}\), this gives the all-real-scale rate \(C_{N,R_N}/V_N=O_f(N^{-2\delta})\). The proof requires no pointwise critical exponent or pure-power amplitude. The strict susceptibility refinement and the peer's broader field/mixed-moment theorem are not needed for this particular rate.
 

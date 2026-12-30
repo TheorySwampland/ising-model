@@ -51,8 +51,8 @@ Panis 的[作者研究列表](https://www.unige.ch/~panisr/research.html)用于�
 
 固定 \(b26971f2a0304ebd52324a9b2f9514b03d0babca\)：
 
-- [msg/endpoint-gaussianity-review.md](https://github.com/ACACIA0047/ising-model/blob/b26971f2a0304ebd52324a9b2f9514b03d0babca/research/critical-3d-ising-conformal-limit-2/msg/endpoint-gaussianity-review.md)，blob e4761fb5891c252c877c681d7a7b20b5e0428b40，完整 133 行已读。
-- [msg/research-direction.md](https://github.com/ACACIA0047/ising-model/blob/b26971f2a0304ebd52324a9b2f9514b03d0babca/research/critical-3d-ising-conformal-limit-2/msg/research-direction.md)，blob e1e8e108abb70eae56642376e69bba90ac9c70b0，完整字节已缓存；本轮读 targeted matches 和最后 §Next investigation，不宣称全文 558 行的全部历史成果均已审查。
+- [msg/endpoint-gaussianity-review.md](https://github.com/TheorySwampland/ising-model/blob/b26971f2a0304ebd52324a9b2f9514b03d0babca/research/critical-3d-ising-conformal-limit-2/msg/endpoint-gaussianity-review.md)，blob e4761fb5891c252c877c681d7a7b20b5e0428b40，完整 133 行已读。
+- [msg/research-direction.md](https://github.com/TheorySwampland/ising-model/blob/b26971f2a0304ebd52324a9b2f9514b03d0babca/research/critical-3d-ising-conformal-limit-2/msg/research-direction.md)，blob e1e8e108abb70eae56642376e69bba90ac9c70b0，完整字节已缓存；本轮读 targeted matches 和最后 §Next investigation，不宣称全文 558 行的全部历史成果均已审查。
 
 Unit 2 这里采纳的是 plain pro unit 的以下原证明，而不是新证明一个无条件严格二点指数。为避免只依赖“pass”标签，三份原稿均按其指定固定提交
 \(4f7591a97d75f42cfaecf7561740dfea227d8fd7\)
@@ -172,8 +172,8 @@ V_N^2\asymp N^{12-2p},
 
 固定 main pin 下，以下两稿均全文读完：
 
-- [axial-logarithmic-growth.md](https://github.com/ACACIA0047/ising-model/blob/b26971f2a0304ebd52324a9b2f9514b03d0babca/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md)，blob 0a0d1e4c64b273769ea159a0fe6bb0673b133044，256 行。
-- [axial-logarithmic-review.md](https://github.com/ACACIA0047/ising-model/blob/b26971f2a0304ebd52324a9b2f9514b03d0babca/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-review.md)，blob 6d2b4afb961fede3e4ab1ffa19ce7fec8f324690，100 行。
+- [axial-logarithmic-growth.md](https://github.com/TheorySwampland/ising-model/blob/b26971f2a0304ebd52324a9b2f9514b03d0babca/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md)，blob 0a0d1e4c64b273769ea159a0fe6bb0673b133044，256 行。
+- [axial-logarithmic-review.md](https://github.com/TheorySwampland/ising-model/blob/b26971f2a0304ebd52324a9b2f9514b03d0babca/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-review.md)，blob 6d2b4afb961fede3e4ab1ffa19ce7fec8f324690，100 行。
 
 独立重算的准确结论是无条件实际临界自由态全尺度
 

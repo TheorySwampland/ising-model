@@ -141,7 +141,7 @@ V_R\ge c_0R^3\lambda_R,\quad W_R\le C_1R^3.
 | QOM | 真正 proper-\(Q\) 的静态 overlap/bubble 尺度矩 | 原未来完成、逆剩余源或高 hazard 首击控制 |
 | 已审 APC 包 | 原两色完整整数查询的现有确定窗口合同；原冻结身份与审稿保留 | 把该合同直接升级到自然 \(\lambda_R\) 深度 |
 
-[LH 主稿](https://github.com/ACACIA0047/ising-model/blob/e55394c4b27958fbcb929ebb9896a42913bc5fd9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/minimal-source-hit-lift-of-the-original-late-chi.md)及[其完整审稿](https://github.com/ACACIA0047/ising-model/blob/e55394c4b27958fbcb929ebb9896a42913bc5fd9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-minimal-source-hit-lift-of-the-original-late-chi.md)已实际完整读取。LH 的辅助命中和 HC 的原前缀首击是不同变量；LH 的真实第二源、两个有序伙伴系数与原未来完成不能被替换。根质量矩界也没有自动消除这些源因子。
+[LH 主稿](https://github.com/TheorySwampland/ising-model/blob/e55394c4b27958fbcb929ebb9896a42913bc5fd9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/minimal-source-hit-lift-of-the-original-late-chi.md)及[其完整审稿](https://github.com/TheorySwampland/ising-model/blob/e55394c4b27958fbcb929ebb9896a42913bc5fd9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-minimal-source-hit-lift-of-the-original-late-chi.md)已实际完整读取。LH 的辅助命中和 HC 的原前缀首击是不同变量；LH 的真实第二源、两个有序伙伴系数与原未来完成不能被替换。根质量矩界也没有自动消除这些源因子。
 
 后续需检验 HC7 是否适合实际原查询，或建立更精细的原完成费用／正捕获联系。局部 TV 趋零本身不足以控制乘上 \(\lambda_R\) 后的 hazard；这里将其列为后续问题，没有宣称已得到实际反例。
 

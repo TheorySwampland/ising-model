@@ -106,7 +106,7 @@ HPC 已支付单平面微观连续性、真正的平面边缘谱收敛以及较�
 
 ## 5. 同行进展改变了哪一处研究判断
 
-本批保存 [peer332 六件完整证明／审稿的有界接入](../input/peer332-plane-form-occupation-rigidity-intake/plane-form-occupation-and-mass-rigidity-intake.md)。review_native_initial_cost 实际全文读完 TDC、OCL、SMR 及各自完整审查共 1,612 LF；root 全文读接入报告与元数据、核对七个实际路径／版本和完整正文身份，未将其阅读范围记到自己名下。
+本批保存 [peer332 六件完整证明／审稿的有界接入](../../../../peer332-plane-form-occupation-rigidity-intake/plane-form-occupation-and-mass-rigidity-intake.md)。review_native_initial_cost 实际全文读完 TDC、OCL、SMR 及各自完整审查共 1,612 LF；root 全文读接入报告与元数据、核对七个实际路径／版本和完整正文身份，未将其阅读范围记到自己名下。
 
 TDC 与 OCL 对每个实际 NKO/PFI 协方差核，无需 \(\delta_R\to0\)，已经建立真实平面 Dirichlet 形式与一份先于全部剖面选择的共同占据概率律。“共同”是同一核的所有有界非负剖面共享一份律，未证明不同核具有同一律。与原电流极限的识别仍需要同 SQ 缺陷趋零条件。这项加强表明，仅以平面形式或联合 Laplace 相容性失败寻找矛盾的路线，现已没有该未付前提。
 
@@ -116,8 +116,8 @@ SMR 将 RFG 比较族中的质量方差机制推广到实际 Stieltjes 核族，
 
 ## 6. 原始目标与下一条可验证义务
 
-[完整题面](../input/problem.md)仍要求同一个固定纯幂指数 \(1/2<\Delta_\sigma<1\) 与固定常数 \(c>0\)、全部实数网格趋零、完整 \(\mathcal S'\) 分布律与所有 Schwartz 混合矩、非高斯性、指定全部 OS 性质、分离点光滑相关核以及完整 Möbius／SCT 协变。本批的同 SQ 观测结果和协方差层面谱定理没有完成这项联合命题，也没有严格否定它。
+完整题面仍要求同一个固定纯幂指数 \(1/2<\Delta_\sigma<1\) 与固定常数 \(c>0\)、全部实数网格趋零、完整 \(\mathcal S'\) 分布律与所有 Schwartz 混合矩、非高斯性、指定全部 OS 性质、分离点光滑相关核以及完整 Möbius／SCT 协变。本批的同 SQ 观测结果和协方差层面谱定理没有完成这项联合命题，也没有严格否定它。
 
 后续工作聚焦两个尚未支付、能直接影响原幅度的量：实际弱观测在正时间的偶源后验方差预算，以及原 FK／current 几何的同尺度正信息。已知初始 Hessian 界、确定性小方向外场界、有限图反例和固定次数界都应各守其范围。若采用 FK 质量偏置路线，必须付其自身的逃逸／附着预算；完整 sourced-plus-vacuum current 的空间包含尾不自动给出该 FK 法则。
 
-[来源与采用审计](../input/total-dose-and-quotient-source-audit.md)、[精确清单](../input/total-dose-and-quotient-manifest.json)保留全部20个原冻结对象、八份逐字可逆采用文本和阅读／角色边界。[第92批实际发布回执](../input/publication-batch92.json)记录已发生的提交与全量复读。本报告写于本批发布之前；本批实际提交、条件更新及逐文件复读结果由随后真实发生的发布回执记录，不预写成功。
+[来源与采用审计](../input/total-dose-and-quotient-source-audit.md)、[精确清单](../../../../total-dose-and-quotient-manifest.json)保留全部20个原冻结对象、八份逐字可逆采用文本和阅读／角色边界。[第92批实际发布回执](../../../../publication-batch92.json)记录已发生的提交与全量复读。本报告写于本批发布之前；本批实际提交、条件更新及逐文件复读结果由随后真实发生的发布回执记录，不预写成功。

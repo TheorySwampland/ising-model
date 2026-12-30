@@ -6,7 +6,7 @@
 
 **结论：PASS within stated scope。必改 0，阻塞 0，未解决数学异议 0。** 这是对完整 BCR-v1 的一份非作者审查；我没有提供候选的新证明、修补或改写。本文的原模型、条件化、常数、有限图到临界自由态的通行、两个完整 source prior、全实尺度次序和非结论均在审查范围内。原 Ising 3.3.3 问题仍为 **OPEN**。
 
-审查对象为 [完整 365 LF 主稿](received-bcr/boundary-cluster-pairs-in-the-actual-root-response.md)，32,839 B，SHA256 `42c6d681118c58d3c05f00e599a67ad1712bacf8a884dd39c6c7088249b3401a`，Git blob `0e24bf5a671649e37ac7e7d18f29f3251c197035`。作者冻结 [bcr-freeze.json](received-bcr/bcr-freeze.json) 为 14,019 B / 474 LF，SHA256 `c28cac06c457b13d7eb4cc006bd7e2f0765fc19eba6594b0f96cf4f689b5378e`，绑定 46 件；含自身为 47 件。我的审查没有改变这些字节。
+审查对象为 完整 365 LF 主稿，32,839 B，SHA256 `42c6d681118c58d3c05f00e599a67ad1712bacf8a884dd39c6c7088249b3401a`，Git blob `0e24bf5a671649e37ac7e7d18f29f3251c197035`。作者冻结 bcr-freeze.json 为 14,019 B / 474 LF，SHA256 `c28cac06c457b13d7eb4cc006bd7e2f0765fc19eba6594b0f96cf4f689b5378e`，绑定 46 件；含自身为 47 件。我的审查没有改变这些字节。
 
 主稿全部 365 LF 已按 1–125、126–250、251–365 连续全文读取，并在正式写本报告前按同三段再次完整读入。BCR1–28、所有未编号论证与全部十组请求均已审。另已全文读作者 roles 59 LF、request 25 LF、execution 15 LF、author-readback 11 LF；其 helper 288 LF 只读文本，未运行或导入。逐式及连续正文覆盖见 `formula-and-request-coverage.json`；每个实际对象的身份和读取范围见 `source-object-coverage.json`。
 

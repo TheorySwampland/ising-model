@@ -10,7 +10,7 @@ Fix a finite free ferromagnetic graph and a nonzero nonnegative source \(w\). Wr
 \]
 Sample the original ordered pair with probability \(w_xw_yG_J(x,y)/C\), an independent source-\(\{x\}\triangle\{y\}\) current and a vacuum current at the original coupling \(J\). Retain the complete union components, including the component of a repeated source mark.
 
-The [current-color proof](../work/current-color-source.md) gives every component an independent fair sign. Its coloring \(q\) has exactly the density \(m=(f+g)/2\) against the original two-replica allocation law \(\mu\). Fixing the marked component's sign to plus or minus gives exactly \(f\mu\) or \(g\mu\). The uncolored current and original marks have not been reweighted.
+The current-color proof gives every component an independent fair sign. Its coloring \(q\) has exactly the density \(m=(f+g)/2\) against the original two-replica allocation law \(\mu\). Fixing the marked component's sign to plus or minus gives exactly \(f\mu\) or \(g\mu\). The uncolored current and original marks have not been reweighted.
 
 The general coupling is credited to Hansen, Jiang and Klausen, arXiv:2506.10765v2, Proposition 2.1 in the fixed PDF and Appendix B.2. The manuscript reconstructs the needed integer-current specialization: the labeled-edge incidence kernel contributes \(2^{|N|-|V|+k(N)}\), and the fair coloring cancels its component-count factor. The fixed-pair likelihood is \(G_{H(q),2J}(x,y)/G_J(x,y)\); multiplying by the original pair law cancels precisely one denominator. This attribution and every normalizer were independently audited.
 
@@ -56,6 +56,6 @@ Only after this fixed-source passage may the source scale grow. The information 
 
 ## Review and continuing task
 
-The [nonparticipant review](../msg/current-color-source-review.md) reconstructs all equations (CC1)–(CC23), independently reads the fixed primary source, and checks diagonal marks, disconnected graphs, zero-current components, every source normalizer, the information weights, and the local-only critical limit. It finds no pending mathematical correction. Its earlier authorship of the inherited allocation-source theorem is explicitly separated from this new review.
+The nonparticipant review reconstructs all equations (CC1)–(CC23), independently reads the fixed primary source, and checks diagonal marks, disconnected graphs, zero-current components, every source normalizer, the information weights, and the local-only critical limit. It finds no pending mathematical correction. Its earlier authorship of the inherited allocation-source theorem is explicitly separated from this new review.
 
 The next work is a physical comparison controlling the even fluctuation, and a precisely normalized FK augmentation that may permit complete current-cluster convergence. Neither result is claimed in this batch. Source-only current geometry, extra-vacuum geometry and full-union connectivity must remain distinct.

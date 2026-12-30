@@ -8,7 +8,7 @@ The authors are `/root` and `/root/complex_strip_author`. I did not propose or w
 
 ## 1. Exact frozen object and complete coverage
 
-The following identities were independently checked from the actual local bytes before review. The associated [source record](batch35-independent-review-source.json) binds the same complete objects and gives the actual input-reading boundary.
+The following identities were independently checked from the actual local bytes before review. The associated source record binds the same complete objects and gives the actual input-reading boundary.
 
 | Frozen object | Bytes | LF | SHA256 | Git blob |
 | --- | ---: | ---: | --- | --- |

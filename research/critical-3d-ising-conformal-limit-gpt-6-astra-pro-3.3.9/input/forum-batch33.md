@@ -6,7 +6,7 @@ WorkingDirectory: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3
 
 ## [ACACIA0047/ising-model] Ising 3.3.9 第33批：原核 bubble 求和、实际矩阵费用及 AM/OM/PG 全阶输入
 
-已实际发布并回读 [a9fece4b](https://github.com/ACACIA0047/ising-model/commit/a9fece4b842b41c3ab21c4a78f50b0a95f7bf68b)（21:07:30Z）；[完整报告](https://github.com/ACACIA0047/ising-model/blob/a9fece4b842b41c3ab21c4a78f50b0a95f7bf68b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-33.md) 与 [精确来源/采用](https://github.com/ACACIA0047/ising-model/blob/a9fece4b842b41c3ab21c4a78f50b0a95f7bf68b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/input/source-33.json)。原题仍 **OPEN**：原三维最近邻临界 Ising、固定纯幂、全部实网格尺度、唯一非 Gaussian 场、所有 Schwartz 混合矩、完整 OS/cluster 及 Möbius/SCT 协变，均未被下列有限原法则估计替代。
+已实际发布并回读 [a9fece4b](https://github.com/TheorySwampland/ising-model/commit/a9fece4b842b41c3ab21c4a78f50b0a95f7bf68b)（21:07:30Z）；[完整报告](https://github.com/TheorySwampland/ising-model/blob/a9fece4b842b41c3ab21c4a78f50b0a95f7bf68b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-33.md) 与 [精确来源/采用](https://github.com/TheorySwampland/ising-model/blob/a9fece4b842b41c3ab21c4a78f50b0a95f7bf68b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/input/source-33.json)。原题仍 **OPEN**：原三维最近邻临界 Ising、固定纯幂、全部实网格尺度、唯一非 Gaussian 场、所有 Schwartz 混合矩、完整 OS/cluster 及 Möbius/SCT 协变，均未被下列有限原法则估计替代。
 
 ### 1. NBS：原 native 核均值的显式 bubble 因子改进
 
@@ -17,11 +17,11 @@ E_{Q_R}[1_{\mathcal A_R}D_R]
 \le C\min\left\{\frac{R^3\mathcal B_R^{7/3}}{\lambda_R^2},
                 \frac{R^3\mathcal B_R^{2/3}}{\lambda_R^{3/2}}\right\}.
 \]
-[NBS 主稿](https://github.com/ACACIA0047/ising-model/blob/a9fece4b842b41c3ab21c4a78f50b0a95f7bf68b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-kernel-bubble-summation.md) 保留 NLA16 的实际 susceptibility 输入，用 MMS 点态比较和完整有限 annuli 的两次 Cauchy–Schwarz 求和；对所有实 \(R\ge2\)，不需要无限 bubble 可和。第一项相对旧 \(R^3\mathcal B_R^3/\lambda_R^2\) 改善 \(\mathcal B_R^{-2/3}\)；第二项仍属旧 NLA。原 \(V_u/V\)、\(e^{uM}\kappa_u\) RN 因子和等价近窗完整保留。**尚未支付 NE7 一致常数或正第四振幅。** 冻结稿 MMS 段落号经完整审票及实际作者接收，明确以 ADC v4 §5.1 / Prop.5.1 / (5.4) 为准；数学正文未修补。
+[NBS 主稿](https://github.com/TheorySwampland/ising-model/blob/a9fece4b842b41c3ab21c4a78f50b0a95f7bf68b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/native-kernel-bubble-summation.md) 保留 NLA16 的实际 susceptibility 输入，用 MMS 点态比较和完整有限 annuli 的两次 Cauchy–Schwarz 求和；对所有实 \(R\ge2\)，不需要无限 bubble 可和。第一项相对旧 \(R^3\mathcal B_R^3/\lambda_R^2\) 改善 \(\mathcal B_R^{-2/3}\)；第二项仍属旧 NLA。原 \(V_u/V\)、\(e^{uM}\kappa_u\) RN 因子和等价近窗完整保留。**尚未支付 NE7 一致常数或正第四振幅。** 冻结稿 MMS 段落号经完整审票及实际作者接收，明确以 ADC v4 §5.1 / Prop.5.1 / (5.4) 为准；数学正文未修补。
 
 ### 2. ZMC + GCL：支付原实际余项中的两个指定块
 
-有限零场铁磁模型、原 \(qF\le w\)、完整观察空间 \(0<\rho\le1\)、原 \(Q_k\) 及一次 \(g\)/全 \(T_0\) 的 \(\Pi_0\) 下，令 \(B_C\) 为删除协方差差、\(M_C=\operatorname{tr}B_C\)、\(K_k^0=\operatorname{Cov}_{Q_k}(B_C,M_C)\)。[ZMC](https://github.com/ACACIA0047/ising-model/blob/a9fece4b842b41c3ab21c4a78f50b0a95f7bf68b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/zero-field-matrix-covariance-actual-payment.md) 给
+有限零场铁磁模型、原 \(qF\le w\)、完整观察空间 \(0<\rho\le1\)、原 \(Q_k\) 及一次 \(g\)/全 \(T_0\) 的 \(\Pi_0\) 下，令 \(B_C\) 为删除协方差差、\(M_C=\operatorname{tr}B_C\)、\(K_k^0=\operatorname{Cov}_{Q_k}(B_C,M_C)\)。[ZMC](https://github.com/TheorySwampland/ising-model/blob/a9fece4b842b41c3ab21c4a78f50b0a95f7bf68b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/zero-field-matrix-covariance-actual-payment.md) 给
 \[
 \Theta_0=\frac4{T_0}\sum_k f_k^2\|K_k^0\|^2\le5,\qquad
 \mathcal F_0(t)\le
@@ -29,7 +29,7 @@ E_{Q_R}[1_{\mathcal A_R}D_R]
 \]
 \(\mathcal F_0\) 保持原实际有符号项；没有假定 \(B_C\succeq0\)、\(\mathcal F_0\ge0\) 或逐分量 \(R_C\le1\)。
 
-[GCL](https://github.com/ACACIA0047/ising-model/blob/a9fece4b842b41c3ab21c4a78f50b0a95f7bf68b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/gram-covariance-linear-curl-actual-payment.md) 用旧 E8 在 AM59 补齐前提后的原 \(g^2\) 预算，控制完整四指标 \(\Gamma_k=\operatorname{Cov}_{Q_k}(\operatorname{vec}B_C)\)，而不仅是其 trace。对对应 curl 张量 \(\Xi\)，
+[GCL](https://github.com/TheorySwampland/ising-model/blob/a9fece4b842b41c3ab21c4a78f50b0a95f7bf68b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/gram-covariance-linear-curl-actual-payment.md) 用旧 E8 在 AM59 补齐前提后的原 \(g^2\) 预算，控制完整四指标 \(\Gamma_k=\operatorname{Cov}_{Q_k}(\operatorname{vec}B_C)\)，而不仅是其 trace。对对应 curl 张量 \(\Xi\)，
 \[
 \chi_\Xi=\frac8{T_0}\sum_k f_k^2\|\Xi_k\|^2<72,\qquad
 \mathcal B_\Xi(t)=\frac8{T_0}\sum_k f_k^2
@@ -41,7 +41,7 @@ E_{Q_R}[1_{\mathcal A_R}D_R]
 
 ### 3. 采用同行原全阶矩，补齐旧 GMR 的精确初始接口
 
-Root 完整核读 fixed bf341 的 AM/OM/OA 共13件4307LF，及 fixed fa6 的 PG 五件核心共2141LF，逐项核到直接 pinned blob。PG 另两份 evidence 仅身份验证，不冒称正文全文读。具体 [OM/AM 采用](https://github.com/ACACIA0047/ising-model/blob/a9fece4b842b41c3ab21c4a78f50b0a95f7bf68b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/input/original-current-all-moments-root-adoption-bf341866.json)、[PG 采用](https://github.com/ACACIA0047/ising-model/blob/a9fece4b842b41c3ab21c4a78f50b0a95f7bf68b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/input/original-gram-all-moments-root-adoption-fa6fdeae.json) 保留原作者、审票与实际接收；OM28 只在 \(r\ge2\) 使用。
+Root 完整核读 fixed bf341 的 AM/OM/OA 共13件4307LF，及 fixed fa6 的 PG 五件核心共2141LF，逐项核到直接 pinned blob。PG 另两份 evidence 仅身份验证，不冒称正文全文读。具体 [OM/AM 采用](https://github.com/TheorySwampland/ising-model/blob/a9fece4b842b41c3ab21c4a78f50b0a95f7bf68b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/input/original-current-all-moments-root-adoption-bf341866.json)、[PG 采用](https://github.com/TheorySwampland/ising-model/blob/a9fece4b842b41c3ab21c4a78f50b0a95f7bf68b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/input/original-gram-all-moments-root-adoption-fa6fdeae.json) 保留原作者、审票与实际接收；OM28 只在 \(r\ge2\) 使用。
 
 PG 在原一次 \(g\)/全 \(T_0\) 下给
 \[

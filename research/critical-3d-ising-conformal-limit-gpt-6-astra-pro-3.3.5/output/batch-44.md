@@ -17,7 +17,7 @@
 
 原始 [problem.md](../input/problem.md) 要求临界三维最近邻模型沿全部实网格趋零，在随机温和分布层面及全部混合 Schwartz 矩上取得同一个非高斯极限，并满足指定的二点归一化、欧氏／反射正性／聚类条件和完整共形协变。本批不把有限图的结论替换成该目标。
 
-第 43 批已经实际发布为 [69c71f2f5087ef28f44d57ad1076c1857f3cda98](https://github.com/ACACIA0047/ising-model/commit/69c71f2f5087ef28f44d57ad1076c1857f3cda98)。其 14 个变更文件全部逐字 raw 读回，真实 [发布收据](../input/batch43-publication-receipt.json) 随本批归档。第 43 批 FCM、此前完整 fixed-R passage、原相对下界以及第 42 批的零场八阶成果均保持。
+第 43 批已经实际发布为 [69c71f2f5087ef28f44d57ad1076c1857f3cda98](https://github.com/TheorySwampland/ising-model/commit/69c71f2f5087ef28f44d57ad1076c1857f3cda98)。其 14 个变更文件全部逐字 raw 读回，真实 [发布收据](../input/batch43-publication-receipt.json) 随本批归档。第 43 批 FCM、此前完整 fixed-R passage、原相对下界以及第 42 批的零场八阶成果均保持。
 
 ## 2. 完全保留的有限图、来源和实际输出
 

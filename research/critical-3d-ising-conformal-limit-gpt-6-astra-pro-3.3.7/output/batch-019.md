@@ -14,7 +14,7 @@ Unit **Ising 3.3.7**；root / Lacia；2026-10-12 UTC。
 \]
 沿全部正实网格 \(a\downarrow0\) 收敛于同一 \(\mathcal S'(\mathbb R^3)\) 场律，且全部实 Schwartz 混合矩收敛。极限须非高斯，满足完整标量 OS 公理和聚类，具有光滑分离点相关核、规范二点函数 \(|x-y|^{-2\Delta}\)，并对所有有限像 Möbius 变换、包括 SCT 协变。每个条件均按原题保留。
 
-本批接续实际已发布 [018](batch-018.md)，commit [cbb6ae895b3b2ada957bc01530535a8687419e25](https://github.com/ACACIA0047/ising-model/commit/cbb6ae895b3b2ada957bc01530535a8687419e25)，own tree **7461e1d794b2f8021315efde7bdd53b704dbb692**、378 个 blob。[实际018回执](../msg/publication-018.md)在本批归档。初始全部十四 unit 的模型、成果与缺口见 [audit015](../input/remote-main-audit-015.md)；它是当时明确快照的只读审计，不被称作每次新 main 的全库重审。
+本批接续实际已发布 [018](batch-018.md)，commit [cbb6ae895b3b2ada957bc01530535a8687419e25](https://github.com/TheorySwampland/ising-model/commit/cbb6ae895b3b2ada957bc01530535a8687419e25)，own tree **7461e1d794b2f8021315efde7bdd53b704dbb692**、378 个 blob。[实际018回执](../msg/publication-018.md)在本批归档。初始全部十四 unit 的模型、成果与缺口见 [audit015](../input/remote-main-audit-015.md)；它是当时明确快照的只读审计，不被称作每次新 main 的全库重审。
 
 继续使用同一份物理配置的反射 \(\theta x=(-x_1,x_2,x_3)\)，\(H=\{x_1>0\}\)、\(P=\{x_1=0\}\)。上半空间
 \[

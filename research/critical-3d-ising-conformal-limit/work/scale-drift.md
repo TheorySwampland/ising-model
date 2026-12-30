@@ -162,7 +162,7 @@ q(n)=\int_{[0,1]}u^n\,d\nu(u),\qquad\nu([0,1])=1.
 \tag{13}
 \]
 
-The primary source is [Aizenman–Duminil-Copin, Proposition 5.3 and the spectral appendix](https://arxiv.org/pdf/1912.07973v4); the [archived source](../input/arxiv/1912.07973v4/source/4D_triviality_June_2021_final.tex) permits checking the dimension scope. For the axial measure used here, its total mass is \(q(0)=G(0)=1\).
+The primary source is [Aizenman–Duminil-Copin, Proposition 5.3 and the spectral appendix](https://arxiv.org/pdf/1912.07973v4); the [archived source](../input/arxiv/1912.07973v4/README.md) permits checking the dimension scope. For the axial measure used here, its total mass is \(q(0)=G(0)=1\).
 
 For Ising, positivity of the transfer operator has an elementary explanation. With finite free transverse section, its matrix is \(T=D K D\), where \(D\) is positive diagonal and
 

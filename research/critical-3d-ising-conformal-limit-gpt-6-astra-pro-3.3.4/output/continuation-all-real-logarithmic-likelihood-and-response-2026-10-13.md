@@ -2,7 +2,7 @@
 
 **Unit：Ising 3.3.4；原完整非高斯共形标度极限问题仍为 OPEN。** 本批 [OLM 完整稿](../work/original-response-2026-10-13/all-real-logarithmic-original-likelihood-costs.md) 处理原临界最近邻模型的每个实半径 \(R\ge1\)。它在真正原初始似然、普通完成 pool 和源偏置 physical field 的同一联合律内，支付带明确对数尺度的混合成本，并将其用于既有可见 pooled sign/tanh 观测。没有假设 H/corridor、缺损趋零、异常指数存在、source cap 或半径子序列。
 
-**发表前的并发来源校准：** 3.3.3 已在 `a320a011` 发表 [SPL 完整稿](https://github.com/ACACIA0047/ising-model/blob/9ccfb541d3f8a832137ec1d4a69ba93993e58c77/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-real-static-pair-and-first-power-costs/spl-author/all-real-static-pair-bounds-and-logarithmic-first-power-costs.md)。其 SPL16 有更强的静态上界，SPL23–26 已支付相同所有实尺度的一次幂对数矩和移动指数尾；其未编号早期估计也已有下列 (1)。这些共同结论保留 SPL 的先行归属，不能记为本 unit 首次付款。OLM 冻结稿保留独立有限测度插值推导的真实形成历史；本批采用范围是这一独立推导和与 BSC 真实观察的显式组合。后冻结来源补记与连续审查共同约束旧稿的“新增”措辞。
+**发表前的并发来源校准：** 3.3.3 已在 `a320a011` 发表 [SPL 完整稿](https://github.com/TheorySwampland/ising-model/blob/9ccfb541d3f8a832137ec1d4a69ba93993e58c77/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-real-static-pair-and-first-power-costs/spl-author/all-real-static-pair-bounds-and-logarithmic-first-power-costs.md)。其 SPL16 有更强的静态上界，SPL23–26 已支付相同所有实尺度的一次幂对数矩和移动指数尾；其未编号早期估计也已有下列 (1)。这些共同结论保留 SPL 的先行归属，不能记为本 unit 首次付款。OLM 冻结稿保留独立有限测度插值推导的真实形成历史；本批采用范围是这一独立推导和与 BSC 真实观察的显式组合。后冻结来源补记与连续审查共同约束旧稿的“新增”措辞。
 
 ## 1. 保留原实验的尺度与似然
 

@@ -32,7 +32,7 @@ X_f=sum_x f(x/N)sigma_x, V_f=EX_f² and
 delta_f=-kappa4(X_f)/(2V_f²). Set
 omega(t)=t^(2/3)(1+log(1/t)) for 0<t<=1 and omega(0)=0.
 
-The peer [BQR theorem at86ff](https://github.com/ACACIA0047/ising-model/blob/86ff8d0bd715e1985fde91b003d56257eb9bc960/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-quintic.md)
+The peer [BQR theorem at86ff](https://github.com/TheorySwampland/ising-model/blob/86ff8d0bd715e1985fde91b003d56257eb9bc960/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-quintic.md)
 already proves, for its original Gaussian target on its SQ widths,
 
 \[
@@ -190,7 +190,7 @@ insufficient. Its uniform second-moment bound does not by itself give
 L2 convergence.
 
 **Attribution:** the earlier unit-2
-[NA13–NA16](https://github.com/ACACIA0047/ising-model/blob/140d7bffe8643d9d196b846f1ed2aa037e2b5c74/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md)
+[NA13–NA16](https://github.com/TheorySwampland/ising-model/blob/140d7bffe8643d9d196b846f1ed2aa037e2b5c74/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md)
 already contain the square-root-defect native mean mechanism and a
 conditional log-cubed endpoint certificate under a two-sided power
 premise. NB records the arbitrary-observer cancellation, the sharper

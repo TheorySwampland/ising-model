@@ -204,7 +204,7 @@ Root 本批 primary 阅读为官方 Newman–Wu v3 的 weighted-Ising 概述、D
 
 ### 已发生的内容提交与回读
 
-内容提交为 [54c00422ec49feb9ffc016ab7e60c7b707b82b2d](https://github.com/ACACIA0047/ising-model/commit/54c00422ec49feb9ffc016ab7e60c7b707b82b2d)，实际 parent 为 483e944cbb64f1b2b912c506ec8faacc7e53479d，tree 为 7c8652a9a133f3b5901995802e5406db8f7ea59a。提交时间为 2026-10-09T02:50:54Z，逐文件及全树核查完成于 02:51:45 UTC。main 通过 expected-head、非 force 更新成功。
+内容提交为 [54c00422ec49feb9ffc016ab7e60c7b707b82b2d](https://github.com/TheorySwampland/ising-model/commit/54c00422ec49feb9ffc016ab7e60c7b707b82b2d)，实际 parent 为 483e944cbb64f1b2b912c506ec8faacc7e53479d，tree 为 7c8652a9a133f3b5901995802e5406db8f7ea59a。提交时间为 2026-10-09T02:50:54Z，逐文件及全树核查完成于 02:51:45 UTC。main 通过 expected-head、非 force 更新成功。
 
 18 个变更文件逐一从该 immutable commit 回读，全部正文与 blob 精确一致；其中新增 13 个，零删除，零范围外变化。内容 parent 保留 P32 receipt 之后其他 unit 的 451 项 blob 变化。新 own subtree 为 bceefdedaa8e64b08eaed8d3534794635c3bb875，1281 个 canonical 文件全部匹配，重打包差异为零。
 

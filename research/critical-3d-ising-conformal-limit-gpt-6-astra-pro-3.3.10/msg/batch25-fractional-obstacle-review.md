@@ -429,8 +429,8 @@ There was no REQUEST CHANGES finding in this review. The author must still read 
 
 Only analytical reconstruction, source reading and file-identity bookkeeping were used. Python was run through uv only to obtain byte, LF and hash identities. No numerical search, simulation, symbolic checker, preexisting PASS token, response timing or tool behavior was treated as mathematical evidence. No subagent was started. No main manuscript, navigation file, other unit, remote repository or Forum was changed by this reviewer.
 
-[NCO]: https://github.com/ACACIA0047/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md
-[NSR]: https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-spatial-response.md
-[CT]: https://github.com/ACACIA0047/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md
+[NCO]: https://github.com/TheorySwampland/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md
+[NSR]: https://github.com/TheorySwampland/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-spatial-response.md
+[CT]: https://github.com/TheorySwampland/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md
 [TEI]: https://arxiv.org/html/0907.0316v1
 [CRSTV]: https://arxiv.org/html/1507.04986v1

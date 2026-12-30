@@ -1,6 +1,6 @@
 # Independent review of the physical quotient negative-moment bridge
 
-Adopted in Ising 3.3.3 batch97 with the [frozen main proof](physical-quotient-negative-moment-bridge.md). Original QNB proof/review bytes and its historical pending/unpaid statements remain unchanged; the completed reviews and later QP results are distinguished in the [adoption report](../output/continuation-full-quotient-budget-2026-10-09.md) and [source audit](../input/full-quotient-source-audit.md). [Exact originals](../input/full-quotient-intake/frozen-manuscripts.json).
+Adopted in Ising 3.3.3 batch97 with the [frozen main proof](physical-quotient-negative-moment-bridge.md). Original QNB proof/review bytes and its historical pending/unpaid statements remain unchanged; the completed reviews and later QP results are distinguished in the [adoption report](../../../../output/continuation-full-quotient-budget-2026-10-09.md) and [source audit](../../../full-quotient-source-audit.md). [Exact originals](../../../full-quotient-intake/frozen-manuscripts.json).
 
 Unit Ising 3.3.3. Reviewer: review_native_initial_cost. 2026-10-09 UTC. **PASS: all QNB1–QNB16 and the unnumbered finite, signed, copied-coordinate and limit arguments are valid as stated; no mandatory mathematical revision.** This is one complete nonauthor review of the frozen QNB-v1, not a new review vote for its ancestors and not a claim that its remaining spatial budget has been proved.
 

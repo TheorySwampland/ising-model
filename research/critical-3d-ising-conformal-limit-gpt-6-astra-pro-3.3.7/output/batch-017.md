@@ -14,7 +14,7 @@ Unit **Ising 3.3.7**；root / Lacia；2026-10-12 UTC。
 \]
 沿全部正实 \(a\downarrow0\) 收敛于同一个 \(\mathcal S'(\mathbb R^3)\) 场律，并有全部实 Schwartz 混合矩收敛。极限须非高斯，满足完整标量 OS 公理及聚类、光滑分离点相关核、二点规范 \(|x-y|^{-2\Delta}\)，以及所有有限像 Möbius 变换、包括 SCT 的协变。这些联合要求没有因本批条件图表示而改变。
 
-[batch016](batch-016.md)已经实际发布于 [a9c725e882d4169d5a8ce5bb30f21ed11b1a9d43](https://github.com/ACACIA0047/ising-model/commit/a9c725e882d4169d5a8ce5bb30f21ed11b1a9d43)，own-unit tree 为 **9cdeeb8f5c2f9ea287c3bae917652923f7feafd6**，含 359 个 blob。该批 FE 证明了 q-sector 的 quenched 唯一性、实际条件 sector product 与完整 reveal 残差为零；它没有以 t-sector 唯一性为隐藏前提。本批不修改任何这些冻结文件。
+[batch016](batch-016.md)已经实际发布于 [a9c725e882d4169d5a8ce5bb30f21ed11b1a9d43](https://github.com/TheorySwampland/ising-model/commit/a9c725e882d4169d5a8ce5bb30f21ed11b1a9d43)，own-unit tree 为 **9cdeeb8f5c2f9ea287c3bae917652923f7feafd6**，含 359 个 blob。该批 FE 证明了 q-sector 的 quenched 唯一性、实际条件 sector product 与完整 reveal 残差为零；它没有以 t-sector 唯一性为隐藏前提。本批不修改任何这些冻结文件。
 
 初始十四 unit 的平等、只读核对见 [audit015](../input/remote-main-audit-015.md)；固定已发布 9921 提交的后续来源阅读见 [update016](../msg/remote-update-016.md)。本批新增的来源选读及各人的实际读域另列于 FSC handoff、review 和 [source017](../input/source-017.json)，不将报告、摘要或来源定位器充作全文证明审查。
 

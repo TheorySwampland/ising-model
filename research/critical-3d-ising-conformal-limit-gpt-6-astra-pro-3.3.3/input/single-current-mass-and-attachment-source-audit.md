@@ -65,7 +65,7 @@ Root 本轮另查看 ADC [v4 原文](https://arxiv.org/html/1912.07973v4)的 MMS
 
 ## 4. 并发成果及旧记录
 
-上一数字批为 [242ab578，第89批](https://github.com/ACACIA0047/ising-model/commit/242ab5783a1d78547a0263ae7a552d2628094e1c)，其[实际发布回执](publication-batch89.json)记载 12 个本 unit 文件、零外部修改及终末回读。随后读到 main 的 [84be39b1 SC 接续](https://github.com/ACACIA0047/ising-model/commit/84be39b1ff138f463055724155c0ae7b0e2f6a8a)。Root 完整取回其 22 个本 unit 差异对象、绑定全部 bytes/LF/SHA256/blob；19 个为新增文件，只有 ENTRY、README、status 为插入式修改，三项逆变换逐字恢复第89批。没有删除旧内容。
+上一数字批为 [242ab578，第89批](https://github.com/TheorySwampland/ising-model/commit/242ab5783a1d78547a0263ae7a552d2628094e1c)，其[实际发布回执](publication-batch89.json)记载 12 个本 unit 文件、零外部修改及终末回读。随后读到 main 的 [84be39b1 SC 接续](https://github.com/TheorySwampland/ising-model/commit/84be39b1ff138f463055724155c0ae7b0e2f6a8a)。Root 完整取回其 22 个本 unit 差异对象、绑定全部 bytes/LF/SHA256/blob；19 个为新增文件，只有 ENTRY、README、status 为插入式修改，三项逆变换逐字恢复第89批。没有删除旧内容。
 
 Root 全读 SC362、VS354 两主稿及来源 audit68、接续报告83，共 867 LF；另读三入口的新插入文字。两份长审稿、代码、完整枚举输出及 manifest 只作精确绑定，没有冒称重新执行或完成新的全文独审。SC 首批只采用有限定理；ZA 审稿没有替 SC 添加临界共同律传递。随后实际发表的 CP 后继另见下段。其四项 canonical 数学文本与原 freeze 的文字修正另有既存 typography 说明，root 没有重新改写或把原 review 重定向。
 
@@ -73,11 +73,11 @@ Root 全读 SC362、VS354 两主稿及来源 audit68、接续报告83，共 867 
 
 Root 对新 unit 338 的 README27、batch1 报告261、unit 336 batch3 报告61 只读导航共 349 LF，未由这些报告采用完整证明。338 的格点网格/FK 逼近和 336 的有限树校准各自保持假设；它们不是本批两稿的隐藏前提。其后的进一步全文研究另行开展，未冻结内容不计入本批。
 
-第90批第一次创建十二个 payload blobs 后，fresh-main 检查发现新增同 unit CP，立即停在 tree／commit／ref 之前。随后在固定 [7f09ae02](https://github.com/ACACIA0047/ising-model/commit/7f09ae022e8b79cbcf18c47edc3d834064a0db24) 完整取得并绑定 CP 的 17 个变化路径：14 新增与三个可逆入口插入，无删除。Root 全文读 [CP 主稿](../work/shared-current-critical-passage.md)357 LF、[完整非作者审稿](../work/review-shared-current-critical-passage.md)413 LF、audit92、report75，共 937 LF，另读三个入口插入24 LF。其余包、来源原串、身份代码和报告只绑定完整字符串，没有冒称全文数学复审或执行代码。两个 CP 主稿路径内容逐字相同。
+第90批第一次创建十二个 payload blobs 后，fresh-main 检查发现新增同 unit CP，立即停在 tree／commit／ref 之前。随后在固定 [7f09ae02](https://github.com/TheorySwampland/ising-model/commit/7f09ae022e8b79cbcf18c47edc3d834064a0db24) 完整取得并绑定 CP 的 17 个变化路径：14 新增与三个可逆入口插入，无删除。Root 全文读 [CP 主稿](../work/shared-current-critical-passage.md)357 LF、[完整非作者审稿](../work/review-shared-current-critical-passage.md)413 LF、audit92、report75，共 937 LF，另读三个入口插入24 LF。其余包、来源原串、身份代码和报告只绑定完整字符串，没有冒称全文数学复审或执行代码。两个 CP 主稿路径内容逐字相同。
 
 CP 已由其作者 new_unit_intake 及协调者的作者侧工作、transport_review 的唯一完整非作者审查，支付有限源／自由外盒／固定实尺度完整源的指定传递。其使用 FE 的 \((A,0)\) 与 \((A,B)\) 两个实际边际，分别通过完整记录；固定孔洞 \(p(K)>0\) 是局部真空事件概率。三个真实避交律先各自在可数记录空间通过，再逐原子恢复比值与 affinity，故不需要对 \(r_N^2\) 偷用一致可积；VS 的奇偶障碍也由有限邻点所触组件的实际记录通过。Root 核对这一后继改变了“临界传递尚缺”的旧状态，但不为它添加新独审票，不冒领该协调者角色。新的平均费用、原 native/stopped 正容量与原始目标仍开放；CP 不是 SMC 或 ZA 冻结证明的追补前提。
 
-这次更新把实际发布的 [b2444f48 CP](https://github.com/ACACIA0047/ising-model/commit/b2444f4842a015f55cd6dce88d22935ed1b955b8) 与之后其他 unit 提交一并保留，以 7f09ae02 作为新的已读整合基底。第90批未改变四份冻结数学稿，只更新本批采用说明、来源记录与入口。第一次预备的旧 payload blobs 不被误报为已发布文件或遗失研究；最终版本与 guard 中止的差异在 manifest 记录。
+这次更新把实际发布的 [b2444f48 CP](https://github.com/TheorySwampland/ising-model/commit/b2444f4842a015f55cd6dce88d22935ed1b955b8) 与之后其他 unit 提交一并保留，以 7f09ae02 作为新的已读整合基底。第90批未改变四份冻结数学稿，只更新本批采用说明、来源记录与入口。第一次预备的旧 payload blobs 不被误报为已发布文件或遗失研究；最终版本与 guard 中止的差异在 manifest 记录。
 
 ## 5. 发布边界与下一步
 

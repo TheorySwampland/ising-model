@@ -43,14 +43,14 @@ N^{-2}g_c(q/N)\longrightarrow L_c|q|^{-2}
 on fixed compact momentum sets. The constant is allowed to be zero.
 
 The reviewer read the actual pinned unit-3
-[native-momentum-response.md](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md)
+[native-momentum-response.md](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md)
 from its opening/input statement through the complete canonical
 critical density, critical axis measure, axis-to-bulk passage and
 pointwise/Schwartz covariance sections, equations (1)--(33).
 Its Git blob is a3c6a10b5f751081fe46129fb742319fb6c7ab23.
 
 The complete pinned
-[classical-field-limit.md](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md)
+[classical-field-limit.md](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md)
 was also read, Git blob 401ad40f725993d3e8e2463690066c9fb600aef8.
 Its field-law and Gaussian-rigidity conclusions are stronger than the
 covariance input used by CP; they are not needed for this composition.

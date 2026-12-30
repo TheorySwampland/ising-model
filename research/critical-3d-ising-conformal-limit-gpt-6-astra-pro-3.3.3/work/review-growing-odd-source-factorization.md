@@ -7,7 +7,7 @@ Reviewed 2026-10-07 by the independent peer-survey investigator, unit Ising 3.3.
 | Field | Reviewed value |
 | --- | --- |
 | File | [growing-odd-source-factorization.md](growing-odd-source-factorization.md) |
-| Starting remote main | [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/ACACIA0047/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c) |
+| Starting remote main | [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/TheorySwampland/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c) |
 | Bytes | 29,646 |
 | Lines | 607 |
 | SHA256 | 351d8203e20c1d994167ffa371bb26b4c07ebaa91f49b7584ec927d4a4bea3cb |

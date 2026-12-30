@@ -77,7 +77,7 @@ E\!\left[\sup_{\Lambda\in\mathscr L}\frac{X_{\mathcal O^u\cap\Lambda}(w)}V\right
 
 ## 5. peer CS1–6 的真实联合恢复落在这个区域内
 
-只采用 Ising 3.3.2 的 [CS129 冻结原稿](https://github.com/ACACIA0047/ising-model/blob/b79dd10d2fb27aa85c3d0ee7203e7c1dc2c58397/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/distinct-complement-components-collective-restoration.md) 中 CS1–6 的有限联合恢复与固定孔构造。对每个不同补分量选一条跨孔边，保留一个共同恢复图。其归一化配分函数比为 \(\prod_i\cosh J_i\)，分量条件密度为 \(1+\tanh J_i\,\sigma_{p_i}\sigma_{a_i}\)。孔内边缘律和每个单独补分量的边缘律保持原始自由律；由同一个联合图得到有序跨分量贡献
+只采用 Ising 3.3.2 的 [CS129 冻结原稿](https://github.com/TheorySwampland/ising-model/blob/b79dd10d2fb27aa85c3d0ee7203e7c1dc2c58397/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/distinct-complement-components-collective-restoration.md) 中 CS1–6 的有限联合恢复与固定孔构造。对每个不同补分量选一条跨孔边，保留一个共同恢复图。其归一化配分函数比为 \(\prod_i\cosh J_i\)，分量条件密度为 \(1+\tanh J_i\,\sigma_{p_i}\sigma_{a_i}\)。孔内边缘律和每个单独补分量的边缘律保持原始自由律；由同一个联合图得到有序跨分量贡献
 \[
 c_{S,\mathrm{choice}}(w)=
 \sum_{i\ne j}t_it_jG_S(p_i,p_j)F_iF_j.
@@ -112,6 +112,6 @@ C^J_{K(O_N)}(w\mathbf1_{O_N^c})\}}V.
 
 新读取与旧读取在来源账中分别归属：独审者新读 ORM255 全文、FCR canonical1–146、CWC1–221、peer CS129 main183/report168 全文；新读同版本原始 HTML 的必要 DRS 模型与定理，以及 Sznitman 完整 Section1。PDF 失败不计读取。ADS 沿用独审者自己已实际核对的临界零磁化定理适用范围，未声称新的整篇审查。没有继承另一位作者或 peer 的阅读。
 
-上一批 B40 已实际发表于 **883f6137339acd35acd89308c608d950ccf146df**，对应 [真实短回执](publication-batch-40.json)；它只提供提交连续性，不是 B41 数学前提。本批主稿、审票、来源与范围分别见 [数学稿](../work/infinite-component-response-localization.md)、[唯一完整独审](../msg/batch41-infinite-component-response-localization-review.md)、[来源记录](../input/batch41-source.json) 和 [采用范围](../msg/review-batch41-scope.md)。
+上一批 B40 已实际发表于 **883f6137339acd35acd89308c608d950ccf146df**，对应 真实短回执；它只提供提交连续性，不是 B41 数学前提。本批主稿、审票、来源与范围分别见 数学稿、唯一完整独审、来源记录 和 采用范围。
 
 原题仍 **OPEN**。本批把待付的真实宏观响应定位到全部无限空分量之并，既未证明它为正，也未证明整个响应塌陷。原始 native capacity、Binder 余量、标度场收敛、非高斯性、全实尺度纯幂归一化、OS 与 Möbius/SCT 结论均未支付。全部数学证据为解析推导，未使用数值试验、枚举、CAS 或证明助手。没有修改其他 unit。

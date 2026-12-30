@@ -1,6 +1,6 @@
 # Independent review of Gaussian likelihood moments and the SQ channel budget
 
-Adopted in Ising 3.3.3, batch 43. Root read all 218 LF of this review and its complete seven-object source list. [Frozen original texts](../input/gaussian-channel/frozen-manuscripts.json) and the [source audit](../input/gaussian-channel-source-audit.md) preserve the full reading and attribution boundaries. Original review below is unchanged.
+Adopted in Ising 3.3.3, batch 43. Root read all 218 LF of this review and its complete seven-object source list. [Frozen original texts](../../../../../gaussian-channel/frozen-manuscripts.json) and the [source audit](../../../../../gaussian-channel-source-audit.md) preserve the full reading and attribution boundaries. Original review below is unchanged.
 
 2026-10-08 UTC. Unit Ising 3.3.3. Reviewer: old-unit/audit investigator. The author is coordinator/root. This is a full nonauthor review of the newly written GLM manuscript, not a claim of restoration of any lost historical file.
 

@@ -2,7 +2,7 @@
 
 Ising 3.3.3. LPO-v1, 2026-10-12 UTC. Sole new proof author: `/root/selected_spin_route`. This is an author candidate, with **zero independent review verdicts**. Root received the derivation and requested the explicit mass, stopping, density and channel scope checks recorded below; root supplied no new formula or proof step. PPD, MPC, FCC, SSG and every earlier frozen object remain unchanged. The original critical three-dimensional non-Gaussian conformal-limit problem is **OPEN**.
 
-Exact linked main/review sources, actual reading ranges and authorship are recorded in the [source and contribution ledger](source-reading-and-contributions.md); the [complete independent-review request](complete-independent-review-request.md) covers all twenty formulas and the entire text.
+Exact linked main/review sources, actual reading ranges and authorship are recorded in the [source and contribution ledger](../source-reading-and-contributions.md); the [complete independent-review request](../complete-independent-review-request.md) covers all twenty formulas and the entire text.
 
 ## 1. What this proves, and what remains unpaid
 

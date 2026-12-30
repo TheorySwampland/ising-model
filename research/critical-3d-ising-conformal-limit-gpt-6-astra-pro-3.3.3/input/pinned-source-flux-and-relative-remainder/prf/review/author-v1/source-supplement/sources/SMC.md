@@ -1,6 +1,6 @@
 # Same-SQ native mass and actual covariance capacity
 
-> 第90批采用：原始完整源、同一 SQ 列表上的 SMC1–23 及明确的未证边界，已经[完整非作者审查](review-same-sq-native-mass-and-capacity.md)。本注记之外逐字保留作者冻结稿；[原稿、来源与角色记录](../input/single-current-mass-and-attachment-source-audit.md)不作追溯改写。
+> 第90批采用：原始完整源、同一 SQ 列表上的 SMC1–23 及明确的未证边界，已经[完整非作者审查](../../../../../../record-laws/ac-review/author-packet/sources/review-same-sq-native-mass-and-capacity.md)。本注记之外逐字保留作者冻结稿；[原稿、来源与角色记录](../../../../../../single-current-mass-and-attachment-source-audit.md)不作追溯改写。
 
 Ising 3.3.3. Author: review_native_initial_cost. New research after completion of the independent PT review, 2026-10-08 UTC. Root proposed investigating the actual single-current geometry and requested the present complete write-up; no new mathematical proof step was supplied by root before this draft. This manuscript is an author candidate, not an independent review. All earlier author and review freezes remain unchanged. The original non-Gaussian conformal scaling-limit problem is OPEN.
 
@@ -303,13 +303,13 @@ The energy budget in SMC20 is an upper bound obtained from the larger component,
 
 No enumeration, simulation, author helper, or finite-current truncation was executed. The finite partition calculation, conditional-moment estimate, shell sums, and limiting arguments above are the mathematical evidence. Source text identity checks serve provenance only. The companion source ledger separates new complete reads, partial path-source reads, retained earlier PT/FE/ID reads, and the precisely bounded new official ADC reading. Prior author/self-review or independent-review labels do not create new review votes.
 
-[ND]: https://github.com/ACACIA0047/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity.md
-[NDR]: https://github.com/ACACIA0047/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity-review.md
-[NC]: https://github.com/ACACIA0047/ising-model/blob/ab21816fcb5a6f2c9b21cb491057806e7345d060/research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md
-[SQ]: https://github.com/ACACIA0047/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md
-[RC]: https://github.com/ACACIA0047/ising-model/blob/2f7d2bc576685074d4002ebfeace05434dacd59c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-component-riesz-capacity.md
-[IB]: https://github.com/ACACIA0047/ising-model/blob/efe591db16eb819b7cc0e745f8dafb1765b4ef99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mixed-envelope-capacity-bounds.md
-[CT]: https://github.com/ACACIA0047/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md
-[PT]: https://github.com/ACACIA0047/ising-model/blob/9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-current-positive-component-prediction.md
-[FE]: https://github.com/ACACIA0047/ising-model/blob/561dbe52d6dd327cafa08ad3bc5c60cc03de6fd6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-source-current-exhaustion.md
-[ID]: https://github.com/ACACIA0047/ising-model/blob/4a6e7dfd0cdcba20d8a7716adf48150a04f3817a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md
+[ND]: https://github.com/TheorySwampland/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity.md
+[NDR]: https://github.com/TheorySwampland/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity-review.md
+[NC]: https://github.com/TheorySwampland/ising-model/blob/ab21816fcb5a6f2c9b21cb491057806e7345d060/research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md
+[SQ]: https://github.com/TheorySwampland/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md
+[RC]: https://github.com/TheorySwampland/ising-model/blob/2f7d2bc576685074d4002ebfeace05434dacd59c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-component-riesz-capacity.md
+[IB]: https://github.com/TheorySwampland/ising-model/blob/efe591db16eb819b7cc0e745f8dafb1765b4ef99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mixed-envelope-capacity-bounds.md
+[CT]: https://github.com/TheorySwampland/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md
+[PT]: https://github.com/TheorySwampland/ising-model/blob/9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-current-positive-component-prediction.md
+[FE]: https://github.com/TheorySwampland/ising-model/blob/561dbe52d6dd327cafa08ad3bc5c60cc03de6fd6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-source-current-exhaustion.md
+[ID]: https://github.com/TheorySwampland/ising-model/blob/4a6e7dfd0cdcba20d8a7716adf48150a04f3817a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md

@@ -225,11 +225,11 @@ CFR37–40针对的是 MP130/OC126 使用的严格亚临界磁化率行
 \]
 本批把它与同参数真实累计响应的正宏观条件等价联系起来；实际增量之和中超出已支付局部项的部分仍需定量下界。完整场收敛、全部混合矩、非高斯性、OS/clustering以及Möbius/特殊共形结论还需要各自的证明。原始问题保持 **OPEN**。
 
-[MP]: https://github.com/ACACIA0047/ising-model/blob/0ebc499310b95e17fc3bb117d8ce2483e6ba3da4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/multiport-wick-loop-normalizer-and-response.md
-[OC]: https://github.com/ACACIA0047/ising-model/blob/0ebc499310b95e17fc3bb117d8ce2483e6ba3da4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-current-energy-capacity-and-hitting-windows.md
-[EFNR]: https://github.com/ACACIA0047/ising-model/blob/0ebc499310b95e17fc3bb117d8ce2483e6ba3da4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md
-[ORM]: https://github.com/ACACIA0047/ising-model/blob/4903a290a54b0547c9d31fc6ddbceeede021ccf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md
-[NCO]: https://github.com/ACACIA0047/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md
+[MP]: https://github.com/TheorySwampland/ising-model/blob/0ebc499310b95e17fc3bb117d8ce2483e6ba3da4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/multiport-wick-loop-normalizer-and-response.md
+[OC]: https://github.com/TheorySwampland/ising-model/blob/0ebc499310b95e17fc3bb117d8ce2483e6ba3da4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-current-energy-capacity-and-hitting-windows.md
+[EFNR]: https://github.com/TheorySwampland/ising-model/blob/0ebc499310b95e17fc3bb117d8ce2483e6ba3da4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md
+[ORM]: https://github.com/TheorySwampland/ising-model/blob/4903a290a54b0547c9d31fc6ddbceeede021ccf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md
+[NCO]: https://github.com/TheorySwampland/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md
 [AD]: https://arxiv.org/html/1912.07973v4
 [ADS]: https://arxiv.org/html/1311.1937v3
 

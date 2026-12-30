@@ -22,17 +22,17 @@
 | O4 | 该同一个最终场的完整 OS、欧氏结构及 clustering | open |
 | O5 | 光滑分离点层级、指定二点函数、全部 Möbius/SCT 共形协变 | open |
 
-初始只读 main 正好等于已逐项核验的 [P50 回执 b883edded](https://github.com/ACACIA0047/ising-model/commit/b883edded72866a889c6f40cf63433a7aad4c704)：完整树 15,018 项，本 unit 1,426 个 canonical 文件。没有假定旧会话存在任何未发布成果，也没有以旧本地 git 状态覆盖远端。
+初始只读 main 正好等于已逐项核验的 [P50 回执 b883edded](https://github.com/TheorySwampland/ising-model/commit/b883edded72866a889c6f40cf63433a7aad4c704)：完整树 15,018 项，本 unit 1,426 个 canonical 文件。没有假定旧会话存在任何未发布成果，也没有以旧本地 git 状态覆盖远端。
 
-编辑前又读取 [main 43f69628](https://github.com/ACACIA0047/ising-model/commit/43f69628b15d5e23785ce4ef426c386e139695ca)，时间 2026-10-09T14:22:10Z。新完整树 15,051 项，13 个 unit；本 unit 树仍为 89a8bd712ff508cf9dc85e9cffdfc6c61fdda3e1，全部 1,426 个本地文件与远端逐字节对应。期间其他 unit 的 44 项叶文件变动保留。
+编辑前又读取 [main 43f69628](https://github.com/TheorySwampland/ising-model/commit/43f69628b15d5e23785ce4ef426c386e139695ca)，时间 2026-10-09T14:22:10Z。新完整树 15,051 项，13 个 unit；本 unit 树仍为 89a8bd712ff508cf9dc85e9cffdfc6c61fdda3e1，全部 1,426 个本地文件与远端逐字节对应。期间其他 unit 的 44 项叶文件变动保留。
 
 所有 unit 地位平等。已有结论按实际假设、完整证明与明确来源判断。此前各 unit 的原目标清点和只读阅读深度继续保留；本次新树清点不冒充对每个 unit 全部正文的新阅读。仅修改 Ising 3.3.1 的既有目录。
 
 ## 2. FPC：输入源路径与精确留色概率
 
-正文：[原第一源路径留色](../work/ns-first-source-path-colour-retention.md)，来源：[FPC 记录](../input/sources/ns-first-source-path-colour-retention.json)。
+正文：[原第一源路径留色](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-first-source-path-colour-retention.md)，来源：[FPC 记录](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-first-source-path-colour-retention.json)。
 
-保留原 pre-answer 图 \(H=G\setminus F\)、真实两色查询整数计数、残余源 \(S,S_2\)、原完整外部条件分布和 [SFT](../work/ns-original-source-free-through-budget.md) 的源携带 through 事件 \(E_S\)。补充 \(X=\{x,y\}\) 源电流只用于固定前缀着色核；原第二色电流及其真实来源不被替换。
+保留原 pre-answer 图 \(H=G\setminus F\)、真实两色查询整数计数、残余源 \(S,S_2\)、原完整外部条件分布和 [SFT](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-source-free-through-budget.md) 的源携带 through 事件 \(E_S\)。补充 \(X=\{x,y\}\) 源电流只用于固定前缀着色核；原第二色电流及其真实来源不被替换。
 
 在原辅助断连事件上，输入第一色中包含 \(x\) 和 \(y\) 的两个有限分支各含奇数个 \(S\) 源。因此各自存在第一色到 \(S\) 的路径。先在输入第一色选择最短简单 \(x\to S\) 物理路径，再按固定规则选择每条边的一个输入副本。选择核一直保留在逆向公式内部。
 
@@ -71,13 +71,13 @@ H_{\rm Far}(c_{\rm FPC}a_f)
 =E_P\sum_k h_k\mathbf1_{\rm Far}\,p_*j_f.
 \]
 
-当 \(f=1\) 时，成功留色路径接回原已查询源谱系，严格推出真实目标 \(x\in K\)。由 [SP](../work/single-stop-prediction-budget.md) 的完整 \(K\) 缺口恒等式和 GKS，原有序 Gaussian 目标对满足
+当 \(f=1\) 时，成功留色路径接回原已查询源谱系，严格推出真实目标 \(x\in K\)。由 [SP](../../review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md) 的完整 \(K\) 缺口恒等式和 GKS，原有序 Gaussian 目标对满足
 
 \[
 P_{\rm full}\{x\in K\ \text{或}\ y\in K\}\le\delta_R.
 \]
 
-在乘未来事件前先使用 [CGN](../work/ns-capped-target-neighbourhood-error.md) 的原逐样本 cap，得到
+在乘未来事件前先使用 [CGN](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-capped-target-neighbourhood-error.md) 的原逐样本 cap，得到
 
 \[
 H_{\rm Far}(c_{\rm FPC}a_{\rm path})
@@ -103,7 +103,7 @@ f_{\rm inv}=\frac{2^{d_\Gamma}}{\vartheta_\Gamma}
 
 ## 3. PRJ：投影到完整原电流，支付共同子测度
 
-正文：[原第一色投影 attachment](../work/ns-original-first-current-projected-attachment.md)，来源：[PRJ 记录](../input/sources/ns-original-first-current-projected-attachment.json)。
+正文：[原第一色投影 attachment](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-first-current-projected-attachment.md)，来源：[PRJ 记录](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-original-first-current-projected-attachment.json)。
 
 此处在 post-answer 图 \(D\) 工作。\(A\) 是真实 heavy 第一色源，\(C\) 是独立辅助测试源；真实第二色源仍单独保留。令 \(P=g_D(A)g_D(C)\)、\(Q<P\)、\(r=Q/P\)。SAG 的有限正 mismatch 测度满足 \(H1=J_0\le3\)。
 
@@ -136,9 +136,9 @@ d\mathsf E_X=(d_X-1)_+\,d\mathsf M_R.
 b_R(L)=\min\{1,16(2L+3)^3\delta_R\}.
 \]
 
-最大性仅针对这两个已经指定的物理测度。原 [PAK](../work/ns-post-answer-allocation-original-completion.md) 的已付 attachment 测度包含于 \(\mathsf P_C\)，所得增益 \(G_R\) 满足 \(0\le G_R\le\Lambda_Rb_R(L)\) 及 \(U_{\rm RN}-E_C=G_R\)；尚无正增益下界。
+最大性仅针对这两个已经指定的物理测度。原 [PAK](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-post-answer-allocation-original-completion.md) 的已付 attachment 测度包含于 \(\mathsf P_C\)，所得增益 \(G_R\) 满足 \(0\le G_R\le\Lambda_Rb_R(L)\) 及 \(U_{\rm RN}-E_C=G_R\)；尚无正增益下界。
 
-普通 no-hit 项保留完整源系数后满足 \(H(z)\le t^{-2}\ell_R\)。[SAG](../work/ns-signed-allocation-gap.md) 给出
+普通 no-hit 项保留完整源系数后满足 \(H(z)\le t^{-2}\ell_R\)。[SAG](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-signed-allocation-gap.md) 给出
 
 \[
 H\!\left[f_L|\omega(1-\varpi)-c_{\rm PRJ}|\right]
@@ -165,7 +165,7 @@ H\!\left[f_L|\omega(1-\varpi)-c_{\rm PRJ}|\right]
 
 ## 4. 审稿、来源与极限顺序
 
-[新完整独立审稿](../work/review-p51-path-retention-and-projected-attachment.md) 和 [审稿记录](../input/peer-audits/p51-proof-review.json) 对四件精确冻结目标给出 PASS：FPC 正文 440 LF、来源 626 LF；PRJ 正文 477 LF、来源 704 LF。53 组分析核验分为 FPC25、PRJ25、共同边界3，无必需数学修补或开放审稿 blocker。
+[新完整独立审稿](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p51-path-retention-and-projected-attachment.md) 和 [审稿记录](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p51-proof-review.json) 对四件精确冻结目标给出 PASS：FPC 正文 440 LF、来源 626 LF；PRJ 正文 477 LF、来源 704 LF。53 组分析核验分为 FPC25、PRJ25、共同边界3，无必需数学修补或开放审稿 blocker。
 
 root 与两名研究贡献者属于作者侧；唯一独立审稿者没有提供候选或数学修补。17 项声明源身份、2 项作者绑定和1项 canonical 同字节副本共20项元数据核对，另有18项历史文件保留检查。这些核对、作者阅读和旧审稿均不增加独立审阅票。
 
@@ -185,7 +185,7 @@ P50 的 SIE 选尺度初始 overlap 与 peer334 B43 报告继续按实际读取�
 
 接下来的同路线工作是对输入依赖逆留色核作真实第一电流计数汇总，并估计 \(E_K\) 超额的实际 source/connection 结构。P52 后续作者稿须接受另外一次完整独立审查，不是本批四目标的一部分。原 fixed-\(L\)、不改参考律的 original-plane fine-count KL 仍是唯一 challenger；没有新增第三路线或假设菜单。
 
-全部来源、历史原字节和接续信息见 [P51 总记录](../input/sources/p51-path-retention-and-projected-attachment.json)。原场存在性、唯一性、非高斯性与完整共形协变并未由局部费用恒等式自动得出。
+全部来源、历史原字节和接续信息见 [P51 总记录](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/p51-path-retention-and-projected-attachment.json)。原场存在性、唯一性、非高斯性与完整共形协变并未由局部费用恒等式自动得出。
 
 ## 6. 结构核验与发布
 
@@ -193,20 +193,20 @@ P50 的 SIE 选尺度初始 overlap 与 peer334 B43 报告继续按实际读取�
 
 ### 已发生的内容提交与完整回读
 
-内容提交 [b4f213f7167015cd4c1fa2ab9bbfd185f052b34a](https://github.com/ACACIA0047/ising-model/commit/b4f213f7167015cd4c1fa2ab9bbfd185f052b34a) 已于 2026-10-09T14:31:18Z 使用实际 parent 09b72d80afc5896c0cdaf5c8d82509468373d1f0、expected-head 与 force:false 一次成功更新远端 main；tree 为 895f8cb6706fe089ba42136ac3ca87518e5678a8。随后于 2026-10-09 14:32:37 UTC 完成不可变回读。
+内容提交 [b4f213f7167015cd4c1fa2ab9bbfd185f052b34a](https://github.com/TheorySwampland/ising-model/commit/b4f213f7167015cd4c1fa2ab9bbfd185f052b34a) 已于 2026-10-09T14:31:18Z 使用实际 parent 09b72d80afc5896c0cdaf5c8d82509468373d1f0、expected-head 与 force:false 一次成功更新远端 main；tree 为 895f8cb6706fe089ba42136ac3ca87518e5678a8。随后于 2026-10-09 14:32:37 UTC 完成不可变回读。
 
 14 个改变文件的全部 UTF8 正文与 blob 均精确匹配；其中 9 个新增，零删除、零目录外叶变化。完整父子树 15,430→15,439 项的 SHA／type／mode 逐项核对，差异精确限于本 unit 的预期文件及7个必要祖先 tree。内容 parent 保留 P50 回执以来其他 unit 的 378 项叶变化。新 own subtree 为 9568e1f4d5df0591a7d0a82210cdddab978d5032，1,435 个 canonical 文件相对该提交再打包为零差异。
 
 四件冻结作者目标与最终非作者审稿／账本均按原字节保留。历史 pending、读取范围和来源归属不改写。采用仅限本批53组新独审核定的 FPC 留色点命中子费用、PRJ 物理共同子测度与单次普通预算 L1 比较。零留色核、完整逆评分、投影超额和 nonattachment 仍未付清；P52 后续工作没有自动采用。
 
-当前回执只记录上述已经发生的内容发布和核验，自身承载提交与回读在实际发生后另记，不预填未来 hash。见[机器回执](ns-path-retention-and-projected-attachment-2026-10-09.json)。原始 O1–O5 全部开放。
+当前回执只记录上述已经发生的内容发布和核验，自身承载提交与回读在实际发生后另记，不预填未来 hash。见[机器回执](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.json)。原始 O1–O5 全部开放。
 
 
 ## 7. P51 回执之后的实际接续记录
 
 此节仅记录后续已发生事实与尚未完成的步骤，不采纳 P52/P53 新数学结论。P51 的冻结正文、来源、完整独审和注册结论均保持原状。
 
-P51 回执 [c689fbf6](https://github.com/ACACIA0047/ising-model/commit/c689fbf6fd52e248f6957b743cfca9bd8c42d070) 已于 2026-10-09T14:34:27Z 提交，parent 为本批内容 b4f213f7。2026-10-09 14:35:22 UTC 完成4个改变文件的全部 UTF8/blob 回读、完整15,439项父子树 SHA/type/mode 检查，以及1,435个本 unit 文件的零差异再打包。此前内容与回执的 expected-head、force=false 更新均一次成功。
+P51 回执 [c689fbf6](https://github.com/TheorySwampland/ising-model/commit/c689fbf6fd52e248f6957b743cfca9bd8c42d070) 已于 2026-10-09T14:34:27Z 提交，parent 为本批内容 b4f213f7。2026-10-09 14:35:22 UTC 完成4个改变文件的全部 UTF8/blob 回读、完整15,439项父子树 SHA/type/mode 检查，以及1,435个本 unit 文件的零差异再打包。此前内容与回执的 expected-head、force=false 更新均一次成功。
 
 之后执行服务返回 409 environment_offline / Environment is not connected。P52 最终审稿的首次写入和最后最小只读探测均在创建进程前失败，没有发生新终审文件的保存或保存后回读。GitHub 连接仍可使用；这次接续记录通过该连接保存。此为执行环境故障，不是审批拒绝。
 
@@ -312,8 +312,8 @@ cross/failure 分解只付有限的二元标记熵，零质量分支不归一化
 
 Root 在发布前全文读了 SUI 252 LF及其107 LF审稿、SNC-v2 177 LF及其79 LF审稿。SUI 的两行发布 wrapper 剥离后与其审稿所绑定的250 LF冻结作者稿逐字同身份。另直接读了 ADC v4 Appendix A.3 的轴向谱表示及其所展示的有限管证明，只取单点 transverse test。新读来源用于明确归属和后续接口，没有改写 P53 冻结稿或把这些旧审稿增加为 P53 的独立票。
 
-- [SUI 主稿及明确的尺度、矩范围](https://github.com/ACACIA0047/ising-model/blob/1c3a6cbe255be6c3823fcbd6295b958ee398ffc3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/initial-gaussian-likelihood-moments-on-positive-density-scales.md)
-- [SNC-v2 及其原始有界响应接口](https://github.com/ACACIA0047/ising-model/blob/2468e9062e999a97f9db1f9009a05db08338ca61/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-initial-excess-and-original-late-cost.md)
+- [SUI 主稿及明确的尺度、矩范围](https://github.com/TheorySwampland/ising-model/blob/1c3a6cbe255be6c3823fcbd6295b958ee398ffc3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/initial-gaussian-likelihood-moments-on-positive-density-scales.md)
+- [SNC-v2 及其原始有界响应接口](https://github.com/TheorySwampland/ising-model/blob/2468e9062e999a97f9db1f9009a05db08338ca61/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-initial-excess-and-original-late-cost.md)
 - [ADC v4 的所用原始输入](https://arxiv.org/html/1912.07973v4)
 - [DCT v3 的临界有限集输入](https://arxiv.org/pdf/1502.03050v3)
 
@@ -323,7 +323,7 @@ Root 在发布前全文读了 SUI 252 LF及其107 LF审稿、SNC-v2 177 LF及其
 
 原始 NS stopped capture/source-response 继续作为唯一主路，固定 \(L\)、不变参照的原平面 fine-count KL 继续作为唯一不同 challenger。P54 的尺度转移和 P55 的有限查询费用在各自新审通过前均不在本节提前采用。
 
-此前实际检查点已发布为 [13f43115](https://github.com/ACACIA0047/ising-model/commit/13f43115dbbd07afcdcc68eaa1a04f1192674067)，其两件全文、blob及完整父子树于15:05:24 UTC核准。该真实回执已经纳入本次 JSON。当前预发布只读核对以c1ecca5b为父状态：本 unit 的1435件正式文件仍与该检查点相同，之后472项 peer 叶变化保持在新父树中。此次拟写范围仍恰为本 output 的 MD/JSON 两件；新提交的实际回读结果只在操作发生并核验后记录。
+此前实际检查点已发布为 [13f43115](https://github.com/TheorySwampland/ising-model/commit/13f43115dbbd07afcdcc68eaa1a04f1192674067)，其两件全文、blob及完整父子树于15:05:24 UTC核准。该真实回执已经纳入本次 JSON。当前预发布只读核对以c1ecca5b为父状态：本 unit 的1435件正式文件仍与该检查点相同，之后472项 peer 叶变化保持在新父树中。此次拟写范围仍恰为本 output 的 MD/JSON 两件；新提交的实际回读结果只在操作发生并核验后记录。
 
 ## 9. P54：同一实际末次记录区间的四次幂缺陷比较
 
@@ -347,8 +347,8 @@ P54 最终 v3（276 LF，含来源账）已完成**一个完整非作者新审�
 
 常数一的全正实数方差六次幂、缺陷十二次幂、四点共同平移分子三次幂以及一般反向九/七次幂，均已由 **3.3.5 的 GW4、GW10–14** 给出；P54 v3 明确按已有机制重证。其一般窗口/记录缺口问题也已有 GW15–19 的表述。Root 直接读了所用短证明、归一化和对应审稿范围；最终新审另完成了 GW 主稿1018 LF及旧审稿189 LF全读。各自阅读范围分别记账，旧 GW 的 PASS 不计作 P54 新票。
 
-- [GW 原证明与明确的原始尺度域](https://github.com/ACACIA0047/ising-model/blob/2b1af5fde9312997a3d5032061f80518014943d8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/growing-scale-defect-propagation.md)
-- [GW 原审稿及所绑定的 v2](https://github.com/ACACIA0047/ising-model/blob/2b1af5fde9312997a3d5032061f80518014943d8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-growing-scale-defect-propagation.md)
+- [GW 原证明与明确的原始尺度域](https://github.com/TheorySwampland/ising-model/blob/2b1af5fde9312997a3d5032061f80518014943d8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/growing-scale-defect-propagation.md)
+- [GW 原审稿及所绑定的 v2](https://github.com/TheorySwampland/ising-model/blob/2b1af5fde9312997a3d5032061f80518014943d8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-growing-scale-defect-propagation.md)
 
 由本稿使用的线性下增长与二次上增长，目前只得到
 \[
@@ -372,7 +372,7 @@ P54 最终 v3（276 LF，含来源账）已完成**一个完整非作者新审�
 
 P53/P54 所得是选定尺度上的初始信息比较和标量转移界。接下来的工作继续针对原始 \(P/\mathsf H\) 的物理 attachment 与 retained-response 费用，尤其查询索引已大、Gaussian 加权时钟仍小的中段；进一步初始矩、标量构造或另选尺度集不能代替这个付款。P55、P56 在本节仍未提前采用。
 
-P53 的实际提交 [ab0810cb](https://github.com/ACACIA0047/ising-model/commit/ab0810cb7fc809063e09eac4687c1f383a82cbab) 已于15:38:16 UTC完成两文件全文和完整父子树核验，472项并发 peer 叶改动全部保留；其真实回执现在已纳入 JSON。本批仍仅使用原有两件 output，正式索引整合等待实际文件维护门恢复。**O1–O5 全部保持 OPEN。**
+P53 的实际提交 [ab0810cb](https://github.com/TheorySwampland/ising-model/commit/ab0810cb7fc809063e09eac4687c1f383a82cbab) 已于15:38:16 UTC完成两文件全文和完整父子树核验，472项并发 peer 叶改动全部保留；其真实回执现在已纳入 JSON。本批仍仅使用原有两件 output，正式索引整合等待实际文件维护门恢复。**O1–O5 全部保持 OPEN。**
 
 ## 10. P55：实际完整 current 上的有限查询付款
 
@@ -461,8 +461,8 @@ PAK 已有 allocation fraction 和无限累计未付的说明；SAG 已有带源
 
 本批也完成了对并发成果的有界只读核对。Root 亲自全文读了以下四件，共675 LF，逐件绑定1fb99908的不可变版本：
 
-- [3.3.3 SRP-v2：同一选择集的保留前缀](https://github.com/ACACIA0047/ising-model/blob/1fb99908b04c69c68ff083776abdfa4c26db736d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-scale-high-correlation-and-retained-prefixes.md)及其[完整审稿](https://github.com/ACACIA0047/ising-model/blob/1fb99908b04c69c68ff083776abdfa4c26db736d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-selected-scale-high-correlation-and-retained-prefixes.md)。
-- [3.3.4 加权首次命中与窗口覆盖](https://github.com/ACACIA0047/ising-model/blob/1fb99908b04c69c68ff083776abdfa4c26db736d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/weighted-first-hit-and-window-coverage.md)及其[完整审稿](https://github.com/ACACIA0047/ising-model/blob/1fb99908b04c69c68ff083776abdfa4c26db736d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-weighted-first-hit-and-window-coverage.md)。
+- [3.3.3 SRP-v2：同一选择集的保留前缀](https://github.com/TheorySwampland/ising-model/blob/1fb99908b04c69c68ff083776abdfa4c26db736d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-scale-high-correlation-and-retained-prefixes.md)及其[完整审稿](https://github.com/TheorySwampland/ising-model/blob/1fb99908b04c69c68ff083776abdfa4c26db736d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-selected-scale-high-correlation-and-retained-prefixes.md)。
+- [3.3.4 加权首次命中与窗口覆盖](https://github.com/TheorySwampland/ising-model/blob/1fb99908b04c69c68ff083776abdfa4c26db736d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/weighted-first-hit-and-window-coverage.md)及其[完整审稿](https://github.com/TheorySwampland/ising-model/blob/1fb99908b04c69c68ff083776abdfa4c26db736d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-weighted-first-hit-and-window-coverage.md)。
 
 SRP 已在同一 SD 选择集和同一 SIE 有界初始事件上支付 SNC 留下的 mark-mask 费用，并给出保留响应、辅助最小命中及既有时钟/空间定位。此前 BRM381 候选中的主要保留窗口推论由此已有来源，本 unit 不再把它冻结、送审或提交为新的 P56 定理。SRP 明确保留额外 Far 条件的费用，也没有把辅助 \(I_\chi/LH\) 的正质量识别为这里的物理 attachment 或 native 正下界。
 
@@ -470,7 +470,7 @@ SRP 已在同一 SD 选择集和同一 SIE 有界初始事件上支付 SNC 留�
 
 接下来的研究继续控制上框中的实际费用，检验保持原始完成测度的逐查询耦合和 remaining-current 几何。新探索尚未形成被采用的定理。原始 NS stopped capture/source-response 仍为唯一主路，固定 \(L\)、不变参照的原平面 fine-count KL 仍为唯一不同 challenger；**O1–O5 全部保持 OPEN。**
 
-P54 的实际提交 [77453009](https://github.com/ACACIA0047/ising-model/commit/774530093802677e08d492c5ec25f0545c382bdd) 已于15:48:44 UTC核准两文件全文及完整父子树；166项并发 peer 叶变化全部保留。该实际回执现已纳入 JSON。本批继续只更新原有两件 output；执行环境仍离线，实际文件维护门尚未运行，正式文件集/计划索引整合保持待办。P52 未交付的作者目标与旧审查也仍未被采用。
+P54 的实际提交 [77453009](https://github.com/TheorySwampland/ising-model/commit/774530093802677e08d492c5ec25f0545c382bdd) 已于15:48:44 UTC核准两文件全文及完整父子树；166项并发 peer 叶变化全部保留。该实际回执现已纳入 JSON。本批继续只更新原有两件 output；执行环境仍离线，实际文件维护门尚未运行，正式文件集/计划索引整合保持待办。P52 未交付的作者目标与旧审查也仍未被采用。
 
 ## 11. P56：原目标边界的分裂费用（2026-10-11 接续）
 

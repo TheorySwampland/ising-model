@@ -4,9 +4,9 @@
 
 ## 1. 真实接续点及原目标
 
-第 31 批研究已发表于 [bae798f309b56403f8fbdd27db9fb68f01830757](https://github.com/ACACIA0047/ising-model/commit/bae798f309b56403f8fbdd27db9fb68f01830757)，实际父 d644833256279f9ba6697932b6be90ba5f07629c；33 项改动为27新叶与6导航，8,985个未选旧叶保持 mode/type/blob。33份远端原始完整正文共1,896,697B全部与冻结文件及五身份一致。
+第 31 批研究已发表于 [bae798f309b56403f8fbdd27db9fb68f01830757](https://github.com/TheorySwampland/ising-model/commit/bae798f309b56403f8fbdd27db9fb68f01830757)，实际父 d644833256279f9ba6697932b6be90ba5f07629c；33 项改动为27新叶与6导航，8,985个未选旧叶保持 mode/type/blob。33份远端原始完整正文共1,896,697B全部与冻结文件及五身份一致。
 
-独立回执 [6125082d7e829cd1faccd38b4f67b3a95eccb8d2](https://github.com/ACACIA0047/ising-model/commit/6125082d7e829cd1faccd38b4f67b3a95eccb8d2) 的实际父为上述研究提交，39,967B/800LF原始完整正文同样核准；其9,018个旧叶全部保持不变。此处不假定有任何未发布的旧会话成果。
+独立回执 [6125082d7e829cd1faccd38b4f67b3a95eccb8d2](https://github.com/TheorySwampland/ising-model/commit/6125082d7e829cd1faccd38b4f67b3a95eccb8d2) 的实际父为上述研究提交，39,967B/800LF原始完整正文同样核准；其9,018个旧叶全部保持不变。此处不假定有任何未发布的旧会话成果。
 
 本批在回执完成后另取 main，固定为6125082d7e829cd1faccd38b4f67b3a95eccb8d2，tree为5de5c1ad9fa2d741022d627a8d89c5c261655e9a，recursive tree明确未截断。共有9,019个非目录叶、13个现有unit、own642叶。639个物化文件与远端blob一致；3个原remote-only文件由完整base tree保留，不因本地缺少它们而删除。
 

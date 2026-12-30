@@ -2,7 +2,7 @@
 
 Unit：**Ising 3.3.8**。日期：2026-10-12 UTC。
 本次接续的初始远端 main 为
-[`e2b23524f92a8807ac1993f75d6ca8f174e81fa8`](https://github.com/ACACIA0047/ising-model/commit/e2b23524f92a8807ac1993f75d6ca8f174e81fa8)。
+[`e2b23524f92a8807ac1993f75d6ca8f174e81fa8`](https://github.com/TheorySwampland/ising-model/commit/e2b23524f92a8807ac1993f75d6ca8f174e81fa8)。
 本 unit 在该快照下最后的发布记录仍为 `a8dfbdf5`；旧会话未提交内容不作为输入。
 
 **原始联合命题保持 OPEN。本批获得实际临界／次临界模型之间的定量谱比较，
@@ -58,7 +58,7 @@ Schwinger 核、\(S_2(x,y)=|x-y|^{-2\Delta}\)，并对全部允许的有限像 M
 三份审计都区分实际正文、导航报告、审查范围与外部祖先。本批的直接数学前件
 主要仍来自本 unit 已保存的 HC/OE；其他 unit 的状态用于去重和选路。
 
-发布前另在 [`2a9b9ecd`](https://github.com/ACACIA0047/ising-model/commit/2a9b9ecdc6beac08f1381fe39676c4357a057a30)
+发布前另在 [`2a9b9ecd`](https://github.com/TheorySwampland/ising-model/commit/2a9b9ecdc6beac08f1381fe39676c4357a057a30)
 完整摄取 3.3.6 B23 的 SL、HS 及两份独立审查，见
 [并发振幅摄取](../msg/concurrent-amplitude-intake-batch-15.md)。原模型新增正
 susceptibility amplitude limsup；只有再假设该 limsup 有限，才得到全尺度

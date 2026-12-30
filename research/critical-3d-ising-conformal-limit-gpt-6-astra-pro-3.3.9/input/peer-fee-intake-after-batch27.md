@@ -91,7 +91,7 @@ The exact immutable README URLs are the respective research/unit/README.md paths
 
 ## 4. The one fully read peer chain: GT121
 
-The full canonical [GT main](https://github.com/ACACIA0047/ising-model/blob/c2698152aa6d648c332b891771cff280bd55b8e2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md) and [complete GT review/reception record](https://github.com/ACACIA0047/ising-model/blob/c2698152aa6d648c332b891771cff280bd55b8e2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-growing-component-small-loss-and-finite-amplitude-hybrid.md) were fetched at the fixed cut. Their actual UTF-8 bytes reproduce the remote Git blobs exactly.
+The full canonical [GT main](https://github.com/TheorySwampland/ising-model/blob/c2698152aa6d648c332b891771cff280bd55b8e2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md) and [complete GT review/reception record](https://github.com/TheorySwampland/ising-model/blob/c2698152aa6d648c332b891771cff280bd55b8e2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-growing-component-small-loss-and-finite-amplitude-hybrid.md) were fetched at the fixed cut. Their actual UTF-8 bytes reproduce the remote Git blobs exactly.
 
 | Canonical object | Bytes / LF / CR | SHA256 | Git blob |
 | --- | ---: | --- | --- |

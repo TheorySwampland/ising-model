@@ -1,6 +1,6 @@
 # Complete nonauthor review of FWQ: full-target linear squares in finite source windows
 
-Publication navigation: [FWQ batch report](../output/continuation-full-predictor-window-moments-2026-10-09.md) · [reviewed main](full-target-linear-square-in-logarithmic-windows.md) · [four exact frozen originals](../input/full-predictor-window-intake/frozen-manuscripts.json). Only this navigation was added; frozen author/reviewer text and historical status remain unchanged.
+Publication navigation: [FWQ batch report](../../../../output/continuation-full-predictor-window-moments-2026-10-09.md) · [reviewed main](../../../../work/full-target-linear-square-in-logarithmic-windows.md) · [four exact frozen originals](../../../full-predictor-window-intake/frozen-manuscripts.json). Only this navigation was added; frozen author/reviewer text and historical status remain unchanged.
 
 Ising 3.3.3. Reviewer: retained_profile_continuation. 2026-10-09 UTC. Verdict: **PASS; mandatory mathematical corrections 0, mandatory scope/normalization/limit corrections 0.** This review independently reconstructs FWQ1–24 and every unnumbered claim at the stated original-law and conditional-SQ scope. It supplies one FWQ review and no new review vote on any ancestor.
 

@@ -272,7 +272,7 @@ CFK 的耦合与临界完整组件前提通过已完整读的 BCR／BCO 主文�
 
 独立完整审查应核 FCL1–16 及全部未编号论证，尤其全格点／有限外箱边界区别、等周常数、有限细分至多 \(n-1\) 步、覆盖与完整分量包含关系、并集边界、无序 pair 计数、真实 \(T_h\) 条件法、两次原权重矩、零质量及严格尺度量词。原实际大边界 pair 质量、宏观正响应、native conversion、非高斯纯幂唯一共形极限均未解决。原题 **OPEN**。
 
-[BCR]: sources/BCR-main.md
-[BCR-R]: sources/BCR-review.md
-[BCO]: sources/BCO-main.md
-[BCO-R]: sources/BCO-review.md
+[BCR]: ../sources/BCR-main.md
+[BCR-R]: ../sources/BCR-review.md
+[BCO]: ../sources/BCO-main.md
+[BCO-R]: ../sources/BCO-review.md

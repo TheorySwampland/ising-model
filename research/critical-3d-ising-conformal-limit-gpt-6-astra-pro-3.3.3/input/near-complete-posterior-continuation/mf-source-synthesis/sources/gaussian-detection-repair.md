@@ -29,7 +29,7 @@ Take ten occurrences of one fair Ising spin. Every even actual moment and every 
 \]
 This is also the marginal of one site in the actual zero-field model. It is not an asymptotic or numerical approximation.
 
-The fixed peer [Lee–Yang repair](https://github.com/ACACIA0047/ising-model/blob/cbe0bb2ceec0f08211b822f3b43bbfef2e80d784/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md), read in full after the discrepancy was found, already records this failure and a distinct-source version. For completeness the latter has a short direct verification. Use all ten distinct vertices of a free path with \(\tanh K=255/256=t\). Each Wick pairing contributes at least \(t^{45}\), since it contains five distances of at most nine. The right side of (F1) is at most 630, whereas
+The fixed peer [Lee–Yang repair](https://github.com/TheorySwampland/ising-model/blob/cbe0bb2ceec0f08211b822f3b43bbfef2e80d784/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md), read in full after the discrepancy was found, already records this failure and a distinct-source version. For completeness the latter has a short direct verification. Use all ten distinct vertices of a free path with \(\tanh K=255/256=t\). Each Wick pairing contributes at least \(t^{45}\), since it contains five distances of at most nine. The right side of (F1) is at most 630, whereas
 \[
  W_{10}-S_{10}\ge945t^{45}-1
  \ge945(1-45/256)-1=\frac{199139}{256}>630.
@@ -123,11 +123,11 @@ The component of \(x_1\) in the first current contains another source; adding a 
  S_{2m}\le\sum_{j=2}^{2m}G_{1j}S_{2m-2}^{\widehat{1j}}.
  \tag{4.2}
 \]
-GKS gives nonnegative factors, and induction proves \(0\le S_{2m}\le W_{2m}\). The repeated-mark leaf construction preserves a common factor in every term of (4.2), so the same bound holds for all labelled occurrences. This also follows from the explicitly reconstructed stronger pair recursion in [contact-removal.md](contact-removal.md), §1.
+GKS gives nonnegative factors, and induction proves \(0\le S_{2m}\le W_{2m}\). The repeated-mark leaf construction preserves a common factor in every term of (4.2), so the same bound holds for all labelled occurrences. This also follows from the explicitly reconstructed stronger pair recursion in [contact-removal.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-removal.md), §1.
 
 Thus the positive tempered measure
 \(\mathsf D_{2m,P}=\mathsf W_{2m,P}-\mathsf S_{2m,P}\)
-constructed in [schwinger-measure.md](schwinger-measure.md), §3, is unaffected by withdrawal of (F1).
+constructed in [schwinger-measure.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/schwinger-measure.md), §3, is unaffected by withdrawal of (F1).
 
 ## 5. Pass to the actual infinite state and actual field subsequences
 

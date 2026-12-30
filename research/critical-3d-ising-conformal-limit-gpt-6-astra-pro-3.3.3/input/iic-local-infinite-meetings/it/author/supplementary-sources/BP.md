@@ -2,7 +2,7 @@
 
 Written 2026-10-06. A deterministic window turns the adjacent-root source score into an explicit ratio of two finite current partitions. This ratio depends only on the crossing-edge parity, is bounded independently of the window size, and is the conditional expectation of every factorial Palm weight of an internal walk joining the two roots. Under the actual critical source-current IIC, its centered version is a spatial reverse martingale and converges to zero in \(L^2\). The proof uses the established current exterior mixing theorem, without a tail-triviality or one-endedness assumption.
 
-The general idea of projecting an occupation score onto an exterior sigma field is already present in [port-buffer-occupation-response.md](port-buffer-occupation-response.md), equations (5)–(6). The finite exterior atom factorization is also already used, for an even source insertion against vacuum, in [review-deterministic-window-augmentation-modulus.md](review-deterministic-window-augmentation-modulus.md), equations (R4)–(R6). The arbitrary-walk factorial identity comes from [current-endpoint-response.md](current-endpoint-response.md), equations (5)–(6), and is developed further in [root-source-palm-and-spatial-obstruction.md](root-source-palm-and-spatial-obstruction.md). The additions here are the explicit odd-boundary likelihood, its common bounded projection for all internal walks, the resulting exact IIC exterior TV and square-function identities, and a finite-boundary absolute-continuity budget. This is a comparison with the unit's existing results, not a claim of literature priority.
+The general idea of projecting an occupation score onto an exterior sigma field is already present in [port-buffer-occupation-response.md](../../../../../work/port-buffer-occupation-response.md), equations (5)–(6). The finite exterior atom factorization is also already used, for an even source insertion against vacuum, in [review-deterministic-window-augmentation-modulus.md](../../../../../work/review-deterministic-window-augmentation-modulus.md), equations (R4)–(R6). The arbitrary-walk factorial identity comes from [current-endpoint-response.md](../../../../../work/current-endpoint-response.md), equations (5)–(6), and is developed further in [root-source-palm-and-spatial-obstruction.md](../../../../../work/root-source-palm-and-spatial-obstruction.md). The additions here are the explicit odd-boundary likelihood, its common bounded projection for all internal walks, the resulting exact IIC exterior TV and square-function identities, and a finite-boundary absolute-continuity budget. This is a comparison with the unit's existing results, not a claim of literature priority.
 
 The last budget locates a remaining spatial input. It does not prove a first-order source derivative, an effective mixing rate, or any part of the full conformal-limit assertion. The surface-tree construction giving the area exponent in §7 was supplied by the root investigator and independently checked here.
 
@@ -232,7 +232,7 @@ E_{\mu_{A_u}^G}[W_k\mid\mathcal F_W^{\mathrm{out}}]
 
 Thus the normalized Palm weight \(W_k/r_P\), after forgetting the internal window, has exactly the same density as (14). For \(k=\mathbf1_e\), this proves the second identity in (15).
 
-Raw deterministic Palm paths can have exponentially large second moments; the exact expansion and the earlier obstruction are recorded in [root-source-palm-and-spatial-obstruction.md](root-source-palm-and-spatial-obstruction.md), §5. In contrast, their common conditional expectation in (19) always lies in \([t,t^{-1}]\). Conditional averaging removes that specific dependence on path length:
+Raw deterministic Palm paths can have exponentially large second moments; the exact expansion and the earlier obstruction are recorded in [root-source-palm-and-spatial-obstruction.md](../../../../../work/root-source-palm-and-spatial-obstruction.md), §5. In contrast, their common conditional expectation in (19) always lies in \([t,t^{-1}]\). Conditional averaging removes that specific dependence on path length:
 
 \[
 E\left[\bigl(E[W_k\mid\mathcal F_W^{\mathrm{out}}]\bigr)^2\right]
@@ -253,7 +253,7 @@ The mixture is integrable because its conditional mean is bounded. Equation (21)
 
 ## 4. Conditional laws and likelihoods in the actual critical IIC
 
-From here on, take the critical free nearest-neighbor model on \(\mathbb Z^3\), with \(J_f=\beta_c=J\) and \(t=\tanh J\). For fixed finite sources, \(\mu_A\) denotes the prescribed free-exhaustion law. Let \(\mu_{x\infty}\) be the current IIC of [Panis, arXiv:2406.15243v1, Theorem 3.1](https://arxiv.org/html/2406.15243v1#S3). The input established in [local-odd-cluster-source-channel.md](local-odd-cluster-source-channel.md), equations (6), (28), and (35a), is that, for every fixed finite edge set \(D\) and odd \(k\),
+From here on, take the critical free nearest-neighbor model on \(\mathbb Z^3\), with \(J_f=\beta_c=J\) and \(t=\tanh J\). For fixed finite sources, \(\mu_A\) denotes the prescribed free-exhaustion law. Let \(\mu_{x\infty}\) be the current IIC of [Panis, arXiv:2406.15243v1, Theorem 3.1](https://arxiv.org/html/2406.15243v1#S3). The input established in local-odd-cluster-source-channel.md, equations (6), (28), and (35a), is that, for every fixed finite edge set \(D\) and odd \(k\),
 
 \[
 \sup_{\substack{|P|=k\\P\cap\Lambda_m=\varnothing}}
@@ -414,7 +414,7 @@ H_0&=\sum_{j=0}^{L-1}D_j+H_L,\\
 \tag{31}
 \]
 
-If \(W_0=\{u,w\}\) in the nearest-neighbor lattice, its only internal edge is \(e\), so \(H_0=\xi_e\). The one-edge IIC law from [root-source-palm-and-spatial-obstruction.md](root-source-palm-and-spatial-obstruction.md), §3, is \(\operatorname{Poisson}(J)\). Its odd-parity probability is \(t/(1+t)\), giving
+If \(W_0=\{u,w\}\) in the nearest-neighbor lattice, its only internal edge is \(e\), so \(H_0=\xi_e\). The one-edge IIC law from [root-source-palm-and-spatial-obstruction.md](../../../../../work/root-source-palm-and-spatial-obstruction.md), §3, is \(\operatorname{Poisson}(J)\). Its odd-parity probability is \(t/(1+t)\), giving
 
 \[
 E_{\mu_{u\infty}}\xi_e^2

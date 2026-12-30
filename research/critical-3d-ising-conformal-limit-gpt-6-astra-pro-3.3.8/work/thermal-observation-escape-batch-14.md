@@ -34,7 +34,7 @@ The specific source chain is:
 | --- | --- |
 | Positive critical axis Stieltjes transform and variance comparison | [HC](homogeneous-cooling-window-batch-13.md), HC6, HC10--12. These give \(S_c(N^{-2})\asymp C_N\), \(A_N^2\asymp N^3C_N\), and the actual bulk Fourier envelope. |
 | Homogeneous variance stability | HC17, HC20, used only to state what is preserved by \((\beta_c-\beta)C_N\to0\). |
-| Subcritical response and legitimate infinite sums | [plain-3 native-scale-comparison.md](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md), (20)--(29). Root completely read this 353-LF version, Git blob `7db1748327847662e001bc7c4babf0a05b32af74`. The scalar inequality needed here is also derived below. |
+| Subcritical response and legitimate infinite sums | [plain-3 native-scale-comparison.md](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md), (20)--(29). Root completely read this 353-LF version, Git blob `7db1748327847662e001bc7c4babf0a05b32af74`. The scalar inequality needed here is also derived below. |
 | Hilbert realization of the actual field | [TC](thermal-field-coupling-batch-13.md), TC15--19: the Hermite Hilbert space and the polynomial envelope for point evaluations. No new spin coupling is needed here. |
 | Moment upper bound | The already adopted zero-field ferromagnetic Wick domination for positive spin sources, with absolute-value domination of signed coefficients. |
 

@@ -8,7 +8,7 @@ Unit：Ising 3.3.9。对照分支：cluster_tensor。日期：2026-10-09，Asia/
 
 **a001459d35231f05e4138666ceb04658f157270c**
 
-完整只读了 [work/cluster-compensation.md](https://github.com/ACACIA0047/ising-model/blob/a001459d35231f05e4138666ceb04658f157270c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-compensation.md)。该稿所在研究提交为 cf5a6bf17b80cf14e5503967a5e59f090b0073cd。实际对象为：
+完整只读了 [work/cluster-compensation.md](https://github.com/TheorySwampland/ising-model/blob/a001459d35231f05e4138666ceb04658f157270c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-compensation.md)。该稿所在研究提交为 cf5a6bf17b80cf14e5503967a5e59f090b0073cd。实际对象为：
 
 | 项目 | 值 |
 |---|---|

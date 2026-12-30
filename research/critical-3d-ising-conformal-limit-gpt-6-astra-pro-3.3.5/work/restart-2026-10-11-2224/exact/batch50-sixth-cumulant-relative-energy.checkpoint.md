@@ -71,9 +71,9 @@ This comparison includes every unobserved positive source coefficient in the upp
 
 ## 2. The previously adopted fourth-order input also signs \(H\)
 
-The external input is the \(k=2\) case of Camia--Jiang--Newman, [Theorem 1](https://arxiv.org/html/2207.12247v2): in a finite zero-field ferromagnetic pair model, \(-\kappa_4\) is nondecreasing in every coupling, with repeated physical pins expressly allowed. This is the same premise already adopted in [HM6--7](gram-component-second-moment.md). Only the defining finite model and this theorem's \(k=2\) consequence are used here.
+The external input is the \(k=2\) case of Camia--Jiang--Newman, [Theorem 1](https://arxiv.org/html/2207.12247v2): in a finite zero-field ferromagnetic pair model, \(-\kappa_4\) is nondecreasing in every coupling, with repeated physical pins expressly allowed. This is the same premise already adopted in [HM6--7](../../gram-component-second-moment.md). Only the defining finite model and this theorem's \(k=2\) consequence are used here.
 
-For completeness retain the original root representation from [RP1--3](root-pair-posterior-budget.md). Normalize the finite partitions by
+For completeness retain the original root representation from [RP1--3](../../root-pair-posterior-budget.md). Normalize the finite partitions by
 \[
  Z_U(h)=2^{-|U|}\sum_{\sigma_U}
  \exp\{\sum_{e\subset U}J_e\sigma_e+\sum_{i\in U}h_i\sigma_i\},

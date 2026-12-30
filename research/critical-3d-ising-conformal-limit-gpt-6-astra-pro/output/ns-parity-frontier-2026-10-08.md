@@ -1,6 +1,6 @@
 # P19：原始 NS 的 active-pool 比较与局部 parity 活动公式
 
-2026-10-08 UTC，**Ising 3.3.1**。本批接续 [P18 内容](https://github.com/ACACIA0047/ising-model/commit/0e2a59807c49d8743a567abd9da2d032d28c23e9)及其[真实回执](https://github.com/ACACIA0047/ising-model/commit/b14d7f42a3faf8eab3e3cffa47551754719e287e)，继续原始 Gaussian two-pair NS 下界路线。
+2026-10-08 UTC，**Ising 3.3.1**。本批接续 [P18 内容](https://github.com/TheorySwampland/ising-model/commit/0e2a59807c49d8743a567abd9da2d032d28c23e9)及其[真实回执](https://github.com/TheorySwampland/ising-model/commit/b14d7f42a3faf8eab3e3cffa47551754719e287e)，继续原始 Gaussian two-pair NS 下界路线。
 
 **本批处理了正系数相关路线中的 queried padding，并建立了原始 parity 记录的局部降耦合恒等式。实际 active-pool 均值的正下界仍未证明，O1–O5 全部开放。**
 
@@ -194,7 +194,7 @@ AB 主体由 `survey_334_335` 推导，`survey_332_333` 完整独立重构；AT 
 
 ## 8. 实际发布回执
 
-数学内容已发布为 [`f1a30cb41a4dda9945b047010087b3696d4f88e7`](https://github.com/ACACIA0047/ising-model/commit/f1a30cb41a4dda9945b047010087b3696d4f88e7)。实际父提交为 `532f6e92a9197a357f37c54af9f87d57356d16a7`，父提交的真实 base tree 为 `6c6a82b34be7ba7f1b3f61c1205c71dceb15936d`，新 tree 为 `69f5050beb3c0c8136585f83eee59dc305afa21a`。`main` 的 non-forced、expected-head 更新实际成功。
+数学内容已发布为 [`f1a30cb41a4dda9945b047010087b3696d4f88e7`](https://github.com/TheorySwampland/ising-model/commit/f1a30cb41a4dda9945b047010087b3696d4f88e7)。实际父提交为 `532f6e92a9197a357f37c54af9f87d57356d16a7`，父提交的真实 base tree 为 `6c6a82b34be7ba7f1b3f61c1205c71dceb15936d`，新 tree 为 `69f5050beb3c0c8136585f83eee59dc305afa21a`。`main` 的 non-forced、expected-head 更新实际成功。
 
 逐项树比较验证：本 unit 内 15 个变更文件，其中 11 个新增、4 个导航/登记更新；993 个未改 own entries 与父树中全部 3,095 个 outside-unit non-tree entries 的 SHA/type/mode 均保全，无删除。本批完成后 own 文件为 1,008。原题、P17/P18 数学正文和全部既有证明文件没有改写。70 份 current source records 中引用的 280 处 peer pins、181 个不同路径，均与本次实际父树匹配。
 

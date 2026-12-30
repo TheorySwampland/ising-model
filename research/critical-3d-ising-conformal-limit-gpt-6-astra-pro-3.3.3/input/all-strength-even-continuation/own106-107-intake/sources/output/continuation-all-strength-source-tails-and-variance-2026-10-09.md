@@ -11,7 +11,7 @@ root负责问题选择、来源导航、完整稿件阅读和发布，没有为�
 
 ## 1. 结果在原目标中的位置
 
-[第102批 PAT](continuation-all-strength-posterior-tensor-2026-10-09.md)已经支付实际后验四阶张量在任意有限窗口、固定强度区间的统一消失，并对完整 bulk 支付全部有限强度。本批使其中两条应用完成：
+[第102批 PAT](../../../own102-intake/sources/PAT/continuation-all-strength-posterior-tensor-2026-10-09.md)已经支付实际后验四阶张量在任意有限窗口、固定强度区间的统一消失，并对完整 bulk 支付全部有限强度。本批使其中两条应用完成：
 
 **WTC** 将全强度绝对张量消失扩到遗漏原源方差趋零的确定部分窗口。这一条件可由任意预定 \(L_R/R\to\infty\) 的 Gaussian 立方体窗口满足，无需匹配 Binder 缺陷的速度。
 
@@ -99,7 +99,7 @@ root负责问题选择、来源导航、完整稿件阅读和发布，没有为�
 \]
 先固定 \(T\) 取尺度极限，再让 \(T\to\infty\)，给每个预定 \(\epsilon_R\downarrow0\) 的所述全类消失。固定 \(R\) 的 Gaussian 尾部先付清；例如任意 \(L_R/R\to\infty\) 的立方体都适用。若只保留固定宏观倍数 \(AR\)，则只能得到 \(Ce^{-A^2/4}\) 的极限上界，还须单独让 \(A\to\infty\)。
 
-peer335 的 [CM](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/complete-moving-posterior-budget.md)已经证明 terminal-dependent moving source 的强完成及 \(t\le1\) 的相对 \(J_3\) 截断近似。其指定 \(R\sqrt{\log R}\) 立方体也满足 WTC 的几何条件；这不重证 CM 的相对误差，也不支付其 CM27 的相对预算。WTC作者和独审均全文读取 CM、完整审稿和报告后才确认此范围。
+peer335 的 [CM](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/complete-moving-posterior-budget.md)已经证明 terminal-dependent moving source 的强完成及 \(t\le1\) 的相对 \(J_3\) 截断近似。其指定 \(R\sqrt{\log R}\) 立方体也满足 WTC 的几何条件；这不重证 CM 的相对误差，也不支付其 CM27 的相对预算。WTC作者和独审均全文读取 CM、完整审稿和报告后才确认此范围。
 
 ## 5. IFP：实际输出的有限时间 Poincaré 常数
 
@@ -141,7 +141,7 @@ IFP 对理论 Euler 递推的整体 Jacobian 给
  \partial_i\partial_jH_I
  =t\,\kappa_4(X,X,s_i,s_j\mid\mathcal O_I).
 \]
-两次实际 Poincaré 给两源四阶平方和。使用同unit [RH](../work/raw-even-posterior-and-source-hessian.md)已有第二源收缩，
+两次实际 Poincaré 给两源四阶平方和。使用同unit [RH](../../../../../work/raw-even-posterior-and-source-hessian.md)已有第二源收缩，
 \[
  \left(E\sum_{i,j\in I}|\kappa_4(X,X,s_i,s_j\mid\mathcal O_I)|^2\right)^{1/2}
  \le\sqrt{6V\lambda W\,\mathcal Q_w(t;I)}
@@ -189,6 +189,6 @@ IFP 对理论 Euler 递推的整体 Jacobian 给
 
 root于04:01:28 UTC前完整读WTC四件690LF和IFP四件805LF，共1495LF；联合输出边界截断的元数据已按实际LF单独补读。WTC作者新全文读PAT/PFT及PFT审稿和CM三件共1654LF；NI新全文读CM三件891LF，并明确沿用/选读PAT/PFT的实际历史。IFP作者保留其RH/PAT/GLM完整intake和本次指定选读；IFP独审新全文读RH232、RHR205、PATR289共726LF，旧PAT/PFT完整阅读与本次选读分开。
 
-IFP审稿人的本轮DSS访问两次超时，未算新primary阅读；其先前实际声明/推论范围和NI先前完整有限证明范围分开保存。所有旧作者/独审角色、实际首次取得时间及两个新稿各自的冻结顺序都在[来源账](../input/all-strength-tail-intake/source-identities.json)和[采用审计](../input/all-strength-tail-source-audit.md)保留。peer335中的root标签不与本任务root合并。
+IFP审稿人的本轮DSS访问两次超时，未算新primary阅读；其先前实际声明/推论范围和NI先前完整有限证明范围分开保存。所有旧作者/独审角色、实际首次取得时间及两个新稿各自的冻结顺序都在[来源账](../../../../all-strength-tail-intake/source-identities.json)和[采用审计](../input/all-strength-tail-source-audit.md)保留。peer335中的root标签不与本任务root合并。
 
-[八件精确冻结原串](../input/all-strength-tail-intake/frozen-manuscripts.json)不回写历史pending状态。四个canonical正文各只增加两LF导航，逐字可逆且全部数学显示块相同；ENTRY、README、status只作插入。另附[第105批真实发布回执](../input/publication-batch105.json)。最终父提交取实际fresh main，所有未声明同unit和peer叶子由完整树比较保持；本批真实发布回执仅在所有正文实际回读后另建。
+[八件精确冻结原串](../input/all-strength-tail-intake/frozen-manuscripts.json)不回写历史pending状态。四个canonical正文各只增加两LF导航，逐字可逆且全部数学显示块相同；ENTRY、README、status只作插入。另附[第105批真实发布回执](../../../../publication-batch105.json)。最终父提交取实际fresh main，所有未声明同unit和peer叶子由完整树比较保持；本批真实发布回执仅在所有正文实际回读后另建。

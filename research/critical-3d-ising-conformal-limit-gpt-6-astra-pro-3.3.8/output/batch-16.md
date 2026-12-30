@@ -2,7 +2,7 @@
 
 Unit **Ising 3.3.8**。2026-10-12 UTC。
 本批接续已发布并回读的
-[`b96a788d`](https://github.com/ACACIA0047/ising-model/commit/b96a788d685a148098bc7e8d2ace5613a2ad3a88)
+[`b96a788d`](https://github.com/TheorySwampland/ising-model/commit/b96a788d685a148098bc7e8d2ace5613a2ad3a88)
 第十五批。原始问题仍是[完整题面](../input/problem.md)中的固定常数、固定纯幂、
 全正实网格、全部 Schwartz 混合矩、非高斯场、完整 OS 和 Möbius/SCT 的同一
 联合命题，**仍为 OPEN**。本批没有更改 unit 或原题。

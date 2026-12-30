@@ -4,7 +4,7 @@
 
 本批完成两项限定范围的推进：把既有逐路径似然上限用于原始完整电流样本，支付目标靠近已查询簇的误差；把原流程中的一项源命中上余项按完整高斯标记精确重组。第一项误差上界不再需要初始 \(L^p\) 假设。第二项保留了全部源相关分母及两个有序权重，也明确了正项总和仍可能为无穷。**完整长程响应的趋零上界、正的原始奇自旋捕获，以及原题 O1–O5 仍未证明。**
 
-[新的完整非作者审稿](../work/review-p47-capped-localization-and-source-hit.md)及[完整审稿台账](../input/peer-audits/p47-proof-review.json)已通过本批明确范围：QP 正文301／作者账436 LF，CGN 正文193／作者账419 LF，四件全部由同一非作者新鲜完整读取；共29组解析审查，零项必需数学修订。Root已完整读回四件目标、新审稿391 LF、台账1992 LF及最终冻结回执322 LF。Root和两位数学贡献者均属作者侧，不增加独审票。四件作者原有pending及旧来源状态保留，由本采用层说明实际后到结论。
+[新的完整非作者审稿](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p47-capped-localization-and-source-hit.md)及[完整审稿台账](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p47-proof-review.json)已通过本批明确范围：QP 正文301／作者账436 LF，CGN 正文193／作者账419 LF，四件全部由同一非作者新鲜完整读取；共29组解析审查，零项必需数学修订。Root已完整读回四件目标、新审稿391 LF、台账1992 LF及最终冻结回执322 LF。Root和两位数学贡献者均属作者侧，不增加独审票。四件作者原有pending及旧来源状态保留，由本采用层说明实际后到结论。
 
 ## 1. 原始问题与本批实际边界
 
@@ -29,7 +29,7 @@
 
 ## 2. 远端接续与来源判断
 
-本批只读起点为 main [bc175f5bff3d515466877fba44e8a886c1953bf3](https://github.com/ACACIA0047/ising-model/commit/bc175f5bff3d515466877fba44e8a886c1953bf3)。本 unit 的1,390个 canonical 文件逐个与上一回执 [91eacf29f11b91d8c1ec9e4f9755552800e7e44b](https://github.com/ACACIA0047/ising-model/commit/91eacf29f11b91d8c1ec9e4f9755552800e7e44b)匹配；未假定旧会话另有未发表成果。入库前再次只读核对实际 main [adb560e9319e3dd451c24187cd8e14757efb0d3d](https://github.com/ACACIA0047/ising-model/commit/adb560e9319e3dd451c24187cd8e14757efb0d3d)：本 unit 子树仍为 f72fbd969ea8d3a678d464248b96ad45049ba888，1,390个本地文件的实际 blob 均相同。完整树包含13,763个 SHA／type／mode 条目；相对上一回执的192项同行叶变化均保留。十三个 unit 的目录树按不可变子树读取或相同 SHA 复用逐项核准，不等于重读所有证明正文。提交时另取最新实际 parent，用非强制 expected-head 更新，逐文件完整回读后登记独立回执。
+本批只读起点为 main [bc175f5bff3d515466877fba44e8a886c1953bf3](https://github.com/TheorySwampland/ising-model/commit/bc175f5bff3d515466877fba44e8a886c1953bf3)。本 unit 的1,390个 canonical 文件逐个与上一回执 [91eacf29f11b91d8c1ec9e4f9755552800e7e44b](https://github.com/TheorySwampland/ising-model/commit/91eacf29f11b91d8c1ec9e4f9755552800e7e44b)匹配；未假定旧会话另有未发表成果。入库前再次只读核对实际 main [adb560e9319e3dd451c24187cd8e14757efb0d3d](https://github.com/TheorySwampland/ising-model/commit/adb560e9319e3dd451c24187cd8e14757efb0d3d)：本 unit 子树仍为 f72fbd969ea8d3a678d464248b96ad45049ba888，1,390个本地文件的实际 blob 均相同。完整树包含13,763个 SHA／type／mode 条目；相对上一回执的192项同行叶变化均保留。十三个 unit 的目录树按不可变子树读取或相同 SHA 复用逐项核准，不等于重读所有证明正文。提交时另取最新实际 parent，用非强制 expected-head 更新，逐文件完整回读后登记独立回执。
 
 所有 unit 按证明、假设和来源判断。新的只读核对中，以下成果影响本批判断：
 
@@ -42,11 +42,11 @@
 | 3.3.2 的 BFA 正文 474 LF 与审稿 281 LF | 完整读取，截断显示的尾段已分段补读 | 源敏感的未来响应费用仍未支付 |
 | 3.3.4 的第 41 批报告 174 LF | 此次完整读的是报告；未据此冒称全文重审 HM／TCM／DCI 及其审稿 | 将其高矩、真实删域与容量增量余项记为有明确范围的同行成果；未作为本批新证明前提 |
 
-正文、作者账、旧审稿、来源准备、目录树身份和新的完整独审不是同一种证据。只读来源副本及真实阅读范围保存在[本批来源记录](../input/sources/p47-capped-localization-and-source-hit.json)。对部分本地来源副本，写入环节多出的一个末尾换行已删除，随后逐个核准与远端 Git blob 完全一致；这只修正临时副本，不改任何同行文件或其数学内容。
+正文、作者账、旧审稿、来源准备、目录树身份和新的完整独审不是同一种证据。只读来源副本及真实阅读范围保存在[本批来源记录](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/p47-capped-localization-and-source-hit.json)。对部分本地来源副本，写入环节多出的一个末尾换行已删除，随后逐个核准与远端 Git blob 完全一致；这只修正临时副本，不改任何同行文件或其数学内容。
 
 ## 3. 新增一：真实完成费用的路径上限可支付未来邻域事件
 
-完整推导见 [CGN](../work/ns-capped-target-neighbourhood-error.md)。
+完整推导见 [CGN](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-capped-target-neighbourhood-error.md)。
 
 保留原有四个物理标记、全高斯权重、生成电流对、原前缀停止 \(\nu\le T\)，以及共同存活量 \(L_k\)。把未加保留测试的实际回答损失写为
 
@@ -124,7 +124,7 @@ GN 已证明的原全高斯目标估计给出
 
 ## 4. 新增二：把带源命中上余项完整求回原高斯标记
 
-完整推导见 [QP](../work/ns-gaussian-query-root-source-hit-resummation.md)。
+完整推导见 [QP](../../../minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-gaussian-query-root-source-hit-resummation.md)。
 
 在一个真正被计入的非桥查询前缀上，原查询边为 \(e=\{u,v\}\)，两查询根物理相邻。记
 

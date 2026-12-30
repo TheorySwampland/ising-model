@@ -138,9 +138,9 @@ plane-projection 的旧独审在本批未新读；相关回归核和 signed 正�
 
 | 固定原稿/审查 | 返回 blob |
 | --- | --- |
-| [conditional-boundary-projection-continuity.md](https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/conditional-boundary-projection-continuity.md) | 6502f046c222f34dda3718408c8605705b318bc5 |
-| [review-conditional-boundary-projection-continuity.md](https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-conditional-boundary-projection-continuity.md) | 8194bd713f80324abc4cc8d76b283f2868547da2 |
-| [review-conditional-boundary-projection-peer.md](https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-conditional-boundary-projection-peer.md) | 38f6cfb57f98f9cbb134b83b75293793b50c2253 |
+| [conditional-boundary-projection-continuity.md](https://github.com/TheorySwampland/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/conditional-boundary-projection-continuity.md) | 6502f046c222f34dda3718408c8605705b318bc5 |
+| [review-conditional-boundary-projection-continuity.md](https://github.com/TheorySwampland/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-conditional-boundary-projection-continuity.md) | 8194bd713f80324abc4cc8d76b283f2868547da2 |
+| [review-conditional-boundary-projection-peer.md](https://github.com/TheorySwampland/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-conditional-boundary-projection-peer.md) | 38f6cfb57f98f9cbb134b83b75293793b50c2253 |
 
 采用前已完整读原稿及两份 review。数学采用仅 CP12 的固定平滑分母/紧性方法及 CP14 次序，RO17 的指数目标尾在本稿重新支付。两份 review 中 decoder 必须固定有界连续的修订已保留；本稿全 Borel 的加强来自独立的固定正噪声引理，未从 CP7 的弱极限偷换量词。
 

@@ -195,7 +195,7 @@ magnetic-scale Section 2 的 exact-model 输入段及已存 review
 
 新 peer 只完整读了一篇：
 
-- 3.3.5 [finite-strength-deletion-energy.md](https://github.com/ACACIA0047/ising-model/blob/608d4b0c7548a225b38057faef6b4ed588ec7d8a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/finite-strength-deletion-energy.md)，
+- 3.3.5 [finite-strength-deletion-energy.md](https://github.com/TheorySwampland/ising-model/blob/608d4b0c7548a225b38057faef6b4ed588ec7d8a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/finite-strength-deletion-energy.md)，
   blob 8f3f6ab6b46b35a64af11e5e6fbd081345caed0f。
   FD8 是真实 Gaussian output likelihood 的 \(\chi^2\) 下界，
   使用 weighted covariance deletion matrix 的 HS 能量与 operator

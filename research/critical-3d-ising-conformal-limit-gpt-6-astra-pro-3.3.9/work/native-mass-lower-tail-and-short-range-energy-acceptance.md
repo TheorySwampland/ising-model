@@ -15,7 +15,7 @@
 | 对象 | Bytes / LF / CR | SHA-256 | Git blob |
 |---|---:|---|---|
 | [NMT 主稿](native-mass-lower-tail-and-short-range-energy.md) | 33,108 / 596 / 0 | bee4989b22bf99ce9a2e8d70d8e58438cd4ca3292246ade50f71adaf2029765a | 5ad7e458f64370f09736db1a2f332cbbea56b368 |
-| [原作者 freeze](native-mass-lower-tail-and-short-range-energy-author-freeze.json) | 34,763 / 624 / 0 | 40a590997907e98a30e030a24d8c9852713bc0b753f9f017ac2b9e030e8d79c9 | 980aa4c9e9bf49132ab6d9caf9d53b36f62de467 |
+| [原作者 freeze](../input/native-mass-lower-tail-and-short-range-energy-author-freeze.json) | 34,763 / 624 / 0 | 40a590997907e98a30e030a24d8c9852713bc0b753f9f017ac2b9e030e8d79c9 | 980aa4c9e9bf49132ab6d9caf9d53b36f62de467 |
 | [最终完整审票](native-mass-lower-tail-and-short-range-energy-review.md) | 37,137 / 489 / 0 | b344886e83858f60520e61a686819daf9c39fb20d5ef64debec280994d8b04d7 | 539946c98bb037f269db8c680631ba2e52880add |
 
 2026-10-12 14:08:18 UTC 的接收阶段核验还按原 freeze 中的精确字段重算全部 24 件 local_sources 和 5 件 protected_objects_verified，均与原记录完全一致。这是字节保护核验，不把来源哈希扫描写成当日再次全文阅读。原作者已读来源的真实范围仍以原 freeze 为准。

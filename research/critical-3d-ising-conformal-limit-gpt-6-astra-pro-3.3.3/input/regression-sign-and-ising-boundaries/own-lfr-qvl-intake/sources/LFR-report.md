@@ -2,9 +2,9 @@
 
 Ising 3.3.3 · 2026-10-09 UTC · 原始非高斯共形目标：**OPEN**。
 
-本批采用 [LFR 主证明](../work/log-free-fourth-moments-and-near-critical-windows.md)及[完整非作者复核](../work/review-log-free-fourth-moments-and-near-critical-windows.md)：全部 LFR1–20、未编号证明、退化情形、限序及归属均 PASS，必修零。作者两件冻结原文保持不变。
+本批采用 [LFR 主证明](../../../../work/log-free-fourth-moments-and-near-critical-windows.md)及[完整非作者复核](../../../../work/review-log-free-fourth-moments-and-near-critical-windows.md)：全部 LFR1–20、未编号证明、退化情形、限序及归属均 PASS，必修零。作者两件冻结原文保持不变。
 
-新增步骤直接使用实际零场 Ising 自旋与独立 Gaussian 噪声的混合四阶矩，去掉 [第114批 FWQ](continuation-full-predictor-window-moments-2026-10-09.md) 中的对数损失。它把完整原目标预测器平方的已支付窗口类扩大到任意
+新增步骤直接使用实际零场 Ising 自旋与独立 Gaussian 噪声的混合四阶矩，去掉 [第114批 FWQ](../../../../output/continuation-full-predictor-window-moments-2026-10-09.md) 中的对数损失。它把完整原目标预测器平方的已支付窗口类扩大到任意
 \[
 n_R=\left\lceil R\sqrt{2\log R+\omega_R}\right\rceil,
 \qquad \omega_R\longrightarrow+\infty.
@@ -13,7 +13,7 @@ n_R=\left\lceil R\sqrt{2\log R+\omega_R}\right\rceil,
 
 ## 1. 先解决真实有符号四阶矩
 
-现有 unit 3.3.2 的 [固定标记四阶累积量矩阵定理](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)已证明：对任意实线性自旋量 \(A\) 及任意物理标记 \(i,j\)，
+现有 unit 3.3.2 的 [固定标记四阶累积量矩阵定理](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)已证明：对任意实线性自旋量 \(A\) 及任意物理标记 \(i,j\)，
 \[
 -\kappa_4(A,A,\sigma_i,\sigma_j)\ge0.
 \]
@@ -90,7 +90,7 @@ FWQ 的对应右侧是 \(16\Theta_I\log(e\Theta_I)r_I^2\)。这一步直接补�
 
 ## 3. 后验平方升级及可检查窗口
 
-[既有 NQ](../work/supported-source-quadratics-in-near-complete-records.md)在原同一 SQ、原缺陷趋零分支上，已对任意预定 \(\epsilon_R\to0\) 支付支撑预测器平方误差 \(a_R(\epsilon_R)\to0\)，并允许确定可数观察集。对同时满足 \(r_I\le\epsilon_R\) 和 \(\widehat\eta_I\le\zeta_R\to0\) 的确定窗口类，新组合是
+[既有 NQ](../../../../work/supported-source-quadratics-in-near-complete-records.md)在原同一 SQ、原缺陷趋零分支上，已对任意预定 \(\epsilon_R\to0\) 支付支撑预测器平方误差 \(a_R(\epsilon_R)\to0\)，并允许确定可数观察集。对同时满足 \(r_I\le\epsilon_R\) 和 \(\widehat\eta_I\le\zeta_R\to0\) 的确定窗口类，新组合是
 \[
 \sup_{I,\ 0\le t<\infty}
 \frac{E|E[X^2-V\mid\mathcal O_{t,I}]
@@ -123,9 +123,9 @@ r_{\Lambda_{n_R}}
 
 ## 4. 与并行进展的关系及实际剩余问题
 
-本批归档[有符号矩与融合探索记录](../input/peer-audits/signed-moment-fusion-2026-10-09/signed-moment-and-fusion-checkpoint.md)，保留作者原文及其未独审状态。其中经典反射正性代理和融合查重结果不是 LFR 的证明前提，也没有获得新定理票。
+本批归档[有符号矩与融合探索记录](../../../peer-audits/signed-moment-fusion-2026-10-09/signed-moment-and-fusion-checkpoint.md)，保留作者原文及其未独审状态。其中经典反射正性代理和融合查重结果不是 LFR 的证明前提，也没有获得新定理票。
 
-[本轮只读来源记录](../input/peer-audits/scale-query-and-signed-moment-frontier-2026-10-09/root-source-intake.json)另记录 root 对 unit 3.3.8 物理尺度响应与移动零点稿、既有审稿，以及 unit 3.3.2 矩阵与外场稿的完整读取。物理尺度的 Fisher 信息下界、纯幂幅度的条件等价式、平移相位误差的可和性各有自己的范围；它们不支付固定中心随尺度变化的收敛、不保证零点远离 Gaussian 边界，也不选出原纯幂幅度。既有任意切线的 Euclidean 与解析性成果保留。
+[本轮只读来源记录](../../../peer-audits/scale-query-and-signed-moment-frontier-2026-10-09/root-source-intake.json)另记录 root 对 unit 3.3.8 物理尺度响应与移动零点稿、既有审稿，以及 unit 3.3.2 矩阵与外场稿的完整读取。物理尺度的 Fisher 信息下界、纯幂幅度的条件等价式、平移相位误差的可和性各有自己的范围；它们不支付固定中心随尺度变化的收敛、不保证零点远离 Gaussian 边界，也不选出原纯幂幅度。既有任意切线的 Euclidean 与解析性成果保留。
 
 当前真正未付的矩步骤仍是：当只有 \(r_I\to0\) 时，如何控制实际回归系数的 \(a_+^{\mathsf T}Ga_-\)。本批扩大一个明确窗口类，没有完成一般近完整观察的全目标预测器一致可积性。正 Binder 幅度、合法原实验中的正奇响应、固定正纯幂归一化、全实网格唯一全场及混合 Schwartz 矩、剩余 Ward 与完整 Möbius/SCT 要求仍各需证明。原始问题要求它们在同一个指定临界模型、同一个 \(1/2<\Delta_\sigma<1\) 和固定正系数的纯幂规范下共同成立：全部实网格的强 \(\mathcal S'\) 全律与每个 Schwartz 混合矩、非 Gaussian 性、指定 OS/Euclidean/聚类、分离点光滑层级及完整允许 Möbius/SCT；或者给出其精确否定。本批两者均未宣告完成。
 
@@ -133,6 +133,6 @@ r_{\Lambda_{n_R}}
 
 LFR 新证明唯一作者为 retained_profile_continuation；root 提供既有来源导航与问题选择，没有提供正负拆分、四阶推导或窗口计算。约 07:12 UTC，NI 曾收到未冻结三行核心概要且未提供修补，因此此次新稿交给此前未预读该证明的 native_query_intake 完整非作者审查。旧 FWQ 作者、审稿与其他祖先角色均如实保留，不增加祖先独审票。
 
-原作者两件于 07:24:47 UTC 完成真实远端全串核同；审者首次取得新证明为 07:29:47–07:29:48 UTC。审稿两件于 07:40:27 UTC 创建完成，07:40:44 UTC 四件终末全串核同。root 至 07:42:51 UTC 完整读完四件共 1272 LF，不另计独审票。审稿结果以[冻结四原件](../input/log-free-predictor-intake/frozen-manuscripts.json)、[精确身份账](../input/log-free-predictor-intake/source-identities.json)及[来源审计](../input/log-free-predictor-source-audit.md)的实际记录为准。主稿保留作者冻结时的历史“待审”文字，后续采用状态由独立审稿和本批记录提供，不改写历史。
+原作者两件于 07:24:47 UTC 完成真实远端全串核同；审者首次取得新证明为 07:29:47–07:29:48 UTC。审稿两件于 07:40:27 UTC 创建完成，07:40:44 UTC 四件终末全串核同。root 至 07:42:51 UTC 完整读完四件共 1272 LF，不另计独审票。审稿结果以[冻结四原件](../../../log-free-predictor-intake/frozen-manuscripts.json)、[精确身份账](../../../log-free-predictor-intake/source-identities.json)及[来源审计](../../../log-free-predictor-source-audit.md)的实际记录为准。主稿保留作者冻结时的历史“待审”文字，后续采用状态由独立审稿和本批记录提供，不改写历史。
 
-本批安装[第114批实际发布收据](../input/publication-batch114.json)。正式发布使用当时真实 main 为唯一父提交，逐项核对完整树，三个旧索引仅插入新段落，所有未声明叶保留，随后作 expected-parent 非强推 CAS 并读回每个已发布完整文件。预提交清单不预报未来提交成功；实际回执在验证后另行生成。
+本批安装[第114批实际发布收据](../../../publication-batch114.json)。正式发布使用当时真实 main 为唯一父提交，逐项核对完整树，三个旧索引仅插入新段落，所有未声明叶保留，随后作 expected-parent 非强推 CAS 并读回每个已发布完整文件。预提交清单不预报未来提交成功；实际回执在验证后另行生成。

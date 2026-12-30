@@ -1,6 +1,6 @@
 # Predictable core response capture in the original NS experiment
 
-Publication navigation: [batch report](../output/continuation-common-prefix-core-response-2026-10-09.md) · [complete nonauthor review](review-common-prefix-core-response-capture.md) · [exact frozen originals](../input/common-prefix-core-response-intake/frozen-manuscripts.json). Only this navigation was added; the frozen proof/review and its historical status remain unchanged.
+Publication navigation: [batch report](../../../../../../../output/continuation-common-prefix-core-response-2026-10-09.md) · [complete nonauthor review](../../../../../../original-q-space-root-moments/own110-intake/sources/review-common-prefix-core-response-capture.md) · [exact frozen originals](../../../../../../common-prefix-core-response-intake/frozen-manuscripts.json). Only this navigation was added; the frozen proof/review and its historical status remain unchanged.
 
 PCC-v1. Ising 3.3.3, 2026-10-09 UTC. Author: /root/native_query_intake. This is a new author manuscript requiring complete nonauthor review. Root supplied task directions, source navigation and requests to check the actual laws; root supplied none of the new derivations below. All earlier author and review freezes remain unchanged.
 
@@ -369,16 +369,16 @@ All sources and old freezes remain unchanged. This author pair consists only of 
 
 All following links are to the actual verified commit 2bd4c2b930c9c569578b71212c6008ee6e812621, returned tree bee5a36fdd98a853679751ce09f9e37d7357035a, 9218 entries, untruncated. The companion ledger retains earlier actual pins and exact blobs where relevant.
 
-- [FD](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-prefix-source-disagreement.md)
-- [IH](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md)
-- [KS](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md)
-- [CR](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md)
-- [TK](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-transverse-query-information.md)
-- [CP](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/target-core-partition-and-reciprocal-history.md)
-- [CT](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md)
-- [XC](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/localized-source-extinction-clock.md)
-- [HR](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-extinction-component-clock.md)
-- [ID](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-initial-source-disagreement.md)
-- [OC](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md)
-- [VW](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-window-vacuum-source-comparison.md)
-- [FW](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-fixed-horizon-source-disagreement.md)
+- [FD](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-prefix-source-disagreement.md)
+- [IH](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md)
+- [KS](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md)
+- [CR](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md)
+- [TK](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-transverse-query-information.md)
+- [CP](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/target-core-partition-and-reciprocal-history.md)
+- [CT](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md)
+- [XC](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/localized-source-extinction-clock.md)
+- [HR](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-extinction-component-clock.md)
+- [ID](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-initial-source-disagreement.md)
+- [OC](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md)
+- [VW](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-window-vacuum-source-comparison.md)
+- [FW](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-fixed-horizon-source-disagreement.md)

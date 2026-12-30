@@ -310,9 +310,9 @@ The classical finite Ising expansion, Edwards--Sokal coloring, FK tree factoriza
 
 No mathematical program, enumeration, simulation or CAS is used. No three-dimensional exponent, non-Gaussian field conclusion, complete conformal symmetry or full-mesh theorem follows. The original problem remains **OPEN**.
 
-[VC]: https://github.com/ACACIA0047/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md
-[RE]: https://github.com/ACACIA0047/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/rooted-fk-exponential-and-exterior-response-budget-batch-49.md
-[GR]: https://github.com/ACACIA0047/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md
+[VC]: https://github.com/TheorySwampland/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md
+[RE]: https://github.com/TheorySwampland/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/rooted-fk-exponential-and-exterior-response-budget-batch-49.md
+[GR]: https://github.com/TheorySwampland/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md
 [FRC]: finite-rung-compensation.md
 [CTS]: coefficient-tail-saturation-obstruction.md
 [FCS]: folded-cluster-source-law.md

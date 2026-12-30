@@ -1,6 +1,6 @@
 # Critical rooted-current exhaustion and finite boundary certificates
 
-Research date: 2026-10-04. The preceding numerical diagnostic has [unavailable source/data bytes](../input/recovery/unavailable-rooted-contact.json). Original obligation: O3. This note removes a thermodynamic-definition and boundary-certification gap for that diagnostic, rather than claiming its finite-size signal proves a uniform critical lower bound. It proves an actual statement at the exact nearest-neighbour critical coupling on Z^3, with each finite source held fixed while the outer volume grows. The source-scale limit remains a separate, unsolved problem. No CJN coupling-monotonicity input is used.
+Research date: 2026-10-04. The preceding numerical diagnostic has [unavailable source/data bytes](../../../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/recovery/unavailable-rooted-contact.json). Original obligation: O3. This note removes a thermodynamic-definition and boundary-certification gap for that diagnostic, rather than claiming its finite-size signal proves a uniform critical lower bound. It proves an actual statement at the exact nearest-neighbour critical coupling on Z^3, with each finite source held fixed while the outer volume grows. The source-scale limit remains a separate, unsolved problem. No CJN coupling-monotonicity input is used.
 
 ## 1. Fixed finite sources and the established critical input
 

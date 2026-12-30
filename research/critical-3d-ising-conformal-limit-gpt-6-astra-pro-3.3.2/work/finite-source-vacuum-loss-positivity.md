@@ -233,6 +233,6 @@ The signed pathwise partition obstruction and its positive-average calibration r
 
 At the frozen author-draft stage the execution backend was offline and this complete text was held for transmission, with no remote write, other-unit edit or Forum contribution during its derivation. It was subsequently preserved exactly as raw Git blob 6bbff4ef5ffc0e92adb4eb940265a9377515e767. The [four-source extension](four-source-vacuum-loss-positivity.md) is a separate contribution with its own review. Independent exact calibration files are linked from the [checks guide](../checks/README.md); they supplement the analytic proof. The complete review and [source index](../input/batch36-source-index.json) preserve each contributor's actual role and reading scope. The original critical problem remains open.
 
-[HP]: https://github.com/ACACIA0047/ising-model/blob/96a3713d1d218cd7ff91208f6275fdaed3a4d859/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md
-[SM]: https://github.com/ACACIA0047/ising-model/blob/511bb633b9fea4a6377ec56cbca23174b99c7188/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-signed-remainder.md
-[SB]: https://github.com/ACACIA0047/ising-model/blob/511bb633b9fea4a6377ec56cbca23174b99c7188/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-vacuum-square-remainder.md
+[HP]: https://github.com/TheorySwampland/ising-model/blob/96a3713d1d218cd7ff91208f6275fdaed3a4d859/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md
+[SM]: https://github.com/TheorySwampland/ising-model/blob/511bb633b9fea4a6377ec56cbca23174b99c7188/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-signed-remainder.md
+[SB]: https://github.com/TheorySwampland/ising-model/blob/511bb633b9fea4a6377ec56cbca23174b99c7188/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-vacuum-square-remainder.md

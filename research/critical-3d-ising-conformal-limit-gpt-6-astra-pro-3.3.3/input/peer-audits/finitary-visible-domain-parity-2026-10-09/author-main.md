@@ -21,7 +21,7 @@ For a finite vertex set S, let
 \]
 Infinite components are included in this definition. A finite source intersects only finitely many marked component classes. Keep every ordered physical tuple U=(a,b,x,y), including repeated positions, and put A={a} triangle {b}, X={x} triangle {y}, C=A triangle X. Only the parity source sets are cancelled; the four mark slots and their probabilities are retained. In particular |C| is 0, 2 or 4.
 
-We adopt the actually read [PSE](visible-domain-energy-and-source-biased-simulation.md) physical probability laws
+We adopt the actually read PSE physical probability laws
 \[
  \alpha_U=h_A\eta,\qquad \beta_U=h_C\eta,\qquad
  h_S=\frac{B(F_S\mid\sigma,\tau)}{g(S)},\qquad
@@ -46,7 +46,7 @@ All Gaussian tails remain, and no source sector is renormalized. At fixed U, alp
 
 The probabilities P^U,Q^U are exactly PSE's full proper-T records: actual current pairs (mu_A,mu_empty)/(mu_C,mu_empty), nominal initial sources (A,empty), and target x,y. Every original queried magnitude remains in the record. The ordinary-completion answer is included; the following target-separating answer is excluded. Their proper terminal/UI construction is the adopted target-law contract. Selector spin queries below are internal input observations and are discarded; they are not appended to this target record.
 
-We use precisely one geometric consequence of [VDG](critical-visible-domains-and-geometric-energy.md), section 3:
+We use precisely one geometric consequence of VDG, section 3:
 \[
  \eta(\mathcal E)=1,\qquad
  \mathcal E=\{\text{D has at most one infinite component of each pair color}\}.

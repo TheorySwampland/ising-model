@@ -31,7 +31,7 @@ E X_N(\psi)^2=1
 ## 2. 实际采用的边界输入
 
 所有同伴文本固定于提交
-[bc175f5bff3d515466877fba44e8a886c1953bf3](https://github.com/ACACIA0047/ising-model/commit/bc175f5bff3d515466877fba44e8a886c1953bf3)。
+[bc175f5bff3d515466877fba44e8a886c1953bf3](https://github.com/TheorySwampland/ising-model/commit/bc175f5bff3d515466877fba44e8a886c1953bf3)。
 本审查实际读取：
 
 | Ising 3.3.9 文本 | 实际阅读 | 被采用部分 |

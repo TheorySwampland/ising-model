@@ -1,6 +1,6 @@
 # Independent review of the actual tree even-mode calculation
 
-Date: 2026-10-09. Reviewer: endpoint-bridge lane. Reviewed complete manuscript: [query even mode](../work/query-even-mode.md), equations (T1)–(T36), together with both dedicated check programs and their recorded outputs. The reviewer did not participate in the tree manuscript's development or supply its recursion or asymptotic argument to the authors.
+Date: 2026-10-09. Reviewer: endpoint-bridge lane. Reviewed complete manuscript: [query even mode](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-even-mode.md), equations (T1)–(T36), together with both dedicated check programs and their recorded outputs. The reviewer did not participate in the tree manuscript's development or supply its recursion or asymptotic argument to the authors.
 
 **Verdict: PASS.** The final main-file SHA-256 is `b53c13c5ef8c38bc7babecf1c2a82a2261b38303ee24207b2f4574c37fa9fa74`. The mathematical review used `c2768a22346c6d868d0efcc00bd3b09a282ad0e7a3b61e6ea3d0bea7a57abb03`; the final version changes only the review-status header and its link. No mathematical correction was requested.
 
@@ -20,7 +20,7 @@ No tilted or substituted law is used for these variables. The complete root over
 
 The reviewer reconstructed (T10) by summing the two conditional color variances and their difference. An ordered pair contributes its product of \(a_e\)'s only if every path edge has constant color; its color is then determined by \(q_i\). This gives the two formulas for \(Cm\) and \(Cd\), with all ordered pairs and diagonal weights included. The original correlation sum is \(C=\sum_{i,j}w_iw_jT(P_{ij})\), and it is positive because the nonzero source has a positive diagonal contribution. Zero couplings create no division problem: every \(p_e\ge1/2\), and zero-correlation source pairs simply have zero mass in \(\pi\).
 
-The relation between \(\delta\), \(f\), \(m\), and \(d\) is the already reviewed finite physical source identity in [query-bridge.md](../work/query-bridge.md). It is applied here with precisely the same two replicas, smearing, and second-moment normalizer. Color interchange reverses \(d\) and leaves \(m\) unchanged, proving their centered orthogonality.
+The relation between \(\delta\), \(f\), \(m\), and \(d\) is the already reviewed finite physical source identity in [query-bridge.md](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md). It is applied here with precisely the same two replicas, smearing, and second-moment normalizer. Color interchange reverses \(d\) and leaves \(m\) unchanged, proving their centered orthogonality.
 
 ## Two path formulas and their endpoint measure
 

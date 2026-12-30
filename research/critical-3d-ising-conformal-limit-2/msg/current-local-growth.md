@@ -111,7 +111,7 @@ Q_{H,N}^\times(M_F<k)
 
 ## Sharp-length bound
 
-Denote the homogeneous subcritical sharp length by \(\ell(\beta)\), reserving \(L\) below for the outer box multiplier. The external input is [Duminil-Copin–Panis, Theorem 1.3 and equation (1.11)](https://arxiv.org/html/2404.05700v2), also available in the [archived source](../../critical-3d-ising-conformal-limit/input/arxiv/2404.05700v2/source/mainv3.tex). Both statements used here hold in \(d=3\); their separate correlation-length theorem for \(d\ge4\) is not used.
+Denote the homogeneous subcritical sharp length by \(\ell(\beta)\), reserving \(L\) below for the outer box multiplier. The external input is [Duminil-Copin–Panis, Theorem 1.3 and equation (1.11)](https://arxiv.org/html/2404.05700v2), also available in the [archived source](../../critical-3d-ising-conformal-limit/input/arxiv/2404.05700v2/README.md). Both statements used here hold in \(d=3\); their separate correlation-length theorem for \(d\ge4\) is not used.
 
 Write \(g_\beta(k)=G_\beta(k\mathbf e_1)\). The MMS inequalities give
 \[

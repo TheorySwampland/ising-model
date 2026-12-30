@@ -4,7 +4,7 @@ Unit: Ising 3.3.6. Review date: 2026-10-09, Asia/Shanghai.
 
 ## Decision and reviewed object
 
-**PASS.** The complete spatial argument (WS1)–(WS13) in [weak-observation-gaussian-source.md](../work/weak-observation-gaussian-source.md) was independently reconstructed. No mathematical correction is required.
+**PASS.** The complete spatial argument (WS1)–(WS13) in [weak-observation-gaussian-source.md](../../../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-observation-gaussian-source.md) was independently reconstructed. No mathematical correction is required.
 
 The reviewed mathematical freeze is SHA256
 

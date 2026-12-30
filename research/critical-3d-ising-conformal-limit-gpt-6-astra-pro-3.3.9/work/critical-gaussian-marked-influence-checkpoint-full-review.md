@@ -24,7 +24,7 @@ The author freeze's statements “0 independent reviews” and “0 adoptions”
 
 ## 2. Preservation and personally read sources
 
-At **02:14:07.626514 UTC**, I independently checked **116 descriptors / 89 distinct input paths**, with zero seven-field mismatches. The immutable baseline is [review input guard](critical-gaussian-marked-influence-checkpoint-review-input-guard.json), 32720 B / 903 LF, SHA256 `b3c168b03c784671b7e1496374f566ac907b367fd91535c12e876466883023b5`, Git `6d70547b9b6f11c224f25c82ee2d347e8d56695c`. Its recursive old-ledger hashes are preservation checks, not body reading. It includes the author's final-guard object itself, which was not yet an old object in the author's earlier guard count.
+At **02:14:07.626514 UTC**, I independently checked **116 descriptors / 89 distinct input paths**, with zero seven-field mismatches. The immutable baseline is review input guard, 32720 B / 903 LF, SHA256 `b3c168b03c784671b7e1496374f566ac907b367fd91535c12e876466883023b5`, Git `6d70547b9b6f11c224f25c82ee2d347e8d56695c`. Its recursive old-ledger hashes are preservation checks, not body reading. It includes the author's final-guard object itself, which was not yet an old object in the author's earlier guard count.
 
 The following table states **my actual semantic reads for this review**, rather than adopting the author's reading table. Exact seven-field source identities are in the immutable baseline and delivery. The following Git blobs identify the bodies and excerpts actually used.
 

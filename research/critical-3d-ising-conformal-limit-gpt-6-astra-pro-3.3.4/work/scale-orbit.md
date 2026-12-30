@@ -8,7 +8,7 @@
 
 **主要结论。** 已构造的场紧性可提升为一个精确的尺度轨道定理。若 `Ψ_{L_j}` 有一个场分布极限 `P`，则所有固定 `t>0` 的实际规范比值 `Γ_{floor(tL_j)}/Γ_{L_j}` 已由同一个 `P` 确定，并局部一致收敛；无需再为各个比例抽子序列。所有场极限组成紧集，其上有连续的归一化伸缩群作用，规范比值满足带基点的乘法 cocycle。只有在另有协方差唯一性或相应不变性时，才得到齐次协方差与一个固定指数；即便全序列正规变化成立，纯幂的有限正幅度仍是额外条件。
 
-同仓库 3.3.2 的 [fourth-moment-variance-reconstruction.md §6](https://github.com/ACACIA0047/ising-model/blob/9a6f54e80dde7256554c160575daefc5797b2065/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-moment-variance-reconstruction.md) 已说明平滑参考规范下“全规范场收敛推出正规变化、但不推出幅度收敛”的条件机制。该文已完整只读，blob 为 `f3d4960550d39e14c59c6864d57cd9a33fd62dad`；这里不主张该区别的新颖性，也不把其未证收敛假设当成输入。本记录独立处理实际尖箱规范、整个极限集合及其连续尺度作用。
+同仓库 3.3.2 的 [fourth-moment-variance-reconstruction.md §6](https://github.com/TheorySwampland/ising-model/blob/9a6f54e80dde7256554c160575daefc5797b2065/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-moment-variance-reconstruction.md) 已说明平滑参考规范下“全规范场收敛推出正规变化、但不推出幅度收敛”的条件机制。该文已完整只读，blob 为 `f3d4960550d39e14c59c6864d57cd9a33fd62dad`；这里不主张该区别的新颖性，也不把其未证收敛假设当成输入。本记录独立处理实际尖箱规范、整个极限集合及其连续尺度作用。
 
 ## 1. 设定与三个精确格点估计
 

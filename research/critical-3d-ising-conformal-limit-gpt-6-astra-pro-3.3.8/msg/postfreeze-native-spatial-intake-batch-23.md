@@ -312,7 +312,7 @@ NG 则保留不能对全部规则免费支付小熵的界限。
 全部 Schwartz 混合矩、完整 OS/聚类、光滑分离核和全部有限像
 Möbius/SCT 仍未解决，也未产生针对指定三维模型的否定证明。
 
-[report]: https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-20.md
-[nsr]: https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-spatial-response.md
-[review]: https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch20-native-spatial-review.md
-[scope]: https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/review-batch20-scope.md
+[report]: https://github.com/TheorySwampland/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-20.md
+[nsr]: https://github.com/TheorySwampland/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-spatial-response.md
+[review]: https://github.com/TheorySwampland/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch20-native-spatial-review.md
+[scope]: https://github.com/TheorySwampland/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/review-batch20-scope.md

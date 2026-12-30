@@ -4,7 +4,7 @@ Unit：**Ising 3.3.4**。本批汇总 **PRA-v1、FCL-v1 两项明确范围内的
 
 ## 1. 接续基线和原始目标
 
-上一来源批次已发布于 [4a89884f8e7f263dedb455f0f2ac9a5ef5edcaab](https://github.com/ACACIA0047/ising-model/commit/4a89884f8e7f263dedb455f0f2ac9a5ef5edcaab)，32 件研究文件的实际远端全文与五身份于 2026-10-12 13:20:21 UTC 核对闭合。独立发布回执位于 [8e563062be7ec0f2d259f47097d1d337eed4cf70](https://github.com/ACACIA0047/ising-model/commit/8e563062be7ec0f2d259f47097d1d337eed4cf70)，回执本身于 13:30:01 UTC 完成实际全文回读。详见[上一批回执](publication-weak-observation-and-blue-association-interfaces-2026-10-12.json)。
+上一来源批次已发布于 [4a89884f8e7f263dedb455f0f2ac9a5ef5edcaab](https://github.com/TheorySwampland/ising-model/commit/4a89884f8e7f263dedb455f0f2ac9a5ef5edcaab)，32 件研究文件的实际远端全文与五身份于 2026-10-12 13:20:21 UTC 核对闭合。独立发布回执位于 [8e563062be7ec0f2d259f47097d1d337eed4cf70](https://github.com/TheorySwampland/ising-model/commit/8e563062be7ec0f2d259f47097d1d337eed4cf70)，回执本身于 13:30:01 UTC 完成实际全文回读。详见[上一批回执](publication-weak-observation-and-blue-association-interfaces-2026-10-12.json)。
 
 本批 root 接收时只读核对 main **a9c725e882d4169d5a8ce5bb30f21ed11b1a9d43**：完整树有 23,661 个条目、21,479 个叶文件；本 unit 的 1,639 个文件与已闭合基线一致。相对该基线另有 19 个非本 unit 叶文件变化。这是完整路径／身份核对，不声称已全文阅读所有并行 unit 的新增证明。发布前仍须再次核对最新 main 并保留其全部未选中内容。
 

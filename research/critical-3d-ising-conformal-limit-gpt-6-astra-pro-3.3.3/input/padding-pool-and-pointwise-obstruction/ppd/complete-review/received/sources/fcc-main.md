@@ -293,9 +293,9 @@ This author draft requires its own complete independent review of all FCC1–29,
 
 ## Exact local source objects
 
-- [SSG main](sources/ssg-main.md), [complete review](sources/ssg-review.md), and [immutable sole-author ledger](sources/ssg-roles.md): the actual density, original Gaussian profile and certified-block/probe precedents.
-- [CMS main](sources/cms-main.md) and [complete review](sources/cms-review.md): the exact full lower certificate bounded here.
-- [MPC main](sources/mpc-main.md), [source/role ledger](sources/mpc-roles.md), [full pending request](sources/mpc-review-request.md), and [original author freeze](sources/mpc-author-freeze.json): the complete disclosed current proof dependency, with no review verdict inferred.
-- [QAC main](sources/qac-main.md) and [complete review](sources/qac-review.md): the conditional selected-moment premise in FCC29.
-- [CFK main](sources/cfk-main.md) and [complete review](sources/cfk-review.md), [NFK main](sources/nfk-main.md) and [complete review](sources/nfk-review.md), and [SG main](sources/sg-main.md) and [complete adoption review](sources/sg-review.md): exact older joint, complete-component and critical-input scope.
-- The [source manifest](fcc-source-manifest.json) binds every copied body to its original bytes and fixed repository locator. The copied MPC freeze references its still-preserved complete original 52-object directory; this source subset does not masquerade as a copy of every member of that old package.
+- [SSG main](ssg-main.md), [complete review](ssg-review.md), and [immutable sole-author ledger](ssg-roles.md): the actual density, original Gaussian profile and certified-block/probe precedents.
+- [CMS main](cms-main.md) and [complete review](cms-review.md): the exact full lower certificate bounded here.
+- [MPC main](mpc-main.md), [source/role ledger](mpc-roles.md), [full pending request](mpc-review-request.md), and [original author freeze](mpc-author-freeze.json): the complete disclosed current proof dependency, with no review verdict inferred.
+- QAC main and complete review: the conditional selected-moment premise in FCC29.
+- [CFK main](cfk-main.md) and [complete review](cfk-review.md), [NFK main](nfk-main.md) and [complete review](nfk-review.md), and [SG main](sg-main.md) and [complete adoption review](sg-review.md): exact older joint, complete-component and critical-input scope.
+- The source manifest binds every copied body to its original bytes and fixed repository locator. The copied MPC freeze references its still-preserved complete original 52-object directory; this source subset does not masquerade as a copy of every member of that old package.

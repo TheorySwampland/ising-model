@@ -5,7 +5,7 @@ Unit **Ising 3.3.7**；root / Lacia。此记录在018真实提交、ref更新、
 ## 实际提交身份
 
 - Repository: `ACACIA0047/ising-model`; branch `main`。
-- Commit: **cbb6ae895b3b2ada957bc01530535a8687419e25**，[cbb6ae895b3b2ada957bc01530535a8687419e25](https://github.com/ACACIA0047/ising-model/commit/cbb6ae895b3b2ada957bc01530535a8687419e25)。
+- Commit: **cbb6ae895b3b2ada957bc01530535a8687419e25**，[cbb6ae895b3b2ada957bc01530535a8687419e25](https://github.com/TheorySwampland/ising-model/commit/cbb6ae895b3b2ada957bc01530535a8687419e25)。
 - 实际父提交: **478bc972663b644c9d35f0eeb1a5d3c4c5b0922d**。
 - Git commit committer时间: **2026-10-12T14:37:44Z**。
 - 本回执记录时实际观察时间: **2026-10-12 14:41:22 UTC**。

@@ -2,7 +2,7 @@
 
 Written 2026-10-03, starting from `1f3623bf2f4f1a35261f6f425238d31994354384`. The fixed critical-lattice target is unchanged. This note returns from the auxiliary tree comparison to the actual two-replica fourth-defect mechanism. Its positive theorem holds on every finite ferromagnetic graph, including free cubic boxes; it does not prove an observation-uniform remainder estimate or the continuum limit.
 
-The predecessor's [overlap-current note at the inherited commit](https://github.com/ACACIA0047/ising-model/blob/5318328d10ccb2f469af4134f4d691abe71783bb/research/critical-3d-ising-conformal-limit/work/overlap-pin-current.md) gives the source-color versus source-geometry information balance. The argument below rederives the finite-spin ingredients without assuming its continuum claims. The new issue is which Gaussian coarsenings actually preserve the bound used by that mechanism.
+The predecessor's [overlap-current note at the inherited commit](https://github.com/TheorySwampland/ising-model/blob/5318328d10ccb2f469af4134f4d691abe71783bb/research/critical-3d-ising-conformal-limit/work/overlap-pin-current.md) gives the source-color versus source-geometry information balance. The argument below rederives the finite-spin ingredients without assuming its continuum claims. The new issue is which Gaussian coarsenings actually preserve the bound used by that mechanism.
 
 ## 1. Model, targets, and an exact identity
 

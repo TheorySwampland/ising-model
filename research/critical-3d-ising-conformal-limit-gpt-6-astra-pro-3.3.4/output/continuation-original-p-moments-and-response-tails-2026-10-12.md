@@ -69,7 +69,7 @@
 
 ## 3. 同一个 record 集合的原根矩和初始密度矩
 
-OPRM 采用 [GRC 完整主文](https://github.com/ACACIA0047/ising-model/blob/76ceb465a295f60f4cd03e9441ae3df6f8499cb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-growth-and-completed-clock-powers.md)已经证明的确切集合，而不分别挑两组尺度再假设其相交。具体为
+OPRM 采用 [GRC 完整主文](https://github.com/TheorySwampland/ising-model/blob/76ceb465a295f60f4cd03e9441ae3df6f8499cb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-growth-and-completed-clock-powers.md)已经证明的确切集合，而不分别挑两组尺度再假设其相交。具体为
 \[
  \Xi(R)=\sum_z e^{-|z|^2/(4R^2)}G(z),\quad s_j=\log_2\Xi(2^j),
 \]

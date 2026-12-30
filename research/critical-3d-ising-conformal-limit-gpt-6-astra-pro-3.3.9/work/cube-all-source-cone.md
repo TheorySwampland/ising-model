@@ -216,9 +216,9 @@ The complete [general expansion](first-zero-general-expansion.md) was read befor
 
 The connected finite-graph first-zero facts and original cube fourth-tensor certificate were read at the pinned source snapshot:
 
-- [Base first-zero covariance cone](https://github.com/ACACIA0047/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit/work/first-zero-covariance-cone.md).
-- [Base local Lee–Yang response](https://github.com/ACACIA0047/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit/work/local-lee-yang-response.md).
-- [Base cube zero response](https://github.com/ACACIA0047/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit/work/cube-zero-response.md) and its [integer checker](https://github.com/ACACIA0047/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit/work/cube-zero-response-check.py).
+- [Base first-zero covariance cone](https://github.com/TheorySwampland/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit/work/first-zero-covariance-cone.md).
+- [Base local Lee–Yang response](https://github.com/TheorySwampland/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit/work/local-lee-yang-response.md).
+- [Base cube zero response](https://github.com/TheorySwampland/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit/work/cube-zero-response.md) and its [integer checker](https://github.com/TheorySwampland/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit/work/cube-zero-response-check.py).
 
 The Walsh inverse and CU14 certificate method are adapted from that read-only base checker, whose full source was read. The fourth-order part of the new run integrates the existing certificate into the complete family and is not counted as a new theorem. The additions are the complete all-coupling sixth- and eighth-order certificates, and their use with GZ6 to settle every source on this free cube. Earlier exact calculations at the single rational value \(\tanh J=2/9\) are historical checks; the present theorem relies on the all-interval integer certificate and does not extrapolate those rational values.
 

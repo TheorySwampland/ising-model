@@ -14,7 +14,7 @@ S_n(gx_1,\ldots,gx_n)=\prod_i\Omega_g(x_i)^{-\Delta_\sigma}S_n(x_1,\ldots,x_n).
 \]
 变换域包括特殊共形变换。指数、固定纯幂归一化、全网格极限与全 Möbius 结论均是待证义务，不能以 Gaussian 窗的相对归一化或条件高矩替代。本稿的 \(c=EX^4/V^2\) 与上式的 \(c_{\rm norm}\) 不同。
 
-第40研究提交 [3866f6dd](https://github.com/ACACIA0047/ising-model/commit/3866f6dde52f3647944781e494ebfe8eb0df1829)，实际父5d2e1726，21个完整原始UTF-8 body共1,909,192 B已逐字节核准；独立回执 [4ee34ccc](https://github.com/ACACIA0047/ising-model/commit/4ee34ccc3c695d7bc0393f943d43f3b81b48608a)，实际父61419cb7，44,185 B／928 LF也完整核准。研究CAS首次成功。回执首次返回UNKNOWN，随后fresh main显示61419直接继承研究提交、仅3条peer3.3.10路径改变、本unit872旧叶不变且回执路径缺失；以该真实新父重建后第二次CAS成功，UNKNOWN原因未推断。两次本地schema断言与一次只读诊断SyntaxError另存原manifest，不与服务端返回混记。Scale前置准备另对缓存22个完整body重核哈希与基线树，不冒称又一次网络回读。
+第40研究提交 [3866f6dd](https://github.com/TheorySwampland/ising-model/commit/3866f6dde52f3647944781e494ebfe8eb0df1829)，实际父5d2e1726，21个完整原始UTF-8 body共1,909,192 B已逐字节核准；独立回执 [4ee34ccc](https://github.com/TheorySwampland/ising-model/commit/4ee34ccc3c695d7bc0393f943d43f3b81b48608a)，实际父61419cb7，44,185 B／928 LF也完整核准。研究CAS首次成功。回执首次返回UNKNOWN，随后fresh main显示61419直接继承研究提交、仅3条peer3.3.10路径改变、本unit872旧叶不变且回执路径缺失；以该真实新父重建后第二次CAS成功，UNKNOWN原因未推断。两次本地schema断言与一次只读诊断SyntaxError另存原manifest，不与服务端返回混记。Scale前置准备另对缓存22个完整body重核哈希与基线树，不冒称又一次网络回读。
 
 本批只读基线main **4ee34ccc3c695d7bc0393f943d43f3b81b48608a**、tree **5969feb1a47cfcc2eb7556e68bd3a2d2fed74152**，观测于2026-10-09 11:29:00 UTC。[远端地图](../input/remote-main-intake-batch41.md)列13个平等unit、12177非目录叶和本unit873叶。19部分不可变子树组装中1fresh／18按SHA复用cache；root及scale分别核准全部1106个Git tree hash。867旧非导航中864本地逐blob核同，3个remote-only按mode/type/blob保护；六导航before匹配基线。相对第40 intake共298路径变化：272新增、26修改、0删除，本unit22、其他276；元数据不自动采用新证明。
 

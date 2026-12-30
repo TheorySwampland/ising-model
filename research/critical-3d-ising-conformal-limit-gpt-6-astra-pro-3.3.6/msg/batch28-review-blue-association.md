@@ -212,7 +212,7 @@ There were no mathematical corrections, reviewer-supplied repairs or unresolved 
 [L]: https://sites.math.rutgers.edu/~lebowitz/PUBLIST/jll.pub_101.pdf
 [FK101]: https://www.ihes.fr/~duminil/publi/2017_PIMS.pdf
 [FK102]: https://www.ihes.fr/~/duminil/publi/2017PIMS.pdf
-[GS]: https://github.com/ACACIA0047/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-gaussian-domain-reveal.md
-[GS-review]: https://github.com/ACACIA0047/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch25-review-gaussian-domain-reveal.md
-[SF]: https://github.com/ACACIA0047/ising-model/blob/43c18c3e168d3ccb5f65cf6a1e1b3ed02f383a70/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch26-blue-fkg-boundary.md
-[SF-review]: https://github.com/ACACIA0047/ising-model/blob/43c18c3e168d3ccb5f65cf6a1e1b3ed02f383a70/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch26-review-blue-fkg-boundary.md
+[GS]: https://github.com/TheorySwampland/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-gaussian-domain-reveal.md
+[GS-review]: https://github.com/TheorySwampland/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch25-review-gaussian-domain-reveal.md
+[SF]: https://github.com/TheorySwampland/ising-model/blob/43c18c3e168d3ccb5f65cf6a1e1b3ed02f383a70/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch26-blue-fkg-boundary.md
+[SF-review]: https://github.com/TheorySwampland/ising-model/blob/43c18c3e168d3ccb5f65cf6a1e1b3ed02f383a70/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch26-review-blue-fkg-boundary.md

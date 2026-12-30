@@ -126,7 +126,7 @@ A=\mathbb P_{Q_w\otimes Q_w}(K_1\cap K_2\ne\varnothing).
 
 This last event uses four currents: two pair-sourced currents and two vacuum currents. It is not the native event with its current labels renamed.
 
-The native fourth-cumulant identity and the complete-component deletion relation are established inputs. Their finite forms are in Aizenman–Duminil-Copin, [arXiv:1912.07973v4, equation (3.11), Lemma A.1 and equation (A.7)](https://arxiv.org/pdf/1912.07973v4). The same-source normalization and repeated-mark conventions were checked in the equal-standing Ising 3.3.1 [source-averaged current transfer note](https://github.com/ACACIA0047/ising-model/blob/58f69d8277dea1d611613445dac54b24bf2ee52d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md), read at commit 58f69d8277dea1d611613445dac54b24bf2ee52d, blob edbc0fe9b40466c788cbda2c66021c358ae8aa7a. Their priority is retained.
+The native fourth-cumulant identity and the complete-component deletion relation are established inputs. Their finite forms are in Aizenman–Duminil-Copin, [arXiv:1912.07973v4, equation (3.11), Lemma A.1 and equation (A.7)](https://arxiv.org/pdf/1912.07973v4). The same-source normalization and repeated-mark conventions were checked in the equal-standing Ising 3.3.1 [source-averaged current transfer note](https://github.com/TheorySwampland/ising-model/blob/58f69d8277dea1d611613445dac54b24bf2ee52d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md), read at commit 58f69d8277dea1d611613445dac54b24bf2ee52d, blob edbc0fe9b40466c788cbda2c66021c358ae8aa7a. Their priority is retained.
 
 ## 2. The retained partition relation
 
@@ -200,7 +200,7 @@ Neither (NC10) nor (NC11) equates two independently augmented components with th
 
 ## 3. A coloring kernel that separates the quantities
 
-This section uses the finite current-color identity proved in [current-color-source.md](current-color-source.md), whose current-count derivation retains the original source law. Only that finite identity is needed here. It assigns fair independent signs to complete sourced-plus-vacuum components; fixing the marked component sign gives output densities \(f\) and \(g\).
+This section uses the finite current-color identity proved in current-color-source.md, whose current-count derivation retains the original source law. Only that finite identity is needed here. It assigns fair independent signs to complete sourced-plus-vacuum components; fixing the marked component sign gives output densities \(f\) and \(g\).
 
 Condition on the complete marked component \(K=S\) under \(Q_w\). Outside \(S\), both current restrictions are vacuum currents on the free induced graph \(G\setminus S\). Their fair component coloring has law \(\mu_{G\setminus S}\). Thus the densities for a component forced to a particular sign are
 
@@ -527,7 +527,7 @@ The check passed using rational arithmetic. No current cutoff, coupling approxim
 
 ## 8. Provenance, scope, and retained failure
 
-The [current-color source manuscript](current-color-source.md), read at SHA256
+The current-color source manuscript, read at SHA256
 24da9c6e407f2de5de428c34322a5eda527beb3ccbc50b7560e47d560530b5fa, supplies only the finite source-color identification used in Section 3. Its underlying source coupling is credited there to Hansen, Jiang and Klausen. No new coupling is claimed here. The component-exterior factorization and all likelihood ratios in (NC12)–(NC18) have their original finite normalizers explicitly shown.
 
 The Ising 3.3.1 source-averaged note was fetched at the exact commit and blob specified above. Its general deletion identity, retained partition correction, and prescribed-path connector formula were checked. Its forest bound \(\delta\le A<(2\delta)\), and the distinction between fixed endpoints and the original same-source average, remain intact. The native-fusion and retained-cover failures of stronger termwise estimates are not relabeled as the present source-variance result.
@@ -546,7 +546,7 @@ The same-color likelihood kernel in (NC17)–(NC18) is the part that remains to 
 
 ## Review status
 
-The query-bridge contributor completed a [nonparticipant mathematical review](../msg/current-cluster-comparison-review.md), with result PASS and no remaining required correction. The reviewer independently reconstructed the finite coloring kernels, native and augmented original-source path laws, allocation variance, divergent ratio, and exact small certificate. The sole requested clarification was the zero-mass source-pair convention following (NC6); it was added and checked before the revised mathematical freeze, SHA256 `24b53705fd90145e90491894e4b3678076de8ea9347213fd5ce489ce0962274b`.
+The query-bridge contributor completed a [nonparticipant mathematical review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-cluster-comparison-review.md), with result PASS and no remaining required correction. The reviewer independently reconstructed the finite coloring kernels, native and augmented original-source path laws, allocation variance, divergent ratio, and exact small certificate. The sole requested clarification was the zero-mass source-pair convention following (NC6); it was added and checked before the revised mathematical freeze, SHA256 `24b53705fd90145e90491894e4b3678076de8ea9347213fd5ce489ce0962274b`.
 
 That contributor did not develop this comparison. Its prior development of the companion tree-allocation manuscript and separate review of the current-color source input remain disclosed roles, not substitute reviews of this proof. Only this review-status section changed after the revised mathematical freeze.
 

@@ -376,7 +376,7 @@ A possible next use of RW30 is a true finite-range odd-spin transport with its s
 The root AGENTS, complete owned ENTRY, input/problem.md and input/README.md were read for this batch. Only this branch's work, msg and check files are written.
 
 Adopted peer input, fetched and read in full at ref 6ac696c7e1ecafc6ddc04e4adf7816524c38bdde:
-- [unit 3.3.5 even-moment-response.md](https://github.com/ACACIA0047/ising-model/blob/6ac696c7e1ecafc6ddc04e4adf7816524c38bdde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-moment-response.md), blob 15b12eeb88d2fcd67d4b3a36eda922ee6b9a7141. RW8 uses EM10–EM21's fixed even local function, signed coefficient envelope, sublattice and fixed-order scope. The finite allocation and cycle proof was checked; its other raw-response claims are not additional premises.
+- [unit 3.3.5 even-moment-response.md](https://github.com/TheorySwampland/ising-model/blob/6ac696c7e1ecafc6ddc04e4adf7816524c38bdde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/even-moment-response.md), blob 15b12eeb88d2fcd67d4b3a36eda922ee6b9a7141. RW8 uses EM10–EM21's fixed even local function, signed coefficient envelope, sublattice and fixed-order scope. The finite allocation and cycle proof was checked; its other raw-response claims are not additional premises.
 
 Owned adopted input:
 - [tensor-conditional-response.md](tensor-conditional-response.md), TC1–TC27 and [its review](review-tensor-conditional-response.md): exact same Q^0, full trace-free variance and ε_a innovation.

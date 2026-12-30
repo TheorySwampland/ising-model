@@ -80,7 +80,7 @@ Every edge crossing \(C\) has zero current in both replicas, which explains the 
 
 ## Signed-field component identity
 
-The finite-graph switching lemma used here is the usual combinatorial identity; see [Duminil-Copin, Frame 5](https://arxiv.org/abs/2208.00864v1), whose [source is archived locally](../input/arxiv/2208.00864v1/source/hdc.tex), or the full proof in the [archived Aizenman–Duminil-Copin–Sidoravicius source](../input/arxiv/1311.1937v3/source/main.tex). The following signed-field use is justified algebraically, without assigning a probability measure to signed currents.
+The finite-graph switching lemma used here is the usual combinatorial identity; see [Duminil-Copin, Frame 5](https://arxiv.org/abs/2208.00864v1), whose [source is archived locally](../input/arxiv/2208.00864v1/README.md), or the full proof in the [archived Aizenman–Duminil-Copin–Sidoravicius source](../input/arxiv/1311.1937v3/README.md). The following signed-field use is justified algebraically, without assigning a probability measure to signed currents.
 
 For arbitrary real \(h\) on a finite induced graph \(I\), and labelled vertices \(x,y\in I\), one has
 

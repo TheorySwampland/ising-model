@@ -1,6 +1,6 @@
 # Complete physical-quotient information at a small squared-dose budget
 
-Adopted in Ising 3.3.3 batch97 with the [complete nonauthor review](review-complete-physical-quotient-small-squared-dose.md). Original QAB proof/review bytes and its historical pending/unpaid statements remain unchanged; the completed reviews and later QP results are distinguished in the [adoption report](../output/continuation-full-quotient-budget-2026-10-09.md) and [source audit](../input/full-quotient-source-audit.md). [Exact originals](../input/full-quotient-intake/frozen-manuscripts.json).
+Adopted in Ising 3.3.3 batch97 with the [complete nonauthor review](review-complete-physical-quotient-small-squared-dose.md). Original QAB proof/review bytes and its historical pending/unpaid statements remain unchanged; the completed reviews and later QP results are distinguished in the [adoption report](../../../../output/continuation-full-quotient-budget-2026-10-09.md) and [source audit](../../../full-quotient-source-audit.md). [Exact originals](../../../full-quotient-intake/frozen-manuscripts.json).
 
 Unit Ising 3.3.3. Author: retained_profile_continuation. QAB-v1, 2026-10-09 UTC. Independent review pending. This manuscript was developed after QNB-v1 was frozen and does not modify it. Root supplied the full-posterior research question and permitted this successor after receiving the candidate; root supplied no step of the new all-degree summation. The proof invokes the frozen, not yet independently adopted QNB bridge, whose review status must remain explicit.
 

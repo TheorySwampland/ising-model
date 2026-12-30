@@ -6,12 +6,12 @@ Date: 2026-10-07, batch 9. Reviewer: plane_bridge, who did not author the main n
 
 The complete [augmentation-transfer.md](augmentation-transfer.md), including AT1–AT28 and every scope paragraph, was read and reconstructed. The reviewed pre-status-update snapshot has 26,990 bytes, SHA-256 6952c91110aca2ec731e02f480de3f743c574b15ae70864f23d81fdf2eec80ca, and Git blob 341d12597955e797ec69f0aa8796e3f8acba5f38.
 
-The reviewer independently fetched and read the following two peer main texts completely through the GitHub plugin at [52d694c8b02206c991d8d7483f129b8eeddcbb41](https://github.com/ACACIA0047/ising-model/tree/52d694c8b02206c991d8d7483f129b8eeddcbb41):
+The reviewer independently fetched and read the following two peer main texts completely through the GitHub plugin at [52d694c8b02206c991d8d7483f129b8eeddcbb41](https://github.com/TheorySwampland/ising-model/tree/52d694c8b02206c991d8d7483f129b8eeddcbb41):
 
 | Source | Blob | Scope |
 | --- | --- | --- |
-| [augmented-iic-infinite-overlap.md](https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/augmented-iic-infinite-overlap.md) | 220a6e7cd39fa3f1ea5c415f09727e11613ce8e4 | AO1–AO18 and the fixed-root versus moving-scale and dimension-four qualifications |
-| [physical-iic-deficit-interface.md](https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/physical-iic-deficit-interface.md) | 4d2714ab3fabe34025249f972edcc2debc9e6768 | PI1–PI27, with PI12–PI17 separately rederived from complete-component weights |
+| [augmented-iic-infinite-overlap.md](https://github.com/TheorySwampland/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/augmented-iic-infinite-overlap.md) | 220a6e7cd39fa3f1ea5c415f09727e11613ce8e4 | AO1–AO18 and the fixed-root versus moving-scale and dimension-four qualifications |
+| [physical-iic-deficit-interface.md](https://github.com/TheorySwampland/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/physical-iic-deficit-interface.md) | 4d2714ab3fabe34025249f972edcc2debc9e6768 | PI1–PI27, with PI12–PI17 separately rederived from complete-component weights |
 
 The author read the companion peer reviews and the primary ADC source. This review did not substitute that author's reading for a new primary-paper audit: its own external reading is the two complete peer main texts just specified. The elementary finite switching identity, GKS and Lebowitz remain credited standard inputs. The new normalization, partition cancellation, bond interpolation and short-bridge calculations are reproduced below.
 

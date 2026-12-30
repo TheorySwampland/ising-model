@@ -8,8 +8,8 @@ Unit Ising 3.3.9, batch 14. Date: 2026-10-12 UTC. Reviewer: `root`; author: `com
 
 | Completely read object | Bytes / LF | SHA-256 | Git blob |
 |---|---:|---|---|
-| [Main proof](component-contact.md) | 36,005 / 489 | `fb3ab65f9f1097b81bcaa119c3855dd97d26b8256edffd2f1c1fe983e7fc2338` | `346c3ea2404ebf954a6e28aac260766700c41dd2` |
-| [Author handoff](../msg/component-contact.md) | 19,490 / 192 | `a122d62e41ebf69e40bea461f1d1af43b2f1dd6cbcf685e2583d2cb01844519f` | `0cb63cb844ba6850ca7c1807616b45642ddeff2b` |
+| Main proof | 36,005 / 489 | `fb3ab65f9f1097b81bcaa119c3855dd97d26b8256edffd2f1c1fe983e7fc2338` | `346c3ea2404ebf954a6e28aac260766700c41dd2` |
+| [Author handoff](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/component-contact.md) | 19,490 / 192 | `a122d62e41ebf69e40bea461f1d1af43b2f1dd6cbcf685e2583d2cb01844519f` | `0cb63cb844ba6850ca7c1807616b45642ddeff2b` |
 
 The reviewer read the complete main in nontruncated ranges LF1–245 and LF246–489, and subsequently reread its conditional laws and infinite-volume proof. The entire 192-LF handoff was read. A later combined output truncated part of the repeated main/source display; the affected main LF260–489 was separately recovered, and the relevant old-source ranges were read separately. That truncated display is not being counted as a complete extra reading.
 
@@ -133,18 +133,18 @@ The additional own-source reading used here is deliberately limited:
 
 | Inherited object | Actual selected reading in this review | Adopted scope |
 |---|---|---|
-| [OSR](odd-source-response.md), blob `b50a61ea386a27f245d00e658379fbb78fa63423` | LF11–50, LF114–218, LF358–407 | Physical and ghost source, the two root laws, one-occurrence sector, original Schwartz variance and row bounds, actual fixed-source current limit and stopped parity claim |
-| [OSR review](odd-source-response-review.md), blob `9952498776dbdaba751649c6b6fa073c82e86bf7` | LF299–337, complete §8 | Finite-edge count limit, positive source denominator, summable ghost tails, actual Palm densities and limit order |
-| [MP](multi-port-budget.md), blob `c61f2228aa7f1c81ebc3e0d18a8ad682bc50abd7` | LF1–157 | Original normalization and the already reviewed strict \(\beta_c<51/200\) contract |
-| [MP review](../msg/review-multi-port-budget.md), blob `8d016e955c0ca1390d00fb7e82546e573bc35e39` | LF1–155, with opening range recovered after combined-output truncation | Original FSS normalization, analytic Watson tail and prior independent rational certificate; no program rerun |
-| [source-audit](source-audit.md), blob `a4e5655a4c0ba985fad8a7ea797c3e611f5e24f3` | LF1–61 and LF197–225 | Previously adopted qualitative \(m^+(\beta_c)=0\), actual model scope and absence of a rate |
-| [source-audit review](../msg/review-source-audit.md), blob `b891b1216b887d351e84f043d8758138fa7c8d10` | LF1–125 | Older pressure/source proof and its stated historical scope; not a new proof of ADCS |
+| OSR, blob `b50a61ea386a27f245d00e658379fbb78fa63423` | LF11–50, LF114–218, LF358–407 | Physical and ghost source, the two root laws, one-occurrence sector, original Schwartz variance and row bounds, actual fixed-source current limit and stopped parity claim |
+| [OSR review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/odd-source-response-review.md), blob `9952498776dbdaba751649c6b6fa073c82e86bf7` | LF299–337, complete §8 | Finite-edge count limit, positive source denominator, summable ghost tails, actual Palm densities and limit order |
+| MP, blob `c61f2228aa7f1c81ebc3e0d18a8ad682bc50abd7` | LF1–157 | Original normalization and the already reviewed strict \(\beta_c<51/200\) contract |
+| [MP review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-multi-port-budget.md), blob `8d016e955c0ca1390d00fb7e82546e573bc35e39` | LF1–155, with opening range recovered after combined-output truncation | Original FSS normalization, analytic Watson tail and prior independent rational certificate; no program rerun |
+| source-audit, blob `a4e5655a4c0ba985fad8a7ea797c3e611f5e24f3` | LF1–61 and LF197–225 | Previously adopted qualitative \(m^+(\beta_c)=0\), actual model scope and absence of a rate |
+| [source-audit review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-source-audit.md), blob `b891b1216b887d351e84f043d8758138fa7c8d10` | LF1–125 | Older pressure/source proof and its stated historical scope; not a new proof of ADCS |
 
 The complete branch handoff records author reading separately, including the author's complete OSR reads and its new ADCS abstract/version check. Those author reads are not attributed to the reviewer. ADCS is inherited through the established source-audit contract; the reviewer has not freshly audited its whole primary proof, and no magnetic decay exponent or full-susceptibility amplitude is inferred from it. Old integer certificate files were neither rerun nor presented as new physical evidence.
 
 ## 7. Subsequent use and final boundary
 
-The separate [OIA adoption record](../msg/aggregation-adoption-14.md), authored by root, fixes the original **full positive Gaussian Schwartz source**, the actual response-root denominator and the convention \(D_N=3-EY_N^4\). The CC handoff correctly states a conditional use: CC39 turns OIA's threshold two into CC's threshold three, and CC22 transfers any independently proved positive frequency of \(\mathcal G_{3,r_N,W_N}\) to actual contact. The resulting lower bound
+The separate [OIA adoption record](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/aggregation-adoption-14.md), authored by root, fixes the original **full positive Gaussian Schwartz source**, the actual response-root denominator and the convention \(D_N=3-EY_N^4\). The CC handoff correctly states a conditional use: CC39 turns OIA's threshold two into CC's threshold three, and CC22 transfers any independently proved positive frequency of \(\mathcal G_{3,r_N,W_N}\) to actual contact. The resulting lower bound
 \[
  \liminf_ND_N\ge\frac3{u_0^2}\bigl(\sqrt{1+2q_0}-1\bigr)
 \]

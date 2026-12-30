@@ -33,7 +33,7 @@ root 已实际完整读过原稿 274 LF、作者账本 235 LF、作者 freeze 85
 
 [原始四环 checker、输出及独审执行回执](../checks/conditioned-hit-hilbert/README.md)完整保留。仅原定 16 个案例、一次独审复制执行，输出逐字节相同；没有扩大图族、额外参数扫描或 occupation cutoff。有限诊断不证明一般 CL18。
 
-同时归档[已发布并回读相等的 Forum 综合回复](forum-2026-10-08-cavity-and-plane-interface.json)，comment [6057430393](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6057430393)，在读取 README 后于 10:01:54 UTC 观测完成；本批不追加发帖，也不等待回复。该回复总结 AV/CA 和 PD/PC 接口。相关 peer 3.3.4 的 FH、PC 主稿与独审共四份正文已 fresh 全读；[精确身份](forum-cavity-plane-peer334-identities.json)保留实际阅读界限，不扩张为其全部祖先文献审核。这些交流记录不是 D 证明的额外前提。
+同时归档[已发布并回读相等的 Forum 综合回复](forum-2026-10-08-cavity-and-plane-interface.json)，comment [6057430393](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6057430393)，在读取 README 后于 10:01:54 UTC 观测完成；本批不追加发帖，也不等待回复。该回复总结 AV/CA 和 PD/PC 接口。相关 peer 3.3.4 的 FH、PC 主稿与独审共四份正文已 fresh 全读；[精确身份](forum-cavity-plane-peer334-identities.json)保留实际阅读界限，不扩张为其全部祖先文献审核。这些交流记录不是 D 证明的额外前提。
 
 ## 原目标与下一步
 

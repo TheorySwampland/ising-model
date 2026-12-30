@@ -278,9 +278,9 @@ The complete final proof, all code in the checker, and the full JSON report were
 
 | Artifact | Bytes | SHA-256 | Git blob |
 | --- | ---: | --- | --- |
-| [Proof](exact-singleton-product-transport.md) | 23870 | 68d7a5360dfd3ad085ca25357e84b8ae8053f08420800307e96eb1b4ecdc1482 | d1e49d2446f7d18e567958f4dfdfcd2ccf9e0337 |
-| [Checker](../code/check_exact_singleton_product_transport.py) | 14115 | c67e3508ffa984e3737c45752acd6900dc8aaa62c9f9770f2350d5df523375d4 | 54ccbd73ea2e5ba2f43d226fdb681df16e841cec |
-| [Report](../output/exact-singleton-product-transport-checks.json) | 16819 | d9eb78231edd8d4baf6c3084e0801dffc08dd0748027da8ee28d4654ff22e36d | 29ec8aa44366de17edbee0aae3d7cd80f758ad1c |
+| [Proof](../../../../../../../work/exact-singleton-product-transport.md) | 23870 | 68d7a5360dfd3ad085ca25357e84b8ae8053f08420800307e96eb1b4ecdc1482 | d1e49d2446f7d18e567958f4dfdfcd2ccf9e0337 |
+| [Checker](../../../../../../../code/check_exact_singleton_product_transport.py) | 14115 | c67e3508ffa984e3737c45752acd6900dc8aaa62c9f9770f2350d5df523375d4 | 54ccbd73ea2e5ba2f43d226fdb681df16e841cec |
+| [Report](../../../../../../../output/exact-singleton-product-transport-checks.json) | 16819 | d9eb78231edd8d4baf6c3084e0801dffc08dd0748027da8ee28d4654ff22e36d | 29ec8aa44366de17edbee0aae3d7cd80f758ad1c |
 
 For the dependency used in (R18), I read the explicit exterior-observable proof in source-multiplicity-response.md, Section 4, including (17a)–(17c), and the neighboring localization statements. Its frozen blob is ed714c80d02efcaac1d3136261465a64e5869dd6, previously independently checked in the rooted-source review. The earlier multiplicity identity was reconstructed directly in (R7). The single-bridge reduction was already fully audited in review-reflected-multipoint-response.md and has also been checked directly above. Neither that earlier review nor my own literature audit is counted as an additional independent validation of this new theorem.
 

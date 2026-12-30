@@ -1,6 +1,6 @@
 # Nonparticipant review of the active-source block calibration
 
-Unit: Ising 3.3.6. Reviewer: endpoint-bridge contributor. Developer: query-bridge contributor. Verdict: **PASS** for the complete [weak-observation-active-blocks.md](../work/weak-observation-active-blocks.md), (AB1)–(AB12), including its stated limitations. No mathematical revision is requested.
+Unit: Ising 3.3.6. Reviewer: endpoint-bridge contributor. Developer: query-bridge contributor. Verdict: **PASS** for the complete [weak-observation-active-blocks.md](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-observation-active-blocks.md), (AB1)–(AB12), including its stated limitations. No mathematical revision is requested.
 
 Reviewed mathematical freeze SHA-256: 2faee91925556765e22f1dd5f69a850699a578195e92e7c7b9bdb06b59d15bb7. The reviewer did not participate in the development of this extension or its source choice. The calculations below were reconstructed from the original disjoint-edge Ising law; neither the preceding fixed-source block manuscript nor a numerical certificate is needed as a proof input. The earlier weak-observation manuscript was independently reviewed already, but its unproved uniform even estimate is not assumed here.
 

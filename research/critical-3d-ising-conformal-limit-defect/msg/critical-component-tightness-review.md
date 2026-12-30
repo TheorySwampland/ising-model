@@ -14,7 +14,7 @@ The complete [peer logarithmic proof](../../critical-3d-ising-conformal-limit-2/
 \tag{1}
 \]
 
-The primary statements were checked directly in the archived [Duminil-Copin–Panis source](../../critical-3d-ising-conformal-limit/input/arxiv/2404.05700v2/source/mainv3.tex), blob `7e18b97eb4538fc1d83ae9ba254943aa3584d56c`, and [Aizenman–Duminil-Copin source](../../critical-3d-ising-conformal-limit/input/arxiv/1912.07973v4/source/4D_triviality_June_2021_final.tex), blob `4a7775548d758d56ab0d6e93a64aa1cf1ab923bf`. These are credited theorem inputs; this audit reconstructs the peer's new scalar deduction from them.
+The primary statements were checked directly in the archived [Duminil-Copin–Panis source](../../critical-3d-ising-conformal-limit/input/arxiv/2404.05700v2/README.md), blob `7e18b97eb4538fc1d83ae9ba254943aa3584d56c`, and [Aizenman–Duminil-Copin source](../../critical-3d-ising-conformal-limit/input/arxiv/1912.07973v4/README.md), blob `4a7775548d758d56ab0d6e93a64aa1cf1ab923bf`. These are credited theorem inputs; this audit reconstructs the peer's new scalar deduction from them.
 
 ### State and critical quantifier
 

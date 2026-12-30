@@ -18,7 +18,7 @@ where \(G(z)=\langle\sigma_0\sigma_z\rangle_{\beta_c}\). Write \(K=\beta_c\), \(
 
 The connectivity is in the entire union of two original currents. No extra sourceless current is included in that union. Finite free-volume limits precede the source-partner limits.
 
-The primary inputs are the backbone chain rule, IIC construction, and the three conclusions of [Panis, Theorem 2.5, arXiv:2406.15243v2](https://arxiv.org/abs/2406.15243v2), available in the [archived source](../input/arxiv/2406.15243v2/source/SusceptibilityV1.tex). The all-measurable Palm identity is proved in [the original-IIC mass note](original-iic-mass.md). No cumulant-monotonicity theorem is used, and no novelty claim is made.
+The primary inputs are the backbone chain rule, IIC construction, and the three conclusions of [Panis, Theorem 2.5, arXiv:2406.15243v2](https://arxiv.org/abs/2406.15243v2), available in the [archived source](../input/arxiv/2406.15243v2/README.md). The all-measurable Palm identity is proved in [the original-IIC mass note](original-iic-mass.md). No cumulant-monotonicity theorem is used, and no novelty claim is made.
 
 ## Common-domain switching
 
@@ -176,7 +176,7 @@ The subsequent [mass-transport argument](iic-mass-transport.md) strengthens the 
 
 The proof also works whenever the corresponding surface sum of \(G^2\) and backbone return bound vanish and Panis mixing holds. These inputs hold in \(d>4\), where Panis's positive avoidance theorem selects the two-end alternative for this common-root sourced IIC law. Thus the argument passes the high-dimensional countercheck.
 
-[Hansen–Klausen, arXiv:2607.07616v1, Theorem 1.1](https://arxiv.org/abs/2607.07616v1) concerns ordinary sourceless double currents. Its proof uses uniform even-subgraph flow parity; see Lemma 2.4 and the proof of the theorem in the [archived source](../input/arxiv/2607.07616v1/source/main3.tex). It does not establish one-endedness for the sourced IIC pair.
+[Hansen–Klausen, arXiv:2607.07616v1, Theorem 1.1](https://arxiv.org/abs/2607.07616v1) concerns ordinary sourceless double currents. Its proof uses uniform even-subgraph flow parity; see Lemma 2.4 and the proof of the theorem in the [archived source](../input/arxiv/2607.07616v1/README.md). It does not establish one-endedness for the sourced IIC pair.
 
 The precise obstruction is visible in finite volume. Given a total integer current \(N=n+m\), label its edge copies and color them red or blue. Conditional on \(N\), assignments are uniform subject to the red source set \(S\). For every edge with \(N_e\ge1\), the sum of \(\binom{N_e}{j}\) over either parity of \(j\) is \(2^{N_e-1}\). Hence the red parity graph is uniform on the affine set of support subgraphs with source set \(S\), rather than on the even subgraphs when \(S\ne\emptyset\).
 

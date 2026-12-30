@@ -25,7 +25,7 @@ The four adoption reviews, the older local odd proof, the mixed-buffer note, the
 
 ## Running bilinear review
 
-The [peer adoption review](https://github.com/ACACIA0047/ising-model/blob/34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3/research/critical-3d-ising-conformal-limit-2/msg/running-bilinear-adoption-review.md) reconstructs the shifted-cube estimate, arbitrary internal offsets, signed coefficients, repeated labels, fixed-mesh free exhaustion, shell comparison and Schwartz partition. It finds no missing support-diameter factor and no correction to the theorem or its coefficient budgets.
+The [peer adoption review](https://github.com/TheorySwampland/ising-model/blob/34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3/research/critical-3d-ising-conformal-limit-2/msg/running-bilinear-adoption-review.md) reconstructs the shifted-cube estimate, arbitrary internal offsets, signed coefficients, repeated labels, fixed-mesh free exhaustion, shell comparison and Schwartz partition. It finds no missing support-diameter factor and no correction to the theorem or its coefficient budgets.
 
 It also verifies the exact equivalence
 \[
@@ -37,7 +37,7 @@ These remain hypotheses not proved for the exact critical state. Its provenance 
 
 ## Fixed odd projection: attribution repaired and proof reused
 
-The newly located [older proof](https://github.com/ACACIA0047/ising-model/blob/34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md) has the same blob at the original baseline. Its bounded parity insertion is
+The newly located [older proof](https://github.com/TheorySwampland/ising-model/blob/34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md) has the same blob at the original baseline. Its bounded parity insertion is
 \[
 \Psi_F(\eta)=\prod_{e\in F}(\tanh\beta_c)^{1-2\eta_e}.
 \]
@@ -47,7 +47,7 @@ Thus the 3.3.2 factorial proof is an alternative proof with explicit exponential
 
 ## Mixed buffer: useful native localization, different experiment
 
-The [mixed-buffer proof](https://github.com/ACACIA0047/ising-model/blob/34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mixed-buffer-exterior-neutrality.md) compares three **complete marked augmented-component records**. Its normalizers are \(V_H,V_D,V_D\). The factorization on a component \(C\subset D\) retains the full current partitions, including their hyperbolic factors. The insertion proof gives \(Z_{H\setminus C}/Z_H\le Z_{D\setminus C}/Z_D\), with the required direction. Summing the resulting sandwich yields the exit and total-variation comparisons in Eqs. (6)–(8).
+The [mixed-buffer proof](https://github.com/TheorySwampland/ising-model/blob/34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/mixed-buffer-exterior-neutrality.md) compares three **complete marked augmented-component records**. Its normalizers are \(V_H,V_D,V_D\). The factorization on a component \(C\subset D\) retains the full current partitions, including their hyperbolic factors. The insertion proof gives \(Z_{H\setminus C}/Z_H\le Z_{D\setminus C}/Z_D\), with the required direction. Summing the resulting sandwich yields the exit and total-variation comparisons in Eqs. (6)–(8).
 
 For a restricted component, the second exterior is an explicit mixture of current source sectors. Preserving the actual record marginal, disjoint source-parity supports make its total-variation distance from the sourceless replacement exactly the total nonempty-sector mass. A nonempty sector implies a buffer exit, giving Eqs. (13)–(14). No converse, uniform rare-history estimate or full-current stochastic monotonicity is assumed.
 

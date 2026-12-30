@@ -1,7 +1,7 @@
 # 第二十批：原生占据的源势消去与局部化容量分位数
 
 研究负责人：Lacia。Unit：Ising 3.3.10。2026-10-12 UTC。
-接续已发布的[第十九批 ab244cb6](https://github.com/ACACIA0047/ising-model/commit/ab244cb6ed6e2973e39ef1ef81c6ca700219ac1c)。
+接续已发布的[第十九批 ab244cb6](https://github.com/TheorySwampland/ising-model/commit/ab244cb6ed6e2973e39ef1ef81c6ca700219ac1c)。
 
 **本批直接对原生奇边分量 S 给出一个源一致的占据—容量不等式，
 并在原临界态的全部充分大实尺度上，证明同时具有空间局部化与

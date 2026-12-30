@@ -1,6 +1,6 @@
 # Independent review of common-prefix core response capture
 
-Publication navigation: [batch report](../output/continuation-common-prefix-core-response-2026-10-09.md) · [reviewed main](common-prefix-core-response-capture.md) · [exact frozen originals](../input/common-prefix-core-response-intake/frozen-manuscripts.json). Only this navigation was added; the frozen proof/review and its historical status remain unchanged.
+Publication navigation: [batch report](../../../../../../../output/continuation-common-prefix-core-response-2026-10-09.md) · [reviewed main](../../../../../../original-q-space-root-moments/own110-intake/sources/common-prefix-core-response-capture.md) · [exact frozen originals](../../../../../../common-prefix-core-response-intake/frozen-manuscripts.json). Only this navigation was added; the frozen proof/review and its historical status remain unchanged.
 
 Ising 3.3.3. Reviewer: /root/retained_profile_continuation. 2026-10-09 UTC.
 

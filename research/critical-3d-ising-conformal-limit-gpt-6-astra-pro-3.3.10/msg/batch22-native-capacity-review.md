@@ -288,13 +288,13 @@ After the revised readback, /root expressly authorized this one canonical report
 
 **Final disposition: the 36961-byte / 462-LF revised freeze, Git blob 402feb59cb84cd2e1e0c5c4fb1ccf1283e16631a and SHA256 b0df59781ec8556d5d3517ee243520e448273157d3d4e2f10f132dbf6496428f, passes the independent review after R1. The initial 904b5d4a... freeze retains REQUEST CHANGES. No claim is made that the unpaid positive-capacity or original field-limit target has been proved.**
 
-[NSR]: https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-spatial-response.md
-[VO]: https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-positive-linear-optimization.md
-[GO]: https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-spatial-global-observers.md
-[NCG]: https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-3/work/native-current-geometry.md
-[DF]: https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/green-localization-critical-flux.md
-[NC]: https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-3/work/native-coulomb-geometry.md
-[NSP]: https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-3/work/native-spreading-response.md
-[CBP]: https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/cavity-backbone-pair-bound.md
+[NSR]: https://github.com/TheorySwampland/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-spatial-response.md
+[VO]: https://github.com/TheorySwampland/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-positive-linear-optimization.md
+[GO]: https://github.com/TheorySwampland/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-spatial-global-observers.md
+[NCG]: https://github.com/TheorySwampland/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-3/work/native-current-geometry.md
+[DF]: https://github.com/TheorySwampland/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/green-localization-critical-flux.md
+[NC]: https://github.com/TheorySwampland/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-3/work/native-coulomb-geometry.md
+[NSP]: https://github.com/TheorySwampland/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-3/work/native-spreading-response.md
+[CBP]: https://github.com/TheorySwampland/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/cavity-backbone-pair-bound.md
 [ADC]: https://arxiv.org/pdf/1912.07973v4
 [RI]: https://arxiv.org/html/0704.2560v3

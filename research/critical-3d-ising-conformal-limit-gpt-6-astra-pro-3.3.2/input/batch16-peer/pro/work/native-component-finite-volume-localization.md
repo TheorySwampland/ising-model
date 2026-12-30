@@ -6,7 +6,7 @@ The native component can be replaced by its counterpart in a genuine free box, w
 
 The predecessor already proved the reflected screen, including its finite torus construction, and the positive-cone source-variance bound. The pro unit already proved source-specific FK transport after deletion. Those mechanisms are explicitly reused and reconstructed, not claimed as new. The new combination gives an exact marked-law total-variation identity and its uniform critical free-box application. No literature-wide priority claim is made.
 
-[Sources](../input/sources/native-component-localization.json) | [Proof self-review](review-native-component-localization.md) | [Exact check](../checks/check_native_component_localization.py)
+[Sources](../input/sources/native-component-localization.json) | [Proof self-review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-native-component-localization.md) | [Exact check](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/check_native_component_localization.py)
 
 ## 1. Finite experiment: retain the entire marked component
 

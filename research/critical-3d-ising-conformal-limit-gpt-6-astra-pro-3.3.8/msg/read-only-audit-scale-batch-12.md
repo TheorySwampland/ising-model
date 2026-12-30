@@ -9,7 +9,7 @@ independent nonauthor review. This record does not supply that review.
 
 The user authorized continuation only within this unit. Other units were
 read-only at the common initial main snapshot
-[36dd5e1c01205d9a62dc71c9704ccd316e4aabaa](https://github.com/ACACIA0047/ising-model/tree/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa).
+[36dd5e1c01205d9a62dc71c9704ccd316e4aabaa](https://github.com/TheorySwampland/ising-model/tree/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa).
 Unit numbers and model names confer no priority. Each claim below is
 classified by its actual hypotheses, argument, and source.
 
@@ -29,7 +29,7 @@ read.
 ## 2. What the original question still asks
 
 The fully read 3.3.1
-[original problem](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/problem.md)
+[original problem](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/problem.md)
 fixes the infinite-volume critical free, zero-field, unit-coupling
 nearest-neighbor Ising state on Z³. It asks for one
 `Delta_sigma in (1/2,1)` and one fixed positive amplitude c, the whole real
@@ -52,7 +52,7 @@ They identify the actual arguments rather than rankings among units.
 ### 3.3.1
 
 The ENTRY head, original problem, current-work headings, and the complete
-[Lee--Yang fourth-defect repair](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md)
+[Lee--Yang fourth-defect repair](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md)
 were read. The repair distinguishes the valid comparison with Gaussian
 lower-order moments from an invalid stronger comparison using actual
 Ising moments. Its positive-source product proves a coefficientwise
@@ -73,7 +73,7 @@ read at report scope, not independently reconstructed in this audit.
 
 The complete main text of each of the following was read:
 
-* [Lee--Yang coordinates](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lee-yang-coordinates.md)
+* [Lee--Yang coordinates](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lee-yang-coordinates.md)
   gives a genuine scalar compactification by ordered normalized root
   masses, with Gaussian mass allowed to escape to zero. Positive-source
   standardized law convergence is equivalent to convergence of these
@@ -85,7 +85,7 @@ The complete main text of each of the following was read:
   scope/corrections, including countability and each probe's own eventual
   sampling threshold; it was not reread in full.
 
-* [Fourth-moment variance reconstruction](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-moment-variance-reconstruction.md)
+* [Fourth-moment variance reconstruction](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-moment-variance-reconstruction.md)
   shows that one non-Gaussian positive-cone anchor and convergence of
   standardized positive-source laws can reconstruct all relative
   variances. The test uses a very small far translate, with displacement
@@ -94,7 +94,7 @@ The complete main text of each of the following was read:
   removes an additional variance input on that branch; it does not pay
   the hypotheses or fix a pure-power amplitude.
 
-* [Massive Green covariance boundary](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/massive-green-covariance-boundary.md)
+* [Massive Green covariance boundary](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/massive-green-covariance-boundary.md)
   builds positive mixtures of nearest-neighbor massive Green kernels
   preserving its listed covariance inequalities, reflection
   positivities, infrared/sliding and displayed DCP constraints. Yet its
@@ -105,7 +105,7 @@ The complete main text of each of the following was read:
   line-by-line proof.
 
 The statement and complete native reconstruction proof of
-[sequence scale germ](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sequence-scale-germ.md)
+[sequence scale germ](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sequence-scale-germ.md)
 were also read. Weak decorrelation of distant normalized Gaussian
 widths coexists with exact recovery of the origin spin from every
 countable dense width record in a bounded far interval. The analytic
@@ -121,14 +121,14 @@ entire project was not independently rederived here.
 ### 3.3.3
 
 The complete
-[susceptibility tangent budget](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-tangent-budget.md)
+[susceptibility tangent budget](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-tangent-budget.md)
 was read. Its original-model susceptibility input yields a stricter
 normalizer upper budget and a vanishing Ward mesh error for any existing
 nonzero scalar-normalized tangent. It does not pay the order-one
 dilation or special-conformal response.
 
 The complete
-[growth/completed-clock report](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-susceptibility-growth-and-completed-clock-powers-2026-10-09.md)
+[growth/completed-clock report](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-susceptibility-growth-and-completed-clock-powers-2026-10-09.md)
 and corresponding main-text headings were read. Its quantitative
 running-record density and finite clock-power ranges are explicit
 original-scale results. The admissible family may depend on the fixed
@@ -140,7 +140,7 @@ complete main proof or later concurrent projects.
 ### 3.3.4
 
 The main text and complete independent review of
-[scale orbit](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/scale-orbit.md)
+[scale orbit](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/scale-orbit.md)
 were read. One actual tangent determines all fixed scale ratios on its
 sequence and carries a changing-base cocycle. Covariance uniqueness is
 an additional input leading to regular variation; it does not fix the
@@ -149,7 +149,7 @@ separate an orbit, normalized uniqueness, and pure-power amplitude
 convergence.
 
 The main claims and detailed equivalence proof in
-[tangent constraint](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/tangent-constraint.md)
+[tangent constraint](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/tangent-constraint.md)
 were read. Excluding white-noise tangents, eliminating contact mass,
 positive lower separated covariance, strict block-variance growth, and
 its susceptibility nonconcentration condition are equivalent
@@ -158,7 +158,7 @@ positive away from the origin. No item in that equivalence is supplied
 just by naming another item.
 
 The full
-[rotation audit](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md)
+[rotation audit](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md)
 was read. It attributes and checks the later 3.3.1 axial chain giving
 continuous rotations, all affine-plane polynomial reflection positivity,
 and separated real-analytic representatives for actual tangents. These
@@ -166,7 +166,7 @@ are substantial adopted tangent properties, with the original
 uniqueness/contact/non-Gaussian/SCT boundaries retained.
 
 The complete
-[H-family scale interface](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/h-family-scale-interface-batch28.md)
+[H-family scale interface](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/h-family-scale-interface-batch28.md)
 was read. It derives quantitative forward/backward defect transfer and
 states the precise interval in which a fixed good family must intersect
 a collapse sequence. Unboundedness or positive density is insufficient

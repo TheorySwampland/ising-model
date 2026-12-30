@@ -2,11 +2,11 @@
 
 Ising 3.3.3. FNC-v1, 2026-10-12 UTC. Sole new proof author: **/root/selected_spin_route**. This is an author candidate with **zero independent review verdicts**. Root received the new calculations and requested explicit information, source, and limit boundaries; root supplied no formula or proof step. All earlier freezes, including the HV preparation checkpoint and RPF-v1, remain unchanged.
 
-The [source and contribution record](source-reading-and-contributions.md) gives the exact source identities and actual reading history. The [complete review request](complete-independent-review-request.md) covers this whole manuscript, every formula and unnumbered argument, both finite and critical statements, and all nonconclusions.
+The [source and contribution record](../source-reading-and-contributions.md) gives the exact source identities and actual reading history. The [complete review request](../complete-independent-review-request.md) covers this whole manuscript, every formula and unnumbered argument, both finite and critical statements, and all nonconclusions.
 
 ## 1. What is obtained
 
-The ordinary FK completion in peer [HV](sources/history-variance-loss.md), with its [complete review](sources/history-variance-loss-review.md), can be realized as an **auxiliary graph appended to our true first integer current**. This retains both original currents, both original ordered source priors, the synchronous ordinary NS history, the actual completion weight, and the natural physical kernel \(K_G\). The single-current EX history in HV is not identified with our two-current history.
+The ordinary FK completion in peer HV, with its complete review, can be realized as an **auxiliary graph appended to our true first integer current**. This retains both original currents, both original ordered source priors, the synchronous ordinary NS history, the actual completion weight, and the natural physical kernel \(K_G\). The single-current EX history in HV is not identified with our two-current history.
 
 For the exact parity-measurable IRM whole-chi and minimum-hit selections specified below, this auxiliary graph has a fresh ordinary FK remainder and independent queried-edge additions after conditioning on the **coarse parity record**. Conditioning on the **full integer record** gives a different, explicitly stated addition law. Neither auxiliary graph is supplied to the Gaussian observer.
 
@@ -33,7 +33,7 @@ The subscript D distinguishes the genuine double-even padding probability from t
 
 The original probability \(P\) first draws two **independent ordered pairs** \((a,b)\) and \((x,y)\), each with the complete prior \(\pi\). Given them, \(n_1\sim P_G^{a\triangle b}\) and \(n_2\sim P_G^0\) are independent true integer currents. Set \(N=n_1+n_2\). Let \(K\) be the complete positive-support component of \(N\) containing the physical mark \(a\); it also contains \(b\), and the marked singleton convention applies when necessary. Repeated labels are retained throughout.
 
-Run exactly the existing synchronous NS policy to ordinary completion on these currents. Its complete parity record is \(\bar\beta=(a,b,F,\eta_1,\eta_2)\); the actual richer record \(\beta\) retains all queried integers and the stipulated proper stopping history. Put \(\mathscr H_{\rm par}=\sigma(\bar\beta,x,y)\), \(H=G\setminus F\), and \(E=A_{\bar\beta}\cup V(F)\). By [SP2–5](sources/sp-main.md), every queried edge touches \(A_{\bar\beta}\subset K\), and the two true unqueried residual currents are independent vacua on \(H\) only when this original ordinary completion has occurred. The second source at a live prefix is retained; it is not replaced by the auxiliary vacuum appearing in LH.
+Run exactly the existing synchronous NS policy to ordinary completion on these currents. Its complete parity record is \(\bar\beta=(a,b,F,\eta_1,\eta_2)\); the actual richer record \(\beta\) retains all queried integers and the stipulated proper stopping history. Put \(\mathscr H_{\rm par}=\sigma(\bar\beta,x,y)\), \(H=G\setminus F\), and \(E=A_{\bar\beta}\cup V(F)\). By [SP2–5](sp-main.md), every queried edge touches \(A_{\bar\beta}\subset K\), and the two true unqueried residual currents are independent vacua on \(H\) only when this original ordinary completion has occurred. The second source at a live prefix is retained; it is not replaced by the auxiliary vacuum appearing in LH.
 
 Append the original natural kernel \(K_G(N)\): fair independent \(q\)-colors on complete raw \(N\)-components, independent augmentation coins of probability \(p_1\) on edges joining equal \(q\), and fair first-spin colors on the resulting augmented components. The second physical spin is \(q\) times the first. Write
 \[
@@ -50,7 +50,7 @@ Append the original natural kernel \(K_G(N)\): fair independent \(q\)-colors on 
  \end{gathered}
  \tag{FNC2}
 \]
-Here \(d_k=1_{\{k<\nu\}}(L_k-L_{k+1})\) is the actual answered decrement; the minimum-hit ratio is zero when its denominator is zero. The masks, \(\gamma_k\), cap/guard, late horizon, prospective exclusions, and retained image event are **exactly [IRM12–17](sources/irm-main.md)**, as restated in [RPF2](sources/rpf-main.md). In its fixed corridor sector \(B=K_0\) is fixed. The Gaussian noises are independent standard normals, added after the same physical kernel, and \(\alpha_R\ge0\) is the same strength stipulated in the original application. Neither their profile nor the record supplied as side information is enlarged by the auxiliary graph below.
+Here \(d_k=1_{\{k<\nu\}}(L_k-L_{k+1})\) is the actual answered decrement; the minimum-hit ratio is zero when its denominator is zero. The masks, \(\gamma_k\), cap/guard, late horizon, prospective exclusions, and retained image event are **exactly [IRM12–17](irm-main.md)**, as restated in [RPF2](rpf-main.md). In its fixed corridor sector \(B=K_0\) is fixed. The Gaussian noises are independent standard normals, added after the same physical kernel, and \(\alpha_R\ge0\) is the same strength stipulated in the original application. Neither their profile nor the record supplied as side information is enlarged by the auxiliary graph below.
 
 Writing \(M_{E,i}=\sum_{z\in E}w_z\sigma_z^i\), the original PPD coefficient is \(\mathcal J_R=E_P[j\,E_N(M_1M_2M_{E,1}M_{E,2})/(\lambda V W_E)]\), with the zero convention when \(W_E=0\). On supported original pair atoms \(w_a>0\) and \(a\in E\), so that zero case has no mass. This coefficient uses the original physical kernel; it does not color the auxiliary graph introduced below.
 
@@ -70,7 +70,7 @@ Independently of all existing random variables, append edge coins \(\zeta^1_e\) 
        \phi_J(d\widehat\omega).
  \tag{FNC3}
 \]
-Here \(\phi_J\) is the ordinary free FK law with cluster weight two and edge parameter \(p_1\); all vertices remain in \(\widehat\omega^-\). The target pair keeps its original independent prior. Formula FNC3 is the credited single-current coupling [CFK F4](sources/cfk-main.md) at \(L=J\), multiplied by the original generating prior. Hiding the generating marks gives \((S/V)\phi_J\), where \(S\) is defined below. Integrating \(n_2\) or the target pair in this marginal only integrates a probability law to one. It does not remove them from the coupled experiment used by \(j\), \(E\), or \(K_G\).
+Here \(\phi_J\) is the ordinary free FK law with cluster weight two and edge parameter \(p_1\); all vertices remain in \(\widehat\omega^-\). The target pair keeps its original independent prior. Formula FNC3 is the credited single-current coupling [CFK F4](cfk-main.md) at \(L=J\), multiplied by the original generating prior. Hiding the generating marks gives \((S/V)\phi_J\), where \(S\) is defined below. Integrating \(n_2\) or the target pair in this marginal only integrates a probability law to one. It does not remove them from the coupled experiment used by \(j\), \(E\), or \(K_G\).
 
 For completeness, the finite normalization can be checked directly. The first current's parity has weights \(t^{|\eta|}\) with boundary \(a\triangle b\). Given parity, all even magnitudes are independent and an even edge is zero with probability \(\operatorname{sech}J\). Combining the extra coin with its true magnitude opens a parity-even edge with probability \(1-e^{-J}\operatorname{sech}J=t\); an odd edge is open. For a fixed graph \(\omega\), the number of subgraphs with boundary \(a\triangle b\) is \(2^{|\omega|-|V(G)|+k(\omega)}\) if \(a\leftrightarrow b\), and zero otherwise. A source path toggles the source and vacuum parity classes bijectively. Summing these subgraphs leaves the FK weight with edge parameter \(p_1=2t/(1+t)\). Its source-event probability is \(G_G(a,b)\), not its square. When \(a=b\), the event is automatic and the same count is the vacuum count.
 
@@ -132,7 +132,7 @@ Use the same \(Z=jW_E/\lambda\) from FNC2, and take every expectation over the a
 \]
 To prove the identity, FNC4 gives \(E[S(\widehat\omega^-)\mid\mathscr H_{\rm par}]=V_H(w)\). Since \(Z\) is measurable for that field, \(E[ZS(\widehat\omega^-)]/V=E[Z(1-\ell_\beta)]\). Also \(E[Z\mathsf A_1(n_1)]=E[ZS(\widehat\omega)]\), because the original \(Z\) is independent of the appended coins given the original currents and marks. Subtract these equalities. The gain is nonnegative because adding edges can only merge clusters with nonnegative masses.
 
-Let \(r_K(N)=E_N[Uq_K]\) be the normalized root-color coefficient from SSG/CMS, and \(\mathcal R_R=E_P[Zr_K(N)]\). The already frozen [RPF13–16](sources/rpf-main.md) gives the original complete-component identity
+Let \(r_K(N)=E_N[Uq_K]\) be the normalized root-color coefficient from SSG/CMS, and \(\mathcal R_R=E_P[Zr_K(N)]\). The already frozen [RPF13–16](rpf-main.md) gives the original complete-component identity
 \[
  E_P[Zr_K(N)]=E_P[Z(Y_N-v_K)],\qquad
  v_K=V_{G\setminus K}(w)/V .
@@ -150,7 +150,7 @@ Combining this identity with FNC7 gives
 \]
 Every queried edge touches \(K\); hence the induced graph \(H\) outside \(K\) is exactly \(G\setminus K\). Adding the remaining vertices, their nonnegative source weights and ferromagnetic couplings proves \(V_H(w)\ge V_{G\setminus K}(w)\). Thus the last sign uses the real relation between the two deletion graphs, not current-support association.
 
-The entire last term is already small on the original collapse family. From [SP8](sources/sp-main.md) and [PPD19](sources/ppd-main.md),
+The entire last term is already small on the original collapse family. From [SP8](sp-main.md) and [PPD19](ppd-main.md),
 \[
  \begin{gathered}
  0\le\mathcal Q_R\le

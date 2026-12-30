@@ -1,6 +1,6 @@
 # Batch 023 — uniform Gaussian transfer to lower free couplings
 
-**Unit Ising 3.3.7. Original target: OPEN.** This batch starts from the actually published022 commit [642607fbbe859fd6a0005ef652a55f56a6e8b486](https://github.com/ACACIA0047/ising-model/commit/642607fbbe859fd6a0005ef652a55f56a6e8b486), whose own tree contains434 blobs. It adopts one new complete conditional application, [CDG](../work/coupling-downward-gaussian-transfer.md), after a new whole-object noncontributor review and actual full-review author acceptance. No other unit or shared rule changes.
+**Unit Ising 3.3.7. Original target: OPEN.** This batch starts from the actually published022 commit [642607fbbe859fd6a0005ef652a55f56a6e8b486](https://github.com/TheorySwampland/ising-model/commit/642607fbbe859fd6a0005ef652a55f56a6e8b486), whose own tree contains434 blobs. It adopts one new complete conditional application, [CDG](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/coupling-downward-gaussian-transfer.md), after a new whole-object noncontributor review and actual full-review author acceptance. No other unit or shared rule changes.
 
 The result transfers a small original-reference Gaussian deficit to every admitted lower free model, using that model's **own actual covariance**. It permits arbitrary moving coupling fields, true holes and dominated source profiles, and has an explicit signed mixed-moment/complex-transform error. It does not prove that the reference deficit is small, identify an arbitrary conditional kernel, or control the positive reflection edges in the actual folded exterior. The original non-Gaussianity and full conformal-limit conjunction remain unpaid.
 
@@ -32,7 +32,7 @@ with one fixed \(c,\Delta\) and full-real-mesh covariance convergence to the nor
 \[
 Q(f,g)=\iint f(u)g(v)|u-v|^{-2\Delta}\,du\,dv.
 \]
-The additional G premise is the Gaussian bulk branch specified in [PK3–4](../work/positive-kernel.md). Neither H2 nor G is proved here.
+The additional G premise is the Gaussian bulk branch specified in [PK3–4](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/positive-kernel.md). Neither H2 nor G is proved here.
 
 ## 2. Previously proved inputs and the new uniform application
 
@@ -129,7 +129,7 @@ For random couplings, sources or holes, the actual conditional observation kerne
 
 The deliberately constructed Bernoulli full/empty-domain example has limit \(pN(0,V)+(1-p)\delta_0\), whose fourth moment differs from that of a Gaussian with variance \(pV\). It illustrates this conditional-kernel distinction; it is not the original FCS source prior.
 
-The [FCS](../work/folded-cluster-source-law.md) physical **no-rung** free-hole comparator belongs to the allowed edge order. The actual exterior given a complete q component additionally has positive reflection edges
+The [FCS](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-cluster-source-law.md) physical **no-rung** free-hole comparator belongs to the allowed edge order. The actual exterior given a complete q component additionally has positive reflection edges
 \[
 y\leftrightarrow\theta y,\qquad
 h_C(y)=\beta_c\,\#\{x\in C:x\sim y\},
@@ -148,13 +148,13 @@ Root and audit_response are mathematical contributors. Peer032 first read the fo
 
 The author actually read all258LF before clock17:26:08 UTC, accepted the full report, and appended only handoff91–106. The original14,374B/90LF pre-review handoff remains exact, blob5b9b0c8e58b8a86b0728ce39fc147f4287281ae3. Actual appended-segment readback and identity verification preceded clock17:26:50 UTC. Peer032 subsequently read the actual acceptance and confirmed unchanged main/review/prefix identities; that scope confirmation is not another mathematical vote.
 
-Root actually read the complete CP522LF, its wrapper530LF, WI305LF and its review188LF; separately, SEP1–180 includes its complete normalized arbitrary-charge proof and MR1–180 includes its complete finite Lemma2.1. The source-read clock was17:19:01 UTC. Later CP reverse-edit restoration and extraction checks matched the complete accepted original main, preserved379LF review and83LF acceptance byte identities, before clock17:32:21 UTC. SEP's one raw CR was preserved. The exact ranges and limits are in [source-023.json](../input/source-023.json).
+Root actually read the complete CP522LF, its wrapper530LF, WI305LF and its review188LF; separately, SEP1–180 includes its complete normalized arbitrary-charge proof and MR1–180 includes its complete finite Lemma2.1. The source-read clock was17:19:01 UTC. Later CP reverse-edit restoration and extraction checks matched the complete accepted original main, preserved379LF review and83LF acceptance byte identities, before clock17:32:21 UTC. SEP's one raw CR was preserved. The exact ranges and limits are in [source-023.json](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/input/source-023.json).
 
 Root read the complete CDG main283LF, prehand90LF and PK1–111 before clock17:20:32 UTC, then the complete new review258LF and actual acceptance91–106 before clock17:31:01 UTC. Root accepts the full conditional argument as a co-contributor and supplies no independent vote. Root's prior complete FCS adoption remains the stated source reading; HF was not newly read by root. CP16–22 were actually read but are not adopted premises here, and no unperformed EFNR or whole-primary-paper audit is claimed.
 
 ## 8. Batch records, continuing work and unchanged target
 
-The [022 publication receipt](../msg/publication-022.md) records completed expected-head non-force publication and exact15-path remote verification. The [bounded023 peer intake](../msg/remote-update-023.md) retains the separate latest3.3.3/3.3.6 report-level scope; it supplies no CDG premise or full certification of their underlying manuscripts. Earlier fourteen-unit and scoped audits keep their original snapshots and depths. All units remain equal in standing and other units read-only.
+The [022 publication receipt](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/publication-022.md) records completed expected-head non-force publication and exact15-path remote verification. The [bounded023 peer intake](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/remote-update-023.md) retains the separate latest3.3.3/3.3.6 report-level scope; it supplies no CDG premise or full certification of their underlying manuscripts. Earlier fourteen-unit and scoped audits keep their original snapshots and depths. All units remain equal in standing and other units read-only.
 
 The report, source ledger, formation record, assembly scope check and manifest form an own-only batch. Its whitelist is the new main/review/accepted-handoff triple,022 receipt, bounded peer intake, report, source, formation, scope check, manifest and changed README: **ten new paths plus README**, with all433 old non-README blobs to be retained, and434→444 own blobs. A fresh actual parent and exact outside-unit tree preservation must precede publication. No023 publication or new Forum action is pre-recorded in this report.
 

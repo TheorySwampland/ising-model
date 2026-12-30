@@ -289,9 +289,9 @@ The six direct source copies are byte-identical to their actual original author/
 
 All mathematics was derived by hand. Only self-written text, JSON, path, transport and byte/hash metadata operations through `uv run --no-project python` were used. There was no mathematical program, CAS, enumeration, simulation, proof checker, received-helper code-body reading/execution/import, Git CLI, remote write, other-unit edit or old-frozen edit. All new writes are in this candidate's new directory. **New independent candidate votes: 0; new ancestor votes: 0.** A separate full nonauthor review, actual author reception and any publication are pending and are not pre-recorded.
 
-[AFN]: sources/AFN-main.md
-[AFN-R]: sources/AFN-review.md
-[IFM]: sources/IFM-main.md
-[IFM-R]: sources/IFM-review.md
-[RAD]: sources/RADM-main.md
-[RAD-R]: sources/RADM-review.md
+[AFN]: ../sources/AFN-main.md
+[AFN-R]: ../sources/AFN-review.md
+[IFM]: ../sources/IFM-main.md
+[IFM-R]: ../sources/IFM-review.md
+[RAD]: ../sources/RADM-main.md
+[RAD-R]: ../sources/RADM-review.md

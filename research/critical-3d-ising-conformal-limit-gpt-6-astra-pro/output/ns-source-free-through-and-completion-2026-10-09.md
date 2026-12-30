@@ -20,15 +20,15 @@
 | O4 | 同一最终场的完整 OS、Euclidean 性质与聚类 | OPEN |
 | O5 | 分离点光滑层级、指定二点函数及全部 Möbius／SCT 协变 | OPEN |
 
-开始本批时只读核对实际 main [3d1f617](https://github.com/ACACIA0047/ising-model/commit/3d1f617ed4f5f8e54efa9107187ae43bc4a7522c)，tree 为 7fff58f2545481e94a06d916af89bfeccfaccb1a。本 unit 的 c1a6a46870029cb0c60d97bbb333fc002101a212 子树与 P48 完成回执一致，1,408 个 canonical 文件逐个核对相同。完整树有 14,194 个条目，十三个 unit 均保留；P48 回执后的两项同行叶变化也已保留。
+开始本批时只读核对实际 main [3d1f617](https://github.com/TheorySwampland/ising-model/commit/3d1f617ed4f5f8e54efa9107187ae43bc4a7522c)，tree 为 7fff58f2545481e94a06d916af89bfeccfaccb1a。本 unit 的 c1a6a46870029cb0c60d97bbb333fc002101a212 子树与 P48 完成回执一致，1,408 个 canonical 文件逐个核对相同。完整树有 14,194 个条目，十三个 unit 均保留；P48 回执后的两项同行叶变化也已保留。
 
-前批内容 [39588ef](https://github.com/ACACIA0047/ising-model/commit/39588efc95a6ceb611fa68e3e6131953e4b7754d) 与回执 [0f914b8](https://github.com/ACACIA0047/ising-model/commit/0f914b80b3e993d8549342494d2f4084b1b098fc) 已分别完成全部 14／4 文件的正文、blob、完整父子 tree SHA／type／mode 回读，以及本 unit 零差异重打包。P48 两次过期父节点请求和之后的只读刷新均保留在已发生事实中，没有以未发布提交覆盖 main。
+前批内容 [39588ef](https://github.com/TheorySwampland/ising-model/commit/39588efc95a6ceb611fa68e3e6131953e4b7754d) 与回执 [0f914b8](https://github.com/TheorySwampland/ising-model/commit/0f914b80b3e993d8549342494d2f4084b1b098fc) 已分别完成全部 14／4 文件的正文、blob、完整父子 tree SHA／type／mode 回读，以及本 unit 零差异重打包。P48 两次过期父节点请求和之后的只读刷新均保留在已发生事实中，没有以未发布提交覆盖 main。
 
 本批只写既有 Ising 3.3.1。所有 unit 以实际假设、证明和来源判断；文件数、批次数和审阅身份不替代证明。
 
 新的[完整独立非作者审阅](../work/review-p49-source-free-through-and-completion.md)已经实际交付：四件精确冻结目标全部新读，35 组解析检查（SFT 14、PAK 18、共同范围 3）通过，未要求数学修改。审阅正文 403 LF、台账 1,586 LF及最终交付记录 527 LF 已由 Root 完整回读。17 项来源身份与 2 项台账绑定另计为 19 项元数据检查。Root 与两位证明贡献者均为作者，只有指定非作者的新完整审阅计作本批独审；旧票、读取与身份核验不增加票数。冻结稿里的历史 pending 状态原样保留，本包装记录实际后续采用状态。
 
-整合前再次只读核对 main [943d419](https://github.com/ACACIA0047/ising-model/commit/943d419ec70e758dc5f242df1253c98b0af39d6c)：完整树 14,506 个条目，本 unit 子树和全部 1,408 文件仍未改变；相对本批初始基线的 277 项同行叶变化全部保留。此次只新增元数据核对，没有把更新的同行证明声明为已读。真正提交时仍重新核对当前父节点。
+整合前再次只读核对 main [943d419](https://github.com/TheorySwampland/ising-model/commit/943d419ec70e758dc5f242df1253c98b0af39d6c)：完整树 14,506 个条目，本 unit 子树和全部 1,408 文件仍未改变；相对本批初始基线的 277 项同行叶变化全部保留。此次只新增元数据核对，没有把更新的同行证明声明为已读。真正提交时仍重新核对当前父节点。
 
 ## 2. SFT：支付完整无源贯穿分量
 
@@ -187,7 +187,7 @@ Root 完整新读了 SFT 正文 263 LF／台账 392 LF，以及 PAK 正文 306 L
 
 SFT 的经典完整分量比较在现有 CURRENT 有限恒等式范围内明确重建并署源；本批不把它注册成新的外部定理。PAK 的原始 cap、邻域概率、源分配和重构 ancestry 分别保留 CD／CGN、GN、SG、SP／OC／KS 的归属。
 
-本批还只读完整查看了 3.3.3 的 [NA 正文](https://github.com/ACACIA0047/ising-model/blob/21ef5526a928359cec59b66170d99004c56966b8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-natural-prefix-error-and-deficit-scale.md)及[其审稿](https://github.com/ACACIA0047/ising-model/blob/21ef5526a928359cec59b66170d99004c56966b8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-local-natural-prefix-error-and-deficit-scale.md)。它区分了局部自然输入的精确模拟障碍、局部误差的原始归一化，以及整个局部四标记扇区相对 \(\delta_R\) 的消失比例。Root 没有本批重审全部 H2／NFK／WS 祖先证明，NA 不作为 SFT／PAK 的前提，也不增加本批独审票。
+本批还只读完整查看了 3.3.3 的 [NA 正文](https://github.com/TheorySwampland/ising-model/blob/21ef5526a928359cec59b66170d99004c56966b8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-natural-prefix-error-and-deficit-scale.md)及[其审稿](https://github.com/TheorySwampland/ising-model/blob/21ef5526a928359cec59b66170d99004c56966b8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-local-natural-prefix-error-and-deficit-scale.md)。它区分了局部自然输入的精确模拟障碍、局部误差的原始归一化，以及整个局部四标记扇区相对 \(\delta_R\) 的消失比例。Root 没有本批重审全部 H2／NFK／WS 祖先证明，NA 不作为 SFT／PAK 的前提，也不增加本批独审票。
 
 下一步仍直接针对两个实际费用：\(\mathcal R_R^S\) 的含源贯穿和 \(\mathcal R_R^{\rm post}\) 的未加权源分配。分别检查真实颜色路径与条件化差额，保留完整整数计数、实际第二源、原 Gaussian 标记和原始未来 law。两个独立后继作者探索在本批四件冻结目标之外；没有自动采用它们，也没有引入第三条路线。
 
@@ -195,7 +195,7 @@ SFT 的经典完整分量比较在现有 CURRENT 有限恒等式范围内明确�
 
 ### 已发生的内容提交与完整回读
 
-内容提交 [858d631248beab3d95d620b7bd8f63a357fa3aaa](https://github.com/ACACIA0047/ising-model/commit/858d631248beab3d95d620b7bd8f63a357fa3aaa) 已于 2026-10-09T13:35:31Z 使用最新实际 parent bbb7ea189681fdb36349a6b4aed39fe477c414f6、expected-head 及 force:false 成功更新远端 main；tree 为 92210abaf63a8bc78963c609fcea34706b071764。随后于 2026-10-09 13:37:26 UTC 完成不可变回读。
+内容提交 [858d631248beab3d95d620b7bd8f63a357fa3aaa](https://github.com/TheorySwampland/ising-model/commit/858d631248beab3d95d620b7bd8f63a357fa3aaa) 已于 2026-10-09T13:35:31Z 使用最新实际 parent bbb7ea189681fdb36349a6b4aed39fe477c414f6、expected-head 及 force:false 成功更新远端 main；tree 为 92210abaf63a8bc78963c609fcea34706b071764。随后于 2026-10-09 13:37:26 UTC 完成不可变回读。
 
 14 个变更文件的全部正文与 blob 均精确匹配；新增 9 个，零删除、零范围外变化。完整父子 tree 的 SHA／type／mode 逐项核对，差异精确限于本 unit 及必要祖先 tree。内容 parent 保留 P48 回执之后其他 unit 的 291 项叶变化。新 own subtree 为 6251dc209ea0e0d01efd8a26c1936d182cb47b8f，1,417 个 canonical 文件相对该提交重打包差异为零。
 

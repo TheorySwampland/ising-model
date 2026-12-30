@@ -8,9 +8,9 @@
 
 这是一份 BCO 新完整非作者独审票；新增祖先票为 0。作者自读、我此前的 BCR source-only 准备、已存在的 BCR/CFK/RPF 审稿及 root 接收均不另计票。该报告不预记 root 已接收、作者已接收或远端已发表。原始三维临界 Ising 非高斯共形标度极限问题仍为 **OPEN**。
 
-主稿 [original-boundary-color-odds-and-cut-budget.md](received/original-boundary-color-odds-and-cut-budget.md) 为 22,893 B / 328 LF / CR 0，Git blob eb69bd48d821d8b898b9794ecf67932244188051，SHA256 2810b4c29f254edc65e9ecdd643d57d05bbf766d8436f29547cbb15eaea3711a。所审作者 [freeze](received/freeze.json) 为 12,503 B / 289 LF / CR 0，blob 2bc5d7d6ca8396775ecbfd89a1f59ae3647f362f，SHA256 8804e140db9d6abab551b07cf1243e9abb6a8ac6582de6a607c3c1cd47573d25。它冻结于 08:48:47.543450 UTC，绑定 13 件正文／账／来源副本；含自身为 14 件。
+主稿 [original-boundary-color-odds-and-cut-budget.md](../../../physical-fk-fees-boundary-colors-and-gate-range/bco-review/received/original-boundary-color-odds-and-cut-budget.md) 为 22,893 B / 328 LF / CR 0，Git blob eb69bd48d821d8b898b9794ecf67932244188051，SHA256 2810b4c29f254edc65e9ecdd643d57d05bbf766d8436f29547cbb15eaea3711a。所审作者 [freeze](../received/freeze.json) 为 12,503 B / 289 LF / CR 0，blob 2bc5d7d6ca8396775ecbfd89a1f59ae3647f362f，SHA256 8804e140db9d6abab551b07cf1243e9abb6a8ac6582de6a607c3c1cd47573d25。它冻结于 08:48:47.543450 UTC，绑定 13 件正文／账／来源副本；含自身为 14 件。
 
-另三件 [作者来源账](received/original-boundary-color-odds-and-cut-budget-source-ledger.md)、[来源身份](received/source-identities.json)、[canonical 小返回](received/canonical-path-receipts.json) 分别为 120、96、101 LF，均已全文读取并与正式交付五项身份核同。完整身份和实际时间在本审查 source-ledger.json 中逐项列出。
+另三件 [作者来源账](../../../physical-fk-fees-boundary-colors-and-gate-range/bco-review/received/original-boundary-color-odds-and-cut-budget-source-ledger.md)、[来源身份](../../../physical-fk-fees-boundary-colors-and-gate-range/bco-review/received/source-identities.json)、[canonical 小返回](../../../physical-fk-fees-boundary-colors-and-gate-range/bco-review/received/canonical-path-receipts.json) 分别为 120、96、101 LF，均已全文读取并与正式交付五项身份核同。完整身份和实际时间在本审查 source-ledger.json 中逐项列出。
 
 ## 2. 非作者身份与实际阅读
 
@@ -24,9 +24,9 @@
 
 | 直接数学对象 | 完整 LF | Git blob | 匹配审稿的主稿绑定 |
 |---|---:|---|---|
-| [BCR main](sources/BCR-main.md) | 365 | 0e24bf5a671649e37ac7e7d18f29f3251c197035 | [161 LF review](sources/BCR-review.md) 明列同一主稿 SHA256 与 blob |
-| [CFK main](sources/CFK-main.md) | 350 | bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a | [211 LF review](sources/CFK-review.md) 明列最终 canonical SHA256 |
-| [RPF main](sources/RPF-main.md) | 294 | f3680e0d0b93ed10293fb7de5b46c53077742c45 | [200 LF review](sources/RPF-review.md) 明列同一主稿 SHA256 与 blob |
+| [BCR main](BCR-main.md) | 365 | 0e24bf5a671649e37ac7e7d18f29f3251c197035 | [161 LF review](BCR-review.md) 明列同一主稿 SHA256 与 blob |
+| CFK main | 350 | bcbf5e6f78a4c0690b70fbdae0c89cd13d2d329a | 211 LF review 明列最终 canonical SHA256 |
+| RPF main | 294 | f3680e0d0b93ed10293fb7de5b46c53077742c45 | 200 LF review 明列同一主稿 SHA256 与 blob |
 
 BCR 五件与 e2b23524f92a8807ac1993f75d6ca8f174e81fa8 的 archived connector 完整 base64 body、repository/ref/path/blob 再次逐字节绑定。CFK/RPF 沿用我在 2b3be30e2139654fd5ad7ad4953d7534b76b66e0 亲自取得的 canonical 绑定和同字节完整阅读；它们与作者在另两个旧 cut 取得的同 blob 副本一致。本轮没有新远端 GET，也不声称这些 cut 是当前 main。
 

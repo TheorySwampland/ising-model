@@ -14,7 +14,7 @@ PG 没有解决本阶段原始目标中更强的原 \(Q_k\) 正线性指数窗�
 本轮先实际 GET main 得到 4271625947f2e8aca103bbbc38ebed1f80bface7（19:59:33Z，root tree 5db4f3f29de666240556d4bf8e16b97005805742）。只读该 cut 的 3.3.5 README 1–60/497 LF 和对应 work 的 372 个直接条目元数据；彼时该直接目录中没有本次 PG 七件文件。此为该 cut 的直接目录观察，不是全库递归排除或“从未发表”结论。
 另在该 cut 的 OM 作者接收 evidence 中，只读 292、750、760、770 LF 四条 locator，取得 PG 冻结文件名；其余 1027 LF 没有语义全文阅读。这个新增有限读取不倒填刚冻结的 bf341866 intake。
 本 unit root 随后提供新公开提交 fa6fdeae29dc130681241f080832edcf9318a0b1 的定位。我再直接 GET 该 commit 及下表文件：日期 20:04:11Z，root tree 9fc86504d78d75c175e991d77d57cdf7583f10dd，唯一直接父恰为上述 42716259。正常并发发布解释两个 fixed cut 的差别；旧 cut 和旧 intake 都保留原历史状态。
-公开主稿：[PG55 original-gram-all-component-moments.md](https://github.com/ACACIA0047/ising-model/blob/fa6fdeae29dc130681241f080832edcf9318a0b1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-all-component-moments.md)。本件七个 PG 对象与 RP/HM 的共同 repository 前缀为 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/。
+公开主稿：[PG55 original-gram-all-component-moments.md](https://github.com/TheorySwampland/ising-model/blob/fa6fdeae29dc130681241f080832edcf9318a0b1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-all-component-moments.md)。本件七个 PG 对象与 RP/HM 的共同 repository 前缀为 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/。
 本轮仅新写本 intake、相邻 freeze 与 original-gram-pg-source-fa6fdeae/ 精确只读来源缓存／行政记录。没有修改 repo、staging、peer、remote 或任何旧冻结件；没有读取 AGENTS2、NLA、未交付 VMA 接收或其他形成中稿。
 
 ## 3. 七件真实闭环及本人读取范围

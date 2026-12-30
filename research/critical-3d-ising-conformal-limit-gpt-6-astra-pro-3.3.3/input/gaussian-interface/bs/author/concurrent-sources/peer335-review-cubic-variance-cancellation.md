@@ -20,7 +20,7 @@ The scalar error bound and calibrated-predictor squared error have constants \(1
 
 ## 1. Exact version, correction, and independence
 
-The accepted [cubic-variance-cancellation.md](cubic-variance-cancellation.md) has the following exact identity:
+The accepted [cubic-variance-cancellation.md](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cubic-variance-cancellation.md) has the following exact identity:
 
 | Property | Value |
 |---|---|
@@ -43,10 +43,10 @@ I completely read the following four direct own-unit bodies for this review and 
 
 | Direct input | Bytes / LF | Git blob | Actual reading |
 |---|---:|---|---|
-| [UC main](uniform-cubic-posterior.md) | 15968 / 278 | 29600010dd0c2aa71d48c72d6f1f78b8e368fbbe | Complete LF 1–278 |
-| [UC review](review-uniform-cubic-posterior.md) | 24601 / 343 | 15e060d9d63247d99f5551a7b13c04ebc60fbd69 | Complete LF 1–343; the truncated composite display was repaired by reading LF 260–343 and 235–266 separately |
-| [FD main](finite-strength-deletion-energy.md) | 16779 / 273 | 8f3f6ab6b46b35a64af11e5e6fbd081345caed0f | Complete LF 1–273 |
-| [FD review](review-finite-strength-deletion-energy.md) | 17647 / 197 | 834f036b6f95953ffa7b67fc8861ce03a9e1498e | Complete LF 1–197 |
+| UC main | 15968 / 278 | 29600010dd0c2aa71d48c72d6f1f78b8e368fbbe | Complete LF 1–278 |
+| UC review | 24601 / 343 | 15e060d9d63247d99f5551a7b13c04ebc60fbd69 | Complete LF 1–343; the truncated composite display was repaired by reading LF 260–343 and 235–266 separately |
+| FD main | 16779 / 273 | 8f3f6ab6b46b35a64af11e5e6fbd081345caed0f | Complete LF 1–273 |
+| FD review | 17647 / 197 | 834f036b6f95953ffa7b67fc8861ce03a9e1498e | Complete LF 1–197 |
 
 Their SHA-256 values, in the same order, are:
 

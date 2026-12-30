@@ -37,22 +37,22 @@ main 为 1–220、221–437；
 source 为 1–190、191–285、286–330、331–371；
 freeze 为 1–201，完成不晚于 01:31:07 UTC。
 
-直接数学输入 [CDF main](../cubic_forest_followup/original-current-cubic-deletion-and-forest.md)
+直接数学输入 CDF main
 934 LF 已按 1–235、236–480、481–720、721–934 实际 FULL，
 完成不晚于 01:31:31 UTC。
 其 CF8–21、原始电流的删除身份和适配前精确三阶式均重新手核。
 森林与 K2,3 部分也已读，使用范围与本次结论分开。
 
 CDF 原完整 review 392 LF（1–210、211–392）、原 freeze 243 LF、
-实际 root acceptance 59 LF、[正式接收最后 gate](../../batch61/author-acceptance-final-gate.json)
+实际 root acceptance 59 LF、正式接收最后 gate
 131 LF 均已实际 FULL，完成不晚于 01:33:01 UTC。
 CDF source 只实际阅读 1–150；其余以必要原 JSON 节点和行政绑定检查为限。
 CDF 旧 review evidence 及实际 acceptance evidence 只阅读必要语义字段；
 字段名与范围在本审 evidence 逐项记录，不称这两份大文件 FULL。
 
 进一步实际 FULL 阅读并手核：
-[OC3 main](../original-current-occupation-third.md) 460 LF（1–230、231–460），
-以及 [RP main](../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md)
+[OC3 main](original-current-occupation-third.md) 460 LF（1–230、231–460），
+以及 RP main
 267 LF（1–267），完成不晚于 01:33:43 UTC。
 OC3 的精确保留式 OC7–16 不使用适配，适配到 OC18 才进入；
 RP 的原律、零场身份和全实场取消式是 CDF 使用的实际前提。
@@ -332,7 +332,7 @@ RSC2 支付重复标签部分；本审不把全互异项预写成 PASS。
 旧 WPT 的增长观测数下界不提供这个受限最优性声明。
 没有支付原 \(\Pi_0\) 上完整实际 \(p^{-3}\) 似然、
 moving Hessian、一般固定根的全部三阶缺口或极限换序。
-[原始三维临界 Ising 非高斯共形标度极限问题](../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/problem.md)
+原始三维临界 Ising 非高斯共形标度极限问题
 仍为 **OPEN**。
 
 ## 11. 实际来源和文件保护核验

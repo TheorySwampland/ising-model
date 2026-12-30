@@ -1,4 +1,4 @@
-**Publication record, batch121:** MDS-v1 has passed the [complete nonauthor review](review-microscopic-record-defects-and-stress-boundary.md), with zero mandatory corrections. The original author freeze below is preserved unchanged; its pending status records the time of that freeze.
+**Publication record, batch121:** MDS-v1 has passed the [complete nonauthor review](../../../../work/review-microscopic-record-defects-and-stress-boundary.md), with zero mandatory corrections. The original author freeze below is preserved unchanged; its pending status records the time of that freeze.
 
 # Microscopic records under downward defects: a joint transport budget and the stress boundary
 

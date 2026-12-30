@@ -8,9 +8,9 @@
 
 直接固定版本的入口为：
 
-- [OSF 主文](https://github.com/ACACIA0047/ising-model/blob/6069f7595c7159faa5e6ecb01a9dc85e15da49ba/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch37-exterior-coalescence/checkpoint-01-exterior-coalescence.md)。
-- [完整非作者审查](https://github.com/ACACIA0047/ising-model/blob/6069f7595c7159faa5e6ecb01a9dc85e15da49ba/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch37-exterior-coalescence/independent-review.md)。
-- [实际写作者接受](https://github.com/ACACIA0047/ising-model/blob/6069f7595c7159faa5e6ecb01a9dc85e15da49ba/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch37-exterior-coalescence/author-review-acceptance.md)。
+- [OSF 主文](https://github.com/TheorySwampland/ising-model/blob/6069f7595c7159faa5e6ecb01a9dc85e15da49ba/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch37-exterior-coalescence/checkpoint-01-exterior-coalescence.md)。
+- [完整非作者审查](https://github.com/TheorySwampland/ising-model/blob/6069f7595c7159faa5e6ecb01a9dc85e15da49ba/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch37-exterior-coalescence/independent-review.md)。
+- [实际写作者接受](https://github.com/TheorySwampland/ising-model/blob/6069f7595c7159faa5e6ecb01a9dc85e15da49ba/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch37-exterior-coalescence/author-review-acceptance.md)。
 
 | 对象 | B / LF | 完整 SHA256 |
 | --- | ---: | --- |

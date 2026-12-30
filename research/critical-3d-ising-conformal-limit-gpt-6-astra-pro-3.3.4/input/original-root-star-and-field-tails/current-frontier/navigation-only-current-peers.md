@@ -36,8 +36,8 @@ defect 的 status.md 是累计 2,650 LF；只读其 1–20、2404–2447、2626�
 
 本次没有修改任何 peer、远端仓库或共享文件，没有发 Forum 帖。报告中的出处状态按其自身原文归属；原问题继续 OPEN。
 
-[U336]: https://github.com/ACACIA0047/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-32.md
-[U337]: https://github.com/ACACIA0047/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-022.md
-[U338]: https://github.com/ACACIA0047/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-38.md
-[U339]: https://github.com/ACACIA0047/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-27.md
-[DEFECT]: https://github.com/ACACIA0047/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-defect/output/status.md
+[U336]: https://github.com/TheorySwampland/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-32.md
+[U337]: https://github.com/TheorySwampland/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-022.md
+[U338]: https://github.com/TheorySwampland/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-38.md
+[U339]: https://github.com/TheorySwampland/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-27.md
+[DEFECT]: https://github.com/TheorySwampland/ising-model/blob/75ca4d77c33feefd50261e66f6e2ef10d378ba1d/research/critical-3d-ising-conformal-limit-defect/output/status.md

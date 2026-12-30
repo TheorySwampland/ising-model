@@ -571,9 +571,9 @@ enumeration, CAS or formal checker is used. Code concerns documents,
 exact bytes, JSON, source identities and actual times only.
 
 [DSS]: https://arxiv.org/pdf/2107.09243v3
-[FM]: https://github.com/ACACIA0047/ising-model/blob/c233313bef7baded9e03d888087008d5cdd4dbed/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md
-[F5]: https://github.com/ACACIA0047/ising-model/blob/dd3ed35a005473b28f42ae94e23318e3863e9a19/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fourth-tensor-order-and-original-fifth-moment.md
-[MP]: https://github.com/ACACIA0047/ising-model/blob/cf09d8c9e46da446d1a0f46d942821e50f7dd16e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/multiport-wick-loop-normalizer-and-response.md
-[PH]: https://github.com/ACACIA0047/ising-model/blob/ecc41f912480a80a4c0854db777fcfdfccc799b3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/port-hilbert-schmidt-loop-cost-and-original-row.md
-[MN]: https://github.com/ACACIA0047/ising-model/blob/225578a181cadb71cdc2db20cbd36c9e7a555488/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/hole-current-response-and-local-source-cost.md
-[LNR]: https://github.com/ACACIA0047/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/log-normalizer-inverse-deletion-loss.md
+[FM]: https://github.com/TheorySwampland/ising-model/blob/c233313bef7baded9e03d888087008d5cdd4dbed/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md
+[F5]: https://github.com/TheorySwampland/ising-model/blob/dd3ed35a005473b28f42ae94e23318e3863e9a19/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fourth-tensor-order-and-original-fifth-moment.md
+[MP]: https://github.com/TheorySwampland/ising-model/blob/cf09d8c9e46da446d1a0f46d942821e50f7dd16e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/multiport-wick-loop-normalizer-and-response.md
+[PH]: https://github.com/TheorySwampland/ising-model/blob/ecc41f912480a80a4c0854db777fcfdfccc799b3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/port-hilbert-schmidt-loop-cost-and-original-row.md
+[MN]: https://github.com/TheorySwampland/ising-model/blob/225578a181cadb71cdc2db20cbd36c9e7a555488/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/hole-current-response-and-local-source-cost.md
+[LNR]: https://github.com/TheorySwampland/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/log-normalizer-inverse-deletion-loss.md

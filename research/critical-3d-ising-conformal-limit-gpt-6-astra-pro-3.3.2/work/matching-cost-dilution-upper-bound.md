@@ -718,19 +718,19 @@ writer, with exact identities and read ranges in the companion
   [author freeze](../input/batch123-source-records.json#/records/24/original_utf8). They fix the preceding
   bridge, actual laws and common-formation roles. This writer has
   not read or contributed to PML's separate new independent report.
-- [PM main](https://github.com/ACACIA0047/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md), [complete source review](https://github.com/ACACIA0047/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-parity-cluster-matching-batch-36.md),
-  and [full formation/actual acceptance](https://github.com/ACACIA0047/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-parity-cluster-matching-batch-36.md):
+- [PM main](https://github.com/TheorySwampland/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md), [complete source review](https://github.com/TheorySwampland/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-parity-cluster-matching-batch-36.md),
+  and [full formation/actual acceptance](https://github.com/TheorySwampland/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-parity-cluster-matching-batch-36.md):
   524/274/290 LF, at the source pin
   a55f101d6bedfb2343391a50de0b8e6659af19f8.
   The exact cost, finite comparison and vacuum marginal are credited
   to Ising 3.3.8. Its history law and later low-parity-cost exploration
   are not used or newly read here.
-- [EFNR main](https://github.com/ACACIA0047/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md), [complete review](https://github.com/ACACIA0047/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-exterior-field-normalizer-loss-and-subcritical-response.md),
+- [EFNR main](https://github.com/TheorySwampland/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md), [complete review](https://github.com/TheorySwampland/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-exterior-field-normalizer-loss-and-subcritical-response.md),
   and [actual author acceptance](../input/batch123-source-records.json#/records/10/original_utf8):
   333/182/104 LF. These provide the ordered touch decomposition,
   factorial current conventions, one-visit identity, fixed-subcritical
   local-count contract and complete-component passage.
-- [LNR main](https://github.com/ACACIA0047/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/log-normalizer-inverse-deletion-loss.md), [original complete review](../input/batch123-source-records.json#/records/13/original_utf8),
+- [LNR main](https://github.com/TheorySwampland/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/log-normalizer-inverse-deletion-loss.md), [original complete review](../input/batch123-source-records.json#/records/13/original_utf8),
   [actual acceptance](../input/batch123-source-records.json#/records/12/original_utf8), and
   [acceptance freeze](../input/batch123-source-records.json#/records/11/original_utf8):
   197/157/43/41 LF. Only its original parameters, inverse-loss target

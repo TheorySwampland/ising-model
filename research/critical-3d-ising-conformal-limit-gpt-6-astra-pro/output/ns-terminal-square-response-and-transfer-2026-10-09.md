@@ -32,7 +32,7 @@ Ising 3.3.1；2026-10-09 UTC。原始联合命题仍 **OPEN**。本批接续原 
 | O4 | 该场的完整 OS、欧氏及聚类条件 | OPEN；已有切线场范围不能替代尚未构造的目标场 |
 | O5 | 光滑分离关联核、归一化二点函数和所有允许 Möbius 变换，含 SCT | OPEN |
 
-只读起点为 main [b164e266d392246fd218569641383471a3b31665](https://github.com/ACACIA0047/ising-model/commit/b164e266d392246fd218569641383471a3b31665)，本 unit 的1,349个 canonical 文件与 P41 回执 ac6059abda999e2536727279cd4e8868f0d137f6 一致；相对该回执有1,417项 peer-only 叶变化。入库前再次读取实际 main [5347718fe0223d4e4d957537feedf033aec95495](https://github.com/ACACIA0047/ising-model/commit/5347718fe0223d4e4d957537feedf033aec95495)，本 unit 仍无变化，其他 unit 相对 P41 回执已有 1598 项叶变化。原始和后到导航分别按实际读取层级归档，不把未读的新文件算作完整采用。出版另用当时最新真实 parent 和非强制 expected-head 更新。
+只读起点为 main [b164e266d392246fd218569641383471a3b31665](https://github.com/TheorySwampland/ising-model/commit/b164e266d392246fd218569641383471a3b31665)，本 unit 的1,349个 canonical 文件与 P41 回执 ac6059abda999e2536727279cd4e8868f0d137f6 一致；相对该回执有1,417项 peer-only 叶变化。入库前再次读取实际 main [5347718fe0223d4e4d957537feedf033aec95495](https://github.com/TheorySwampland/ising-model/commit/5347718fe0223d4e4d957537feedf033aec95495)，本 unit 仍无变化，其他 unit 相对 P41 回执已有 1598 项叶变化。原始和后到导航分别按实际读取层级归档，不把未读的新文件算作完整采用。出版另用当时最新真实 parent 和非强制 expected-head 更新。
 
 P39 已支付每个固定原查询长度，并在原 H/IP-H 分支保留某个定性增长长度之后的原 \(n_A-o(1)\) 质量；在原 \(n_A\) 有正下界时仍保留正质量。P40 的 OT/ST 保留合法活动试探的真实协方差费用，SG 保留原源命中商。P41 的 FT 到达完整活动池，但保留辅助更深删边图的误差；RI 把原源命中项表示为一次带权桥事件，却留下源分母和总增长费用。它们没有被本批改写或降格为未发生；其证明范围与未付项分别保留。
 
@@ -235,7 +235,7 @@ Ding–Song–Sun 的 [Corollary 1.3](https://arxiv.org/html/2107.09243v3) 对�
 
 ### 已发生的内容提交与完整回读
 
-内容提交 [a5e4a5118f81f0ed28e674a1a84bed1549aa22c9](https://github.com/ACACIA0047/ising-model/commit/a5e4a5118f81f0ed28e674a1a84bed1549aa22c9) 已于 2026-10-09T08:52:06Z 使用最新实际 parent 1b13e762a9e22e6ad3301324844fcd07a5fa73c1、expected-head 和 force:false 成功更新远端 main；tree 为 5839ae261a0145f6e57a4cfd29a415bacd349ef5。随后于 2026-10-09 08:53:15 UTC 完成不可变回读。
+内容提交 [a5e4a5118f81f0ed28e674a1a84bed1549aa22c9](https://github.com/TheorySwampland/ising-model/commit/a5e4a5118f81f0ed28e674a1a84bed1549aa22c9) 已于 2026-10-09T08:52:06Z 使用最新实际 parent 1b13e762a9e22e6ad3301324844fcd07a5fa73c1、expected-head 和 force:false 成功更新远端 main；tree 为 5839ae261a0145f6e57a4cfd29a415bacd349ef5。随后于 2026-10-09 08:53:15 UTC 完成不可变回读。
 
 14 个变更文件的正文与 blob 全部精确匹配；新增9个，零删除，零范围外变化。完整父子 tree 的 SHA、type、mode 已逐项核对，差异精确限于本 unit 与必要祖先 tree。内容 parent 保留 P41 回执之后其他 unit 的 1613 项文件变化。新 own subtree 为 c625aa47444cda3307bfcfb3346d9bcf50b8a6c0，1,358 个 canonical 文件重打包差异为零。
 

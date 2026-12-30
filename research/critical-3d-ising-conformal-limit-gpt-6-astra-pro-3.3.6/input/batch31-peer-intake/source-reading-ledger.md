@@ -27,61 +27,61 @@ Each reading range below is the complete output-report body, including result st
 
 ### unit-2
 
-- Canonical: [batch114-report.md](https://github.com/ACACIA0047/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch114-report.md)
+- Canonical: [batch114-report.md](https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch114-report.md)
 - Retained body: [sources/unit-2.md](sources/unit-2.md)
 - Output tree: 99db736e2fffccb683c2a2d4c195d3c3f5aa7229. Read depth: full report only.
 
 ### unit-3-pgr
 
-- Canonical: [continuation-completed-path-growth-and-native-gaussian-response-2026-10-12.md](https://github.com/ACACIA0047/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-completed-path-growth-and-native-gaussian-response-2026-10-12.md)
+- Canonical: [continuation-completed-path-growth-and-native-gaussian-response-2026-10-12.md](https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-completed-path-growth-and-native-gaussian-response-2026-10-12.md)
 - Retained body: [sources/unit-3-pgr.md](sources/unit-3-pgr.md)
 - Output tree: a68b50d175625f2bb1a255b0acc6d3cbee043264. Read depth: full report only.
 
 ### unit-3-lq
 
-- Canonical: [continuation-original-lq-selection-and-whole-pool-prediction-2026-10-12.md](https://github.com/ACACIA0047/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-original-lq-selection-and-whole-pool-prediction-2026-10-12.md)
+- Canonical: [continuation-original-lq-selection-and-whole-pool-prediction-2026-10-12.md](https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-original-lq-selection-and-whole-pool-prediction-2026-10-12.md)
 - Retained body: [sources/unit-3-lq.md](sources/unit-3-lq.md)
 - Output tree: a68b50d175625f2bb1a255b0acc6d3cbee043264. Read depth: full report only.
 
 ### unit-4
 
-- Canonical: [continuation-predictable-root-and-finite-cut-localization-2026-10-12.md](https://github.com/ACACIA0047/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-predictable-root-and-finite-cut-localization-2026-10-12.md)
+- Canonical: [continuation-predictable-root-and-finite-cut-localization-2026-10-12.md](https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-predictable-root-and-finite-cut-localization-2026-10-12.md)
 - Retained body: [sources/unit-4.md](sources/unit-4.md)
 - Output tree: bfa5ac1a745a1732ebe0e26e27e89c60ab6880a0. Read depth: full report only.
 
 ### unit-5
 
-- Canonical: [batch-51-v2.md](https://github.com/ACACIA0047/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-51-v2.md)
+- Canonical: [batch-51-v2.md](https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-51-v2.md)
 - Retained body: [sources/unit-5.md](sources/unit-5.md)
 - Output tree: d02509eb0db8827d9cdccd99a61365cb0c200011. Read depth: full report only.
 
 ### unit-7
 
-- Canonical: [batch-018.md](https://github.com/ACACIA0047/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-018.md)
+- Canonical: [batch-018.md](https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-018.md)
 - Retained body: [sources/unit-7.md](sources/unit-7.md)
 - Output tree: ed7a1acf9b961b7e698aeda052dcb88f23127502. Read depth: full report only.
 
 ### unit-8
 
-- Canonical: [batch-33.md](https://github.com/ACACIA0047/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-33.md)
+- Canonical: [batch-33.md](https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-33.md)
 - Retained body: [sources/unit-8.md](sources/unit-8.md)
 - Output tree: 07e8f7946fff52cec49f24c1aa091d3f61ec121a. Read depth: full report only.
 
 ### unit-9
 
-- Canonical: [batch-26.md](https://github.com/ACACIA0047/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-26.md)
+- Canonical: [batch-26.md](https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-26.md)
 - Retained body: [sources/unit-9.md](sources/unit-9.md)
 - Output tree: 8572f10d43e4f37b52b3fc3f5582d71ffab29331. Read depth: full report only.
 
 ### unsuffixed-p66
 
-- Canonical: [continuation-p66-ungated-prediction-and-boundary-covariance-2026-10-12.md](https://github.com/ACACIA0047/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/continuation-p66-ungated-prediction-and-boundary-covariance-2026-10-12.md)
+- Canonical: [continuation-p66-ungated-prediction-and-boundary-covariance-2026-10-12.md](https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/continuation-p66-ungated-prediction-and-boundary-covariance-2026-10-12.md)
 - Retained body: [sources/unsuffixed-p66.md](sources/unsuffixed-p66.md)
 - Output tree: 92afc60b0ccf13e22a3d0516ac51c9b3b9a1a5f5. Read depth: full report only.
 
 ### unsuffixed-p67
 
-- Canonical: [continuation-p67-finite-density-prediction-and-collective-boundary-2026-10-12.md](https://github.com/ACACIA0047/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/continuation-p67-finite-density-prediction-and-collective-boundary-2026-10-12.md)
+- Canonical: [continuation-p67-finite-density-prediction-and-collective-boundary-2026-10-12.md](https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/continuation-p67-finite-density-prediction-and-collective-boundary-2026-10-12.md)
 - Retained body: [sources/unsuffixed-p67.md](sources/unsuffixed-p67.md)
 - Output tree: 92afc60b0ccf13e22a3d0516ac51c9b3b9a1a5f5. Read depth: full report only.
 

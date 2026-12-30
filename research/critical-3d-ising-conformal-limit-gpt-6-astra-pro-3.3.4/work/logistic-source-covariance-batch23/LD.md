@@ -6,7 +6,7 @@ A single logistic observation of the source-aligned allocation statistic disting
 
 ## 1. Actual source and reviewed directional input
 
-Use the same finite free zero-field ferromagnetic Ising model and original independent replicas \(\sigma,\tau\) as in the reviewed [allocation theorem](query-bridge.md). For a nonzero nonnegative source \(w\), put
+Use the same finite free zero-field ferromagnetic Ising model and original independent replicas \(\sigma,\tau\) as in the reviewed allocation theorem. For a nonzero nonnegative source \(w\), put
 
 \[
 X=\sum_xw_x\sigma_x,\quad X'=\sum_xw_x\tau_x,\quad
@@ -43,7 +43,7 @@ T=\sum_i u_iv_iq_i=\sum_i a_iq_i,\qquad a_i=u_iv_i\geq0.
 \]
 
 Then \(\|v\|=1\), \(T\) is increasing and odd, and \(E(dT)=\sqrt A\).
-The reviewed [directional Laplace theorem](allocation-directional-laplace.md), canonical SHA-256 `8e8690fa3dfc5496ce5eb97654b798e385b3c59b439d2e2f49170484f985ef36`, supplies its coefficientwise Gaussian comparison, not merely a pointwise bound for an exponential function. The required third coefficient is
+The reviewed directional Laplace theorem, canonical SHA-256 `8e8690fa3dfc5496ce5eb97654b798e385b3c59b439d2e2f49170484f985ef36`, supplies its coefficientwise Gaussian comparison, not merely a pointwise bound for an exponential function. The required third coefficient is
 
 \[
 0\leq E(dT^3)\leq9\sqrt A.
@@ -326,6 +326,6 @@ Completed results are the uniform bounded-channel source signal, its exact outpu
 
 The directional theorem and its coefficientwise comparison are a separately developed and independently reviewed input; their full proof is not redeveloped here. The original allocation source, lattice condition and monotonicity come from the reviewed unit source theorem. The new logistic tail argument, source-output identities, two-bit obstruction and actual critical pin construction were developed by the energy contributor after those inputs froze. The coordinator received development reports but supplied no seed proof for this manuscript. The intended endpoint reviewer did not participate in its development.
 
-The endpoint contributor completed the [full nonparticipant review](../msg/low-dimensional-allocation-observation-review.md), independently reconstructing LD1–LD22, the actual critical finite-pin argument, the source signal and exact covariance remainder, and the fixed summable-source passage. Verdict: **PASS**. The submitted mathematical freeze was `9f545af6fea16ad4ffdf6161dd0849374e619deff11dfe8662d0d58acd91a994`. Three missing LaTeX spacing-command backslashes were repaired, and the generic binary-kernel statement was clarified to require its strict effects on the tested pinned face. These changes were checked at clarified mathematical freeze `91523b7c465b4c055934470dee02c338ed86be72a258c5107b9921a676761809`; no mathematical formula or logistic/Poisson conclusion changed. Later header and closing review-status edits are metadata only.
+The endpoint contributor completed the [full nonparticipant review](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/low-dimensional-allocation-observation-review.md), independently reconstructing LD1–LD22, the actual critical finite-pin argument, the source signal and exact covariance remainder, and the fixed summable-source passage. Verdict: **PASS**. The submitted mathematical freeze was `9f545af6fea16ad4ffdf6161dd0849374e619deff11dfe8662d0d58acd91a994`. Three missing LaTeX spacing-command backslashes were repaired, and the generic binary-kernel statement was clarified to require its strict effects on the tested pinned face. These changes were checked at clarified mathematical freeze `91523b7c465b4c055934470dee02c338ed86be72a258c5107b9921a676761809`; no mathematical formula or logistic/Poisson conclusion changed. Later header and closing review-status edits are metadata only.
 
 No numerical experiment is used: all channel and finite-star calculations are exact. The Gaussian scalar-normalizer difficulty is not reexamined; the present obstruction is proved for logistic, monotone binary/random-threshold, and scalar Poisson channels. No positive scale-independent fourth deficit or conformal scaling limit is claimed.

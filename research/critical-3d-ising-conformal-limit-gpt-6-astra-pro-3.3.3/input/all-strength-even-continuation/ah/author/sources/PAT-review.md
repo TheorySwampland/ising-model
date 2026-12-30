@@ -1,6 +1,6 @@
 # Complete independent review of posterior Appell transfer and all-strength tensors
 
-Publication navigation: [reviewed main](posterior-appell-transfer-and-all-strength-tensors.md) · [batch report](../output/continuation-all-strength-posterior-tensor-2026-10-09.md) · [exact frozen originals](../input/all-strength-posterior-tensor-intake/frozen-manuscripts.json). The complete independent verdict below concerns the exact author freeze named in its text.
+Publication navigation: reviewed main · [batch report](../../../../../output/continuation-all-strength-posterior-tensor-2026-10-09.md) · [exact frozen originals](../../../../all-strength-posterior-tensor-intake/frozen-manuscripts.json). The complete independent verdict below concerns the exact author freeze named in its text.
 
 Ising 3.3.3. PAT-v1. Reviewer: /root/native_query_intake. Reviewed author: /root/retained_profile_continuation. Review prepared on 2026-10-09 UTC after the author's reported complete freeze at 02:25:58 UTC.
 
@@ -277,13 +277,13 @@ The actual root AGENTS.md previously read in full remains blob a25aef365903faa0f
 
 Only this review and its companion are authorized as new immutable orphan blobs. The final complete-string readback and identities are reported after creation; the companion does not hash itself. No author blob, existing path, peer tree, branch/ref, Forum item or prior freeze was changed. TPC and AEC have separate authorship and review histories and were not used here.
 
-[UT]: https://github.com/ACACIA0047/ising-model/blob/e6205feaafadb7c1d413eeb272c39476653912e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-enveloped-target-prediction.md
-[UTR]: https://github.com/ACACIA0047/ising-model/blob/e6205feaafadb7c1d413eeb272c39476653912e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-enveloped-target-prediction.md
-[PFT]: https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/710c3d3e3bbcb253cc3f4a8af47d464f972c5017
-[PFTR]: https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b693be36b69fc7444a02ec0e6e6ba3907887a732
-[PF]: https://github.com/ACACIA0047/ising-model/blob/4c5ab3950fe35f0e3679c61fe2e936183966ab2c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-fourth-budget.md
-[PFR]: https://github.com/ACACIA0047/ising-model/blob/4c5ab3950fe35f0e3679c61fe2e936183966ab2c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-posterior-fourth-budget.md
-[PMRPT]: https://github.com/ACACIA0047/ising-model/blob/eeeeef26595647ea2fd6322d13f3ef4658443740/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-25.md
-[PM]: https://github.com/ACACIA0047/ising-model/blob/eeeeef26595647ea2fd6322d13f3ef4658443740/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-martingale-budget.md
-[PMR]: https://github.com/ACACIA0047/ising-model/blob/eeeeef26595647ea2fd6322d13f3ef4658443740/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-posterior-martingale-budget.md
+[UT]: https://github.com/TheorySwampland/ising-model/blob/e6205feaafadb7c1d413eeb272c39476653912e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-enveloped-target-prediction.md
+[UTR]: https://github.com/TheorySwampland/ising-model/blob/e6205feaafadb7c1d413eeb272c39476653912e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-enveloped-target-prediction.md
+[PFT]: https://api.github.com/repos/TheorySwampland/ising-model/git/blobs/710c3d3e3bbcb253cc3f4a8af47d464f972c5017
+[PFTR]: https://api.github.com/repos/TheorySwampland/ising-model/git/blobs/b693be36b69fc7444a02ec0e6e6ba3907887a732
+[PF]: https://github.com/TheorySwampland/ising-model/blob/4c5ab3950fe35f0e3679c61fe2e936183966ab2c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-fourth-budget.md
+[PFR]: https://github.com/TheorySwampland/ising-model/blob/4c5ab3950fe35f0e3679c61fe2e936183966ab2c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-posterior-fourth-budget.md
+[PMRPT]: https://github.com/TheorySwampland/ising-model/blob/eeeeef26595647ea2fd6322d13f3ef4658443740/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-25.md
+[PM]: https://github.com/TheorySwampland/ising-model/blob/eeeeef26595647ea2fd6322d13f3ef4658443740/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-martingale-budget.md
+[PMR]: https://github.com/TheorySwampland/ising-model/blob/eeeeef26595647ea2fd6322d13f3ef4658443740/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-posterior-martingale-budget.md
 [DSS]: https://arxiv.org/html/2107.09243v3

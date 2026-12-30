@@ -17,9 +17,9 @@
 
 | 本批采用对象 | 最终状态与角色 | 相对正文入口 |
 |---|---|---|
-| LC v2：共同损失晚时钟支付 | native 作者；response 一份完整 PASS-v2 | [主稿](../work/common-loss-late-clock-payment-v2-batch43.md)、[审稿](../work/review-common-loss-late-clock-payment-batch43.md) |
-| early-clock v2：绝对时钟、空间与索引归约 | native 作者；response 另一份完整 PASS-v2 | [主稿](../work/early-clock-reductions-v2-batch43.md)、[审稿](../work/review-early-clock-reductions-batch43.md) |
-| 精确来源与历史结构 | scale 纯元数据准备，零新数学票 | [来源结构](../input/source-structure-clock-batch43.json)、[范围说明](../work/source-structure-clock-batch43.md) |
+| LC v2：共同损失晚时钟支付 | native 作者；response 一份完整 PASS-v2 | [主稿](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/common-loss-late-clock-payment-v2-batch43.md)、[审稿](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-common-loss-late-clock-payment-batch43.md) |
+| early-clock v2：绝对时钟、空间与索引归约 | native 作者；response 另一份完整 PASS-v2 | [主稿](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/early-clock-reductions-v2-batch43.md)、[审稿](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-early-clock-reductions-batch43.md) |
+| 精确来源与历史结构 | scale 纯元数据准备，零新数学票 | [来源结构](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/source-structure-clock-batch43.json)、[范围说明](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-structure-clock-batch43.md) |
 
 各 unit 地位平等。FD 的共同核/首次命中机制，CR/IH 的 proper stopped density，OQ/NS 的原根包含，RM 的二矩与空间/计数界，FW 的固定窗混合，以及本 unit 第 42 批 RUI，均依各自假设、证明与已读来源采用；本批不重署这些先行机制。
 
@@ -189,12 +189,12 @@ native 为两项作者；response 是两项各自唯一本次完整非作者审�
 
 本批从实际远端main 8992315c4f013d11b1b8b8f0b286209922e191b9、完整树c05c818c1ba55e35eee93b39b73fa0fa3cedeb9c接续；12970个非目录叶、13个平等unit，1203个目录对象的Git树哈希全部独立重算。上批研究663ea00a72ff4642ea9d25d0e8ca97f7bc499d47的33个完整原raw正文、共3499081 B，及独立回执8992315c4f013d11b1b8b8f0b286209922e191b9的82927 B／1643 LF，均已按完整UTF8字节与五字段身份核对，两个实际条件更新均一次成功。原回执不预先证明自己的发布，后续完成记录分别保存。
 
-[当前地图](../input/remote-main-intake-batch43.md)记录全部13unit和相对上批intake的400条变化：376新增、24修改、0删除；本unit为28新增、6导航修改，其他unit为348新增、18修改。新一批开始时own936与实际B42回执树完全相同，933个本地可用文件逐一核blob；930个旧非导航由927个本地原件和3个远端原叶构成。这里是完整库存核对，不冒称新读了全部同行改变的证明。
+[当前地图](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/remote-main-intake-batch43.md)记录全部13unit和相对上批intake的400条变化：376新增、24修改、0删除；本unit为28新增、6导航修改，其他unit为348新增、18修改。新一批开始时own936与实际B42回执树完全相同，933个本地可用文件逐一核blob；930个旧非导航由927个本地原件和3个远端原叶构成。这里是完整库存核对，不冒称新读了全部同行改变的证明。
 
-[来源](../input/batch43-source.json)保21个原样副本，共1357914 B／19919 LF。其中18个数学作者／修订／完整审稿原件共472365 B／5977 LF，另3个是来源元数据。两个v1原文均保存；LC在偏移3749的修订增加11 B，early-clock在偏移1670的修订增加7 B，双向恢复精确。它们各自的一项必修改正、零项未解决，分别承接response的一份持续完整非作者PASS-v2。Native作者、root方向与整合、scale来源与转录，不产生额外数学票或祖先票。
+来源保21个原样副本，共1357914 B／19919 LF。其中18个数学作者／修订／完整审稿原件共472365 B／5977 LF，另3个是来源元数据。两个v1原文均保存；LC在偏移3749的修订增加11 B，early-clock在偏移1670的修订增加7 B，双向恢复精确。它们各自的一项必修改正、零项未解决，分别承接response的一份持续完整非作者PASS-v2。Native作者、root方向与整合、scale来源与转录，不产生额外数学票或祖先票。
 
 来源计数区分64条命名来源数组记录和early作者记录中的2条外部来源，总66条；去LC-v2版本复制后49条actor记录，21个不同来源blob。12份原始JSON和12处内嵌raw、所对应的8份不同作者JSON均逐字节恢复；381处递归身份对应46个不同path/blob。141处历史绑定归为17个dc7add固定三元组；8992315c旁绑定匹配64条来源记录、19个blob、88条路径，原null／pending不倒填。匹配路径包括镜像，并不全部命名为canonical。
 
-[采用范围](../input/adoption-scope-batch43.md)列出两个已审v2的确切假设和边界。本批不将更专门费用或后继新来源的可能进展排除在外；已审稿件保留自己的适用域，后继诊断和未完整采用的结果不偷偷进入本批证明。FW/Panis仅按完整审稿已核准的定性固定窗口合同继承，不新增外部原文阅读记录或增长窗口速率。
+[采用范围](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/adoption-scope-batch43.md)列出两个已审v2的确切假设和边界。本批不将更专门费用或后继新来源的可能进展排除在外；已审稿件保留自己的适用域，后继诊断和未完整采用的结果不偷偷进入本批证明。FW/Panis仅按完整审稿已核准的定性固定窗口合同继承，不新增外部原文阅读记录或增长窗口速率。
 
-[最终转录核验](../work/check-batch43-report-transcription.md)与[manifest](../check/batch43-manifest.json)绑定正式对象。提交前另读fresh main完整树，确认本unit／AGENTS未变，逐一保留未选叶mode/type/blob，再以实际父、expected SHA及force=false提交。研究commit、全部完整raw和独立回执只在实际完成后记录。本文没有宣称原始纯幂、全实mesh唯一、非Gaussian、完整OS和Möbius/SCT联合问题已解决。
+[最终转录核验](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/check-batch43-report-transcription.md)与[manifest](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/batch43-manifest.json)绑定正式对象。提交前另读fresh main完整树，确认本unit／AGENTS未变，逐一保留未选叶mode/type/blob，再以实际父、expected SHA及force=false提交。研究commit、全部完整raw和独立回执只在实际完成后记录。本文没有宣称原始纯幂、全实mesh唯一、非Gaussian、完整OS和Möbius/SCT联合问题已解决。

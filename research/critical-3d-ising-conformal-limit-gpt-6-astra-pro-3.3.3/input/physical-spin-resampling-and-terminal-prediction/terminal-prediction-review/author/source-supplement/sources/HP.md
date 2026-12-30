@@ -2,9 +2,9 @@
 
 Written 2026-10-02. On every finite zero-field ferromagnetic Ising graph, the prediction of a spin from an arbitrary observed set is bounded by the probability that its double-current component hits that set. There is a sourced-pair version, so the result also bounds every nonnegative linear spin target. An exact identity expresses the excess of the current bound over the actual prediction as a sum of partition-ratio variances. A stronger single-spin estimate places the Hellinger affinity between the conditional variance and the current avoidance probability.
 
-The result gives an Ising-specific upper bound for prediction from a union of observed sets. By itself, it leaves a comparison between a half-space current hitting mass and the reflected covariance. The separate [reflected-current screen](reflected-current-screen.md) supplies that comparison for a reflected separator, and combines it with this theorem to obtain prediction from a whole cube boundary along a hypothetical white tangent. A converse for an arbitrary observed set is not asserted here.
+The result gives an Ising-specific upper bound for prediction from a union of observed sets. By itself, it leaves a comparison between a half-space current hitting mass and the reflected covariance. The separate reflected-current screen supplies that comparison for a reflected separator, and combines it with this theorem to obtain prediction from a whole cube boundary along a hypothetical white tangent. A converse for an arbitrary observed set is not asserted here.
 
-The model and ultimate objective remain those of [the entry](../ENTRY.md) and [the complete problem](../input/problem.md).
+The model and ultimate objective remain those of the entry and the complete problem.
 
 ## Finite-graph convention
 
@@ -80,7 +80,7 @@ Every edge crossing \(C\) has zero current in both replicas, which explains the 
 
 ## Signed-field component identity
 
-The finite-graph switching lemma used here is the usual combinatorial identity; see [Duminil-Copin, Frame 5](https://arxiv.org/abs/2208.00864v1), whose [source is archived locally](../input/arxiv/2208.00864v1/source/hdc.tex), or the full proof in the [archived Aizenman–Duminil-Copin–Sidoravicius source](../input/arxiv/1311.1937v3/source/main.tex). The following signed-field use is justified algebraically, without assigning a probability measure to signed currents.
+The finite-graph switching lemma used here is the usual combinatorial identity; see [Duminil-Copin, Frame 5](https://arxiv.org/abs/2208.00864v1), whose source is archived locally, or the full proof in the archived Aizenman–Duminil-Copin–Sidoravicius source. The following signed-field use is justified algebraically, without assigning a probability measure to signed currents.
 
 For arbitrary real \(h\) on a finite induced graph \(I\), and labelled vertices \(x,y\in I\), one has
 
@@ -255,7 +255,7 @@ H(B)=G_V-\mathbb E^{0,0}_V[G_{R_B}].
 \tag{15b}
 \]
 
-Indeed, fix the complete collection of components meeting \(B\), with their internal current records. Every crossing edge carries zero current. The remaining sourceless factor is \(Z_{R_B}^2\); multiplying by \(G_{R_B}(x,y)\) replaces it by \(Z_{R_B}(0;A_{xy})Z_{R_B}\), provided both labels remain. Summing gives exactly the current mass in which the sourced component avoids \(B\). This argument also covers the diagonal, where the parity source is empty but the labelled vertex must remain. It is the observed-set extension of the single-component factorization in the [visitation identity](current-visitation-identity.md#source-component-factorization).
+Indeed, fix the complete collection of components meeting \(B\), with their internal current records. Every crossing edge carries zero current. The remaining sourceless factor is \(Z_{R_B}^2\); multiplying by \(G_{R_B}(x,y)\) replaces it by \(Z_{R_B}(0;A_{xy})Z_{R_B}\), provided both labels remain. Summing gives exactly the current mass in which the sourced component avoids \(B\). This argument also covers the diagonal, where the parity source is empty but the labelled vertex must remain. It is the observed-set extension of the single-component factorization in the [visitation identity](../../../../../../../critical-3d-ising-conformal-limit/work/current-visitation-identity.md#source-component-factorization).
 
 To see positivity of the difference in (15b), enumerate \(B=\{b_1,\ldots,b_k\}\) and reveal its current components successively. Start with \(D_0=V\). If \(b_j\) was already removed, leave \(D_j=D_{j-1}\) and put \(v_j=0\). Otherwise remove its entire component and put
 
@@ -430,7 +430,7 @@ P_M(P)=\mathbb E[M\,\theta M].
 \tag{24}
 \]
 
-Equation (24) is a finite-box identity. In the prescribed infinite free state, the [domain-transfer note](white-tangent-domain-transfer.md#prediction-from-a-closed-half-space) proves the sufficient inequality
+Equation (24) is a finite-box identity. In the prescribed infinite free state, the [domain-transfer note](../../../../../../../critical-3d-ising-conformal-limit/work/white-tangent-domain-transfer.md#prediction-from-a-closed-half-space) proves the sufficient inequality
 
 \[
 P_M^\mu(H_-)\le\mathbb E_\mu[M\,\theta M],
@@ -458,7 +458,7 @@ W_{xy}(C)\operatorname{Var}_{\mu_P}(r_C)
 
 relative to the reflected covariance. The Hellinger estimate alone does not supply that direction.
 
-The separate [reflected-current screen](reflected-current-screen.md) proves, by a boundary-bond expansion and Griffiths inequalities, the uniform finite reflected-graph bound
+The separate reflected-current screen proves, by a boundary-bond expansion and Griffiths inequalities, the uniform finite reflected-graph bound
 
 \[
 H_M(P)\le2\mathbb E[M\,\theta M].
@@ -471,4 +471,4 @@ Combined with (14), (15), and (15a), that additional result supplies prediction 
 
 The signed-ghost identity, its factor one, diagonal source convention, weighted Cauchy step, and Hellinger argument received independent mathematical audits before drafting. The finite-exhaustion and infinite-observation statements were checked separately, including the direction of the current-event limit and the additional condition needed to identify an infinite-current hitting event. The coordinating agent and an independent reviewer read the complete written note, including the nonlinear envelope, clearing representation, and matrix decomposition, and passed the final argument. Their review corrected an earlier draft's unsupported infinite-plane identity; the final discussion retains the finite-box identity and the sufficient infinite-state inequality.
 
-The companion [exact rational checker](current-hit-prediction-check.py) passed 690 general boundary-and-pair checks on four graphs, including 91 strict remainders and 80 zero-correlation cases. It computes rational spin partitions and independently enumerates the five parity-and-support states of each double-current edge, without truncating current occupations. It also checks the clearing identity and positive semidefinite hitting matrices. Four additional reflected fixtures supply ten sourced-pair checks of the separate reflected-current comparison, including a mixed-field cyclic graph, a zero half-domain correlation with positive full correlation, and a zero full correlation. These computations support normalization and the finite algebra; the displayed proofs establish the general and infinite-volume statements.
+The companion [exact rational checker](../../../../../../../critical-3d-ising-conformal-limit/work/current-hit-prediction-check.py) passed 690 general boundary-and-pair checks on four graphs, including 91 strict remainders and 80 zero-correlation cases. It computes rational spin partitions and independently enumerates the five parity-and-support states of each double-current edge, without truncating current occupations. It also checks the clearing identity and positive semidefinite hitting matrices. Four additional reflected fixtures supply ten sourced-pair checks of the separate reflected-current comparison, including a mixed-field cyclic graph, a zero half-domain correlation with positive full correlation, and a zero full correlation. These computations support normalization and the finite algebra; the displayed proofs establish the general and infinite-volume statements.

@@ -21,10 +21,10 @@ The four fixed peer sources used by the manuscript were covered in full, with th
 
 | Fixed source | Blob |
 | --- | --- |
-| [visited-deletion-loss.md at 52d694c](https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md) | 5643076271f091a8193151ca2ae1a05f827703af |
-| [visited-deletion-loss-review.md at 52d694c](https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss-review.md) | 960e68a101120ee0bda96261af24d00cc0a3dbf6 |
-| [plane-vacuum-clearing.md at 240b360](https://github.com/ACACIA0047/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md) | e39f83ea54d14ea2c8072afc47f96e87500d5aed |
-| [plane-vacuum-clearing-review.md at 240b360](https://github.com/ACACIA0047/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md) | fd4ba969ad4997a03efcac111257d45c693eabc5 |
+| [visited-deletion-loss.md at 52d694c](https://github.com/TheorySwampland/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md) | 5643076271f091a8193151ca2ae1a05f827703af |
+| [visited-deletion-loss-review.md at 52d694c](https://github.com/TheorySwampland/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss-review.md) | 960e68a101120ee0bda96261af24d00cc0a3dbf6 |
+| [plane-vacuum-clearing.md at 240b360](https://github.com/TheorySwampland/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md) | e39f83ea54d14ea2c8072afc47f96e87500d5aed |
+| [plane-vacuum-clearing-review.md at 240b360](https://github.com/TheorySwampland/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md) | fd4ba969ad4997a03efcac111257d45c693eabc5 |
 
 The visited main and review were read completely during the immediately preceding PB audit. For the refreshed plane main, the finite-identity through smooth-source block of 10,230 characters and the final ordered-exhaustion/source block of 4,395 characters were compared exactly with the previously fully read 52d version and found identical. The updated header, all three inserted sections, and all review supplements were read completely. The earlier review prefix of 7,909 characters was unchanged. Thus the new query obstruction, compact-source selection and whole-plane localization were inspected in context rather than inferred from titles.
 

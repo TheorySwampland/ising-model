@@ -14,7 +14,7 @@ The author formed the moment, same-law conditional-future, stopping, and
 source/history-limit arguments and supplied PT26. Root's integration reading
 and question selection are disclosed separately from that formation.
 
-Frozen main: [prefix-variance-localization-batch-16.md](../work/prefix-variance-localization-batch-16.md),
+Frozen main: [prefix-variance-localization-batch-16.md](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/prefix-variance-localization-batch-16.md),
 **512 LF / 23,260 bytes**, SHA256
 `a54e7c34033bad2cbbf87592c8181e51eff45b2119477cfa78703b653c84d621`.
 
@@ -42,7 +42,7 @@ mass. The author formed the four-cycle construction, exact single-attachment
 factorization, 121-edge surgery comparison, residual-mean calculation, and
 matching two-cluster bounds.
 
-Frozen main: [cavity-mean-obstruction-batch-16.md](../work/cavity-mean-obstruction-batch-16.md),
+Frozen main: [cavity-mean-obstruction-batch-16.md](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cavity-mean-obstruction-batch-16.md),
 **283 LF / 11,543 bytes**, SHA256
 `7a663b031e74a8ee641bddf315585bc9f3c86f30b4c980a10286d6a11301a308`.
 
@@ -62,7 +62,7 @@ Gaussian-source/history example, and not another independent review vote.
 
 ## Source, report, and publication boundaries
 
-The [source ledger](../input/batch-16-source-ledger.json) binds the exact
+The [source ledger](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/input/batch-16-source-ledger.json) binds the exact
 files, immutable inherited MH/HV/NI inputs, actual complete or partial
 readings, and the report-scope review. No complete primary ancestry is newly
 certified by an adopted repository theorem. The postfreeze AN/GO/DR intake

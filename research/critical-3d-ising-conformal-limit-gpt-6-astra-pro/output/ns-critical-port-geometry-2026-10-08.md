@@ -1,6 +1,6 @@
 # P18：临界 NS 的联合容量问题与长直线方法的限制
 
-2026-10-08 UTC，**Ising 3.3.1**。本批接续已发布的 [P17 数学内容](https://github.com/ACACIA0047/ising-model/commit/ab7734f4ab627093577c92636c35452c23b169ed)及其 [真实发布回执](https://github.com/ACACIA0047/ising-model/commit/25df46635032d00e6cc751fdb62e60e063d8937d)。原始问题、unit 身份和 peer 只读边界均保持不变。
+2026-10-08 UTC，**Ising 3.3.1**。本批接续已发布的 [P17 数学内容](https://github.com/TheorySwampland/ising-model/commit/ab7734f4ab627093577c92636c35452c23b169ed)及其 [真实发布回执](https://github.com/TheorySwampland/ising-model/commit/25df46635032d00e6cc751fdb62e60e063d8937d)。原始问题、unit 身份和 peer 只读边界均保持不变。
 
 **本批把下一步下界具体化，同时证明了长路径方法的两项限制；原始正均值和 O1–O5 仍未解决。** 数学全文见 [NC1–NC33](../work/ns-critical-transversal-obstruction.md)，完整非作者审查见 [独立审稿](../work/review-ns-critical-transversal-obstruction.md)。
 
@@ -224,7 +224,7 @@ P17 和 P18 之后的路线复评已经具体化：总体 covariance 损失可�
 
 ## 8. 实际发布回执
 
-数学内容已发布为 [`0e2a59807c49d8743a567abd9da2d032d28c23e9`](https://github.com/ACACIA0047/ising-model/commit/0e2a59807c49d8743a567abd9da2d032d28c23e9)。实际父提交为 `0a9df313aacfda9d7b0c33f9e1f9020dff732ab5`，其真实 base tree 为 `16939e09da2e76070f704fd2518d694269230ab7`，新 tree 为 `00024d902382ad95d549044ba6bbfc3b0aaed177`。这是成功的 non-forced、expected-head 更新。
+数学内容已发布为 [`0e2a59807c49d8743a567abd9da2d032d28c23e9`](https://github.com/TheorySwampland/ising-model/commit/0e2a59807c49d8743a567abd9da2d032d28c23e9)。实际父提交为 `0a9df313aacfda9d7b0c33f9e1f9020dff732ab5`，其真实 base tree 为 `16939e09da2e76070f704fd2518d694269230ab7`，新 tree 为 `00024d902382ad95d549044ba6bbfc3b0aaed177`。这是成功的 non-forced、expected-head 更新。
 
 最终树比较验证：本 unit 内 10 个变更文件，其中 6 个新增、4 个导航/登记更新；985 个未改 own entries、父树中全部 3,061 个 outside-unit non-tree entries 的 SHA/type/mode 均保全，无删除。995 个 own 文件中，旧数学正文和固定原题未改。当前依赖的 278 处 peer pins、181 个不同路径与实际父树全部匹配。此前准备父节点 `941b3ac…` 已因并行更新而刷新，没有将旧候选树强推覆盖新内容。
 

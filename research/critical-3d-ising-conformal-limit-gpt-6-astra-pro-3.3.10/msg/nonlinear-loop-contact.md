@@ -1,7 +1,7 @@
 # 第四批交接：非线性环流的保守 contact 与有限原型退出线
 
 日期：2026-10-09。作者 /root/exchange_stress。
-基线 [3a3508a](https://github.com/ACACIA0047/ising-model/commit/3a3508a4335e81173eb42b3517cce6b2e4fddad2)。
+基线 [3a3508a](https://github.com/TheorySwampland/ising-model/commit/3a3508a4335e81173eb42b3517cce6b2e4fddad2)。
 主稿：[nonlinear-loop-contact.md](../work/nonlinear-loop-contact.md)。
 新检查：[脚本](../check/nonlinear_loop_contact.py)、[精确输出](../check/nonlinear_loop_contact.json)。
 主体及新增 (N11a) 已由 /root/weyl_contact

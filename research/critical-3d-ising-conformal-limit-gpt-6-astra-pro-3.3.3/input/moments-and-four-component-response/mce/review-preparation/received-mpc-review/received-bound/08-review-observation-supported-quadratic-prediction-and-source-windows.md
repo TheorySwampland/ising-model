@@ -1,6 +1,6 @@
 # Complete nonauthor review of observation-supported quadratic prediction and source windows
 
-Publication navigation: [batch report and post-freeze NC/NQ comparison](../output/continuation-observation-supported-windows-2026-10-09.md) · [reviewed main](observation-supported-quadratic-prediction-and-source-windows.md) · [four exact frozen originals](../input/observation-supported-window-intake/frozen-manuscripts.json). Only this navigation was added; frozen author/review text and historical status remain unchanged.
+Publication navigation: [batch report and post-freeze NC/NQ comparison](../../../../../../output/continuation-observation-supported-windows-2026-10-09.md) · [reviewed main](../../received-mpc/candidate/sources/observation-supported-quadratic-prediction-and-source-windows.md) · [four exact frozen originals](../../../../../observation-supported-window-intake/frozen-manuscripts.json). Only this navigation was added; frozen author/review text and historical status remain unchanged.
 
 Ising 3.3.3. Reviewer: /root/review_native_initial_cost (NI). Reviewed new author: coordinating /root. Date: 2026-10-09 UTC.
 

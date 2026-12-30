@@ -4,7 +4,7 @@
 
 **结论：PASS，限于冻结稿明确陈述的有限图解析结论。** 已完整读取并审查 ET1–ET20、所有未编号证明、两个限制例子、实际输出公式与结论范围。没有发现需要修订正文的实质证明缺口。通过的内容是欧氏虚部无零点 tube、复 covariance 的算子界及源方向 cumulant 界；没有通过任何无限观测张量平方预算、相对于原零场预算的统一支付式或原尺度极限定理。
 
-本票的规范主稿链接为 [Euclidean tube main](euclidean-tube-source-bounds.md)，建议规范审查路径为 work/review-euclidean-tube-source-bounds.md。development 34 不等于自然发表批次 34；作者 freeze 明确排除自然批次 30，目前没有给本稿分配新的自然发表批次。
+本票的规范主稿链接为 [Euclidean tube main](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/euclidean-tube-source-bounds.md)，建议规范审查路径为 work/review-euclidean-tube-source-bounds.md。development 34 不等于自然发表批次 34；作者 freeze 明确排除自然批次 30，目前没有给本稿分配新的自然发表批次。
 
 ## 1. 精确冻结对象与读取边界
 
@@ -22,7 +22,7 @@
 
 另 fresh 读取 UC 1–108、旧 SL 1–115、CM 1–115、FD 218–247、RC 1–116、PM 293–316，并独立重构其中本稿采用的 covariance-block、正 subeigenvector 和 weighted Schur 步骤。六个完整原始文件都在 immutable commit 0e618aac9bc9d9567b46f627d9ea60d309b55c55 freshly fetch，与上述本地对象全文字节一致；全文字节比对不算全文数学审查。
 
-**旧 SL 明确指 [spectral-component-mass-law.md](spectral-component-mass-law.md)，blob 3a8fa049793897350c4c9f2b9411784ffc50a7d3。它不是 development 33 的 original-repeated-slice-response.md。** 本票只核对旧 SL §3 的 source/Schur 用法，未采用其谱质量极限定理，也没有新增一张旧 SL、UC、CM、FD、RC 或 PM 的全文审查票。
+**旧 SL 明确指 [spectral-component-mass-law.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/spectral-component-mass-law.md)，blob 3a8fa049793897350c4c9f2b9411784ffc50a7d3。它不是 development 33 的 original-repeated-slice-response.md。** 本票只核对旧 SL §3 的 source/Schur 用法，未采用其谱质量极限定理，也没有新增一张旧 SL、UC、CM、FD、RC 或 PM 的全文审查票。
 
 ## 2. 外部原始定理：采用范围正确
 

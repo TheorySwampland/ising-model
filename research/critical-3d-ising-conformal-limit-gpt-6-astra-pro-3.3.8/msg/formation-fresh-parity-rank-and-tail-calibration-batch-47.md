@@ -108,8 +108,8 @@ The exact saved peer copies are bound to commit
 
 | Pinned source | LF / bytes | SHA256 | Git blob | Actual new reading |
 |---|---:|---|---|---|
-| [MCD main](https://github.com/ACACIA0047/ising-model/blob/d9ea249ca01a28459682bcc92ef90f91e955cb2f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/matching-certificate-decay.md) | 288 / 23582 | a15ed28dc0364500e29409d061294ac953361a0c10da19230b8fb8f080f51e97 | f85340acad4ebf91fbdb71777301c64b0db878b1 | Complete 1--145 and 146--288 from `peer-mcd-main-at-d9ea249.md` |
-| [MCD review](https://github.com/ACACIA0047/ising-model/blob/d9ea249ca01a28459682bcc92ef90f91e955cb2f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch30-matching-certificate-decay-review.md) | 135 / 18600 | 1b8d3b0ae3dbcaf67e2e95db7745ca47a2e6ed2dd03fcc2c59fb0df8181bb8dd | 373231090ab6272927ae64fd6b39048a026940d3 | Whole 135 from `peer-mcd-review-at-d9ea249.md`, one unclipped display |
+| [MCD main](https://github.com/TheorySwampland/ising-model/blob/d9ea249ca01a28459682bcc92ef90f91e955cb2f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/matching-certificate-decay.md) | 288 / 23582 | a15ed28dc0364500e29409d061294ac953361a0c10da19230b8fb8f080f51e97 | f85340acad4ebf91fbdb71777301c64b0db878b1 | Complete 1--145 and 146--288 from `peer-mcd-main-at-d9ea249.md` |
+| [MCD review](https://github.com/TheorySwampland/ising-model/blob/d9ea249ca01a28459682bcc92ef90f91e955cb2f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch30-matching-certificate-decay-review.md) | 135 / 18600 | 1b8d3b0ae3dbcaf67e2e95db7745ca47a2e6ed2dd03fcc2c59fb0df8181bb8dd | 373231090ab6272927ae64fd6b39048a026940d3 | Whole 135 from `peer-mcd-review-at-d9ea249.md`, one unclipped display |
 
 The current complete MCD proof contains in MCD17--MCD19 the same fresh-star
 sequential conditional finite-energy and Laplace mechanism, with the safe

@@ -47,14 +47,14 @@ rather than inferring approval from its headline inequality.
 For this review I read the following new sources.
 
 - The entire 202-LF
-  [susceptibility note](https://github.com/ACACIA0047/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md),
+  [susceptibility note](https://github.com/TheorySwampland/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md),
   at the displayed immutable commit, returned blob
   4e52753101323f8d104c95965d2e9829aebdff97. This includes its distinction
   between summing the infinite-state correlation over a box and using
   a finite-box Gibbs susceptibility. NG uses its weaker uniform
   \(cR^{4/3}\) bound, not the linked refinement or a guessed exponent.
 - Ising 3.3.10
-  [HC](https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-completion-response.md),
+  [HC](https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-completion-response.md),
   continuous **55–425**, returned blob
   de235532c1b5d48235e7fd14d65fe9a983cb76ff. This covers HC3–HC19:
   finite FK/parity coupling, the critical finite-component gate, bounded

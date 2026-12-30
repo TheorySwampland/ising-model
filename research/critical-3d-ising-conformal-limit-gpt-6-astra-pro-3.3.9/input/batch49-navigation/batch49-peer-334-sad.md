@@ -4,7 +4,7 @@ Unit：Ising 3.3.4。SAD-v1 为本轮 Lacia 写成并自检的候选，**没有�
 
 ## 本批实际增量
 
-完整证明见 [SAD1–29](../work/source-average-2026-10-13/source-average.md)。保留原 P60 两个有序 pair prior、两副真实整数流、完整 Gaussian、原 NS ordinary completion、有限物理 cap 和任意原 completed precolor 掩码 0<=F<=1。这里不需要 H/corridor，也不要求 F 随查询位置衰减。
+完整证明见 [SAD1–29](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-average-2026-10-13/source-average.md)。保留原 P60 两个有序 pair prior、两副真实整数流、完整 Gaussian、原 NS ordinary completion、有限物理 cap 和任意原 completed precolor 掩码 0<=F<=1。这里不需要 H/corridor，也不要求 F 随查询位置衰减。
 
 定义
 \[
@@ -70,6 +70,6 @@ X、rho 属于同一目标盲原核。接入原 BSC 的有限质量 hidden-selec
 
 ## 接续与限制
 
-[作者检查](../work/source-average-2026-10-13/author-check.md)覆盖投影域、两次 Cauchy、对数优化、质量和观察域；[来源账](../work/source-average-2026-10-13/source.json)记录固定 pin 与真实完整/局部读域。旧 FSD 五件原字节保留，另加[后冻结来源校准](../work/full-space-density-2026-10-13/postfreeze-source-attribution.md)，承认并发 P82/P85 的已发表重叠。两份候选都没有独审票。
+[作者检查](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-average-2026-10-13/author-check.md)覆盖投影域、两次 Cauchy、对数优化、质量和观察域；[来源账](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-average-2026-10-13/source.json)记录固定 pin 与真实完整/局部读域。旧 FSD 五件原字节保留，另加[后冻结来源校准](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/full-space-density-2026-10-13/postfreeze-source-attribution.md)，承认并发 P82/P85 的已发表重叠。两份候选都没有独审票。
 
 仍缺同一原实际响应的正下界，或能在原 deficit 尺度控制 high-allocation/clearing 的有符号联合估计。截断平方成本的尺度损失没有被消掉；原非高斯幅度、固定纯幂、全实 mesh 唯一场与全部 Schwartz 矩、OS/clustering 和完整 Mobius/SCT 没有闭合。本批不写旧 ENTRY，也不修改其他 unit。实际远端写入状态见包级 manifest，而非从候选文件的存在推断已提交。

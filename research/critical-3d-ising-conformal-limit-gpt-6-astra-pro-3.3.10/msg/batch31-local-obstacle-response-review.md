@@ -228,8 +228,8 @@ The manuscript still does not prove a fixed macroscopic retained-response mass, 
 
 This report contributes one noncontributor LOR verdict and no new PM, ORM, NCO, FOC or MCD votes. Reading source identities or an author's records does not turn them into new full ancestral audits. I wrote only this new review file and its review handoff record; the candidate, all earlier mains/reviews, navigation, other units and remote state were not modified. The author must actually receive this entire frozen report before recording author acceptance or any separately reversible status-only update.
 
-[PM]: https://github.com/ACACIA0047/ising-model/blob/ac74e3002f425b522a0f48041e188390f34f3bf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md
-[ORM]: https://github.com/ACACIA0047/ising-model/blob/6b7e5da0cef605f91d518621e50f480cf9ab9e24/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md
-[NCO]: https://github.com/ACACIA0047/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md
-[FOC]: https://github.com/ACACIA0047/ising-model/blob/c2698152aa6d648c332b891771cff280bd55b8e2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/fractional-obstacle-calibration.md
+[PM]: https://github.com/TheorySwampland/ising-model/blob/ac74e3002f425b522a0f48041e188390f34f3bf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md
+[ORM]: https://github.com/TheorySwampland/ising-model/blob/6b7e5da0cef605f91d518621e50f480cf9ab9e24/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md
+[NCO]: https://github.com/TheorySwampland/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md
+[FOC]: https://github.com/TheorySwampland/ising-model/blob/c2698152aa6d648c332b891771cff280bd55b8e2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/fractional-obstacle-calibration.md
 [MCD]: ../work/matching-certificate-decay.md

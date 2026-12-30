@@ -36,10 +36,10 @@ conditional expectations and covariances below refer to this state.
 There is no change of inverse temperature, mesh or trace law.
 
 The complete main proof and complete nonauthor review of unit 3.3.9's
-[periodic-decimation.md](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/periodic-decimation.md)
+[periodic-decimation.md](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/periodic-decimation.md)
 were read at the displayed fixed remote main. They are referred to as
 PD. Its author is **cycle_scale**; its review is
-[review-periodic-decimation.md](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-periodic-decimation.md).
+[review-periodic-decimation.md](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-periodic-decimation.md).
 The present note adopts these precise interfaces:
 
 * PD1--PD2: with

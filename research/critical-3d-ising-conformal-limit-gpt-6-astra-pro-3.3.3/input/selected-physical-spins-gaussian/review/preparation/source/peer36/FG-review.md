@@ -2,7 +2,7 @@
 
 Unit: Ising 3.3.6. Date: 2026-10-09. Reviewer: research coordinator. Developer: query-bridge contributor. Verdict: **PASS** for (FG1)–(FG25), including the actual critical conditional kernel, complete conditional moments, adaptive edge-history scope and fixed nonnegative summable-source passage.
 
-Reviewed mathematical freeze of [fk-fourth-geometry.md](../work/fk-fourth-geometry.md): SHA256 ba51db997a3e01aac685328df4f37085cabd308bfe070385fee7317f9d56178f. The accompanying development note at review start has SHA256 c5fef5243d9db1ccbb7cdef1b896162840e67cbaa3b197fa38de9d9fef9f8b56.
+Reviewed mathematical freeze of [fk-fourth-geometry.md](../../../candidate/received/sources/peer336/work/fk-fourth-geometry.md): SHA256 ba51db997a3e01aac685328df4f37085cabd308bfe070385fee7317f9d56178f. The accompanying development note at review start has SHA256 c5fef5243d9db1ccbb7cdef1b896162840e67cbaa3b197fa38de9d9fef9f8b56.
 
 The reviewer read the entire frozen manuscript and independently reconstructed the calculations and the infinite-volume argument. The reviewer did not develop this route. Earlier development of the finite boundary-disagreement coupling and current/FK input is disclosed in those already reviewed manuscripts; those inherited inputs do not constitute development of the new fourth geometry. The separate weak allocation-observation project began after this mathematical freeze and is not a proof premise here.
 
@@ -63,7 +63,7 @@ The inherited nonnegative-source fourth-deficit inequality supplies sector nonne
 
 ## 4. Actual critical conditional kernel
 
-The reviewer checked the new argument against the finite boundary coupling preceding (36) in the frozen [allocation proof](../work/query-bridge.md). The coupling compares the outer free FK model at fixed allocation with the inner free FK law after conditioning the outer edges. Exploring the upper clusters attached to the inner interface leaves identical edge draws off those clusters. Consequently, for an arbitrary bounded finite-edge observable with endpoint set \(T\), disagreement requires a vertex of \(T\) to reach the inner boundary in the upper graph. This gives (FG17), with the valid factor \(2\|F\|_\infty\).
+The reviewer checked the new argument against the finite boundary coupling preceding (36) in the frozen [allocation proof](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md). The coupling compares the outer free FK model at fixed allocation with the inner free FK law after conditioning the outer edges. Exploring the upper clusters attached to the inner interface leaves identical edge draws off those clusters. Consequently, for an arbitrary bounded finite-edge observable with endpoint set \(T\), disagreement requires a vertex of \(T\) to reach the inner boundary in the upper graph. This gives (FG17), with the valid factor \(2\|F\|_\infty\).
 
 The event used in that bound is local: a path witnessing its first boundary hit can be restricted to the inner box. This locality is needed for the first limit. At fixed inner box, \(\phi_L^q(F)\) is also a function of finitely many allocation bits. Thus every term of (FG18) passes under the prescribed outer free-box limit.
 

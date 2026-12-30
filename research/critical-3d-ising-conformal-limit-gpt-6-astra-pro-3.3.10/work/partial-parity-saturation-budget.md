@@ -387,8 +387,8 @@ Root supplied the complete precursor **batch40-root-partial-parity-saturation-fo
 
 The continuation author independently reconstructed that proposal as a contributor, made the distinction between budget definitions for arbitrary sources and the single-component loss theorem explicit, supplied the complete finite-to-infinite two-mark identity and conditional-denominator passage including finite deterministic components, reproduced the common repair and full-obstacle response proofs, and added the explicit finite calibration of true vacuum versus coefficient mass. These are formation contributions, not independent review votes. Prior B38 reviewing did not make its theorem an input: the combined source algebra and physical passage are proved here from the named published sources. No B39 formation was read or used.
 
-[CWC]: https://github.com/ACACIA0047/ising-model/blob/9a4e2c1e9d89a3194ba2450f6162b97d5cd85e26/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-wiring-cavity-bound.md
-[ORM]: https://github.com/ACACIA0047/ising-model/blob/4903a290a54b0547c9d31fc6ddbceeede021ccf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md
+[CWC]: https://github.com/TheorySwampland/ising-model/blob/9a4e2c1e9d89a3194ba2450f6162b97d5cd85e26/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-wiring-cavity-bound.md
+[ORM]: https://github.com/TheorySwampland/ising-model/blob/4903a290a54b0547c9d31fc6ddbceeede021ccf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md
 
 ## 10. Adoption boundary and remaining problem
 

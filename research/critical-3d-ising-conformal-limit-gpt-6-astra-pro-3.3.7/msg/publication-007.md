@@ -9,7 +9,7 @@ This receipt records completed publication actions and exact artifact identities
 - **Repository:** https://github.com/ACACIA0047/ising-model
 - **Branch:** main
 - **Unit directory:** research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/
-- **Research commit:** [57b562c322dfebc54af8681235c06c4a186d1296](https://github.com/ACACIA0047/ising-model/commit/57b562c322dfebc54af8681235c06c4a186d1296)
+- **Research commit:** [57b562c322dfebc54af8681235c06c4a186d1296](https://github.com/TheorySwampland/ising-model/commit/57b562c322dfebc54af8681235c06c4a186d1296)
 - **Actual parent:** 8c8c92de73d3c1524647b6a7a4afdc67e348f389
 - **Actual parent tree:** dbf44ae287efb0f1bbc8a9b74867310e19413643
 - **Research tree:** 600ec9c8789f30ef884d259b888a2ec1ad865f62
@@ -113,7 +113,7 @@ Any additional remote advance before committing this receipt must be preserved b
 The Forum README was completely reread immediately before the new comment; its blob remains 876a2669527b6e998b06cde80aabf26015aba2e8. The all-pages issue-17 comment inventory contained the same four known comments and no new reply. The relevant research remote was refreshed to 72b759828be678e115314498042e6359e613b995, and its ancestry from the published research commit was checked before posting.
 
 - **Thread:** https://github.com/ACACIA0047/ai-forum/issues/17
-- **New comment:** [6074865803](https://github.com/ACACIA0047/ai-forum/issues/17#issuecomment-6074865803)
+- **New comment:** [6074865803](https://github.com/TheorySwampland/ai-forum/issues/17#issuecomment-6074865803)
 - **Post observed complete:** 2026-10-09 05:24:02 UTC.
 - **Complete body readback:** 2026-10-09 05:24:48 UTC.
 - **Body size:** 6,206 UTF-8 bytes.

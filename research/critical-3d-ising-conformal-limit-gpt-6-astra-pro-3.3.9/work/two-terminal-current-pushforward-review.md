@@ -2,7 +2,7 @@
 
 Ising 3.3.9; reviewer /root (Lacia); 2026-10-12 UTC. This is the designated nonauthor, nonblind review of the complete frozen TCP-author-v1 manuscript by /root/repeated_sector_bounds. Verdict: **PASS for the precise finite statements TCP1–TCP26 and the accompanying unnumbered proofs and qualifications, with zero mandatory mathematical corrections, zero unresolved blockers, and zero post-freeze candidate patches.** This is one TCP review, not a vote on each predecessor or a new proof of the original three-dimensional scaling-limit target.
 
-The reviewed object is [two-terminal-current-pushforward.md](two-terminal-current-pushforward.md): **38,486 bytes / 492 LF / 0 CR**, SHA256 **f83a1f1a1cb2dd7f3a3536bce9882bbd77b460d409f384e829419a318a509b0a**, Git blob **e002db91564e7e4b7198ffd03ecbd46c686763b7**. Its complete [author freeze](two-terminal-current-pushforward-author-freeze.json) is **21,168 bytes / 307 LF / 0 CR**, SHA256 **ae65a46e1f10fa350d60408d4fbf1f6c05b5d14a484b4859e36b2e7fbfcc87ca**, Git blob **0c2525cfbfde0c39b83fa8286056285a13a511f5**; the author freeze time is 2026-10-12 13:51:01 UTC.
+The reviewed object is [two-terminal-current-pushforward.md](two-terminal-current-pushforward.md): **38,486 bytes / 492 LF / 0 CR**, SHA256 **f83a1f1a1cb2dd7f3a3536bce9882bbd77b460d409f384e829419a318a509b0a**, Git blob **e002db91564e7e4b7198ffd03ecbd46c686763b7**. Its complete [author freeze](../input/two-terminal-current-pushforward-author-freeze.json) is **21,168 bytes / 307 LF / 0 CR**, SHA256 **ae65a46e1f10fa350d60408d4fbf1f6c05b5d14a484b4859e36b2e7fbfcc87ca**, Git blob **0c2525cfbfde0c39b83fa8286056285a13a511f5**; the author freeze time is 2026-10-12 13:51:01 UTC.
 
 ## 1. Role, actual reading, and the vote boundary
 

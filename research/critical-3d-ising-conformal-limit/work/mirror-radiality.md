@@ -53,7 +53,7 @@ The integral is holomorphic on \(\mathbb C\setminus(-\infty,0]\). A directly use
 
 Indeed \(|re^{i\theta}+t|\ge\cos(\theta/2)(r+t)\). This bound uses no finite spectral moment or expansion at a threshold.
 
-The exact primary version is preserved as [HTML](../input/arxiv/1206.2039v2/paper.html), with its [version page](../input/arxiv/1206.2039v2/abs.html) and [retrieval record](../input/arxiv/1206.2039v2/metadata.json). Proposition 3.1 was checked directly in that version. The source-package endpoints were unavailable; the record does not represent their TeX as downloaded.
+The exact primary version is preserved as [HTML](../input/arxiv/1206.2039v2/README.md), with its [version page](../input/arxiv/1206.2039v2/abs.html) and [retrieval record](../input/arxiv/1206.2039v2/metadata.json). Proposition 3.1 was checked directly in that version. The source-package endpoints were unavailable; the record does not represent their TeX as downloaded.
 
 ## Joint continuation at a fixed offset
 

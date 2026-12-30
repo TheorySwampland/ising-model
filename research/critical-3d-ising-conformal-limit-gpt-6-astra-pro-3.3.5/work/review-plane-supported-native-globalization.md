@@ -12,8 +12,8 @@
 
 | 来源 | 固定身份与读取范围 |
 | --- | --- |
-| [MNP：mixed-native-natural-plane-process.md](https://github.com/ACACIA0047/ising-model/blob/f947a5041cab0eba0b5badb1c9fd8c1643704978/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/mixed-native-natural-plane-process.md) | 完整 423 LF、33,835 bytes；SHA256 440e75f50741373ba3e12fab499b7f79e4f030ea85a61c37de63649a98323d48；Git blob a2261ae21e0cb1f0cca4e7bab0bb2384f983aad7。从本轮已核身份的 scratch 缓存完整读取，并独立重算文件身份。重点核对 MNP1–16、MNP24–26 及第8节 complete-record/finite-time passage。 |
-| [PNP：natural-plane-deletion-moments-batch17.md](https://github.com/ACACIA0047/ising-model/blob/f947a5041cab0eba0b5badb1c9fd8c1643704978/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/natural-plane-deletion-moments-batch17.md) | 通过固定 ref 的 GitHub path fetch 直接读取完整 366 LF；返回 Git blob 6707a5c144a9bd738648740b2611dfca0ed74434。重点重建 NP2、NP4–5 的 bulk 方差、plane operator norm、完整 profile 和统一常数接口。 |
+| [MNP：mixed-native-natural-plane-process.md](https://github.com/TheorySwampland/ising-model/blob/f947a5041cab0eba0b5badb1c9fd8c1643704978/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/mixed-native-natural-plane-process.md) | 完整 423 LF、33,835 bytes；SHA256 440e75f50741373ba3e12fab499b7f79e4f030ea85a61c37de63649a98323d48；Git blob a2261ae21e0cb1f0cca4e7bab0bb2384f983aad7。从本轮已核身份的 scratch 缓存完整读取，并独立重算文件身份。重点核对 MNP1–16、MNP24–26 及第8节 complete-record/finite-time passage。 |
+| [PNP：natural-plane-deletion-moments-batch17.md](https://github.com/TheorySwampland/ising-model/blob/f947a5041cab0eba0b5badb1c9fd8c1643704978/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/natural-plane-deletion-moments-batch17.md) | 通过固定 ref 的 GitHub path fetch 直接读取完整 366 LF；返回 Git blob 6707a5c144a9bd738648740b2611dfca0ed74434。重点重建 NP2、NP4–5 的 bulk 方差、plane operator norm、完整 profile 和统一常数接口。 |
 
 本审查没有新读 MNP 的单独 review，也没有把 PNP 全文读取扩大成其 QT/PC/ID 或外部 primary 祖先已重新证明。PG 采用的是 MNP 的已发表完整 finite-head 定理及其明确前提。NPG 的既有尾机制本审查者此前已完整读取并在 TI/NE 工作中重建；此处重新独立算出 PG 中所需常数。关于 NPC/TQ/MP/VW 的作者 intake，本审查核对其在 PG 中未被用作额外证明前提，不冒称本次重新全文读过那些新稿。
 

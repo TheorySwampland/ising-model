@@ -6,8 +6,8 @@
 
 先前已审提交为 ebb004c0d9f62e2e27cd89c79249941493201241。新提交为 9f0089967dab0e1733ec51a17cf1e34c670af859。
 
-* 新 [contact 正文](https://github.com/ACACIA0047/ising-model/blob/9f0089967dab0e1733ec51a17cf1e34c670af859/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md)：Git blob 577686c156996263c9573fa4ab720585d3c9f46c；45,052 bytes，775 行；SHA256 c0cccf5825cbadf2d35e4aec576e2db401a769a6afb985088cfffd48d9d6c2b1。
-* 新 [对应 review](https://github.com/ACACIA0047/ising-model/blob/9f0089967dab0e1733ec51a17cf1e34c670af859/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance-review.md)：Git blob 379ab0945dab2f38e9a8f795620f53ca79b0a582；27,296 bytes，280 行；SHA256 c9d699981558783941fdd1318c7f0645456a033d3d001a19a57c43793e4f1196。
+* 新 [contact 正文](https://github.com/TheorySwampland/ising-model/blob/9f0089967dab0e1733ec51a17cf1e34c670af859/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md)：Git blob 577686c156996263c9573fa4ab720585d3c9f46c；45,052 bytes，775 行；SHA256 c0cccf5825cbadf2d35e4aec576e2db401a769a6afb985088cfffd48d9d6c2b1。
+* 新 [对应 review](https://github.com/TheorySwampland/ising-model/blob/9f0089967dab0e1733ec51a17cf1e34c670af859/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance-review.md)：Git blob 379ab0945dab2f38e9a8f795620f53ca79b0a582；27,296 bytes，280 行；SHA256 c9d699981558783941fdd1318c7f0645456a033d3d001a19a57c43793e4f1196。
 
 本次对 root 已通过 plugin 获取的完整副本独立重算 Git blob，吻合上述值。两个文件相对于先前已审版本的 unified diff 全部阅读：正文除开头 review 范围文字外，仅追加 (61)–(73)；旧 (1)–(60) 无改动。对应 review 只追加 52 行。
 

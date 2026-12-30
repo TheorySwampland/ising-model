@@ -2,7 +2,7 @@
 
 Written 2026-10-06. This note proves a finite-graph comparison and a conditional macroscopic consequence for the prescribed critical lattice. The comparison controls the new connections created by deterministic source paths. The remaining change of the source-current measure is explicit and is not proved negligible.
 
-The single-edge factorial transport identity and its pivotal decomposition already occur in the read-only predecessor's [current-source-transport.md](https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/current-source-transport.md), Eqs. (2), (7), and (12). The present result adds a cluster-domination bound that remains useful for simultaneous paths of macroscopic length, including a term for a sourceless cluster joining the two path families. Merely restating the one-edge identity is not the result.
+The single-edge factorial transport identity and its pivotal decomposition already occur in the read-only predecessor's [current-source-transport.md](https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/current-source-transport.md), Eqs. (2), (7), and (12). The present result adds a cluster-domination bound that remains useful for simultaneous paths of macroscopic length, including a term for a sourceless cluster joining the two path families. Merely restating the one-edge identity is not the result.
 
 ## 1. Finite model and a cluster-domination lemma
 

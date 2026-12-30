@@ -216,7 +216,7 @@ Its crossing errors are
  C\{r^2m^{-p}+n^2r^{-2(p-1)}
        +M^pR_0^{-2(p-1)}+R_0^2L^{-2(p-1)}\}.
 \]
-The explicit separated power scales and two nested source comparisons in that note give \(A_p\). No polynomial FK one-arm bound is inserted. The imported decomposition is checked against the archived [ADC proof of Lemma 6.7](../../critical-3d-ising-conformal-limit/input/arxiv/1912.07973v4/source/4D_triviality_June_2021_final.tex) and [Panis deleted-backbone comparison](../../critical-3d-ising-conformal-limit/input/arxiv/2406.15243v2/source/SusceptibilityV1.tex); their higher-dimensional numerical powers are recomputed in the inherited conditional note, not used unchanged in dimension three.
+The explicit separated power scales and two nested source comparisons in that note give \(A_p\). No polynomial FK one-arm bound is inserted. The imported decomposition is checked against the archived [ADC proof of Lemma 6.7](../../critical-3d-ising-conformal-limit/input/arxiv/1912.07973v4/README.md) and [Panis deleted-backbone comparison](../../critical-3d-ising-conformal-limit/input/arxiv/2406.15243v2/README.md); their higher-dimensional numerical powers are recomputed in the inherited conditional note, not used unchanged in dimension three.
 
 When the two translated bond windows are disjoint, factorial insertion has no repeated edge and gives exactly
 \[

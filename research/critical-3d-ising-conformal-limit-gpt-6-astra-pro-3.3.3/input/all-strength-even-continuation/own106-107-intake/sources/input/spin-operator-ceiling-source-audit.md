@@ -22,6 +22,6 @@
 - publication106 已真实提交并完成13件 immutable path/ref 全文核验；本批只保存其事后实际凭据，未循环自证自己的未来发布。
 - 写入只限本unit声明新文件与ENTRY/README/status三份纯插入。最新UG/DG与所有其他既有本unit/其他unit叶只读保留；完整实际树差集必须等于声明文件清单，CAS采用fresh expected-parent且force=false。
 - 无 received helper/checker、数学程序、模拟、数值积分或图枚举执行；只用root已校准UTF-8/LF/SHA256和身份/文本/实际树流程。不读AGENTS2。
-- [报告](../output/continuation-spin-operator-and-pin-response-2026-10-09.md)、[四原件](spin-operator-ceiling-intake/frozen-manuscripts.json)、[来源账本](spin-operator-ceiling-intake/source-identities.json)、[历史pin卡](peer-audits/fixed-patch-pin-response-2026-10-09/fixed-patch-and-single-pin-response-interface.md)。
+- [报告](../output/continuation-spin-operator-and-pin-response-2026-10-09.md)、[四原件](spin-operator-ceiling-intake/frozen-manuscripts.json)、[来源账本](../../../../spin-operator-ceiling-intake/source-identities.json)、[历史pin卡](../../../../peer-audits/fixed-patch-pin-response-2026-10-09/fixed-patch-and-single-pin-response-interface.md)。
 
 本批没有给物理 deficit upper、完整 nonlinear odd upper、正native/core捕获、统一非高斯幅度或共形极限。它缩清现有线性证书的可用范围，并保留待付的原正响应量。

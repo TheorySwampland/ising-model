@@ -55,7 +55,7 @@ No complexity restriction is imposed on either complete posterior. The theorem s
 
 ## 2. The spatial inputs and the existing cubic source estimate
 
-The published 3.3.3 SB6–SB16 and GHSC2, at fixed commit [3e02da8521761cc4eb9cde1e75f6026c16565fb2](https://github.com/ACACIA0047/ising-model/commit/3e02da8521761cc4eb9cde1e75f6026c16565fb2), give
+The published 3.3.3 SB6–SB16 and GHSC2, at fixed commit [3e02da8521761cc4eb9cde1e75f6026c16565fb2](https://github.com/TheorySwampland/ising-model/commit/3e02da8521761cc4eb9cde1e75f6026c16565fb2), give
 \[
 \begin{gathered}
 W\asymp R^3,\quad cR^{3/2}\le\lambda\le CR^2,\quad

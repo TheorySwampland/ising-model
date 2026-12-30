@@ -232,4 +232,4 @@ The finite-jump use of parity matching and its exact integrated cutoff error wer
 The remaining issue is an actual uniform positive expectation in OP4 or OP20, or another direct lower bound for \(\mathcal I_{w_R}(u_R)/V_{w_R}\). These certificates are sufficient and may lose response. Even a positive probe-capacity quantile would still require the separate native source-amplitude and comparison inputs stated in NCO/FOC before yielding a native weighted-capacity floor. Fixed pure-power normalization, full all-real-mesh field convergence and Schwartz mixed moments, non-Gaussianity, complete OS including clustering, and all admissible finite-image Möbius/SCT covariance remain OPEN.
 
 [ORM]: obstacle-response-measure.md
-[PM]: https://github.com/ACACIA0047/ising-model/blob/ac74e3002f425b522a0f48041e188390f34f3bf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md
+[PM]: https://github.com/TheorySwampland/ising-model/blob/ac74e3002f425b522a0f48041e188390f34f3bf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md

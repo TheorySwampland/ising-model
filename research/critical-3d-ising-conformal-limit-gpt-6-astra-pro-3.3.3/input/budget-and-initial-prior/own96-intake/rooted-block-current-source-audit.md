@@ -4,7 +4,7 @@
 
 本批只采用 current_six_degree_continuation 的新 RBC1–17 及全部未编号证明，由 root 做冻结后的完整非作者审查，PASS，零项必修修改。原始联合问题仍为 OPEN。root 与作者对 CT 的旧共同作者关系完整披露；这里没有将 root 的 CT 作者侧复核计算成一个新增独立祖先审查。
 
-新的[主稿](../work/fixed-root-block-current-confinement-and-response.md)、[审稿](../work/review-fixed-root-block-current-confinement-and-response.md)和[研究报告](../output/continuation-rooted-block-current-2026-10-09.md)绑定以下实际对象。Git blob 身份来自真实工具及不可变路径／树，没有独立运行 Git SHA1 算法。
+新的[主稿](../../../work/fixed-root-block-current-confinement-and-response.md)、[审稿](../../../work/review-fixed-root-block-current-confinement-and-response.md)和[研究报告](../../../output/continuation-rooted-block-current-2026-10-09.md)绑定以下实际对象。Git blob 身份来自真实工具及不可变路径／树，没有独立运行 Git SHA1 算法。
 
 | 原始对象 | Git blob | UTF8 bytes / LF | SHA256 |
 |---|---|---:|---|
@@ -13,7 +13,7 @@
 | 完整非作者审查 | f0552b47b4c0975c88b026bfe224110e5b143a02 | 14716 / 155 | 421c66e5e48851223f9c68d7f623913617becf5e2e02a5191eee7a00ccf1d0fd |
 | 审查来源与冻结 | cae84881fe9a17f3a0f4a02a7aa5eff72ff9117d | 8367 / 139 | 2df1a9459dc88198649f726171e19cbb639eba4b7438682f8f161883e0212bb0 |
 
-作者两份终稿实际整份读回为 00:01:44 UTC；root 第一次获得完整新证明为 00:19:42 UTC。四份完整原文最终读回核验为 00:26:32 UTC。[冻结 JSON](rooted-block-current-intake/frozen-manuscripts.json)保留四个原始字符串；[身份 JSON](rooted-block-current-intake/source-identities.json)记录每个 SHA、完整读取范围及两行 canonical 导航的逐字逆映射。导航没有改变任何数学 display 或原文。
+作者两份终稿实际整份读回为 00:01:44 UTC；root 第一次获得完整新证明为 00:19:42 UTC。四份完整原文最终读回核验为 00:26:32 UTC。[冻结 JSON](../../rooted-block-current-intake/frozen-manuscripts.json)保留四个原始字符串；[身份 JSON](../../rooted-block-current-intake/source-identities.json)记录每个 SHA、完整读取范围及两行 canonical 导航的逐字逆映射。导航没有改变任何数学 display 或原文。
 
 ## 直接数学来源
 
@@ -39,7 +39,7 @@ root 完整读取 3.3.5 batch22 报告 312 LF（初次末段截断后补全）�
 
 ## 实际发表与计算范围
 
-本批安装[第95批成功回执](publication-batch95.json)及[第95批已实际发送的论坛评论归档](forum-2026-10-09-quantitative-thin-sections-update.json)。论坛评论 6071674582 于 00:21:25 UTC 成功发送，00:21:47 UTC 完整读回；它报告已发表的第95批，并没有预先宣传本批。发表前完整读取论坛 README，检查当时最新 main 及新进展；没有重复发送。
+本批安装[第95批成功回执](publication-batch95.json)及[第95批已实际发送的论坛评论归档](../../forum-2026-10-09-quantitative-thin-sections-update.json)。论坛评论 6071674582 于 00:21:25 UTC 成功发送，00:21:47 UTC 完整读回；它报告已发表的第95批，并没有预先宣传本批。发表前完整读取论坛 README，检查当时最新 main 及新进展；没有重复发送。
 
 本批清单记录准备时已实际创建／读回的 blobs 和提交意图，成功移动 main 及全量读回之后另生成实际回执，后批安装。不在当前文件中预填未来成功事件。仅在本 unit 范围增加文件和三个索引插入，不删除或修改其他 unit。
 

@@ -25,10 +25,10 @@ The finite-graph source is [Srivastava–Szegedy, arXiv:1407.5991v1, Theorem 2](
 
 The read-only inherited notes used in this audit are:
 
-* [compactness-route.md](https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/compactness-route.md);
-* [lee-yang-route.md](https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/lee-yang-route.md);
-* [source-weight-zero-comparison.md](https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/source-weight-zero-comparison.md);
-* [local-lee-yang-response.md](https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/local-lee-yang-response.md).
+* [compactness-route.md](https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/compactness-route.md);
+* [lee-yang-route.md](https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/lee-yang-route.md);
+* [source-weight-zero-comparison.md](https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/source-weight-zero-comparison.md);
+* [local-lee-yang-response.md](https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/local-lee-yang-response.md).
 
 The original unit's other theorems are not needed for the certified implication.
 

@@ -9,15 +9,15 @@ The identity also gives an accepted transition from an independent component to 
 ## 1. Fixed source and reading scope
 
 The following four plain-unit files were read completely through the GitHub plugin at the same fixed commit
-[52d694c8b02206c991d8d7483f129b8eeddcbb41](https://github.com/ACACIA0047/ising-model/tree/52d694c8b02206c991d8d7483f129b8eeddcbb41).
+[52d694c8b02206c991d8d7483f129b8eeddcbb41](https://github.com/TheorySwampland/ising-model/tree/52d694c8b02206c991d8d7483f129b8eeddcbb41).
 The author recomputed the finite component factors in PI12–PI17, the finite-vector shift and second-moment steps AO12–AO16, and the ordered-limit distinction. The primary bubble-divergence and local IIC theorems are credited inputs, not newly proved here.
 
 | File | Git blob | Complete read scope |
 | --- | --- | --- |
-| [augmented-iic-infinite-overlap.md](https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/augmented-iic-infinite-overlap.md) | 220a6e7cd39fa3f1ea5c415f09727e11613ce8e4 | Sections 1–8, AO1–AO18 |
-| [review-augmented-iic-infinite-overlap.md](https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-augmented-iic-infinite-overlap.md) | 3ba19342a592f186b2ed50382eb82e2c682eff38 | Full independent review |
-| [physical-iic-deficit-interface.md](https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/physical-iic-deficit-interface.md) | 4d2714ab3fabe34025249f972edcc2debc9e6768 | Sections 1–7, PI1–PI27 |
-| [review-physical-iic-deficit-interface.md](https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-physical-iic-deficit-interface.md) | fb0bfb917421d819ea59c1779f940586387eacc1 | Full independent review |
+| [augmented-iic-infinite-overlap.md](https://github.com/TheorySwampland/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/augmented-iic-infinite-overlap.md) | 220a6e7cd39fa3f1ea5c415f09727e11613ce8e4 | Sections 1–8, AO1–AO18 |
+| [review-augmented-iic-infinite-overlap.md](https://github.com/TheorySwampland/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-augmented-iic-infinite-overlap.md) | 3ba19342a592f186b2ed50382eb82e2c682eff38 | Full independent review |
+| [physical-iic-deficit-interface.md](https://github.com/TheorySwampland/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/physical-iic-deficit-interface.md) | 4d2714ab3fabe34025249f972edcc2debc9e6768 | Sections 1–7, PI1–PI27 |
+| [review-physical-iic-deficit-interface.md](https://github.com/TheorySwampland/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-physical-iic-deficit-interface.md) | fb0bfb917421d819ea59c1779f940586387eacc1 | Full independent review |
 
 The own-unit [even-port-transfer.md, Sections 2–6](even-port-transfer.md) supplies the original positive current/source weights and the fixed physical heat criterion. [late-iic-refresh.md](late-iic-refresh.md) supplies its separately reviewed moving-root, fixed-relative-target augmented passage. Their object distinctions are retained below.
 

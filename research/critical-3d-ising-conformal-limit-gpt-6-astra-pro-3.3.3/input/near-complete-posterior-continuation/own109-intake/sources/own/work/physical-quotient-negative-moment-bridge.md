@@ -1,6 +1,6 @@
 # A true-denominator bridge for the physical allocation quotient
 
-Adopted in Ising 3.3.3 batch97 with the [complete nonauthor review](review-physical-quotient-negative-moment-bridge.md). Original QNB proof/review bytes and its historical pending/unpaid statements remain unchanged; the completed reviews and later QP results are distinguished in the [adoption report](../output/continuation-full-quotient-budget-2026-10-09.md) and [source audit](../input/full-quotient-source-audit.md). [Exact originals](../input/full-quotient-intake/frozen-manuscripts.json).
+Adopted in Ising 3.3.3 batch97 with the [complete nonauthor review](review-physical-quotient-negative-moment-bridge.md). Original QNB proof/review bytes and its historical pending/unpaid statements remain unchanged; the completed reviews and later QP results are distinguished in the [adoption report](../../../../../../output/continuation-full-quotient-budget-2026-10-09.md) and [source audit](../../../../../full-quotient-source-audit.md). [Exact originals](../../../../../full-quotient-intake/frozen-manuscripts.json).
 
 Unit Ising 3.3.3. Author: retained_profile_continuation. Version QNB-v1, 2026-10-09 UTC. This is an author candidate; independent review is pending. Root proposed the preceding full-posterior research task and the possible physical usefulness of an A exp(CB) cost, then requested the present scope checks. The moving-reference OU argument below was developed by this author; root has not supplied its proof. All PAI/QPI and other frozen objects remain unchanged.
 

@@ -247,8 +247,8 @@ All proof and scope checks above pass on the frozen bytes specified in RHR1. No 
 
 The companion review-receipt.json records the final review identity, canonical source audit, complete read scopes, author-input identity checks, and absence of mathematical computation. It is a receipt for this review, not an additional independent vote.
 
-[RF]: https://github.com/ACACIA0047/ising-model/blob/7ba29d5ef91d706ed84c3a845880e4b312dd9a67/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-spatial-reflected-flux.md
-[SC]: https://github.com/ACACIA0047/ising-model/blob/7ba29d5ef91d706ed84c3a845880e4b312dd9a67/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-spatial-spectral-endpoint.md
-[HS]: https://github.com/ACACIA0047/ising-model/blob/2a9b9ecdc6beac08f1381fe39676c4357a057a30/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch23-fixed-hierarchy.md
-[RM]: https://github.com/ACACIA0047/ising-model/blob/7ba29d5ef91d706ed84c3a845880e4b312dd9a67/research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md
+[RF]: https://github.com/TheorySwampland/ising-model/blob/7ba29d5ef91d706ed84c3a845880e4b312dd9a67/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-spatial-reflected-flux.md
+[SC]: https://github.com/TheorySwampland/ising-model/blob/7ba29d5ef91d706ed84c3a845880e4b312dd9a67/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-spatial-spectral-endpoint.md
+[HS]: https://github.com/TheorySwampland/ising-model/blob/2a9b9ecdc6beac08f1381fe39676c4357a057a30/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch23-fixed-hierarchy.md
+[RM]: https://github.com/TheorySwampland/ising-model/blob/7ba29d5ef91d706ed84c3a845880e4b312dd9a67/research/critical-3d-ising-conformal-limit/work/radial-mass-representation.md
 [DCP]: https://arxiv.org/html/2404.05700v2

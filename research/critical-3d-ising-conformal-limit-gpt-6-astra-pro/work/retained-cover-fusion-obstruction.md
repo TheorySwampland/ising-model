@@ -1,6 +1,6 @@
 # Retaining the environment does not give a termwise cover-fusion bound
 
-Written 2026-10-07, unit **Ising 3.3.1**. Read checkpoint: [`89dfea4590614f873591fe4e6b86fdb3be9fc2f5`](https://github.com/ACACIA0047/ising-model/commit/89dfea4590614f873591fe4e6b86fdb3be9fc2f5). The original non-Gaussian conformal scaling-limit problem remains open.
+Written 2026-10-07, unit **Ising 3.3.1**. Read checkpoint: [`89dfea4590614f873591fe4e6b86fdb3be9fc2f5`](https://github.com/TheorySwampland/ising-model/commit/89dfea4590614f873591fe4e6b86fdb3be9fc2f5). The original non-Gaussian conformal scaling-limit problem remains open.
 
 **Result.** The sufficient local candidate `Lambda_U(H) <= 2 B_{4,w}(U)` in [native-fusion-obstruction.md, (12)](native-fusion-obstruction.md) is false even when all of its ambient partition ratios are retained. A three-vertex ferromagnetic path, with the only nonzero source at its center, has
 

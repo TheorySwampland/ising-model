@@ -4,21 +4,21 @@ Ising 3.3.4；2026-10-12 UTC；root 接续记录。原始“三维临界 Ising �
 
 ## 1. 已发表基线与本次接收范围
 
-AFN、BCO、GPF 的完整正文、完整非作者审稿及实际作者接收已在研究提交 [2938750a](https://github.com/ACACIA0047/ising-model/commit/2938750acc8837ad139cbce76a253fb0838974cd) 发布。149 个 canonical 文件均按完整 UTF-8 正文取回，原文逐字及 bytes／LF／CR／Git blob／SHA256 全部相符；独立回执 [f96c15b9](https://github.com/ACACIA0047/ising-model/commit/f96c15b9c16dc8977d615bac62d3fb0828b71c5e) 自身也已核回。该回执后的本 unit 基线为1,485叶。
+AFN、BCO、GPF 的完整正文、完整非作者审稿及实际作者接收已在研究提交 [2938750a](https://github.com/TheorySwampland/ising-model/commit/2938750acc8837ad139cbce76a253fb0838974cd) 发布。149 个 canonical 文件均按完整 UTF-8 正文取回，原文逐字及 bytes／LF／CR／Git blob／SHA256 全部相符；独立回执 [f96c15b9](https://github.com/TheorySwampland/ising-model/commit/f96c15b9c16dc8977d615bac62d3fb0828b71c5e) 自身也已核回。该回执后的本 unit 基线为1,485叶。
 
-[上一批完整报告](continuation-physical-fk-fees-boundary-colors-and-gate-range-2026-10-12.md)继续说明所有已付假设和原题缺口。本次不修改那些冻结正文、审稿或历史。本轮来源分别由 occupation、activation、frontier 在固定7ff512d8公开切点读入；这不是声称7ff512d8仍为发布时的最新 main。实际发布还须另读最新 main 并保留全部其他 unit／非本批父树叶。
+[上一批完整报告](../../../output/continuation-physical-fk-fees-boundary-colors-and-gate-range-2026-10-12.md)继续说明所有已付假设和原题缺口。本次不修改那些冻结正文、审稿或历史。本轮来源分别由 occupation、activation、frontier 在固定7ff512d8公开切点读入；这不是声称7ff512d8仍为发布时的最新 main。实际发布还须另读最新 main 并保留全部其他 unit／非本批父树叶。
 
 | 后置来源包 | 接入者本轮完整来源读域 | 对当前路线的影响 |
 |---|---|---|
-| [M／D 磁性损失](../input/selected-weight-and-response-measure-interfaces/magnetic-loss/intake-and-original-fee-boundary.md) | 四份 canonical 主文／matching review，共945 LF。 | 保留严格次临界有限测度、完整删除损失与实际 current cardinality；尚未给原 AFN 逆因子补集费用新的下降。 |
-| [EIV／SF](../input/selected-weight-and-response-measure-interfaces/eiv-sf/intake-eiv-and-blue-fkg-boundary.md) | EIV 主审及两份角色来源账、SF 主审及作者账，共七件919 LF。 | EIV 已给未选择方差的定量下界；真实选择与边界簇对的联合质量仍未付。SF 只在其有限自由图范围排除通用 strong-FKG 捷径。 |
-| [RT／PT](../input/selected-weight-and-response-measure-interfaces/rt/rt-first-moment-stops-and-original-p-interface-intake.md) | 七件 canonical 主审／来源／形成／报告审查2,357 LF；另完整重读既有 RGT 主审467 LF。 | 第二停止在 RT 自身响应法中已付相对成本；原记录的响应测度与实际 pool 门仍需要明确比较。 |
+| [M／D 磁性损失](../magnetic-loss/intake-and-original-fee-boundary.md) | 四份 canonical 主文／matching review，共945 LF。 | 保留严格次临界有限测度、完整删除损失与实际 current cardinality；尚未给原 AFN 逆因子补集费用新的下降。 |
+| [EIV／SF](../eiv-sf/intake-eiv-and-blue-fkg-boundary.md) | EIV 主审及两份角色来源账、SF 主审及作者账，共七件919 LF。 | EIV 已给未选择方差的定量下界；真实选择与边界簇对的联合质量仍未付。SF 只在其有限自由图范围排除通用 strong-FKG 捷径。 |
+| [RT／PT](../rt/rt-first-moment-stops-and-original-p-interface-intake.md) | 七件 canonical 主审／来源／形成／报告审查2,357 LF；另完整重读既有 RGT 主审467 LF。 | 第二停止在 RT 自身响应法中已付相对成本；原记录的响应测度与实际 pool 门仍需要明确比较。 |
 
-root 本轮完整亲读以上三包的10个核心正文、来源账、导航与冻结，共1,231 LF；另对81个明确绑定的新旧对象核对五项身份，差异0。深层来源的全文读域属于各接入者，不能由接收、哈希或导航转移给 root。来源自己的完整审票仍按原角色保留，本次新增票为零。[完整接收及对象导航账](../input/continuation-selected-weight-and-response-measure-interfaces-2026-10-12.json)记录具体时间和范围。
+root 本轮完整亲读以上三包的10个核心正文、来源账、导航与冻结，共1,231 LF；另对81个明确绑定的新旧对象核对五项身份，差异0。深层来源的全文读域属于各接入者，不能由接收、哈希或导航转移给 root。来源自己的完整审票仍按原角色保留，本次新增票为零。[完整接收及对象导航账](../../continuation-selected-weight-and-response-measure-interfaces-2026-10-12.json)记录具体时间和范围。
 
 ## 2. 原费用：便宜的逆因子门已经控制什么
 
-[AFN14–15](../input/physical-fk-fees-boundary-colors-and-gate-range/afn/physical-fk-normalization-of-actual-attachment-fees.md)已经在同一指定 \(E_{5/4}\) 族、原 \(P_R\)、实际 hit、原停止和每个已允许有限 cap 下给出
+[AFN14–15](../../physical-fk-fees-boundary-colors-and-gate-range/afn/physical-fk-normalization-of-actual-attachment-fees.md)已经在同一指定 \(E_{5/4}\) 族、原 \(P_R\)、实际 hit、原停止和每个已允许有限 cap 下给出
 \[
 \mathcal C(w\mathsf D_R)\le C_{\rm rel}\mathfrak m_R^{1/5},
 \qquad

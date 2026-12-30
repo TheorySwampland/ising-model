@@ -4,7 +4,7 @@ Unit **Ising 3.3.7**. This receipt records completed publication and readback, n
 
 ## 1. Actual commit and update
 
-The complete RWB037 batch was published as [`0ce96c54e1d580eac86416dd41d0aad557d091e7`](https://github.com/ACACIA0047/ising-model/commit/0ce96c54e1d580eac86416dd41d0aad557d091e7), created **2026-10-13 00:49:53 UTC**. Its sole actual parent is `4a2fa9db8b57b2f19580f3bb1c9721cb17beb668`; that parent's commit time is 00:30:14 UTC.
+The complete RWB037 batch was published as [`0ce96c54e1d580eac86416dd41d0aad557d091e7`](https://github.com/TheorySwampland/ising-model/commit/0ce96c54e1d580eac86416dd41d0aad557d091e7), created **2026-10-13 00:49:53 UTC**. Its sole actual parent is `4a2fa9db8b57b2f19580f3bb1c9721cb17beb668`; that parent's commit time is 00:30:14 UTC.
 
 Exactly **one candidate tree**, **one commit**, and **one expected-parent ref update** were made. The GitHub plugin update used main, expected_sha equal to that actual parent and **force=false**, and returned success. No rejected lease, forced update or unverified second mutation is implied.
 

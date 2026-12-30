@@ -52,7 +52,7 @@ q(n)\geq
 \tag{3}
 \]
 
-All hold for the specified model at criticality. Equation (3) is [Duminil-Copin–Panis, Theorem 1.3](https://arxiv.org/html/2404.05700v2); the MMS and infrared inputs are its footnote 1 and equation (1.6). See the [archived TeX](../input/arxiv/2404.05700v2/source/mainv3.tex). The fixed factor \(\beta_c^{-1}\) is absorbed into \(c_0\).
+All hold for the specified model at criticality. Equation (3) is [Duminil-Copin–Panis, Theorem 1.3](https://arxiv.org/html/2404.05700v2); the MMS and infrared inputs are its footnote 1 and equation (1.6). See the [archived TeX](../input/arxiv/2404.05700v2/README.md). The fixed factor \(\beta_c^{-1}\) is absorbed into \(c_0\).
 
 ## Radial sum comparison
 

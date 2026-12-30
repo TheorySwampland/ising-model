@@ -54,7 +54,7 @@ T(a)=d+\int_{[0,\infty)}\frac{d\nu(E)}{a+E},
 
 For completeness, that theorem represents \(T(1/x)\) as a positive mixture of \(x/[\lambda+(1-\lambda)x]\), \(0\le\lambda\le1\). Substituting \(x=1/a\), putting \(E=(1-\lambda)/\lambda\), and weighting by \(1/\lambda\) yields (4); the atom at \(\lambda=0\) is \(d\).
 
-The exact arXiv version is preserved in the [primary HTML archive](../input/arxiv/1112.0098v3/paper.html), with version date and hashes in its [metadata](../input/arxiv/1112.0098v3/metadata.json). Both numbered statements were checked directly in the downloaded file.
+The exact arXiv version is preserved in the [primary HTML archive](../input/arxiv/1112.0098v3/README.md), with version date and hashes in its [metadata](../input/arxiv/1112.0098v3/metadata.json). Both numbered statements were checked directly in the downloaded file.
 
 Changing variables \(q=av\) in (2) and using bounded convergence shows
 

@@ -11,7 +11,7 @@
 | work/row-tail-covariance-audit.md, final root manuscript | 13362 | 293 | 97b1978c85aff260c5e34d87a267cbdfa577914e9dec36cef56688a659444e49 | caa909a70c4d54c58254ebab44d702e8fc349d56 |
 | work/lacunary-row-tail-proposal.md, preserved batch-11 proposal | 7489 | 138 | 1bd120ee3cdfa55bece05f54242fe69269cf783df2e61aba01229728c3dffd02 | 8890cf6576ba4d881eea0b51448a0239beacaf41 |
 
-These are full-byte identities independently recomputed from the actual local files. The second is the source identity recorded at [the fixed mathematical commit cd7757c2](https://github.com/ACACIA0047/ising-model/blob/cd7757c2f154e34eb9b3e4f20ad062192a431d49/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/lacunary-row-tail-proposal.md). The first is a content binding and does not itself assert publication.
+These are full-byte identities independently recomputed from the actual local files. The second is the source identity recorded at [the fixed mathematical commit cd7757c2](https://github.com/TheorySwampland/ising-model/blob/cd7757c2f154e34eb9b3e4f20ad062192a431d49/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/lacunary-row-tail-proposal.md). The first is a content binding and does not itself assert publication.
 
 The complete reading includes both files' introductions, every displayed equation and every scope/source paragraph. The review does not newly certify the entire historical PL/MC/RC proof chain or any primary Ising theorem. None is needed to check this explicitly constructed covariance kernel and its stated scalar inequalities. “DCP scalar form” below remains a numerical property of that kernel; the actual Duminil-Copin–Panis theorem is not being applied to a proxy.
 

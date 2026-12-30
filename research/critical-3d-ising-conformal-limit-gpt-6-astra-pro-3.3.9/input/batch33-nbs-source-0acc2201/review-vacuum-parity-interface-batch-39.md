@@ -21,7 +21,7 @@ mixed-source, entropy, source and nonimplication argument.
 
 | Exact target | LF / bytes | SHA256 | Git blob |
 |---|---:|---|---|
-| [work/vacuum-parity-interface-batch-39.md](../work/vacuum-parity-interface-batch-39.md) | 877 / 30073 | 3cc095ade00b78c7ec36de2df6fd7c80498b78f378eebcdcef9952474705636e | ff8772da7dd13d07c1e74ce8d196ec2e1c7ad010 |
+| [work/vacuum-parity-interface-batch-39.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/vacuum-parity-interface-batch-39.md) | 877 / 30073 | 3cc095ade00b78c7ec36de2df6fd7c80498b78f378eebcdcef9952474705636e | ff8772da7dd13d07c1e74ce8d196ec2e1c7ad010 |
 | [msg/formation-vacuum-parity-interface-batch-39.md](formation-vacuum-parity-interface-batch-39.md) | 371 / 20850 | 1a7b78f78d72eb58b845b69ae9fcabc90b6e7a0b4fe80999b69c9b7bfa6cd8a8 | 1c8595b228ff65585e7194239f81eb2493333fcf |
 
 The final371 formation contains the old333-LF /19,005-byte prefix,
@@ -551,22 +551,22 @@ A fresh hash is not a claim to have newly read every listed body.
 
 | Bound source | LF / bytes | SHA256 | Git blob |
 |---|---:|---|---|
-| [work/interface-completed-entropy-batch-30.md](../work/interface-completed-entropy-batch-30.md) | 755 / 33411 | 23bf9db178b92f4bdcf54494f72b4ec15ac166bd6b7dbcff733996d43dd4e39f | 73e74c393f9bb9c5ff1ee53728f11a49ed47e088 |
-| [msg/review-interface-completed-entropy-batch-30.md](review-interface-completed-entropy-batch-30.md) | 485 / 25758 | 808b724b1e5a74ff32702a1d1745a70ce1190ff99552a1be4bc70cd18b60fbf4 | 8517575964cb89e221ec76fa127b24c3f75263ee |
-| [work/parity-cluster-matching-response-batch-36.md](../work/parity-cluster-matching-response-batch-36.md) | 524 / 19878 | 8ad5e422c3b26ab569fe1607146048402f78a76acc0cd3fd968a837329393389 | 4e3f9737daefded8f2596191bc3c884f931dbda1 |
-| [msg/review-parity-cluster-matching-batch-36.md](review-parity-cluster-matching-batch-36.md) | 274 / 14153 | 21ccd85e85029203ea8395d502d4f7092f6326d3d3a7110eadaca5967afa12e8 | f11717bb1fd0e488248a111ba080f7e5fec2729d |
-| [work/linear-parity-matching-budget-candidate.md](../work/linear-parity-matching-budget-candidate.md) | 312 / 12211 | d33ded7bd8394b2f50369a49c3a09094c648bceda65127ea0c42969a30f9a8eb | 47125f0d0acd297d0e5febdfe6ca5b62a0f1d8f9 |
-| [msg/review-linear-parity-matching-budget-candidate.md](review-linear-parity-matching-budget-candidate.md) | 448 / 21515 | 7b69cac629decad16cf542b9998e753a184861cefb31077f1a0994d02ae7df2c | dce48d9b76803d5909d8b97032738d90058e0cce |
-| [work/parity-window-matching-budget-batch-38.md](../work/parity-window-matching-budget-batch-38.md) | 358 / 13019 | 59740b07b087a0faa9d98c20ebc74693b8be3bd28a2258f4d6ba873b06d9cfde | df0c20aab21db42a1ce23a2513213e953bd40b6e |
-| [msg/review-parity-window-matching-budget-batch-38.md](review-parity-window-matching-budget-batch-38.md) | 499 / 25489 | 0ff37a2cd1c014dc64e980357f2caf0d4435f1e3433746ab0d90dca91a76b6ed | 60f404cd15f22420dcbdd568638f16948400f9a9 |
-| [work/pinned-prefix-budget-batch-18.md](../work/pinned-prefix-budget-batch-18.md) | 746 / 32492 | 715b95740a00417f86cb901890d257c51479cde511dc091d480289149e3c9406 | 90601621a72a9435522d2fb255ba101c73c89f33 |
-| [work/native-gaussian-prefix-entropy-batch-24.md](../work/native-gaussian-prefix-entropy-batch-24.md) | 732 / 30948 | 78ecdf12466cf6d76677a9dcd28eaf2e3c477e843b6b046acce16d62d7b6e84c | 40aa216ccb1204a75c02ac9e8e2ee65904be72ff |
-| [msg/review-native-gaussian-prefix-entropy-batch-24.md](review-native-gaussian-prefix-entropy-batch-24.md) | 305 / 16076 | b7b7893fb128a23ebcbc8455ecee118e0c8b95c20a72bba17885146d80706580 | ddb682e7471ac16f9db93225ac0ca6c19724d77f |
-| [work/fair-low-prefix-entropy-batch-27.md](../work/fair-low-prefix-entropy-batch-27.md) | 691 / 29643 | 1ce3e016e2b7d00d37f7663bbb330b0be3c02eee89891a453f94641f952d8a04 | 029c93d69eece20d76e862ad17aab273d5692d41 |
-| [msg/review-fair-low-prefix-entropy-batch-27.md](review-fair-low-prefix-entropy-batch-27.md) | 466 / 25074 | 2f7adc9916c6972fc1ff5b0592eea4a3839b7317b1acddaf688ba3e732bb4442 | d8c9c01894728144dc9c4396b66416bad884fd89 |
-| [msg/review-pinned-prefix-budget-batch-18.md](review-pinned-prefix-budget-batch-18.md) | 477 / 24453 | a6ef50bf2d47cbd108d242024f3897509118a49fbc5a10943516fd294bf53766 | d76bb404546af5ab469fad98cb97e3ca756232e1 |
-| [input/batch-38-source-ledger.json](../input/batch-38-source-ledger.json) | 194 / 38986 | 59e09e8d942ab974c83bf9339d991ad89840cba9d68d4553b6b6ecf0da3afc0c | c705ddf371b28ac01ee346f3f41f98b801a3c942 |
-| [msg/publication-batch-38.json](publication-batch-38.json) | 211 / 12411 | f7b6db5f2fdb236fc2b30c0444114282989109175ee01c0fbbf9997934919812 | 75dba234a26ec87eac6931cf22fce348f650d488 |
+| [work/interface-completed-entropy-batch-30.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/interface-completed-entropy-batch-30.md) | 755 / 33411 | 23bf9db178b92f4bdcf54494f72b4ec15ac166bd6b7dbcff733996d43dd4e39f | 73e74c393f9bb9c5ff1ee53728f11a49ed47e088 |
+| [msg/review-interface-completed-entropy-batch-30.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-interface-completed-entropy-batch-30.md) | 485 / 25758 | 808b724b1e5a74ff32702a1d1745a70ce1190ff99552a1be4bc70cd18b60fbf4 | 8517575964cb89e221ec76fa127b24c3f75263ee |
+| [work/parity-cluster-matching-response-batch-36.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md) | 524 / 19878 | 8ad5e422c3b26ab569fe1607146048402f78a76acc0cd3fd968a837329393389 | 4e3f9737daefded8f2596191bc3c884f931dbda1 |
+| [msg/review-parity-cluster-matching-batch-36.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-parity-cluster-matching-batch-36.md) | 274 / 14153 | 21ccd85e85029203ea8395d502d4f7092f6326d3d3a7110eadaca5967afa12e8 | f11717bb1fd0e488248a111ba080f7e5fec2729d |
+| [work/linear-parity-matching-budget-candidate.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/linear-parity-matching-budget-candidate.md) | 312 / 12211 | d33ded7bd8394b2f50369a49c3a09094c648bceda65127ea0c42969a30f9a8eb | 47125f0d0acd297d0e5febdfe6ca5b62a0f1d8f9 |
+| [msg/review-linear-parity-matching-budget-candidate.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-linear-parity-matching-budget-candidate.md) | 448 / 21515 | 7b69cac629decad16cf542b9998e753a184861cefb31077f1a0994d02ae7df2c | dce48d9b76803d5909d8b97032738d90058e0cce |
+| [work/parity-window-matching-budget-batch-38.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-window-matching-budget-batch-38.md) | 358 / 13019 | 59740b07b087a0faa9d98c20ebc74693b8be3bd28a2258f4d6ba873b06d9cfde | df0c20aab21db42a1ce23a2513213e953bd40b6e |
+| [msg/review-parity-window-matching-budget-batch-38.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-parity-window-matching-budget-batch-38.md) | 499 / 25489 | 0ff37a2cd1c014dc64e980357f2caf0d4435f1e3433746ab0d90dca91a76b6ed | 60f404cd15f22420dcbdd568638f16948400f9a9 |
+| [work/pinned-prefix-budget-batch-18.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pinned-prefix-budget-batch-18.md) | 746 / 32492 | 715b95740a00417f86cb901890d257c51479cde511dc091d480289149e3c9406 | 90601621a72a9435522d2fb255ba101c73c89f33 |
+| [work/native-gaussian-prefix-entropy-batch-24.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/native-gaussian-prefix-entropy-batch-24.md) | 732 / 30948 | 78ecdf12466cf6d76677a9dcd28eaf2e3c477e843b6b046acce16d62d7b6e84c | 40aa216ccb1204a75c02ac9e8e2ee65904be72ff |
+| [msg/review-native-gaussian-prefix-entropy-batch-24.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-native-gaussian-prefix-entropy-batch-24.md) | 305 / 16076 | b7b7893fb128a23ebcbc8455ecee118e0c8b95c20a72bba17885146d80706580 | ddb682e7471ac16f9db93225ac0ca6c19724d77f |
+| [work/fair-low-prefix-entropy-batch-27.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/fair-low-prefix-entropy-batch-27.md) | 691 / 29643 | 1ce3e016e2b7d00d37f7663bbb330b0be3c02eee89891a453f94641f952d8a04 | 029c93d69eece20d76e862ad17aab273d5692d41 |
+| [msg/review-fair-low-prefix-entropy-batch-27.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-fair-low-prefix-entropy-batch-27.md) | 466 / 25074 | 2f7adc9916c6972fc1ff5b0592eea4a3839b7317b1acddaf688ba3e732bb4442 | d8c9c01894728144dc9c4396b66416bad884fd89 |
+| [msg/review-pinned-prefix-budget-batch-18.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-pinned-prefix-budget-batch-18.md) | 477 / 24453 | a6ef50bf2d47cbd108d242024f3897509118a49fbc5a10943516fd294bf53766 | d76bb404546af5ab469fad98cb97e3ca756232e1 |
+| [input/batch-38-source-ledger.json](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/input/batch-38-source-ledger.json) | 194 / 38986 | 59e09e8d942ab974c83bf9339d991ad89840cba9d68d4553b6b6ecf0da3afc0c | c705ddf371b28ac01ee346f3f41f98b801a3c942 |
+| msg/publication-batch-38.json | 211 / 12411 | f7b6db5f2fdb236fc2b30c0444114282989109175ee01c0fbbf9997934919812 | 75dba234a26ec87eac6931cf22fce348f650d488 |
 
 All thirteen mathematical predecessors listed in the submitted
 formation match their own exact identities above. I additionally
@@ -596,7 +596,7 @@ ranges, were:
   local cache, not a new GitHub fetch.
 
 The operative SP source is
-[the same immutable SP677](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md):
+[the same immutable SP677](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md):
 29,306 bytes, SHA256
 d5004e98884b0636e82c4b74363655d2a589ac15ab2bc67c73b6d8d047a91655,
 blobeb56daf5ed8006712e83bbf71421c4c724e27535.

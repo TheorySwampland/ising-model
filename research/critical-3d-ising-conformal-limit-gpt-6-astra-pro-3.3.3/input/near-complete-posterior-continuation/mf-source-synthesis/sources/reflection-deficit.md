@@ -2,9 +2,9 @@
 
 > 第六批依赖修复（2026-10-07）：Gaussian iff \(Q_4=0\) 现在引用 [gaussian-detection-repair.md](gaussian-detection-repair.md) 的正源 Lee–Yang 与正包络证明。旧 schwinger-measure 中字面 ADC 全阶上界已撤回；本稿的实际反射、Wick 支配、解析/接触及有限反例论证不使用该错误上界。
 
-> 第六批接续（2026-10-07）：本稿固定 \(h_*\) 检测与所有有限反例继续有效。在 [rotation-audit.md](rotation-audit.md) 的独立解析性审查后，[compact-detector.md](compact-detector.md) 将定性检测推广到任意四个预定正 Schwartz 探针，包括有缓冲的固定紧支撑半空间块；[smooth-packet.md](smooth-packet.md) 另给有限带符号包到本稿 \(h_*\) 的定量转换。第四缺陷核的非正定反例没有被新方法撤销，实际严格尺度振幅仍未证明。
+> 第六批接续（2026-10-07）：本稿固定 \(h_*\) 检测与所有有限反例继续有效。在 [rotation-audit.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md) 的独立解析性审查后，[compact-detector.md](compact-detector.md) 将定性检测推广到任意四个预定正 Schwartz 探针，包括有缓冲的固定紧支撑半空间块；[smooth-packet.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/smooth-packet.md) 另给有限带符号包到本稿 \(h_*\) 的定量转换。第四缺陷核的非正定反例没有被新方法撤销，实际严格尺度振幅仍未证明。
 
-Date: 2026-10-07. Status: proved finite-graph reduction, fixed-probe limit criterion and exact counterexamples, checked in [the independent review](review-reflection-deficit.md); the strict macroscopic critical deficit remains unproved. This note continues [even-response.md](even-response.md) and [block-correlation.md](block-correlation.md).
+Date: 2026-10-07. Status: proved finite-graph reduction, fixed-probe limit criterion and exact counterexamples, checked in [the independent review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-reflection-deficit.md); the strict macroscopic critical deficit remains unproved. This note continues [even-response.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-response.md) and [block-correlation.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/block-correlation.md).
 
 The useful positive conclusion is a reduction to a matched reflection geometry, with exact constants. An arbitrary four-block witness already separated two against two by one actual reflection plane can be converted into a reflected diagonal witness with nonnegative weights. In that geometry the earlier Wick Gram ratio is exactly one. A different proposed improvement is false: the negative fourth-cumulant reflection kernel is not a positive semidefinite quadratic form, even on the span of two distinct positive-weight spin pairs in a complete planar free rectangle. Thus ordinary reflection positivity cannot be applied again to that difference kernel.
 
@@ -12,7 +12,7 @@ No result below creates the missing critical-scale strict deficit. In particular
 
 ## 1. Actual reflection form and its difference kernel
 
-Let a finite zero-field ferromagnetic Ising graph have a reflection \(\vartheta\), with fixed separator \(B\), open halves \(H_+\) and \(H_-\), and no direct edge between the halves. All couplings and the free law are reflection invariant. The main actual-model statements also apply to the critical free nearest-neighbor state on \(\mathbb Z^3\) with a coordinate reflection plane, because [even-response.md](even-response.md), §6, has already proved its whole-half-space conditional identity.
+Let a finite zero-field ferromagnetic Ising graph have a reflection \(\vartheta\), with fixed separator \(B\), open halves \(H_+\) and \(H_-\), and no direct edge between the halves. All couplings and the free law are reflection invariant. The main actual-model statements also apply to the critical free nearest-neighbor state on \(\mathbb Z^3\) with a coordinate reflection plane, because [even-response.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-response.md), §6, has already proved its whole-half-space conditional identity.
 
 For linear spin observables \(F,G\) supported in \(H_+\), define
 
@@ -104,7 +104,7 @@ For the actual critical lattice take one fixed nonzero \(f\in C_c^\infty(H_+)\),
  M_L=\Gamma_L^{-1}\sum_x f(x/L)\sigma_x.
 \]
 
-Apply [block-correlation.md](block-correlation.md) to \(f\) and \(\vartheta f\). One common actual regular-scale sequence gives \(r_L\ge b_f>0\); the all-scale block estimate gives \(V_L\le p(f)^2\). Thus (2.1), if proved with the same scales and a fixed \(\eta>0\), supplies a fixed Schwartz witness \(f+\vartheta f\), a positive normalized fourth deficit, and a non-Gaussian further field-law limit by the already proved all-moment transfer.
+Apply [block-correlation.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/block-correlation.md) to \(f\) and \(\vartheta f\). One common actual regular-scale sequence gives \(r_L\ge b_f>0\); the all-scale block estimate gives \(V_L\le p(f)^2\). Thus (2.1), if proved with the same scales and a fixed \(\eta>0\), supplies a fixed Schwartz witness \(f+\vartheta f\), a positive normalized fourth deficit, and a non-Gaussian further field-law limit by the already proved all-moment transfer.
 
 Equation (2.1) is the missing strict estimate, not a proved input. Proposition 1 improves the formulation of the research target by using exact reflection alignment; it does not infer a strict inequality from the already known \(Q\le2r^2\).
 
@@ -142,12 +142,12 @@ The proof is a positive-cone expansion; it uses no Cauchy--Schwarz inequality fo
 
 The geometric hypothesis is explicit: the original supports must already be separated two against two by an actual coordinate reflection plane. The proposition does not assert that every four-block configuration can be separated by such a plane, or that reflection about arbitrary oblique planes is a lattice symmetry. It also does not preserve connectedness or pairwise disjointness of the new positive-side supports; neither property is needed for its Schwartz non-Gaussian witness.
 
-This shows that the Gram penalty in [even-response.md](even-response.md), §7, is avoidable when one chooses matched reflection tests from the outset. A proof of a strict diagonal deficit is still necessary. For a general prescribed four-block geometry, the previously recorded Gram inequality and its limitations remain correct.
+This shows that the Gram penalty in [even-response.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-response.md), §7, is avoidable when one chooses matched reflection tests from the outset. A proof of a strict diagonal deficit is still necessary. For a general prescribed four-block geometry, the previously recorded Gram inequality and its limitations remain correct.
 
 
 ### 2.2 A criterion for an individual continuum limit
 
-The following corollary uses the companion [schwinger-measure.md](schwinger-measure.md) as an explicit dependency. Its inputs are: for every variance-normalized field limit \(P\), the negative fourth Schwinger cumulant is a nonnegative locally integrable density on \((\mathbb R^3)^4\), and \(P\) is Gaussian if and only if that fourth cumulant vanishes. Those companion conclusions were independently checked in [review-schwinger-measure.md](review-schwinger-measure.md).
+The following corollary uses the companion [schwinger-measure.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/schwinger-measure.md) as an explicit dependency. Its inputs are: for every variance-normalized field limit \(P\), the negative fourth Schwinger cumulant is a nonnegative locally integrable density on \((\mathbb R^3)^4\), and \(P\) is Gaussian if and only if that fourth cumulant vanishes. Those companion conclusions were independently checked in [review-schwinger-measure.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-schwinger-measure.md).
 
 **Corollary 2a.** Under those inputs, for an individual field limit \(P\),
 
@@ -240,7 +240,7 @@ The finite-support approximation in this paragraph is performed at fixed \(L\). 
 
 ### 2.4 Exact quantifiers over the compact set of field limits
 
-Let \(\mathcal K\) be the nonempty compact set of all weak accumulation laws of \(\Psi_L\) in the common harmonic-oscillator Hilbert state space \(E=H^{-6}\), as established in [variance-field.md](variance-field.md) and [scale-orbit.md](scale-orbit.md). No full-sequence field-law uniqueness is assumed.
+Let \(\mathcal K\) be the nonempty compact set of all weak accumulation laws of \(\Psi_L\) in the common harmonic-oscillator Hilbert state space \(E=H^{-6}\), as established in [variance-field.md](variance-field.md) and [scale-orbit.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/scale-orbit.md). No full-sequence field-law uniqueness is assumed.
 
 **Proposition 2c.** The fixed statistic \(d:\mathcal K\to[0,\infty)\) in (2.6) is continuous, and
 
@@ -373,7 +373,7 @@ The lower bound retains the \(N\) all-equal source lists. Using \(N\le A_N\le N\
  \tag{3.7}
 \]
 
-This rules out a graph-uniform strict multiplier based only on actual reflection, connectedness, bounded degree, a fixed finite positive coupling, and a positive ratio \(r/V\). It strengthens the disconnected-channel calibration in [even-response.md](even-response.md), §8, but leaves its conclusion unchanged for the actual critical problem. The blocks here have growing tangential size and fixed distance from the plane; they are not fixed three-dimensional smooth shapes dilated at a fixed geometric ratio.
+This rules out a graph-uniform strict multiplier based only on actual reflection, connectedness, bounded degree, a fixed finite positive coupling, and a positive ratio \(r/V\). It strengthens the disconnected-channel calibration in [even-response.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-response.md), §8, but leaves its conclusion unchanged for the actual critical problem. The blocks here have growing tangential size and fixed distance from the plane; they are not fixed three-dimensional smooth shapes dilated at a fixed geometric ratio.
 
 Equation (3.2) also shows why an appeal to a non-Gaussian boundary law alone is insufficient: its cumulant must be measured at the same normalized collective scale.
 
@@ -563,7 +563,7 @@ The proposed quadratic contraction already fails for \(K>(\log2)/6\), and its fa
  \tag{5.4}
 \]
 
-This does not contradict the actual nonnegative-weight theorem \(Q\le2r^2\) in [even-response.md](even-response.md): \(X\) has a negative coefficient. It does refute upgrading that theorem to an operator contraction on the symmetric tensor square of all odd linear observables, or to the corresponding positive Schur-complement statement. Section 4 separately shows that forbidding repeated source labels in a pair basis does not restore the claimed Gram positivity.
+This does not contradict the actual nonnegative-weight theorem \(Q\le2r^2\) in [even-response.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-response.md): \(X\) has a negative coefficient. It does refute upgrading that theorem to an operator contraction on the symmetric tensor square of all odd linear observables, or to the corresponding positive Schur-complement statement. Section 4 separately shows that forbidding repeated source labels in a pair basis does not restore the claimed Gram positivity.
 
 ## 6. What remains of a current or spectral strategy
 
@@ -593,7 +593,7 @@ The continuation target can therefore be taken in the simpler matched form (2.1)
 
 - **[ADTW]** M. Aizenman, H. Duminil-Copin, V. Tassion, S. Warzel, *Emergent Planarity in two-dimensional Ising Models with finite-range Interactions*, [primary author PDF](https://www.ihes.fr/~duminil/publi/2018universality_pfaffian.pdf), Theorem 1.1, equations (1.5)--(1.7), and Lemma 2.1. Opened directly on 2026-10-07. The planar boundary four-point identity is used only for the finite counterexample; the switching identities themselves are general-graph statements.
 - **[ADC]** M. Aizenman, H. Duminil-Copin, *Marginal triviality of the scaling limits of critical 4D Ising and \(\phi_4^4\) models*, [arXiv:1912.07973v4](https://arxiv.org/html/1912.07973v4), §3 and its switching convention. Opened directly on 2026-10-07. No dimension-four scaling result is used.
-- The actual whole-plane conditional identity and the nonnegative-weight reflection Lebowitz theorem are proved and independently reviewed in [even-response.md](even-response.md) and [review-even-response.md](review-even-response.md). The present note does not silently strengthen either one.
-- The common-scale denominator and all-moment field passage are those of [block-correlation.md](block-correlation.md) and [moment-transfer.md](moment-transfer.md).
+- The actual whole-plane conditional identity and the nonnegative-weight reflection Lebowitz theorem are proved and independently reviewed in [even-response.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-response.md) and [review-even-response.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-even-response.md). The present note does not silently strengthen either one.
+- The common-scale denominator and all-moment field passage are those of [block-correlation.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/block-correlation.md) and [moment-transfer.md](moment-transfer.md).
 
-The dedicated [checker](../check/reflection_deficit.py) uses exact rational finite spin laws. It verifies the reflection forms, the displayed rectangle fractions, the positive-cone amplification, and the boundary-chain transport identity; its [saved result](../check/reflection_deficit_result.json) separates these finite checks from the unproved critical-scale gain. The checks do not substitute for the all-positive-coupling proof in §4 or the chain estimate in §3.
+The dedicated [checker](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/reflection_deficit.py) uses exact rational finite spin laws. It verifies the reflection forms, the displayed rectangle fractions, the positive-cone amplification, and the boundary-chain transport identity; its [saved result](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/reflection_deficit_result.json) separates these finite checks from the unproved critical-scale gain. The checks do not substitute for the all-positive-coupling proof in §4 or the chain estimate in §3.

@@ -1,6 +1,6 @@
 # 第92批：有限平面族、统一谱残差与真实边界信息
 
-2026-10-08 UTC。Unit **Ising 3.3.3**。本批采用四份新证明及各自完整非作者审稿，另保存一份原源热响应诊断。固定的[原始联合题面](../input/problem.md)仍未解决：固定纯幂归一化、全实mesh唯一非高斯随机分布极限、全部Schwartz混合矩、指定OS条件与完整admissible Möbius协变均保持原量词。
+2026-10-08 UTC。Unit **Ising 3.3.3**。本批采用四份新证明及各自完整非作者审稿，另保存一份原源热响应诊断。固定的原始联合题面仍未解决：固定纯幂归一化、全实mesh唯一非高斯随机分布极限、全部Schwartz混合矩、指定OS条件与完整admissible Möbius协变均保持原量词。
 
 ## 1. 有限个自然平面的实际联合实验
 
@@ -77,11 +77,11 @@ FPG冻结时UPF尚待独审，这段历史原文保持；本批是在UPF和FPG�
 
 [THD诊断](../work/source-weighted-thermal-endpoint-diagnostic.md)保存原source-weighted四点核与单边热导数的真实接口；核心恒等式属于既有PI，不计为本批新定理。直接用总源平均预算约束近邻热响应，或先估 \(Y(T),Z(T)\) 再Cauchy–Schwarz化，均没有给固定正native容量；后一条所得缺陷界还弱于原源端点直接落入 \(T\) 的旧界。此稿作为已自查的研究检查点保存，不增加一项未经完成的独审。
 
-[同期原记录与换权接入](../input/concurrent-record-law-frontier.md)保留REC、PRW的真实法则和作者角色。PRW的弱-\(L^2\)反向先验尾给共同条件kernel下的精确平方根均值比较，固定多pair保留对数损失；它不能支付未知的一侧正均值或不同源配对的kernel。REC的实际cubic稀有记录障碍排除了逐记录统一容量比较，尚未排除原source-average比较。本批没有修改这些并行成果或其他unit。
+[同期原记录与换权接入](../../../../concurrent-record-law-frontier.md)保留REC、PRW的真实法则和作者角色。PRW的弱-\(L^2\)反向先验尾给共同条件kernel下的精确平方根均值比较，固定多pair保留对数损失；它不能支付未知的一侧正均值或不同源配对的kernel。REC的实际cubic稀有记录障碍排除了逐记录统一容量比较，尚未排除原source-average比较。本批没有修改这些并行成果或其他unit。
 
 ## 5. 已到达远端的新线性前沿
 
-本批作者冻结后，Ising 3.3.2发表HPC/HPS。[四件主稿及完整审稿的专门只读接入](../input/peer332-microscopic-plane-continuity-intake/hard-plane-linear-and-separated-source-intake.md)已经完成，不能把本批主稿自身的范围限制当作项目的最终缺口。HPC5–6还已蕴含全部实际NKO/SQ核的共同定性双边 \(p_0\) 界，与UPF的该族结论确有重叠。HPC作者冻结20:50:10 UTC早于UPF的21:31:50；UPF提供的是从连续包络与ATC直接组装共同常数的另一证明，本批明确保留这一来源和先后关系，不主张其结论优先。
+本批作者冻结后，Ising 3.3.2发表HPC/HPS。[四件主稿及完整审稿的专门只读接入](../../../../peer332-microscopic-plane-continuity-intake/hard-plane-linear-and-separated-source-intake.md)已经完成，不能把本批主稿自身的范围限制当作项目的最终缺口。HPC5–6还已蕴含全部实际NKO/SQ核的共同定性双边 \(p_0\) 界，与UPF的该族结论确有重叠。HPC作者冻结20:50:10 UTC早于UPF的21:31:50；UPF提供的是从连续包络与ATC直接组装共同常数的另一证明，本批明确保留这一来源和先后关系，不主张其结论优先。
 
 HPC针对原Gaussian与每个固定实Schwartz源支付完整微观单平面**最优线性**预测能量的连续性，使用实际临界结构因子的坐标动量单调、真实平面谱边缘和截断分母。它还给线性噪声proxy到硬平面的所述统一尾。HPS把该线性能量结果扩展到固定紧支集、与平面保持正距离、总变差有界的确定signed源测度，包括点源；这不构造点值随机场。
 
@@ -93,6 +93,6 @@ HPC针对原Gaussian与每个固定实Schwartz源支付完整微观单平面**�
 
 [采用与来源审计](../input/plane-families-source-audit.md)记录四份主稿、四份完整审稿、THD检查点及原metadata。24个原冻结对象共324287 UTF-8字节、4668 LF；所有原串均已重新完整回读。主稿/审稿的采用副本只新增两行导航与采用记录，删除该插入即逐字恢复原文。作者、非作者审查和后冻结来源接入分别记录，不新增祖先独审票，不运行收到的程序。HPC/HPS接入两件另按原串保存；它们不冒充属于上述24件原作者/审稿档案。
 
-第91批的[实际发布回执](../input/publication-batch91.json)和已发送Forum帖的[真实正文/回读记录](../input/forum-2026-10-08-plane-update.json)随批归档。该帖讨论的是当时已发布的RLS/PMF和原有缺口，不回填尚未发表的本批内容。本批的实际发布只在成功写入并完整回读后另记。
+第91批的[实际发布回执](../../../../publication-batch91.json)和已发送Forum帖的[真实正文/回读记录](../../../../forum-2026-10-08-plane-update.json)随批归档。该帖讨论的是当时已发布的RLS/PMF和原有缺口，不回填尚未发表的本批内容。本批的实际发布只在成功写入并完整回读后另记。
 
 后续一条线研究增长总剂量下的真实联合比较，另一条线核对物理观测与原allocation奇信息之间的共同kernel及强度损失；同时利用新HPC/HPS缩小需要证明的边界信息桥。它们均须保持原完整源和同一实际law，不能由有利条件事件或连续比较模型代付原临界正幅度。

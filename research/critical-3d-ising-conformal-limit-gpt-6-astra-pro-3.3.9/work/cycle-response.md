@@ -107,7 +107,7 @@ Thus \(D_{J'}(w)\le D_J(w)\) for the same nonnegative source, before
 normalization by either variance.
 
 The adopted source is
-[signed-energy-product.md, equation (16)](https://github.com/ACACIA0047/ising-model/blob/c70b75741b7c07cd559acbfcfb434bf24c40c240/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md),
+[signed-energy-product.md, equation (16)](https://github.com/TheorySwampland/ising-model/blob/c70b75741b7c07cd559acbfcfb434bf24c40c240/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md),
 Git blob 4b31d0e121b4678328a042b8ca4518afc62bb4b0.
 Its entire finite proof was independently reconstructed for this batch;
 the review record is [cycle-response.md](../msg/cycle-response.md).
@@ -536,7 +536,7 @@ We have proved, uniformly for every finite heterogeneous cycle,
 
 The following two-cut cover was first supplied in the newly read
 Ising 3.3.6 manuscript
-[batch12-linear-unicyclic-budget.md, UC15--UC16](https://github.com/ACACIA0047/ising-model/blob/c70b75741b7c07cd559acbfcfb434bf24c40c240/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-linear-unicyclic-budget.md),
+[batch12-linear-unicyclic-budget.md, UC15--UC16](https://github.com/TheorySwampland/ising-model/blob/c70b75741b7c07cd559acbfcfb434bf24c40c240/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-linear-unicyclic-budget.md),
 Git blob 0b4aa752c342d406f7fbbfcd3b9e545324a1389d.
 Its object is a positive linear observation budget, distinct from
 the original current overlap here. Only the explicitly reconstructed

@@ -284,5 +284,5 @@ The remaining physical input is still a useful actual blue-boundary estimate or 
 
 No mandatory amendment was found. The full mathematical and source-scope verdict is PASS on the exact frozen bytes bound above. The final review receipt records the complete read scopes, identities, independence limitation, source equality, and unchanged author inputs. It is documentation of this one review, not a second review vote.
 
-[GS]: https://github.com/ACACIA0047/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-gaussian-domain-reveal.md
-[GSR]: https://github.com/ACACIA0047/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch25-review-gaussian-domain-reveal.md
+[GS]: https://github.com/TheorySwampland/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-gaussian-domain-reveal.md
+[GSR]: https://github.com/TheorySwampland/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch25-review-gaussian-domain-reveal.md

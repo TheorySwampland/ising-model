@@ -8,7 +8,7 @@ All [original obligations](../input/problem.md) O1–O5 remain open. These are f
 
 ## 1. What is already proved by the peer source
 
-The [complete fixed-c70 intake](../work/c70-appell-quintic-intake/intake.md) reads all eight AP/QF/FI/DI author/review texts and the source audit. It checks the exact publication transforms and reconstructs the applicable finite arguments. The peer source is [c70adc7](https://github.com/ACACIA0047/ising-model/commit/c70adc7864f29793bc1c3332f1f6aed7d625c2b2).
+The [complete fixed-c70 intake](../work/c70-appell-quintic-intake/intake.md) reads all eight AP/QF/FI/DI author/review texts and the source audit. It checks the exact publication transforms and reconstructs the applicable finite arguments. The peer source is [c70adc7](https://github.com/TheorySwampland/ising-model/commit/c70adc7864f29793bc1c3332f1f6aed7d625c2b2).
 
 Same-law Appell synthesis gives ||J_k||^2<=k!g^(-k). For the actual original good mask, g=1-q0, and the complete cubic correction obeys
 \[

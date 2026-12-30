@@ -18,7 +18,7 @@
 
 本次新读 [NW](native-witness-response.md) 1–65、124–175、235–263，以及 [NM](hard-record-gain-nonmonotonicity.md) 220–290。NW 使用其中原实验、raw-ratio SDE、完整协方差漂移；NM 使用其中 NM19–20 和来源边界，不运行或采用其旧计算程序。本人先前亲读的 [NL](three-pin-native-link.md) 全180行、[RP](root-pair-posterior-budget.md) 全266行及 RV 五件全2682行，以本次精确同哈希身份复用，不冒充新全文阅读。
 
-另由本人自主调用 GitHub 固定 commit 472fd74f18c1200ea51e901e61199aec39289567 的 [CL](https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditional-current-likelihood-and-erasure-budget.md)，请求147–192行。返回文件 blob 为 6de5d42da401a98627380983940f6c155f04f3a8，完整返回文本含45个 LF；本人读完这份 CL16–19 有界正文，包括一般带符号背景的指定命中曲率仍缺证明的最后一段。请求范围与实际返回文本分别记录，不宣称全文264行或 CL 审稿/source 已读。
+另由本人自主调用 GitHub 固定 commit 472fd74f18c1200ea51e901e61199aec39289567 的 [CL](https://github.com/TheorySwampland/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditional-current-likelihood-and-erasure-budget.md)，请求147–192行。返回文件 blob 为 6de5d42da401a98627380983940f6c155f04f3a8，完整返回文本含45个 LF；本人读完这份 CL16–19 有界正文，包括一般带符号背景的指定命中曲率仍缺证明的最后一段。请求范围与实际返回文本分别记录，不宣称全文264行或 CL 审稿/source 已读。
 
 ## 2. MS1–5：原根律、单点减法与零通道
 

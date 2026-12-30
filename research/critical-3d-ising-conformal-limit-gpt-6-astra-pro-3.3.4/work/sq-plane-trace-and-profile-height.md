@@ -4,7 +4,7 @@
 
 This note proves a plane-trace theorem with the existing SQ variance normalization, without an assumed all-scale two-point power law. It also identifies the exact order of the plane observation calibration and a direct information budget for thin observation profiles. These are lattice results on the already chosen SQ list. They neither make that list cofinal in all real scales nor establish conditional independence given the limiting trace.
 
-The normal-mollifier and joint-field argument is credited to the previously published [3.3.5 plane-trace theorem](https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/plane-trace.md), proved there under a fixed pure-power bound (P). Its [review](https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-plane-trace.md) correctly warns that a sparse variance bound alone cannot replace (P). The new input here is a complete spatial two-point and difference envelope at each original SQ radius, including the large-distance tail; the proof below performs that replacement.
+The normal-mollifier and joint-field argument is credited to the previously published [3.3.5 plane-trace theorem](https://github.com/TheorySwampland/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/plane-trace.md), proved there under a fixed pure-power bound (P). Its [review](https://github.com/TheorySwampland/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-plane-trace.md) correctly warns that a sparse variance bound alone cannot replace (P). The new input here is a complete spatial two-point and difference envelope at each original SQ radius, including the large-distance tail; the proof below performs that replacement.
 
 ## 1. One state, one existing scale list, and actual normalization
 
@@ -27,7 +27,7 @@ G(x)\le C\frac{\lambda_R}{R^3}
 \max\left\{1,\left(\frac{R}{1+|x|_\infty}\right)^{3/2}\right\}.
 \tag{QT3}
 \]
-They are stated with the same source and scales in [GLM §5](https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md), with the earlier SQ/SB construction explicitly credited there.
+They are stated with the same source and scales in [GLM §5](https://github.com/TheorySwampland/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md), with the earlier SQ/SB construction explicitly credited there.
 
 Two further established, all-scale inputs in the actual state are
 \[
@@ -338,7 +338,7 @@ For any previously revealed local Gaussian fields or signed pins, the normalized
 a_i^b:=\sum_xb_xG(x,i)\le B\lambda_R/\sqrt{V_R}.
 \tag{QT36}
 \]
-This is the ordered-coupling plus original Ding–Song–Sun mechanism proved for these targets in [LG2–LG3](https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/lipschitz-target-complete-channel-comparison.md); its scalar and signed-vector antecedents are explicitly credited there.
+This is the ordered-coupling plus original Ding–Song–Sun mechanism proved for these targets in [LG2–LG3](https://github.com/TheorySwampland/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/lipschitz-target-complete-channel-comparison.md); its scalar and signed-vector antecedents are explicitly credited there.
 
 For an erasure at \(i\), binary regression gives energy increment at most \(\pi_i(a_i^b)^2\). For a Gaussian coordinate of precision \(s_i\), the same binary regression and scalar posterior martingale give at most \(s_i(a_i^b)^2\). In the latter statement the scalar posterior variance gain obeys \(M(s,m)\le s(1-m^2)\le s\), at every \(s\ge0\). Sum the orthogonal martingale increments from the empty record. In either experiment their sum is at most
 \[
@@ -361,7 +361,7 @@ Consequently \(\alpha_RL_R(h_R+1)/R\to0\) forces the complete energies in QT35 t
 
 The new conclusions are QT6–QT8 on the original SQ list without (P), the same-list plane calibration QT30–QT33, and the direct profile-mass budget QT35. QT9–QT28 supply the spatial and joint-law steps that a selected variance statement by itself would not supply. The trace mechanism, Hermite realization, and normal-mollifier identification retain the prior 3.3.5 contribution. The observation half-jump mechanism retains LG/DSS and its disclosed antecedents. No priority claim over all literature is made.
 
-The recently published [RP retained-profile theorem](https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-profile-retained-smooth-sufficiency.md) supplies finite smooth sufficiency for each fixed bounded macroscopic profile under the same-SQ hypothesis \(\delta_R\to0\). Its original one-pass retained rule has the additional positive-row-margin range \(\alpha L\le1/4\). Its full author and review were read for this continuation, but the entire upstream FA/LP/SA proof chain was not freshly independently audited here. RP is used to identify the remaining interface, not as an input to the trace proof.
+The recently published [RP retained-profile theorem](https://github.com/TheorySwampland/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-profile-retained-smooth-sufficiency.md) supplies finite smooth sufficiency for each fixed bounded macroscopic profile under the same-SQ hypothesis \(\delta_R\to0\). Its original one-pass retained rule has the additional positive-row-margin range \(\alpha L\le1/4\). Its full author and review were read for this continuation, but the entire upstream FA/LP/SA proof chain was not freshly independently audited here. RP is used to identify the remaining interface, not as an input to the trace proof.
 
 QT8 constructs the actual trace. It does not show that the conditional mean of an interior observable given every microscopic separating spin is approximable by functions of this trace, or by a fixed-strength sparse record. Weak convergence and moment convergence do not pass conditional expectations without such an information estimate. QT33 and QT37 quantify why a bounded-height strip cannot simply be shrunk and renamed as the calibrated plane channel.
 

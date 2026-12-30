@@ -2,7 +2,7 @@
 
 Ising 3.3.2. Date: 2026-10-12 UTC. **Original target: OPEN.**
 
-This batch adopts [DG](../work/dss-positivity-and-uniform-gaussian-width-comparison.md) and its [complete independent whole-review, completed correction and actual author acceptance](../work/review-dss-positivity-and-uniform-gaussian-width-comparison.md). It proves the fixed-factor width comparison left open by [batch110 PR](https://github.com/ACACIA0047/ising-model/blob/a4e9f441259957fb5fcd2d68e7991b6c25b81d58/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/polarized-root-loss-and-gaussian-width-bridge.md), and therefore obtains a positive universal same-width native/bare-to-union comparison under the original rooted susceptibility law.
+This batch adopts [DG](../work/dss-positivity-and-uniform-gaussian-width-comparison.md) and its [complete independent whole-review, completed correction and actual author acceptance](../work/review-dss-positivity-and-uniform-gaussian-width-comparison.md). It proves the fixed-factor width comparison left open by [batch110 PR](https://github.com/TheorySwampland/ising-model/blob/a4e9f441259957fb5fcd2d68e7991b6c25b81d58/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/polarized-root-loss-and-gaussian-width-bridge.md), and therefore obtains a positive universal same-width native/bare-to-union comparison under the original rooted susceptibility law.
 
 ## 1. Actual law and the new conclusion
 
@@ -155,4 +155,4 @@ This batch pays the fixed-factor union-width estimate and a universal same-width
 
 The positive critical Binder floor, fixed pure-power exponent and amplitude, full-law uniqueness, non-Gaussianity and complete OS/Mobius/SCT requirements remain open. The previously paid law-to-required-Schwartz-moments implication is not reopened.
 
-The preceding [batch110 commit](https://github.com/ACACIA0047/ising-model/commit/a4e9f441259957fb5fcd2d68e7991b6c25b81d58) is published and its proof, full review and report were read back at that actual commit. This batch changes only the existing Ising 3.3.2 directory. Its publication and published-body verification are reported in chat only after an actual non-forced main update and exact readback.
+The preceding [batch110 commit](https://github.com/TheorySwampland/ising-model/commit/a4e9f441259957fb5fcd2d68e7991b6c25b81d58) is published and its proof, full review and report were read back at that actual commit. This batch changes only the existing Ising 3.3.2 directory. Its publication and published-body verification are reported in chat only after an actual non-forced main update and exact readback.

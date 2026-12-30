@@ -281,4 +281,4 @@ There was **no mathematical program execution** in this review: no old checker, 
 
 The sole written deliverable is this designated review. The author's two frozen objects remain the objects in §1; no review-requested repair or changed proof dependency is pending.
 
-[DS]: https://github.com/ACACIA0047/ising-model/blob/3af321246c5c24f3961748deda8c5d8b2675df69/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-structure.md
+[DS]: https://github.com/TheorySwampland/ising-model/blob/3af321246c5c24f3961748deda8c5d8b2675df69/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-structure.md

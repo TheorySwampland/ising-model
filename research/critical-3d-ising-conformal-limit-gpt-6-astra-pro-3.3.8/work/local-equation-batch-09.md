@@ -86,7 +86,7 @@ product specification. No uniqueness of an auxiliary infinite system is used.
 
 This section records the precise already proved input needed for the variance
 interpretation. It is not a new result of this batch. The complete unit 3.3.2
-proof [dlr-score-structure.md](https://github.com/ACACIA0047/ising-model/blob/2b63a3ed6ada2947a7ee7d42574695effad34a52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-structure.md)
+proof [dlr-score-structure.md](https://github.com/TheorySwampland/ising-model/blob/2b63a3ed6ada2947a7ee7d42574695effad34a52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-structure.md)
 was read and its conditional-chaos argument reconstructed.
 
 There are constants \(a_D>0\), \(s_D>0\), such that
@@ -146,7 +146,7 @@ Then LE9 and real-scale Riemann sums give
  \tag{LE13}
 \]
 The companion peer proof
-[dlr-score-white-noise.md](https://github.com/ACACIA0047/ising-model/blob/2b63a3ed6ada2947a7ee7d42574695effad34a52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-white-noise.md),
+[dlr-score-white-noise.md](https://github.com/TheorySwampland/ising-model/blob/2b63a3ed6ada2947a7ee7d42574695effad34a52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-white-noise.md),
 and its complete nonauthor review, were also read. They prove the stronger
 full real-scale white-noise law and joint independence from every spin tangent.
 The new observation theorem below requires only LE5--LE9; LE13 pays its

@@ -76,7 +76,7 @@ premise. No ancestor ledger or another actor's reading becomes a new
 personal proof reading or an additional review vote.
 
 The prior OC126 publication is fixed at
-[b8cbfc36d31b0a551570f10b459fee0027ed3ecc](https://github.com/ACACIA0047/ising-model/blob/b8cbfc36d31b0a551570f10b459fee0027ed3ecc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch126-report.md).
+[b8cbfc36d31b0a551570f10b459fee0027ed3ecc](https://github.com/TheorySwampland/ising-model/blob/b8cbfc36d31b0a551570f10b459fee0027ed3ecc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch126-report.md).
 Its actual root publication receipt and selected exact old source locations
 are preserved in the index. Parsing and comparing selected old members
 does not claim a fresh complete reading of their containers or ancestors.

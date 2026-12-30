@@ -304,6 +304,6 @@ Schwartz 衰减给 \(\sum_x|f(ax)|<\infty\)，所以 (4.2) 对每个配置绝对
 - **[S1]** J. Ding, J. Song, R. Sun, *A New Correlation Inequality for Ising Models with External Fields*, arXiv:2107.09243v3，Corollary 1.3、式 (1.4) 与 Remark 1.4：<https://arxiv.org/html/2107.09243v3>。2026-10-07 核对原文。本文只使用其场协方差比较及非负射线上的 GHS 单调性。
 - **GHS 原始出处。** R. B. Griffiths, C. A. Hurst, S. Sherman, *Concavity of magnetization of an Ising ferromagnet in a positive external field*, J. Math. Phys. **11**, 790--795 (1970)，DOI <https://doi.org/10.1063/1.1665211>。书目信息由 [S1] 的 [GHS70] 核对；本次直接核对的可访问数学表述为 [S1]。
 - **[S2]** M. Aizenman, H. Duminil-Copin, *Marginal triviality of the scaling limits of critical 4D Ising and \(\phi_4^4\) models*, arXiv:1912.07973v4，§3 的有限随机流表达及式 (3.11)：<https://arxiv.org/html/1912.07973v4>。其四点 Ursell 非正性即给所用 Lebowitz 符号；没有使用该文的四维标度定理。
-- 当前单元的 [contact-normalization.md](contact-normalization.md) 已采用同一 GKS/Lebowitz 约定。本文对矩传递所需的求和、尾积分、包络构造及紧性步骤均给出完整推导。
+- 当前单元的 [contact-normalization.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-normalization.md) 已采用同一 GKS/Lebowitz 约定。本文对矩传递所需的求和、尾积分、包络构造及紧性步骤均给出完整推导。
 
 本批的关键强化——以非负探针的紧性经 Paley--Zygmund 强迫二阶有界——由 even-fusion 与 scale-transfer 分支独立核查后纳入。本文没有新增数值模拟或把有限检查作为通用证明。

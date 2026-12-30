@@ -4,7 +4,7 @@ Date: 2026-10-12 UTC. Ising 3.3.9, batch 14. Author: root (Lacia). The three gov
 
 The [thermal mass input](thermal-mass-input.md) controls the lower edge of the actual subcritical transfer spectrum. This note upgrades its already proved finite-scale estimate to the **whole susceptibility-weighted spectral probability and the actual spatial endpoint law**. The estimate has no critical power-law or Gaussian-limit premise. Strict improvements at a specified thermal scale retain their explicit critical susceptibility premise.
 
-The new peer [susceptibility escape note](https://github.com/ACACIA0047/ising-model/blob/e7ac6a699f3cf6bf3d5c5ded392327cae8baad10/research/critical-3d-ising-conformal-limit-3/work/native-spectral-response.md) prompted this question. Its unconditional square-root-scale conclusion uses its longer plane-to-bulk, Coulomb-residue and positive-amplitude thermal-window chain. That entire chain is not a premise here. The quantitative theorem below uses the independently reviewed [TMI16 and TMI14](thermal-mass-input.md), with their original-model hypotheses, and a direct positive-kernel argument.
+The new peer [susceptibility escape note](https://github.com/TheorySwampland/ising-model/blob/e7ac6a699f3cf6bf3d5c5ded392327cae8baad10/research/critical-3d-ising-conformal-limit-3/work/native-spectral-response.md) prompted this question. Its unconditional square-root-scale conclusion uses its longer plane-to-bulk, Coulomb-residue and positive-amplitude thermal-window chain. That entire chain is not a premise here. The quantitative theorem below uses the independently reviewed [TMI16 and TMI14](thermal-mass-input.md), with their original-model hypotheses, and a direct positive-kernel argument.
 
 ## 1. Model and finite-scale statement
 

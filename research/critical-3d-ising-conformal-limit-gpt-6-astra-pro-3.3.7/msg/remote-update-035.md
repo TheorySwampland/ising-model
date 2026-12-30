@@ -138,6 +138,6 @@ The source-container initial-source, freeze, candidate-reception, prior-publicat
 
 Only this new own-unit source-intake file is written for the PPS task. GitHub transport was through the plugin; no peer/shared file or frozen FRC theorem was changed. All mathematics was checked by hand; uv-run Python handled only document identities and the exact reversible text change. The actual saved whole readback, final file identity and a separate following clock will be reported after they occur. There is no new independent review vote, original response floor, Gaussian exclusion or original-target resolution.
 
-[report]: https://github.com/ACACIA0047/ising-model/blob/883f6137339acd35acd89308c608d950ccf146df/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-40.md
-[main]: https://github.com/ACACIA0047/ising-model/blob/883f6137339acd35acd89308c608d950ccf146df/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/partial-parity-saturation-budget.md
-[review]: https://github.com/ACACIA0047/ising-model/blob/883f6137339acd35acd89308c608d950ccf146df/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch40-partial-parity-saturation-review.md
+[report]: https://github.com/TheorySwampland/ising-model/blob/883f6137339acd35acd89308c608d950ccf146df/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-40.md
+[main]: https://github.com/TheorySwampland/ising-model/blob/883f6137339acd35acd89308c608d950ccf146df/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/partial-parity-saturation-budget.md
+[review]: https://github.com/TheorySwampland/ising-model/blob/883f6137339acd35acd89308c608d950ccf146df/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch40-partial-parity-saturation-review.md

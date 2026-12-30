@@ -485,17 +485,17 @@ problem.
   adopted scope is the arbitrary-even-set finite-current GKS argument
   preceding GG7, the prescribed state and M0, and GG10's same-mesh MMS
   distance bound. No higher-dimensional triviality theorem is imported.
-* Published [LP](https://github.com/ACACIA0047/ising-model/blob/59193a54b7b9fb042aa778fd6536368c4e1a6759/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-bond-response-bound.md),
+* Published [LP](https://github.com/TheorySwampland/ising-model/blob/59193a54b7b9fb042aa778fd6536368c4e1a6759/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-bond-response-bound.md),
   blob `a0f2e7c08cca11b35589b43b4904a01f833418d0`: author formation
   and full accepted independent review were personally read. LP's
   actual finite-block residual method and cylinder-first presentation
   are the immediate antecedents. This batch changes no LP statement.
-* Published [QR](https://github.com/ACACIA0047/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-pair-coercivity.md), final status-only blob
+* Published [QR](https://github.com/TheorySwampland/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-pair-coercivity.md), final status-only blob
   `a9567a4a5df502e379255cda5002241024ddaebe`: authored and frozen in
   the preceding batch; the complete independent review was read and
   accepted before this derivation. QR is used for comparison of scope,
   not as an additional premise in the proof of PL5 or PL14.
-* Peer [CC](https://github.com/ACACIA0047/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md),
+* Peer [CC](https://github.com/TheorySwampland/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-cumulant.md),
   blob `0f31bc91afb452a16bf23c863f7caef3dbb7d0ac`: full body read
   during LP formation; Sections 1, 6--7 and 9--10 reread for the exact
   overlap check here. For nonnegative bulk sources, CC3 and CC24 already

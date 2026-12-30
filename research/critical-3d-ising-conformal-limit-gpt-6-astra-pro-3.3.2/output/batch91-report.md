@@ -36,7 +36,7 @@ At a selected original prefix \(k\), write \(S=S_{1,k}\), \(X=x\triangle y\), \(
  R_k=\frac{z_k}{G_0s_k},\quad
  \kappa_k=\frac{g_{H_k}(X)}{G_0},\quad Q_k=R_k-\kappa_k\ge0.
 \]
-The score \(f_k=Q_k/(1+Q_k)\) and its positive lower bound under the original family assumptions belong to the already published [PQ](https://github.com/ACACIA0047/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-prefix-response-comparison.md). BFA credits that input.
+The score \(f_k=Q_k/(1+Q_k)\) and its positive lower bound under the original family assumptions belong to the already published [PQ](https://github.com/TheorySwampland/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-prefix-response-comparison.md). BFA credits that input.
 
 The common-mask mass starts at \(L_0=1_A\xi\). On the actual answered record, its decrements are nonnegative. With the old retained mask \(E\), put
 \[
@@ -78,7 +78,7 @@ This application retains precisely the old H/IP-H deficit-collapse family, \(0<\
 \[
  c_*=n_0-\log(1+n_0)>0.
 \]
-PQ supplies \(\liminf\mathcal H_E(f)\ge c_*\). The already published [FP](https://github.com/ACACIA0047/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-mask-potential-budget.md) supplies a uniform fractional \(Q^{p-1}\) budget. Their elementary composition retains a fixed interval \(0<q_-\le Q_k\le q_+<\infty\) of positive score mass. No new initial mark-separation restriction is imposed.
+PQ supplies \(\liminf\mathcal H_E(f)\ge c_*\). The already published [FP](https://github.com/TheorySwampland/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-mask-potential-budget.md) supplies a uniform fractional \(Q^{p-1}\) budget. Their elementary composition retains a fixed interval \(0<q_-\le Q_k\le q_+<\infty\) of positive score mass. No new initial mark-separation restriction is imposed.
 
 BFA then removes the actual complete records with large terminal target loss or large NQ terminal observer score, using the original \(1_A\xi\) domination. For any fixed \(0<\zeta<1\), the retained records have both scores below \(\delta_R^\zeta\); each removed mass is at most \(B_p\delta_R^{(1-1/p)(1-\zeta)}\). NQ's padding/prediction result is the direct input here; its later quadratic-response theorem is not required.
 
@@ -233,7 +233,7 @@ Root read the full later canonical [VCB](../work/vacuum-set-connection-completio
 \]
 The root-set bias, direct-edge factor and fixed-window current limit remain essential. VCB's complete touched-component proof compares one set-connection event when altered couplings are internal to the thickened endpoint sets. Its canonical differs from the older readable raw only by declared history/navigation additions. This later reviewed adoption does not change TCP's self-contained conditional calculation, and it does not provide an ordered-support coupling.
 
-Root also read the complete later P45 [CE main](https://github.com/ACACIA0047/ising-model/blob/f477889e237eb88fff6a5b3a64a7beedbb36f338/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-response-current-event.md) and its [complete review](https://github.com/ACACIA0047/ising-model/blob/f477889e237eb88fff6a5b3a64a7beedbb36f338/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p45-bounded-current-event.md). CE identifies an auxiliary \((S\triangle X,\varnothing)\) current disconnection probability \(\chi=Q/R\), and pays
+Root also read the complete later P45 [CE main](https://github.com/TheorySwampland/ising-model/blob/f477889e237eb88fff6a5b3a64a7beedbb36f338/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-response-current-event.md) and its [complete review](https://github.com/TheorySwampland/ising-model/blob/f477889e237eb88fff6a5b3a64a7beedbb36f338/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p45-bounded-current-event.md). CE identifies an auxiliary \((S\triangle X,\varnothing)\) current disconnection probability \(\chi=Q/R\), and pays
 \[
  0\le\mathcal H_E(\chi)-\mathcal H_E(f)
  \le\ell_R[1+\log(3/\ell_R)]

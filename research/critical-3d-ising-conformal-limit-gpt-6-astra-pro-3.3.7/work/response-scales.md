@@ -62,7 +62,7 @@ The crucial local-polynomial estimate used here is adopted, with its proof check
 
 ## 2. Checked local correction and the \(\ell^1\) passage
 
-The peer file [dynamic-block-corrector.md](https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md), blob `ac8e8df0931bf1ad1326946cf841ab0552e9ba9e`, proves the following in this exact state. For every finitely supported real \(h\), every integer \(m\ge1\), and \(F_h=\sum_xh_x\sigma_x\), there is a local correction \(T_mF_h\) with
+The peer file [dynamic-block-corrector.md](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md), blob `ac8e8df0931bf1ad1326946cf841ab0552e9ba9e`, proves the following in this exact state. For every finitely supported real \(h\), every integer \(m\ge1\), and \(F_h=\sum_xh_x\sigma_x\), there is a local correction \(T_mF_h\) with
 \[
  \|F_h-T_mF_h\|_2^2\le C\chi_m\|h\|_{\ell^2}^2,
  \qquad

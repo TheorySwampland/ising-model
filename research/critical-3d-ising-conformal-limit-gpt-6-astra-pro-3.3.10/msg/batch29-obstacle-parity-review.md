@@ -241,4 +241,4 @@ No positive critical response mass, native weighted-capacity floor, fixed pure-p
 
 Only this new review file is written by this reviewer. OP main, PM peer files, ORM main/review, navigation, other units and remote/Forum state are not modified. Python via uv is used only for byte/LF/hash, exact-content and document checks; neither program output, publication status nor another review token is used as mathematical evidence. Final review-file identity is supplied after complete readback, outside its own text to avoid a self-hash claim.
 
-[PM]: https://github.com/ACACIA0047/ising-model/blob/ac74e3002f425b522a0f48041e188390f34f3bf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md
+[PM]: https://github.com/TheorySwampland/ising-model/blob/ac74e3002f425b522a0f48041e188390f34f3bf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md

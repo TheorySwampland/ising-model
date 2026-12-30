@@ -13,12 +13,12 @@ The full component history is approximately exchangeable on this scale; its comp
 
 ## 1. The Green-source reading and a method boundary
 
-The following peer files were read in full through the GitHub plugin at [034ce36d67131b45cf5e7a38ae7e2df74ee69a1e](https://github.com/ACACIA0047/ising-model/tree/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e). Exact scratch copies were checked against their Git blobs.
+The following peer files were read in full through the GitHub plugin at [034ce36d67131b45cf5e7a38ae7e2df74ee69a1e](https://github.com/TheorySwampland/ising-model/tree/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e). Exact scratch copies were checked against their Git blobs.
 
 | File in unit 3.3.3 | Git blob | Reading and reconstruction |
 | --- | --- | --- |
-| [green-source-budget.md](https://github.com/ACACIA0047/ising-model/blob/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/green-source-budget.md) | 28d98ffdbae0e5bd92e02c5e2148ced24a48e045 | All 309 lines, GP1–GP31 |
-| [review-green-source-budget.md](https://github.com/ACACIA0047/ising-model/blob/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-green-source-budget.md) | eb1f4a9929d0085a9354173299141f70644e89ad | All 154 lines, including source and method limitations |
+| [green-source-budget.md](https://github.com/TheorySwampland/ising-model/blob/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/green-source-budget.md) | 28d98ffdbae0e5bd92e02c5e2148ced24a48e045 | All 309 lines, GP1–GP31 |
+| [review-green-source-budget.md](https://github.com/TheorySwampland/ising-model/blob/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-green-source-budget.md) | eb1f4a9929d0085a9354173299141f70644e89ad | All 154 lines, including source and method limitations |
 
 The actual susceptibility refinement is consistent with the inherited B/DF interfaces. With \(r_R=\chi_R/R^2\), the full-bond and mixed point bounds acquire factors \(r_R^2\) and \(r_R\), respectively; the normal primitive obeys \(|\langle a,T^Rb_e\rangle|\le C\chi_R R^{-7/2}\). The MMS endpoint substitution, uniform comparison \(\chi_S\le C(S/R)^3\chi_R\), and the convergent normal sum \(\sum_n(n+1)(R+n+1)^{-5/2}\) were reconstructed. The historical native-space cutoff and HQ proofs are imported interfaces, not freshly audited in their entirety here.
 

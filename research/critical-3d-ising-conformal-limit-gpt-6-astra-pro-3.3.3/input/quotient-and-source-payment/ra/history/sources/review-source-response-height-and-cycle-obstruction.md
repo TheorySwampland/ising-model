@@ -1,6 +1,6 @@
 # Independent review of source response height and the cycle obstruction
 
-> Adopted in Ising 3.3.3 batch 86. This is the exact frozen 336-LF independent review with this two-line banner added; removing published LF3–4 recovers its original bytes. The original critical height and non-Gaussian conformal-limit goals remain open. [Author manuscript](source-response-height-and-cycle-obstruction.md) · [Provenance](../input/response-height-cycle-source-audit.md).
+> Adopted in Ising 3.3.3 batch 86. This is the exact frozen 336-LF independent review with this two-line banner added; removing published LF3–4 recovers its original bytes. The original critical height and non-Gaussian conformal-limit goals remain open. [Author manuscript](source-response-height-and-cycle-obstruction.md) · [Provenance](../../../../response-height-cycle-source-audit.md).
 
 2026-10-08 UTC. **Ising 3.3.3.** Reviewer: **review_native_initial_cost**. Reviewed author: **current_six_degree_continuation**.
 
@@ -326,13 +326,13 @@ The independent original-law prefix derivation, the finite scalar/conditional-ex
 
 This review and its three companion metadata objects are to be persisted only as four new orphan blobs after storing their exact complete strings. Full-string readback and the four independent identities are required. No repository path, tree, commit, ref, peer file or Forum message is changed.
 
-[RHC]: https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/17187ce4ebd98dd2f38217d7ebe571b1dffecb20
-[SP]: https://github.com/ACACIA0047/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md
-[SE]: https://github.com/ACACIA0047/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-two-color-source-extinction.md
-[KS]: https://github.com/ACACIA0047/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md
-[XC]: https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/b969cab94f66755a9c9ccb0e8ac2c3528c541c82
-[ME]: https://github.com/ACACIA0047/ising-model/blob/ab21816fcb5a6f2c9b21cb491057806e7345d060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-marked-extinction-localization.md
-[FI]: https://github.com/ACACIA0047/ising-model/blob/ab21816fcb5a6f2c9b21cb491057806e7345d060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-finite-island-retention.md
-[SH]: https://github.com/ACACIA0047/ising-model/blob/2f7d2bc576685074d4002ebfeace05434dacd59c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/source-extinction-sq-horizon.md
-[ES]: https://github.com/ACACIA0047/ising-model/blob/2f7d2bc576685074d4002ebfeace05434dacd59c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/source-extinction-pairing-separation.md
-[TI]: https://github.com/ACACIA0047/ising-model/blob/2f7d2bc576685074d4002ebfeace05434dacd59c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/trajectory-information-source-gap.md
+[RHC]: https://api.github.com/repos/TheorySwampland/ising-model/git/blobs/17187ce4ebd98dd2f38217d7ebe571b1dffecb20
+[SP]: https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md
+[SE]: https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-two-color-source-extinction.md
+[KS]: https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md
+[XC]: https://api.github.com/repos/TheorySwampland/ising-model/git/blobs/b969cab94f66755a9c9ccb0e8ac2c3528c541c82
+[ME]: https://github.com/TheorySwampland/ising-model/blob/ab21816fcb5a6f2c9b21cb491057806e7345d060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-marked-extinction-localization.md
+[FI]: https://github.com/TheorySwampland/ising-model/blob/ab21816fcb5a6f2c9b21cb491057806e7345d060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-finite-island-retention.md
+[SH]: https://github.com/TheorySwampland/ising-model/blob/2f7d2bc576685074d4002ebfeace05434dacd59c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/source-extinction-sq-horizon.md
+[ES]: https://github.com/TheorySwampland/ising-model/blob/2f7d2bc576685074d4002ebfeace05434dacd59c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/source-extinction-pairing-separation.md
+[TI]: https://github.com/TheorySwampland/ising-model/blob/2f7d2bc576685074d4002ebfeace05434dacd59c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/trajectory-information-source-gap.md

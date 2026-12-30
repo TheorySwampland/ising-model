@@ -9,14 +9,14 @@ Ising 3.3.3 · 2026-10-09 UTC。采用 [CGP-v2](../work/completed-geometry-and-p
 | 新结论 | 真实合同 | 尚未支付的部分 |
 |:--|:--|:--|
 | CGP4–7：全程几何转移 | 原实际完成测度保留固定宏观盒与完整 Gaussian 查询时钟；正总质量假设下保留固定正质量 | 不把终末掩码称为可预测测试；不更换继续实验 |
-| CGP11–12：射线上界的平均费用发散 | [P40 ST 的指定单射线上界](https://github.com/ACACIA0047/ising-model/blob/c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sliced-active-ray-cost.md) 在同一正质量完成测度下费用至少为常数乘 \(R^2\lambda_R\) | 只排除这一充分支付证书；真实协方差费用仍可更小 |
+| CGP11–12：射线上界的平均费用发散 | [P40 ST 的指定单射线上界](https://github.com/TheorySwampland/ising-model/blob/c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sliced-active-ray-cost.md) 在同一正质量完成测度下费用至少为常数乘 \(R^2\lambda_R\) | 只排除这一充分支付证书；真实协方差费用仍可更小 |
 | CGP14–15：真实 plus-pin 混合 | 精确写出单边删除对物理单自旋条件均值的有限差分，包括源扇区权和混合协方差 | 不由一个绝对 parity 差得到正自旋重叠；不作自适应临界 pin 极限 |
 
 新稿作者为 native_query_intake，完整非作者审查者为 review_native_initial_cost。审查逐式覆盖 CGP1–15 及全部未编号论证；v2 **PASS，未结必修 0**。v1 的局部有限图定义有一项需澄清：连通性和非桥性必须针对严格正、有限耦合边的支撑图。作者另冻 v2，只改主稿 LF142 的一处文字；全部公式与其余字节不变。v1、两版来源账以及审稿原件均完整保留于[六件冻结档案](../input/completed-geometry-intake/frozen-manuscripts.json)。
 
 ## 2. 从原终末损失得到整个查询轨迹的控制
 
-保持原生成对先验、原两电流、独立目标对先验及全 Gaussian 源。写 \(\beta\) 为原 NS 自然完成的记录，\(\mu_R\) 为其原分布。用 [OC 的真实回答损失](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md) 定义
+保持原生成对先验、原两电流、独立目标对先验及全 Gaussian 源。写 \(\beta\) 为原 NS 自然完成的记录，\(\mu_R\) 为其原分布。用 [OC 的真实回答损失](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md) 定义
 \[
  h_\beta(x,y,k)
  =\mathbf1_{\{k<\nu\}}\mathbf1_{\mathcal G_k}(L_k-L_{k+1}),
@@ -49,7 +49,7 @@ Ising 3.3.3 · 2026-10-09 UTC。采用 [CGP-v2](../work/completed-geometry-and-p
 
 ## 3. 单条未删射线支付为何不足
 
-[P40 OT](https://github.com/ACACIA0047/ising-model/blob/c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-completed-label-odd-trial.md) 已给出合法的终末奇自旋试验：在同一个 \(\beta\) 内平均实际损失标签，得到概率 \(p_\beta\)，保留 \(1/j_\beta\) 与两个真实残余源重叠分母。其真实费用记为 \(C_\beta\)，得分为 \(C_\beta^{-1}\)。
+[P40 OT](https://github.com/TheorySwampland/ising-model/blob/c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-completed-label-odd-trial.md) 已给出合法的终末奇自旋试验：在同一个 \(\beta\) 内平均实际损失标签，得到概率 \(p_\beta\)，保留 \(1/j_\beta\) 与两个真实残余源重叠分母。其真实费用记为 \(C_\beta\)，得分为 \(C_\beta^{-1}\)。
 
 ST 从每个切片选取一个带未删外向射线的实际 active 顶点。仅沿这条射线给出的重叠下界 \(s_\beta(n)\le(1-t)^{-1}\) 产生费用上界
 \[

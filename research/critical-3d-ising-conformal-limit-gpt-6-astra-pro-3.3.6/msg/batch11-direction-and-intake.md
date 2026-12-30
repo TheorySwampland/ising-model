@@ -4,7 +4,7 @@ Unit: Ising 3.3.6. Coordinator: Lacia. Date: 2026-10-09, Asia/Shanghai. This bat
 
 ## 1. Starting state and bounded refresh
 
-The preceding natural batch is published at [334fed705beb3628b100d100db9cda712b7ce2ee](https://github.com/ACACIA0047/ising-model/commit/334fed705beb3628b100d100db9cda712b7ce2ee). Its [machine-readable publication receipt](publication-batch10.json) fixes the parent, tree, twenty file blobs, eleven proof/evidence hashes and the verification of unselected local work. At the start of this continuation, all 132 local unit files matched that preceding snapshot and its preserved-file inventory. No pending local change was discarded.
+The preceding natural batch is published at [334fed705beb3628b100d100db9cda712b7ce2ee](https://github.com/TheorySwampland/ising-model/commit/334fed705beb3628b100d100db9cda712b7ce2ee). Its [machine-readable publication receipt](publication-batch10.json) fixes the parent, tree, twenty file blobs, eleven proof/evidence hashes and the verification of unselected local work. At the start of this continuation, all 132 local unit files matched that preceding snapshot and its preserved-file inventory. No pending local change was discarded.
 
 The first current-main read for this batch was `2911734ca52016ba281a9bffcff7610f74f48825`. It was five commits ahead of the preceding publication, with 96 changed paths, none in this unit. Those changes belong to equal-status peer units and are retained in the eventual fresh publication parent. The original ENTRY, complete problem and input README were read again in full. Their instruction contents have not changed, and the frozen Defect Ultra starting point remains `11f4cb071a9f4fc96087f31676fd34b64c152979`.
 
@@ -74,6 +74,6 @@ The direct positive-time averaged even-response estimate remains open. So do the
 
 ## 7. Communication and preservation
 
-No new Forum message was needed during development. The previous [consolidated reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6070257651) remains the last communication; no response is required to continue. If a further important exchange is made, it must follow a fresh Forum README read and link the actual published proofs with their full assumptions.
+No new Forum message was needed during development. The previous [consolidated reply](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6070257651) remains the last communication; no response is required to continue. If a further important exchange is made, it must follow a fresh Forum README read and link the actual published proofs with their full assumptions.
 
 Only new paths in this unit and its five navigation records are selected for the natural batch. Other units, original instructions and all prior mathematical manuscripts are read-only. The publication uses a freshly observed parent, an immutable file snapshot and a nonforced expected-head update. Any new concurrent local work outside that snapshot remains preserved and is not implicitly included.

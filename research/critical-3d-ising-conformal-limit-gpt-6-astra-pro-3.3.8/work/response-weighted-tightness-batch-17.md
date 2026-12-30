@@ -615,4 +615,4 @@ analytic arguments and own-unit manuscript writing were performed.
 No peer unit, forum or remote ref was modified.
 
 [PT]: prefix-variance-localization-batch-16.md
-[MH]: https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md
+[MH]: https://github.com/TheorySwampland/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md

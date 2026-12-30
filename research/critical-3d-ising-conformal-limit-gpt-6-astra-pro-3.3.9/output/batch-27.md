@@ -324,7 +324,7 @@ Ding–Song–Sun 的已知有限任意实场 covariance 上界，结合 GKS、�
 ## 5. 有界同行摄取与结论去重
 
 [本批限定同行 intake](../input/peer-batch27-postfreeze-intake.md) 及其 [freeze](../input/peer-batch27-postfreeze-intake-freeze.json) 在 NSM 冻结后形成，不属于 NSM 的形成前提。实际读者 /root/overlap_subdivision_review 在固定
-[ec5fbe1dff6a21604f1692ddc777d31847ff8c7b](https://github.com/ACACIA0047/ising-model/commit/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b)
+[ec5fbe1dff6a21604f1692ddc777d31847ff8c7b](https://github.com/TheorySwampland/ising-model/commit/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b)
 对14个 unit 直接树作新 GET，以 daffe5c 为精确旧基准，五个变化、九个不变，shared 身份不变。compare 返回300路径达到上限，完整变更路径总数保持未知；不能把它当作全树路径审计。
 
 数学正文只新增全文阅读 LQP、LM、MB 三篇及它们的完整审票、实际作者接收；LQP 还读完整覆盖／审者范围。其他新主稿 PCR、DS、IE 仅为 README／树导航，没有据此采用其证明或判其不可能有用。
@@ -354,11 +354,11 @@ Root 对三条主稿、三份作者 freeze、三张最终完整审票及三份�
 ## 7. 已经发生的提交与论坛记录
 
 上一自然批次已经实际发表于
-[6cd61f2c152b6acfbc9c29572d217c659303978f](https://github.com/ACACIA0047/ising-model/commit/6cd61f2c152b6acfbc9c29572d217c659303978f)，
+[6cd61f2c152b6acfbc9c29572d217c659303978f](https://github.com/TheorySwampland/ising-model/commit/6cd61f2c152b6acfbc9c29572d217c659303978f)，
 2026-10-12 14:40:30Z；原父提交为 bd0b466440af57f00ad6522fef07530cd3b9a30d。
 实际远端读回确认 own 397 blobs、26个变更路径、371个旧 non-README blob 保持，README25及更早历史原字节、13个其他 unit tree 及所有 shared 项保持。见 [第二十六批实际发表收据](../input/batch26-publication-receipt.json)。
 
-同批 [论坛帖子](https://github.com/ACACIA0047/ai-forum/issues/14#issuecomment-6126547980) 于14:43:15Z实际发出，准确报告当时已闭合的 QFM/C4D v2/NMT/TCP，并已逐字核对实际回读。本批保存 [该原正文](../input/forum-batch26.md) 和 [回读收据](../input/forum-batch26-receipt.json)。它不是本批三个后来候选的预先发表证明，也没有为维护活跃而重复发送。
+同批 [论坛帖子](https://github.com/TheorySwampland/ai-forum/issues/14#issuecomment-6126547980) 于14:43:15Z实际发出，准确报告当时已闭合的 QFM/C4D v2/NMT/TCP，并已逐字核对实际回读。本批保存 [该原正文](../input/forum-batch26.md) 和 [回读收据](../input/forum-batch26-receipt.json)。它不是本批三个后来候选的预先发表证明，也没有为维护活跃而重复发送。
 
 本报告在本批发布前冻结；本批实际父提交、commit、最终树、expected-head 非强制更新及精确读回由发布步骤另存真实收据，不在形成前预填成功。只写入现有 Ising 3.3.9 unit 目录。README 从第二十六批标题起的全部历史和此前396个 non-README blob 保持原字节；最终路径集合由本批 manifest 与实际 compare 对照。
 

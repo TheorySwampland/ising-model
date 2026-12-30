@@ -5,7 +5,7 @@
 ## 1. Actual commit and branch update
 
 - Repository: https://github.com/ACACIA0047/ising-model ; branch: main.
-- Published commit: [0aa64e97b619f37d2c46372690aae2ee7eb39977](https://github.com/ACACIA0047/ising-model/commit/0aa64e97b619f37d2c46372690aae2ee7eb39977).
+- Published commit: [0aa64e97b619f37d2c46372690aae2ee7eb39977](https://github.com/TheorySwampland/ising-model/commit/0aa64e97b619f37d2c46372690aae2ee7eb39977).
 - Actual commit timestamp: **2026-10-12T21:32:14Z**, equivalently Beijing2026-10-13 05:32:14.
 - Actual parent: **d58ae26b836d28c8f5928c2770705423856a6b58**, timestamp21:21:22Z. Its message describes Ising3.3.6 batch35 source-archive pagination; only this commit metadata was read for publication, not its scientific/source contents.
 - Root tree: **1ccb04c94c2847acea7593a2c108c9ef1cc39c1e**; research tree: **32735ba0244503fefdb05789b9d2451ad6c57b85**.

@@ -405,8 +405,8 @@ claim of a whole-file body read or full peer review.
 
 | Immutable source | Whole-file Git blob | Actual new ranges |
 |---|---|---|
-| [SP at 63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md) | eb56daf5ed8006712e83bbf71421c4c724e27535 | 1--280 and 475--677 |
-| [HV at e2b23524f92a8807ac1993f75d6ca8f174e81fa8](https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-variance-loss.md) | 51bce2bea74aff7f97f0d4ef39ef51636bcf4d54 | 315--550, then 1--240 |
+| [SP at 63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md) | eb56daf5ed8006712e83bbf71421c4c724e27535 | 1--280 and 475--677 |
+| [HV at e2b23524f92a8807ac1993f75d6ca8f174e81fa8](https://github.com/TheorySwampland/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-variance-loss.md) | 51bce2bea74aff7f97f0d4ef39ef51636bcf4d54 | 315--550, then 1--240 |
 
 SP3 fixes the all-query original kernel and empty diagonal;
 SP5--SP6 explicitly adopt HC proper completion with bounded

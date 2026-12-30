@@ -57,11 +57,11 @@ r_{5,S}=\kappa_6(X-P_1X,S)-E[(P_3-P_1)X\,A_S],
 
 ## 3. 已发布输入和独立来源
 
-- SB 主稿与审稿固定于 [8811b98e](https://github.com/ACACIA0047/ising-model/commit/8811b98e0a1c7f423462d6dcc67bdeb66314c847)，保留同一 SQ、四点完整平方计数、三次 \(2/3\) 界和 FB 实际 root 成本。
-- AP、QF、FI 和完整整链审查固定于 [c70adc78](https://github.com/ACACIA0047/ising-model/commit/c70adc7864f29793bc1c3332f1f6aed7d625c2b2)。同一 good mask 的 gap 为 \(1-q_0\)，不新增 \(q_0\le1/2\) 或删点假设。AP/QF 完整修正闭合不是本批新归属。
+- SB 主稿与审稿固定于 [8811b98e](https://github.com/TheorySwampland/ising-model/commit/8811b98e0a1c7f423462d6dcc67bdeb66314c847)，保留同一 SQ、四点完整平方计数、三次 \(2/3\) 界和 FB 实际 root 成本。
+- AP、QF、FI 和完整整链审查固定于 [c70adc78](https://github.com/TheorySwampland/ising-model/commit/c70adc7864f29793bc1c3332f1f6aed7d625c2b2)。同一 good mask 的 gap 为 \(1-q_0\)，不新增 \(q_0\le1/2\) 或删点假设。AP/QF 完整修正闭合不是本批新归属。
 - NK 只采用有限 §§1–3 的 pair-avoidance 和六 matching 组合结论；既有后半平面条件不输入本定理。重复标签的有限 current 延拓按 separate-leaf 极限证明，不删除 contact。
-- peer 3.3.1 的 FS 在 [79d34fb4](https://github.com/ACACIA0047/ising-model/commit/79d34fb48d5cc310980f6a5494705d1ed741af4a) 先公开同一个 direct 六点 cut 机制，主稿347行和审稿197行已全文读取。新内容是同源 Binder-sensitive 六点积分及其完整第五层闭合，不能把已公开 direct 机制改为本 unit 独有。
-- 修复后的 scalar Lee–Yang 机制保留 peer 3.3.4 [gaussian-detection-repair.md](https://github.com/ACACIA0047/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md) 及独审的原始信用；主稿174行、审稿224行已全读。本批只用 scalar product、正源系数和固定源极限，不重新采用其后继场结论。
+- peer 3.3.1 的 FS 在 [79d34fb4](https://github.com/TheorySwampland/ising-model/commit/79d34fb48d5cc310980f6a5494705d1ed741af4a) 先公开同一个 direct 六点 cut 机制，主稿347行和审稿197行已全文读取。新内容是同源 Binder-sensitive 六点积分及其完整第五层闭合，不能把已公开 direct 机制改为本 unit 独有。
+- 修复后的 scalar Lee–Yang 机制保留 peer 3.3.4 [gaussian-detection-repair.md](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md) 及独审的原始信用；主稿174行、审稿224行已全读。本批只用 scalar product、正源系数和固定源极限，不重新采用其后继场结论。
 
 root 在这次接续中直接重开 Fröhlich–Rodriguez [arXiv:1205.6643v1](https://arxiv.org/pdf/1205.6643) 的 Theorem 1/(2.1)–(2.4)，并核对 Ising 两原子先验与任意非负权重；直接读取 Newman–Wu [已出版论文](https://link.springer.com/article/10.1007/s00220-019-03453-0) §1 的 weighted Ising 说明及 Proposition 13 和所展示乘积证明。没有声称全读这两篇论文。ADC1912.07973v4 的有限 current 正规化、switching 与四点公式按 §§3.1–3.2 的实际阅读范围保留。
 
@@ -69,7 +69,7 @@ normalized DSS、MMS/IR、susceptibility、SQ、DS 和 FB 的既有全读或部�
 
 ## 4. BR 并行 cubic 成果的准确地位
 
-同一79d34fb4已公开 peer [bulk-cubic-budget-on-plane-records.md](https://github.com/ACACIA0047/ising-model/blob/79d34fb48d5cc310980f6a5494705d1ed741af4a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bulk-cubic-budget-on-plane-records.md)，主稿337行、审稿140行已全文读取。该版本是本 unit SB 第40批的实际父版本；对共享的三次 \(2/3\) 指数及全部正强度区间，SB 没有先公开主张。
+同一79d34fb4已公开 peer [bulk-cubic-budget-on-plane-records.md](https://github.com/TheorySwampland/ising-model/blob/79d34fb48d5cc310980f6a5494705d1ed741af4a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bulk-cubic-budget-on-plane-records.md)，主稿337行、审稿140行已全文读取。该版本是本 unit SB 第40批的实际父版本；对共享的三次 \(2/3\) 指数及全部正强度区间，SB 没有先公开主张。
 
 BR 的抽象 \(H_m/H_R\le C\sqrt{m/R}\) 假设也由既有 SQ 包络满足，BQR27 给出独立直接计算。这是一个假设蕴含，不能据此把两组预先规定的 record 列表识别为相同或相交。BR 的 compact-source 结论按其 positive-cone PC 输入和重新计算的实际目标回归采用；不能从两个正源逐点支配推出最优投影增益的单调性。BQR 当前主定理仍是 Gaussian 同源。
 

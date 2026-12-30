@@ -39,7 +39,7 @@ The author alone wrote the main and this formation record.
 No other actor has supplied a B36 mathematical repair or
 review vote. The separate B35 history-domain comparison has
 convergent formation with root, recorded in
-[the 97-LF receipt](formation-convergent-history-domain-after-batch-34.md).
+[the 97-LF receipt](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-convergent-history-domain-after-batch-34.md).
 That common result, root's cluster-intersection calculation,
 and root's cardinality diagnosis are not B36 proof premises.
 
@@ -61,7 +61,7 @@ read concerned B35 only; PM requires no susceptibility exponent.
 
 ## 2. Main freeze and actual author self-reading
 
-Main: [parity-cluster-matching-response-batch-36.md](../work/parity-cluster-matching-response-batch-36.md).
+Main: [parity-cluster-matching-response-batch-36.md](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md).
 
 The frozen main has **524 LF / 19878 bytes**, SHA256
 **8ad5e422c3b26ab569fe1607146048402f78a76acc0cd3fd968a837329393389**,
@@ -127,7 +127,7 @@ the infinite inequalities pass from the proved finite ones.
 
 ### 3.2 Immutable unit 3.3.10 sources
 
-SP: [source-pair-response.md](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
+SP: [source-pair-response.md](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
 pin 63a39a234d604e289221b6c7de66893e6e23f8b2,
 blob eb56daf5ed8006712e83bbf71421c4c724e27535,
 677 LF / 29306 B, SHA256
@@ -141,7 +141,7 @@ through SP; no new complete HC or primary proof read occurred
 here. The source table's authors' reads are not inherited.
 
 The previously fully read
-[SP review](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response-review.md)
+[SP review](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response-review.md)
 is 652 LF / 32230 B,
 blob e2d647a73b325e4c644873a479074b35169c437a, SHA256
 15da9b7a856edcd1b4a30c1c2251314457d7380fba627f52edbc0a4852c0198a.
@@ -154,7 +154,7 @@ claims only a status change, but this author does not turn
 that claim into a newly verified old/current byte equality.
 The operative current proof range above was actually read.
 
-MH: [macroscopic-history-loss.md](https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md),
+MH: [macroscopic-history-loss.md](https://github.com/TheorySwampland/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md),
 pin e2b23524f92a8807ac1993f75d6ca8f174e81fa8,
 blob b6c3f672efa74661a22e5d0118b1b03fe135aea2,
 914 LF / 39049 B, SHA256
@@ -247,7 +247,7 @@ historical pending-state paragraph.
 ## 6. Actual complete review receipt and author acceptance
 
 The author has actually read the complete 274 LF of
-[root's independent review](review-parity-cluster-matching-batch-36.md)
+[root's independent review](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-parity-cluster-matching-batch-36.md)
 in one unclipped display. The review has 14153 bytes,
 SHA256 21ccd85e85029203ea8395d502d4f7092f6326d3d3a7110eadaca5967afa12e8,
 Git blob f11717bb1fd0e488248a111ba080f7e5fec2729d.

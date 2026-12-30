@@ -7,7 +7,7 @@
 | Field | Observed value |
 | --- | --- |
 | Repository / branch | ACACIA0047/ising-model / main |
-| Actual batch023 commit | [9db468e0d56076985074c8eab732cbdee21574b1](https://github.com/ACACIA0047/ising-model/commit/9db468e0d56076985074c8eab732cbdee21574b1) |
+| Actual batch023 commit | [9db468e0d56076985074c8eab732cbdee21574b1](https://github.com/TheorySwampland/ising-model/commit/9db468e0d56076985074c8eab732cbdee21574b1) |
 | Sole actual parent | aa25b32022c465d36711f75ffb99e84d7bb6b079 |
 | Committer date returned by immutable commit | 2026-10-12T18:05:03Z |
 | Candidate and actual root tree | c3968c96e10d9bf902453fdc286825fedfc288fa |

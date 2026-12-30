@@ -50,7 +50,7 @@ ED^4/V^2\le6r_I^2\min\{1+t,\Theta_I\}.
 
 ## 来源、实际阅读和去重
 
-主要实际来源为本 unit 已发表 [LFR 主稿](https://github.com/ACACIA0047/ising-model/blob/928423da5c2ec02244bc697da4fb1ff38cce76a1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/log-free-fourth-moments-and-near-critical-windows.md) 与 [RS 报告的 LI 段](https://github.com/ACACIA0047/ising-model/blob/928423da5c2ec02244bc697da4fb1ff38cce76a1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-ising-regression-boundaries-2026-10-09.md)。
+主要实际来源为本 unit 已发表 [LFR 主稿](https://github.com/TheorySwampland/ising-model/blob/928423da5c2ec02244bc697da4fb1ff38cce76a1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/log-free-fourth-moments-and-near-critical-windows.md) 与 [RS 报告的 LI 段](https://github.com/TheorySwampland/ising-model/blob/928423da5c2ec02244bc697da4fb1ff38cce76a1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-ising-regression-boundaries-2026-10-09.md)。
 
 本次 root 完整重读 LFR 原稿241 LF（blob 3b6395192e8c877e6a3e83313a63315b73099158，SHA256 b4b515caffe2a3f4b8f232dad357d86d490b33dc361b178a736655272d350580），以及 RS 报告选段131–183 LF（blob 9be186e078c132630f85b7101ff4e432e42875cd，SHA256 b45f0e6ac8900ad3d774a76b794c6fbb569d4369f5b9e03f282b1cfd01ad8b88）；不把完整取回或 native 的六件全文阅读算成 root 新读。先前 LFR 作者／审稿四原件的完整阅读保留其历史记录，不新增审票。当前 canonical LFR 为 b6228d64033604b2784212071e0da7997999467b；原稿在同一实际完整树有精确归档路径，见本批来源表。
 

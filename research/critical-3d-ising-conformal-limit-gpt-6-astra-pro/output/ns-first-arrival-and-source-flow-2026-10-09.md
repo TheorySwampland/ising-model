@@ -4,7 +4,7 @@ Ising 3.3.1，2026-10-09 UTC。本批接续 P40 的直接平均费用计算。�
 
 完整的新独立非作者审阅已通过其明确的有界结论：FT247／台账238 LF、RI246／台账316 LF 均全读，新审稿250 LF、JSON1128 LF，包含25组解析检查，未要求数学修订。Root 也全文读取两稿、两份台账及完整新审稿，属于作者侧，不计独立票。此 PASS 不包含尚未支付的实际平均上界。
 
-本批只读基线为 main [c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff](https://github.com/ACACIA0047/ising-model/commit/c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff)。入库前再次核对 main [96ba7624f113684ccb593facf70e3261f019304d](https://github.com/ACACIA0047/ising-model/commit/96ba7624f113684ccb593facf70e3261f019304d)，本 unit 的1,340个 canonical 文件仍与 P40 回执精确一致；相对该回执，其他 unit 已有431项文件变化。本批实际发布仍从届时最新实际 parent 接续，只更新本 unit，保留并发变化，不假定旧会话有未发布成果。
+本批只读基线为 main [c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff](https://github.com/TheorySwampland/ising-model/commit/c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff)。入库前再次核对 main [96ba7624f113684ccb593facf70e3261f019304d](https://github.com/TheorySwampland/ising-model/commit/96ba7624f113684ccb593facf70e3261f019304d)，本 unit 的1,340个 canonical 文件仍与 P40 回执精确一致；相对该回执，其他 unit 已有431项文件变化。本批实际发布仍从届时最新实际 parent 接续，只更新本 unit，保留并发变化，不假定旧会话有未发布成果。
 
 ## 1. 本批采用的两个精确展开
 
@@ -259,7 +259,7 @@ W_k^{\rm match}
 
 唯一 challenger 方向测试了既有 mixed-source contact tail 能否控制 SM11 的同一支持混合积。源移动后仍留下固定整数计数下的第二个源似然条件均值；已有一次加权尾界、straight-support 或低分支矩界没有给出本次所需的 dense 条件混合积和去截断控制。粗 bin 的正规化界也没有消去整数参考概率或 overflow 内部的条件 KL。该尝试到这里停止，原参考 `q`、未归一化子测度与次序不变。这些有界检查没有新增付款，也不是对原始临界模型的否证。
 
-最后只读核对了 main `96ba7624f113684ccb593facf70e3261f019304d` 中 Ising 3.3.4 的[batch-31 导航报告](https://github.com/ACACIA0047/ising-model/blob/96ba7624f113684ccb593facf70e3261f019304d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-31.md)。其接近结果仍保留源平方、历史折扣或非最大共同核的幸存密度；报告 §15 继续列出无折扣长历史费用的缺口。Root 实际选读该报告 LF116–244、380–411 及 ENTRY LF1–15；受托者的五份导航选段、准确版本和未读的 BK／PV 底稿身份另存台账。没有将报告层声明算作新的完整证明采用，也没有假定另行审稿中的后继工作已完成。该旧报告中 OT 的作者阶段文字按时间理解，本 unit 的后续 P40 独审和发布另有记录，peer 原文不改。
+最后只读核对了 main `96ba7624f113684ccb593facf70e3261f019304d` 中 Ising 3.3.4 的[batch-31 导航报告](https://github.com/TheorySwampland/ising-model/blob/96ba7624f113684ccb593facf70e3261f019304d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-31.md)。其接近结果仍保留源平方、历史折扣或非最大共同核的幸存密度；报告 §15 继续列出无折扣长历史费用的缺口。Root 实际选读该报告 LF116–244、380–411 及 ENTRY LF1–15；受托者的五份导航选段、准确版本和未读的 BK／PV 底稿身份另存台账。没有将报告层声明算作新的完整证明采用，也没有假定另行审稿中的后继工作已完成。该旧报告中 OT 的作者阶段文字按时间理解，本 unit 的后续 P40 独审和发布另有记录，peer 原文不改。
 
 ## 8. 审阅、来源和发布核验
 
@@ -269,7 +269,7 @@ W_k^{\rm match}
 
 ### 已发生的内容提交与完整回读
 
-内容提交 [0509fb0011fe779dcb2dad24a3ed54d0aad4c737](https://github.com/ACACIA0047/ising-model/commit/0509fb0011fe779dcb2dad24a3ed54d0aad4c737) 已于 2026-10-09T05:58:05Z 使用最新实际 parent 96ba7624f113684ccb593facf70e3261f019304d、expected-head 和 force:false 成功更新远端 main；tree 为 b1ef1584807879d8b004e1b1c45d6200964c9636。随后于 2026-10-09 05:58:37 UTC 完成不可变回读。
+内容提交 [0509fb0011fe779dcb2dad24a3ed54d0aad4c737](https://github.com/TheorySwampland/ising-model/commit/0509fb0011fe779dcb2dad24a3ed54d0aad4c737) 已于 2026-10-09T05:58:05Z 使用最新实际 parent 96ba7624f113684ccb593facf70e3261f019304d、expected-head 和 force:false 成功更新远端 main；tree 为 b1ef1584807879d8b004e1b1c45d6200964c9636。随后于 2026-10-09 05:58:37 UTC 完成不可变回读。
 
 14 个变更文件的正文与 blob 全部精确匹配；新增9个，零删除，零范围外变化。完整父子 tree 的 SHA、type、mode 已逐项核对，差异精确限于本 unit 与必要祖先 tree。内容 parent 保留 P40 回执之后其他 unit 的 431 项文件变化。新 own subtree 为 d5df75fc6194cf24ff4a840220e1e1fbbc8331ae，1,349 个 canonical 文件重打包差异为零。
 

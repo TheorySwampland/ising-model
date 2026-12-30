@@ -64,13 +64,13 @@ radial heat transform.
 Two equal-status peer antecedents need explicit credit:
 
 - Unit 3.3.7,
-  [scale-density.md](https://github.com/ACACIA0047/ising-model/blob/b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/scale-density.md),
+  [scale-density.md](https://github.com/TheorySwampland/ising-model/blob/b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/scale-density.md),
   blob b0354a4e162e9373efef280f10a35c5fbd24708a, was read completely.
   Its Section 2 already proves the constant-one dyadic Gaussian susceptibility
   bound from the positive torus spectrum and Poisson summation; Section 3
   compares the actual Gaussian variance with that susceptibility.
 - Unit 3.3.5,
-  [growing-scale-defect-propagation.md](https://github.com/ACACIA0047/ising-model/blob/b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/growing-scale-defect-propagation.md),
+  [growing-scale-defect-propagation.md](https://github.com/TheorySwampland/ising-model/blob/b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/growing-scale-defect-propagation.md),
   blob 4e50b2a2418e11e5469f9fcc0b0396da0227aafa, Sections 1--2 and the
   beginning of Section 3 were read. GW4 already extends the constant-one bounds
   to every real dilation ratio, including \(V_g(bL)\le b^6 V_g(L)\).

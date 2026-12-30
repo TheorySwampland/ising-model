@@ -14,7 +14,7 @@ q(n)=G(ne_1),\qquad
 \chi_N=\sum_{|x|_\infty\leq N}G(x).
 \]
 
-The primary source is Aizenman–Duminil-Copin, [1912.07973v4, §5](https://arxiv.org/html/1912.07973v4#S5), [archived TeX](../input/arxiv/1912.07973v4/source/4D_triviality_June_2021_final.tex). Although the paper's main theorem concerns dimension four, Proposition 5.1, Proposition 5.3, the proof of Proposition 5.9, and Theorem 5.12 have the broader dimension scopes stated there. In particular, their nearest-neighbor Griffiths–Simon assumptions include three-dimensional Ising.
+The primary source is Aizenman–Duminil-Copin, [1912.07973v4, §5](https://arxiv.org/html/1912.07973v4#S5), [archived TeX](../input/arxiv/1912.07973v4/README.md). Although the paper's main theorem concerns dimension four, Proposition 5.1, Proposition 5.3, the proof of Proposition 5.9, and Theorem 5.12 have the broader dimension scopes stated there. In particular, their nearest-neighbor Griffiths–Simon assumptions include three-dimensional Ising.
 
 The displayed ratio in Proposition 5.9, equation (5.45), appears reciprocal to the ratio obtained by its proof: converting the proof's additive bound into a relative bound uses \(q(n)/q(dn)\), whereas the display has \(q(dn)/q(n)\). No conclusion here uses that displayed relative formula. The following direct argument uses only the positive spectral representation for finitely supported transverse tests and MMS reflections.
 

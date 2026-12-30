@@ -16,12 +16,12 @@ The seven dependency hashes in the manuscript match the current files:
 
 | Retained input | Checked SHA256 |
 |---|---|
-| [QB](../work/query-bridge.md) | a9f3af045f852f2c87d4365bc8604020bc201e51a20cce74cce7cc3c7be43bca |
-| [DL](../work/allocation-directional-laplace.md) | 8e8690fa3dfc5496ce5eb97654b798e385b3c59b439d2e2f49170484f985ef36 |
-| [LD](../work/low-dimensional-allocation-observation.md) | dbf46ddfff7b5d4b496f5cc8bcca1b26245a5cd292d33a255e0c8016f48c236c |
-| [LC](../work/batch10-logistic-source-covariance.md) | 2790daebf75a00e3621ee14eaf165ef44d1c224a680c0045a66d2f135fe9df97 |
-| [B10 spatial](../work/batch10-spatial-response-bridge.md) | 2248a84855dd6701be418bc702c27ccd382d76c7f1eec271f9d3fb4cc6df2ad3 |
-| [LF](../work/batch11-linear-forest-budget.md) | 109a26e0f3912989f2551167100f9eae3453a712ba91c834b52401774d028fd3 |
+| [QB](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md) | a9f3af045f852f2c87d4365bc8604020bc201e51a20cce74cce7cc3c7be43bca |
+| [DL](../../../../near-complete-posterior-continuation/own109-intake/sources/peer336/work/allocation-directional-laplace.md) | 8e8690fa3dfc5496ce5eb97654b798e385b3c59b439d2e2f49170484f985ef36 |
+| [LD](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/low-dimensional-allocation-observation.md) | dbf46ddfff7b5d4b496f5cc8bcca1b26245a5cd292d33a255e0c8016f48c236c |
+| [LC](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-logistic-source-covariance.md) | 2790daebf75a00e3621ee14eaf165ef44d1c224a680c0045a66d2f135fe9df97 |
+| [B10 spatial](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-spatial-response-bridge.md) | 2248a84855dd6701be418bc702c27ccd382d76c7f1eec271f9d3fb4cc6df2ad3 |
+| [LF](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-linear-forest-budget.md) | 109a26e0f3912989f2551167100f9eae3453a712ba91c834b52401774d028fd3 |
 | [GO](../work/batch11-spatial-global-observers.md) | ae91d66afb3af76438ad4ba5e76dfdab04c6bb6251fee23a99250deff8918081 |
 
 A spatial contributor supplied a separate read-only scope check of Section 3 and VO14 after the new manuscript froze. That check agreed with the critical finite-window, source-passage and GO5 restrictions. The complete reconstruction recorded here was performed by the thermal reviewer; the auxiliary scope check is not an additional independent review or another vote. No new external theorem, numerical scan or certificate is used in this review.

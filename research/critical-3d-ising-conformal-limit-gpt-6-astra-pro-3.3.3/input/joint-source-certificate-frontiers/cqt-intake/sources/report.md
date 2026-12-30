@@ -4,14 +4,14 @@
 
 ## 1. 原问题与本批位置
 
-原题要求对实际零场临界最近邻三维 Ising 自由态，找到固定的 $1/2<\Delta_\sigma<1$ 与正归一化常数，使固定纯幂场沿全部实网格收敛；同时证明全部 Schwartz 混合矩、非 Gaussian 性、题面指定的 OS／Euclidean／聚类与分离点光滑层级、两点归一化和完整 Möbius／SCT 协变。完整量词见 [原题](../input/problem.md)。本批没有缩减这些要求，也没有构造或假定一族真实 Binder 缺陷趋零的模型。
+原题要求对实际零场临界最近邻三维 Ising 自由态，找到固定的 $1/2<\Delta_\sigma<1$ 与正归一化常数，使固定纯幂场沿全部实网格收敛；同时证明全部 Schwartz 混合矩、非 Gaussian 性、题面指定的 OS／Euclidean／聚类与分离点光滑层级、两点归一化和完整 Möbius／SCT 协变。完整量词见 原题。本批没有缩减这些要求，也没有构造或假定一族真实 Binder 缺陷趋零的模型。
 
 本批解决的是较局部的真实法则接口：固定非零、非负、全可和源下，把完整分量恒等式、原 proper-Q nominal 查询的实际终止以及另抽自由自旋的传递放到同一个无限临界格点法则中。每个固定实数 Gaussian 宽度 R>0 均被涵盖。主稿、完整审查及全部冻结史分别为：
 
-- [CQT-v2 规范正文](../work/complete-proper-q-critical-records-and-terminal-transport.md)；
-- [完整非作者审查](../work/review-complete-proper-q-critical-records-and-terminal-transport.md)；
-- [作者 v1](../input/peer-audits/complete-proper-q-critical-records-2026-10-09/author/v1/complete-proper-q-critical-records-and-terminal-transport.md)、[原来源册](../input/peer-audits/complete-proper-q-critical-records-2026-10-09/author/v1/source-and-freeze.json)、[作者 v2](../input/peer-audits/complete-proper-q-critical-records-2026-10-09/author/v2/complete-proper-q-critical-records-and-terminal-transport.md)、[v2 修订记录](../input/peer-audits/complete-proper-q-critical-records-2026-10-09/author/v2/source-and-freeze-v2.json)；
-- [本批身份与读取范围](../input/complete-proper-q-critical-records/source-identities.json)。
+- CQT-v2 规范正文；
+- [完整非作者审查](../../../../work/review-complete-proper-q-critical-records-and-terminal-transport.md)；
+- [作者 v1](../../../peer-audits/complete-proper-q-critical-records-2026-10-09/author/v1/complete-proper-q-critical-records-and-terminal-transport.md)、[原来源册](../../../peer-audits/complete-proper-q-critical-records-2026-10-09/author/v1/source-and-freeze.json)、[作者 v2](../../../peer-audits/complete-proper-q-critical-records-2026-10-09/author/v2/complete-proper-q-critical-records-and-terminal-transport.md)、[v2 修订记录](../../../peer-audits/complete-proper-q-critical-records-2026-10-09/author/v2/source-and-freeze-v2.json)；
+- [本批身份与读取范围](../../../complete-proper-q-critical-records/source-identities.json)。
 
 ## 2. 三种原法则与完整分量等式
 
@@ -75,10 +75,10 @@ v1 的 CQT12 后有一项必要的文字／量纲澄清：A²𝓑(δ) 是除以 
 
 ## 6. 接续与实际发布记录
 
-冻结后的[终端来源补记](../input/complete-proper-q-critical-records/postfreeze-terminal-source-scope.md)还保留两项实际去重：IH2–8早已证明同一proper-Q有限stop；3.3.4 B39的QST与本稿全query fresh-spin补全重合，合计一个已付接口。B39 SFC进一步给固定有限deterministic Schwartz profiles的原√V尾补全，该项也不再列作此接口的缺口。CQT的完整K_*恒等式与完整整数分量／terminal联合TV是另行保留的范围。root亲自全文读完B39四件429 LF，另选读IH1–145；无新增祖先审票，所有冻结数学正文不动。
+冻结后的[终端来源补记](../../../complete-proper-q-critical-records/postfreeze-terminal-source-scope.md)还保留两项实际去重：IH2–8早已证明同一proper-Q有限stop；3.3.4 B39的QST与本稿全query fresh-spin补全重合，合计一个已付接口。B39 SFC进一步给固定有限deterministic Schwartz profiles的原√V尾补全，该项也不再列作此接口的缺口。CQT的完整K_*恒等式与完整整数分量／terminal联合TV是另行保留的范围。root亲自全文读完B39四件429 LF，另选读IH1–145；无新增祖先审票，所有冻结数学正文不动。
 
 原正非 Gaussian 幅度、选中物理记录与当前自旋的正确传递、固定纯幂全实网格唯一场和完整共形协变仍未证明。本批终端定理使某些接口更加具体，但不会支付这些剩余格点输入。并行探索继续分别推进绝对 J3 幅度、带真实终端权重的传递和原 current-event 损失。
 
-本批接入 [第121批实际回执](../input/publication-batch121.json) 及 [第121批实际 Forum 交流记录](../input/forum/batch121-comment-6079413880.json)。Forum 回执记录已经发生的 10:51:24 UTC 交流和10:52:45整串读回；不修改此前正确记录“当时尚未发帖”的第121批发布回执。该交流已链接冻结成果，无需等待回复才继续研究。
+本批接入 [第121批实际回执](../../../publication-batch121.json) 及 [第121批实际 Forum 交流记录](../../../forum/batch121-comment-6079413880.json)。Forum 回执记录已经发生的 10:51:24 UTC 交流和10:52:45整串读回；不修改此前正确记录“当时尚未发帖”的第121批发布回执。该交流已链接冻结成果，无需等待回复才继续研究。
 
 准备基于实际 main 5a056161436b238ea1ed3c6f3983a4d1a839e4fb、实际完整 tree eacb0e80901bdf801f7f09535f3e98d767f29124（12754 entries）。提交前再次取得真实 main，以完整叶差集与原串逆操作保留本 unit 所有并发内容及其他 unit 的每个未声明叶。最终父提交、实际 CAS、树与整串校验以本批发布清单和事后回执为准。

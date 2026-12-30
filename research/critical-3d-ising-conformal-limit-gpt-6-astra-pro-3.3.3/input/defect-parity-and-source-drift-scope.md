@@ -149,7 +149,7 @@ Here “original” means each paper's explicitly fixed source model. In particu
 
 No new external paper was opened for this intake. SCED and its review explicitly cite Alcalde López–Heeney–Lis Lemma 3.3/Remark 3.4 as the conditional-history input, and identify their critical and source-star inputs. PCIF and its review identify the earlier PSI, local-score and original thermal-collar interfaces. Those are accurately credited as the authors' accepted inputs, not promoted to a personal fresh audit of every primary proof. Root assigned old PSI/cavity intake elsewhere, so it was not duplicated here.
 
-[PCIF]: https://github.com/ACACIA0047/ising-model/blob/710d79ed85f41d0b3c3fd706532c90ae9441b417/research/critical-3d-ising-conformal-limit-defect/work/parity-conditional-information-floor.md
-[PCIFR]: https://github.com/ACACIA0047/ising-model/blob/710d79ed85f41d0b3c3fd706532c90ae9441b417/research/critical-3d-ising-conformal-limit-defect/msg/parity-conditional-information-floor-review.md
-[SCED]: https://github.com/ACACIA0047/ising-model/blob/710d79ed85f41d0b3c3fd706532c90ae9441b417/research/critical-3d-ising-conformal-limit-defect/work/source-cluster-exploration-drift.md
-[SCEDR]: https://github.com/ACACIA0047/ising-model/blob/710d79ed85f41d0b3c3fd706532c90ae9441b417/research/critical-3d-ising-conformal-limit-defect/msg/source-cluster-exploration-drift-review.md
+[PCIF]: https://github.com/TheorySwampland/ising-model/blob/710d79ed85f41d0b3c3fd706532c90ae9441b417/research/critical-3d-ising-conformal-limit-defect/work/parity-conditional-information-floor.md
+[PCIFR]: https://github.com/TheorySwampland/ising-model/blob/710d79ed85f41d0b3c3fd706532c90ae9441b417/research/critical-3d-ising-conformal-limit-defect/msg/parity-conditional-information-floor-review.md
+[SCED]: https://github.com/TheorySwampland/ising-model/blob/710d79ed85f41d0b3c3fd706532c90ae9441b417/research/critical-3d-ising-conformal-limit-defect/work/source-cluster-exploration-drift.md
+[SCEDR]: https://github.com/TheorySwampland/ising-model/blob/710d79ed85f41d0b3c3fd706532c90ae9441b417/research/critical-3d-ising-conformal-limit-defect/msg/source-cluster-exploration-drift-review.md

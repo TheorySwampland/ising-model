@@ -1,6 +1,6 @@
 # 第109批 SOA：来源、角色与采用审计
 
-本记录采用SOA-v1与其完整非作者审稿，原始问题仍OPEN。主数学合同、限制与来源差异见[报告](../output/continuation-squared-source-odd-allocation-2026-10-09.md)，完整原串和身份见[squared-source-odd-allocation-intake](squared-source-odd-allocation-intake/source-identities.json)。
+本记录采用SOA-v1与其完整非作者审稿，原始问题仍OPEN。主数学合同、限制与来源差异见[报告](../output/continuation-squared-source-odd-allocation-2026-10-09.md)，完整原串和身份见[squared-source-odd-allocation-intake](../../../../squared-source-odd-allocation-intake/source-identities.json)。
 
 SOA作者retained_profile_continuation，完整非作者审者NI。root只有方向与来源导航，没有新证明或修补，也不新增独审票。NI旧SOC/QNC作者、QNB/QAB审稿角色及retained旧QNB/QAB作者、SOC审稿角色在原元数据中保留。NI冻结前仅回答既有来源范围，没有新SOA公式反馈；本次不称盲审。SOA1–21与所有未编号证明PASS，零必修。strict spin-G operator radius、finite trace、两种真实通道、原平方源、copied noise与固定源/自由盒/全记录限序全部随结论保留。
 

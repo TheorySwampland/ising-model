@@ -234,7 +234,7 @@ E_0M^4=3E_{\phi_0}S_2^2-2E_{\phi_0}S_4,
 
 Indeed the conditional fourth moment of independent fair signs is \(3S_2^2-2S_4\). Equivalently, \(E\mathcal A_h=h^4 E S_4/12+O(h^6)\) and \(\mathcal H_h=h^4\operatorname{Var}(S_2)/8+O(h^6)\) in each finite graph. No assertion uniform over source size is based on those last Taylor remainders.
 
-The positive fourth cluster mass therefore pays for a real fluctuation term. The related fourth-mass minus variance decomposition is already developed for the distinct colored two-replica FK construction in [Ising 3.3.6, fk-fourth-geometry.md](https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-fourth-geometry.md), blob `ba88f645fb378c56c22c4420c8fd65858e53e2f3`. Its complete text was read, but its separate infinite colored-current completion is not a premise of MC19.
+The positive fourth cluster mass therefore pays for a real fluctuation term. The related fourth-mass minus variance decomposition is already developed for the distinct colored two-replica FK construction in [Ising 3.3.6, fk-fourth-geometry.md](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-fourth-geometry.md), blob `ba88f645fb378c56c22c4420c8fd65858e53e2f3`. Its complete text was read, but its separate infinite colored-current completion is not a premise of MC19.
 
 The results of this section expose the exact unpaid term. They are not offered as another equivalent solution criterion or as an independent positive amplitude.
 
@@ -324,7 +324,7 @@ The normalized mgf is \(\cosh^n(t/\sqrt n)\to e^{t^2/2}\). The zero-field pair l
 
 This finite-graph example refutes a universal implication from MC23 to a fourth-amplitude lower bound. It is not a counterexample to the prescribed cubic critical model, and says nothing about attachment under its original **zero-field** pair weights or about a single-current component.
 
-The more suitable existing two-current zero-field-source formula retains a deletion partition ratio: [Ising 3.3.4, ghost-critical-geometry.md](https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md), GG8, blob `9e5ec48820dd6140f3dfc435b22e4e8b6488d24b`. For its original source-plus-vacuum complete component \(K\),
+The more suitable existing two-current zero-field-source formula retains a deletion partition ratio: [Ising 3.3.4, ghost-critical-geometry.md](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md), GG8, blob `9e5ec48820dd6140f3dfc435b22e4e8b6488d24b`. For its original source-plus-vacuum complete component \(K\),
 \(\chi(h)L_H(h)^2=V E_Q L_{H\setminus K}(h)^2\).
 Its complete finite derivation and explicit exterior normalizer were checked. This note does not claim that formula anew, nor adopt the further higher-order or coupling-monotonicity statements in neighboring files.
 

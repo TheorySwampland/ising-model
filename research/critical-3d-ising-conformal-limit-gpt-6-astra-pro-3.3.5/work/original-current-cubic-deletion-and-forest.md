@@ -833,9 +833,9 @@ goal remain **OPEN**.
 ## 11. Exact provenance, actual reading, and formation roles
 
 The direct mathematical predecessors are this unit's
-[RP original component and covariance identities](https://github.com/ACACIA0047/ising-model/blob/66db65ab170ca7b90a0975f4200100c215edb10d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md)
+[RP original component and covariance identities](https://github.com/TheorySwampland/ising-model/blob/66db65ab170ca7b90a0975f4200100c215edb10d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md)
 and the unchanged
-[OC3 exact third-order cancellation](https://github.com/ACACIA0047/ising-model/blob/8349ed84188ebcb93e17beaa57fd9a6627b8887b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-occupation-third.md).
+[OC3 exact third-order cancellation](https://github.com/TheorySwampland/ising-model/blob/8349ed84188ebcb93e17beaa57fd9a6627b8887b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-occupation-third.md).
 The local RP file has one additional terminal LF compared
 with its recorded canonical blob; the source manifest
 binds both identities without altering either convention.
@@ -847,9 +847,9 @@ No CJN or all-order deletion monotonicity premise is
 needed for any new result here.
 
 The WPT inputs are the unchanged fixed-commit
-[main](https://github.com/ACACIA0047/ising-model/blob/4df1a13a71a6d8f7d496d51d2186f4be167560b3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold.md),
-[complete review](https://github.com/ACACIA0047/ising-model/blob/4df1a13a71a6d8f7d496d51d2186f4be167560b3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold-review.md),
-and [actual author acceptance](https://github.com/ACACIA0047/ising-model/blob/4df1a13a71a6d8f7d496d51d2186f4be167560b3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold-acceptance.md).
+[main](https://github.com/TheorySwampland/ising-model/blob/4df1a13a71a6d8f7d496d51d2186f4be167560b3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold.md),
+[complete review](https://github.com/TheorySwampland/ising-model/blob/4df1a13a71a6d8f7d496d51d2186f4be167560b3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold-review.md),
+and [actual author acceptance](https://github.com/TheorySwampland/ising-model/blob/4df1a13a71a6d8f7d496d51d2186f4be167560b3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-path-threshold-acceptance.md).
 Their mathematical author remains the WPT author
 /root/source_split_review in Ising 3.3.9.
 Their independent review is historical to that work

@@ -1,6 +1,6 @@
 # Complete nonauthor review: proper-Q ordinary variance loss and fresh-spin transfer
 
-Publication navigation: [QVL batch report](../output/continuation-proper-q-variance-loss-2026-10-09.md) · [reviewed main](proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md) · [four exact frozen originals](../input/proper-q-variance-intake/frozen-manuscripts.json). Only this navigation was added; frozen reviewer text remains unchanged.
+Publication navigation: [QVL batch report](../../../../../../../../output/continuation-proper-q-variance-loss-2026-10-09.md) · [reviewed main](proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md) · [four exact frozen originals](../../../../../../../proper-q-variance-intake/frozen-manuscripts.json). Only this navigation was added; frozen reviewer text remains unchanged.
 
 Ising 3.3.3. Reviewer: /root/review_native_initial_cost (NI). Author reviewed: /root/native_query_intake. Verdict: **PASS, zero mandatory revisions and zero unresolved mathematical objections**, for the scope stated below. This is a complete review of QVL-v1, not a new review vote for any ancestor. The original non-Gaussian conformal scaling-limit problem remains open.
 

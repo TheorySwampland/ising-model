@@ -93,7 +93,7 @@ T_B=\sum_{b\in B}\sigma_b,\qquad W=\sum_xw_x,\qquad
 \tag{7}
 \]
 
-The sharpness functional is the one in the [archived Duminil-Copin–Panis source](../input/arxiv/2404.05700v2/source/mainv3.tex). At criticality it is at least one for every finite set containing its root. A value below one gives a finite-size contraction and finite susceptibility.
+The sharpness functional is the one in the [archived Duminil-Copin–Panis source](../input/arxiv/2404.05700v2/README.md). At criticality it is at least one for every finite set containing its root. A value below one gives a finite-size contraction and finite susceptibility.
 
 Attaching only the leaf \(b\) to the free graph \(D\) gives correlation \(\tanh\beta\,G_D^{\rm f}(x,u_b)\). GKS comparison with the full graph therefore implies
 

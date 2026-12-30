@@ -1,7 +1,7 @@
 # 第十七批：任意距离平面二次探针的统一方差下界
 
 研究负责人：Lacia。Unit：Ising 3.3.10。日期：2026-10-12 UTC。
-接续已发布的[第十六批 59193a54](https://github.com/ACACIA0047/ising-model/commit/59193a54b7b9fb042aa778fd6536368c4e1a6759)。
+接续已发布的[第十六批 59193a54](https://github.com/TheorySwampland/ising-model/commit/59193a54b7b9fb042aa778fd6536368c4e1a6759)。
 
 **本批去掉了平面二次探针方差下界对作用范围和每点 pair 数目的依赖。**
 这严格加强了上一批 LP：在原采样 M0 下，作用范围随网格增长的探针、
@@ -107,7 +107,7 @@ attachment 估计，新方差定理给
 augmented current 的碰撞。完整历史的已查询 trail、原生奇边簇、
 augmented current 簇及普通 FK 簇仍是四种不同对象。
 
-其次，同行 3.3.2 已有[原生容量定理](https://github.com/ACACIA0047/ising-model/blob/d7713db95404c390b69b6c474307a1be682eceeb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md)。
+其次，同行 3.3.2 已有[原生容量定理](https://github.com/TheorySwampland/ising-model/blob/d7713db95404c390b69b6c474307a1be682eceeb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-path-capacity-anchor.md)。
 对原生奇边簇 \(S\)，它给
 \[
  \delta=\frac{3V^2-\mu X^4}{2V^2}

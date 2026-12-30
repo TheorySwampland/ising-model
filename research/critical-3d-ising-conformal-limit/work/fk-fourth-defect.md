@@ -242,7 +242,7 @@ together with \(\liminf_j\mathbb E R_j(h)>0\), gives a positive fourth-defect lo
 
 ## A rotated-replica connection criterion
 
-A different representation packages the same fourth defect into one cross-color covariance. Its construction is the Ising case of [van Engelenburg, Heeney, and Lis, *Double cluster swapping for spin models*, Sections 3.2–3.4](https://arxiv.org/html/2609.01362v1#S3), whose fixed-version [HTML](../input/arxiv/2609.01362v1/paper.html) and [metadata](../input/arxiv/2609.01362v1/metadata.json) are archived. The normalization and identities needed here are derived directly below. No planar scaling theorem from related work is used.
+A different representation packages the same fourth defect into one cross-color covariance. Its construction is the Ising case of [van Engelenburg, Heeney, and Lis, *Double cluster swapping for spin models*, Sections 3.2–3.4](https://arxiv.org/html/2609.01362v1#S3), whose fixed-version [HTML](../input/arxiv/2609.01362v1/README.md) and [metadata](../input/arxiv/2609.01362v1/metadata.json) are archived. The normalization and identities needed here are derived directly below. No planar scaling theorem from related work is used.
 
 First work in a finite free graph. Take independent Ising configurations \(\sigma,\sigma'\) at the same inverse temperature and put
 

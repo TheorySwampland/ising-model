@@ -138,5 +138,5 @@ QSR 作者账记录未对本主文或账作冻结前修订；本轮身份守卫�
 | 数学结论 | PASS，精确 stated scope |
 | 原始问题 | OPEN |
 
-[BCR]: https://github.com/ACACIA0047/ising-model/blob/2938750acc8837ad139cbce76a253fb0838974cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-fk-fees-boundary-colors-and-gate-range/bco/sources/BCR-main.md
-[BCR-R]: https://github.com/ACACIA0047/ising-model/blob/2938750acc8837ad139cbce76a253fb0838974cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-fk-fees-boundary-colors-and-gate-range/bco/sources/BCR-review.md
+[BCR]: https://github.com/TheorySwampland/ising-model/blob/2938750acc8837ad139cbce76a253fb0838974cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-fk-fees-boundary-colors-and-gate-range/bco/sources/BCR-main.md
+[BCR-R]: https://github.com/TheorySwampland/ising-model/blob/2938750acc8837ad139cbce76a253fb0838974cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-fk-fees-boundary-colors-and-gate-range/bco/sources/BCR-review.md

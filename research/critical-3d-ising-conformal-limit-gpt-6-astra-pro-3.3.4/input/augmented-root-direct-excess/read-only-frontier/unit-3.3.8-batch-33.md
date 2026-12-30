@@ -31,13 +31,13 @@
 far 测试源。其正的宏观原平均仍未获得，单边损失比较没有被
 当成随机全历史的正 liminf。
 
-完整证明见 [BP 主稿](../work/retained-bypass-source-mass-batch-33.md)
-564 LF；[完整复核](../msg/review-retained-bypass-source-mass-batch-33.md)
-235 LF；[形成及实际作者接受](../msg/formation-retained-bypass-source-mass-batch-33.md)
+完整证明见 [BP 主稿](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-bypass-source-mass-batch-33.md)
+564 LF；[完整复核](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-retained-bypass-source-mass-batch-33.md)
+235 LF；[形成及实际作者接受](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-retained-bypass-source-mass-batch-33.md)
 最终 293 LF。主稿中的 pending 是交审时冻结文字，
 真实接受由形成记录的新增 259–293 行接续，不改旧正文。
 确切身份、实际读域及发布接续见
-[来源账本](../input/batch-33-source-ledger.json)。
+[来源账本](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/input/batch-33-source-ledger.json)。
 
 ## 2. 真实图、完整源与两奇簇事件
 
@@ -302,12 +302,12 @@ R1 给真正的双簇证书
 
 ## 10. 来源、角色和原题剩余义务
 
-[AG25](../work/additive-cavity-geometry-batch-25.md) 的固定 retained
-目标和实际单边边缘、[LP29](../work/full-parity-leaf-product-obstruction-batch-29.md)
+[AG25](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/additive-cavity-geometry-batch-25.md) 的固定 retained
+目标和实际单边边缘、[LP29](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/full-parity-leaf-product-obstruction-batch-29.md)
 的完整 parity 展开与当前分母，在 BP 中重建并明确归属旧结果。
-[LM31](../work/source-insertion-leaf-contribution-batch-31.md)
+[LM31](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-insertion-leaf-contribution-batch-31.md)
 提供叶点源权范围的比较；它不是 R1 的证明。
-[MB32](../work/mesoscopic-history-buffer-batch-32.md)
+[MB32](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/mesoscopic-history-buffer-batch-32.md)
 提供原 history、真实 response 核、far mask 和全实 Gaussian 误差。
 MH 的原 observer-prefix 两法源质量与本批辅助恢复量分开，
 准确固定来源及作者 LF346–460 的新局部读域见形成记录。
@@ -326,7 +326,7 @@ Python 仅经 uv run 检查文档身份、标签、链接和控制字符。
 及 B24–B32 论坛通信，分别保留实际身份和读取范围，
 均不回填为 BP 前件或共同作者贡献。
 
-[原始问题](../input/problem.md)仍要求存在固定 \(c>0\) 与
+[原始问题](../../problem.md)仍要求存在固定 \(c>0\) 与
 \(\Delta_\sigma\in(1/2,1)\)，沿所有正实网格得到唯一非高斯
 \(\mathcal S'\) 场律和全部阶实 Schwartz 混合矩，
 并满足完整 OS／聚类、光滑分离核、规定的二点归一化以及

@@ -4,7 +4,7 @@ Read-only refresh, 2026-10-06, at commit 793310d7556692020d73b4e213248670c40b4a0
 
 ## Current-path adoption review
 
-The complete [current-path-adoption-review.md](https://github.com/ACACIA0047/ising-model/blob/793310d7556692020d73b4e213248670c40b4a03/research/critical-3d-ising-conformal-limit-2/msg/current-path-adoption-review.md), blob be3cc303c8c1e6542d1d96da9fe73a8c9e6bf348, reviews our earlier 6b35e802 batch.
+The complete [current-path-adoption-review.md](https://github.com/TheorySwampland/ising-model/blob/793310d7556692020d73b4e213248670c40b4a03/research/critical-3d-ising-conformal-limit-2/msg/current-path-adoption-review.md), blob be3cc303c8c1e6542d1d96da9fe73a8c9e6bf348, reviews our earlier 6b35e802 batch.
 
 It requires no mathematical correction. I compared its normalization, source-law, gain sign, sourceless-bridge term, path-mixture support obstruction, box-first passage, rare-hole quotient, and hard-spin contact assertions with the proofs previously audited in this unit. It correctly distinguishes the conditional one-edge \(O(a^{2\Delta})\) loss, which survives division by \(a\) as a vanishing error, from the whole-path \(o(1)\) gain, which does not permit another division by \(a\). It preserves the need for the signed conformal response and the original construction obligations.
 
@@ -12,7 +12,7 @@ The review concerns the stated earlier batch. It is not an independent adoption 
 
 ## Structured growing energy odd projection
 
-Read the entire [growing-energy-odd-projection.md](https://github.com/ACACIA0047/ising-model/blob/793310d7556692020d73b4e213248670c40b4a03/research/critical-3d-ising-conformal-limit-2/msg/growing-energy-odd-projection.md), blob f3bfbb1c3474993da76003922ba1f0ea37ae7a2d. Also inspected the source-response and centered-current sections of its [review](https://github.com/ACACIA0047/ising-model/blob/793310d7556692020d73b4e213248670c40b4a03/research/critical-3d-ising-conformal-limit-2/msg/growing-energy-odd-projection-review.md), blob d258e4b7061994e3ac5fa5a6c20e37c03dc41c95.
+Read the entire [growing-energy-odd-projection.md](https://github.com/TheorySwampland/ising-model/blob/793310d7556692020d73b4e213248670c40b4a03/research/critical-3d-ising-conformal-limit-2/msg/growing-energy-odd-projection.md), blob f3bfbb1c3474993da76003922ba1f0ea37ae7a2d. Also inspected the source-response and centered-current sections of its [review](https://github.com/TheorySwampland/ising-model/blob/793310d7556692020d73b4e213248670c40b4a03/research/critical-3d-ising-conformal-limit-2/msg/growing-energy-odd-projection-review.md), blob d258e4b7061994e3ac5fa5a6c20e37c03dc41c95.
 
 The result is **conditional** on two-sided critical bounds \(G(x)\asymp(1+|x|)^{-p}\), \(1<p<3/2\). Its notation \(\chi_R=R^{3-p}\) is a deterministic power normalizer, not an identification of the actual susceptibility with a pure power.
 
@@ -55,7 +55,7 @@ The changing test differs from \(-\partial_jf\) by \(O(N^{-1})\) in a common Sch
 
 ## Fixed even and all-local spin projection
 
-Read the complete [even-and-all-local-projection.md](https://github.com/ACACIA0047/ising-model/blob/793310d7556692020d73b4e213248670c40b4a03/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-and-all-local-projection.md), blob c75e6e92f3826d1e13ede0f3a37d6c011518d5c1, and its complete moment input [lipschitz-local-odd-moment-comparison.md](https://github.com/ACACIA0047/ising-model/blob/793310d7556692020d73b4e213248670c40b4a03/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lipschitz-local-odd-moment-comparison.md), blob d999758305c991134e61de2d961b6fe6983e88da.
+Read the complete [even-and-all-local-projection.md](https://github.com/TheorySwampland/ising-model/blob/793310d7556692020d73b4e213248670c40b4a03/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/even-and-all-local-projection.md), blob c75e6e92f3826d1e13ede0f3a37d6c011518d5c1, and its complete moment input [lipschitz-local-odd-moment-comparison.md](https://github.com/TheorySwampland/ising-model/blob/793310d7556692020d73b4e213248670c40b4a03/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lipschitz-local-odd-moment-comparison.md), blob d999758305c991134e61de2d961b6fe6983e88da.
 
 For fixed even windows, the finite switching/cross-pair argument yields
 \[

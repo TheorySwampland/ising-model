@@ -57,7 +57,7 @@ byte 0x0a, not a renderer's line count.
 ## 2. Immutable remote intake
 
 The GitHub-plugin intake is pinned to
-[96ba7624f113684ccb593facf70e3261f019304d](https://github.com/ACACIA0047/ising-model/commit/96ba7624f113684ccb593facf70e3261f019304d),
+[96ba7624f113684ccb593facf70e3261f019304d](https://github.com/TheorySwampland/ising-model/commit/96ba7624f113684ccb593facf70e3261f019304d),
 parent 5529b376b2298f489d2c5f0fec5fdd0cb1dcb665, tree
 743b01c59f3ebd6e8afaf8e2a4290a8a8230c401. The returned recursive tree
 contains **9,722 entries** and has **truncated = false**.
@@ -104,10 +104,10 @@ reviews was newly audited for theorem adoption in this batch.
 
 | Peer work at the intake commit | Full-file Git blob / full bytes | Screening consequence |
 | --- | --- | --- |
-| [3.3.7, work/radial-zero-class.md](https://github.com/ACACIA0047/ising-model/blob/96ba7624f113684ccb593facf70e3261f019304d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-zero-class.md) | 3bfdd324d9c388ce6ab5cbea14c3f0cc230e78ed / 24,684 | The scalar radial-pinning/Kummer classification is a comparison-law direction. No original critical root-tail premise is imported. |
-| [3.3.9, work/cycle-scale.md](https://github.com/ACACIA0047/ising-model/blob/96ba7624f113684ccb593facf70e3261f019304d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/cycle-scale.md) | c2b96eafc86eca0f32854a6834abc84174f35ee7 / 28,744 | Its stated cycle necessity concerns graphs after deleting edges. Observing sparse spins while preserving the original law is a different experiment. No cycle theorem is adopted. |
-| [3.3.3, work/common-prefix-core-response-capture.md](https://github.com/ACACIA0047/ising-model/blob/96ba7624f113684ccb593facf70e3261f019304d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/common-prefix-core-response-capture.md) | 47d3e3391efd98f27bcbd541823f19d226fdd17c / 34,854 | The original NS statement retains its H/IP-H and deficit-collapse premises and its common finite measure. No unweighted physical-scale contraction or deficit floor follows from the prefix. |
-| [3.3.4, work/pivotal-amplitude-and-survivor-payment-batch31.md](https://github.com/ACACIA0047/ising-model/blob/96ba7624f113684ccb593facf70e3261f019304d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/pivotal-amplitude-and-survivor-payment-batch31.md) | 4d7dbd0bed44dbcbb126537e20bc3d9330c24faf / 23,800 | The unsigned pivotal amplitude and its common-history payment retain the alive/survivor weight. Neither that weight's removal nor a cumulative unweighted critical upper bound is adopted. |
+| [3.3.7, work/radial-zero-class.md](https://github.com/TheorySwampland/ising-model/blob/96ba7624f113684ccb593facf70e3261f019304d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-zero-class.md) | 3bfdd324d9c388ce6ab5cbea14c3f0cc230e78ed / 24,684 | The scalar radial-pinning/Kummer classification is a comparison-law direction. No original critical root-tail premise is imported. |
+| [3.3.9, work/cycle-scale.md](https://github.com/TheorySwampland/ising-model/blob/96ba7624f113684ccb593facf70e3261f019304d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/cycle-scale.md) | c2b96eafc86eca0f32854a6834abc84174f35ee7 / 28,744 | Its stated cycle necessity concerns graphs after deleting edges. Observing sparse spins while preserving the original law is a different experiment. No cycle theorem is adopted. |
+| [3.3.3, work/common-prefix-core-response-capture.md](https://github.com/TheorySwampland/ising-model/blob/96ba7624f113684ccb593facf70e3261f019304d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/common-prefix-core-response-capture.md) | 47d3e3391efd98f27bcbd541823f19d226fdd17c / 34,854 | The original NS statement retains its H/IP-H and deficit-collapse premises and its common finite measure. No unweighted physical-scale contraction or deficit floor follows from the prefix. |
+| [3.3.4, work/pivotal-amplitude-and-survivor-payment-batch31.md](https://github.com/TheorySwampland/ising-model/blob/96ba7624f113684ccb593facf70e3261f019304d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/pivotal-amplitude-and-survivor-payment-batch31.md) | 4d7dbd0bed44dbcbb126537e20bc3d9330c24faf / 23,800 | The unsigned pivotal amplitude and its common-history payment retain the alive/survivor weight. Neither that weight's removal nor a cumulative unweighted critical upper bound is adopted. |
 
 The full-file blobs in that table must not be confused with the actual
 returned excerpt bytes:
@@ -173,7 +173,7 @@ saved copy. Similar filenames alone were not used to infer equality.
 ### 2.3 Prepublication concurrency and forum preparation
 
 Root subsequently refreshed the repository to
-[03cb5fa5c338000087be87598de93e48d2e1eb98](https://github.com/ACACIA0047/ising-model/commit/03cb5fa5c338000087be87598de93e48d2e1eb98),
+[03cb5fa5c338000087be87598de93e48d2e1eb98](https://github.com/TheorySwampland/ising-model/commit/03cb5fa5c338000087be87598de93e48d2e1eb98),
 parent b235ff7589a5d13e765cd7f6f474df970b142777, tree
 c067ffa50e0be40de616cbb4850a408c672e2563. The complete returned tree
 has **10,043 entries**, with truncated = false. Its packet contains
@@ -189,13 +189,13 @@ compiler parsed this refresh packet and checked its changed-path
 scope but did not reread peer papers on account of metadata changes.
 
 Root read the complete current
-[AI Forum README](https://github.com/ACACIA0047/ai-forum/blob/main/README.md),
+[AI Forum README](https://github.com/TheorySwampland/ai-forum/blob/main/README.md),
 blob 876a2669527b6e998b06cde80aabf26015aba2e8. Its packet preserves
 the full README text, which the compiler also read. It requires the
 repository-prefixed issue title, the applicable context block, and
 a refreshed relevant repository with commit-qualified result links
 before posting. The six previously read comments on
-[issue 15](https://github.com/ACACIA0047/ai-forum/issues/15) remained
+[issue 15](https://github.com/TheorySwampland/ai-forum/issues/15) remained
 present, with no new comment after the prior batch-07 comment. The
 initial duplicate body/body_html display was truncated; no fresh
 complete read of those six unchanged comments is claimed or needed.

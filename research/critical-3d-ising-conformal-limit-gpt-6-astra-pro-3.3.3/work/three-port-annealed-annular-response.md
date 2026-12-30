@@ -6,7 +6,7 @@ The averaging mechanism and its exterior measurability were already proved in [a
 
 ## 1. Read-only inputs and finite conventions
 
-The starting snapshot is [dd9339ece1da808d4b62cc8e0d4a739f8e8a7ed3](https://github.com/ACACIA0047/ising-model/commit/dd9339ece1da808d4b62cc8e0d4a739f8e8a7ed3). The dependency fingerprints were read directly from the following frozen files.
+The starting snapshot is [dd9339ece1da808d4b62cc8e0d4a739f8e8a7ed3](https://github.com/TheorySwampland/ising-model/commit/dd9339ece1da808d4b62cc8e0d4a739f8e8a7ed3). The dependency fingerprints were read directly from the following frozen files.
 
 | Input | SHA256 | Git blob | Adopted part |
 |---|---|---|---|

@@ -191,7 +191,7 @@ RUI的critical passage先沿CRB/RM既有顺序：固定有限物理labels和obse
 
 ## 13. 实际接续、来源与阅读范围
 
-第41研究提交 [6904452e](https://github.com/ACACIA0047/ising-model/commit/6904452e7c50699bd66910a004b2993146ef6688)已完成：40个完整原始UTF-8 body共3,042,451 B逐字节及五身份核准；单独回执 [dc7add03](https://github.com/ACACIA0047/ising-model/commit/dc7add036307a15c3763c9aebf2e491e6cc3dc23)的62,541 B／1,306 LF同样完整核准。两次CAS均首次成功。其实际父、树和完整raw记录保存在本批来源，旧B40 UNKNOWN与恢复留在原历史中，不因本次成功而删除。
+第41研究提交 [6904452e](https://github.com/TheorySwampland/ising-model/commit/6904452e7c50699bd66910a004b2993146ef6688)已完成：40个完整原始UTF-8 body共3,042,451 B逐字节及五身份核准；单独回执 [dc7add03](https://github.com/TheorySwampland/ising-model/commit/dc7add036307a15c3763c9aebf2e491e6cc3dc23)的62,541 B／1,306 LF同样完整核准。两次CAS均首次成功。其实际父、树和完整raw记录保存在本批来源，旧B40 UNKNOWN与恢复留在原历史中，不因本次成功而删除。
 
 [本批只读地图](../input/remote-main-intake-batch42.md)固定main dc7add036307a15c3763c9aebf2e491e6cc3dc23、tree43e0759599e2cf8b9775fc7063eedb904f358748，12,594非目录叶、13个平等unit、本unit908叶。19部分不可变子树组装采用1fresh／18按SHA复用cache；root和scale分别核准全部1,157个Git tree hash。本unit902旧非导航中899本地逐blob核同，3个remote-only保原mode/type/blob；六导航before匹配基线。相对第41 intake有439路径变化：417新增、22修改、0删除；本unit41、其他398。后续只读main e5b463fdab81ad0e6de160d8142e42d6b302229d已有其他unit138路径变化，本unit908叶及AGENTS仍全同；它是保护核查，不替换数学采用基线或预设发布父。
 

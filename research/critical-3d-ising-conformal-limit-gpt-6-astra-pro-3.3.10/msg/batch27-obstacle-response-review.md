@@ -309,6 +309,6 @@ No uniform positive response mass, original Ising power law, positive source amp
 
 Only analytical reconstruction, direct source reading and file-identity bookkeeping were used. Python was run through uv for byte/LF/hash and exact-content checks, not as mathematical evidence. This reviewer changed only this new review file, did not modify the candidate or any other unit, did not write to the remote repository or Forum, and did not count tool behavior, publication status, response timing or any previous PASS token as proof.
 
-[NCO]: https://github.com/ACACIA0047/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md
-[FOC]: https://github.com/ACACIA0047/ising-model/blob/c2698152aa6d648c332b891771cff280bd55b8e2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/fractional-obstacle-calibration.md
+[NCO]: https://github.com/TheorySwampland/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md
+[FOC]: https://github.com/TheorySwampland/ising-model/blob/c2698152aa6d648c332b891771cff280bd55b8e2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/fractional-obstacle-calibration.md
 [ADS]: https://arxiv.org/html/1311.1937v3

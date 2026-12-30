@@ -115,7 +115,7 @@
 
 [形成与来源账](../work/gaussian-prefix-clock-2026-10-13/formation-source-and-failure.md) 给出直接文件身份和每位形成者的实际阅读范围。retained_window_research 形成前缀应用；root 提出政策范围核对和 RA 三重限制组合，二者都属于形成方。[完整独立审查](../input/gaussian-prefix-clock-2026-10-13/complete-independent-review.md)记录实际逐项处理，[作者接收](../work/gaussian-prefix-clock-2026-10-13/author-reception.md)和[root 贡献方接收](../input/gaussian-prefix-clock-2026-10-13/root-reception.md)分别记录后续实际接收，不能彼此代替或叠加为多份独审。
 
-前批 OLM/SPL+BSC 的实际提交为 [8318e439](https://github.com/ACACIA0047/ising-model/commit/8318e4395a0af4e9bdafc267e8b4723ef9348ec4)，23件全文固定版本核验见[发布回执](publication-all-real-logarithmic-likelihood-and-response-2026-10-13.json)。SPL 的共同全实成本先行归属继续保持，本批不以旧 OLM 或其独审作为新的数学前提。
+前批 OLM/SPL+BSC 的实际提交为 [8318e439](https://github.com/TheorySwampland/ising-model/commit/8318e4395a0af4e9bdafc267e8b4723ef9348ec4)，23件全文固定版本核验见[发布回执](publication-all-real-logarithmic-likelihood-and-response-2026-10-13.json)。SPL 的共同全实成本先行归属继续保持，本批不以旧 OLM 或其独审作为新的数学前提。
 
 仍待控制的是低 clock 区内高 allocation 与小终端清除量或正恢复项的联合关系，以及原同色、增广后仍分离的加权几何或同一真实响应系数的正下界。本批没有证明正附件质量、正宏观响应、完整未来费用密度矩、未缩放似然 UI，也没有闭合固定异常纯幂和幅度、全实 mesh 同一非 Gaussian 场及全部 Schwartz 矩、完整 OS/clustering/Möbius/SCT。所有数学均手推，代码只处理文本与文件身份；其他 unit 和既有冻结证明不改。
 

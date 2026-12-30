@@ -126,7 +126,7 @@ A=\mathbb P_{Q_w\otimes Q_w}(K_1\cap K_2\ne\varnothing).
 
 This last event uses four currents: two pair-sourced currents and two vacuum currents. It is not the native event with its current labels renamed.
 
-The native fourth-cumulant identity and the complete-component deletion relation are established inputs. Their finite forms are in Aizenman–Duminil-Copin, [arXiv:1912.07973v4, equation (3.11), Lemma A.1 and equation (A.7)](https://arxiv.org/pdf/1912.07973v4). The same-source normalization and repeated-mark conventions were checked in the equal-standing Ising 3.3.1 [source-averaged current transfer note](https://github.com/ACACIA0047/ising-model/blob/58f69d8277dea1d611613445dac54b24bf2ee52d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md), read at commit 58f69d8277dea1d611613445dac54b24bf2ee52d, blob edbc0fe9b40466c788cbda2c66021c358ae8aa7a. Their priority is retained.
+The native fourth-cumulant identity and the complete-component deletion relation are established inputs. Their finite forms are in Aizenman–Duminil-Copin, [arXiv:1912.07973v4, equation (3.11), Lemma A.1 and equation (A.7)](https://arxiv.org/pdf/1912.07973v4). The same-source normalization and repeated-mark conventions were checked in the equal-standing Ising 3.3.1 [source-averaged current transfer note](https://github.com/TheorySwampland/ising-model/blob/58f69d8277dea1d611613445dac54b24bf2ee52d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md), read at commit 58f69d8277dea1d611613445dac54b24bf2ee52d, blob edbc0fe9b40466c788cbda2c66021c358ae8aa7a. Their priority is retained.
 
 ## 2. The retained partition relation
 
@@ -546,7 +546,7 @@ The same-color likelihood kernel in (NC17)–(NC18) is the part that remains to 
 
 ## Review status
 
-The query-bridge contributor completed a [nonparticipant mathematical review](../msg/current-cluster-comparison-review.md), with result PASS and no remaining required correction. The reviewer independently reconstructed the finite coloring kernels, native and augmented original-source path laws, allocation variance, divergent ratio, and exact small certificate. The sole requested clarification was the zero-mass source-pair convention following (NC6); it was added and checked before the revised mathematical freeze, SHA256 `24b53705fd90145e90491894e4b3678076de8ea9347213fd5ce489ce0962274b`.
+The query-bridge contributor completed a [nonparticipant mathematical review](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-cluster-comparison-review.md), with result PASS and no remaining required correction. The reviewer independently reconstructed the finite coloring kernels, native and augmented original-source path laws, allocation variance, divergent ratio, and exact small certificate. The sole requested clarification was the zero-mass source-pair convention following (NC6); it was added and checked before the revised mathematical freeze, SHA256 `24b53705fd90145e90491894e4b3678076de8ea9347213fd5ce489ce0962274b`.
 
 That contributor did not develop this comparison. Its prior development of the companion tree-allocation manuscript and separate review of the current-color source input remain disclosed roles, not substitute reviews of this proof. Only this review-status section changed after the revised mathematical freeze.
 

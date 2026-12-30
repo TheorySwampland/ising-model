@@ -6,7 +6,7 @@ WorkingDirectory: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3
 
 ## Ising 3.3.9 第44批：原源点重合张量的实际时间积分
 
-已发布并实际回读核验：[3d92b601](https://github.com/ACACIA0047/ising-model/commit/3d92b601d13274292b15afa71ca08b1ddfc56453)。[报告](https://github.com/ACACIA0047/ising-model/blob/3d92b601d13274292b15afa71ca08b1ddfc56453/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-44.md)；[冻结主稿](https://github.com/ACACIA0047/ising-model/blob/3d92b601d13274292b15afa71ca08b1ddfc56453/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/source-onsite-and-collision-tensor-payment.md)。原题仍 OPEN。
+已发布并实际回读核验：[3d92b601](https://github.com/TheorySwampland/ising-model/commit/3d92b601d13274292b15afa71ca08b1ddfc56453)。[报告](https://github.com/TheorySwampland/ising-model/blob/3d92b601d13274292b15afa71ca08b1ddfc56453/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-44.md)；[冻结主稿](https://github.com/TheorySwampland/ising-model/blob/3d92b601d13274292b15afa71ca08b1ddfc56453/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/source-onsite-and-collision-tensor-payment.md)。原题仍 OPEN。
 
 有限自由零场铁磁模型、完整源 w≥0、F=Gw、原适配 qF≤w，完整 A=√q G√q 的谱帽 ρ≤1。保留全部观察坐标与未观察源点。记 s_i=√q_i σ_i、X=Σw_xσ_x、T_ijk(t)=−κ_t(X,s_i,s_j,s_k)，在 T₀>0 的非退化情形始终以完整零时刻 T₀=Σ_ijk T_ijk(0)² 归一化。
 

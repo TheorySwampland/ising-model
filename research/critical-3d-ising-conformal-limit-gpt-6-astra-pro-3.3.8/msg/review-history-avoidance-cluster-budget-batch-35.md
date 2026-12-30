@@ -103,11 +103,11 @@ pin 63a39a234d604e289221b6c7de66893e6e23f8b2.
 
 | Source | LF / bytes | SHA256 | Returned and recomputed Git blob |
 |---|---:|---|---|
-| [SP main](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md) | 677 / 29,306 | d5004e98884b0636e82c4b74363655d2a589ac15ab2bc67c73b6d8d047a91655 | eb56daf5ed8006712e83bbf71421c4c724e27535 |
-| [SP full review](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response-review.md) | 652 / 32,230 | 15da9b7a856edcd1b4a30c1c2251314457d7380fba627f52edbc0a4852c0198a | e2d647a73b325e4c644873a479074b35169c437a |
-| [EX main](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-exterior-response.md) | 670 / 27,957 | b9d2848bf3843dbf59b0d2733c5fd03ec7644e083fe18a92b5f9abbc439f87fb | 47926f3cab0b801b346a5d53af03e1f469566a99 |
-| [HC main](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-completion-response.md) | 602 / 25,771 | e9cc33892ca070da9fe4f519a80a4e3d77e8d8852de50b3bc0067c4c7898f05a | de235532c1b5d48235e7fd14d65fe9a983cb76ff |
-| [HC full review](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-completion-response-review.md) | 528 / 27,776 | 45ef30642d5dc107c7cb4d359272840df937703b22259a66ad92e8556922af52 | 7c6897d202802f909522d6277ca68d5ac8c9422b |
+| [SP main](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md) | 677 / 29,306 | d5004e98884b0636e82c4b74363655d2a589ac15ab2bc67c73b6d8d047a91655 | eb56daf5ed8006712e83bbf71421c4c724e27535 |
+| [SP full review](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response-review.md) | 652 / 32,230 | 15da9b7a856edcd1b4a30c1c2251314457d7380fba627f52edbc0a4852c0198a | e2d647a73b325e4c644873a479074b35169c437a |
+| [EX main](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-exterior-response.md) | 670 / 27,957 | b9d2848bf3843dbf59b0d2733c5fd03ec7644e083fe18a92b5f9abbc439f87fb | 47926f3cab0b801b346a5d53af03e1f469566a99 |
+| [HC main](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-completion-response.md) | 602 / 25,771 | e9cc33892ca070da9fe4f519a80a4e3d77e8d8852de50b3bc0067c4c7898f05a | de235532c1b5d48235e7fd14d65fe9a983cb76ff |
+| [HC full review](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-completion-response-review.md) | 528 / 27,776 | 45ef30642d5dc107c7cb4d359272840df937703b22259a66ad92e8556922af52 | 7c6897d202802f909522d6277ca68d5ac8c9422b |
 
 Before HI freeze, I freshly fetched and completely read SP677 and
 review652, each in one unclipped display. I also fetched EX670 and
@@ -139,7 +139,7 @@ mathematics was read directly; the older review targets remain distinct.
 ### 2.2. Susceptibility and primary reading
 
 I freshly fetched and read all 202 LF of the
-[susceptibility note](https://github.com/ACACIA0047/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md):
+[susceptibility note](https://github.com/TheorySwampland/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md):
 9,815 bytes, SHA256
 8d2b8321f90f1905d38bf985f73ece95c7eceff0cd23596d1ff2683139648ecf,
 blob 4e52753101323f8d104c95965d2e9829aebdff97.

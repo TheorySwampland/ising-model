@@ -12,7 +12,7 @@ The complete old proposal was read, including its scope qualifications. Its iden
 - bytes: 7489;
 - SHA-256: 1bd120ee3cdfa55bece05f54242fe69269cf783df2e61aba01229728c3dffd02;
 - Git blob: 8890cf6576ba4d881eea0b51448a0239beacaf41;
-- fixed containing commit: [cd7757c2](https://github.com/ACACIA0047/ising-model/blob/cd7757c2f154e34eb9b3e4f20ad062192a431d49/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/lacunary-row-tail-proposal.md).
+- fixed containing commit: [cd7757c2](https://github.com/TheorySwampland/ising-model/blob/cd7757c2f154e34eb9b3e4f20ad062192a431d49/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/lacunary-row-tail-proposal.md).
 
 Root recomputed the convergent mixture, its three-dimensional and plane sums, all powers at the bad scales, the positive-patch Rayleigh comparison, and the nonvanishing annulus mass. No numerical test substitutes for these computations. The old file's historical “not yet independently reviewed” header is not rewritten; this new audit is the subsequent review.
 

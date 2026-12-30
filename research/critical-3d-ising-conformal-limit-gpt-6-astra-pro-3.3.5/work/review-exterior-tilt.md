@@ -14,7 +14,7 @@
 ## 1. 来源与独审范围
 
 以下文件在固定提交
-[731a34cea511eda2cdbad84cda6fa59755af6209](https://github.com/ACACIA0047/ising-model/commit/731a34cea511eda2cdbad84cda6fa59755af6209)
+[731a34cea511eda2cdbad84cda6fa59755af6209](https://github.com/TheorySwampland/ising-model/commit/731a34cea511eda2cdbad84cda6fa59755af6209)
 通过 GitHub connector 读取，路径前缀均为
 \(research/critical\text{-}3d\text{-}ising\text{-}conformal\text{-}limit\text{-}gpt\text{-}6\text{-}astra\text{-}pro\text{-}3.3.3/work/\)。
 

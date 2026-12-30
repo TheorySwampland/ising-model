@@ -36,7 +36,7 @@ The complete reading ledger separates proof inputs, provenance-only records, old
 
 ## 2. What GS actually supplies
 
-The operative source is [GS Section 2](https://github.com/ACACIA0047/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-gaussian-domain-reveal.md), particularly its complete all-monomial argument at LF94–105. I checked it against the full [paired GSR](https://github.com/ACACIA0047/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch25-review-gaussian-domain-reveal.md), including LF58–66.
+The operative source is [GS Section 2](https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-gaussian-domain-reveal.md), particularly its complete all-monomial argument at LF94–105. I checked it against the full [paired GSR](https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch25-review-gaussian-domain-reveal.md), including LF58–66.
 
 At zero field, the rotated variables are \(q=(\sigma-\sigma')/2\) and \(t=(\sigma+\sigma')/2\). Their supports are complementary. For a finite q monomial, the used vertices and odd-multiplicity vertices must be distinguished. Missing any used vertex kills the monomial, even if that label had positive even exponent. When all used vertices lie in D, odd total parity gives zero, an empty parity set gives the membership indicator, and a nonempty parity set of even cardinality gives the free FK even-intersection event.
 

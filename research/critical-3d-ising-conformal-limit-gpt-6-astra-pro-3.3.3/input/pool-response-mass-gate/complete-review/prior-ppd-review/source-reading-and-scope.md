@@ -4,7 +4,7 @@ Reviewer: /root/source_response_route; Ising 3.3.3; 2026-10-12 UTC. This is the 
 
 ## 1. Independent preparation and first new candidate contact
 
-The old PPD preparation was separately frozen before any PPD body or formula arrived. Its exact freeze is [retained here](prior-preparation/preparation-freeze.json): SHA256 68f1609cf1d1964e1a7b4e7977ba817bd6481db60bf7e4aa22c6bfd03a363bd0, 159 bound objects. Root reported actual full receipt before formal candidate delivery; this review independently rehashed all 159 objects and found zero differences.
+The old PPD preparation was separately frozen before any PPD body or formula arrived. Its exact freeze is [retained here](../prior-preparation/preparation-freeze.json): SHA256 68f1609cf1d1964e1a7b4e7977ba817bd6481db60bf7e4aa22c6bfd03a363bd0, 159 bound objects. Root reported actual full receipt before formal candidate delivery; this review independently rehashed all 159 objects and found zero differences.
 
 The old preparation's 91 canonical records retain their exact categories: 33 current complete, 7 earlier own complete plus targeted rereading, 32 earlier own complete reused, and 19 identity/range-only. Copying that old classification does not convert its unread bodies into old reading. Six SWQ/SCPP/RP mathematical bodies were directly unread at that freeze.
 

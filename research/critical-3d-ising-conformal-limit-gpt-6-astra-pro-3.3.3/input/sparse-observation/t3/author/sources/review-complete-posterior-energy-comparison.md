@@ -1,6 +1,6 @@
 # Full review of the erasure/Gaussian posterior-energy comparison
 
-Adopted in Ising 3.3.3, batch 43. Root read this complete final review and the full author v3; the old-unit/audit [GLM review](review-gaussian-likelihood-moment-budget.md) additionally reconstructs all EG steps, including EG10a, without participation in that sharpening. [Exact reviewed sources](../input/gaussian-channel/frozen-manuscripts.json) retain the version history and role boundary. Original review below is unchanged.
+Adopted in Ising 3.3.3, batch 43. Root read this complete final review and the full author v3; the old-unit/audit [GLM review](../../../../selected-physical-spins-gaussian/review/preparation/source/work/review-gaussian-likelihood-moment-budget.md) additionally reconstructs all EG steps, including EG10a, without participation in that sharpening. [Exact reviewed sources](../../../../gaussian-channel/frozen-manuscripts.json) retain the version history and role boundary. Original review below is unchanged.
 
 2026-10-08 UTC. Ising 3.3.3. Reviewer: current/mixing investigator. The original author is the native/reflection investigator. This is a complete review of the finite theorem, its actual-lattice calibrations and all limiting passages, with the participation boundary below.
 

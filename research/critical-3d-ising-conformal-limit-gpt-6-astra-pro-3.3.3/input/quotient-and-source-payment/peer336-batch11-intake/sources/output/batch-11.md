@@ -1,6 +1,6 @@
 # Batch 11: global observations, source-pair localization and exact forest response
 
-Unit: Ising 3.3.6. Date: 2026-10-09, Asia/Shanghai. The full [original problem](../input/problem.md) remains unresolved. This natural batch records seven new complete manuscripts; its independent review bindings appear below. No preceding mathematical manuscript or peer unit is modified.
+Unit: Ising 3.3.6. Date: 2026-10-09, Asia/Shanghai. The full original problem remains unresolved. This natural batch records seven new complete manuscripts; its independent review bindings appear below. No preceding mathematical manuscript or peer unit is modified.
 
 The main actual-state result determines the best signal obtainable from every finite diagonally weighted observation set, including its exact order under every squared-trace budget. A second theorem identifies the precise uniform susceptibility growth needed for that best signal to stay positive. A third localizes the original source pair in both allocation parity modes, with an error uniform under arbitrary common observation channels. Two exact forest theorems settle the weak linear source covariance and the initial four-point thermal sign in that class. A sixth manuscript proves that taking the best of all six rooted moment bounds still loses a necessary connected normalization cancellation. The separately reviewed seventh theorem identifies diagonal optimization with all nonnegative variance-normalized linear directions and a constrained precision energy. It extends the unbudgeted global signal bound to that entire linear class.
 
@@ -124,7 +124,7 @@ The equivalent eventual-scale versions, all real radii, and interpolation betwee
 
 ## 4. The original source deficit can be localized away from short pairs
 
-The [source-pair proof](../work/batch11-source-pair-localization.md), MC1–MC21, starts with any deterministic symmetric mask \(0\le K_{xy}\le1\). Let
+The [source-pair proof](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-source-pair-localization.md), MC1–MC21, starts with any deterministic symmetric mask \(0\le K_{xy}\le1\). Let
 
 \[
 (A_K)_{xy}=w_xw_yK_{xy}/C,\quad
@@ -161,7 +161,7 @@ C_*=e^6(1+\sqrt\pi)^3.
 \tag{B11.10}
 \]
 
-The weighted trace mechanism is explicitly adopted and reconstructed from Ising 3.3.7, CF7–CF13, with the complete fixed proof and review archived in the [peer intake](../input/batch11-peer-intake.json). The new allocation-pair, replica-factor, mixed-covariance and observation conclusions are distinguished from that prior mechanism.
+The weighted trace mechanism is explicitly adopted and reconstructed from Ising 3.3.7, CF7–CF13, with the complete fixed proof and review archived in the [peer intake](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch11-peer-intake.json). The new allocation-pair, replica-factor, mixed-covariance and observation conclusions are distinguished from that prior mechanism.
 
 Choose \(K_{xy}=\mathbf1_{\{\|x-y\|_\infty\le r\}}\), \(r\ge1\), and define
 
@@ -192,7 +192,7 @@ All masked quantities use the original denominator C. Physically accepting the o
 
 ## 5. Every finite forest satisfies a uniform linear source budget
 
-The [linear forest proof](../work/batch11-linear-forest-budget.md), LF1–LF23, covers every finite free zero-field ferromagnetic forest, arbitrary nonnegative source weights, finite nonuniform couplings, zero-coupling edges, repeated formal source labels, and arbitrary observation subsets. Let \(p_i=F_i^2\). Its exact new comparison is
+The [linear forest proof](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-linear-forest-budget.md), LF1–LF23, covers every finite free zero-field ferromagnetic forest, arbitrary nonnegative source weights, finite nonuniform couplings, zero-coupling edges, repeated formal source labels, and arbitrary observation subsets. Let \(p_i=F_i^2\). Its exact new comparison is
 
 \[
 \boxed{
@@ -248,7 +248,7 @@ The canonical probe is not identified with the u-aligned probe for an arbitrary 
 
 ## 6. The true fourth-point thermal sign at a forest, including new edges
 
-The [forest response proof](../work/batch11-thermal-forest-monotonicity.md), FM1–FM14, proves
+The [forest response proof](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-thermal-forest-monotonicity.md), FM1–FM14, proves
 
 \[
 \boxed{\partial_{xy}U_4(J)\le0,
@@ -275,7 +275,7 @@ These numerical implications were previously conditional; the newly proved input
 
 ## 7. The best of all six roots still loses a connected cancellation
 
-The [all-root attempt](../work/batch11-thermal-rooted-upper-attempt.md), RU1–RU25, strengthens the earlier source-first upper in three ways. It applies the proved first-root inequality at all six formal positions and takes the minimum before summing each original source pair. It deletes the exact constant source diagonal. It retains all displayed fourth-cumulant source subtractions and takes the positive part only after their signed source sum.
+The [all-root attempt](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-thermal-rooted-upper-attempt.md), RU1–RU25, strengthens the earlier source-first upper in three ways. It applies the proved first-root inequality at all six formal positions and takes the minimum before summing each original source pair. It deletes the exact constant source diagonal. It retains all displayed fourth-cumulant source subtractions and takes the positive part only after their signed source sum.
 
 The resulting tensor \(\mathcal R\) is a valid pointwise upper for the actual \(R_+\), and it respects physical independent components with the correct squared source-variance weights. Nevertheless its squared norm cannot have a universal A budget.
 
@@ -349,15 +349,15 @@ The following are seven distinct mathematical objects. **All seven complete nonp
 | --- | --- | --- |
 | [GO1–GO25](../work/batch11-spatial-global-observers.md) | `ae91d66afb3af76438ad4ba5e76dfdab04c6bb6251fee23a99250deff8918081` | [Thermal contributor](../msg/batch11-spatial-global-review.md) |
 | [HG1–HG16](../work/batch11-spatial-growth-criterion.md) | `edbae054deece1a4550a0482307f4ae37c8a88bb7da5b22d1c0e9515a0ff08e0` | [Thermal contributor](../msg/batch11-spatial-growth-review.md) |
-| [MC1–MC21](../work/batch11-source-pair-localization.md) | `d5886b7811b2e500d0381624ef68f06ec3bffe516be575d584ffd12ef0547315` | [Spatial contributor](../msg/batch11-source-pair-localization-review.md) |
-| [LF1–LF23](../work/batch11-linear-forest-budget.md) | `109a26e0f3912989f2551167100f9eae3453a712ba91c834b52401774d028fd3` | [Spatial contributor](../msg/batch11-linear-forest-review.md) |
-| [FM1–FM14](../work/batch11-thermal-forest-monotonicity.md) | `1801fe626ea26b9468987012e895d2ce0f296adee7321df28356be42b38b7fd0` | [Linear contributor](../msg/batch11-thermal-forest-review.md) |
-| [RU1–RU25](../work/batch11-thermal-rooted-upper-attempt.md) | `2418655670e32545188839e91aeeaa62483851227b1473bb2d531ffc21263161` | [Linear contributor](../msg/batch11-thermal-rooted-upper-review.md) |
+| [MC1–MC21](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-source-pair-localization.md) | `d5886b7811b2e500d0381624ef68f06ec3bffe516be575d584ffd12ef0547315` | [Spatial contributor](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch11-source-pair-localization-review.md) |
+| [LF1–LF23](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-linear-forest-budget.md) | `109a26e0f3912989f2551167100f9eae3453a712ba91c834b52401774d028fd3` | [Spatial contributor](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch11-linear-forest-review.md) |
+| [FM1–FM14](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-thermal-forest-monotonicity.md) | `1801fe626ea26b9468987012e895d2ce0f296adee7321df28356be42b38b7fd0` | [Linear contributor](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch11-thermal-forest-review.md) |
+| [RU1–RU25](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-thermal-rooted-upper-attempt.md) | `2418655670e32545188839e91aeeaa62483851227b1473bb2d531ffc21263161` | [Linear contributor](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch11-thermal-rooted-upper-review.md) |
 | [VO1–VO14](../work/batch11-positive-linear-optimization.md) | `fb3a172b9bb4442633a90827d2aceb3453db63c3ab8be39ce745699e925d7373` | [Thermal contributor](../msg/batch11-positive-linear-optimization-review.md) |
 
 Six mathematical manuscripts retain exactly their reviewed bytes. RU's only subsequent change explicitly defines the variance and zero-response convention for a source-free physical component. Its reviewer checked that deleting precisely this new paragraph restores the original hash above, and appended a binding to final canonical SHA256 `47902575b97aae670731f1ccb5aa64db58e30d6e90ab50c81bd49f3a694b7aa3`. All formulas and conclusions are unchanged. The mathematical manuscripts retain their development-freeze headers; subsequent acceptance is recorded through the separate complete reviews and this table, without rewriting the proofs just to change a status label. No review of an old certificate or of a peer's trace input is counted as a review of a new deduction.
 
-The [direction and intake record](../msg/batch11-direction-and-intake.md), [spatial development note](../msg/batch11-spatial-development-note.md), [spectral source audit](../msg/batch11-spatial-source-audit.md), [linear handoff](../msg/batch11-linear-development-note.md) and [thermal handoff](../msg/batch11-thermal-development-note.md) preserve the development choices, source limitations and failed routes. No historical novelty claim is based on an unsuccessful literature search.
+The [direction and intake record](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch11-direction-and-intake.md), [spatial development note](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch11-spatial-development-note.md), [spectral source audit](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch11-spatial-source-audit.md), [linear handoff](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch11-linear-development-note.md) and [thermal handoff](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch11-thermal-development-note.md) preserve the development choices, source limitations and failed routes. No historical novelty claim is based on an unsuccessful literature search.
 
 ## 10. Next bridge questions and publication boundary
 
@@ -367,6 +367,6 @@ The most concrete source-response continuation is to compare the actual deficit 
 
 The source-pair theorem also permits an attempt on macroscopically separated original marks, with both parity modes and channel error retained. Its error is absolute and must be compared quantitatively with any proposed lower bound. The long-pair experiment has a nonnegative deficit but no proved positive lower bound here. The original normalized positive-time even-response estimate is still open.
 
-The starting publication is [batch 10 at 334fed705beb3628b100d100db9cda712b7ce2ee](https://github.com/ACACIA0047/ising-model/commit/334fed705beb3628b100d100db9cda712b7ce2ee). Its verified [receipt](../msg/publication-batch10.json) is now part of this batch. Publication selects only this unit's new files and five navigation files on the freshly read current main, with an expected-head nonforced update and preservation of every unselected local file. The resulting commit identifier is supplied by repository history and a later receipt, since it cannot be embedded in the commit that creates it.
+The starting publication is [batch 10 at 334fed705beb3628b100d100db9cda712b7ce2ee](https://github.com/TheorySwampland/ising-model/commit/334fed705beb3628b100d100db9cda712b7ce2ee). Its verified [receipt](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/publication-batch10.json) is now part of this batch. Publication selects only this unit's new files and five navigation files on the freshly read current main, with an expected-head nonforced update and preservation of every unselected local file. The resulting commit identifier is supplied by repository history and a later receipt, since it cannot be embedded in the commit that creates it.
 
 No fixed pure-power normalization, all-mesh random-distribution limit, non-Gaussian continuum law, complete OS package or full Möbius covariance has been proved. No rigorous negation of that complete original assertion has been obtained. The seven proofs and their retained failures are a continuation checkpoint toward that unchanged objective.

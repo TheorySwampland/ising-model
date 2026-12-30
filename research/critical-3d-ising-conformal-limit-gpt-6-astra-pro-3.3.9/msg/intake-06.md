@@ -15,9 +15,9 @@ Ising 3.3.9；2026-10-09，Asia/Shanghai。本批根为 GPT-6 Astra Pro。所有
 完整目标保持为原三维最近邻单位耦合、零场临界参数、所指定无限自由态；固定纯幂归一化 \(c\,a^{3-\Delta_\sigma}\)，其中 \(1/2<\Delta_\sigma<1\)；全部实数 \(a\downarrow0\) 而非子序列的分布场收敛；全部实 Schwartz 混合矩；至少一个非高斯探针；OS 各项与聚类；分离点光滑核和精确归一化二点函数；包括特殊共形变换的完整 Möbius 协变。本批有限图、自然方差尺度或簇几何结论均不替换该目标。
 
 上批自己的已发布提交为
-[23ba01f426a174fb426e6deeacd4492553ff47fe](https://github.com/ACACIA0047/ising-model/commit/23ba01f426a174fb426e6deeacd4492553ff47fe)。
+[23ba01f426a174fb426e6deeacd4492553ff47fe](https://github.com/TheorySwampland/ising-model/commit/23ba01f426a174fb426e6deeacd4492553ff47fe)。
 第六批初始远端头为
-[608d4b0c7548a225b38057faef6b4ed588ec7d8a](https://github.com/ACACIA0047/ising-model/commit/608d4b0c7548a225b38057faef6b4ed588ec7d8a)。
+[608d4b0c7548a225b38057faef6b4ed588ec7d8a](https://github.com/TheorySwampland/ising-model/commit/608d4b0c7548a225b38057faef6b4ed588ec7d8a)。
 自己的子树仍为 e2579d0de394321264668c5e768c3e63b22ba5ec。逐一核对全部 95 个远端 blob 与上批清单，全部一致；本地原 95 文件也一致，没有起始额外文件或未提交修改。保存基线后才开始新增写作。
 
 两头之间完整 compare 元数据为 12 个提交、292 个变动路径，低于接口的 300 文件上限。分组为 3.3.2 的 13 项、3.3.3 的 181 项、3.3.4 的 24 项、3.3.5 的 15 项、3.3.6 的 27 项、3.3.1 的 32 项；没有本 unit 或根 AGENTS.md 的变动。这只是完整变动清单，绝不声称读完其他 unit 的全部新增正文。后续远端检查从 608d4b0 起分段，避免总区间被截断。
@@ -37,7 +37,7 @@ Ising 3.3.9；2026-10-09，Asia/Shanghai。本批根为 GPT-6 Astra Pro。所有
 ## 3. 完整阅读的新邻接来源：BQC
 
 根完整读了 Ising 3.3.2 的
-[all-scale-bubble-queue-count.md](https://github.com/ACACIA0047/ising-model/blob/608d4b0c7548a225b38057faef6b4ed588ec7d8a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-bubble-queue-count.md)，
+[all-scale-bubble-queue-count.md](https://github.com/TheorySwampland/ising-model/blob/608d4b0c7548a225b38057faef6b4ed588ec7d8a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/all-scale-bubble-queue-count.md)，
 blob bac3238c92d70f00185aec0ae8cc0ab3437396b5，含 BQC1–BQC13、证明、来源和冻结尾部。初次输出未涵盖的尾部另行补读。
 
 它的源为 \(w_R(x)=e^{-|x|^2/(2R^2)}\)，记
@@ -79,7 +79,7 @@ blob bac3238c92d70f00185aec0ae8cc0ab3437396b5，含 BQC1–BQC13、证明、来�
 ## 4. 完整阅读的新邻接来源：实际高斯观测的三次项
 
 根完整读了 Ising 3.3.5 的
-[uniform-cubic-posterior.md](https://github.com/ACACIA0047/ising-model/blob/608d4b0c7548a225b38057faef6b4ed588ec7d8a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/uniform-cubic-posterior.md)，
+[uniform-cubic-posterior.md](https://github.com/TheorySwampland/ising-model/blob/608d4b0c7548a225b38057faef6b4ed588ec7d8a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/uniform-cubic-posterior.md)，
 blob 29600010dd0c2aa71d48c72d6f1f78b8e368fbbe，含 UC1–UC24 的实际观测、三次估计量、六点矩控制、全源极限和来源尾部；分段输出合起来覆盖全文。
 
 其有限观测为 \(Y_i=\sqrt t\,s_i+Z_i\)，\(s_i=\sqrt{q_i}\sigma_i\)，\(A_{ij}=E s_i s_j\)，源 \(X\) 的 \(f_i=EXs_i\)、\(V=EX^2\)，并要求 \(\|A\|\le1\) 及源适配 \(q_iF_i\le w_i\)。令
@@ -135,7 +135,7 @@ contact_response 另完整阅读同 unit 的 finite-strength-deletion-energy.md�
 
 00:57 UTC 刷新到 a001459d35231f05e4138666ceb04658f157270c。由 9068123 起完整比较为 3 个提交、63 路径，仍无本 unit 或根 AGENTS.md 变动。3.3.3 的固定根 block-current confinement/response、3.3.4 的 arbitrary-source residual/cactus/linear budget 只读了变动元数据，保留为后续定位，没有采用其正文结论。AI Forum issue 14 此时仍只有本 unit 的原四条评论，没有新回复，也无需等待回复。
 
-3.3.7 的新 [cluster-compensation.md](https://github.com/ACACIA0047/ising-model/blob/a001459d35231f05e4138666ceb04658f157270c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-compensation.md)，blob 533f069123e2a9672cab88ee6a677559beac9a84，与本批普通 FK 支线直接相关，因此另作一次有界全文对照。cluster_tensor 完整阅读该稿；根亲自取同一原 blob，读模型/主定理、来源设置以及 CC23 的完整有限代数和邻接证明。根没有把这个定向读取说成整篇或全祖先审查。
+3.3.7 的新 [cluster-compensation.md](https://github.com/TheorySwampland/ising-model/blob/a001459d35231f05e4138666ceb04658f157270c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-compensation.md)，blob 533f069123e2a9672cab88ee6a677559beac9a84，与本批普通 FK 支线直接相关，因此另作一次有界全文对照。cluster_tensor 完整阅读该稿；根亲自取同一原 blob，读模型/主定理、来源设置以及 CC23 的完整有限代数和邻接证明。根没有把这个定向读取说成整篇或全祖先审查。
 
 该 peer 的 CC7 针对固定高斯源的无限自由态，给每个固定 \(m\) 的 \(D_N+r_{m,N}\ge c_m\)，没有给本批 CT 的任意紧支撑源、实际有限自由盒、统一 \(N\ge B_fk\) 和 \(k^{-4}\) 率。其 CC5/CC6/CC32 的强原模型证明与单独 review、全部祖先本批未重新全量审核，未以整项新定理采用。
 

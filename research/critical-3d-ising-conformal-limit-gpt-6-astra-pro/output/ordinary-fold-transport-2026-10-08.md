@@ -195,7 +195,7 @@ been supplied by this batch.
 ## 7. Publication receipt and recoverability
 
 The previous source-separation batch is
-[2031bf161d8620f4025ae10eba535b5b85d5a195](https://github.com/ACACIA0047/ising-model/commit/2031bf161d8620f4025ae10eba535b5b85d5a195),
+[2031bf161d8620f4025ae10eba535b5b85d5a195](https://github.com/TheorySwampland/ising-model/commit/2031bf161d8620f4025ae10eba535b5b85d5a195),
 parent 1739c5b956c9a7c87cc5c6dfc84eecf7c0145c9a,
 tree 2d4e782deaf0826f76d4dc0b145c05edaa8e56f4.
 All **20 changed own files** were fetched back with

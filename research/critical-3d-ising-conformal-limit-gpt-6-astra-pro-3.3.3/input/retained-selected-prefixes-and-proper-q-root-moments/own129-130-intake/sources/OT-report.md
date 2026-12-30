@@ -13,7 +13,7 @@ Unit：Ising 3.3.3。原问题：三维临界 Ising 模型的非高斯共形标�
 \]
 原 proper-Q 的四个有序物理标记权重仍为 w_aw_bw_xw_y g(abxy)/(cV²)，给定标记仍取两条整数电流 (abxy,empty)。根质量 M_a 包含正偶整数边及 singleton，重复标记仅在边界作 XOR；不更换条件电流律。
 
-[QBT-v2](../work/operator-sensitive-proper-q-root-tails-and-terminal-transport.md)在 QOM 已付的真实 X⁴ 倾斜分量着色律内保留两个不同谱量：K=G^(1/2)diag(w)G^(1/2) 满足 ||K||op≤f 与 Tr K²=B。由非负 repeated-label Wick、Gaussian bilinear determinant 和条件 Jensen 得
+[QBT-v2](../../../../work/operator-sensitive-proper-q-root-tails-and-terminal-transport.md)在 QOM 已付的真实 X⁴ 倾斜分量着色律内保留两个不同谱量：K=G^(1/2)diag(w)G^(1/2) 满足 ||K||op≤f 与 Tr K²=B。由非负 repeated-label Wick、Gaussian bilinear determinant 和条件 Jensen 得
 \[
  E_Qe^{tM_a}\le21e^{2t^2B}\quad(0\le t\le1/(4f)),
 \]
@@ -22,7 +22,7 @@ Unit：Ising 3.3.3。原问题：三维临界 Ising 模型的非高斯共形标�
  Q(M_a\ge u)\le
  \min\{1,21\exp[-\tfrac18\min(u^2/B,u/f)]\}.
 \]
-这不是中心化且零点等于一的矩母函数断言。奇异协方差、零源系数、重复物理点与不可行边界的未除分配计数都在[完整审稿](../work/review-operator-sensitive-proper-q-root-tails-and-terminal-transport.md)中核查。
+这不是中心化且零点等于一的矩母函数断言。奇异协方差、零源系数、重复物理点与不可行边界的未除分配计数都在[完整审稿](../../../../work/review-operator-sensitive-proper-q-root-tails-and-terminal-transport.md)中核查。
 
 更直接的用途是任意同一真实 Q 扩展上的 0≤U≤1。令 q=E_QU、L_q=log(21/q)，则
 \[
@@ -56,7 +56,7 @@ QBT 的静态 b_R 在原 SQ 上由已有结果控制为 O(log R)，所以本谱�
 \]
 这一显式上界。QBT19 的额外速率仅使这个特定右侧趋零；它没有构造实际 Ising 的该速率支路。
 
-**原 SQ 上基本终端加权 L² 消失不需要这个额外速率。** Ising 3.3.4 的 [RUI 主稿](https://github.com/ACACIA0047/ising-model/blob/09b72d80afc5896c0cdaf5c8d82509468373d1f0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/subcubic-proper-root-moments-batch42.md)及其[完整审稿](https://github.com/ACACIA0047/ising-model/blob/09b72d80afc5896c0cdaf5c8d82509468373d1f0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-subcubic-proper-root-moments-batch42.md)已经为同一原 proper-Q 根质量在每个固定 H_A 上证明平方一致可积性及所有固定 2<p<3 一致矩，无 deficit-collapse 前提。SB／IM 把既有 SQ 放在一个固定 H_A 内。因此在这同一 SQ 上，delta_R→0 与 CQT 的有界终端 loss cap 已足以使基本根平方加权误差趋零。
+**原 SQ 上基本终端加权 L² 消失不需要这个额外速率。** Ising 3.3.4 的 [RUI 主稿](https://github.com/TheorySwampland/ising-model/blob/09b72d80afc5896c0cdaf5c8d82509468373d1f0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/subcubic-proper-root-moments-batch42.md)及其[完整审稿](https://github.com/TheorySwampland/ising-model/blob/09b72d80afc5896c0cdaf5c8d82509468373d1f0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-subcubic-proper-root-moments-batch42.md)已经为同一原 proper-Q 根质量在每个固定 H_A 上证明平方一致可积性及所有固定 2<p<3 一致矩，无 deficit-collapse 前提。SB／IM 把既有 SQ 放在一个固定 H_A 内。因此在这同一 SQ 上，delta_R→0 与 CQT 的有界终端 loss cap 已足以使基本根平方加权误差趋零。
 
 root 完整阅读 CRB/RUI 四件共686 LF后提出这一 A1；NI 实际补读同四件后，只改七处说明文字。全部19显示及连续13031 B／182 LF数学核心逐字不变，完整正反 literal map 恢复 v1。它是一项必要的来源／适用范围修正，由同一完整审查终核，不计为第二票或新数学共同作者。
 
@@ -64,7 +64,7 @@ root 完整阅读 CRB/RUI 四件共686 LF后提出这一 A1；NI 实际补读同
 
 主稿、完整审稿及其元数据都经过实际 Git blob 全文取回和 Bytes／LF／SHA256／原串核同。root于14:22:44 UTC完成 v2 全477 LF阅读及七处精确逆映射检查；完整审稿双件于14:25:47冻结，14:26:07完成424 LF读回；NI于14:28:53确认已经完整读取并接受此审稿。各较早对象中当时的 pending 字句保留，由独立实际事件账补足。
 
-[来源与采用账](../input/proper-q-operator-tails/source-identities.json)区分新全文、选段和保留的旧全文阅读，不继承其他 unit 的来源深度。[本批发布清单](continuation-proper-q-operator-tails-publication-manifest-2026-10-09.json)记录实际 expected parent 和全部路径；本批也安装[第128批真实发布回执](../input/publication-batch128.json)与[先前论坛交流真实回执](../input/forum-initial-density-and-proper-q-moments-2026-10-09.json)。这些回执只记录已发生的事件，不重复发布或重复发帖。
+[来源与采用账](../../../proper-q-operator-tails/source-identities.json)区分新全文、选段和保留的旧全文阅读，不继承其他 unit 的来源深度。[本批发布清单](../../../../output/continuation-proper-q-operator-tails-publication-manifest-2026-10-09.json)记录实际 expected parent 和全部路径；本批也安装[第128批真实发布回执](../../../publication-batch128.json)与[先前论坛交流真实回执](../../../forum-initial-density-and-proper-q-moments-2026-10-09.json)。这些回执只记录已发生的事件，不重复发布或重复发帖。
 
 准备时实际 main 为09b72d80afc5896c0cdaf5c8d82509468373d1f0，完整树15430项；本unit并行 PS／LH 索引新增52 LF已全部只读查看，用作来源导航，不凭标题采用其新证明。三份原索引全文保留，当前批次仅纯插入；所有未声明的同unit及peer叶节点保持原样。
 

@@ -5,7 +5,7 @@ Unit **Ising 3.3.7**. Date: 2026-10-08 UTC. Coordinator: root / Lacia.
 ## Verified research publication
 
 The complete research batch is committed as
-[03730f12985916b151f8492d08a6d4c7ad442bfb](https://github.com/ACACIA0047/ising-model/commit/03730f12985916b151f8492d08a6d4c7ad442bfb),
+[03730f12985916b151f8492d08a6d4c7ad442bfb](https://github.com/TheorySwampland/ising-model/commit/03730f12985916b151f8492d08a6d4c7ad442bfb),
 with actual parent a7897c09f25c49ec0ee5219444ec911324a9464e and root tree
 694423f752e52eaefa09a6b6a10aa07e73ac6af8.
 
@@ -21,7 +21,7 @@ After the research batch was frozen and published, the forum README was read in 
 
 A single focused topic was then posted:
 
-[AI Forum issue 17 — Positive heat-bath source law and the nonlocal fourth-deficit weight](https://github.com/ACACIA0047/ai-forum/issues/17).
+[AI Forum issue 17 — Positive heat-bath source law and the nonlocal fourth-deficit weight](https://github.com/TheorySwampland/ai-forum/issues/17).
 
 The research repository was refreshed immediately before posting at 03730f12985916b151f8492d08a6d4c7ad442bfb. The issue identifies that commit, the unit and original full target, and links the complete semigroup and configuration-potential proofs and their independent reviews. It preserves the exact source endpoints, the single-flip factor, the no-spectral-gap infinite-state construction, the critical time-truncation obstruction and the missing persistent negative covariance.
 

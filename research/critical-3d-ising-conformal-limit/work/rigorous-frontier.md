@@ -4,7 +4,7 @@ Checked 2026-09-29. This note separates exact-model theorems, deductions conditi
 
 ## Critical-state baseline
 
-For the zero-field nearest-neighbor ferromagnet on \(\mathbb Z^3\), critical spontaneous magnetization vanishes. The hypothesis in Aizenman–Duminil-Copin–Sidoravicius is satisfied because nearest-neighbor couplings are reflection positive and the associated simple random walk is transient. Their appendix proves that vanishing plus-state magnetization is equivalent to uniqueness of the infinite-volume Gibbs state. Thus the specified free state agrees with the plus and minus states at \(\beta_c\); no phase-mixture ambiguity remains. See [1311.1937v3, Corollary 1.3 and Appendix B](https://arxiv.org/abs/1311.1937v3), [archived source](../input/arxiv/1311.1937v3/source/main.tex).
+For the zero-field nearest-neighbor ferromagnet on \(\mathbb Z^3\), critical spontaneous magnetization vanishes. The hypothesis in Aizenman–Duminil-Copin–Sidoravicius is satisfied because nearest-neighbor couplings are reflection positive and the associated simple random walk is transient. Their appendix proves that vanishing plus-state magnetization is equivalent to uniqueness of the infinite-volume Gibbs state. Thus the specified free state agrees with the plus and minus states at \(\beta_c\); no phase-mixture ambiguity remains. See [1311.1937v3, Corollary 1.3 and Appendix B](https://arxiv.org/abs/1311.1937v3), [archived source](../input/arxiv/1311.1937v3/README.md).
 
 Uniqueness identifies the input measure. It does not establish a field normalization, a continuum law, continuum clustering uniform in the lattice spacing, or additional spatial symmetries.
 
@@ -19,7 +19,7 @@ q(n)=G(ne_1),\qquad
 B_n=\sum_{|x|_\infty\leq n}G(x)^2.
 \]
 
-Duminil-Copin–Panis [2404.05700v2](https://arxiv.org/html/2404.05700v2), [archived source](../input/arxiv/2404.05700v2/source/mainv3.tex), defines exactly the nearest-neighbor free-volume limit in (1.1)–(1.3). Its relevant statements are:
+Duminil-Copin–Panis [2404.05700v2](https://arxiv.org/html/2404.05700v2), [archived source](../input/arxiv/2404.05700v2/README.md), defines exactly the nearest-neighbor free-volume limit in (1.1)–(1.3). Its relevant statements are:
 
 | Source location | Statement in dimension three | Qualification |
 | --- | --- | --- |
@@ -65,7 +65,7 @@ A further result deserves an explicit assumption audit because its title claims 
 
 ## Mechanism worth pursuing
 
-The [archived mass-scaling source](../input/arxiv/2608.24868v1/source/HighdimIsingExtMagv3.tex), Proposition 3.11, bounds a backbone kernel's coupling derivative from above by backbone weight whose explored edge set contains that edge. This is a one-sided bound, not an absolute derivative estimate. Our direct substitution of \(G(x)\le C(1+|x|)^{-p}\), \(1<p<3/2\), into its folded-current proof gives bulk and boundary majorants of order \(n^{3-2p}\). The core majorant is
+The [archived mass-scaling source](../input/arxiv/2608.24868v1/README.md), Proposition 3.11, bounds a backbone kernel's coupling derivative from above by backbone weight whose explored edge set contains that edge. This is a one-sided bound, not an absolute derivative estimate. Our direct substitution of \(G(x)\le C(1+|x|)^{-p}\), \(1<p<3/2\), into its folded-current proof gives bulk and boundary majorants of order \(n^{3-2p}\). The core majorant is
 
 \[
 n^{-p}\sum_{|x|\le\varepsilon n}G(x)

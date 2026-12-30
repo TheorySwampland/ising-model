@@ -488,8 +488,8 @@ Both peer files were read in full:
 
 | Source at the fixed intake | Bytes / LF | SHA256 | Git blob |
 | --- | --- | --- | --- |
-| [3.3.2 SG main](https://github.com/ACACIA0047/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sequence-scale-germ.md) | 28760 / 567 | d217fb10cd9da018be7db157e9c38117e4fe6f712b4819405e622b9850914c8a | dd9c09ba93a021e22f8db686d06c747068ec2876 |
-| [3.3.2 SG review](https://github.com/ACACIA0047/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-sequence-scale-germ.md) | 16796 / 171 | 8d78cc4ee2b965870e0257548c025a310add6e67211d2cb5eb128317db266bb4 | c1899f068a0971af36bcd7fbc832fc85d313223e |
+| [3.3.2 SG main](https://github.com/TheorySwampland/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sequence-scale-germ.md) | 28760 / 567 | d217fb10cd9da018be7db157e9c38117e4fe6f712b4819405e622b9850914c8a | dd9c09ba93a021e22f8db686d06c747068ec2876 |
+| [3.3.2 SG review](https://github.com/TheorySwampland/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-sequence-scale-germ.md) | 16796 / 171 | 8d78cc4ee2b965870e0257548c025a310add6e67211d2cb5eb128317db266bb4 | c1899f068a0971af36bcd7fbc832fc85d313223e |
 
 The full SG bodies were extracted from the author's preserved
 GitHub tool-return packet

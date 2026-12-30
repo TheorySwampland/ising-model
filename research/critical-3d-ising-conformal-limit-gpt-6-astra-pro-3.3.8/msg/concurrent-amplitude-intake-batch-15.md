@@ -8,7 +8,7 @@ Unit **Ising 3.3.8**，batch **15**，2026-10-12 UTC。
 通过 GitHub plugin 比较：
 
 - 初始 pin：`e2b23524f92a8807ac1993f75d6ca8f174e81fa8`；
-- 新 pin：[`2a9b9ecdc6beac08f1381fe39676c4357a057a30`](https://github.com/ACACIA0047/ising-model/commit/2a9b9ecdc6beac08f1381fe39676c4357a057a30)；
+- 新 pin：[`2a9b9ecdc6beac08f1381fe39676c4357a057a30`](https://github.com/TheorySwampland/ising-model/commit/2a9b9ecdc6beac08f1381fe39676c4357a057a30)；
 - 比较结果：新 pin 在初始 pin 之后 **2 commits**，behind 为 **0**，merge base 即初始 pin；
 - 共 **12 个变动路径**：3.3.4 的一个 publication JSON，以及 3.3.6 的 11 个路径。前者仅核对路径级变动，不计为本次重新审查其数学结果。
 
@@ -18,12 +18,12 @@ Unit **Ising 3.3.8**，batch **15**，2026-10-12 UTC。
 
 | 新 pin 下的 3.3.6 文件 | 完整读取的 LF / bytes | 精确 Git blob |
 | --- | --- | --- |
-| [SL 正文](https://github.com/ACACIA0047/ising-model/blob/2a9b9ecdc6beac08f1381fe39676c4357a057a30/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch23-susceptibility-amplitude.md) | 184 / 9726 | `4c07254cf43c0dc68876a9886b0e13eb44384773` |
-| [SL 独立审查](https://github.com/ACACIA0047/ising-model/blob/2a9b9ecdc6beac08f1381fe39676c4357a057a30/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch23-review-susceptibility-amplitude.md) | 172 / 14084 | `57ee42333b3d64cb4b6cf251c0f5ccc30b3c725f` |
-| [HS 正文](https://github.com/ACACIA0047/ising-model/blob/2a9b9ecdc6beac08f1381fe39676c4357a057a30/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch23-fixed-hierarchy.md) | 205 / 9465 | `8a23ea07903d39eade6b06b5e652b42b88d74487` |
-| [HS 独立审查](https://github.com/ACACIA0047/ising-model/blob/2a9b9ecdc6beac08f1381fe39676c4357a057a30/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch23-review-fixed-hierarchy.md) | 197 / 14000 | `522e91ec5b7506ca07d8fa9370a576998b66f5ec` |
-| [B23 报告](https://github.com/ACACIA0047/ising-model/blob/2a9b9ecdc6beac08f1381fe39676c4357a057a30/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-23.md) | 137 / 9723 | `46a1a395e0f83000b39354701bccd001f2253906` |
-| [B23 intake](https://github.com/ACACIA0047/ising-model/blob/2a9b9ecdc6beac08f1381fe39676c4357a057a30/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch23-intake.md) | 77 / 10721 | `3ef6f74ff0db3a37cd21dce03b7c954602e6efcb` |
+| [SL 正文](https://github.com/TheorySwampland/ising-model/blob/2a9b9ecdc6beac08f1381fe39676c4357a057a30/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch23-susceptibility-amplitude.md) | 184 / 9726 | `4c07254cf43c0dc68876a9886b0e13eb44384773` |
+| [SL 独立审查](https://github.com/TheorySwampland/ising-model/blob/2a9b9ecdc6beac08f1381fe39676c4357a057a30/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch23-review-susceptibility-amplitude.md) | 172 / 14084 | `57ee42333b3d64cb4b6cf251c0f5ccc30b3c725f` |
+| [HS 正文](https://github.com/TheorySwampland/ising-model/blob/2a9b9ecdc6beac08f1381fe39676c4357a057a30/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch23-fixed-hierarchy.md) | 205 / 9465 | `8a23ea07903d39eade6b06b5e652b42b88d74487` |
+| [HS 独立审查](https://github.com/TheorySwampland/ising-model/blob/2a9b9ecdc6beac08f1381fe39676c4357a057a30/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch23-review-fixed-hierarchy.md) | 197 / 14000 | `522e91ec5b7506ca07d8fa9370a576998b66f5ec` |
+| [B23 报告](https://github.com/TheorySwampland/ising-model/blob/2a9b9ecdc6beac08f1381fe39676c4357a057a30/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-23.md) | 137 / 9723 | `46a1a395e0f83000b39354701bccd001f2253906` |
+| [B23 intake](https://github.com/TheorySwampland/ising-model/blob/2a9b9ecdc6beac08f1381fe39676c4357a057a30/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch23-intake.md) | 77 / 10721 | `3ef6f74ff0db3a37cd21dce03b7c954602e6efcb` |
 
 四个数学正文/审查的 SHA256 依次为：
 

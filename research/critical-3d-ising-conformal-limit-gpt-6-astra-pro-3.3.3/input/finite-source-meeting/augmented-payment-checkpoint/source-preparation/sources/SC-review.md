@@ -44,9 +44,9 @@ against that version. The final objects are:
 
 | Object | Bytes | SHA-256 | Git blob |
 | --- | ---: | --- | --- |
-| [Proof](shared-current-avoidance-affinity.md) | 21,613 | 8b85a05b6cff24a4d761ff90407b378e1bcc5ad4ce1d3c40348785e6073fa5cd | bed1340885b5354cbc9d352d0eafa12940c9d95c |
-| [Primary checker](../code/check_shared_current_avoidance.py) | 9,828 | ea135fd76d3a295869a7fdd05ef9312fdcfda930ad0e0c1cd0417bf345507699 | 63af49f4ac8de3832c7c761a7cf8b65b91dc4293 |
-| [Primary report](../output/shared-current-avoidance-checks.json) | 13,727 | 16e8aa45097e82456cd99dab724a45a24886842f9da769486a70681894fd7262 | dcb8ad0e8717c2c1715b0222ca65fb3c1ba46144 |
+| [Proof](../../../../../work/shared-current-avoidance-affinity.md) | 21,613 | 8b85a05b6cff24a4d761ff90407b378e1bcc5ad4ce1d3c40348785e6073fa5cd | bed1340885b5354cbc9d352d0eafa12940c9d95c |
+| [Primary checker](../../../../../code/check_shared_current_avoidance.py) | 9,828 | ea135fd76d3a295869a7fdd05ef9312fdcfda930ad0e0c1cd0417bf345507699 | 63af49f4ac8de3832c7c761a7cf8b65b91dc4293 |
+| [Primary report](../../../../../output/shared-current-avoidance-checks.json) | 13,727 | 16e8aa45097e82456cd99dab724a45a24886842f9da769486a70681894fd7262 | dcb8ad0e8717c2c1715b0222ca65fb3c1ba46144 |
 
 The preceding 21,517-byte manuscript had SHA-256
 8f8c5d87814a12e525f643ec1b253e96686c2fc2098a4481a7fad33a5538de36

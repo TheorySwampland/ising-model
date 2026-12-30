@@ -8,15 +8,15 @@ Unit：**Ising 3.3.8**。只读摄取者：**audit_geometry**。2026-10-12 UTC�
 
 ## 1. 固定快照与实际读取
 
-本轮固定 GitHub main 快照为 [7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6](https://github.com/ACACIA0047/ising-model/commit/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6)，在本批最初读取的 f6a7a55ef8675b83486f9123b1b1ed530279616f 之后。root 的发布前树核验告知其间五次提交涉及 plain-3、3.3.3、3.3.4，own subtree 未变；本记录不冒称独立重做该树比较。
+本轮固定 GitHub main 快照为 [7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6](https://github.com/TheorySwampland/ising-model/commit/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6)，在本批最初读取的 f6a7a55ef8675b83486f9123b1b1ed530279616f 之后。root 的发布前树核验告知其间五次提交涉及 plain-3、3.3.3、3.3.4，own subtree 未变；本记录不冒称独立重做该树比较。
 
 以下三个对象均使用 GitHub plugin fetch_file，显式传入上述完整 commit ref，无行裁剪；工具返回正文均完整读完。随后仅对返回 UTF-8 字符串计算静态 bytes、LF、SHA256 和 Git blob，计算的 Git blob 均与服务返回 sha 相同。
 
 | 完整对象与固定快照链接 | 实际范围 | bytes / LF | Git blob |
 |---|---:|---:|---|
-| [research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-component-small-ball-response-2026-10-12.md](https://github.com/ACACIA0047/ising-model/blob/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-component-small-ball-response-2026-10-12.md) | 全文 LF1–121 | 9,180 / 121 | 1753f24c3ac070951a7de88d3e780d97606bd8dd |
-| [research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quantitative-lee-yang-small-ball-and-selected-moment.md](https://github.com/ACACIA0047/ising-model/blob/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quantitative-lee-yang-small-ball-and-selected-moment.md) | 全文 LF1–170，QAC1–14 及所有未编号推理 | 16,017 / 170 | bff35ef7dab03813f9ad13ed05cd2139bf6d837d |
-| [research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-unread-edge-activation-budget-2026-10-12.md](https://github.com/ACACIA0047/ising-model/blob/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-unread-edge-activation-budget-2026-10-12.md) | 全文 LF1–142 | 13,354 / 142 | 3d867c724e8ed7d50117d8a6155ca478a44b00e7 |
+| [research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-component-small-ball-response-2026-10-12.md](https://github.com/TheorySwampland/ising-model/blob/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-component-small-ball-response-2026-10-12.md) | 全文 LF1–121 | 9,180 / 121 | 1753f24c3ac070951a7de88d3e780d97606bd8dd |
+| [research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quantitative-lee-yang-small-ball-and-selected-moment.md](https://github.com/TheorySwampland/ising-model/blob/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quantitative-lee-yang-small-ball-and-selected-moment.md) | 全文 LF1–170，QAC1–14 及所有未编号推理 | 16,017 / 170 | bff35ef7dab03813f9ad13ed05cd2139bf6d837d |
+| [research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-unread-edge-activation-budget-2026-10-12.md](https://github.com/TheorySwampland/ising-model/blob/7ed9fa6cc96aa10b3ff371d088fdac492b72b8d6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-unread-edge-activation-budget-2026-10-12.md) | 全文 LF1–142 | 13,354 / 142 | 3d867c724e8ed7d50117d8a6155ca478a44b00e7 |
 
 对应 SHA256 依次为：
 

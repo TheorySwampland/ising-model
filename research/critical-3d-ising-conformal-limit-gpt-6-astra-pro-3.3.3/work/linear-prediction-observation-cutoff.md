@@ -1,6 +1,6 @@
 # An observation cutoff for the complete microscopic linear predictor
 
-Written 2026-10-07 by the current-mixing investigator, unit Ising 3.3.3. This is an addendum to [linear-plane-projection.md](linear-plane-projection.md), LP36–LP39. The earlier manuscript remains unchanged. The source checkpoint is [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/ACACIA0047/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c); the exact same-session sources are recorded below.
+Written 2026-10-07 by the current-mixing investigator, unit Ising 3.3.3. This is an addendum to [linear-plane-projection.md](linear-plane-projection.md), LP36–LP39. The earlier manuscript remains unchanged. The source checkpoint is [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/TheorySwampland/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c); the exact same-session sources are recorded below.
 
 The Gaussian observation response of the complete optimal microscopic linear residual can also be cut off at a logarithmic time, uniformly in the outer box. A Bayes mean-square estimate controls the boundary predictor using its coefficient \(\ell^2\) norm, which finite energy bounds uniformly. The resulting tail is \(O(a^\varepsilon+1/\log(1/a))\). Under the separate Riesz two-point premises of the projection theorem, the positive nonlinear energy therefore persists in the retained finite time interval.
 

@@ -4,7 +4,7 @@ Ising 3.3.4；QSR-v1 作者候选；2026-10-12 UTC。唯一新证明作者 /root
 
 ## 1. 所得下界和前提
 
-[BCR 主文][BCR]及其[完整审稿][BCR-R]已给出原根响应的非负 self term 和原 genuine parity padding。本稿只在 BCR3 指定选择器的适用域内，进一步把**已经给定的选择质量**变成一个固定池门内的明确衰减下界。
+BCR 主文及其完整审稿已给出原根响应的非负 self term 和原 genuine parity padding。本稿只在 BCR3 指定选择器的适用域内，进一步把**已经给定的选择质量**变成一个固定池门内的明确衰减下界。
 
 具体地，保持临界自由最近邻 \(\mathbb Z^3\) Ising、原 Gaussian profile、两个原 ordered priors、实际 ordinary 完成与原 full physical kernel。若某个实际尺度 \(R\ge1\) 上，指定选择器满足 \(0\le j_R\le B\) 与 \(E_{P_R}j_R\ge m_0>0\)，其中 \(B,m_0\) 为固定常数，则存在只依赖这些常数及旧 Gaussian/critical 常数的固定有限 \(L_0\)，使同一原池的
 \[
@@ -253,6 +253,4 @@ Root 为本候选唯一新证明作者。此前只请 frontier 查找已有 self
 
 此稿尚无独审。真实尺度一致联合 boundary response、原 \(\kappa\)、native conversion、正第四亏损、固定纯幂指数、唯一 full-mesh 非高斯场、全部 Schwartz 混合矩、OS/clustering 及完整 Möbius/SCT 协变均未在本稿解决。原题 **OPEN**。全程数学程序、CAS、枚举、模拟、formal checker、收到 helper 代码体阅读/执行/import、Git CLI、远端写入及旧冻结/同行修改均为零。
 
-[BCR]: sources/BCR-main.md
-[BCR-R]: sources/BCR-review.md
 

@@ -36,20 +36,20 @@ their actual narrower scopes, stated below.
 ## 2. Unit 3.3.1: P57 projected physical fees and actual-union splits
 
 The unit is the directory with no numeric suffix:
-[critical-3d-ising-conformal-limit-gpt-6-astra-pro](https://github.com/ACACIA0047/ising-model/tree/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro).
+[critical-3d-ising-conformal-limit-gpt-6-astra-pro](https://github.com/TheorySwampland/ising-model/tree/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro).
 The latest mathematical publication is
-[1b38d4ebb9f7b68b0d786e7058ede220de569afe](https://github.com/ACACIA0047/ising-model/commit/1b38d4ebb9f7b68b0d786e7058ede220de569afe),
+[1b38d4ebb9f7b68b0d786e7058ede220de569afe](https://github.com/TheorySwampland/ising-model/commit/1b38d4ebb9f7b68b0d786e7058ede220de569afe),
 2026-10-11 23:27:44 UTC, following P56
-[a9267e3553d208cf02e785578b6c74ebf267cee6](https://github.com/ACACIA0047/ising-model/commit/a9267e3553d208cf02e785578b6c74ebf267cee6).
+[a9267e3553d208cf02e785578b6c74ebf267cee6](https://github.com/TheorySwampland/ising-model/commit/a9267e3553d208cf02e785578b6c74ebf267cee6).
 The ENTRY routes only to an older phase, so the actual latest material
 was located through the directory's commit history and its two
 existing appended report files.
 
 Read the complete new P56/P57 sections 11--12 of
-[the current report](https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.md)
+[the current report](https://github.com/TheorySwampland/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.md)
 (Git blob d9638a24a88f440cff70c33d409cc7e7b2294b92).
 P57's actual author main is embedded in
-[the paired JSON](https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.json)
+[the paired JSON](https://github.com/TheorySwampland/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.json)
 under p57_reviewed_research_delivery.complete_author_archives[0].raw_text.
 Its logical name is work/p57-physical-projection-and-union-split-payment.md;
 it is not a new canonical work path. The complete 423-LF author body
@@ -100,16 +100,16 @@ nor bound their relative information length.
 ## 3. Unit 3.3.3: selected physical spins and legal Gaussian response
 
 Latest mathematical publication:
-[79dfcf8843d8d1345d60f5653e709226ab219dbc](https://github.com/ACACIA0047/ising-model/commit/79dfcf8843d8d1345d60f5653e709226ab219dbc),
+[79dfcf8843d8d1345d60f5653e709226ab219dbc](https://github.com/TheorySwampland/ising-model/commit/79dfcf8843d8d1345d60f5653e709226ab219dbc),
 2026-10-11 23:29:05 UTC; its later receipt is
 4d43a8bbf067214188a4239f43b350e72fff2e39. The preceding new MSB
 publication is 84a4ee0e0f8ab5e9a60bd25ca9d8c1c056b9ca17.
 
 Read the complete
-[SSG report](https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-selected-physical-spins-gaussian-2026-10-11.md)
+[SSG report](https://github.com/TheorySwampland/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-selected-physical-spins-gaussian-2026-10-11.md)
 (77 LF; Git blob 38b31403d980fe902a8a398f7b439c906bc4ec20)
 and the complete
-[SSG author main](https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-physical-spins-and-gaussian-observations.md)
+[SSG author main](https://github.com/TheorySwampland/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-physical-spins-and-gaussian-observations.md)
 (421 LF; Git blob b2be1b6e26c1d06df062bf8b198a75efac35821f;
 SHA256 **0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a**).
 The middle section was reread separately after the first large tool
@@ -159,15 +159,15 @@ integrability of the relative physical score.
 ## 4. Unit 3.3.6: finite magnetic response and boundary compression
 
 Latest mathematical publication:
-[3df166c47f986fbdf7bb29fec75be152fd57a14a](https://github.com/ACACIA0047/ising-model/commit/3df166c47f986fbdf7bb29fec75be152fd57a14a),
+[3df166c47f986fbdf7bb29fec75be152fd57a14a](https://github.com/TheorySwampland/ising-model/commit/3df166c47f986fbdf7bb29fec75be152fd57a14a),
 2026-10-11 23:18:05 UTC, batch 19. The previous batch-18
 publication is be2669237d69c9b6220a591b98db448486e17d41.
 
 Read the relevant new sections of
-[the batch-19 report](https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-19.md)
+[the batch-19 report](https://github.com/TheorySwampland/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-19.md)
 (Git blob 3794b2bda23f821c8d71d8e6cfb60199f3f6bda0)
 and the complete
-[NB author main](https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch19-native-nonlinear-response.md)
+[NB author main](https://github.com/TheorySwampland/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch19-native-nonlinear-response.md)
 (574 LF; Git blob 79450f8a4b7a143a2d78f031926980d1441d2719;
 SHA256 **620778d7bd94ac5cebf557eaf6247269ddc7b7ce355297332640e2af00497af8**).
 NB1--NB33 and its complete limitations/source section were read.

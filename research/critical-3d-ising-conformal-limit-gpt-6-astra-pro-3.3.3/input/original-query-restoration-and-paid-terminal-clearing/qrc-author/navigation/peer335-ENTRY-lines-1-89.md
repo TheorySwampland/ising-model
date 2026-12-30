@@ -6,7 +6,7 @@
 
 ### 研究问题
 
-证明最近邻、零场、自由边界临界 Gibbs 态的三维 Ising 磁化场具有非高斯共形全标度极限。完整题面、量词、归一化与 Möbius 有限域要求见 [input/problem.md](input/problem.md)；其权威上游原文与来源快照见 [input/README.md](input/README.md)。
+证明最近邻、零场、自由边界临界 Gibbs 态的三维 Ising 磁化场具有非高斯共形全标度极限。完整题面、量词、归一化与 Möbius 有限域要求见 input/problem.md；其权威上游原文与来源快照见 input/README.md。
 
 ### 研究目标
 
@@ -58,31 +58,31 @@
 
 ## 当前接续记录：第五十六批，2026-10-12
 
-[报告](output/batch-56.md) · [采用核对](work/review-batch-56.md) · [来源](input/batch56-source.json) · [第55批实际收据](input/batch55-publication-receipt.json)。unit仍为Ising 3.3.5；原三维非高斯共形全题OPEN。
+[报告](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-56.md) · [采用核对](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-batch-56.md) · [来源](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch56-source.json) · [第55批实际收据](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch55-publication-receipt.json)。unit仍为Ising 3.3.5；原三维非高斯共形全题OPEN。
 
-[CNH](work/cycle-neighbor-source-hitting-curvature.md)的特定邻居source与[CSH](work/cycle-source-complete-hitting-curvature.md)的全部原source分别采用。任意正有限耦合单环、任意有限独立实场、全部重复标签：CSH支付任意更新singleton；更新位于根或邻根时支付命中正锥、原固定B及同根fixed-D完整有序g。原full w系数恰为w_x G_xr/F_r，保留x=r和原rates。
+[CNH](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cycle-neighbor-source-hitting-curvature.md)的特定邻居source与[CSH](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cycle-source-complete-hitting-curvature.md)的全部原source分别采用。任意正有限耦合单环、任意有限独立实场、全部重复标签：CSH支付任意更新singleton；更新位于根或邻根时支付命中正锥、原固定B及同根fixed-D完整有序g。原full w系数恰为w_x G_xr/F_r，保留x=r和原rates。
 
 弧等式F=H+V≥O²/E+E、完整整数current绕环项、有限场严格腔区间与解析端点平方给原曲率；没有将强制点场从全分母移除。非邻根只采用singleton/对角B，全部命中及full g未作推广；零耦合仅在有定义的原raw边界保留非负。
 
-CNH的[RSC完整独审](work/review-cycle-neighbor-source-hitting-curvature.md)与CSH的[CO新完整独审](work/review-cycle-source-complete-hitting-curvature.md)各自一票，MM真实作者接收完成；root/MM作者侧与发布采用均0新数学票。实际共同p⁻³、移动D/张量、一般图标记费用仍OPEN，历史全标记障碍保留。
+CNH的[RSC完整独审](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-cycle-neighbor-source-hitting-curvature.md)与CSH的[CO新完整独审](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-cycle-source-complete-hitting-curvature.md)各自一票，MM真实作者接收完成；root/MM作者侧与发布采用均0新数学票。实际共同p⁻³、移动D/张量、一般图标记费用仍OPEN，历史全标记障碍保留。
 
 ## 历史接续记录：第五十五批，2026-10-12
 
-[报告](output/batch-55.md) · [采用核对](work/review-batch-55.md) · [来源](input/batch55-source.json) · [第54批实际收据](input/batch54-publication-receipt.json)。原三维临界非高斯共形全题仍OPEN，unit仍为Ising 3.3.5；历史checkpoint已合并。
+报告 · [采用核对](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-batch-55.md) · 来源 · [第54批实际收据](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch54-publication-receipt.json)。原三维临界非高斯共形全题仍OPEN，unit仍为Ising 3.3.5；历史checkpoint已合并。
 
-[PG](work/original-gram-all-component-moments.md)保留原once-Gram law Π₀与完整source/rates，全部整数p,q≥0有 E_Π M_C^p M_D^q=〈c_p,c_q〉/T0≤D_pD_q；D0=1，Dn=2^(−n)d_n，d_n为sech⁴的有符号2n阶零点导数。按n=0,1,2,3,4为1、2、14、188、4016；原裸Q三阶10不移入该law。
+[PG](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-all-component-moments.md)保留原once-Gram law Π₀与完整source/rates，全部整数p,q≥0有 E_Π M_C^p M_D^q=〈c_p,c_q〉/T0≤D_pD_q；D0=1，Dn=2^(−n)d_n，d_n为sech⁴的有符号2n阶零点导数。按n=0,1,2,3,4为1、2、14、188、4016；原裸Q三阶10不移入该law。
 
-四外叶网络每次选圈端口拆分均保持连通并降圈数，最后唯一U4核；原source臂(DqG)^s w≤w与另三条A收缩支付完整tensor。原Π双cosh界为sec⁴(η/√2)sec⁴(ζ/√2)，0≤η,ζ<π/√2，故固定混合幂均一致可积。[新完整独审](work/review-original-gram-all-component-moments.md)1票PASS、[真实作者接收](work/original-gram-all-component-moments-author-acceptance.md)完成；本批采用0新增数学票。
+四外叶网络每次选圈端口拆分均保持连通并降圈数，最后唯一U4核；原source臂(DqG)^s w≤w与另三条A收缩支付完整tensor。原Π双cosh界为sec⁴(η/√2)sec⁴(ζ/√2)，0≤η,ζ<π/√2，故固定混合幂均一致可积。[新完整独审](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-all-component-moments.md)1票PASS、[真实作者接收](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-all-component-moments-author-acceptance.md)完成；本批采用0新增数学票。
 
 已有GM/HM的2、4、14、36优先权保留。源空块不强加额外谱帽；没有固定根条件Gram新结论。实际共同p⁻³、移动张量预算及一般线性指数矩继续OPEN，后续迹矩候选不作为本批前提。
 
 ## 历史接续记录：第五十四批，2026-10-12
 
-[报告](output/batch-54.md) · [采用核对](work/review-batch-54.md) · [来源](input/batch54-source.json) · [第53批实际收据](input/batch53-publication-receipt.json)。checkpoint 已合并，unit 仍为 Ising 3.3.5；原三维临界非高斯共形全题继续 OPEN。
+报告 · [采用核对](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-batch-54.md) · 来源 · [第53批实际收据](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch53-publication-receipt.json)。checkpoint 已合并，unit 仍为 Ising 3.3.5；原三维临界非高斯共形全题继续 OPEN。
 
-[OM](work/original-current-all-occupation-moments.md)在有限零场原完整 source-plus-vacuum Qk、Fk>0及qF≤w下给全部n≥1：E_Qk M^n≤2^(1−n)d_(n−1) Hn,k/Fk≤2^(1−n)d_(n−1)，d_m为sech⁴的有符号2m阶零点导数。前五项1、2、14、188、4016；旧OC3第三阶10更强，保持采用10。第五阶4016另有只用CJN k=2范围的重复标签证明。
+[OM](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-all-occupation-moments.md)在有限零场原完整 source-plus-vacuum Qk、Fk>0及qF≤w下给全部n≥1：E_Qk M^n≤2^(1−n)d_(n−1) Hn,k/Fk≤2^(1−n)d_(n−1)，d_m为sech⁴的有符号2m阶零点导数。前五项1、2、14、188、4016；旧OC3第三阶10更强，保持采用10。第五阶4016另有只用CJN k=2范围的重复标签证明。
 
-得到η<π/√2的平方根指数矩与所有固定正幂的一致可积性。[AM59采用附注](work/om-am59-premise-adoption.md)支付全阶内部前提；[完整独审](work/review-original-current-all-occupation-moments.md)1张PASS、[真实作者接收](work/original-current-all-occupation-moments-author-acceptance.md)已完成。采用OM28必须带r≥2；n=1单独由RP8零阶等式处理。作者与本批采用均0新增数学票。
+得到η<π/√2的平方根指数矩与所有固定正幂的一致可积性。[AM59采用附注](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/om-am59-premise-adoption.md)支付全阶内部前提；[完整独审](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-current-all-occupation-moments.md)1张PASS、[真实作者接收](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-all-occupation-moments-author-acceptance.md)已完成。采用OM28必须带r≥2；n=1单独由RP8零阶等式处理。作者与本批采用均0新增数学票。
 
 原Π联合矩与实际共同p⁻³/移动Hessian继续分别审查；不由裸Q矩上界替换倾斜law或支付正时间预算。无一般线性指数矩上界，无完整原题完成声明。
 

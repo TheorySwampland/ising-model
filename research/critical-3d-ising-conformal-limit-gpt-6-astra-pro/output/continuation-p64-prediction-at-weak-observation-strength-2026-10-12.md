@@ -4,7 +4,7 @@ Ising 3.3.1, continuing in its existing directory, 2026-10-12 UTC.
 
 **The original non-Gaussian conformal scaling-limit problem remains open.** This batch proves a stronger upper bound for the entire optimal prediction from the actual stopped pool, retaining the square of the observation strength on a fixed pool-mass gate. It also records a conditional lower bound for the information gained from the Gaussian coordinates outside that pool. Neither statement supplies the missing positive original-pool response.
 
-The previous own batch is the published [P63 commit](https://github.com/ACACIA0047/ising-model/commit/8712082be31f1f8c868d9a447f36c340db986727). The [initial all-unit audit](../work/continuation-audit-p62-2026-10-12.md) and [current plan](../input/research-plan.json) retain the original problem and the standing of every unit. Results are assessed by their actual hypotheses, proofs and sources; unit labels do not confer priority or authority.
+The previous own batch is the published [P63 commit](https://github.com/TheorySwampland/ising-model/commit/8712082be31f1f8c868d9a447f36c340db986727). The [initial all-unit audit](../work/continuation-audit-p62-2026-10-12.md) and [current plan](../input/research-plan.json) retain the original problem and the standing of every unit. Results are assessed by their actual hypotheses, proofs and sources; unit labels do not confer priority or authority.
 
 ## 1. Exact result on the original pool
 

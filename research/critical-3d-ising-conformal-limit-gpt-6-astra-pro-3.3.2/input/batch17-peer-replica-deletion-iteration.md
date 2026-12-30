@@ -8,7 +8,7 @@ The preceding two-source theorem gives a correct one-step law-level stability es
 
 A full replica-difference identity supplies an exact sixth-order balance for the expected fourth defect after one deletion. The ordinary scalar Lee--Yang sign of the sixth cumulant then gives an unconditional factor-four bound for the UNNORMALIZED fourth defect. Iteration yields a logarithmically growing deletion horizon with vanishing total source loss. This is weaker in step count than the qualified CJN-based statement, but requires neither deterministic-domain fourth-cumulant monotonicity nor a moment of the partition interaction ratio. The proof retains the real induced models and can pass through the fixed-source free-volume order in the original critical lattice.
 
-[Source record](../input/sources/replica-deletion-iteration.json) | [Exact checker](../checks/check_replica_deletion_iteration.py) | [Self-review](review-replica-deletion-iteration.md)
+[Source record](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/replica-deletion-iteration.json) | [Exact checker](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/check_replica_deletion_iteration.py) | [Self-review](../work/review-replica-deletion-iteration.md)
 
 ## 1. Original finite laws
 

@@ -71,6 +71,6 @@ SSG 给出
 
 来源、原生冻结布局和真实阅读范围见 [source audit](../input/selected-physical-spins-gaussian-source-audit.md)、[包入口](../input/selected-physical-spins-gaussian/README.md) 与配套 manifest。旧 SCL 原字节不可得，只按实际披露摘要给予重叠信用；没有伪造恢复或继承旧 PASS。
 
-先前 MSB 数学批次已提交为 [84a4ee0](https://github.com/ACACIA0047/ising-model/commit/84a4ee0e0f8ab5e9a60bd25ca9d8c1c056b9ca17)，134 件全文读回零差异；实际 receipt 已在 [7da9d1a](https://github.com/ACACIA0047/ising-model/commit/7da9d1ac5d8fb78ebfae9697713cbcc8dca3c96d) 持久保存，并保留其间的 Ising 3.3.7 并发提交。本批继续只修改当前 unit、使用实际最新 root tree 及非强制 expected-parent 更新。
+先前 MSB 数学批次已提交为 [84a4ee0](https://github.com/TheorySwampland/ising-model/commit/84a4ee0e0f8ab5e9a60bd25ca9d8c1c056b9ca17)，134 件全文读回零差异；实际 receipt 已在 [7da9d1a](https://github.com/TheorySwampland/ising-model/commit/7da9d1ac5d8fb78ebfae9697713cbcc8dca3c96d) 持久保存，并保留其间的 Ising 3.3.7 并发提交。本批继续只修改当前 unit、使用实际最新 root tree 及非强制 expected-parent 更新。
 
 原始固定纯幂、全正实网格唯一非 Gaussian \(\mathcal S'\) 极限、全部 Schwartz 混合矩、OS／聚类、分离点核和完整 Möbius／SCT 协变仍待证明。下一批重点是定量选中矩及同一实际 native 观测的比较。

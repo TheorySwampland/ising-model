@@ -1,6 +1,6 @@
 # Ising 3.3.3：2026-10-08 接续与精确恢复
 
-这是**未编号的接续保存**，不是原计划第68批的数学采用。最后完整发布并远端核验的研究批次为[第67批](https://github.com/ACACIA0047/ising-model/commit/43beb99b2c5dac62920efebc07dbd18657c8c059)；其[核验核心回执](../publication-batch67-core.json)一并保存。原始三维临界 Ising 的非高斯、固定纯幂全实网格完整共形极限问题仍未解决。
+这是**未编号的接续保存**，不是原计划第68批的数学采用。最后完整发布并远端核验的研究批次为[第67批](https://github.com/TheorySwampland/ising-model/commit/43beb99b2c5dac62920efebc07dbd18657c8c059)；其[核验核心回执](../publication-batch67-core.json)一并保存。原始三维临界 Ising 的非高斯、固定纯幂全实网格完整共形极限问题仍未解决。
 
 ## 为什么补充此记录
 

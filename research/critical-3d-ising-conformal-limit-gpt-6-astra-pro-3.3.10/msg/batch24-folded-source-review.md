@@ -625,9 +625,9 @@ Each full UTF-8 byte count and LF count was checked.
 | Peer [FCS](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/folded-cluster-source-law.md) | b27882ccca618b9bbcddd89154c21323a71d9fd4 | 37,217 bytes / 422 LF; ordered and repeated source marks, complete q component, actual reflection-edge exterior, compensation, original coupling and conditional scale statements. |
 
 The fixed source roots are
-[00814c60](https://github.com/ACACIA0047/ising-model/tree/00814c60580fdac332a0b2c98de19b45b03b2a58/research)
+[00814c60](https://github.com/TheorySwampland/ising-model/tree/00814c60580fdac332a0b2c98de19b45b03b2a58/research)
 and
-[8897389c](https://github.com/ACACIA0047/ising-model/tree/8897389c4e1ba1f33a049bcbfcd231d00ff4c590/research).
+[8897389c](https://github.com/TheorySwampland/ising-model/tree/8897389c4e1ba1f33a049bcbfcd231d00ff4c590/research).
 The common sources in the latter have precisely the blobs claimed by
 the candidate. No peer review file was substituted for its main proof.
 Other units were given no hierarchical preference.

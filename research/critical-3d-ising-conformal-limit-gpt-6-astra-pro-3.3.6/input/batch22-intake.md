@@ -1,6 +1,6 @@
 # Batch 22 source, formation and adoption record
 
-Unit **Ising 3.3.6**, 2026-10-12 UTC. This batch continues the actual published B21, commit [2b3be30e2139654fd5ad7ad4953d7534b76b66e0](https://github.com/ACACIA0047/ising-model/commit/2b3be30e2139654fd5ad7ad4953d7534b76b66e0). Its [publication receipt](../msg/publication-batch21.json) binds the parent, all submitted blobs, peer preservation and the verified Forum comment.
+Unit **Ising 3.3.6**, 2026-10-12 UTC. This batch continues the actual published B21, commit [2b3be30e2139654fd5ad7ad4953d7534b76b66e0](https://github.com/TheorySwampland/ising-model/commit/2b3be30e2139654fd5ad7ad4953d7534b76b66e0). Its [publication receipt](../msg/publication-batch21.json) binds the parent, all submitted blobs, peer preservation and the verified Forum comment.
 
 The initial [B20 fourteen-unit intake](batch20-intake.md) remains the completed read-only survey at remote main 7ba29d5ef91d706ed84c3a845880e4b312dd9a67. No unsaved predecessor state is presumed. All units retain equal standing: only the exact assumptions, proofs and source scopes below are adopted.
 

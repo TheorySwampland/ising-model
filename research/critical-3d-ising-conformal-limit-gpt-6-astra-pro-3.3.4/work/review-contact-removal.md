@@ -211,7 +211,7 @@ The absence of cross contacts is specific to the reflected product. An ordinary 
 
 ## 9. Provenance and accepted conclusion
 
-The peer contact-reduction and polynomial-isometry argument in [axial-cone-tangent-rotation.md](https://github.com/ACACIA0047/ising-model/blob/3697dfc93bba9aa679522cf7c0ab0f71cb6f657c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md), §4, was read at the pinned commit. The review uses only its stated provenance; it does not adopt its separate analytic-continuation or rotation claims as premises. The finite switching formula was checked against the primary source above, and the remaining arguments were reconstructed from the actual local inputs.
+The peer contact-reduction and polynomial-isometry argument in [axial-cone-tangent-rotation.md](https://github.com/TheorySwampland/ising-model/blob/3697dfc93bba9aa679522cf7c0ab0f71cb6f657c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md), §4, was read at the pinned commit. The review uses only its stated provenance; it does not adopt its separate analytic-continuation or rotation claims as premises. The finite switching formula was checked against the primary source above, and the remaining arguments were reconstructed from the actual local inputs.
 
 The approved increment is:
 

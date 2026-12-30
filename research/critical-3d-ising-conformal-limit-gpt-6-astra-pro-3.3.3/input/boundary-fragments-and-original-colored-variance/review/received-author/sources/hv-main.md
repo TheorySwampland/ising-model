@@ -5,7 +5,7 @@
 **Author:** /root/variance_loss.  
 **Read baseline:** 63a39a234d604e289221b6c7de66893e6e23f8b2.  
 **Status:** HV1--HV32 and the complete mathematical freeze passed the
-[full nonauthor review](history-variance-loss-review.md) by
+full nonauthor review by
 /root/gram_response. The author read all 430 review lines; this version
 changes review status and provenance only, with no mathematical edit.
 
@@ -650,12 +650,12 @@ other units and shared files were left unchanged.
 | ENTRY.md | e7e8437f98526f76880c5cb1d008f9e3f08bbb8f | Complete 429 lines: original task and batch continuity. |
 | input/problem.md | 30a1064c0386821a8a3653fa52eb0e8791b92a76 | Complete 18 lines: exact target and all quantifiers. |
 | input/README.md | 900acd4fa53f3bb5ce4c5524a1c43387a612e159 | Complete 23 lines: source and peer policy. |
-| [SP](source-pair-response.md) | eb56daf5ed8006712e83bbf71421c4c724e27535 | Complete 677 lines: actual first-pair rule, diagonal convention, all zero queries, positive remainder and fixed-mesh limit. |
-| [PV](pair-variance-response.md) | 807e8fa8058b9da3152dc79d784a43db37d0f03b | Complete 524 lines: exact source denominator and fractional variance convention; no local response derivative is imported into HV. |
-| [HC](source-completion-response.md) | de235532c1b5d48235e7fd14d65fe9a983cb76ff | Lines 55--249 and 332--544 continuously: finite FK/parity count and coupling, critical finite-cluster passage, completion and terminal normalization. HC21--22 were read but no differentiated-tail result is needed. |
-| [DS](deletion-stability-response.md) | 385dd89ce08b8d9b6d0e52e757bdeb5e6dc7e353 | Lines 97--330 continuously: actual downward graph, FK coloring and monotone heat-bath comparison. HV derives its lower estimate directly; it does not rerun DS's small-dose argument. |
-| [M](moment-transfer.md) | 7bb8d3ce97680dc8e090ef863e077c9bf85d811e | Lines 1--110: original-mesh M0/M9 second-moment envelope and its complete box-cover proof. Used only for the conditional uniform-variance consequence of HV19. |
-| [HS](history-stress-response.md) | 541a45753ca72db4e239b3e4250cdd1427b57f18 | Lines 187--285: complete HS9--13 visit/query attachment proof, screened for a possible direct lower bound. Its upper visit bound is not an input to HV1--32. |
+| SP | eb56daf5ed8006712e83bbf71421c4c724e27535 | Complete 677 lines: actual first-pair rule, diagonal convention, all zero queries, positive remainder and fixed-mesh limit. |
+| PV | 807e8fa8058b9da3152dc79d784a43db37d0f03b | Complete 524 lines: exact source denominator and fractional variance convention; no local response derivative is imported into HV. |
+| HC | de235532c1b5d48235e7fd14d65fe9a983cb76ff | Lines 55--249 and 332--544 continuously: finite FK/parity count and coupling, critical finite-cluster passage, completion and terminal normalization. HC21--22 were read but no differentiated-tail result is needed. |
+| DS | 385dd89ce08b8d9b6d0e52e757bdeb5e6dc7e353 | Lines 97--330 continuously: actual downward graph, FK coloring and monotone heat-bath comparison. HV derives its lower estimate directly; it does not rerun DS's small-dose argument. |
+| [M](../../../../near-complete-posterior-continuation/mf-source-synthesis/sources/moment-transfer.md) | 7bb8d3ce97680dc8e090ef863e077c9bf85d811e | Lines 1--110: original-mesh M0/M9 second-moment envelope and its complete box-cover proof. Used only for the conditional uniform-variance consequence of HV19. |
+| HS | 541a45753ca72db4e239b3e4250cdd1427b57f18 | Lines 187--285: complete HS9--13 visit/query attachment proof, screened for a possible direct lower bound. Its upper visit bound is not an input to HV1--32. |
 
 Fresh primary context was read as follows:
 
@@ -723,7 +723,7 @@ the complete mathematical freeze, Git blob
 99b0029106be4eb5947901f1f1bb2f0f85c8b51f,
 31,513 UTF-8 bytes /719 LF /0 CR, and issued a full PASS without
 requiring a mathematical or textual correction. The exact
-[review](history-variance-loss-review.md) is Git blob
+review is Git blob
 2fcc1b947198bea8b30471a98b8c763f1a782139,
 18,407 bytes /430 LF /0 CR. The reviewer completed the separate
 RG mathematical freeze before opening HV and supplied no HV

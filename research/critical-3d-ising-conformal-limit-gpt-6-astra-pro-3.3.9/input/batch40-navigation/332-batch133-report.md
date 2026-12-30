@@ -10,7 +10,7 @@ PASS，必改、可选修改和未决数学项均为零。形成作者已实际�
 
 ## 本批得到什么
 
-[主稿](../work/fourth-defect-and-boundary-potential-response.md) 从有限、零场、
+[主稿](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-defect-and-boundary-potential-response.md) 从有限、零场、
 自由边界的铁磁 Ising 模型出发。补齐实际对角后的端口矩阵是自旋协方差
 Gram 矩阵，原 MP 的零对角矩阵仍不被当作半正定矩阵。真实有限 FK 分解
 只用于确定性诱导分量内的正源展开；原始两流律、随机洞和端点权重保持原样。
@@ -61,10 +61,10 @@ MP 提供完整共同分母环路定理，PH 提供原始双访问及立方和�
 
 | 文件 | 内容 |
 | --- | --- |
-| [主稿](../work/fourth-defect-and-boundary-potential-response.md) | 原始 579 LF 主稿的最小非数学状态与链接改写；每项正逆字面映射完整列出。 |
-| [完整复核 reader](../work/review-fourth-defect-and-boundary-potential-response.md) | 独审 329 LF、实际作者接受 367 LF、后验验证 74 LF 三段精确原文字节；外部说明明确角色与历史状态。 |
-| [来源 records](../input/batch133-source-records.json) | 当前原稿、来源、形成账、各冻结与读回、root 三阶段接收及文档接收记录的精确原文成员。 |
-| [来源 index](../input/batch133-source-index.json) | 原始路径、角色范围、固定 carrier/member/span、三段 reader 字节区间及所有可逆改写。 |
+| [主稿](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-defect-and-boundary-potential-response.md) | 原始 579 LF 主稿的最小非数学状态与链接改写；每项正逆字面映射完整列出。 |
+| [完整复核 reader](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-fourth-defect-and-boundary-potential-response.md) | 独审 329 LF、实际作者接受 367 LF、后验验证 74 LF 三段精确原文字节；外部说明明确角色与历史状态。 |
+| [来源 records](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch133-source-records.json) | 当前原稿、来源、形成账、各冻结与读回、root 三阶段接收及文档接收记录的精确原文成员。 |
+| [来源 index](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch133-source-index.json) | 原始路径、角色范围、固定 carrier/member/span、三段 reader 字节区间及所有可逆改写。 |
 | 本报告 | 已付成果、未付数学和实际编辑边界。 |
 
 主稿全部显示与行内数学字符串逐串相同，反向应用全部字面改写可恢复

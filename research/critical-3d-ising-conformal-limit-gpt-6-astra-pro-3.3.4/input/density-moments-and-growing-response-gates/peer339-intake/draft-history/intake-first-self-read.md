@@ -14,7 +14,7 @@
 
 ## 2. 原始目标没有变化
 
-本次完整读到的同行 [原题](https://github.com/ACACIA0047/ising-model/blob/2b3be30e2139654fd5ad7ad4953d7534b76b66e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/input/problem.md) 指定临界最近邻单位耦合、零场、自由盒极限态 \(\mu_{\beta_c}^{\mathrm f}\)，要求存在固定 \(\Delta_\sigma\in(1/2,1)\)、\(c>0\)，使
+本次完整读到的同行 [原题](https://github.com/TheorySwampland/ising-model/blob/2b3be30e2139654fd5ad7ad4953d7534b76b66e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/input/problem.md) 指定临界最近邻单位耦合、零场、自由盒极限态 \(\mu_{\beta_c}^{\mathrm f}\)，要求存在固定 \(\Delta_\sigma\in(1/2,1)\)、\(c>0\)，使
 \[
 \Phi_a(f)=c\,a^{3-\Delta_\sigma}\sum_x\sigma_x f(ax)
 \]
@@ -43,7 +43,7 @@ base 三篇正文记载了此前完整书面审查，但本次未取得那些独
 
 ## 4. CTR 的实际概率空间与分母
 
-[CTR 正文](https://github.com/ACACIA0047/ising-model/blob/2b3be30e2139654fd5ad7ad4953d7534b76b66e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/current-center.md) 先固定每个实 \(N\ge1\)、\(u>0\)，使用完整 Gaussian \(w_N(x)=e^{-|x|^2/(2N^2)}\)、原态方差 \(V_N=E M_N^2\)、实际 exponent field \(b_x=u w_N(x)/\sqrt{V_N}\)。其归一化为
+[CTR 正文](https://github.com/TheorySwampland/ising-model/blob/2b3be30e2139654fd5ad7ad4953d7534b76b66e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/current-center.md) 先固定每个实 \(N\ge1\)、\(u>0\)，使用完整 Gaussian \(w_N(x)=e^{-|x|^2/(2N^2)}\)、原态方差 \(V_N=E M_N^2\)、实际 exponent field \(b_x=u w_N(x)/\sqrt{V_N}\)。其归一化为
 \[
 L_N(u)=Ee^{uM_N/\sqrt{V_N}},\qquad
 P_N(u)=\log L_N(u),\qquad
@@ -93,9 +93,9 @@ CTR9–CTR12 先在同一 coset 上把任意 \(J\ge j_0\) 与固定 \(j_0\in\{2,
 
 ## 6. 无限 current 的付款来自什么旧输入
 
-完整读取 [OSR](https://github.com/ACACIA0047/ising-model/blob/2b3be30e2139654fd5ad7ad4953d7534b76b66e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/odd-source-response.md) 及其完整 review 后，可以明确其固定 \(\ell^1\) field 构造顺序：先完成每个固定 \(N,u\) 的有限边生成函数、正一源分母、可和 ghost 尾和真实根混合，再使用最终律上的逐点参数不等式。没有从有限边收敛推出全部无限边 TV 收敛。旧 OSR 的完整 current TV 比较只连接实际响应 Palm 与真实 odd-incidence Palm，不能拿来比较本 unit 的双 pair 实验。
+完整读取 [OSR](https://github.com/TheorySwampland/ising-model/blob/2b3be30e2139654fd5ad7ad4953d7534b76b66e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/odd-source-response.md) 及其完整 review 后，可以明确其固定 \(\ell^1\) field 构造顺序：先完成每个固定 \(N,u\) 的有限边生成函数、正一源分母、可和 ghost 尾和真实根混合，再使用最终律上的逐点参数不等式。没有从有限边收敛推出全部无限边 TV 收敛。旧 OSR 的完整 current TV 比较只连接实际响应 Palm 与真实 odd-incidence Palm，不能拿来比较本 unit 的双 pair 实验。
 
-完整读取 [CC](https://github.com/ACACIA0047/ising-model/blob/2b3be30e2139654fd5ad7ad4953d7534b76b66e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/component-contact.md) 及其完整 review 后，CTR 所需 CC35–CC39 的范围也可确定。真空 current 加独立 Bernoulli 给 free FK；已采用的临界 \(m^+(\beta_c)=0\) 合同使该 FK 无无限组件。有限偶源由有限边奇偶 involution 和其已支付一致可积的权重改变取得；固定可和外场再是有限 ghost 记录的正可数混合。由此，每一条实际物理 current 的每个完整组件有限。
+完整读取 [CC](https://github.com/TheorySwampland/ising-model/blob/2b3be30e2139654fd5ad7ad4953d7534b76b66e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/component-contact.md) 及其完整 review 后，CTR 所需 CC35–CC39 的范围也可确定。真空 current 加独立 Bernoulli 给 free FK；已采用的临界 \(m^+(\beta_c)=0\) 合同使该 FK 无无限组件。有限偶源由有限边奇偶 involution 和其已支付一致可积的权重改变取得；固定可和外场再是有限 ghost 记录的正可数混合。由此，每一条实际物理 current 的每个完整组件有限。
 
 因此一源根组件上的 residual 奇点数为正奇数，CTR 的“至少三”可与 OIA 的“至少二”事件相认。该 finite-component 合同不适用于两条独立 current 的并集，也不适用于整格上的非零均匀场。各条 current 单独有限并不能使并集组件自动有限。
 
@@ -103,7 +103,7 @@ CC 的另一条实际条件附着机制要求完整支持的 root-adjusted 奇�
 
 ## 7. OIA 与 PR 的方向和实际正探针范围
 
-完整读取的 [OIA](https://github.com/ACACIA0047/ising-model/blob/2b3be30e2139654fd5ad7ad4953d7534b76b66e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/odd-incidence-aggregation-and-radial-response.md) 使用同一原 Gaussian 源，\(\delta_N=(3-EY_N^4)/2\)。其源切换保留两个 even-ghost 因子，并用
+完整读取的 [OIA](https://github.com/TheorySwampland/ising-model/blob/2b3be30e2139654fd5ad7ad4953d7534b76b66e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/odd-incidence-aggregation-and-radial-response.md) 使用同一原 Gaussian 源，\(\delta_N=(3-EY_N^4)/2\)。其源切换保留两个 even-ghost 因子，并用
 \[
 \frac{b}{\tanh b}\operatorname{sech}^2 b=\frac{2b}{\sinh(2b)}\le1
 \]
@@ -115,7 +115,7 @@ q_N(u)\le \frac{D_{g,N}u^2}{3}\left(1+\frac{D_{g,N}u^2}{6}\right),
 \]
 其中 \(D_{g,N}=2\delta_N\)。从零开始的积分与其有限性已由原有反应界支付，没有去掉小场区间。OIA 先用阈值二的有限路径见证作单向无限体积极限；CC 的后来有限组件输入才允许阈值三的额外识别，不能回写成 OIA 当时已经证明全组件有限。
 
-[PR](https://github.com/ACACIA0047/ising-model/blob/2b3be30e2139654fd5ad7ad4953d7534b76b66e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/probe-adoption-15.md) 所用 SD6–SD8 已由本人完整读取的 SD main/review 支持：每个固定非零非负实 Schwartz \(f\)，在同一充分大实 \(N\) 上，使用各自实际方差，有 \(a_fD_{g,N}\le D_{f,N}\le A_fD_{g,N}\)。正向 Gaussian 平移包络与反向正平台小 cube 平移包络不同；PR 既有审稿要求的来源叙述修正已关闭，并且 PR 当前 canonical SHA 与受审 SHA 精确相同。
+[PR](https://github.com/TheorySwampland/ising-model/blob/2b3be30e2139654fd5ad7ad4953d7534b76b66e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/probe-adoption-15.md) 所用 SD6–SD8 已由本人完整读取的 SD main/review 支持：每个固定非零非负实 Schwartz \(f\)，在同一充分大实 \(N\) 上，使用各自实际方差，有 \(a_fD_{g,N}\le D_{f,N}\le A_fD_{g,N}\)。正向 Gaussian 平移包络与反向正平台小 cube 平移包络不同；PR 既有审稿要求的来源叙述修正已关闭，并且 PR 当前 canonical SHA 与受审 SHA 精确相同。
 
 于是 PR8/PR10 的实际推论为
 \[
@@ -128,7 +128,7 @@ PR4–PR6 另以正源 Lee–Yang 零谱把 \(D_{f,N}\) 与固定真实磁场响
 
 ## 8. GZ：通用恒等式与仍未支付的符号
 
-[GZ](https://github.com/ACACIA0047/ising-model/blob/2b3be30e2139654fd5ad7ad4953d7534b76b66e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/first-zero-general-expansion.md) 的图是有限连通、零场、free pair-Ising 铁磁图，各边有限正耦合；使用整个图的 \(G\) 和 \(Q=G^{-1}\)。有限正耦合给全自旋支持，故 \(G\) 正定。这里的 \(Q\) 是协方差逆矩阵，不能与 CTR 的概率 \(\mathsf Q\) 混淆。
+[GZ](https://github.com/TheorySwampland/ising-model/blob/2b3be30e2139654fd5ad7ad4953d7534b76b66e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/first-zero-general-expansion.md) 的图是有限连通、零场、free pair-Ising 铁磁图，各边有限正耦合；使用整个图的 \(G\) 和 \(Q=G^{-1}\)。有限正耦合给全自旋支持，故 \(G\) 正定。这里的 \(Q\) 是协方差逆矩阵，不能与 CTR 的概率 \(\mathsf Q\) 混淆。
 
 对至少两点的非负 source 首零，已完整读到的 base local Lee–Yang 证明给所有 site derivative 同号非零、首零简单、严格删源比较，进而 \(0<\theta_i<\pi/2\)。删掉测试源只是把相应 \(\theta_i\) 置零；图、边、自旋律和协方差都未删除或条件化。
 
@@ -145,7 +145,7 @@ QU_{|B|+1}(\cdot,B)t_BP_{S\setminus B}(t).
 
 ## 9. CU：自由八点 cube 的实际增量与证据类型
 
-[CU](https://github.com/ACACIA0047/ising-model/blob/2b3be30e2139654fd5ad7ad4953d7534b76b66e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/cube-all-source-cone.md) 用自由最近邻 \(\{0,1\}^3\) 的 8 点、12 边、共同有限 \(J>0\)。此图只需三族：\(-QU_4\) 的 448 个坐标、\(QU_6\) 的 448 个坐标、\(-QU_8\) 的 64 个坐标。第四族结果保留 base 来源；新增六、八阶及 GZ 归约取消旧 cube“至多三源”的限制。
+[CU](https://github.com/TheorySwampland/ising-model/blob/2b3be30e2139654fd5ad7ad4953d7534b76b66e0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/cube-all-source-cone.md) 用自由最近邻 \(\{0,1\}^3\) 的 8 点、12 边、共同有限 \(J>0\)。此图只需三族：\(-QU_4\) 的 448 个坐标、\(QU_6\) 的 448 个坐标、\(-QU_8\) 的 64 个坐标。第四族结果保留 base 来源；新增六、八阶及 GZ 归约取消旧 cube“至多三源”的限制。
 
 书面正文给出原始矩多项式、Walsh 逆、含 distinguished position 的 cumulant 递归、正分母 \(E(q)Z(q)^{m-1}\) 和区间变换，\(q=e^{-2J}\in(0,1)\)。\(E\) 是四个不同 raw 特征值的乘积作为公共分母，不是按谱重数构成的 determinant。有限全支持证明其正性；重复 occurrence 仅在矩乘积里抵消，在 cumulant 分拆中继续区分。
 

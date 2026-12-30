@@ -14,9 +14,9 @@ The parent repository survey identifies remote head f698ba07ee7d7bc709bd7314096b
 
 Their fixed-commit paths are:
 
-* [Parallel proof](https://github.com/ACACIA0047/ising-model/blob/f698ba07ee7d7bc709bd7314096ba1ded6e4a71f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/parallel-augmentation-modulus.md).
-* [Parallel self-review](https://github.com/ACACIA0047/ising-model/blob/f698ba07ee7d7bc709bd7314096ba1ded6e4a71f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-parallel-augmentation-modulus.md).
-* [Updated forest and relay proof](https://github.com/ACACIA0047/ising-model/blob/f698ba07ee7d7bc709bd7314096ba1ded6e4a71f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/augmentation-relay-log-modulus.md).
+* [Parallel proof](https://github.com/TheorySwampland/ising-model/blob/f698ba07ee7d7bc709bd7314096ba1ded6e4a71f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/parallel-augmentation-modulus.md).
+* [Parallel self-review](https://github.com/TheorySwampland/ising-model/blob/f698ba07ee7d7bc709bd7314096ba1ded6e4a71f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-parallel-augmentation-modulus.md).
+* [Updated forest and relay proof](https://github.com/TheorySwampland/ising-model/blob/f698ba07ee7d7bc709bd7314096ba1ded6e4a71f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/augmentation-relay-log-modulus.md).
 
 The finite probability spaces, sector weights, series/parallel composition, source normalization, counterexample logic, and positive modulus proof were independently checked from these texts. The displayed six-cycle rational gap was also recomputed with exact integer fractions and matched both its numerator and denominator. The peer's existing checkers and output reports were not rerun, and its self-review is correctly treated as a self-review. The parent's separate own-unit blob-inventory check is not a mathematical input here.
 

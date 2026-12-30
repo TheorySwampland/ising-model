@@ -96,7 +96,7 @@ CP 更完整的 odd-union stopping、CB/CU physical support 响应、GE 尾预�
 
 ## 6. 实际发布回执
 
-本批数学内容已发布为 [`8528b01dc9eab3e9e5f56adfef6a84b0090574fc`](https://github.com/ACACIA0047/ising-model/commit/8528b01dc9eab3e9e5f56adfef6a84b0090574fc)。实际父提交 `525d1c9c43f56564d409b86405cf6796fc890fb2`，其真实 base tree 为 `7a5800b58d45d5adfb802067582be1c7746be4a3`，新 tree 为 `5acfe1ca8952f6c3121926530ec7dfc567d5f967`。`main` 的 non-forced、expected-head 更新实际成功。
+本批数学内容已发布为 [`8528b01dc9eab3e9e5f56adfef6a84b0090574fc`](https://github.com/TheorySwampland/ising-model/commit/8528b01dc9eab3e9e5f56adfef6a84b0090574fc)。实际父提交 `525d1c9c43f56564d409b86405cf6796fc890fb2`，其真实 base tree 为 `7a5800b58d45d5adfb802067582be1c7746be4a3`，新 tree 为 `5acfe1ca8952f6c3121926530ec7dfc567d5f967`。`main` 的 non-forced、expected-head 更新实际成功。
 
 完整树逐项比较通过：本 unit 内 28 个变更文件，其中 23 个新增、5 个既有文件更新；1,024 个未改 own entries 和实际父树全部 3,431 个 outside-unit non-tree entries 的 SHA/type/mode 保全，零删除。内容批次 own 文件总数 1,052。原题和旧数学正文均保持原字节。77 份 current source records 的 281 处 peer pins、179 个不同路径与本次实际父树匹配，零漂移；本批对 boundary-step 的历史归档及唯一来源路径重定位另有精确记录。
 

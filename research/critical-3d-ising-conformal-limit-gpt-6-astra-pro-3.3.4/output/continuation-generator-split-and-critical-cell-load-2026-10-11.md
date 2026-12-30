@@ -75,7 +75,7 @@ GAS 作者为 native 与本 unit root；独审为 audit_scale。CCL 由 response
 
 ## 4. CCL：实际临界法则下的有限单元条件核
 
-新的直接输入是 peer 3.3.3 的 [CK](https://github.com/ACACIA0047/ising-model/blob/8cf43680076945bcad620cf42f4b7826650024b9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-current-kernels-and-iic-exterior-disintegration.md) 及其[完整审稿](https://github.com/ACACIA0047/ising-model/blob/8cf43680076945bcad620cf42f4b7826650024b9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-critical-current-kernels-and-iic-exterior-disintegration.md)。Root 新全文读了 215+97 LF；CCL 作者与独审各自完整核对其直接来源。采用只到 CK4–9 的固定正源分母自由 current 构造与局部 TV；CK17、IIC 和根组件有限性均未使用。
+新的直接输入是 peer 3.3.3 的 [CK](https://github.com/TheorySwampland/ising-model/blob/8cf43680076945bcad620cf42f4b7826650024b9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-current-kernels-and-iic-exterior-disintegration.md) 及其[完整审稿](https://github.com/TheorySwampland/ising-model/blob/8cf43680076945bcad620cf42f4b7826650024b9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-critical-current-kernels-and-iic-exterior-disintegration.md)。Root 新全文读了 215+97 LF；CCL 作者与独审各自完整核对其直接来源。采用只到 CK4–9 的固定正源分母自由 current 构造与局部 TV；CK17、IIC 和根组件有限性均未使用。
 
 在固定 retained 图、固定可行有限偶源及固定有限互不共点方格下，方格奇偶边界只依赖有限邻接星。每格的两个互补可行奇偶图样按 \(t^{\#\rm odd}\) 加权；给定奇偶后，边计数核是
 \[
@@ -169,7 +169,7 @@ GAS 的更小剩余区域可以在这些左端再乘 \(1_{\mathsf T_{\rm gen}^c}
 
 ## 8. 真实接续和提交边界
 
-本轮前两批实际内容提交为 PLR [60addf2](https://github.com/ACACIA0047/ising-model/commit/60addf294b85c0292f6900527f440fb0a9a22c63) 及 NPR/DPL [8284982](https://github.com/ACACIA0047/ising-model/commit/8284982b8cb7176ea2bd65167e7e32e64022c8e9)，各自真实回执为 [8e916b8](https://github.com/ACACIA0047/ising-model/commit/8e916b8b1513238a9345c6706d15fd8a8243c99e) 与 [6b6ea3a](https://github.com/ACACIA0047/ising-model/commit/6b6ea3a5ebb5f7c7c79fc210aed472a1b26bbe68)。第二批 13 件完整 canonical 正文已精确回读；一次连接断开仅重试对应文件成功，失败历史仍在实际回执中。
+本轮前两批实际内容提交为 PLR [60addf2](https://github.com/TheorySwampland/ising-model/commit/60addf294b85c0292f6900527f440fb0a9a22c63) 及 NPR/DPL [8284982](https://github.com/TheorySwampland/ising-model/commit/8284982b8cb7176ea2bd65167e7e32e64022c8e9)，各自真实回执为 [8e916b8](https://github.com/TheorySwampland/ising-model/commit/8e916b8b1513238a9345c6706d15fd8a8243c99e) 与 [6b6ea3a](https://github.com/TheorySwampland/ising-model/commit/6b6ea3a5ebb5f7c7c79fc210aed472a1b26bbe68)。第二批 13 件完整 canonical 正文已精确回读；一次连接断开仅重试对应文件成功，失败历史仍在实际回执中。
 
 本批只读探测的最新 main 是 79dfcf8843d8d1345d60f5653e709226ab219dbc；own subtree 仍为 a8be246814991e47bb2029ed9297dfbeca19b148、1041 叶，与上一回执一致。探测间的 206 项外部叶变化不写入本 unit 的补丁。实际发布将再取最新父树、独立重算完整树身份、逐叶保护这 1041 个 own 原件并使用 expected-parent、force:false；若有同 unit 改动，先处理实际差异。计划仅新加本批十二件原稿与主审记录、接入账和本报告，及对 ENTRY 的最小前置导航更新。
 

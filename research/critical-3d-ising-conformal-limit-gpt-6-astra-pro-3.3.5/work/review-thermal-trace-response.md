@@ -10,17 +10,17 @@
 ## 1. 来源范围
 
 固定提交为
-[f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/ACACIA0047/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c)。
+[f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/TheorySwampland/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c)。
 
 完整读取了 -2 unit 的
-[anisotropic-bond-variance.md](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md)
+[anisotropic-bond-variance.md](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md)
 及其
-[独立审查](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance-review.md)。
+[独立审查](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance-review.md)。
 任意 profile 的矩阵切片、体对角线可和界和普通方差结论已在
 [fusion-response.md](fusion-response.md) §1.1 另行独立重建。
 
 另直接读取
-[native-energy-independence.md](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md)
+[native-energy-independence.md](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md)
 的完整 Weighted energy exponential moment 一节及 Thermal deformation without a Gaussian premise 一节，blob
 \(530bc66a90153e7e40cdc0d022284f44e5160ab1\)。
 本次采用的是有限矩阵、弱化和可和相互作用识别的方法；其 Gaussian 独立性结论不是输入。

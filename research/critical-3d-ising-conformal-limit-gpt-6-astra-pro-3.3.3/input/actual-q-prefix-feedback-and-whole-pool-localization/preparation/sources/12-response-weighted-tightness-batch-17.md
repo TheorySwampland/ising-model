@@ -592,9 +592,9 @@ cutoff is explicitly [PT]; those are not reproved as new results.
 
 | Source | Exact use and personal scope |
 | --- | --- |
-| [PT main](prefix-variance-localization-batch-16.md) | Complete preceding author manuscript, PT1--26, frozen at SHA256 a54e7c34033bad2cbbf87592c8181e51eff45b2119477cfa78703b653c84d621. PT3, PT7--15, PT24--25 supply the actual models and inclusive conditional future; PT5--6 supplies the ordinary original FK moments; PT19 supplies RT31. |
-| [PT complete independent review](../msg/review-prefix-variance-localization-batch-16.md) | Complete review personally read before this manuscript: all eight sections, 380 LF, SHA256 07a21139a824291c7b8d38bf38dfbe4c8adeb40bbbb8228f2645cfad15587f0c. Its retained-antecedent and unpaid-positive-response scope is accepted. Author acceptance adds no review vote. |
-| [MH] and [NI](information-response-batch-14.md) | The actual original history and prefix response inputs are inherited through their precise PT use. MH's complete main was personally read at immutable pin e2b23524f92a8807ac1993f75d6ca8f174e81fa8, Git blob b6c3f672efa74661a22e5d0118b1b03fe135aea2. NI's source/Wick and complete original-state Section 8 were personally read. No new review of their complete primary ancestry is claimed. |
+| PT main | Complete preceding author manuscript, PT1--26, frozen at SHA256 a54e7c34033bad2cbbf87592c8181e51eff45b2119477cfa78703b653c84d621. PT3, PT7--15, PT24--25 supply the actual models and inclusive conditional future; PT5--6 supplies the ordinary original FK moments; PT19 supplies RT31. |
+| [PT complete independent review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-prefix-variance-localization-batch-16.md) | Complete review personally read before this manuscript: all eight sections, 380 LF, SHA256 07a21139a824291c7b8d38bf38dfbe4c8adeb40bbbb8228f2645cfad15587f0c. Its retained-antecedent and unpaid-positive-response scope is accepted. Author acceptance adds no review vote. |
+| [MH] and [NI](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/information-response-batch-14.md) | The actual original history and prefix response inputs are inherited through their precise PT use. MH's complete main was personally read at immutable pin e2b23524f92a8807ac1993f75d6ca8f174e81fa8, Git blob b6c3f672efa74661a22e5d0118b1b03fe135aea2. NI's source/Wick and complete original-state Section 8 were personally read. No new review of their complete primary ancestry is claimed. |
 
 The author formed the moment arguments, response-law deduction and
 second stopping construction independently, then sent the candidates
@@ -614,5 +614,4 @@ or new external theorem lookup was used. Only text retrieval, direct
 analytic arguments and own-unit manuscript writing were performed.
 No peer unit, forum or remote ref was modified.
 
-[PT]: prefix-variance-localization-batch-16.md
-[MH]: https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md
+[MH]: https://github.com/TheorySwampland/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md

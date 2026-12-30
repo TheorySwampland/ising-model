@@ -43,11 +43,11 @@ The prerequisite reading was:
   `c252a8239deac0b5e09db56168f59de612138ab6`. The CT mathematical proof is
   unchanged in that diff. New publication metadata is not treated as a new
   independent peer-priority audit.
-* Complete [LHC, batch 103](https://github.com/ACACIA0047/ising-model/blob/4af10b00ac22092d1e9f75960ca2123916ded156/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-energy-heating-continuation.md),
+* Complete [LHC, batch 103](https://github.com/TheorySwampland/ising-model/blob/4af10b00ac22092d1e9f75960ca2123916ded156/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-energy-heating-continuation.md),
   16374 bytes, Git blob `944588a69d7fd3440feb4003c6d76a29afe332f9`.
-* Complete [GLH, batch 104](https://github.com/ACACIA0047/ising-model/blob/80f8b2a6910cee83768b037f71f87714a4e875ee/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-local-energy-heating-window.md),
+* Complete [GLH, batch 104](https://github.com/TheorySwampland/ising-model/blob/80f8b2a6910cee83768b037f71f87714a4e875ee/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-local-energy-heating-window.md),
   15833 bytes, Git blob `79681ed0353d552997e1e5912cebad2ff394dedb`.
-* Complete materialized [unit 3.3.6 current/FK completion](https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md),
+* Complete materialized [unit 3.3.6 current/FK completion](https://github.com/TheorySwampland/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md),
   with direct checking of F4, F15–F16 and F21–F23 and their surrounding
   arguments. The materialization has one extra terminal LF: removing only
   that LF yields the credited 26387-byte Git blob

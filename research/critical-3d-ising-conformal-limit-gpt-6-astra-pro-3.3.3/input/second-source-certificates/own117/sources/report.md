@@ -2,7 +2,7 @@
 
 Ising 3.3.3 · 2026-10-09 UTC · 原始三维临界非Gaussian共形标度极限：**OPEN**。
 
-本批推进两个实际原模型接口。[TGT主稿](../work/integer-translation-gaussian-tails-and-cube-windows.md)及[完整非作者审稿](../work/review-integer-translation-gaussian-tails-and-cube-windows.md)处理同一完整Gaussian源的空间尾和预测器窗口；[SEP主稿](../work/source-endpoint-payment-for-actual-remaining-graph-queries.md)及[完整非作者审稿](../work/review-source-endpoint-payment-for-actual-remaining-graph-queries.md)处理原proper-\(Q\)查询中真实剩余自由图上的单边响应。TGT1–17与SEP1–9连同各自全部未编号论证均已完成真冻结后的完整非作者审查，**两项均PASS、零必修**。
+本批推进两个实际原模型接口。[TGT主稿](../../../../work/integer-translation-gaussian-tails-and-cube-windows.md)及[完整非作者审稿](../../../../work/review-integer-translation-gaussian-tails-and-cube-windows.md)处理同一完整Gaussian源的空间尾和预测器窗口；[SEP主稿](../../../../work/source-endpoint-payment-for-actual-remaining-graph-queries.md)及[完整非作者审稿](../../../../work/review-source-endpoint-payment-for-actual-remaining-graph-queries.md)处理原proper-\(Q\)查询中真实剩余自由图上的单边响应。TGT1–17与SEP1–9连同各自全部未编号论证均已完成真冻结后的完整非作者审查，**两项均PASS、零必修**。
 
 TGT新增的是六个整数平移整源给出的双槽方差尾界。LFR的无对数四阶矩、BW的空间行和、NQ的原条件支路均保留旧归属。SEP新增的是普通删边损失中一个明确的非负端点贡献；单边tilt及QVL普通损失预算均为已发表输入。这两个增量不提供正Binder幅度或原完整共形极限的结论。
 
@@ -56,7 +56,7 @@ c_{\rm FE}=\tfrac12\operatorname{sech}^2(6\beta_c),\qquad
 \Theta_I=\max\!\left\{1,\frac{\sup_{i\in I}\sum_{j\in I}G(i,j)}
 {c_{\rm FE}}\right\}.
 \]
-[LFR12](../work/log-free-fourth-moments-and-near-critical-windows.md)已经给
+[LFR12](../../../../work/log-free-fourth-moments-and-near-critical-windows.md)已经给
 \[
 \sup_{t<\infty}\frac{ED^4}{V_R^2}\le6\Theta_Ir_I^2.
 \]
@@ -65,7 +65,7 @@ c_{\rm FE}=\tfrac12\operatorname{sech}^2(6\beta_c),\qquad
 \mathscr C_{R,n}(C_0)=
 \{I:\Lambda_n\subset I\subset\Lambda_{\lfloor C_0n\rfloor}\}.
 \]
-该类始终非空，外壳内可有任意确定增补或空洞。[BW16](../work/spatial-budget-for-full-target-predictor.md)的原红外行和给
+该类始终非空，外壳内可有任意确定增补或空洞。[BW16](../../../../work/spatial-budget-for-full-target-predictor.md)的原红外行和给
 \[
 \sup_{I\in\mathscr C_{R,n}(C_0)}6\Theta_Ir_I^2
 \le C_{\beta,\mathrm{IR},C_0}(1+n^2)e^{-2n^2/R^2}.
@@ -153,7 +153,7 @@ V_H-V_{H\setminus e}
 
 ## 5. 在原proper-\(Q\)查询法则下付清端点费用
 
-采用[QVL](../work/proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md)的同一四物理标记概率
+采用[QVL](../../../mixed-source-pool-current-decay/review/preparation-fresh-terminal/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md)的同一四物理标记概率
 \[
 \mathsf Q(a,b,x,y)=
 \frac{w_aw_bw_xw_y\,g_G(abxy)}{(3-2\delta)V^2},
@@ -206,7 +206,7 @@ E_{\mathsf Q}\sum_{k<T,\ i_k,j_k\in B_{LR}}
 
 ## 7. B15新磁化来源的兼容性记录
 
-原样安装[NI的B15来源与使用卡](../input/peer-audits/batch15-magnetic-intake-2026-10-09/b15-magnetic-response-and-actual-query-scope.md)及[精确来源账](../input/peer-audits/batch15-magnetic-intake-2026-10-09/source-and-freeze.json)。NI实际读了3.3.6 MR/LC两篇主稿及两完整审稿共1419 LF，以及两份来源记录309 LF；root只完整读这两张213 LF卡，不继承底层阅读。它们也不改写SEP冻结时的来源。
+原样安装[NI的B15来源与使用卡](../../../peer-audits/batch15-magnetic-intake-2026-10-09/b15-magnetic-response-and-actual-query-scope.md)及[精确来源账](../../../peer-audits/batch15-magnetic-intake-2026-10-09/source-and-freeze.json)。NI实际读了3.3.6 MR/LC两篇主稿及两完整审稿共1419 LF，以及两份来源记录309 LF；root只完整读这两张213 LF卡，不继承底层阅读。它们也不改写SEP冻结时的来源。
 
 卡中记录MR/LC已发表的磁化缺陷下尺度和准确场单位，并检查它与QVL保留方差事件的接口。卡§3的“整条有限查询前缀”组合仍明确为**尚未独立审查的探索**；本批不将它作为TGT或SEP前提，不给新增独审票。§4关于SEP上界证书发散的后续计算保留为该卡记录，未转写成实际查询费用下界。
 
@@ -218,6 +218,6 @@ TGT新证明作者为root；retained对root已经提供的六平移与端点计�
 
 SEP作者为NI，root仅任务与来源导航。native在07:53:27作者冻结后，于07:56:03首次实际取得125+404 LF原件；135+773 LF完整审稿及元数据08:08:25/28创建，08:08:38四件终核，08:08:51完成两审件全文回读，PASS、零必修。native原QVL作者身份与NI原QVL审者身份均披露，祖先不增加票。root已全文读SEP四件1437 LF，未修改其任一证明段。
 
-[八件冻结原稿与元数据](../input/source-tail-endpoint-intake/frozen-manuscripts.json)、[来源审计](../input/source-tail-endpoint-source-audit.md)、[身份与精确读取账](../input/source-tail-endpoint-intake/source-identities.json)保存证据。[第116批实际收据](../input/publication-batch116.json)记实际提交7eda925…、13个正文完整回读以及10371个未声明叶保留；不会预写本批尚未发生的CAS或回读。
+[八件冻结原稿与元数据](../../../source-tail-endpoint-intake/frozen-manuscripts.json)、[来源审计](../../../source-tail-endpoint-source-audit.md)、[身份与精确读取账](../../../source-tail-endpoint-intake/source-identities.json)保存证据。[第116批实际收据](../../../publication-batch116.json)记实际提交7eda925…、13个正文完整回读以及10371个未声明叶保留；不会预写本批尚未发生的CAS或回读。
 
 本批仅向本unit增加声明文件，三个旧索引插入新段，其余并行同unit与peer叶逐项保留最新真实父树。作者、审者只执行自写身份与Git行政核验，未运行数学程序、枚举、收到的helper或shell，未读AGENTS2。固定纯幂、全实网格全律/Schwartz矩唯一、正非Gaussian幅度与完整共形协变的原始联合目标仍OPEN；既有切线Euclidean与解析结论保留。

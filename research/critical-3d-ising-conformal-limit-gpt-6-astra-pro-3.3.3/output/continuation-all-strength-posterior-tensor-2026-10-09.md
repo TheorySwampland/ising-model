@@ -1,6 +1,6 @@
 # 第102批：实际后验四阶张量的全有限强度控制
 
-2026-10-09 UTC，**Ising 3.3.3**。接续第101批实际提交 [ed22ecde](https://github.com/ACACIA0047/ising-model/commit/ed22ecdeca7b5bc0ad36ad5cde4c2b12efe612e0)。本批采用 [PAT 完整正文](../work/posterior-appell-transfer-and-all-strength-tensors.md)和[完整非作者审查](../work/review-posterior-appell-transfer-and-all-strength-tensors.md)，审查结论 PASS、零必修。它将原实际后验四阶张量的消失从第100批的小强度区间推进到每个固定有限强度区间；完整 bulk 记录另有大强度尾控制。**原始非高斯共形全标度极限仍 OPEN。**
+2026-10-09 UTC，**Ising 3.3.3**。接续第101批实际提交 [ed22ecde](https://github.com/TheorySwampland/ising-model/commit/ed22ecdeca7b5bc0ad36ad5cde4c2b12efe612e0)。本批采用 [PAT 完整正文](../work/posterior-appell-transfer-and-all-strength-tensors.md)和[完整非作者审查](../work/review-posterior-appell-transfer-and-all-strength-tensors.md)，审查结论 PASS、零必修。它将原实际后验四阶张量的消失从第100批的小强度区间推进到每个固定有限强度区间；完整 bulk 记录另有大强度尾控制。**原始非高斯共形全标度极限仍 OPEN。**
 
 这里控制的是同一真实输出法则下、整个有序三指标四阶累积量张量的平方范数。它没有把绝对趋零升级为初始 \(J_3\) 的线性相对界，也没有证明所假设的 Binder 缺陷趋零分支存在。
 
@@ -188,7 +188,7 @@ PFT 已解决完整张量存在与小强度预算；本批解决其任意固定�
 - 实际 native/current 费用的上界或正捕获下界。
 - 任意部分窗口上的全强度一致趋零。
 
-同期同 unit 的 [RG／BS／RH 报告](https://github.com/ACACIA0047/ising-model/blob/483e944cbb64f1b2b912c506ec8faacc7e53479d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-gaussian-interface-2026-10-09.md)已经区分 quotient 与 raw，并给出采用 PFT 的中心化 Hessian 接口。Root 完整读该报告202 LF，只按报告范围记录；它不是 PAT 的隐藏前提，也不凭报告给全部 RH 证明增加审稿票。后续可按其精确接口继续接入本批结果。
+同期同 unit 的 [RG／BS／RH 报告](https://github.com/TheorySwampland/ising-model/blob/483e944cbb64f1b2b912c506ec8faacc7e53479d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-gaussian-interface-2026-10-09.md)已经区分 quotient 与 raw，并给出采用 PFT 的中心化 Hessian 接口。Root 完整读该报告202 LF，只按报告范围记录；它不是 PAT 的隐藏前提，也不凭报告给全部 RH 证明增加审稿票。后续可按其精确接口继续接入本批结果。
 
 ## 7. 作者、独审、来源与实际发布
 

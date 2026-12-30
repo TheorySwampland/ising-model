@@ -196,7 +196,7 @@ root 在实际最终形成读检后授权自然发布。整合者复用自身 B4
 
 ## 9. 上批真实发布与本批精确边界
 
-B48 已发布于 [1eb4dd50](https://github.com/ACACIA0047/ising-model/commit/1eb4dd50fc903c9e1c5bc6f037afc1055bdfb4ba)，实际父 7ce07030b45363a2f689b68f884a0f213c75d0ad，own 树 83541ec25b3cf3e9c953102d8a8424e7d1b59abf。其 7 文件共 240,257 字节／2857 LF，于 02:03:25 UTC 核完不可变全文／blob、精确实际父差、fresh 六棵层级树、完整 own 映射、13 peers 和 root／research 外部项保持。B47 后 5 个并发提交的 compare 为完整 84 外部路径，未到 cap；实际父 own 精确等于 B47，不声称逐个检查所有中间 own 快照。
+B48 已发布于 [1eb4dd50](https://github.com/TheorySwampland/ising-model/commit/1eb4dd50fc903c9e1c5bc6f037afc1055bdfb4ba)，实际父 7ce07030b45363a2f689b68f884a0f213c75d0ad，own 树 83541ec25b3cf3e9c953102d8a8424e7d1b59abf。其 7 文件共 240,257 字节／2857 LF，于 02:03:25 UTC 核完不可变全文／blob、精确实际父差、fresh 六棵层级树、完整 own 映射、13 peers 和 root／research 外部项保持。B47 后 5 个并发提交的 compare 为完整 84 外部路径，未到 cap；实际父 own 精确等于 B47，不声称逐个检查所有中间 own 快照。
 
 一次建树、建提交、expected-parent 非强制 ref，无 GitHub 错误、重试、弃用候选或缓存操作。仅 7 个已核文件的本地镜像 588004aeaf63ec63c59aa195325030213ffba566 于 02:03:58 核验；从未 push scaffold。
 

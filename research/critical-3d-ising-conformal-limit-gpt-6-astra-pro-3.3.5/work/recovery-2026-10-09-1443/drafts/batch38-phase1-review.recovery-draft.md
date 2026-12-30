@@ -31,7 +31,7 @@ The initial snapshot's 5,046 LF, the 4,240-LF batch-37 manifest, the large paren
 
 ## 2. Original target and unchanged quantifiers
 
-The report's opening and final gap statements preserve [the original problem](../input/problem.md): the free-boundary infinite-volume critical state of the zero-field, unit-coupling, nearest-neighbor model on \(\mathbb Z^3\); an existential fixed \(\Delta_\sigma\in(1/2,1)\) and \(c>0\); convergence of the stated \(\Phi_a\) for all real meshes \(a\downarrow0\), without subsequences, in real tempered distributions; and every joint moment of every finite list of real Schwartz tests.
+The report's opening and final gap statements preserve [the original problem](../../../input/problem.md): the free-boundary infinite-volume critical state of the zero-field, unit-coupling, nearest-neighbor model on \(\mathbb Z^3\); an existential fixed \(\Delta_\sigma\in(1/2,1)\) and \(c>0\); convergence of the stated \(\Phi_a\) for all real meshes \(a\downarrow0\), without subsequences, in real tempered distributions; and every joint moment of every finite list of real Schwartz tests.
 
 The remaining target includes the specified non-Gaussian criterion, all scalar OS axioms including regularity, Euclidean invariance, symmetry, reflection positivity and clustering, smooth noncoincident-point correlations, \(S_2(x,y)=|x-y|^{-2\Delta_\sigma}\), and every Möbius transformation on each tuple whose original and transformed points are finite. Special conformal transformations are included. Restricting to globally finite similarities or replacing the full limit by a subsequential law would not meet this target, and the report does neither.
 
@@ -41,7 +41,7 @@ The normalized formulas involving \(J_I\) are used in their original positive-\(
 
 ## 3. Mathematical adoption: SE
 
-The report adopts the complete [SE manuscript](sixth-cumulant-relative-energy.md) and [its independent review](review-sixth-cumulant-relative-energy.md). Its (38.1) is the same full ordered contraction:
+The report adopts the complete SE manuscript and its independent review. Its (38.1) is the same full ordered contraction:
 \[
  \|H\|^2\le8\|b\|^2+20\langle a,P(Af)\rangle
                    +36\langle a,A_1^2a\rangle
@@ -65,7 +65,7 @@ have the same finite-model scope as SE26–30. The complete second-generator acc
 
 ## 4. Mathematical adoption: BU
 
-The report adopts [BU](binary-gaussian-relative-remainder.md) and [its independent review](review-binary-gaussian-relative-remainder.md) without changing the physical experiment. A fresh increment's folded Gaussian magnitude is independent of the full spin configuration and past. The actual revealing order is past, new magnitude, then sign. Moment bounds are averaged before the new magnitude; sign innovations are centered after it. The fair scalar experiment supplies only the common magnitude moments, not a replacement for the biased actual posterior.
+The report adopts BU and its independent review without changing the physical experiment. A fresh increment's folded Gaussian magnitude is independent of the full spin configuration and past. The actual revealing order is past, new magnitude, then sign. Moment bounds are averaged before the new magnitude; sign innovations are centered after it. The fair scalar experiment supplies only the common magnitude moments, not a replacement for the biased actual posterior.
 
 The four occurrence-labelled partition update has exactly coefficients \(1,-1,2,-6\), as shown in (38.5), including collisions. \(Q_1\) contains a fifth cumulant, and \(Q_2\) retains both \(1+3\) and \(2+2\) types. The denominator in \(\delta_i\) belongs to the actual conditional sign law.
 
@@ -85,7 +85,7 @@ The additional \((135c_*^4/4)\rho^3t^3T_0\) square bound and \(L^{-2}\) square d
 
 ## 5. Mathematical adoption: TF and the combined residual
 
-The report adopts [TF](triple-cumulant-flow-payment.md) and [its independent review](review-triple-cumulant-flow-payment.md). At one common field, \(T_i=\sqrt{q_i}v_iM_i\); diagonal contraction by \(v_i\le1\) and BU11 yield \(\|T\|\le c_*\rho^{3/2}\). Applying this operator to each row of \(\Theta\) proves (38.8). This common-field tensor is not identified with BU28's distinct-past sum.
+The report adopts TF and its independent review. At one common field, \(T_i=\sqrt{q_i}v_iM_i\); diagonal contraction by \(v_i\le1\) and BU11 yield \(\|T\|\le c_*\rho^{3/2}\). Applying this operator to each row of \(\Theta\) proves (38.8). This common-field tensor is not identified with BU28's distinct-past sum.
 
 The constant \(|s|^2\) removes spin-dependent time terms from the original posterior likelihood. The actual innovations diffusion starts at zero, has bounded smooth globally Lipschitz drift \(m\), and \(Dm=C_h\). Its derivative flow obeys \(\|J_u\|\le e^{\rho u}\) without a commutation assumption. The backward-semigroup martingale variance identity has coefficient one for generator \(\frac12\Delta+m\cdot\nabla\). Thus (38.9) has the correct all-finite-time \(K_\rho(t)\). The report's smooth/integrable test-function qualification and the original cutoff argument retain the needed domain.
 
@@ -130,7 +130,7 @@ Only report LF5 and LF261 are authorized status replacements; both old entire li
 
 A read-only path scan of the six proposed mathematical copies, report and five proposed whole navigation files found 1,098 ordinary inline candidates: 1,007 existing relative targets, 49 references to the ten explicit planned additions, and 42 external/anchor references. There were no unresolved targets. The full candidate-row table was not treated as a new proof reading. Final report-review and source/audit linkage still require their actual Phase-2 objects.
 
-The [combined source](../input/batch38-source.json), nine mathematical JSON raw originals within its planned larger raw package, actual six copies, two whole-report status inverse, final navigation and source-binding audit have not yet been accepted as an assembled natural-38 package. Their exact final objects are Phase 2. This prepared Phase-1 assessment does not assert their creation, publication, or remote readback. Relative links in this recovery draft retain their intended canonical-work context; this recovery-directory copy is not itself a navigable canonical adoption.
+The [combined source](../../../input/batch38-source.json), nine mathematical JSON raw originals within its planned larger raw package, actual six copies, two whole-report status inverse, final navigation and source-binding audit have not yet been accepted as an assembled natural-38 package. Their exact final objects are Phase 2. This prepared Phase-1 assessment does not assert their creation, publication, or remote readback. Relative links in this recovery draft retain their intended canonical-work context; this recovery-directory copy is not itself a navigable canonical adoption.
 
 ## 9. Actual failure history and disposition
 

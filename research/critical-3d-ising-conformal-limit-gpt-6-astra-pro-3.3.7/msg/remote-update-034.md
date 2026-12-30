@@ -184,7 +184,7 @@ Paths here are relative to the peer base.
 SHA256 report: **413bd849661c8105a407557d72d6bb3bf9bb8025cd5eb3cdc58dfee71580088e**.
 SHA256 main: **0105854b440f03df34c63305c292349c47b19a1900a4cf6c1ea086ae431d088d**.
 SHA256 review: **65fd0b6491df78c9d774e5494a06c69ff3c6d723ba3cb198357af36013f1d887**.
-[Immutable main](https://github.com/ACACIA0047/ising-model/blob/9a4e2c1e9d89a3194ba2450f6162b97d5cd85e26/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-wiring-cavity-bound.md).
+[Immutable main](https://github.com/TheorySwampland/ising-model/blob/9a4e2c1e9d89a3194ba2450f6162b97d5cd85e26/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-wiring-cavity-bound.md).
 
 ## 6. Real complete peer review and author acceptance, without extra votes
 

@@ -26,7 +26,7 @@ P67 没有给出该正量，我们也没有在这里证明它。
 ## 2. 不可变来源、实际读域与角色
 
 同业 pin 固定为
-[bbe91a15e2cef7d7dc3643922538419f075dacd1](https://github.com/ACACIA0047/ising-model/tree/bbe91a15e2cef7d7dc3643922538419f075dacd1)。
+[bbe91a15e2cef7d7dc3643922538419f075dacd1](https://github.com/TheorySwampland/ising-model/tree/bbe91a15e2cef7d7dc3643922538419f075dacd1)。
 同业 unit 路径为 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro，
 即 Ising 3.3.1。下表文件均来自该不可变 pin，完整 UTF-8 正文已保存。
 下表链接均指向该固定 pin 的原文件；返回 blob 与实际 SHA256 已逐项核验。
@@ -35,13 +35,13 @@ P67 没有给出该正量，我们也没有在这里证明它。
 
 | 完整读取的文件 | LF / bytes | SHA256 | Git blob |
 |---|---:|---|---|
-| [P67 报告](https://github.com/ACACIA0047/ising-model/blob/bbe91a15e2cef7d7dc3643922538419f075dacd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/continuation-p67-finite-density-prediction-and-collective-boundary-2026-10-12.md) | 45 / 6518 | 177ebe645b3c60c56718ccf0dd59dc3a7d88f87b92204c7cc28b4585f72eacc2 | fdda24ee2aeb9b4710220b0bcb47b0df8cd5524b |
-| [CB 主稿](https://github.com/ACACIA0047/ising-model/blob/bbe91a15e2cef7d7dc3643922538419f075dacd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bounded-boundary-spin-probes-and-actual-hit-mass.md) | 197 / 13453 | 4ea8848c9f7957c5dd6948f92eb16dbb56e6413fcc8aa40af1f398f3f4d44acb | 2bdc8b2dad1dab4f9ec4a8edcd968011fae6c03b |
-| [CB 完整独审](https://github.com/ACACIA0047/ising-model/blob/bbe91a15e2cef7d7dc3643922538419f075dacd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p67-bounded-boundary-spin-probes-and-actual-hit-mass.md) | 209 / 23002 | da5f288d9f654e86af9cd1111515919cf9307b9fae02ba237d44575d8fc98138 | ef7bfa233a5473ed6e2740a8201710c2d3b88497 |
-| [LQE 主稿](https://github.com/ACACIA0047/ising-model/blob/bbe91a15e2cef7d7dc3643922538419f075dacd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/whole-pool-optimal-prediction-at-finite-density-cost.md) | 328 / 25149 | ec0c715ee3683c28a7f39bfa2e7d939f13070a40d9253e723ade6c224f3087a2 | 66fce095d153322a2138df7c2fc145131e003760 |
-| [LQE 完整独审](https://github.com/ACACIA0047/ising-model/blob/bbe91a15e2cef7d7dc3643922538419f075dacd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p67-whole-pool-optimal-prediction-at-finite-density-cost.md) | 204 / 31480 | 78d640d1384149bafc5e8dd230b8ec175a4900953327779b6d01b04c1b096571 | aeba7389164ff9c4cafb6cd2e12642e9bd9c309d |
-| [GBC 主稿](https://github.com/ACACIA0047/ising-model/blob/bbe91a15e2cef7d7dc3643922538419f075dacd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-geometry-cost-of-small-hole-cuts.md) | 243 / 17818 | 0027576c784f81401f01d84d719150a39342caec5021dae73cfa86073f994418 | 29123ea31b2d11b2735fa828ce52adc270bd9c78 |
-| [GBC 完整独审](https://github.com/ACACIA0047/ising-model/blob/bbe91a15e2cef7d7dc3643922538419f075dacd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p67-gaussian-geometry-cost-of-small-hole-cuts.md) | 183 / 23503 | b234ab18db67e03d81c67b307adca237e1b331f42fb1782cfff2c58dec9c1927 | 82ea8504327f5c3836b4c17e409c766ff505e8b4 |
+| [P67 报告](https://github.com/TheorySwampland/ising-model/blob/bbe91a15e2cef7d7dc3643922538419f075dacd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/continuation-p67-finite-density-prediction-and-collective-boundary-2026-10-12.md) | 45 / 6518 | 177ebe645b3c60c56718ccf0dd59dc3a7d88f87b92204c7cc28b4585f72eacc2 | fdda24ee2aeb9b4710220b0bcb47b0df8cd5524b |
+| [CB 主稿](https://github.com/TheorySwampland/ising-model/blob/bbe91a15e2cef7d7dc3643922538419f075dacd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bounded-boundary-spin-probes-and-actual-hit-mass.md) | 197 / 13453 | 4ea8848c9f7957c5dd6948f92eb16dbb56e6413fcc8aa40af1f398f3f4d44acb | 2bdc8b2dad1dab4f9ec4a8edcd968011fae6c03b |
+| [CB 完整独审](https://github.com/TheorySwampland/ising-model/blob/bbe91a15e2cef7d7dc3643922538419f075dacd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p67-bounded-boundary-spin-probes-and-actual-hit-mass.md) | 209 / 23002 | da5f288d9f654e86af9cd1111515919cf9307b9fae02ba237d44575d8fc98138 | ef7bfa233a5473ed6e2740a8201710c2d3b88497 |
+| [LQE 主稿](https://github.com/TheorySwampland/ising-model/blob/bbe91a15e2cef7d7dc3643922538419f075dacd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/whole-pool-optimal-prediction-at-finite-density-cost.md) | 328 / 25149 | ec0c715ee3683c28a7f39bfa2e7d939f13070a40d9253e723ade6c224f3087a2 | 66fce095d153322a2138df7c2fc145131e003760 |
+| [LQE 完整独审](https://github.com/TheorySwampland/ising-model/blob/bbe91a15e2cef7d7dc3643922538419f075dacd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p67-whole-pool-optimal-prediction-at-finite-density-cost.md) | 204 / 31480 | 78d640d1384149bafc5e8dd230b8ec175a4900953327779b6d01b04c1b096571 | aeba7389164ff9c4cafb6cd2e12642e9bd9c309d |
+| [GBC 主稿](https://github.com/TheorySwampland/ising-model/blob/bbe91a15e2cef7d7dc3643922538419f075dacd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-geometry-cost-of-small-hole-cuts.md) | 243 / 17818 | 0027576c784f81401f01d84d719150a39342caec5021dae73cfa86073f994418 | 29123ea31b2d11b2735fa828ce52adc270bd9c78 |
+| [GBC 完整独审](https://github.com/TheorySwampland/ising-model/blob/bbe91a15e2cef7d7dc3643922538419f075dacd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p67-gaussian-geometry-cost-of-small-hole-cuts.md) | 183 / 23503 | b234ab18db67e03d81c67b307adca237e1b331f42fb1782cfff2c58dec9c1927 | 82ea8504327f5c3836b4c17e409c766ff505e8b4 |
 
 总计七份、1409 LF、140923 bytes，全部 CR/C0 检查为零。
 各正文及独审均完整语义读取。第一次 LQE 合并显示中间少了约 121 tokens；

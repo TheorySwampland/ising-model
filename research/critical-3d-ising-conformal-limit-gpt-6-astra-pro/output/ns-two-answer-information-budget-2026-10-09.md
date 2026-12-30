@@ -104,7 +104,7 @@ P33 HC29 已支付 \(B_R\) 上的整段 guarded 历史，并在其补集留下�
 
 ## 5. 来源、完整独审与版本身份
 
-本批使用既有 IH/KS 的 proper 原 stopped law，TP 的凸势及实际核恒等式；新合并段使用原 CR 正分配与 P33 HC29。所有来源均保持 [P33 receipt](https://github.com/ACACIA0047/ising-model/commit/2b2f02e2ebb0c7ef913926a6fa0612bdb2e4d53d) 的精确字节。没有新增 primary 或 peer 定理，没有改变探索策略，没有借用其他 unit 的源条件或 capture。
+本批使用既有 IH/KS 的 proper 原 stopped law，TP 的凸势及实际核恒等式；新合并段使用原 CR 正分配与 P33 HC29。所有来源均保持 [P33 receipt](https://github.com/TheorySwampland/ising-model/commit/2b2f02e2ebb0c7ef913926a6fa0612bdb2e4d53d) 的精确字节。没有新增 primary 或 peer 定理，没有改变探索策略，没有借用其他 unit 的源条件或 capture。
 
 Native 作者提供全 T 上的双回答支付及删边图证书；root 作者提供明确的 HC/CR remainder 合并及完整稿。作者检查不算独立审阅。[完整非作者审阅](../work/review-p34-two-answer-source-information.md) 和 [机器审阅记录](../input/peer-audits/p34-proof-review.json) 单独覆盖最终 161 LF 的 TB1–12、全部证明与来源／极限边界；旧 memo 的量词澄清与最终稿的审阅分开记录。
 
@@ -120,7 +120,7 @@ Native 作者提供全 T 上的双回答支付及删边图证书；root 作者�
 
 ### 已发生的内容提交与回读
 
-内容提交为 [c6506b55584d44148c7f97f858cf67b098e45d0b](https://github.com/ACACIA0047/ising-model/commit/c6506b55584d44148c7f97f858cf67b098e45d0b)，实际 parent 为 ba331f4cfc94aa2237281fbc65d2e5bcce6d911d，tree 为 b2bcba993ce768d7cfec937b1b2521ecf66a4cef。提交时间为 2026-10-09T03:10:50Z，逐文件及全树核查完成于 03:11:15 UTC。main 通过 expected-head、非 force 更新成功。
+内容提交为 [c6506b55584d44148c7f97f858cf67b098e45d0b](https://github.com/TheorySwampland/ising-model/commit/c6506b55584d44148c7f97f858cf67b098e45d0b)，实际 parent 为 ba331f4cfc94aa2237281fbc65d2e5bcce6d911d，tree 为 b2bcba993ce768d7cfec937b1b2521ecf66a4cef。提交时间为 2026-10-09T03:10:50Z，逐文件及全树核查完成于 03:11:15 UTC。main 通过 expected-head、非 force 更新成功。
 
 12 个变更文件逐一从该 immutable commit 回读，全部正文与 blob 精确一致；其中新增 7 个，零删除，零范围外变化。内容 parent 保留 P33 receipt 之后其他 unit 的 31 项 blob 变化。新 own subtree 为 c50acf65caf16edfedda087673969c1e02d23e54，1288 个 canonical 文件全部匹配，重打包差异为零。最终非写入结构检查与上述计数一致。
 

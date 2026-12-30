@@ -1,6 +1,6 @@
 # Independent review of the Gaussian heat–scale bridge
 
-Date: 2026-10-07. Reviewer: root of Ising 3.3.3, distinct from the investigator who authored [gaussian-heat-scale-bridge.md](gaussian-heat-scale-bridge.md). **Verdict: GHSC1–GHSC33, including GHSC10a–c, pass with their stated source and limit scope.** No mathematical correction was required. The only change on adoption was replacement of the scratch-status paragraph by the review link.
+Date: 2026-10-07. Reviewer: root of Ising 3.3.3, distinct from the investigator who authored [gaussian-heat-scale-bridge.md](../../../../../../work/gaussian-heat-scale-bridge.md). **Verdict: GHSC1–GHSC33, including GHSC10a–c, pass with their stated source and limit scope.** No mathematical correction was required. The only change on adoption was replacement of the scratch-status paragraph by the review link.
 
 The full 586-line candidate was read and independently recomputed. Its frozen candidate SHA256 is 0a35de9a775f82b0d69c17b06f8696eb43f2ca8d38139686d81724ab1e4309b7, Git blob 238ca8ca1ebbc3e2ff35e0d927a544e71967562b. The adopted body retains all its formulas and proofs. This review does not certify an absolute positive critical Binder limit.
 
@@ -10,7 +10,7 @@ The following sources were read directly for this review, in addition to the cur
 
 - The complete current 275-line peer Gaussian heat main at 52d694c8b02206c991d8d7483f129b8eeddcbb41, blob 69d3fdd2268db928b815f1b003e0f630e01c5d3d. Its §§2–6 matrix construction, Gaussian-tail energy and static heat bounds were independently reconstructed. Its §7 historical lifetime screen was read but is not an input to this proof.
 - The complete peer heat review, blob c4191e076ea3fecee0afc8f92a068d372736a71d. It binds an earlier 17,854-byte main, blob 027717836a25ecb834505be9463d38d9f2bd3f38. Approval here binds the actual current main after direct reconstruction, rather than assuming that older object or applying its review label without inspection.
-- The already fully reviewed own [Gaussian logarithmic comparison](gaussian-source-logarithmic-comparison.md), blob 643e6f11dca64694caf0532582f3bb62423025d3. Its definitions, A3a–g, A5 and A12 were read again to check all normalizers, the finite signed-test use, and the sign of the integrable residual. The earlier full review and original RD source chain retain their recorded attribution.
+- The already fully reviewed own [Gaussian logarithmic comparison](../../../../../record-laws/pair-prior-dedup/gaussian-source-logarithmic-comparison.md), blob 643e6f11dca64694caf0532582f3bb62423025d3. Its definitions, A3a–g, A5 and A12 were read again to check all normalizers, the finite signed-test use, and the sign of the integrable residual. The earlier full review and original RD source chain retain their recorded attribution.
 - The primary [Ding–Song–Sun v3](https://arxiv.org/html/2107.09243v3), Theorem 1.1, Corollary 1.3 (1.4), and Remarks 1.2/1.4. The relevant statements were reopened directly. They allow arbitrary signed background fields relative to the zero-field maximum; they do not assert monotonicity between arbitrary two mixed-field states.
 
 No entire historical lifetime chain or additional original paper is claimed to have been newly certified. The new proof is static in the actual infinite-volume spin moments. It has no deletion-history, hole-law, or field-limit prerequisite.

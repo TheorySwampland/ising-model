@@ -16,7 +16,7 @@ d_{ij}(x)=B_i(x)-B_j(x),\qquad
 D_{ij}(h)=\sum_xh_xd_{ij}(x).
 \]
 
-Cubic symmetry gives \(\mathbb E d_{ij}=0\). The source is the peer note [anisotropic-bond-variance.md](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md), read at the displayed pinned commit. Its theorem is
+Cubic symmetry gives \(\mathbb E d_{ij}=0\). The source is the peer note [anisotropic-bond-variance.md](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md), read at the displayed pinned commit. Its theorem is
 
 \[
  \operatorname{Var}D_{ij}(h)\le C_B\sum_x|h_x|^2,

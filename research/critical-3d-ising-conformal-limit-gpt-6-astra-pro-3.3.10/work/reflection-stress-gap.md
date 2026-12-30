@@ -452,12 +452,12 @@ R32–R34 是对这些准确条件的有限 Ising 检验。
 - 必读入口、完整题面、input README、AGENTS.md、七点星、未闭合估计、
   SCT 应力偶极主稿均完整读取；未读取 AGENTS2，其他 unit 只读。
 - peer 3.3.5
-  [normal-regularity.md](https://github.com/ACACIA0047/ising-model/blob/78f6b73a64659dce9db4ea8d816ecd09305727e4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-regularity.md)，
+  [normal-regularity.md](https://github.com/TheorySwampland/ising-model/blob/78f6b73a64659dce9db4ea8d816ecd09305727e4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-regularity.md)，
   blob fb1db4536b7a17c4698878e08b095524958397c1。
   核读 §2–3 的两种 RP、正收缩和真实法向差分证明；本稿只采用这一范围，
   不把高阶点态正则性链或固定幂极限作为本稿前提。
 - peer 3.3.5
-  [tensor-spectral-response.md](https://github.com/ACACIA0047/ising-model/blob/78f6b73a64659dce9db4ea8d816ecd09305727e4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/tensor-spectral-response.md)，
+  [tensor-spectral-response.md](https://github.com/TheorySwampland/ising-model/blob/78f6b73a64659dce9db4ea8d816ecd09305727e4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/tensor-spectral-response.md)，
   blob d650d3abbe6e2ca50ee58f7e34ea6163df4fa977。
   完整读取，用于辨别已有的 OS primitive 与普通方差、源局域性缺口；
   HQ、融合衰减和实际 Gram 的长依赖链未在本稿复核或作为定理输入。

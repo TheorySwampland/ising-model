@@ -74,5 +74,5 @@ where R=W_H'(B)-W_H(B) and A=q_H(B)-q_H(E_k)>=0. FC4 proves that a general deter
 Nor does FC4 rule out estimates involving q_H'(B), deletion cost with a different coefficient under additional assumptions, a source-dependent geometric cost, or a bound after averaging over the actual critical original prior. It has no implication that the full infinite-volume Gaussian field or the original conformal-limit target is false.
 
 The relevant old identity is CC C5-C8 in
-[conditional-completion-and-unpaid-prediction-contrast.md](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditional-completion-and-unpaid-prediction-contrast.md),
+[conditional-completion-and-unpaid-prediction-contrast.md](https://github.com/TheorySwampland/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/conditional-completion-and-unpaid-prediction-contrast.md),
 Git blob 0c50f52dc5a68506c991ce9db7a8ab6b8adbaaa0. Root personally read its full 91 LF in this continuation. The local calculation above is elementary and imports no new external theorem.

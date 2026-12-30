@@ -166,7 +166,7 @@ were not read and are not premises. The overlapping scale source was
 then read through the GitHub plugin at the explicit intake commit.
 
 The actual related predecessor is 3.3.2's
-[sequence-scale-germ.md](https://github.com/ACACIA0047/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sequence-scale-germ.md),
+[sequence-scale-germ.md](https://github.com/TheorySwampland/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sequence-scale-germ.md),
 full remote object dd9c09ba93a021e22f8db686d06c747068ec2876,
 28,760 bytes in the complete tree. Its SG3 already proves the half-power
 all-ratio Gaussian overlap, while SG4--SG7 give nonlinear covariance and
@@ -182,7 +182,7 @@ the opening of Section 6. The unreturned remainder, including the full
 analytic germ proof and final source section, was not freshly read.
 
 The corresponding
-[review-sequence-scale-germ.md](https://github.com/ACACIA0047/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-sequence-scale-germ.md)
+[review-sequence-scale-germ.md](https://github.com/TheorySwampland/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-sequence-scale-germ.md)
 has full remote object c1899f068a0971af36bcd7fbc832fc85d313223e,
 16,796 bytes. Requested lines 1--145 were read, including its complete
 actual-normalizer, repaired all-ratio input and Gaussian-overlap check,

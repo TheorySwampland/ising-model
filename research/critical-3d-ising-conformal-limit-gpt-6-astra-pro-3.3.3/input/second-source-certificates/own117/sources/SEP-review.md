@@ -1,6 +1,6 @@
 # Complete nonauthor review of source-endpoint query payment
 
-Publication navigation: [SEP batch report](../output/continuation-source-tails-and-endpoint-query-payment-2026-10-09.md) · [reviewed main](source-endpoint-payment-for-actual-remaining-graph-queries.md) · [eight exact frozen originals](../input/source-tail-endpoint-intake/frozen-manuscripts.json). Only this navigation was added; frozen reviewer text remain unchanged.
+Publication navigation: [SEP batch report](../../../../output/continuation-source-tails-and-endpoint-query-payment-2026-10-09.md) · [reviewed main](../../../../work/source-endpoint-payment-for-actual-remaining-graph-queries.md) · [eight exact frozen originals](../../../source-tail-endpoint-intake/frozen-manuscripts.json). Only this navigation was added; frozen reviewer text remain unchanged.
 
 Ising 3.3.3. Reviewer: /root/native_query_intake. Author reviewed: /root/review_native_initial_cost (NI). This review concerns the frozen SEP-v1 manuscript, not any new independent certification of its ancestors. The exact object, source scopes and final verdict are recorded below and in the companion source-and-freeze.json.
 

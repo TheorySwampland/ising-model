@@ -16,7 +16,7 @@ R1–R8、R28–R31，以及它们所用的完成空间、实际均值和标量�
 ## 1. 固定来源
 
 下列 U2 文件均从提交
-[731a34cea511eda2cdbad84cda6fa59755af6209](https://github.com/ACACIA0047/ising-model/commit/731a34cea511eda2cdbad84cda6fa59755af6209)
+[731a34cea511eda2cdbad84cda6fa59755af6209](https://github.com/TheorySwampland/ising-model/commit/731a34cea511eda2cdbad84cda6fa59755af6209)
 通过 GitHub connector 取得完整正文；路径前缀为
 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/。
 

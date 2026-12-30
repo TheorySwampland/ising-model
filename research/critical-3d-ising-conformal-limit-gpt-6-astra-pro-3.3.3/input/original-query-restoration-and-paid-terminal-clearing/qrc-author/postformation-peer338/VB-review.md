@@ -11,9 +11,9 @@ The original non-Gaussian conformal-limit problem remains **OPEN**.
 ## 1. Frozen target, complete reading and independence
 
 The reviewed target is
-[VB44 main](../work/vacuum-repair-integrability-batch-44.md),
+[VB44 main](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/vacuum-repair-integrability-batch-44.md),
 together with its separate
-[submitted formation](formation-vacuum-repair-integrability-batch-44.md).
+[submitted formation](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-vacuum-repair-integrability-batch-44.md).
 
 | Target | LF | Bytes | SHA256 | Git blob |
 |---|---:|---:|---|---|
@@ -347,13 +347,13 @@ performed it. Metadata checks do not enlarge proof-read coverage.
 
 | Source | LF / bytes | SHA256 | Git blob | Actual reviewer reading |
 |---|---:|---|---|---|
-| [GR42 main](../work/geometric-parity-repair-response-batch-42.md) | 593 / 23438 | 8a2b4d3abc8e43bf47cd60cebdf9423ed1b258987e9baffb0a76602485462442 | 594467da3c0b98bba33d73ddf1b7764ea56a239a | Prior complete 1--230, 231--445, 446--593 during this reviewer's full GR42 audit |
-| [GR42 complete review](review-geometric-parity-repair-response-batch-42.md) | 476 / 24434 | fca90cfbf80cdeb58eff4b1d54da4881844d3d31fce8778eef9c37a62ccc923b | 2e7d2a2e38226c62620bfa7634108cfe4a2a7d14 | This reviewer's preceding complete review, actually read back 1--240 and 241--476 before its freeze |
-| [PB18 main](../work/pinned-prefix-budget-batch-18.md) | 746 / 32492 | 715b95740a00417f86cb901890d257c51479cde511dc091d480289149e3c9406 | 90601621a72a9435522d2fb255ba101c73c89f33 | Fresh complete displays 1--180 and 410--610; PB6 and PB25--PB31 operative |
-| [NI14 main](../work/information-response-batch-14.md) | 981 / 39008 | 1e3bc655c785cf8dce80cbfa59a1766107e28afd77699c08e61441f1a22b1d72 | 69b5a5f906a88ad84532d915b7d74522332c8b13 | Fresh complete 770--890; NI55--NI59 establish prior Gaussian attribution |
+| [GR42 main](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md) | 593 / 23438 | 8a2b4d3abc8e43bf47cd60cebdf9423ed1b258987e9baffb0a76602485462442 | 594467da3c0b98bba33d73ddf1b7764ea56a239a | Prior complete 1--230, 231--445, 446--593 during this reviewer's full GR42 audit |
+| [GR42 complete review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-geometric-parity-repair-response-batch-42.md) | 476 / 24434 | fca90cfbf80cdeb58eff4b1d54da4881844d3d31fce8778eef9c37a62ccc923b | 2e7d2a2e38226c62620bfa7634108cfe4a2a7d14 | This reviewer's preceding complete review, actually read back 1--240 and 241--476 before its freeze |
+| [PB18 main](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pinned-prefix-budget-batch-18.md) | 746 / 32492 | 715b95740a00417f86cb901890d257c51479cde511dc091d480289149e3c9406 | 90601621a72a9435522d2fb255ba101c73c89f33 | Fresh complete displays 1--180 and 410--610; PB6 and PB25--PB31 operative |
+| [NI14 main](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/information-response-batch-14.md) | 981 / 39008 | 1e3bc655c785cf8dce80cbfa59a1766107e28afd77699c08e61441f1a22b1d72 | 69b5a5f906a88ad84532d915b7d74522332c8b13 | Fresh complete 770--890; NI55--NI59 establish prior Gaussian attribution |
 
 The immutable peer source is
-[SP at 63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
+[SP at 63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
 whole-file Git blob **eb56daf5ed8006712e83bbf71421c4c724e27535**.
 During this audit the reviewer newly fetched and completely read
 281--474 via GitHub plugin. Then the reviewer's previously fetched

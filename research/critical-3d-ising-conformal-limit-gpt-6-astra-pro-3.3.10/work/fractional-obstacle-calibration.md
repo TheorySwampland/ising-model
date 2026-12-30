@@ -426,8 +426,8 @@ The full-space semigroup fractional Laplacian, its negative power, and weighted 
 
 Root formed the fractional argument and cannot give it an independent review vote. The ordinary-walk occupation/Minkowski improvement developed jointly with the author of the separate WOV candidate motivated this calculation. The fractional construction, estimates, and all limits are proved here, so the unpublished WOV candidate is not a mathematical premise. No other unit's file was changed. No numerical or simulation test was used as proof. The author has now read every LF 1–436 of the sole independent review, including Sections 1–13, and accepts all its hypothesis, model, source-depth and limit-order restrictions. The review requested no mathematical change. FOC6, FOC7 or its sufficient replacement FOC34, and the original field/OS/conformal requirements remain unpaid. The original problem remains OPEN. This actual author reception is not another review vote.
 
-[NCO]: https://github.com/ACACIA0047/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md
-[NSR]: https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-spatial-response.md
-[CT]: https://github.com/ACACIA0047/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md
+[NCO]: https://github.com/TheorySwampland/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md
+[NSR]: https://github.com/TheorySwampland/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-spatial-response.md
+[CT]: https://github.com/TheorySwampland/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md
 [TEI]: https://arxiv.org/html/0907.0316v1
 [CRSTV]: https://arxiv.org/html/1507.04986v1

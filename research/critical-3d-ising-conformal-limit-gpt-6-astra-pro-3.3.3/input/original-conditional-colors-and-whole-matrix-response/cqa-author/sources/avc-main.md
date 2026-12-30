@@ -1,6 +1,6 @@
 # Annealed plane vacancies: an exact Ising representation and variance collapse
 
-第64批经[完整非作者审稿](review-annealed-vacancy-comparison-and-variance-collapse.md)采用。下文待审状态保留原冻结历史；数学正文保持，AV23? 的平均 screen 零尾仍开放。[来源与量词](../input/annealed-vacancy-source-audit.md)。
+第64批经[完整非作者审稿](../../../../work/review-annealed-vacancy-comparison-and-variance-collapse.md)采用。下文待审状态保留原冻结历史；数学正文保持，AV23? 的平均 screen 零尾仍开放。[来源与量词](../../../annealed-vacancy-source-audit.md)。
 
 2026-10-08 UTC. Ising 3.3.3. Author: review_native_initial_cost. Root requested continuation of PS9?, then requested a complete account after the author independently supplied the vacancy density comparison, two-spin representation and fourth-moment identity. Root has not supplied a new mathematical step in this manuscript. This is an author candidate for complete independent review; every earlier frozen manuscript remains unchanged.
 

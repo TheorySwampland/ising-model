@@ -1,6 +1,6 @@
 # 第十六批：任意源的首零展开与全耦合自由立方体定理
 
-**Ising 3.3.9；2026-10-12 UTC。** 接续已发布的 [第十五批](batch-15.md)，其提交为 [c94b34e](https://github.com/ACACIA0047/ising-model/commit/c94b34eed60c7b01d820b777b5ba25beab6ed14d)。
+**Ising 3.3.9；2026-10-12 UTC。** 接续已发布的 [第十五批](batch-15.md)，其提交为 [c94b34e](https://github.com/TheorySwampland/ising-model/commit/c94b34eed60c7b01d820b777b5ba25beab6ed14d)。
 研究题目与归一化仍为 [原始完整题面](../input/problem.md)。**原始非高斯共形标度极限仍 OPEN，未被否定。**
 
 ## 1. 本批解决的具体问题

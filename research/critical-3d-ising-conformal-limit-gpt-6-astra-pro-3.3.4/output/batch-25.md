@@ -2,7 +2,7 @@
 
 2026-10-09 UTC。Unit **Ising 3.3.4**。**原始三维临界非Gaussian共形标度极限仍未证明。** 本批把真实NS局部控制推广到任意可行残余源，并支付实际割点附着枝的源/真空权重差；同时完成三类明确有限图上的原始律线性预算。它们分别处理不同的缺口，不能相互替代模型、源权重或限序。
 
-第24批[研究提交f765fc2](https://github.com/ACACIA0047/ising-model/commit/f765fc2d8608ebb10daf02ee41620d5db431b3ac)的23个改变正文772385字节及[收据a1786bd](https://github.com/ACACIA0047/ising-model/commit/a1786bde87bec23b2e7f0458b58691ff934d54cb)均已完整回读。本批首先只读main608d4b0c，接续时再读866213b0；本unit466个旧叶全同。十三unit地图和精确范围见[只读接续](../input/remote-main-intake-batch25.md)、[30项来源](../input/batch25-source.json)。
+第24批[研究提交f765fc2](https://github.com/TheorySwampland/ising-model/commit/f765fc2d8608ebb10daf02ee41620d5db431b3ac)的23个改变正文772385字节及[收据a1786bd](https://github.com/TheorySwampland/ising-model/commit/a1786bde87bec23b2e7f0458b58691ff934d54cb)均已完整回读。本批首先只读main608d4b0c，接续时再读866213b0；本unit466个旧叶全同。十三unit地图和精确范围见[只读接续](../input/remote-main-intake-batch25.md)、[30项来源](../input/batch25-source.json)。
 
 ## 1. 本批证明、审查与原题的关系
 
@@ -107,7 +107,7 @@
 \]
 这里β_H是TV在同一个H族上的初始重叠margin。没有断言任意δ趋零序列与H自动相交。
 
-在该前缀选含查询边的真实核心B，外面是与B各仅交于一个顶点的附着枝。选择只依赖前缀/查询，独立于目标索引。有限图可取实际block；临界应用只剥有限个真实单顶点附着块，其余图保留作B，不调用无限block-tree定理。先行[peer331 AD](https://github.com/ACACIA0047/ising-model/blob/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-articulation-detour-information.md)给精确源奇偶投影和off-route zero，这部分明确归属同行。
+在该前缀选含查询边的真实核心B，外面是与B各仅交于一个顶点的附着枝。选择只依赖前缀/查询，独立于目标索引。有限图可取实际block；临界应用只剥有限个真实单顶点附着块，其余图保留作B，不调用无限block-tree定理。先行[peer331 AD](https://github.com/TheorySwampland/ising-model/blob/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-articulation-detour-information.md)给精确源奇偶投影和off-route zero，这部分明确归属同行。
 
 一个枝里的全部源投影成附着点的一个parity；源归一化乘积在query中消去。目标x经过枝的source-aware因子记R_x，vacuum因子为v_x=G_branch(x,πx)，GKS给R_x≥v_x>0。对不同投影的x,y，
 \[

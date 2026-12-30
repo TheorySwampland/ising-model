@@ -176,7 +176,7 @@ Under \(\gamma_p\), consider the second current alone. If all of its source-bear
 \tag{13}
 \]
 
-For a bound on the right, one may adjoin an independent vacuum current only within this auxiliary estimate. Its total source-bearing union contains every source-bearing component of the original \(B_p\)-current. The [multiple-remote-source record theorem](multiple-remote-source-records.md), Sections 2–4, gives, for \(B\) even and disjoint from \(S\),
+For a bound on the right, one may adjoin an independent vacuum current only within this auxiliary estimate. Its total source-bearing union contains every source-bearing component of the original \(B_p\)-current. The [multiple-remote-source record theorem](../../../../../../work/multiple-remote-source-records.md), Sections 2–4, gives, for \(B\) even and disjoint from \(S\),
 
 \[
 \mathbb P^{B,0}(C_B\cap S\ne\varnothing)
@@ -281,7 +281,7 @@ All local colored counts remain part of the comparison. In particular (20) appli
 
 The remote source correlation \(f_x\) has not been discarded; it was included in (8) and canceled only through the exact identity \(S_x=f_x\Omega_x\).
 
-For \(W=\Lambda_R\), \(n<R<m\), the critical nonroot estimate from [source-multiplicity-response.md](source-multiplicity-response.md) gives
+For \(W=\Lambda_R\), \(n<R<m\), the critical nonroot estimate from [source-multiplicity-response.md](../../../../../../work/source-multiplicity-response.md) gives
 
 \[
 e_x(\Lambda_R)
@@ -294,7 +294,7 @@ This is the second error to be sent to zero. It concerns the root-excluded port 
 
 ## 5. Critical infinite-volume passage and the precise mixing inputs
 
-All finite identities above are first passed to the specified infinite critical free-current laws with \(x,P,S,W\) fixed. The finite-source current convergence and finiteness of the marked total-current components are the inputs already audited in [annealed-domain-mixing.md](annealed-domain-mixing.md) and [odd-source-total-current-mixing.md](odd-source-total-current-mixing.md), Section 5.
+All finite identities above are first passed to the specified infinite critical free-current laws with \(x,P,S,W\) fixed. The finite-source current convergence and finiteness of the marked total-current components are the inputs already audited in [annealed-domain-mixing.md](../../../../../../work/annealed-domain-mixing.md) and [odd-source-total-current-mixing.md](odd-source-total-current-mixing.md), Section 5.
 
 For detail, let \(C\) be the union of all total-current components meeting \(A_x\). In the \(Q_x\) law it is almost surely finite. In a branch \(\gamma_p\), its total law is exactly the \(Q_x\) total law conditioned on \(x\leftrightarrow p\), by (4); hence the same finiteness holds. This uses no general finiteness claim for a union of three currents.
 
@@ -504,7 +504,7 @@ Dividing the two versions of (34) shows \(\ell_z(A)=\ell_x(A)\). We therefore wr
 \tag{35}
 \]
 
-For one remote port, (34) is the previously used local odd response coefficient in [fixed-odd-derivative-matching.md](fixed-odd-derivative-matching.md), equation (3). The coefficient itself is not a new object. What is added here is uniformity for every fixed odd number of remote ports, together with the source-colored local law behind it.
+For one remote port, (34) is the previously used local odd response coefficient in [fixed-odd-derivative-matching.md](../../../../../../work/fixed-odd-derivative-matching.md), equation (3). The coefficient itself is not a new object. What is added here is uniformity for every fixed odd number of remote ports, together with the source-colored local law behind it.
 
 There are also intrinsic spin bounds sharper than the join-dependent bounds. For every fixed vertex \(z\), GKS applied to \(A\mathbin{\triangle}\{z\}\) and \(\{z,p\}\), with one remote port \(p\), gives \(g_{A\cup\{p\}}\ge g_{A\mathbin{\triangle}\{z\}}G_{zp}\). Conversely the finite pairing inequality, rooted at \(p\), gives \(g_{A\cup\{p\}}\le\sum_{a\in A}G_{ap}g_{A\setminus\{a\}}\). Divide by \(G_{xp}\) and use the fixed-root two-point ratios. Thus
 

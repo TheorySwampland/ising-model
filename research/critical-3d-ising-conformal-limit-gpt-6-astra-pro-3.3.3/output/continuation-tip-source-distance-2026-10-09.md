@@ -43,7 +43,7 @@ d_k^{\rm src}=
 \]
 距离在**实际删去过去查询边、尚未删去下一条边的图**上计算。它不是欧氏距离，不是下一条边的 detour，也不是移源后的四个 source occurrences 的距离。空第一源时第二色仍可迫使继续查询，因此不能把这类费用先设成零。
 
-[SFN](../work/source-feasibility-weighted-nonbridge-payment.md)的有限全偶源 minor 与 [RCF18a](https://github.com/ACACIA0047/ising-model/blob/cce9f458cf4749f9f6a5b2d727e9d521c6702ce5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/retained-core-source-feasibility-budget.md)已给实际 source-square 费用。本稿逐项使用 TIP 自己的 prefix density，并保留原 target 求和与停时 mask，得到
+[SFN](../work/source-feasibility-weighted-nonbridge-payment.md)的有限全偶源 minor 与 [RCF18a](https://github.com/TheorySwampland/ising-model/blob/cce9f458cf4749f9f6a5b2d727e9d521c6702ce5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/retained-core-source-feasibility-budget.md)已给实际 source-square 费用。本稿逐项使用 TIP 自己的 prefix density，并保留原 target 求和与停时 mask，得到
 \[
 c_R E_Q\sum_{k<\nu}I_ks_k^2|q_k-p_k|\le l_R\le\delta_R
 \]
@@ -159,8 +159,8 @@ TSD 的证明使用 proper terminal density、非负费用和只扣除有限项�
 | RCF/SFN，TSD 作者与独审均完整读必要正文及审稿 | 原 TIP source-square 与明确 joining 类；本批与 TPC 必要信息组合 | 逆 source-square 或补集信息上界仍未付 |
 | P33 SA/HC、GI；NI 完整来源接入 | 已发表 guarded TIP annihilation 子类；NS 高原始 target covariance 的完整历史 KL；GI 固定 \(R\) guarded entropy | NS 到 TIP 的额外兼容须在自己 law 上证明；尺度上界不是自动的次对数 |
 | 33427 BT、NC/NCS；NI 完整来源接入 | 更大的 NS affinity certificate union；NC 精确 scalar composition 被 NCS 的源 seed 与 capped prior 障碍排除 | 不能重复计 union；不能把 stopped-event 支付当占据支付，或省去 NCS |
-| 同unit CP/KR/CO；root 全读[报告](https://github.com/ACACIA0047/ising-model/blob/62d70aea57c884fc1c75d1f38e4e10667e3b408e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-core-occupation-2026-10-09.md)165 LF | 已审核心倒数补偿、完整内部寿命 occupation、FK 支配与晚时钟尾 | 真正留下 \(e^{-2C^B/3}\) 折扣；不能删去后比较无权 KL |
-| P34；root 全读[报告](https://github.com/ACACIA0047/ising-model/blob/09c8f860cd9b297fc4a108ae003b79e1ce09c6d2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-two-answer-information-budget-2026-10-09.md)129 LF | 原 NS 整个 \(T\) 上，两种可行 post-source 都至少 \(\varepsilon\) 的费用 \(\Gamma(A)[1+2\log(1/\varepsilon)]\) | 要求实际下一步删边图中两种回答都成立；TIP 版本不能只改 law 的名字 |
+| 同unit CP/KR/CO；root 全读[报告](https://github.com/TheorySwampland/ising-model/blob/62d70aea57c884fc1c75d1f38e4e10667e3b408e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-core-occupation-2026-10-09.md)165 LF | 已审核心倒数补偿、完整内部寿命 occupation、FK 支配与晚时钟尾 | 真正留下 \(e^{-2C^B/3}\) 折扣；不能删去后比较无权 KL |
+| P34；root 全读[报告](https://github.com/TheorySwampland/ising-model/blob/09c8f860cd9b297fc4a108ae003b79e1ce09c6d2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-two-answer-information-budget-2026-10-09.md)129 LF | 原 NS 整个 \(T\) 上，两种可行 post-source 都至少 \(\varepsilon\) 的费用 \(\Gamma(A)[1+2\log(1/\varepsilon)]\) | 要求实际下一步删边图中两种回答都成立；TIP 版本不能只改 law 的名字 |
 
 这些后出结果没有改动冻结 TSD。它们使后续重点落在低原始 target covariance、弱实际 source、极端回答或逆折扣的联合费用。TSD 的 \(d^{\rm src}\) 用查询前图；P34 的 source certificate 用下一步删边后的图，二者不能互换。新结果应逐式组合，不能把不同策略、source 或 stopping history 的局部结论直接拼为原正幅度定理。
 

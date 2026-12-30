@@ -1,6 +1,6 @@
 # DO 冻结后的实际输出与平面来源比较
 
-2026-10-08 UTC。Ising 3.3.3，root 的有界只读 intake。以下阅读发生于 DO 作者 v1 冻结之后，不改写作者或独审的既有来源范围，也不增加 DO1–DO28 的证明前提。固定快照为 [0eb10c152860aa4cde9131324bb10ef709541679](https://github.com/ACACIA0047/ising-model/commit/0eb10c152860aa4cde9131324bb10ef709541679)，完整 tree 为 ff6a79ac83ee0904839062156d75b6c0c16dc151，4483 entries，无截断。
+2026-10-08 UTC。Ising 3.3.3，root 的有界只读 intake。以下阅读发生于 DO 作者 v1 冻结之后，不改写作者或独审的既有来源范围，也不增加 DO1–DO28 的证明前提。固定快照为 [0eb10c152860aa4cde9131324bb10ef709541679](https://github.com/TheorySwampland/ising-model/commit/0eb10c152860aa4cde9131324bb10ef709541679)，完整 tree 为 ff6a79ac83ee0904839062156d75b6c0c16dc151，4483 entries，无截断。
 
 ## 实际读取
 
@@ -8,12 +8,12 @@
 
 | 来源 | 完整阅读 LF | UTF-8 bytes | Git blob | SHA256 |
 |---|---:|---:|---|---|
-| [TOR](https://github.com/ACACIA0047/ising-model/blob/0eb10c152860aa4cde9131324bb10ef709541679/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/true-output-radial-and-divergence-identities.md) | 203 | 19018 | 69cfe9b57160d972f7b4ae2d5189492f60fe564b | 075f196c8c6f58486ecc677108d4ef336e1b9e7fade04c1f8322dedab862b559 |
-| [PLB](https://github.com/ACACIA0047/ising-model/blob/0eb10c152860aa4cde9131324bb10ef709541679/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-output-linear-response-budget-batch16.md) | 329 | 25519 | 5fea82be8f215901e9b72fb593cdf442ea06b95b | 1d1ec7d5b18261b812bd3db0a626be4cbca9e38d0628437e35c4430ed493b5e2 |
-| [PLI](https://github.com/ACACIA0047/ising-model/blob/0eb10c152860aa4cde9131324bb10ef709541679/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-local-information-decoupling-batch16.md) | 294 | 21119 | 27a4d51347d7a26d81faa8c1a2ec03e69b7fbe42 | e079cabd2f337b63fca287e0d064b407db69d9a8bea83eeee4d19b99b976c338 |
-| [TORR](https://github.com/ACACIA0047/ising-model/blob/0eb10c152860aa4cde9131324bb10ef709541679/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-true-output-radial-and-divergence-identities.md) | 177 | 32961 | c510f38b8312650997292efac764884079de3b2b | 8c83a6ccc4a256ad91cfd1befb8494a07938c4e91fdc59f0a35377cf62a17d58 |
-| [PLBR](https://github.com/ACACIA0047/ising-model/blob/0eb10c152860aa4cde9131324bb10ef709541679/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-plane-output-linear-response-budget-batch16.md) | 113 | 19277 | e4722abe0b42249b2f356c0a92b4d0e89500ab6f | 034ce2bda0cf1b4e284f14fa8e2d3f9f7eb8768484e86e0c6abe83a1ab310991 |
-| [PLIR](https://github.com/ACACIA0047/ising-model/blob/0eb10c152860aa4cde9131324bb10ef709541679/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-plane-local-information-decoupling-batch16.md) | 265 | 32180 | 60ba217378d44a898daf291aa3e960b7e0dfe581 | 87bf5e48bba6a195173965904ecefcf70fc3df6d1630d0b3add7a5da91b3b95b |
+| [TOR](https://github.com/TheorySwampland/ising-model/blob/0eb10c152860aa4cde9131324bb10ef709541679/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/true-output-radial-and-divergence-identities.md) | 203 | 19018 | 69cfe9b57160d972f7b4ae2d5189492f60fe564b | 075f196c8c6f58486ecc677108d4ef336e1b9e7fade04c1f8322dedab862b559 |
+| [PLB](https://github.com/TheorySwampland/ising-model/blob/0eb10c152860aa4cde9131324bb10ef709541679/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-output-linear-response-budget-batch16.md) | 329 | 25519 | 5fea82be8f215901e9b72fb593cdf442ea06b95b | 1d1ec7d5b18261b812bd3db0a626be4cbca9e38d0628437e35c4430ed493b5e2 |
+| [PLI](https://github.com/TheorySwampland/ising-model/blob/0eb10c152860aa4cde9131324bb10ef709541679/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-local-information-decoupling-batch16.md) | 294 | 21119 | 27a4d51347d7a26d81faa8c1a2ec03e69b7fbe42 | e079cabd2f337b63fca287e0d064b407db69d9a8bea83eeee4d19b99b976c338 |
+| [TORR](https://github.com/TheorySwampland/ising-model/blob/0eb10c152860aa4cde9131324bb10ef709541679/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-true-output-radial-and-divergence-identities.md) | 177 | 32961 | c510f38b8312650997292efac764884079de3b2b | 8c83a6ccc4a256ad91cfd1befb8494a07938c4e91fdc59f0a35377cf62a17d58 |
+| [PLBR](https://github.com/TheorySwampland/ising-model/blob/0eb10c152860aa4cde9131324bb10ef709541679/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-plane-output-linear-response-budget-batch16.md) | 113 | 19277 | e4722abe0b42249b2f356c0a92b4d0e89500ab6f | 034ce2bda0cf1b4e284f14fa8e2d3f9f7eb8768484e86e0c6abe83a1ab310991 |
+| [PLIR](https://github.com/TheorySwampland/ising-model/blob/0eb10c152860aa4cde9131324bb10ef709541679/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-plane-local-information-decoupling-batch16.md) | 265 | 32180 | 60ba217378d44a898daf291aa3e960b7e0dfe581 | 87bf5e48bba6a195173965904ecefcf70fc3df6d1630d0b3add7a5da91b3b95b |
 
 TOR／TORR 对应 3.3.2 的 JI1–JI16；PLB／PLBR 对应 3.3.4 的 LR1–LR30；PLI／PLIR 对应该 unit 的 MD1–MD24。原作者的 pending-review 文字保留其冻结时的历史阶段，采用状态由后置完整审稿和实际发布绑定判断。
 

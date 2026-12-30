@@ -420,7 +420,7 @@ checkers attached to those predecessors were not rerun.
 ## 5. Pinned peer intake and read-only repository comparison
 
 The source navigation is pinned to
-[`3b9e1c32f0f16780ef15d6362e03fcaba241851e`](https://github.com/ACACIA0047/ising-model/commit/3b9e1c32f0f16780ef15d6362e03fcaba241851e).
+[`3b9e1c32f0f16780ef15d6362e03fcaba241851e`](https://github.com/TheorySwampland/ising-model/commit/3b9e1c32f0f16780ef15d6362e03fcaba241851e).
 The saved recursive tree has SHA
 `1a95d13f176e68b42e29f5660b0551a36da7642e`, **8,865 entries**, and
 `truncated: false`. Its commit parent is

@@ -12,7 +12,7 @@
 \[
 U_J(A)=(-1)^{m+1}\kappa_J(A).
 \]
-[本轮全阶证明](all-order-coupling-monotonicity.md) AM-2 给出
+[本轮全阶证明](../batch33-om-bf341866/all-order-coupling-monotonicity.md) AM-2 给出
 \[
 U_J(A)\ge0,\qquad
 \partial_{J_{uv}}U_J(A)\ge0\quad(u\ne v).
@@ -55,7 +55,7 @@ T_0=\|\kappa_{4,0}(X_w,s^{\otimes3})\|_{\mathrm{HS}}^2.
 
 ## 3. 现在可以采用的完整八阶结果
 
-将上述前提代入[旧八阶主稿](../restart-2026-10-11-2224/eighth-cumulant-relative-energy.md)的完整 E8-22--39 收缩证明，得到
+将上述前提代入[旧八阶主稿](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/eighth-cumulant-relative-energy.md)的完整 E8-22--39 收缩证明，得到
 \[
 \boxed{\quad
 \|\kappa_{8,0}(X_w,s^{\otimes7})\|_{\mathrm{HS}}^2
@@ -64,7 +64,7 @@ T_0=\|\kappa_{4,0}(X_w,s^{\otimes3})\|_{\mathrm{HS}}^2.
 \]
 左侧是完整的七个自由观测指标平方和，保留所有碰撞项。它不是重复对角上的估计，也没有额外的 \(V=E_0X_w^2\) 项。
 
-旧证明的数值收缩已经有一份完整的[条件性非作者审查](../restart-2026-10-11-2224/review-eighth-cumulant-relative-energy.md)。本轮 root 重新完整读了旧主稿 480 LF、作者来源 162 LF、该审查 247 LF，并核对新 AM 的量词恰好覆盖旧前提。新的 AM 非作者审查认证新有限证明及此前提替换接口；它们没有冒充对旧 E8 每个数值收缩的第二、第三次完整审查。
+旧证明的数值收缩已经有一份完整的[条件性非作者审查](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/review-eighth-cumulant-relative-energy.md)。本轮 root 重新完整读了旧主稿 480 LF、作者来源 162 LF、该审查 247 LF，并核对新 AM 的量词恰好覆盖旧前提。新的 AM 非作者审查认证新有限证明及此前提替换接口；它们没有冒充对旧 E8 每个数值收缩的第二、第三次完整审查。
 
 单自旋给
 \[
@@ -86,7 +86,7 @@ T_0=\|\kappa_{4,0}(X_w,s^{\otimes3})\|_{\mathrm{HS}}^2.
 右侧、观测率和上界源始终是原来的 \(w,q,T_0\)。不要求每个 \(\eta\) 独立满足重新适配的条件。空活跃集的张量为零；非空活跃集有
 \(-\kappa_4(X_w,s_i,s_i,s_i)=2q_i^{3/2}F_i>0\)，所以原归一化非退化。
 
-本轮 [Development 57](sixth-frames-and-mixed-contraction.md) 还单独给出更强的
+本轮 [Development 57](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/sixth-frames-and-mixed-contraction.md) 还单独给出更强的
 \[
 I_6\le16\rho^3T_0\le16\alpha^3T_0.
 \]
@@ -136,7 +136,7 @@ T_{4,R}=6V_RJ_3(R),\qquad R\ge1.
 
 这些八阶估计发生在**零物理场／初始时刻**。原 Gaussian 观测在 \(t>0\) 产生符号混合的后验场；AM 不在这些场上给出高阶符号或高阶耦合单调性。
 
-[Development 58](relative-sixth-flow.md) 已把原相对第四累计预算压到明确的正时间八阶费用：
+[Development 58](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/relative-sixth-flow.md) 已把原相对第四累计预算压到明确的正时间八阶费用：
 \[
 \liminf_{n\to\infty}\int_0^T
 W_T(v)\,\mathfrak F_{8,R,I_n}(v)\,dv

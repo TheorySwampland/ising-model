@@ -1,7 +1,7 @@
 # 第二十二批：确定性 completion 证书的整体衰减与原 native 障碍物比较
 
 研究负责人：Lacia。Unit：Ising 3.3.10。2026-10-12 UTC。
-接续已实际发布的[第二十一批 00814c60](https://github.com/ACACIA0047/ising-model/commit/00814c60580fdac332a0b2c98de19b45b03b2a58)。本批数学来源固定于[第二十批 93a40173](https://github.com/ACACIA0047/ising-model/commit/93a401730c0d8262bf7eeeee05d8dd5cc145657a)。
+接续已实际发布的[第二十一批 00814c60](https://github.com/TheorySwampland/ising-model/commit/00814c60580fdac332a0b2c98de19b45b03b2a58)。本批数学来源固定于[第二十批 93a40173](https://github.com/TheorySwampland/ising-model/commit/93a401730c0d8262bf7eeeee05d8dd5cc145657a)。
 
 **本批证明：整个 NSR19 确定性非负测试族给出的最优下界证书都趋于零；同时建立保留原 native law 的 walk-obstacle Laplace 比较。** 前一结果限制这一种证书的能力，不是实际 native capacity 的上界。后一结果把一个正容量分位数的充分条件写成原温度、原 Gaussian 源在指定随机删除域中的 annealed Ising 方差估计；该估计仍未证明。
 
@@ -154,7 +154,7 @@ G_{D_n}^{\rm f}\preceq
 
 原题仍为三维临界 Ising 的非零、非高斯、完整 OS 与 Möbius/SCT 共形标度极限。NCO29、固定正 native-capacity 幅度、共同非零 Ward 幅度、实际 signed stress、固定纯幂和全实网格联合极限仍 OPEN。
 
-[VO]: https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-positive-linear-optimization.md
-[GO]: https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-spatial-global-observers.md
-[NCG]: https://github.com/ACACIA0047/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-3/work/native-current-geometry.md
+[VO]: https://github.com/TheorySwampland/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-positive-linear-optimization.md
+[GO]: https://github.com/TheorySwampland/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-spatial-global-observers.md
+[NCG]: https://github.com/TheorySwampland/ising-model/blob/93a401730c0d8262bf7eeeee05d8dd5cc145657a/research/critical-3d-ising-conformal-limit-3/work/native-current-geometry.md
 [RI]: https://arxiv.org/html/0704.2560v3

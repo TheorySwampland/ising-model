@@ -25,7 +25,7 @@
 | defect 的 clock-response-comparison-review.md | ff4fcf34f7a6925d86f5c126ec67d54d2f4c41a0 | 完整读取，独立重算本稿实际采用的删除代数 |
 | defect 的 signed-energy-product-review.md | ea7d2b39e8d9b95ac7eef359b0dc595babf773ef | 完整读取，另行核对覆盖数、混合 normalizer 与重复标签 |
 
-defect 来源链接固定在 [该提交](https://github.com/ACACIA0047/ising-model/tree/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-defect)；逐文件路径见独审源表。有限 signed 比较不依赖其无限 signed Gibbs 唯一性链；后者未在本审查中重新认证。
+defect 来源链接固定在 [该提交](https://github.com/TheorySwampland/ising-model/tree/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-defect)；逐文件路径见独审源表。有限 signed 比较不依赖其无限 signed Gibbs 唯一性链；后者未在本审查中重新认证。
 
 一级来源实际打开了 Edwards–Sokal 的 [APS 出版记录及摘要](https://journals.aps.org/prd/abstract/10.1103/PhysRevD.38.2009)，仅用于原联合表示归属，没有声称阅读全文。另直接读取 Grimmett 的 [The Random-Cluster Model](https://arxiv.org/pdf/math/0205237) 有限模型定义、§2.3 完整联合律、簇着色与 Theorem 2.1 及其证明，以及 §3.3 的完整 Theorem 3.4。所需有限公式在下面独立重建；不借用该文未读的无限体积结论。读取提供器标为 math/0205237v2，页脚另带较晚日期，源表保留这一差别。
 

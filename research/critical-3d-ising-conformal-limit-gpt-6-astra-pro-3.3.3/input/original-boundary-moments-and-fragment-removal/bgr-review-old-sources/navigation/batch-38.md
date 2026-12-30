@@ -10,10 +10,10 @@ This batch pays the independent root-boundary coin layer exactly and gives a col
 
 | Manuscript | Result at its proved hypotheses | Complete evidence |
 | --- | --- | --- |
-| PB1–11 | Exact simultaneous boundary saturation, same/opposite overlap-sector distinction, critical deterministic restoration budget, and a true disconnected-block consequence | [Proof](../work/batch38-saturated-ports/checkpoint-02-native-saturated-ports-and-restoration-budget.md), [whole review](../msg/batch38-saturated-ports/independent-review.md), [actual writing-author reception](../work/batch38-saturated-ports/author-review-acceptance.md) |
-| OWC1–13 | A pointwise collective mass-spread criterion and its exact original jX-weighted scalar lower bound, with two explicit unpaid mass costs | [Proof](../work/batch38-mass-spread/checkpoint-01-boundary-mass-spread.md), [whole review](../msg/batch38-mass-spread/independent-review.md), [actual writing-author reception](../work/batch38-mass-spread/author-review-acceptance.md) |
+| PB1–11 | Exact simultaneous boundary saturation, same/opposite overlap-sector distinction, critical deterministic restoration budget, and a true disconnected-block consequence | [Proof](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch38-saturated-ports/checkpoint-02-native-saturated-ports-and-restoration-budget.md), [whole review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch38-saturated-ports/independent-review.md), [actual writing-author reception](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch38-saturated-ports/author-review-acceptance.md) |
+| OWC1–13 | A pointwise collective mass-spread criterion and its exact original jX-weighted scalar lower bound, with two explicit unpaid mass costs | [Proof](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch38-mass-spread/checkpoint-01-boundary-mass-spread.md), [whole review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch38-mass-spread/independent-review.md), [actual writing-author reception](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch38-mass-spread/author-review-acceptance.md) |
 
-The [source map](../input/batch38-source-map.md), [paged complete-body archive](../input/batch38-source-bodies.json), [formation record](../input/batch38-review-and-formation.json) and [root reception](../msg/batch38-root-integration/root-reception.md) preserve complete exact texts, source histories and actual actor roles. The [B37 publication receipt](../msg/publication-batch37.json) records its actual commit, full returned-body checks, archive verification and Forum posting. Frozen pending headers remain historical text.
+The [source map](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch38-source-map.md), [paged complete-body archive](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch38-source-bodies.json), [formation record](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch38-review-and-formation.json) and [root reception](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch38-root-integration/root-reception.md) preserve complete exact texts, source histories and actual actor roles. The [B37 publication receipt](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/publication-batch37.json) records its actual commit, full returned-body checks, archive verification and Forum posting. Frozen pending headers remain historical text.
 
 ## 2. The actual original experiment is retained
 
@@ -23,7 +23,7 @@ At every fixed real Gaussian radius R, keep the critical free zero-field nearest
  V_R=\sum_{z,t}w_R(z)w_R(t)G_c(z,t),\qquad
  X_R=W_E/\lambda_R,
 \]
-with p=tanh-squared(beta_c), eta=1-exp(-2 beta_c), and 0<=j<=B. The completed root record retains all four marks, internal currents and both zero arrays on the complete edge boundary. Its conditional exterior currents are the original two vacua on the induced complement. These are the [RPF/OSF interfaces retained in B37](batch-37.md), with their exact selection and critical-hole scope.
+with p=tanh-squared(beta_c), eta=1-exp(-2 beta_c), and 0<=j<=B. The completed root record retains all four marks, internal currents and both zero arrays on the complete edge boundary. Its conditional exterior currents are the original two vacua on the induced complement. These are the RPF/OSF interfaces retained in B37, with their exact selection and critical-hole scope.
 
 The conditional identities allow bounded nonnegative complete-root-record-measurable j. Every conclusion for the original scalar J retains the narrower genuine RPF parity/cap/corridor and padding class. The future exterior graph is not inserted into a new selection density, and no hidden root is declared observed.
 
@@ -34,7 +34,7 @@ For a supported finite complete root K, fix the entire exterior current/color/au
  n_C=|E(K,C)|,\qquad h_C=1-(1-\eta)^{n_C},\qquad
  \eta\le h_C\le1.
 \]
-Edges, rather than endpoint occurrences, are counted. The root overlap sign is fair. Two distinct exterior components use disjoint cut-edge coin sets, so [PB3–5](../work/batch38-saturated-ports/checkpoint-02-native-saturated-ports-and-restoration-budget.md) give
+Edges, rather than endpoint occurrences, are counted. The root overlap sign is fair. Two distinct exterior components use disjoint cut-edge coin sets, so [PB3–5](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch38-saturated-ports/checkpoint-02-native-saturated-ports-and-restoration-budget.md) give
 \[
  P(C,C'\text{ both attach}\mid K,\text{ exterior})
  =\frac12\,1_{\{q_C=q_{C'}\}}h_Ch_{C'},
@@ -48,7 +48,7 @@ and consequently the exact existing coalescence term is
 \]
 The sum is unordered. No exterior-color independence conditional on the augmented graph is required. Multiple successful cut edges into the same component leave that component counted once.
 
-Define the same-overlap contact score by removing the two h factors from this exact formula, and call its original jX/V average \(\mathcal S_R\). Then [PB6](../work/batch38-saturated-ports/checkpoint-02-native-saturated-ports-and-restoration-budget.md) proves
+Define the same-overlap contact score by removing the two h factors from this exact formula, and call its original jX/V average \(\mathcal S_R\). Then [PB6](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch38-saturated-ports/checkpoint-02-native-saturated-ports-and-restoration-budget.md) proves
 \[
  \eta^2\mathcal S_R\le\mathcal C_R\le\mathcal S_R,
  \qquad \mathcal J_R\ge p^2\eta^2\mathcal S_R.
@@ -57,7 +57,7 @@ Thus the coin layer has a fixed cost regardless of the number of boundary ports.
 
 ## 4. The peer covariance and the deterministic budget have different roles
 
-On the same fixed free hole H and for nonnegative summable f, independent first-spin signs in the genuine two-replica marginal yield the [PB7 identity](../work/batch38-saturated-ports/checkpoint-02-native-saturated-ports-and-restoration-budget.md)
+On the same fixed free hole H and for nonnegative summable f, independent first-spin signs in the genuine two-replica marginal yield the [PB7 identity](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch38-saturated-ports/checkpoint-02-native-saturated-ports-and-restoration-budget.md)
 \[
  \operatorname{Cov}_{\mu_H}(M_f^2,\sigma_a\sigma_b)
  =4 E_{\mathcal B_H}
@@ -65,9 +65,9 @@ On the same fixed free hole H and for nonnegative summable f, independent first-
 \]
 The factor four is the product of the two ordered source cross terms and the opposite-sector factor two. The peer MP numerator therefore measures opposite-overlap mass. PB's two components must have the same overlap to join one root. No domination of one sector by the other is inferred.
 
-The peer [CS](https://github.com/ACACIA0047/ising-model/blob/bcf15405fc088531e25cf413090ad85a0e451358/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/distinct-complement-components-collective-restoration.md) and [MP](https://github.com/ACACIA0047/ising-model/blob/bcf15405fc088531e25cf413090ad85a0e451358/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/multiport-wick-loop-normalizer-and-response.md) deterministic finite-hole comparisons extend to the already constructed critical free-hole law. MP's explicit reduction supplies the strict fixed-hole radius needed for its loop series. This does not transfer MP's subcritical current-row probability or its different normalization lambda_MP=V/W.
+The peer [CS](https://github.com/TheorySwampland/ising-model/blob/bcf15405fc088531e25cf413090ad85a0e451358/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/distinct-complement-components-collective-restoration.md) and [MP](https://github.com/TheorySwampland/ising-model/blob/bcf15405fc088531e25cf413090ad85a0e451358/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/multiport-wick-loop-normalizer-and-response.md) deterministic finite-hole comparisons extend to the already constructed critical free-hole law. MP's explicit reduction supplies the strict fixed-hole radius needed for its loop series. This does not transfer MP's subcritical current-row probability or its different normalization lambda_MP=V/W.
 
-For either deterministic score c, [PB9–10](../work/batch38-saturated-ports/checkpoint-02-native-saturated-ports-and-restoration-budget.md) establish
+For either deterministic score c, [PB9–10](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch38-saturated-ports/checkpoint-02-native-saturated-ports-and-restoration-budget.md) establish
 \[
  0\le c(K;w_R)\le d_K(w_R)\le V_R-V_{G\setminus K}(w_R),
 \]
@@ -77,7 +77,7 @@ For either deterministic score c, [PB9–10](../work/batch38-saturated-ports/che
 \]
 The direct transplanted deterministic score therefore vanishes under the stipulated collapse hypothesis. This says nothing of the sign of a limiting native coalescence amount and gives no upper bound on the full scalar J. The original physical variance excess remains the unpaid term.
 
-If the induced complement has several true connected Gibbs blocks D_i, one fixed anchor edge into each block gives the [PB11 lower bound](../work/batch38-saturated-ports/checkpoint-02-native-saturated-ports-and-restoration-budget.md)
+If the induced complement has several true connected Gibbs blocks D_i, one fixed anchor edge into each block gives the [PB11 lower bound](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch38-saturated-ports/checkpoint-02-native-saturated-ports-and-restoration-budget.md)
 \[
  \mathcal C_R\ge\frac{\eta^2}{2V_R}
  E_{P_R}\!\left[jX_R\sum_{i<j}F_iF_j\right],\qquad
@@ -93,7 +93,7 @@ The OWC proof independently supplies the elementary boundary formula as credited
  Q_K=\sum_{C\in A_K}W_C^2,\qquad
  D_K=\sum_{C\in A_K}q_CW_C.
 \]
-For every partition and every two-color assignment, [OWC5–8](../work/batch38-mass-spread/checkpoint-01-boundary-mass-spread.md) give
+For every partition and every two-color assignment, [OWC5–8](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch38-mass-spread/checkpoint-01-boundary-mass-spread.md) give
 \[
  \sum_{C<C'}1_{\{q_C=q_{C'}\}}W_CW_{C'}
  =\frac{S_K^2+D_K^2-2Q_K}{4}
@@ -121,7 +121,7 @@ Fix s>0 and theta in [0,1/2), independent of R. Let g_R(K) be the actual exterio
  b_R^{\rm pool}=E_{P_R}[j1_{\{X_R<x_0\}}],\qquad
  b_R^{\rm spread}=E_{P_R}[j(1-g_R(K))].
 \]
-Then [OWC10–13](../work/batch38-mass-spread/checkpoint-01-boundary-mass-spread.md) prove
+Then [OWC10–13](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch38-mass-spread/checkpoint-01-boundary-mass-spread.md) prove
 \[
  \mathcal J_R\ge
  \frac{p^2\eta^2(1-2\theta)s^2x_0}{4}

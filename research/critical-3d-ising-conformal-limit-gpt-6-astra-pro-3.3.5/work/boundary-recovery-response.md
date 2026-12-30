@@ -2,7 +2,7 @@
 
 日期：2026-10-08，第十三批。作者：spectral_coercivity。
 固定来源基线为 main
-[70e34b605c38eb19655a9b235adc11d8d1caf010](https://github.com/ACACIA0047/ising-model/tree/70e34b605c38eb19655a9b235adc11d8d1caf010)；
+[70e34b605c38eb19655a9b235adc11d8d1caf010](https://github.com/TheorySwampland/ising-model/tree/70e34b605c38eb19655a9b235adc11d8d1caf010)；
 逐文件身份、当前读取与继承范围见 [来源记录](../input/boundary-recovery-source.json)。
 本稿只处理原模型实际热浴涨落谱的零原子，不改变 [完整题面](../input/problem.md)。
 下列新论证先由作者自查，独立复核记录另列；不能将有限证书误报为原题已解。

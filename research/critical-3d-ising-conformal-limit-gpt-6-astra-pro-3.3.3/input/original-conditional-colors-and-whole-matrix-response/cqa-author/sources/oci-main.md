@@ -1,6 +1,6 @@
 # Overlap covariance inflation by a doubled-temperature energy field
 
-Research date: 2026-10-03. This note audits the uniform tilted-covariance hypothesis in [the microscopic curvature criterion](even-channel-curvature-criterion.md). The criterion itself remains valid. The conclusions below rule out deriving its useful covariance hypothesis from ferromagnetism alone. They do not negate that hypothesis for the fixed critical nearest-neighbor model on the cubic lattice, and do not negate the continuum target.
+Research date: 2026-10-03. This note audits the uniform tilted-covariance hypothesis in [the microscopic curvature criterion](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/even-channel-curvature-criterion.md). The criterion itself remains valid. The conclusions below rule out deriving its useful covariance hypothesis from ferromagnetism alone. They do not negate that hypothesis for the fixed critical nearest-neighbor model on the cubic lattice, and do not negate the continuum target.
 
 ## 1. Result and conventions
 
@@ -130,7 +130,7 @@ The sole model-specific external input is the exact critical square-torus specif
 \tag{11}
 \]
 
-The normalization is the second derivative of `log Z` with respect to the dimensionless edge coupling, divided by the number of vertices; it contains no extra `J_c^2`. It is checked against Salas, arXiv:cond-mat/0009054v3, equations (2.1), (2.8), (2.10), and (4.19), at aspect ratio one. The original leading asymptotic is due to Ferdinand and Fisher. See [the source audit](../input/sources/critical-energy-variance.json). No assertion about three-dimensional energy exponents is used.
+The normalization is the second derivative of `log Z` with respect to the dimensionless edge coupling, divided by the number of vertices; it contains no extra `J_c^2`. It is checked against Salas, arXiv:cond-mat/0009054v3, equations (2.1), (2.8), (2.10), and (4.19), at aspect ratio one. The original leading asymptotic is due to Ferdinand and Fisher. See [the source audit](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/critical-energy-variance.json). No assertion about three-dimensional energy exponents is used.
 
 Since `|E|=2L^2`, equations (6) and (11) imply
 
@@ -229,11 +229,11 @@ The previous criterion required an operator-norm hypothesis, not the stronger en
 
 The precise fixed-cubic estimate remains a possible route: the large-field bounded-degree example is not in its shrinking field window, while the shrinking-field example has unbounded degree. Nor has a Gaussian fourth-moment branch satisfying the predecessor's Coulomb-scale assumptions been exhibited. Neither example is a counterexample to the target.
 
-A separate [even spectral-gap criterion](even-spectral-gap-criterion.md) replaces pointwise control over all tilted laws by a property of the actual Gaussian observation distribution. It must still be proved for the critical model; the present obstruction is not an estimate on that gap.
+A separate [even spectral-gap criterion](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/even-spectral-gap-criterion.md) replaces pointwise control over all tilted laws by a property of the actual Gaussian observation distribution. It must still be proved for the critical model; the present obstruction is not an estimate on that gap.
 
 ## 7. Checks and evidence
 
-[The exact checker](../checks/check_covariance_inflation.py) compares the subdivision marginal, the complete pinned joint table, the energy-covariance decomposition, finite-field conditioning, and leaf-cloud identities using rational finite-spin enumeration. The large-torus asymptotic in (11) is an explicitly cited external theorem, not a numerical certificate produced by this checker. No continuum model is simulated. The general argument rests on (4)-(21), with a [labeled self-review](review-covariance-inflation.md).
+[The exact checker](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/check_covariance_inflation.py) compares the subdivision marginal, the complete pinned joint table, the energy-covariance decomposition, finite-field conditioning, and leaf-cloud identities using rational finite-spin enumeration. The large-torus asymptotic in (11) is an explicitly cited external theorem, not a numerical certificate produced by this checker. No continuum model is simulated. The general argument rests on (4)-(21), with a [labeled self-review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-covariance-inflation.md).
 
 Exploratory floating-point maximizations on small homogeneous graphs did not expose an operator-norm increase; they were not used as evidence of a supremum bound. An additional Curie--Weiss exploration suggested finite increases, also not used in this proof. The exact decimation construction provides the all-size obstruction without either optimization.
 

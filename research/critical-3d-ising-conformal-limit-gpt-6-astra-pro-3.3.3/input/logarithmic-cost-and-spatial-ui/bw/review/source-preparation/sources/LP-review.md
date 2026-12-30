@@ -1,6 +1,6 @@
 # Independent review: the complete microscopic linear plane projection
 
-Date: 2026-10-07. Unit: Ising 3.3.3. Reviewer: the independent old-unit/proof-audit investigator. This formal report records a full independent reading and reconstruction of LP1–LP39 in [linear-plane-projection.md](linear-plane-projection.md), frozen as follows:
+Date: 2026-10-07. Unit: Ising 3.3.3. Reviewer: the independent old-unit/proof-audit investigator. This formal report records a full independent reading and reconstruction of LP1–LP39 in [linear-plane-projection.md](../../../../../../work/linear-plane-projection.md), frozen as follows:
 
 - SHA256: c75fb71f4946c257384f6c3c776b93c54cacfc96fe99f94472f9b983a989af40.
 - Git blob: 30228b0357c27b2d89bfae101f172be9f104b99b.

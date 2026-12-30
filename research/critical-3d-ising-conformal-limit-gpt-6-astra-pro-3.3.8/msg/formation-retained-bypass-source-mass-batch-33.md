@@ -158,7 +158,7 @@ votes. B33 freshly verified their main/review byte identities.
 ### Immutable MH comparison and exploratory reads
 
 The author previously read the entire 914-LF
-[macroscopic-history-loss.md](https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md)
+[macroscopic-history-loss.md](https://github.com/TheorySwampland/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md)
 at that immutable pin. Identity: 914 LF / 39,049 bytes;
 SHA256 9cfd7015ea8631f0ff6c7232e0bfb1664b5821ce2f7641fd27d6bc7f39a94df7;
 blob b6c3f672efa74661a22e5d0118b1b03fe135aea2.

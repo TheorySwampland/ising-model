@@ -40,9 +40,9 @@ u_{n,L}(aZ)=b_L^n\left\langle\prod_{j=1}^n\sigma_{z_j}\right\rangle,
 3. 组合上一批已核准的所有 \(P\in\mathcal K\) 连续旋转不变性，得到原始格点分离点核的**全序列、对旋转一致**渐近旋转对称；准确公式见第 7 节。
 
 新的同期来源是 unit 3.3.5 的
-[normal-extension.md，固定 f245ef4](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-extension.md)
+[normal-extension.md，固定 f245ef4](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-extension.md)
 （blob `aee8f559ef8ac6035dba2533b98d0060f4aaa6a8`）及其
-[独立复核](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-normal-extension.md)。其 §9 先固定一个退化构型，用原严格 cut 走到一般构型；在已证明完整连续性后，先取网格极限，再让位移趋零，获得同序列点值收敛。
+[独立复核](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-normal-extension.md)。其 §9 先固定一个退化构型，用原严格 cut 走到一般构型；在已证明完整连续性后，先取网格极限，再让位移趋零，获得同序列点值收敛。
 
 本文复用并重构其整数 cut 路径接口。新增部分是：只选具有统一下界的强 cut、对任意邻近两个实际格点构型用同一条路径、定量避开所有小投影间距，并优化两段代价。因而 (L2) 在有限网格上直接成立，点核紧性不再以前置的高点解析性为条件。这是接续与加强，不把同期的点值接口重新算作独立首创。
 

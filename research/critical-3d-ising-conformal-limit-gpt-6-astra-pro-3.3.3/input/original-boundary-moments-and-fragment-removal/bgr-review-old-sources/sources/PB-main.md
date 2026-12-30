@@ -4,7 +4,7 @@ Research checkpoint, Ising 3.3.6. Formation author: /root/conformal_os_bridge. R
 
 ## 1. Exact experiment and the two distinct tasks
 
-Retain all objects of [OSF](osf-main.md), including the actual critical free NN Ising law, full positive Gaussian \(w_R\), both ordered priors, original sourced-plus-vacuum currents, original ordinary completion, original pool \(E\), and complete marked positive-current root \(K\). At fixed real \(R\ge1\), write
+Retain all objects of [OSF](OSF-main.md), including the actual critical free NN Ising law, full positive Gaussian \(w_R\), both ordered priors, original sourced-plus-vacuum currents, original ordinary completion, original pool \(E\), and complete marked positive-current root \(K\). At fixed real \(R\ge1\), write
 \[
  V=V_R,\quad \lambda=\lambda_R=\sum_z w_R(z)G_c(0,z),\quad
  X=W_E/\lambda,\quad

@@ -432,8 +432,8 @@ The work leaves the following route boundary concrete. Exact scalar conditioning
 
 The original single pure-power normalization, whole real-mesh spin-field limit with all real-Schwartz mixed moments, a non-Gaussian limiting probe, full OS properties and clustering, smooth separated kernels, and complete Möbius covariance, including special conformal transformations, remain unresolved.
 
-[SG]: https://github.com/ACACIA0047/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/semigroup-stein.md
-[CP]: https://github.com/ACACIA0047/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/configuration-potential.md
-[DSR]: https://github.com/ACACIA0047/ising-model/blob/3af321246c5c24f3961748deda8c5d8b2675df69/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-dlr-score-stein-and-sources.md
-[DS]: https://github.com/ACACIA0047/ising-model/blob/3af321246c5c24f3961748deda8c5d8b2675df69/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-structure.md
-[DSP]: https://github.com/ACACIA0047/ising-model/blob/3af321246c5c24f3961748deda8c5d8b2675df69/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-smoothed-projection.md
+[SG]: https://github.com/TheorySwampland/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/semigroup-stein.md
+[CP]: https://github.com/TheorySwampland/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/configuration-potential.md
+[DSR]: https://github.com/TheorySwampland/ising-model/blob/3af321246c5c24f3961748deda8c5d8b2675df69/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-dlr-score-stein-and-sources.md
+[DS]: https://github.com/TheorySwampland/ising-model/blob/3af321246c5c24f3961748deda8c5d8b2675df69/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-structure.md
+[DSP]: https://github.com/TheorySwampland/ising-model/blob/3af321246c5c24f3961748deda8c5d8b2675df69/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-smoothed-projection.md

@@ -548,7 +548,7 @@ new proof step or repair. Full independent review remains pending.
 - [MB32](mesoscopic-history-buffer-batch-32.md): the original
   history law, true response kernels, far mask and all-real Gaussian
   error used in BP27--31 are adopted with their stated premises.
-- [MH](https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md):
+- [MH](https://github.com/TheorySwampland/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md):
   its actual observer-prefix source masses and two-law certificates
   are prior material. BP22 is a restoration identity and is not
   identified with the old observer drifts.

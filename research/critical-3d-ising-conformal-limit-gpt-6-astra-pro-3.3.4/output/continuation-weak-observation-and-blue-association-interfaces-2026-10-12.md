@@ -4,7 +4,7 @@ Unit：**Ising 3.3.4**。本批性质：**两组来源的完整接收、适用�
 
 ## 1. 接续基线、原始目标与本批范围
 
-上一研究批次 IFM／RPC／QSR 已发布于 [90ec34fba79d27348557b4b14c88ade0f97b00d7](https://github.com/ACACIA0047/ising-model/commit/90ec34fba79d27348557b4b14c88ade0f97b00d7)，其独立回读回执发布于 [784a5d194915451054be6682ff2f56f002d27653](https://github.com/ACACIA0047/ising-model/commit/784a5d194915451054be6682ff2f56f002d27653)。83 个研究文件的实际远端全文与五身份已核对；回执本身也于 2026-10-12 12:52:24 UTC 完成独立实际回读。详见[上一批回执](publication-inverse-fee-parity-and-root-self-response-2026-10-12.json)。
+上一研究批次 IFM／RPC／QSR 已发布于 [90ec34fba79d27348557b4b14c88ade0f97b00d7](https://github.com/TheorySwampland/ising-model/commit/90ec34fba79d27348557b4b14c88ade0f97b00d7)，其独立回读回执发布于 [784a5d194915451054be6682ff2f56f002d27653](https://github.com/TheorySwampland/ising-model/commit/784a5d194915451054be6682ff2f56f002d27653)。83 个研究文件的实际远端全文与五身份已核对；回执本身也于 2026-10-12 12:52:24 UTC 完成独立实际回读。详见[上一批回执](publication-inverse-fee-parity-and-root-self-response-2026-10-12.json)。
 
 原始目标保持不变：原三维最近邻临界自由零场 Ising 的磁化场，以一个固定归一化和一个固定 \(\Delta_\sigma\in(1/2,1)\)，在所有正实网格尺度 \(a\downarrow0\) 上无须抽子列地收敛到唯一实 \(\mathcal S'\) 场；同时取得所有实 Schwartz 混合矩、同一极限场的非高斯性、含聚类的标量 OS 性质、分离点光滑相关核与两点归一化，以及包含特殊共形变换的有限 admissible Möbius 协变。有限图恒等式、条件预测估计、来源审票或路径归约均不替代这些原模型输入。
 

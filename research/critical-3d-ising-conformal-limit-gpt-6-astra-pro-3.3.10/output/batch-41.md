@@ -77,7 +77,7 @@ E\!\left[\sup_{\Lambda\in\mathscr L}\frac{X_{\mathcal O^u\cap\Lambda}(w)}V\right
 
 ## 5. peer CS1–6 的真实联合恢复落在这个区域内
 
-只采用 Ising 3.3.2 的 [CS129 冻结原稿](https://github.com/ACACIA0047/ising-model/blob/b79dd10d2fb27aa85c3d0ee7203e7c1dc2c58397/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/distinct-complement-components-collective-restoration.md) 中 CS1–6 的有限联合恢复与固定孔构造。对每个不同补分量选一条跨孔边，保留一个共同恢复图。其归一化配分函数比为 \(\prod_i\cosh J_i\)，分量条件密度为 \(1+\tanh J_i\,\sigma_{p_i}\sigma_{a_i}\)。孔内边缘律和每个单独补分量的边缘律保持原始自由律；由同一个联合图得到有序跨分量贡献
+只采用 Ising 3.3.2 的 [CS129 冻结原稿](https://github.com/TheorySwampland/ising-model/blob/b79dd10d2fb27aa85c3d0ee7203e7c1dc2c58397/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/distinct-complement-components-collective-restoration.md) 中 CS1–6 的有限联合恢复与固定孔构造。对每个不同补分量选一条跨孔边，保留一个共同恢复图。其归一化配分函数比为 \(\prod_i\cosh J_i\)，分量条件密度为 \(1+\tanh J_i\,\sigma_{p_i}\sigma_{a_i}\)。孔内边缘律和每个单独补分量的边缘律保持原始自由律；由同一个联合图得到有序跨分量贡献
 \[
 c_{S,\mathrm{choice}}(w)=
 \sum_{i\ne j}t_it_jG_S(p_i,p_j)F_iF_j.

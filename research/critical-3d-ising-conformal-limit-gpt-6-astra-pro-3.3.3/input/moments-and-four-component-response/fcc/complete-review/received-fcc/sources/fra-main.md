@@ -1,6 +1,6 @@
 # Root-mass FK moments and the current attachment budget
 
-Canonical adoption, batch 94: this complete frozen author proof is preserved below with only this two-line navigation insertion. Raw Git blob af86b2154aa82f2ad08d19b68794f02130b36c3c; exact original bytes and freeze are in [the intake](../input/fk-root-attachment-intake/frozen-manuscripts.json). See [the paired document](review-root-mass-fk-moments-and-current-attachment.md) and [source/role audit](../input/fk-root-attachment-source-audit.md).
+Canonical adoption, batch 94: this complete frozen author proof is preserved below with only this two-line navigation insertion. Raw Git blob af86b2154aa82f2ad08d19b68794f02130b36c3c; exact original bytes and freeze are in the intake. See [the paired document](../../../../mce/review-preparation/received-mpc/candidate/sources/review-root-mass-fk-moments-and-current-attachment.md) and source/role audit.
 
 Unit Ising 3.3.3. Author: current_six_degree_continuation. New conditional interface, not a positive-floor theorem. Root supplied task selection and source navigation, with no new proof steps. This manuscript is a new object; all earlier author and review objects remain unchanged.
 

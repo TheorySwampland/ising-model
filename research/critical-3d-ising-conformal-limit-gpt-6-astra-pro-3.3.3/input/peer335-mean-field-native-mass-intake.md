@@ -66,5 +66,5 @@ MF7 还给出源方向协方差差的无权全时轴积分界 \(\kappa_n+6\sqrt{
 
 [原题](problem.md)中的固定纯幂、全实网格、非高斯 Schwartz 混合矩、OS 与完整 Möbius 联合要求仍然开放。[NPC 主稿](../work/natural-plane-cubic-response-and-w3.md)及其独审只采用各自明确的条件结论。
 
-[MF]: https://github.com/ACACIA0047/ising-model/blob/2f7d2bc576685074d4002ebfeace05434dacd59c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mean-field-native-mass-gap.md
-[MFR]: https://github.com/ACACIA0047/ising-model/blob/2f7d2bc576685074d4002ebfeace05434dacd59c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-mean-field-native-mass-gap.md
+[MF]: https://github.com/TheorySwampland/ising-model/blob/2f7d2bc576685074d4002ebfeace05434dacd59c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mean-field-native-mass-gap.md
+[MFR]: https://github.com/TheorySwampland/ising-model/blob/2f7d2bc576685074d4002ebfeace05434dacd59c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-mean-field-native-mass-gap.md

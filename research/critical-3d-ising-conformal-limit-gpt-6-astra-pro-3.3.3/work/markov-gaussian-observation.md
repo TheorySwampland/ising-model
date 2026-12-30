@@ -1,6 +1,6 @@
 # The signed boundary remainder as an Ising response integral
 
-Written 2026-10-07 by the current-mixing investigator, unit Ising 3.3.3. The original source checkpoint is [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/ACACIA0047/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c). No peer or frozen manuscript was modified.
+Written 2026-10-07 by the current-mixing investigator, unit Ising 3.3.3. The original source checkpoint is [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/TheorySwampland/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c). No peer or frozen manuscript was modified.
 
 The full signed gluing error has an exact representation as a time integral of responses in the original finite Ising graph, with explicitly sampled fields on its separating plane. For a signed linear predictor, the integrand uses only truncated two-point functions. Ding–Song–Sun and finite energy give an exponential time tail whose constant is independent of the exterior box. Under an additional two-point power upper bound, the remaining interval has length \(O(\log(1/a))\). The linear vanishing criterion is a contradiction interface under hypothetical joint Gaussian trace moments; the separately established Riesz two-point lower bound prevents it from being a prospective linear smallness estimate in that regime. The open strong-approximation problem retains nonlinear polynomial predictors in the exact identity GF7.
 

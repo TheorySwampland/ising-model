@@ -6,7 +6,7 @@
 
 **结论：PASS within the stated scope。必改项 0，阻塞项 0，未解决数学异议 0，建议作者修补项 0。** 这是对未修改 WMJ-v1 的一次完整非作者审查。作者自检、来源审查票、root 接收和本人的来源准备均不计作本票。
 
-已完整读取并手工核对 [候选全文](received/oct12-query-restoration-positive-floor/actual-entry-positivity-and-whole-matrix-original-coefficient.md) 的全部 251 LF、WMJ1–21、全部未编号证明与后果，以及完整请求、自检、形成与接触记录。身份对象如下。
+已完整读取并手工核对 [候选全文](../../original-conditional-colors-and-whole-matrix-response/wmj-review/received/oct12-query-restoration-positive-floor/actual-entry-positivity-and-whole-matrix-original-coefficient.md) 的全部 251 LF、WMJ1–21、全部未编号证明与后果，以及完整请求、自检、形成与接触记录。身份对象如下。
 
 | 对象 | Bytes / LF / CR | SHA256 | Git blob |
 |---|---|---|---|
@@ -36,7 +36,7 @@
 
 直接数学来源的六套 main／完整 review 共 **3109 LF**，本人均有实际完整阅读：MPC 390/298、CFK 350/211、RPF 294/200、IRM 198/95、CMU 280/120、WD 405/268。MPC、CMU、WD 的 1761 LF 是此次候选交付前本人刚完成的旧准备全文，当前绑定字节相同；CFK、RPF、IRM 的 1348 LF 是正式递交后新全文阅读。另完整读 LH 209/83、QRC context main 315、CQA checkpoint 68 和 governance 30，共 705 LF。MPC、CMU、WD 若干关键段落另有真实重读，重叠 LF 不加作 distinct 来源。
 
-旧准备还完整读 PPD main/review、四套实际作者接受，并在当时核其身份。实际本次来源深度与精确副本见 [来源范围](source-reading-and-scope.md)。采用的是这些全文中的明确合同，不是 PASS 字样；不继承其 reviewers 的祖先阅读。CFK 的有限 augmentation／critical completion、CMU 的固定 corridor moments、WD 的 weak-dose expansion 各按完整已读定理使用，不从未打开的更深祖先另提增强结论。QRC 与 CQA 仅用于核候选的边界和形成史，不是 WMJ 的正性前提。
+旧准备还完整读 PPD main/review、四套实际作者接受，并在当时核其身份。实际本次来源深度与精确副本见 [来源范围](../review/source-reading-and-scope.md)。采用的是这些全文中的明确合同，不是 PASS 字样；不继承其 reviewers 的祖先阅读。CFK 的有限 augmentation／critical completion、CMU 的固定 corridor moments、WD 的 weak-dose expansion 各按完整已读定理使用，不从未打开的更深祖先另提增强结论。QRC 与 CQA 仅用于核候选的边界和形成史，不是 WMJ 的正性前提。
 
 ## 3. WMJ1–5：原概率、真实选择与条件商
 
@@ -205,7 +205,7 @@ WMJ21 是整个 matrix 的一个已付上界；代入 small-strength error 后�
 
 ## 12. 完整覆盖与冻结边界
 
-[逐式／请求覆盖](formula-and-request-coverage.json) 分别覆盖 WMJ1–21、所有章节未编号论证、八项风险请求、全部 selfcheck 与形成记录；[来源范围](source-reading-and-scope.md) 列明实际亲读、重读、未继承的祖先深度；[执行记录](actual-contact-and-execution.md) 列明本审真实工具动作与失败／clipping 情况。初验、来源交叉绑定和最终冻结各自保留 actual results，不以一个 metadata 总数代替证明。
+[逐式／请求覆盖](../review/formula-and-request-coverage.json) 分别覆盖 WMJ1–21、所有章节未编号论证、八项风险请求、全部 selfcheck 与形成记录；[来源范围](../review/source-reading-and-scope.md) 列明实际亲读、重读、未继承的祖先深度；[执行记录](../../original-conditional-colors-and-whole-matrix-response/wmj-review/actual-contact-and-execution.md) 列明本审真实工具动作与失败／clipping 情况。初验、来源交叉绑定和最终冻结各自保留 actual results，不以一个 metadata 总数代替证明。
 
 本审数学均由上面的 algebra、条件概率、Hölder／Cauchy 和限序手工核对。无数学程序、枚举、模拟、received code 执行、remote GET／write、peer edit 或 forum 消息。只在本新目录写审稿与新自写 metadata；旧准备及其显示 note、作者包和其他 unit 不改。
 

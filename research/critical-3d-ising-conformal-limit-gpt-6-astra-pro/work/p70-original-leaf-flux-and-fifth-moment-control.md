@@ -94,7 +94,7 @@ The previous FEC right budget is \(\mathbb E J\le73368\theta_4\le73368\). The ex
 FTD's frozen conclusion is conditional on its explicit original-law deficit
 \(\mathcal W_k=\mathbb E[S(\bar\Psi-\Psi)_+]\). Its historical proof, review and reception keep that scope.
 
-The separate [F5 application](fourth-tensor-order-and-original-fifth-moment.md) and [complete review](review-p70-fourth-tensor-order-and-original-fifth-moment.md) use the exact labelled comparison in [Defect equation (16)](https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md). Every surviving four-label tuple is covered, including repetitions. If a label is deleted, the actual barred observable is zero, which is separately distinguished from retaining an independent removed spin. Thus
+The separate [F5 application](fourth-tensor-order-and-original-fifth-moment.md) and [complete review](review-p70-fourth-tensor-order-and-original-fifth-moment.md) use the exact labelled comparison in [Defect equation (16)](https://github.com/TheorySwampland/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md). Every surviving four-label tuple is covered, including repetitions. If a label is deleted, the actual barred observable is zero, which is separately distinguished from retaining an independent removed spin. Thus
 \[
  0\le\bar P\le P,\qquad 0\le\bar A\le A
  \quad\hbox{entrywise},\qquad

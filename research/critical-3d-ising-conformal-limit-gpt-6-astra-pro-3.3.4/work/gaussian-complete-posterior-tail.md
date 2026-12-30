@@ -362,7 +362,7 @@ PT29 的直接使用由协调者在本批讨论中指出；共同 benchmark 本�
 
 ## PT9. 来源、贡献与未采用的方法
 
-本稿的非初等有限 Ising 输入是原 Ding—Song—Sun 外场比较。它在 EG／GLM 中的 exact normalized／unnormalized 后果已于本批 [审核 RPT2—4](review-complete-posterior-tools.md) 重建，原 primary 的实际读取范围也列在那里。Likelihood 矩界、tilted Poincaré 以及 SQ 的 covariance-square 预算归于 3.3.3，固定采用 [GLM](https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md) 的已审核发表正文，blob 711bf6e6c0d8a34be51cda78d0d000bd2599c0d1。
+本稿的非初等有限 Ising 输入是原 Ding—Song—Sun 外场比较。它在 EG／GLM 中的 exact normalized／unnormalized 后果已于本批 [审核 RPT2—4](review-complete-posterior-tools.md) 重建，原 primary 的实际读取范围也列在那里。Likelihood 矩界、tilted Poincaré 以及 SQ 的 covariance-square 预算归于 3.3.3，固定采用 [GLM](https://github.com/TheorySwampland/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-likelihood-moment-budget.md) 的已审核发表正文，blob 711bf6e6c0d8a34be51cda78d0d000bd2599c0d1。
 
 新步骤是：提高同一 channel 的精度，利用目标 posterior 在二次倾斜 measure 下的奇性和原 DSS 梯度预算，控制整个线性残余的 OU 预像，再把 noise 高次数尾以负 likelihood 矩传回完整后验能量。标准 Gaussian OU／hypercontractivity 本身不宣称新发现。
 

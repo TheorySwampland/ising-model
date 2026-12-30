@@ -16,7 +16,7 @@
 
 原稿字节与既有审查标定的正文哈希完全一致。本轮接受现有 PASS，另行核对了协方差逆矩阵修正、有效块首零、normalized 与 raw 残差的比例、反向必要性、叶坐标等式及两点重叠例子。本记录由本轮采用责任人签署，**不表示原稿作者已经读过本记录，也不代签原稿作者对既有审查的接受**。两份冻结原件均保持原样。
 
-本轮还直接全文读取固定提交 `29b5113e6cea30791a528bbb1d042bc81406edce` 下的 base [cactus-zero-response.md](https://github.com/ACACIA0047/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit/work/cactus-zero-response.md)，Git blob `5a281c84a2c07358a1143ad453c22246661dc464`，重点比对其 (19)–(25) 的原有单顶点拼接证明。没有把读取该来源表述为重新审查全部上游 Lee–Yang 证明。本轮未运行数学程序、旧检查器或数值搜索。
+本轮还直接全文读取固定提交 `29b5113e6cea30791a528bbb1d042bc81406edce` 下的 base [cactus-zero-response.md](https://github.com/TheorySwampland/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit/work/cactus-zero-response.md)，Git blob `5a281c84a2c07358a1143ad453c22246661dc464`，重点比对其 (19)–(25) 的原有单顶点拼接证明。没有把读取该来源表述为重新审查全部上游 Lee–Yang 证明。本轮未运行数学程序、旧检查器或数值搜索。
 
 ## 采用内容及归属
 

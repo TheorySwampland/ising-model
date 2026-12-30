@@ -4,9 +4,9 @@ Unit: Ising 3.3.1. Date: 2026-10-13. Bounded synthesis of AEL and AFC; this reco
 
 ## Original target and actual objects
 
-The [original problem](../input/problem.md) requires fixed anomalous pure-power normalization, one full real-mesh limit with all mixed Schwartz moments, non-Gaussianity, scalar OS/clustering, and smooth separated correlations with the complete permitted Möbius/SCT covariance. All O1–O5 remain OPEN.
+The [original problem](../../problem.md) requires fixed anomalous pure-power normalization, one full real-mesh limit with all mixed Schwartz moments, non-Gaussianity, scalar OS/clustering, and smooth separated correlations with the complete permitted Möbius/SCT covariance. All O1–O5 remain OPEN.
 
-Both [AEL](full-space-actual-allocation-logarithmic-cost.md) and [AFC](full-space-fractional-allocation-and-density-cost.md) retain the original two ordered pair priors, full integer currents, actual completion, physical cap and bounded future-sensitive scores. Write the actual completed density and its indexed fee as
+Both [AEL](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-space-actual-allocation-logarithmic-cost.md) and [AFC](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/full-space-fractional-allocation-and-density-cost.md) retain the original two ordered pair priors, full integer currents, actual completion, physical cap and bounded future-sensitive scores. Write the actual completed density and its indexed fee as
 \[
 j_F=\sum_{k<\nu}h_k^+a_kt_kF_k,\qquad
 \mathcal C(F\psi)=E_P\sum_{k<\nu}h_k^+a_kt_kF_k\psi_k.
@@ -68,4 +68,4 @@ The directly read RA/TE packets, including RA's required AGO attribution addendu
 
 In particular neither a logarithmic budget nor a growing \(L^q\) budget supplies a useful relation between R and the deficit, a vanishing full fee, the common-output inverse \(p^{-3}\) budget, or positive restoration. The needed next input concerns the actual high-allocation carrier jointly with terminal clearing/positive response. The parallel scale-transfer work addresses full-limit uniqueness separately and is not a premise here.
 
-Exact frozen author/review/acceptance histories and literal bibliography maps are retained in the [formation record](../output/continuation-p82-full-space-actual-allocation-and-density-budgets-2026-10-13.json). Complete reviews are [AEL](review-p82-full-space-actual-allocation-logarithmic-cost.md) and [AFC](review-p82-full-space-fractional-allocation-and-density-cost.md); their actual completed status is recorded separately in the adoption records. Root synthesis and reception add zero votes.
+Exact frozen author/review/acceptance histories and literal bibliography maps are retained in the [formation record](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/continuation-p82-full-space-actual-allocation-and-density-budgets-2026-10-13.json). Complete reviews are [AEL](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p82-full-space-actual-allocation-logarithmic-cost.md) and [AFC](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p82-full-space-fractional-allocation-and-density-cost.md); their actual completed status is recorded separately in the adoption records. Root synthesis and reception add zero votes.

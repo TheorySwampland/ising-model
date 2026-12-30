@@ -9,7 +9,7 @@ estimate. They also give a fixed positive compact-target version in
 the unchanged original Gaussian bulk observation mask. The true
 target variance is retained throughout.
 
-Before this batch was published, peer [73ca709](https://github.com/ACACIA0047/ising-model/commit/73ca70965e348c913d0c0a171b408850c8f5e9bb)
+Before this batch was published, peer [73ca709](https://github.com/TheorySwampland/ising-model/commit/73ca70965e348c913d0c0a171b408850c8f5e9bb)
 already published the same-Gaussian all-strength combination, explicitly
 crediting our FB input and its own BCU. The [concurrent source intake](../input/peer-audits/73ca709-strength-uniform-cubic-intake.md)
 records a complete read of that new proof/review. The present batch also
@@ -57,7 +57,7 @@ an independently prescribed branch. It is not a full-real-scale theorem.
 
 ## 2. How the stronger peer result is used
 
-The [BCU proof at995e325](https://github.com/ACACIA0047/ising-model/blob/995e3259167d8cbda3e8b6b28ae0d73178d0737a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/binder-sensitive-full-mask-cubic.md)
+The [BCU proof at995e325](https://github.com/TheorySwampland/ising-model/blob/995e3259167d8cbda3e8b6b28ae0d73178d0737a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/binder-sensitive-full-mask-cubic.md)
 already supplies the original Gaussian target's same-source spatial
 8/13 interpolation and the separate four-label square budget. It also
 accounts for every outside and inside Bernoulli regression collision.
@@ -176,7 +176,7 @@ complete cubic control is not complete nonlinear posterior control.
 ## 5. Verified preceding batch and restart boundary
 
 The preceding publication is
-[0d8319c926cf651c90d84d506d61cc55bd54e430](https://github.com/ACACIA0047/ising-model/commit/0d8319c926cf651c90d84d506d61cc55bd54e430),
+[0d8319c926cf651c90d84d506d61cc55bd54e430](https://github.com/TheorySwampland/ising-model/commit/0d8319c926cf651c90d84d506d61cc55bd54e430),
 parent3fe5fbdc85b1517cf2d226b3438141f6e4cc94df,
 tree5ac15ddaa9caf878d50b8bd8a79098ece2a6603b.
 All **19 changed own files** were read back at that immutable commit

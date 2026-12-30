@@ -204,7 +204,7 @@ are both zero, treated directly rather than by the parity proof above.
 
 ### Exact relationship to the earlier deletion identity
 
-[ND19](https://github.com/ACACIA0047/ising-model/blob/cf09d8c9e46da446d1a0f46d942821e50f7dd16e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-averaged-component-deletion-loss.md), credited there to EFNR and the earlier NW interface, gives for
+[ND19](https://github.com/TheorySwampland/ising-model/blob/cf09d8c9e46da446d1a0f46d942821e50f7dd16e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-averaged-component-deletion-loss.md), credited there to EFNR and the earlier NW interface, gives for
 fixed a,u and a nonnegative test source h the already accepted identity
 \(G_D(a,u)E\Delta_K(h)=-\kappa_4(a,u,X_h,X_h)/2\).
 Take the coefficient of the product of the two nonnegative variables
@@ -285,7 +285,7 @@ spin sum over a gives the sharper local estimate
  \le\cosh\left(\sum_{v:\,av\in E(D)}J_{av}\right).
  \tag{MN14}
 \]
-This finite-energy mechanism was already used in [WR26–27](https://github.com/ACACIA0047/ising-model/blob/cf09d8c9e46da446d1a0f46d942821e50f7dd16e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-root-deletion-kernel-obstructions.md) for an
+This finite-energy mechanism was already used in [WR26–27](https://github.com/TheorySwampland/ising-model/blob/cf09d8c9e46da446d1a0f46d942821e50f7dd16e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weighted-root-deletion-kernel-obstructions.md) for an
 original double-vacuum singleton. Here its source cancellation in
 MN13 is explicit and leaves the true punctured-hole two-point function.
 In the cubic model a cut endpoint has at most five hole neighbours,
@@ -455,7 +455,7 @@ For the finite ports define exactly the index-zero matrices and cost
 Only the index diagonal is removed. Physical coincidences persist.
 PH11's candidate score is
 \(e^{-1/2}N_2/(1+2E_\partial)\). We record the needed proof from the
-already accepted [MP loop theorem](https://github.com/ACACIA0047/ising-model/blob/cf09d8c9e46da446d1a0f46d942821e50f7dd16e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/multiport-wick-loop-normalizer-and-response.md), so no PH review verdict is presumed.
+already accepted [MP loop theorem](https://github.com/TheorySwampland/ising-model/blob/cf09d8c9e46da446d1a0f46d942821e50f7dd16e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/multiport-wick-loop-normalizer-and-response.md), so no PH review verdict is presumed.
 Entrywise positivity and Frobenius Cauchy–Schwarz give, for k>=1,
 \[
  0\le\operatorname{Tr}((A_0B_0)^k)

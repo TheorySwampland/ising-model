@@ -369,14 +369,14 @@ RH 使“补上完整空间反射不等式就能排除 HS 峰谷”的选路依�
 上述两点均是来源摄取后的选路判断，不作为已冻结 PT/CM 的新前件，
 也没有在本记录另行发行新的组合定理或数学独审票。
 
-[pin]: https://github.com/ACACIA0047/ising-model/commit/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c
-[b16-commit]: https://github.com/ACACIA0047/ising-model/commit/ca654c912fd184e6dacb18fa0ef2a2eeaf971501
-[report]: https://github.com/ACACIA0047/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-25.md
-[GS]: https://github.com/ACACIA0047/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-gaussian-domain-reveal.md
-[RH]: https://github.com/ACACIA0047/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-spatial-reflected-hierarchy.md
-[GS-review]: https://github.com/ACACIA0047/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch25-review-gaussian-domain-reveal.md
-[RH-review]: https://github.com/ACACIA0047/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch25-review-spatial-reflected-hierarchy.md
-[intake]: https://github.com/ACACIA0047/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch25-intake.md
-[formation]: https://github.com/ACACIA0047/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch25-review-and-formation.json
-[GS-ledger]: https://github.com/ACACIA0047/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch25-gaussian-source-ledger.md
-[RH-ledger]: https://github.com/ACACIA0047/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch25-reflected-hierarchy-ledger.md
+[pin]: https://github.com/TheorySwampland/ising-model/commit/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c
+[b16-commit]: https://github.com/TheorySwampland/ising-model/commit/ca654c912fd184e6dacb18fa0ef2a2eeaf971501
+[report]: https://github.com/TheorySwampland/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-25.md
+[GS]: https://github.com/TheorySwampland/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-gaussian-domain-reveal.md
+[RH]: https://github.com/TheorySwampland/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-spatial-reflected-hierarchy.md
+[GS-review]: https://github.com/TheorySwampland/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch25-review-gaussian-domain-reveal.md
+[RH-review]: https://github.com/TheorySwampland/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch25-review-spatial-reflected-hierarchy.md
+[intake]: https://github.com/TheorySwampland/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch25-intake.md
+[formation]: https://github.com/TheorySwampland/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch25-review-and-formation.json
+[GS-ledger]: https://github.com/TheorySwampland/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch25-gaussian-source-ledger.md
+[RH-ledger]: https://github.com/TheorySwampland/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch25-reflected-hierarchy-ledger.md

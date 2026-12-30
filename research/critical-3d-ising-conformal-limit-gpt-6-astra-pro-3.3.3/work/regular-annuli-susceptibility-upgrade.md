@@ -83,8 +83,8 @@ Its complete proof and all-scale quantifiers are retained in [susceptibility-tan
 
 | Original-unit source | Exact blob | Adopted content |
 |---|---|---|
-| [susceptibility-bound.md](https://github.com/ACACIA0047/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md) | \(\texttt{4e52753101323f8d104c95965d2e9829aebdff97}\) | All-scale \(\chi_R\ge cR^{4/3}\) and the shell comparisons |
-| [susceptibility-growth-refinement.md](https://github.com/ACACIA0047/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md) | \(\texttt{291f4e8547cb2201c2b0be9a8de993ea032d4d8b}\) | Strict divergence in (5) |
+| [susceptibility-bound.md](https://github.com/TheorySwampland/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md) | \(\texttt{4e52753101323f8d104c95965d2e9829aebdff97}\) | All-scale \(\chi_R\ge cR^{4/3}\) and the shell comparisons |
+| [susceptibility-growth-refinement.md](https://github.com/TheorySwampland/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md) | \(\texttt{291f4e8547cb2201c2b0be9a8de993ea032d4d8b}\) | Strict divergence in (5) |
 
 Only the weaker consequence
 
@@ -425,7 +425,7 @@ This final thinning loses only a constant. Together with (17) and (20), it compl
 
 ## 7. Substitution into the frozen pair-current proof
 
-The established [growing-window-pair-source-iic.md](growing-window-pair-source-iic.md), §§2–6, proves the following estimate whenever suitable separated regular radii \(R_1,\ldots,R_L\) have been chosen in \([r,M/2]\). Its immutable published source is [commit ebfb540c78310f8b4ed4da2ea20fb96508fa8633](https://github.com/ACACIA0047/ising-model/blob/ebfb540c78310f8b4ed4da2ea20fb96508fa8633/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-window-pair-source-iic.md), with the author and review blobs recorded in §8:
+The established [growing-window-pair-source-iic.md](growing-window-pair-source-iic.md), §§2–6, proves the following estimate whenever suitable separated regular radii \(R_1,\ldots,R_L\) have been chosen in \([r,M/2]\). Its immutable published source is [commit ebfb540c78310f8b4ed4da2ea20fb96508fa8633](https://github.com/TheorySwampland/ising-model/blob/ebfb540c78310f8b4ed4da2ea20fb96508fa8633/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-window-pair-source-iic.md), with the author and review blobs recorded in §8:
 
 \[
 \eta_1(n,N):=

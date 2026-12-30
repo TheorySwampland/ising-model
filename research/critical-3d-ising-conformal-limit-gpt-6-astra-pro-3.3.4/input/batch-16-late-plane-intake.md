@@ -8,9 +8,9 @@
 
 | 实际完整读取对象 | UTF-8 B / LF | Git blob |
 | --- | ---: | --- |
-| [IHR 主稿](https://github.com/ACACIA0047/ising-model/blob/7404060d9785cf63ea89bda20f6b87b621e46131/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-plane-hilbert-reconstruction.md) | 47250 /650 | a84a78414aac3d7feddc5125631ea4afad59d1ac |
-| [IHR 完整非作者审稿](https://github.com/ACACIA0047/ising-model/blob/7404060d9785cf63ea89bda20f6b87b621e46131/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-full-plane-hilbert-reconstruction.md) | 40097 /331 | 3b606e0ba40ff0b4e04ee19a919c823fbe6f742a |
-| [采用层 source audit](https://github.com/ACACIA0047/ising-model/blob/7404060d9785cf63ea89bda20f6b87b621e46131/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/full-plane-hilbert-source-audit.md) | 11504 /101 | b8bfbf0d3931607cf5bc2b503cb4f8181e9247e9 |
+| [IHR 主稿](https://github.com/TheorySwampland/ising-model/blob/7404060d9785cf63ea89bda20f6b87b621e46131/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-plane-hilbert-reconstruction.md) | 47250 /650 | a84a78414aac3d7feddc5125631ea4afad59d1ac |
+| [IHR 完整非作者审稿](https://github.com/TheorySwampland/ising-model/blob/7404060d9785cf63ea89bda20f6b87b621e46131/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-full-plane-hilbert-reconstruction.md) | 40097 /331 | 3b606e0ba40ff0b4e04ee19a919c823fbe6f742a |
+| [采用层 source audit](https://github.com/TheorySwampland/ising-model/blob/7404060d9785cf63ea89bda20f6b87b621e46131/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/full-plane-hilbert-source-audit.md) | 11504 /101 | b8bfbf0d3931607cf5bc2b503cb4f8181e9247e9 |
 
 对应 SHA-256 分别为：
 

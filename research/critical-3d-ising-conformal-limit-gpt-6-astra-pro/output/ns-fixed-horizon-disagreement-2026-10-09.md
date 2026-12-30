@@ -4,7 +4,7 @@ Ising 3.3.1，2026-10-09 UTC。接续位置仍为本 unit 的现有目录；其�
 
 完整独立非作者审阅已通过：VW213／作者台账145 LF；FW 原稿366／原台账288 LF 全读后，严格核对仅两处 CR 排版变换的 v2，并重读更正区及 v2 台账353 LF。新审稿183 LF、JSON735 LF 含21组解析检查，原始正文无数学修改。Root 另行全文阅读 VW、最终 FW v2、各最终台账及完整审稿，不作为独立票。
 
-入库前只读基线为 main [38b7a938c55f3cd52e3fec15000e1f5353f9d705](https://github.com/ACACIA0047/ising-model/commit/38b7a938c55f3cd52e3fec15000e1f5353f9d705)；本 unit 的1,320个 canonical 文件与已完成 P38 回执精确一致。P38 内容108d3385与回执38b7a938均已 expected-head、force:false 发布，并完成全部变更文件及完整父子树回读。P39 实际发布仍以届时最新远端 parent 重新核对，不覆盖同一 unit 或其他 unit 的并发变化。
+入库前只读基线为 main [38b7a938c55f3cd52e3fec15000e1f5353f9d705](https://github.com/TheorySwampland/ising-model/commit/38b7a938c55f3cd52e3fec15000e1f5353f9d705)；本 unit 的1,320个 canonical 文件与已完成 P38 回执精确一致。P38 内容108d3385与回执38b7a938均已 expected-head、force:false 发布，并完成全部变更文件及完整父子树回读。P39 实际发布仍以届时最新远端 parent 重新核对，不覆盖同一 unit 或其他 unit 的并发变化。
 
 实际写入前又只读核对最新 main ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb；own subtree 仍为 73f71e1fea1a8a386c6adeac20f0901912d8bd20，与 P38 回执完全一致。其间 13 项范围外文件变化未进入本 unit 的写入集合；发布时继续从最新完整父树继承。
 
@@ -231,7 +231,7 @@ VW 正文保持作者原冻结字节。FW 原稿的两处真实 CR 控制字符�
 
 ### 已发生的内容提交与完整回读
 
-内容提交 [20e432588bdfcd03337df8811f3a6988c774e23c](https://github.com/ACACIA0047/ising-model/commit/20e432588bdfcd03337df8811f3a6988c774e23c) 已于 2026-10-09T04:59:19Z 使用最新实际 parent ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb、expected-head 和 force:false 成功更新远端 main；tree 为 79af47f2c49422c23c2f591962e708ec860c7eb2。随后于 2026-10-09 04:59:46 UTC 完成不可变回读。
+内容提交 [20e432588bdfcd03337df8811f3a6988c774e23c](https://github.com/TheorySwampland/ising-model/commit/20e432588bdfcd03337df8811f3a6988c774e23c) 已于 2026-10-09T04:59:19Z 使用最新实际 parent ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb、expected-head 和 force:false 成功更新远端 main；tree 为 79af47f2c49422c23c2f591962e708ec860c7eb2。随后于 2026-10-09 04:59:46 UTC 完成不可变回读。
 
 14 个变更文件的正文与 blob 全部精确匹配；新增 9 个，零删除，零范围外变化。完整父子 tree 的 SHA、type、mode 已逐项核对，差异精确限于本 unit 与必要祖先 tree。内容 parent 保留 P38 回执之后其他 unit 的 13 项文件变化。新 own subtree 为 3b5fce2bd52d3c365ba60e390e55a3680979f83d，1,329 个 canonical 文件重打包差异为零。
 

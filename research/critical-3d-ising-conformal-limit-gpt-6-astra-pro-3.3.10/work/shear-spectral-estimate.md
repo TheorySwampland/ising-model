@@ -56,10 +56,10 @@
 因此没有把 vacuum-to-state 估计替代为不受证明支持的混合插入。相反，(S6) 是实际 source 的范数界，(S7) 保留任意外态的实际范数。
 
 **方法与固定来源。** 两次普通协方差切片的方法来自 -2 unit 的完整证明
-[anisotropic-bond-variance.md](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md)，固定 commit \(f245ef496b4de1c8fba44871c6b1f1f2afa9163c\)，blob \(d7020bc36ae9b33cae84aad01cbba7a2eeb441eb\)。本稿重做实际剪切的反射、最邻近滞后、矩阵量词及第二切片；没有直接套用方向最近邻键的结论。
+[anisotropic-bond-variance.md](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md)，固定 commit \(f245ef496b4de1c8fba44871c6b1f1f2afa9163c\)，blob \(d7020bc36ae9b33cae84aad01cbba7a2eeb441eb\)。本稿重做实际剪切的反射、最邻近滞后、矩阵量词及第二切片；没有直接套用方向最近邻键的结论。
 
 正转移尾矩、Poisson 分解及双 alias 的方法采用 3.3.5
-[symmetric-contact.md](https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/symmetric-contact.md)
+[symmetric-contact.md](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/symmetric-contact.md)
 §§3–6，固定 commit \(dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef\)，blob \(a9b34f065952dd8a0e3788cee346935586a7cc1f\)。相关标量引理在 §4 重证。新候选中轴向奇性与对角偶性的正负号，恰与该稿 \(E_g\) 极化所用符号相反；而本稿只得到二维余项，不能借用该稿最后依赖其他 \(E_g\) 极化的第三轴补全。
 
 仅使用以下实际格点输入：
@@ -75,7 +75,7 @@
 \]
 输入 1–2 的实际自由态构造见该 unit 的 normal-regularity / normal-extension，以及本 unit [reflection-stress-gap.md](reflection-stress-gap.md) 的坐标有限 strip 到自由态构造。输入 3 的临界适用范围在 3.3.5 fusion-response §1.3 已核对；原始红外/MMS 路径为 [Aizenman–Duminil-Copin v4, Proposition 5.1 与 Theorem 5.6](https://arxiv.org/html/1912.07973v4)。本稿只用上界，不使用任何假定指数、CFT matching 或 unitarity bound。
 
-本批直接读回固定 dcf15c5 的 [normal-extension §2](https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-extension.md)，blob \(19ab874c32fdaf2f3d44f39c42838538a217b219\)：对角 \(v\) 平移使层号 \(v\cdot x\) 增加二，正性来自另一个整数 site 平面 \(v\cdot x=1\)，无需不存在的对角中键反射。收缩由普通 \(L^2\) 界与 OS Cauchy–Schwarz 反复加倍得到，作用于完整柱函数商，故本稿的 plaquette 种子与全部切向酉平移都在其适用范围内。
+本批直接读回固定 dcf15c5 的 [normal-extension §2](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-extension.md)，blob \(19ab874c32fdaf2f3d44f39c42838538a217b219\)：对角 \(v\) 平移使层号 \(v\cdot x\) 增加二，正性来自另一个整数 site 平面 \(v\cdot x=1\)，无需不存在的对角中键反射。收缩由普通 \(L^2\) 界与 OS Cauchy–Schwarz 反复加倍得到，作用于完整柱函数商，故本稿的 plaquette 种子与全部切向酉平移都在其适用范围内。
 
 本批另直接读回该原始文献的 (5.4)、(5.24)：后者明确含 \(d>2,\beta\le\beta_c,L\ge\ell\ge1\)。取 \(\ell=1\) 得 \(\chi_R\le CR^2\)，前者对 \(R=\lfloor |y|_\infty/3\rfloor\) 给 \(|\Lambda_R|G(y)\le\chi_R\)，即 (S8) 的三维 \(1/|y|\) 上界。没有因论文标题讨论四维而误用其四维主定理。
 

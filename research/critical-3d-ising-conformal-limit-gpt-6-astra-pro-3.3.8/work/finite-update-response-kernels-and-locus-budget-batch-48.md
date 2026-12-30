@@ -573,7 +573,7 @@ maps all remain unresolved.
 - [PT16](prefix-variance-localization-batch-16.md) supplies the exact
   stopped-observation comparison. It is not substituted for the
   actual retained heat-bath experiment.
-- [SPR, unit 3.3.10](https://github.com/ACACIA0047/ising-model/blob/f1db660cf3af5003ddf49f91d12dead31c3d0450/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sequential-path-response-certificate.md)
+- [SPR, unit 3.3.10](https://github.com/TheorySwampland/ising-model/blob/f1db660cf3af5003ddf49f91d12dead31c3d0450/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sequential-path-response-certificate.md)
   was read in its complete 377-LF / 35,563-byte current body at that
   fixed pin. Its SPR18 and SPR29--33 establish the credited parallel
   sequential-restoration and calibration scope. It is not an additional

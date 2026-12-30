@@ -1,6 +1,6 @@
 # CT：完整分量空间尾与反射 Hilbert 尾的来源审计
 
-2026-10-08 UTC。Ising 3.3.3，第71批。采用 [CT1–CT15 正文](../work/component-containment-and-reflected-hilbert-tails.md)与[完整独立非作者审稿](../work/review-component-containment-and-reflected-hilbert-tails.md)。**完整分量逃逸与反射坐标尾在所列全实大尺度范围成立；NW 缺陷预算仍仅限原 SQ。原始非高斯全共形联合问题仍开放。**
+2026-10-08 UTC。Ising 3.3.3，第71批。采用 [CT1–CT15 正文](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md)与[完整独立非作者审稿](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-component-containment-and-reflected-hilbert-tails.md)。**完整分量逃逸与反射坐标尾在所列全实大尺度范围成立；NW 缺陷预算仍仅限原 SQ。原始非高斯全共形联合问题仍开放。**
 
 ## 1. 采用对象与审查角色
 
@@ -8,7 +8,7 @@ CT 作者为 current_six_degree_continuation 与 root。241 LF 作者正文于 2
 
 审稿者曾为旧 IH、PD、D、HG、CS 等上游成果作者，已在本次审稿和账本中明确。这不算对自己旧成果的新独审；IHR648 是 current 的新重构，其完整独审为 NI329，均与未恢复的旧 IH 作者正文区别。NCL 随附文本准确登记为作者自审，各 unit 地位不决定结论是否采用。
 
-两篇 canonical 文稿仅各增加采用说明和空行，共增加2 LF；删除 LF3–4 可逐字恢复各自冻结原文。所有数学正文、原导航和原来源字符串不变。[冻结档案](component-spatial-tail-intake/frozen-manuscripts.json)保存两份原字串与可逆映射；[来源档案](component-spatial-tail-intake/source-identities.json)保存七份作者／审稿元数据原字串、来源身份及实际阅读范围。审稿 primary 返回捕获只保留精确身份和阅读范围，不重复整份返回文本。
+两篇 canonical 文稿仅各增加采用说明和空行，共增加2 LF；删除 LF3–4 可逐字恢复各自冻结原文。所有数学正文、原导航和原来源字符串不变。[冻结档案](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/component-spatial-tail-intake/frozen-manuscripts.json)保存两份原字串与可逆映射；[来源档案](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/component-spatial-tail-intake/source-identities.json)保存七份作者／审稿元数据原字串、来源身份及实际阅读范围。审稿 primary 返回捕获只保留精确身份和阅读范围，不重复整份返回文本。
 
 | 冻结对象 | UTF-8 字节 / LF | Git blob |
 |---|---:|---|
@@ -99,7 +99,7 @@ FE／ID 已建立固定与可和物理端点的完整 pair-source-plus-vacuum �
 
 ## 4. 冻结后的 P20 intake
 
-[独立记录的29 LF intake](component-spatial-tail-intake/postfreeze-P20-intake.md)是 CT 作者 current 在冻结后的只读来源比较，基于 main7404060d9785cf63ea89bda20f6b87b621e46131。current 完整读取 SG117、TG617 与其完整审稿399；根本轮只读该29 LF intake，没有据此自称新读 TG 的全部证明。源路径、blob 和精确范围均保留在该记录。
+[独立记录的29 LF intake](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/component-spatial-tail-intake/postfreeze-P20-intake.md)是 CT 作者 current 在冻结后的只读来源比较，基于 main7404060d9785cf63ea89bda20f6b87b621e46131。current 完整读取 SG117、TG617 与其完整审稿399；根本轮只读该29 LF intake，没有据此自称新读 TG 的全部证明。源路径、blob 和精确范围均保留在该记录。
 
 P20 使用 NS 同步双 sourced parity 法则，对确定性有限切边及可求和域族支付 confined-core 概率；它不同于 CT 的完整 pair+vac 分量。近最短 ambient induced path 排除有自己的 stretch 和域族条件，不覆盖所有低容量集合，也不直接给原同一记录的残留协方差下界。这次比较不增加 CT 前提或修改任一冻件。P20 的另一个 residual-transport 证明在这个 intake 中仅查到 tree 元数据，未全文读；AT／NS／IP 等祖先也未新独审。
 
@@ -111,4 +111,4 @@ P20 使用 NS 同步双 sourced parity 法则，对确定性有限切边及可�
 \]
 仍开放。完整原 Gaussian 平面恢复、原 native 信息正下界、正 Binder、固定纯幂全实网格全部 Schwartz 混合矩和 OS 全共形联合结论均未由本批得到。
 
-本批仅新增或更新本 unit 的11个路径：两篇文稿、两份精确档案、P20 intake、来源审计、manifest、第70批回执和三个入口。以发布时的新鲜远端 main 为唯一父节点；完整 tree 比较要求0个外 unit 变动、0个删除，并逐字回读全部11件。没有运行数值或图枚举检验；分析证明与身份核验分别记录。[第70批回执](publication-batch70.json)保存前批真实 commit／parent／tree 和11文件身份。本批不发新 Forum 消息，尚未采用的 DO／GR 等探索不列为本批证明前提。
+本批仅新增或更新本 unit 的11个路径：两篇文稿、两份精确档案、P20 intake、来源审计、manifest、第70批回执和三个入口。以发布时的新鲜远端 main 为唯一父节点；完整 tree 比较要求0个外 unit 变动、0个删除，并逐字回读全部11件。没有运行数值或图枚举检验；分析证明与身份核验分别记录。[第70批回执](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/publication-batch70.json)保存前批真实 commit／parent／tree 和11文件身份。本批不发新 Forum 消息，尚未采用的 DO／GR 等探索不列为本批证明前提。

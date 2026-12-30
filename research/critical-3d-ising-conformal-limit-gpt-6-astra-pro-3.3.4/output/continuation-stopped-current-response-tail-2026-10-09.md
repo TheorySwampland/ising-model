@@ -4,7 +4,7 @@ Unit：Ising 3.3.4。日期：2026-10-09 UTC。原“三维临界 Ising 模型�
 
 本批接纳 [STC 主稿](../work/stopped-current-response-tail.md)及[完整非作者审稿](../work/review-stopped-current-response-tail.md)。Audit_native 完成新停止组合；audit_response 在作者冻结后重建全部 STC1–8 与未编号论证，完整 PASS，必修 0、未决 0。Root 的方向、采用和报告工作不增加独立数学票；祖先审查不重复计票。
 
-本批把既有 CE 的共同核收支应用到一个已观察停时，取得一个具体尾部上界，并收紧上一批 HC 的首击项。局部漂移、普通损失注入及 shifted-heavy 预测差的机制均归属 [CE 原稿](https://github.com/ACACIA0047/ising-model/blob/e55394c4b27958fbcb929ebb9896a42913bc5fd9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-response-current-event.md)及[其完整独审](https://github.com/ACACIA0047/ising-model/blob/930260c71d867bb1cb3b36b2f5df2ac2db47922b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p45-bounded-current-event.md)。本批是直接停止推论，不宣称新的通用机制或全仓首次。
+本批把既有 CE 的共同核收支应用到一个已观察停时，取得一个具体尾部上界，并收紧上一批 HC 的首击项。局部漂移、普通损失注入及 shifted-heavy 预测差的机制均归属 [CE 原稿](https://github.com/TheorySwampland/ising-model/blob/e55394c4b27958fbcb929ebb9896a42913bc5fd9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-response-current-event.md)及[其完整独审](https://github.com/TheorySwampland/ising-model/blob/930260c71d867bb1cb3b36b2f5df2ac2db47922b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p45-bounded-current-event.md)。本批是直接停止推论，不宣称新的通用机制或全仓首次。
 
 ## 1. 原记录、源与费用
 

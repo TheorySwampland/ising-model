@@ -315,6 +315,6 @@ The result pays an iid-dilution comparison and a conditional original-law cardin
 
 Only source reading, independent analytical reconstruction, text creation and file-identity bookkeeping were used. Python through uv was used for byte/LF/hash and exact-freeze checks, not as mathematical evidence. This reviewer changed only this new review file, did not change the candidate, navigation or other units, made no remote repository or Forum write, and did not treat any previous PASS label, publication status or tool behavior as proof.
 
-[IT]: https://github.com/ACACIA0047/ising-model/blob/2fd24faa576655fa8f5a339dbb06c2e4ee870736/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-temperature-response.md
-[NCO]: https://github.com/ACACIA0047/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md
-[ITR]: https://github.com/ACACIA0047/ising-model/blob/2fd24faa576655fa8f5a339dbb06c2e4ee870736/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch26-native-temperature-review.md
+[IT]: https://github.com/TheorySwampland/ising-model/blob/2fd24faa576655fa8f5a339dbb06c2e4ee870736/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-temperature-response.md
+[NCO]: https://github.com/TheorySwampland/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md
+[ITR]: https://github.com/TheorySwampland/ising-model/blob/2fd24faa576655fa8f5a339dbb06c2e4ee870736/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch26-native-temperature-review.md

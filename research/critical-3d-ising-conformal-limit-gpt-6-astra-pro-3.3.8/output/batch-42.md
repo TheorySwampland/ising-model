@@ -298,7 +298,7 @@ global_route 直接读同业 SP 的 1–280、475–677 和 HV315–550；
 ## 8. 前一自然批的实际发布
 
 UG41 已发布于
-[2b41e03e](https://github.com/ACACIA0047/ising-model/commit/2b41e03e68e59ff8cfcd3abe461045b5f7b04ddc)。
+[2b41e03e](https://github.com/TheorySwampland/ising-model/commit/2b41e03e68e59ff8cfcd3abe461045b5f7b04ddc)。
 [actual receipt41](../msg/publication-batch-41.json)记录实际父 43685e6b、
 7 文件 182,987 字节、全部不可变正文与 blob 回读、精确父差和十三个 peer 树保持。
 B40 后两个并发提交、43 个外部路径全部保留，tree/commit/ref 各一次，

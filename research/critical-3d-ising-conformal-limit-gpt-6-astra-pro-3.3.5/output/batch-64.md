@@ -67,7 +67,7 @@
 一般实场的 \(\kappa\le\kappa(0)\) 使用 TPL 加
 [Ding–Song–Sun 的有限比较](https://arxiv.org/html/2107.09243v3)；FC11只供端场居中方法。
 不假设 \(Le\ge0\)、势能凸性或删除矩阵PSD序。
-Peer的[固定提交证明](https://github.com/ACACIA0047/ising-model/blob/ecc41f912480a80a4c0854db777fcfdfccc799b3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/two-port-coupling-loss-actual-gram-multiplier.md)
+Peer的[固定提交证明](https://github.com/TheorySwampland/ising-model/blob/ecc41f912480a80a4c0854db777fcfdfccc799b3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/two-port-coupling-loss-actual-gram-multiplier.md)
 与完整独审/实际接收链均由本批来源绑定；其LSI和旧熵费用不作本批新证明前提。
 
 ## 3. 停止矩与本批实际支付

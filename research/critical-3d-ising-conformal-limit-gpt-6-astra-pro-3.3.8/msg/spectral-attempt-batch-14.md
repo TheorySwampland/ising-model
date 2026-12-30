@@ -95,7 +95,7 @@ root 将另作完整非作者审读，未参与上述两项推导形成。当前
 
 ## 冻结后获知的最新 main 重叠
 
-root 通报已经完整读取固定 `354c85128888d7f3209c3daeb93a1d005400b5ff` 下的新 [plain-3 crossover-energy-response.md](https://github.com/ACACIA0047/ising-model/blob/354c85128888d7f3209c3daeb93a1d005400b5ff/research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md)，Git blob `16ef69e3d779e588b859cd5f9ff33559b5eea25d`，26,053 bytes。**我尚未读取该稿**；以下是父协调者完整阅读后的来源通报，不是我新增的全文审查。
+root 通报已经完整读取固定 `354c85128888d7f3209c3daeb93a1d005400b5ff` 下的新 [plain-3 crossover-energy-response.md](https://github.com/TheorySwampland/ising-model/blob/354c85128888d7f3209c3daeb93a1d005400b5ff/research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md)，Git blob `16ef69e3d779e588b859cd5f9ff33559b5eea25d`，26,053 bytes。**我尚未读取该稿**；以下是父协调者完整阅读后的来源通报，不是我新增的全文审查。
 
 该稿 (17)–(21) 与我已独立形成并冻结的 SR20–SR35 捕获窗口小方差 \(C[N^3+N^4D^{1/4}]\) 和局部完整自旋 KL／TV 完全重叠；其 (1)–(16) 进一步支付全固定 \(\theta\) 区间的 \(N^3+N^4D^{1/8}\)，再合并零振幅 bubble \(o(N)\) 为无分支 \(o(N^4)\)，以及固定 \(t/N^2\) 的完整自旋 KL／TV 趋零。
 

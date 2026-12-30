@@ -535,16 +535,16 @@ NMT8 是分数阶且保留 \(K_R\)，不是 NMT29。一阶逆质量上界只到�
 | ID / 来源 | 实际固定来源与 Git blob | 本人的真实阅读和本稿采用范围 |
 |---|---|---|
 | NSR 主稿 | 93a401730c0d8262bf7eeeee05d8dd5cc145657a；33001 导航确认同 blob 9c8cc1e49bb6b2d27d25e730c8225e567921865b | [缓存全文][NSR] 499 LF，前轮全文，本轮又分 1–220、221–410、411–499 全文核读。采用 NSR6–7、20–22、29–30 与 §6 原法 passage；其他全文阅读只作已读事实。 |
-| NSR 最终审票 | 93a401…；613a684cac8687883b5c3f3e448aa4c054345a80 | [缓存][NSRR] 420 LF 前轮全文。本轮不重复票。实际审者为 peer native_review，数学作者为 peer native_route。 |
-| NSR scope / 接收 | 93a401…；ac070ae69b7efc55fb8e892d0681343621e1b0fc | [缓存][NSRS] 100 LF 前轮全文，实际作者接收范围；不是新数学输入。 |
-| NSR source | 93a401…；ff6f4be1dfca8c92eededa037c66bc99e27aac1f | [缓存][NSRJ] 175 LF 前轮全部字段，固定数学版到当前状态版的既有记录。旧数学 blob 666c9631245d3bfe7e665104914cd39eb83f324c 曾请求返回 404；未声称本人完成该旧版逐字反演。 |
-| CT | 93a401… 缓存；2b6493be12992cd915ec327625fee959b443fab1 | [缓存][CT] 243 LF 文件，实际前轮 1–145、本轮 1–150；CT1–9 完整，包括证明、原 augmented 法和 all-real 范围。未全文读该文件后半，也未读其独立审票或接收。只采用 CT3/4/9，并用 NSR 同法投影。 |
-| NO | 33001…；d8858772a223bf7af54f63be08e167327b2c9697 | [缓存][NO] 267 LF 全文，本轮重读。采用式 (6) 及无限求导与双 supremum 证明。其附加幂律部分只用于界定先行结果，不作本稿前提。 |
-| NO 旧审票 | 33001…；fd1ccc8d175ef38251d1a72f7e66e73c0ca21ba8 | [缓存][NOR] 153 LF 全文。其自述为 independent algebra and limit audit，正文作者与审票显示名均为 Lacia；本稿不由这一个显示名推定其具备本团队新增“指定非作者”角色。没有定位或采用另名作者接收。 |
+| NSR 最终审票 | 93a401…；613a684cac8687883b5c3f3e448aa4c054345a80 | 缓存 420 LF 前轮全文。本轮不重复票。实际审者为 peer native_review，数学作者为 peer native_route。 |
+| NSR scope / 接收 | 93a401…；ac070ae69b7efc55fb8e892d0681343621e1b0fc | 缓存 100 LF 前轮全文，实际作者接收范围；不是新数学输入。 |
+| NSR source | 93a401…；ff6f4be1dfca8c92eededa037c66bc99e27aac1f | 缓存 175 LF 前轮全部字段，固定数学版到当前状态版的既有记录。旧数学 blob 666c9631245d3bfe7e665104914cd39eb83f324c 曾请求返回 404；未声称本人完成该旧版逐字反演。 |
+| CT | 93a401… 缓存；2b6493be12992cd915ec327625fee959b443fab1 | 缓存 243 LF 文件，实际前轮 1–145、本轮 1–150；CT1–9 完整，包括证明、原 augmented 法和 all-real 范围。未全文读该文件后半，也未读其独立审票或接收。只采用 CT3/4/9，并用 NSR 同法投影。 |
+| NO | 33001…；d8858772a223bf7af54f63be08e167327b2c9697 | 缓存 267 LF 全文，本轮重读。采用式 (6) 及无限求导与双 supremum 证明。其附加幂律部分只用于界定先行结果，不作本稿前提。 |
+| NO 旧审票 | 33001…；fd1ccc8d175ef38251d1a72f7e66e73c0ca21ba8 | 缓存 153 LF 全文。其自述为 independent algebra and limit audit，正文作者与审票显示名均为 Lacia；本稿不由这一个显示名推定其具备本团队新增“指定非作者”角色。没有定位或采用另名作者接收。 |
 | NL | 19160e9dede421565ba20ad4490b228bbfda5ea0 的精确 blob；5a655cef5f95786339d43bf84fb954cc78f46f44 | [缓存][NL] 254 LF 全文。采用并在 §5 重现式 (3)/(5)/(8) 的详细原记录计数。未直接读 NL 独立审票或作者接收，不继承其祖先阅读。 |
 | NT | 同 19160… 精确 blob；061dd86b6e29d1aa0fbcb857847657b730da735a | [缓存][NT] 291 LF 全文，含 dated square-root supplement。用于原记录密度、局部与全局 attenuation 区别的查重；本稿实际 Laplace 证明只需 NL。未读 NT 审票/接收。 |
 | 原 NE 候选 | scratch 原冻结；75d39f5daf4901c0fd90d7eeca48bb3f86bc4605 | [原冻结件][NE] 245 LF 前轮形成、全文自读，本轮又全文读；parent 已全文读，但 0 独审票。本文只引用其 NE7 精确未付对象；旧文件未修改。 |
-| OE 接口 | 93a401…；bf4bbfe71cf89deeeff27189ce5060a77aa0820f | [缓存][OE] 240 LF 前轮全文，本轮未重读，不是 NMT5–8 的额外前提。 |
+| OE 接口 | 93a401…；bf4bbfe71cf89deeeff27189ce5060a77aa0820f | 缓存 240 LF 前轮全文，本轮未重读，不是 NMT5–8 的额外前提。 |
 | DCT 主文 | arXiv:1502.03050v3，2018-01-23 PDF | 直接读 §2.1 Theorem 2.1(2)–(3)、有限 \(\phi\) 判据、§2.2 Proposition 2.2 及证明；本次又核取对应 PDF 文字段。只用有限 susceptibility 与临界判据，不声称全文读或重新证明整个 sharpness。 |
 
 CT 的 MMS 与滑动 IR、NSR 的 NP/ND/FE/ID/SPC、NO 的 finite response scope 等祖先，若未在上表本人直接读到，就只按直接主稿已证接口采用；没有扩为本人的完整祖先审查。NSR 的既有 numerical capacity/Binder floor 归属 SPC/NA，本文也不重新认领。
@@ -582,15 +582,8 @@ CT 的 MMS 与滑动 IR、NSR 的 NP/ND/FE/ID/SPC、NO 的 finite response scope
 本文新增 NMT1–31 及全部未编号文字在最终写定后由数学作者完整实际回读；具体读段、时间、保护对象复核和精确身份另见同 basename 的 author-freeze JSON。该作者自读不是独立审票，本文提交时新增指定非作者审票数为 0。任何需要改正文的独审意见须产生另版并保留本冻结件。
 
 [NSR]: native-short-source-93a401/native-spatial-response.md
-[NSRR]: native-short-source-93a401/batch20-native-spatial-review.md
-[NSRS]: native-short-source-93a401/review-batch20-scope.md
-[NSRJ]: native-short-source-93a401/batch20-source.json
-[CT]: native-short-source-93a401/component-containment-and-reflected-hilbert-tails.md
-[NO]: ne7-source-33001/native-offcritical-mass.md
-[NOR]: ne7-source-33001/native-offcritical-mass-review.md
 [NL]: ne7-source-33001/native-component-laplace.md
 [NT]: ne7-source-33001/native-thermal-stability.md
-[OE]: native-short-source-93a401/occupied-energy-and-native-prediction-interface.md
-[NE]: peer-native-short-range-candidate-93a401.md
+[NE]: ../input/peer-native-short-range-candidate-93a401.md
 [DCT]: https://arxiv.org/pdf/1502.03050v3
 

@@ -403,5 +403,5 @@ does not remove finite-box boundary errors, prove a homogeneous
 supercritical comparison, or reach the much larger actual source-variance
 crossover scale.
 
-[LHC]: https://github.com/ACACIA0047/ising-model/blob/4af10b00ac22092d1e9f75960ca2123916ded156/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-energy-heating-continuation.md
+[LHC]: https://github.com/TheorySwampland/ising-model/blob/4af10b00ac22092d1e9f75960ca2123916ded156/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-energy-heating-continuation.md
 

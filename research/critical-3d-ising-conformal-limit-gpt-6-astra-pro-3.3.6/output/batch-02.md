@@ -1,6 +1,6 @@
 # Batch 02
 
-Unit: Ising 3.3.6. Date: 2026-10-09, Asia/Shanghai. This batch follows the published [bounded-source and collar batch](https://github.com/ACACIA0047/ising-model/commit/b8490728fd7e6368fde0f9ba0a750b19ee18b92c). It resolves two concrete calibration questions while retaining the complete original target as unresolved.
+Unit: Ising 3.3.6. Date: 2026-10-09, Asia/Shanghai. This batch follows the published [bounded-source and collar batch](https://github.com/TheorySwampland/ising-model/commit/b8490728fd7e6368fde0f9ba0a750b19ee18b92c). It resolves two concrete calibration questions while retaining the complete original target as unresolved.
 
 ## Complete odd source cut
 

@@ -2,7 +2,7 @@
 
 **Unit Ising 3.3.2. 2026-10-12 UTC. Original non-Gaussian conformal scaling-limit target: OPEN.**
 
-The [GT manuscript](../work/growing-component-small-loss-and-finite-amplitude-hybrid.md) is adopted after its complete independent review, actual complete author acceptance and the reviewer's subsequent actual verification. The [complete reception record](../work/review-growing-component-small-loss-and-finite-amplitude-hybrid.md) preserves those texts and their exact identities.
+The [GT manuscript](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md) is adopted after its complete independent review, actual complete author acceptance and the reviewer's subsequent actual verification. The [complete reception record](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-growing-component-small-loss-and-finite-amplitude-hybrid.md) preserves those texts and their exact identities.
 
 GT proves a quadratic upper bound on the original small-loss event within an explicit scale-dependent range. Integrating that bound controls M's actual saturated remainder. GT also estimates D's joint cardinality/loss row and pays a growing microscopic head before extending the magnetic amplitude integral. A separate optimization obstruction concerns one explicitly displayed further relaxation. The positive bounds and that obstruction concern different objects.
 
@@ -31,7 +31,7 @@ This finite measure retains its actual mass \(D\). EG's weighted measure is \(\n
 \nu_w(r^{-1/2})\le\frac2{\sqrt\pi}\frac{\sqrt C}{\lambda}.
 \]
 
-The [EG source-touch estimate](../work/endpoint-confinement-and-original-inverse-loss-bound.md) gives \(\Delta_{\mathscr C}\ge F_0\sum_{x\in\mathscr C}w_R(x)^2\). The [GFR all-ratio interface](../work/gaussian-field-removal.md), with the [recorded Fourier repair](../work/review-variance-density-envelope.md), supplies \(\chi_j^c\le Aj^2\) for integers \(j\ge1\) and \(\lambda_R\le LR^2\), with fixed finite constants \(A,L\). The separate established fact \(\lambda_R\to\infty\) is retained at its EFNR hypotheses.
+The [EG source-touch estimate](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/endpoint-confinement-and-original-inverse-loss-bound.md) gives \(\Delta_{\mathscr C}\ge F_0\sum_{x\in\mathscr C}w_R(x)^2\). The [GFR all-ratio interface](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-field-removal.md), with the [recorded Fourier repair](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-variance-density-envelope.md), supplies \(\chi_j^c\le Aj^2\) for integers \(j\ge1\) and \(\lambda_R\le LR^2\), with fixed finite constants \(A,L\). The separate established fact \(\lambda_R\to\infty\) is retained at its EFNR hypotheses.
 
 ## 2. Connectivity gives an exact geometric minimum
 
@@ -88,7 +88,7 @@ For any \(\alpha>0\), the positive integral representation of \(e^{-\alpha r^2/\
        +D e^{-\alpha\Theta_R^2/\epsilon}.
 \]
 
-Taking \(\alpha=3/2\) gives [M's](../work/monotone-magnetic-loss-envelope.md) actual original remainder:
+Taking \(\alpha=3/2\) gives [M's](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/monotone-magnetic-loss-envelope.md) actual original remainder:
 
 \[
 \boxed{\quad
@@ -102,7 +102,7 @@ This estimates the existing remainder in its original law. Neither cost has yet 
 
 ## 5. Retain component size in the joint remainder
 
-For the exact [D7](../work/magnetic-small-loss-and-vertex-envelope.md) coefficient \(c_N=\int_0^\infty\operatorname{sech}(t)^Ndt\), the elementary odd/even recurrence \(c_{N+2}=Nc_N/(N+1)\), with \(c_1=\pi/2\) and \(c_2=1\), gives \(c_N\le\pi/(2\sqrt N)\). The original squared ratio starts with \(\operatorname{sech}^{2N}\); D8's geometric-mean estimate then produces the \(\operatorname{sech}^N\) integral.
+For the exact [D7](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/magnetic-small-loss-and-vertex-envelope.md) coefficient \(c_N=\int_0^\infty\operatorname{sech}(t)^Ndt\), the elementary odd/even recurrence \(c_{N+2}=Nc_N/(N+1)\), with \(c_1=\pi/2\) and \(c_2=1\), gives \(c_N\le\pi/(2\sqrt N)\). The original squared ratio starts with \(\operatorname{sech}^{2N}\); D8's geometric-mean estimate then produces the \(\operatorname{sech}^N\) integral.
 
 Choose integers \(1\le n\le m\), and let \(E_n\) be either \(\{N\le n\}\) or \(\{y\in B_n\}\). Put \(q_m=3m^2/(2R^2)\) and \(\Xi_m=kH_R(m+2)\). On \(E_n^c\), the near sector \(\mathscr C\subseteq B_m\) has endpoint density cost at most \(e^{q_m}\). The outer sector simultaneously has \(N\ge m+2\) and \(r\ge\Xi_m\). With \(b=\sqrt\pi/(3e)^{1/4}\),
 
@@ -135,7 +135,7 @@ Taking \(n_R=\max\{1,\lfloor\lambda_R^{1/4}\rfloor\}\) and \(m_R=\lfloor R\rfloo
 \nu(E_{n_R})\le A\lambda_R^{-1/2}\longrightarrow0.
 \]
 
-This mass bound is uniform in the subsequently chosen finite amplitude. It pays a growing microscopic sector and leaves the two actual restricted expectations in the response bound to be controlled. [MO](../work/actual-localized-response-microscopic-obstruction.md) concerns the actual localized response integrated to infinite amplitude; the present head estimate takes place before that extension, in the actual homogeneous response.
+This mass bound is uniform in the subsequently chosen finite amplitude. It pays a growing microscopic sector and leaves the two actual restricted expectations in the response bound to be controlled. [MO](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/actual-localized-response-microscopic-obstruction.md) concerns the actual localized response integrated to infinite amplitude; the present head estimate takes place before that extension, in the actual homogeneous response.
 
 ## 7. A specified further relaxation has an optimization obstruction
 
@@ -173,7 +173,7 @@ Canonical preparation changes only three status/link passages in the main. The m
 
 ## 9. Published predecessor and original remaining task
 
-[Batch 120](https://github.com/ACACIA0047/ising-model/commit/e723ef71713ae8484b56ef911fda5ffdca3ded3a) was published and completely read back at 16:42:08 UTC. Its actual parent a55f101d6bedfb2343391a50de0b8e6659af19f8 retained the intervening peer work. This batch is prepared only within the existing Ising 3.3.2 directory; publication must build on the freshly read actual remote head and preserve all thirteen peers and shared files.
+[Batch 120](https://github.com/TheorySwampland/ising-model/commit/e723ef71713ae8484b56ef911fda5ffdca3ded3a) was published and completely read back at 16:42:08 UTC. Its actual parent a55f101d6bedfb2343391a50de0b8e6659af19f8 retained the intervening peer work. This batch is prepared only within the existing Ising 3.3.2 directory; publication must build on the freshly read actual remote head and preserve all thirteen peers and shared files.
 
 The new quadratic small-loss range, actual remainder bounds and vanishing finite-amplitude head are available. A scale-effective bound for the remaining original restricted inverse expectation and joint remainder is still missing. Neither a uniform upper bound on \(D\) nor a uniform positive lower bound on \(\rho\) has been proved.
 

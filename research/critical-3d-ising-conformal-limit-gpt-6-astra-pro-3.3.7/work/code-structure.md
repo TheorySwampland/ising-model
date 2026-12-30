@@ -280,7 +280,7 @@ The full local entry and problem files and repository rules had already been rea
 
 `3af321246c5c24f3961748deda8c5d8b2675df69`.
 
-The complete proof in [Ising 3.3.1, cycle-syndrome information comparison](https://github.com/ACACIA0047/ising-model/blob/3af321246c5c24f3961748deda8c5d8b2675df69/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cycle-syndrome-information-comparison.md) was read. It already develops independent edge signs, fundamental-cycle conditioning, the exact probability \(2^{-r}W_\varnothing\), and a squared-noise information comparison with an explicit cycle cost. This note does not claim those structures as new. That proof does not contain the stable/Lorentzian support or FK Hessian classification proved here. A repository keyword search for `Lorentzian` and `MacWilliams` returned no matches, but that search is not treated as an exhaustive novelty certification.
+The complete proof in [Ising 3.3.1, cycle-syndrome information comparison](https://github.com/TheorySwampland/ising-model/blob/3af321246c5c24f3961748deda8c5d8b2675df69/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/cycle-syndrome-information-comparison.md) was read. It already develops independent edge signs, fundamental-cycle conditioning, the exact probability \(2^{-r}W_\varnothing\), and a squared-noise information comparison with an explicit cycle cost. This note does not claim those structures as new. That proof does not contain the stable/Lorentzian support or FK Hessian classification proved here. A repository keyword search for `Lorentzian` and `MacWilliams` returned no matches, but that search is not treated as an exhaustive novelty certification.
 
 Primary source used for each external theorem:
 

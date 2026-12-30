@@ -1,6 +1,6 @@
 # 第92批采用审计：有限平面、统一残差与边界记录
 
-本批只写 Ising 3.3.3 的既有目录。各unit按同一对象的假设、证明和来源判断；其他unit均只读。原[完整联合题面](problem.md)未解决。研究内容见[本批报告](../output/continuation-plane-families-2026-10-08.md)，确切文件身份和采用映射见[机器清单](plane-families-source-manifest.json)。
+本批只写 Ising 3.3.3 的既有目录。各unit按同一对象的假设、证明和来源判断；其他unit均只读。原完整联合题面未解决。研究内容见[本批报告](../output/continuation-plane-families-2026-10-08.md)，确切文件身份和采用映射见[机器清单](../../../../plane-families-source-manifest.json)。
 
 ## 1. 本批定理、条件和真实角色
 
@@ -32,7 +32,7 @@ RFG中已用CMG的稳定过程/非局部框架，UPF中已用PFI的真实残差�
 
 FUV作者4件在21:30:21 UTC冻结，root审稿2件在21:43:59 UTC冻结并于21:44:13完整回读六件。RFG作者4件在21:16:54冻结，NI审稿4件在21:30:47冻结。UPF作者2件在21:31:50冻结，NI审稿2件在21:40:47冻结。FPG作者2件在21:38:03冻结，NI审稿2件在21:47:41冻结。各实际回读时间、B/LF/SHA256/远端blob绑定保留在原metadata和本批清单，不把创建前计划写成完成回执。
 
-本root于2026-10-08 21:51:20 UTC将24个原对象全部再次完整取回，逐个与已保存的原UTF-8串及B/LF/SHA256核同。共324287字节、4668 LF。其9份数学主文（4主稿、4审稿、1诊断）在[原主文档案](plane-families-intake/frozen-manuscripts.json)保存；15份原metadata在[原来源与冻结档案](plane-families-intake/source-identities.json)保存。JSON反解后逐串相等，不运行其中任何程序。
+本root于2026-10-08 21:51:20 UTC将24个原对象全部再次完整取回，逐个与已保存的原UTF-8串及B/LF/SHA256核同。共324287字节、4668 LF。其9份数学主文（4主稿、4审稿、1诊断）在[原主文档案](../../../../plane-families-intake/frozen-manuscripts.json)保存；15份原metadata在[原来源与冻结档案](../../../../plane-families-intake/source-identities.json)保存。JSON反解后逐串相等，不运行其中任何程序。
 
 九份便于阅读的采用副本仅在标题后的首个空行插入一段采用/导航文字及空行，共2 LF。删除这一个已记录插入后必须精确恢复原文，包括其pending-review历史和终末换行。没有修写任何冻结数学正文。FPG冻结时UPF尚pending，后者完成审稿的真实时间在FPG独审中另绑定；本批因此可以共同采用，而不修改历史。
 
@@ -70,7 +70,7 @@ root另打开官方Neeb–Ólafsson arXiv:1206.2039v2（2013-06-17），读版�
 
 UPF共同常数的次序是共同Gaussian谱质量环带、已有普适局部比较、移动谱盒、盒内最小二乘差；不需要全环带链式Harnack、整条纤维的上界或逆能量连续性。FPG的formal adjoint是 \(\prod(-\partial_q+is_j)\)，局部紧支撑分部积分不要求纯指数全局L2；固定最高项使紧参数正分子有正最小值。先对每个有限Schwartz组合证明同一下界，再按距离定义通过Hilbert闭包；平面趋合不靠逆Gram矩阵连续性。
 
-本批冻结原文“不证明微观hard-plane连续性”是自身证明范围，不是全局否定。远端3.3.2 HPC/HPS的[专门接入正文](peer332-microscopic-plane-continuity-intake/hard-plane-linear-and-separated-source-intake.md)及[原来源冻结记录](peer332-microscopic-plane-continuity-intake/source-and-freeze.json)作为两件新的未改原串保存，独立于第2节的24件原档案。NI新全文读两主稿及两完整审稿，共1373 LF；root新全文读接入正文87和metadata211 LF，四原source完整重取核path/ref/tree/blob及B/LF/SHA256，并直接选读HPC 1–89、328–341、412–422，ENTRY只读1–48。root没有把原四份全部语义阅读或NI的ADC选读记到自己账上，也不新增同行独审票。
+本批冻结原文“不证明微观hard-plane连续性”是自身证明范围，不是全局否定。远端3.3.2 HPC/HPS的[专门接入正文](../../../../peer332-microscopic-plane-continuity-intake/hard-plane-linear-and-separated-source-intake.md)及[原来源冻结记录](../../../../peer332-microscopic-plane-continuity-intake/source-and-freeze.json)作为两件新的未改原串保存，独立于第2节的24件原档案。NI新全文读两主稿及两完整审稿，共1373 LF；root新全文读接入正文87和metadata211 LF，四原source完整重取核path/ref/tree/blob及B/LF/SHA256，并直接选读HPC 1–89、328–341、412–422，ENTRY只读1–48。root没有把原四份全部语义阅读或NI的ADC选读记到自己账上，也不新增同行独审票。
 
 HPC5–6在原微观单平面线性连续性和SQ紧性后，已给所有实际NKO/SQ核共同定性双边 \(p_0\) 界；这与UPF相同实际族的定性结论重叠。HPC作者冻结20:50:10 UTC早于UPF的21:31:50，其后实际发表才进入本次来源接入。UPF直接由连续包络、共同谱环带、普适ATC盒和最小二乘构造常数；HPC是微观Fourier单调、全平面边缘和紧性的证明。两条证明同时保留，不修改任何原冻件，不把UPF写成首个或唯一的一致间隙结果。
 
@@ -82,7 +82,7 @@ root完整读THD85与metadata217，其15份声明来源全身份绑定；除本�
 
 标记的conditional current必须是原两个root及其完整总support事件，不能换成独立组件相交。近邻在 \(\mu\otimes\mu\) 下的总质量可小到 \(O(R^{-3})\)，总缺陷预算本身不给所需局部正响应。由原T的 \(Y,Z\) 推出的Cauchy–Schwarz缺陷下界，比端点直接落入T的已有界弱；SPC替入同样没有固定正幅度。作者仅据此停止这两条具体估算，没有证明真实热响应为零。
 
-REC/PRW的全字节保留与有限读取范围见[同期接入](concurrent-record-law-frontier.md)。本root新全文读PR/PRR和P25 IM，但没有新全文读AC/FA或P25完整review；PRW318/228以及报告54/审计60已全文读。本root与那些并发文中名为root的作者是不同实际研究链，不把其贡献算到本批。
+REC/PRW的全字节保留与有限读取范围见[同期接入](../../../../concurrent-record-law-frontier.md)。本root新全文读PR/PRR和P25 IM，但没有新全文读AC/FA或P25完整review；PRW318/228以及报告54/审计60已全文读。本root与那些并发文中名为root的作者是不同实际研究链，不把其贡献算到本批。
 
 peer334的ENTRY75、batch20报告191与决策55只作明确有限范围导航；没有全读其所有新证明。peer336新观察批及本unit新NDT候选由下一自然批继续处理，不由当前目录存在推定任何新结论。未运行AC/PRW/peer来源中的任何脚本。
 
@@ -94,6 +94,6 @@ peer334的ENTRY75、batch20报告191与决策55只作明确有限范围导航；
 
 当前24件新数学/metadata原冻件均真实存在并已完整回读；九份canonical、两份原串档案、前一批真实回执分别已在Git对象中保存，尚不能据此宣称main已更新。发布前刷新main和整树，只以非强制expected_sha更新；发布后读取每个实际commit路径的全文、全部树叶、parent和tree，再记录完成。任何并发后继必须保留，不以旧底稿覆盖。
 
-[第91批回执](publication-batch91.json)是实际d9提交及13件全文回读的记录；[Forum记录](forum-2026-10-08-plane-update.json)只保存21:18:42 UTC实际发出的issue12评论6069247971及21:19:12真实回读。它不是本批或未冻稿的交流/发布证明，不需要等待回复才继续研究。
+[第91批回执](../../../../publication-batch91.json)是实际d9提交及13件全文回读的记录；[Forum记录](../../../../forum-2026-10-08-plane-update.json)只保存21:18:42 UTC实际发出的issue12评论6069247971及21:19:12真实回读。它不是本批或未冻稿的交流/发布证明，不需要等待回复才继续研究。
 
 完整非高斯原目标仍开放；本批提供可用的新接口和明确停止的估算路线，不将条件结构、线性残差、连续比较或字节检查代称原问题已解。

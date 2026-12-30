@@ -689,7 +689,7 @@ The decimals are evaluations of the exact radical formula (A4), not separate num
 
 ## 9. Verification, scope, and failure record
 
-The dedicated [exact check](../check/tree_threshold_exact.py) uses only standard-library integer and rational arithmetic. It checks:
+The dedicated [exact check](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/tree_threshold_exact.py) uses only standard-library integer and rational arithmetic. It checks:
 
 * The finite closed formulas (A14) at eight rational values of \(s\), through depth 24, including both internal geometric resonances.
 * The cancellation (A19) by exact polynomial cross multiplication.
@@ -698,7 +698,7 @@ The dedicated [exact check](../check/tree_threshold_exact.py) uses only standard
 * The general-branching substitution and factorization (A4) as a rational-function identity in \(y\).
 * The strict uniform geometric margin (A29).
 
-Its [saved output](../check/tree_threshold_exact.json) records PASS. The finite recurrences were already derived from the actual spin law; this algebra check verifies the new closed formulas and positivity certificate. It is a development check, not a nonparticipant review. The separate development checks of the companion manuscript independently compare its general recurrence with physical spin enumeration.
+Its [saved output](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/tree_threshold_exact.json) records PASS. The finite recurrences were already derived from the actual spin law; this algebra check verifies the new closed formulas and positivity certificate. It is a development check, not a nonparticipant review. The separate development checks of the companion manuscript independently compare its general recurrence with physical spin enumeration.
 
 The conclusions retain the actual source and both physical pair normalizers. They remain restricted to finite free regular trees and boundary leaf weights. Arbitrarily deep regular trees do not embed as unit-edge cubic subgraphs: their exponential volume inside root distance \(h\) exceeds the size of a cubic ball. A maximum degree of at most six is necessary for a cubic embedding but is not sufficient. No deleted-edge tree calculation is identified with the full homogeneous critical lattice.
 
@@ -708,5 +708,5 @@ The original three-dimensional critical non-Gaussian conformal-limit problem rem
 
 ## Review status
 
-The complete [nonparticipant review](../msg/tree-threshold-appendix-review.md) passed. The reviewer independently reconstructed the two subthreshold sums and their cancellation, the critical constants, both monotonicity arguments, the uniform joint-limit estimate, and the general-branching factorization; the Bernstein coefficients were additionally checked by a separate exact polynomial conversion. The development check was not rerun as a substitute for review. The binary development was independent of the numerical guide and then checked against the query-bridge development; that joint work remains recorded as one development effort.
+The complete [nonparticipant review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/tree-threshold-appendix-review.md) passed. The reviewer independently reconstructed the two subthreshold sums and their cancellation, the critical constants, both monotonicity arguments, the uniform joint-limit estimate, and the general-branching factorization; the Bernstein coefficients were additionally checked by a separate exact polynomial conversion. The development check was not rerun as a substitute for review. The binary development was independent of the numerical guide and then checked against the query-bridge development; that joint work remains recorded as one development effort.
 

@@ -261,10 +261,10 @@ The bounded overlap check includes those complete sources, the old unfinished ow
 
 All mathematics was derived by hand. Tools only retrieved/read sources, searched text, wrote new scratch text/JSON and checked exact file identities. No mathematical program, received script, numerical integration, simulation, enumeration, Git CLI, `AGENTS2.md`, canonical/shared/peer modification or Forum action was used. All earlier frozen records remain unchanged. A complete noncontributor review of these precise new bytes is a separate required next act; the original problem remains **OPEN**.
 
-[GDB]: https://github.com/ACACIA0047/ising-model/blob/392d6181fefb87c1a6630df8fd7d2d95d6d0b589/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/actual-gram-deletion-hessian-from-likelihood-moments.md
-[OGM]: https://github.com/ACACIA0047/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/off-diagonal-gram-mass-payment.md
-[SFA]: https://github.com/ACACIA0047/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/original-gaussian-off-diagonal-fee-audit.md
-[PG]: https://github.com/ACACIA0047/ising-model/blob/8349ed84188ebcb93e17beaa57fd9a6627b8887b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-all-component-moments.md
-[PT]: https://github.com/ACACIA0047/ising-model/blob/a8da16dd782dc1cc4aa93ddfd7d0a33be4adb019/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-mass-trace-moments.md
+[GDB]: https://github.com/TheorySwampland/ising-model/blob/392d6181fefb87c1a6630df8fd7d2d95d6d0b589/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/actual-gram-deletion-hessian-from-likelihood-moments.md
+[OGM]: https://github.com/TheorySwampland/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/off-diagonal-gram-mass-payment.md
+[SFA]: https://github.com/TheorySwampland/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/original-gaussian-off-diagonal-fee-audit.md
+[PG]: https://github.com/TheorySwampland/ising-model/blob/8349ed84188ebcb93e17beaa57fd9a6627b8887b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-all-component-moments.md
+[PT]: https://github.com/TheorySwampland/ising-model/blob/a8da16dd782dc1cc4aa93ddfd7d0a33be4adb019/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-mass-trace-moments.md
 [DSS]: https://arxiv.org/html/2107.09243v3
-[AG]: https://github.com/ACACIA0047/ising-model/blob/a8da16dd782dc1cc4aa93ddfd7d0a33be4adb019/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-gaussian-posterior.md
+[AG]: https://github.com/TheorySwampland/ising-model/blob/a8da16dd782dc1cc4aa93ddfd7d0a33be4adb019/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-gaussian-posterior.md

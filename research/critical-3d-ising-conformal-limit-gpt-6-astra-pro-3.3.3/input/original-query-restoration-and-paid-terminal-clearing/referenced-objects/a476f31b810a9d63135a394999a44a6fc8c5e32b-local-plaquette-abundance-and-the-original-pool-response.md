@@ -53,7 +53,7 @@ Put eta_i(e)=n_i(e) mod 2. On a finite graph, conditional on the four marks and 
  \quad \varphi_J(0)=\cosh J,\quad\varphi_J(1)=\sinh J .
  \tag{BLC4}
 \]
-Indeed the original source constraints depend only on eta. Within an allowed parity class the factorial weights factor over edges and currents, and their sums are the displayed cosh/sinh normalizers. The mark prior may change the law of eta, but not this conditional factorial law. This is the elementary parity identity used in [RPC9–11][RPC] and [SSG8][SSG], now before selecting a complete root.
+Indeed the original source constraints depend only on eta. Within an allowed parity class the factorial weights factor over edges and currents, and their sums are the displayed cosh/sinh normalizers. The mark prior may change the law of eta, but not this conditional factorial law. This is the elementary parity identity used in RPC9–11 and SSG8, now before selecting a complete root.
 
 Let O_e=1_{\{N(e)>0\}}. Conditional on eta and the marks, these bits are independent, with
 \[
@@ -184,7 +184,7 @@ The exact old critical contracts adopted here are
  \quad(R\ge1,\ h\in\mathbb N,\ h\ge1).
  \tag{BLC16}
 \]
-The susceptibility is the sum of the infinite critical free-state covariance, not a finite-box Gibbs susceptibility. [SG main][SG] proves its all-integer 4/3 lower and 2 upper bounds from the stated MMS, infrared and Duminil-Copin–Panis denominator. On the cube of radius floor R the Gaussian is at least exp(-3/2), giving the displayed lower bound for lambda_R; the infrared shell sum gives its upper bound, as also written in MPC29–36. The compact interval 1<=R<=2 is absorbed by the on-site term. The stricter refinement discussed in the [SG adoption review][SG-R] is not adopted through that review alone.
+The susceptibility is the sum of the infinite critical free-state covariance, not a finite-box Gibbs susceptibility. SG main proves its all-integer 4/3 lower and 2 upper bounds from the stated MMS, infrared and Duminil-Copin–Panis denominator. On the cube of radius floor R the Gaussian is at least exp(-3/2), giving the displayed lower bound for lambda_R; the infrared shell sum gives its upper bound, as also written in MPC29–36. The compact interval 1<=R<=2 is absorbed by the on-site term. The stricter refinement discussed in the SG adoption review is not adopted through that review alone.
 
 Combining BLC13 and BLC15, for integer h>=16,
 \[
@@ -361,17 +361,7 @@ The pre-manuscript tree-decoration attempt did not close its backbone-entropy es
 
 The actual positive whole-pool response and its comparison with fresh prediction remain unpaid. No Binder floor, pure exponent or amplitude, full-real-mesh unique tempered-field limit, all Schwartz mixed moments, non-Gaussianity, OS/clustering, or complete Möbius/SCT covariance follows. The original problem remains **OPEN**.
 
-[RPC]: ../post-lts-peer-response-intake/sources/rpc-main.md
-[RPC-R]: ../post-lts-peer-response-intake/sources/rpc-review.md
-[CFK]: ../rpf-review-preparation/sources/CFK-main.md
-[CFK-R]: ../rpf-review-preparation/sources/CFK-review.md
-[BCR]: ../post-lts-peer-response-intake/sources/bcr-main.md
-[BCR-R]: ../post-lts-peer-response-intake/sources/bcr-review.md
-[MPC]: ../rpf-review-preparation/sources/MPC-main.md
-[MPC-R]: ../rpf-review-preparation/sources/MPC-review.md
-[SSG]: ../rpf-review-preparation/sources/SSG-main.md
-[SSG-R]: ../rpf-review-preparation/sources/SSG-review.md
-[PPD]: ../rpf-review-preparation/sources/PPD-main.md
-[PPD-R]: ../rpf-review-preparation/received-PPD-review/complete-independent-review.md
-[SG]: ../mpc-review/received-bound/17-original-susceptibility-bound.md
-[SG-R]: ../mpc-review/received-bound/18-peer332-review-susceptibility-growth-adoption.md
+[CFK]: ../../original-conditional-colors-and-whole-matrix-response/wmj-review/received/oct11-main-frontier-audit/rpf-review-preparation/sources/CFK-main.md
+[CFK-R]: ../../original-conditional-colors-and-whole-matrix-response/wmj-review/received/oct11-main-frontier-audit/rpf-review-preparation/sources/CFK-review.md
+[MPC]: ../../original-conditional-colors-and-whole-matrix-response/wmj-review/received/oct11-main-frontier-audit/rpf-review-preparation/sources/MPC-main.md
+[MPC-R]: ../../original-conditional-colors-and-whole-matrix-response/wmj-review/received/oct11-main-frontier-audit/rpf-review-preparation/sources/MPC-review.md

@@ -251,7 +251,7 @@ A sharper expression retains \(K_H(M_H,T,T,T)/(\sqrt{V_R}Q^{3/2})\) in place of 
 
 ## 7. Credited finite proof of raw fourth order
 
-This section checks the operative dependency, not a new claim of priority. The exact source is Defect [signed-energy-product.md, equations (2)–(16)](https://github.com/ACACIA0047/ising-model/blob/b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md), with its [complete source review](https://github.com/ACACIA0047/ising-model/blob/b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9/research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md). The unit's [CKI audit](../msg/batch12-clock-source-audit.md) already adopts the same finite result. Signed infinite-volume uniqueness and later current-phase applications are unnecessary here.
+This section checks the operative dependency, not a new claim of priority. The exact source is Defect [signed-energy-product.md, equations (2)–(16)](https://github.com/TheorySwampland/ising-model/blob/b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md), with its [complete source review](https://github.com/TheorySwampland/ising-model/blob/b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9/research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md). The unit's [CKI audit](../msg/batch12-clock-source-audit.md) already adopts the same finite result. Signed infinite-volume uniqueness and later current-phase applications are unnecessary here.
 
 For two independent replicas at finite couplings L, set
 \[

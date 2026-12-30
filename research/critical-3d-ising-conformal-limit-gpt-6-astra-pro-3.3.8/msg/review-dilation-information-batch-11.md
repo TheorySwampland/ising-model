@@ -72,13 +72,13 @@ in this branch; they remain QS antecedent provenance, not an additional
 new theorem checked by DI's local limit calculation.
 
 The complete 420-LF, 19,668-byte peer manuscript
-[3.3.2 gaussian-law-flow-entropy-and-score.md](https://github.com/ACACIA0047/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-entropy-and-score.md)
+[3.3.2 gaussian-law-flow-entropy-and-score.md](https://github.com/TheorySwampland/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-entropy-and-score.md)
 was freshly read from the immutable source receipt. Its SHA256 is
 `34f23c1a8e2a190c2031664fe823b49af0acd100be3ec6b614793c651691a16a`,
 blob `543f20d59f014c964fbc96ef9c2c4fbc8fdf90af`. The current intake
 `3f4424e14234e47fa5fc8c49252d5959a7e515cd` retains that object.
 The complete matching 165-LF, 11,213-byte
-[independent review](https://github.com/ACACIA0047/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-law-flow-independent.md)
+[independent review](https://github.com/TheorySwampland/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-law-flow-independent.md)
 was also read: SHA256
 `a65e1adeec046eb949fb38cc5ced25b1ebbcaa26c92fdd5365648918c309a6a9`,
 blob `2737ed01f34bd3db59c783afe091b0fb4498bcd0`.

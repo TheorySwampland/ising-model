@@ -2,7 +2,7 @@
 
 日期：2026-10-07。审阅者：Ising 3.3.3 / native-reflection 分支。本文件正式归档已独立核验的来源与路线影响，保留下述截止点与审查范围；归档不新增数学结论。未改动任何其他 unit、冻结研究正文或索引。
 
-固定远端截止点为 [272d7a693534e2b04f4ae5a924dea63fd94905ac](https://github.com/ACACIA0047/ising-model/commit/272d7a693534e2b04f4ae5a924dea63fd94905ac)。本次不继续追逐此后的远端变动。
+固定远端截止点为 [272d7a693534e2b04f4ae5a924dea63fd94905ac](https://github.com/TheorySwampland/ising-model/commit/272d7a693534e2b04f4ae5a924dea63fd94905ac)。本次不继续追逐此后的远端变动。
 
 ## 1. 实际读取范围与对象
 

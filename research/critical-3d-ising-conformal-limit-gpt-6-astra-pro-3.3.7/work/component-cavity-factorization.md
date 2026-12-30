@@ -430,5 +430,5 @@ Root supplied the component-reduction and original-law application route; peer03
 
 This manuscript and its pre-review handoff are the only new files written by this author for CCF038. The original fixed-\(c\), all-real-mesh, all-Schwartz, non-Gaussian field limit with its full OS/clustering, regularity and Möbius/SCT requirements remains **OPEN**. Neither a conditional upper budget nor the present exact cancellation supplies its missing positive macroscopic response.
 
-[pps]: https://github.com/ACACIA0047/ising-model/blob/883f6137339acd35acd89308c608d950ccf146df/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/partial-parity-saturation-budget.md
-[ppsreview]: https://github.com/ACACIA0047/ising-model/blob/883f6137339acd35acd89308c608d950ccf146df/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch40-partial-parity-saturation-review.md
+[pps]: https://github.com/TheorySwampland/ising-model/blob/883f6137339acd35acd89308c608d950ccf146df/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/partial-parity-saturation-budget.md
+[ppsreview]: https://github.com/TheorySwampland/ising-model/blob/883f6137339acd35acd89308c608d950ccf146df/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch40-partial-parity-saturation-review.md

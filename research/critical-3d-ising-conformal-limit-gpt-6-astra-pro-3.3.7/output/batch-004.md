@@ -82,7 +82,7 @@ Let \(\mathbb Q_N\) be the approved positive heat-bath law of a configuration, o
 \[
  \rho_N(t)=\mathbb Q_N(\mathcal T>t)=\langle Y_N,P_tY_N\rangle.
 \]
-The previously adopted and independently reviewed [unit-2 local correction](https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md) supplies the same original-state response estimate as in batch 003. The new normalization and scale ratio now give
+The previously adopted and independently reviewed [unit-2 local correction](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md) supplies the same original-state response estimate as in batch 003. The new normalization and scale ratio now give
 \[
  \mathbb Q_N(\mathcal T\le t)
  \le\min\left\{1,C_\eta

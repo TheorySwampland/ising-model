@@ -597,7 +597,7 @@ RR43 还给 \(\mathbb EM_N=\mathbb EF_N=0\)；这是实际中心化，不是另�
 ## 10. 方法筛查、有限校准与接续任务
 
 完整读取原 unit 的
-[gibbs-residual-response.md 固定版本](https://github.com/ACACIA0047/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit/work/gibbs-residual-response.md)，
+[gibbs-residual-response.md 固定版本](https://github.com/TheorySwampland/ising-model/blob/3e02da8521761cc4eb9cde1e75f6026c16565fb2/research/critical-3d-ising-conformal-limit/work/gibbs-residual-response.md)，
 blob `1271d31b6efdf81dec1c3d7ae113935154488499`。
 其对象是线性磁化的真实 grid predictor；指数 UI 先由原磁化 Wick 上界取得，再经条件 Jensen 传给预测和创新。
 其 association 和混号磁场 DSS 接口也依赖 increasing 磁化预测。

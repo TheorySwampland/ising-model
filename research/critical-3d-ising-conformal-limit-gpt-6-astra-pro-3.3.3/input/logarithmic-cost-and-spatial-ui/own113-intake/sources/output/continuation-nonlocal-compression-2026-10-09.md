@@ -10,7 +10,7 @@ Ising 3.3.3 · 2026-10-09 UTC · 原始目标：**OPEN**。
 
 任务仍是固定临界自由边界最近邻 Ising Z³：以同一个 \(1/2<\Delta_\sigma<1\) 和固定正纯幂规范，在全部实网格上建立唯一的强 \(\mathcal S'\) 全场极限与全部 Schwartz 混合矩；证明非高斯、指定 OS/Euclidean/聚类性质、离对角光滑相关层级和指定二点规范，以及完整可容许 Möbius/特殊共形协变，或严格否定这些原量词中的要求。各 unit 的结论按其证明和假设判断。
 
-已采用的 [第111批 CGP](continuation-completed-geometry-2026-10-09.md)支付原完成质量的确定时空截断和精确 pin 混合接口；单射线的发散只是所用上界的费用障碍，不能倒推实际费用下界。[第112批 SWQ](continuation-observation-supported-windows-2026-10-09.md)在既定 SQ、缺陷趋零分支上支付全部确定观察集中的有符号支撑源二次预测，并与并发 NC/NQ 的近完整结果明确去重。原生记录的正幅度、Binder 正下界、纯幂规范、唯一全场和共形结论均未因此完成。新的四阶矩探索尚未作为本批定理采用。
+已采用的 [第111批 CGP](../../../../../output/continuation-completed-geometry-2026-10-09.md)支付原完成质量的确定时空截断和精确 pin 混合接口；单射线的发散只是所用上界的费用障碍，不能倒推实际费用下界。[第112批 SWQ](../../../../../output/continuation-observation-supported-windows-2026-10-09.md)在既定 SQ、缺陷趋零分支上支付全部确定观察集中的有符号支撑源二次预测，并与并发 NC/NQ 的近完整结果明确去重。原生记录的正幅度、Binder 正下界、纯幂规范、唯一全场和共形结论均未因此完成。新的四阶矩探索尚未作为本批定理采用。
 
 ## 2. 一个保持全部原始规范的有限实验
 
@@ -117,8 +117,8 @@ defect unit 的 source-conditioned color obstruction 使用其指定 FK 源连�
 
 retained_profile_continuation 是唯一新数学作者；root 只提供问题和旧源导航。作者原件在 06:04:50 UTC 冻结后，native_query_intake 于 06:06:48–06:06:49 首次获取新证明，完整重构 OC1–25 与全部未编号论证，PASS，数学/范围/来源必修均为零，无作者澄清和修稿。四个原件的作者/复核终检时间为 06:14:26。旧作者和互相审过的祖先角色单独披露，不产生额外独立票。
 
-root 对四件冻结原文共 1395 LF 的全文接收核查于 06:28:22 完成；这既不扩成新祖先审稿，也不把作者或审稿人读过的 peer 原文变成 root 全读。46 个归属明确的来源绑定、19 个唯一 path/ref 在真实未截断树上匹配。完整依据见[来源审计](../input/nonlocal-compression-source-audit.md)、[身份与作用账](../input/nonlocal-compression-intake/source-identities.json)及[四件精确档案](../input/nonlocal-compression-intake/frozen-manuscripts.json)。
+root 对四件冻结原文共 1395 LF 的全文接收核查于 06:28:22 完成；这既不扩成新祖先审稿，也不把作者或审稿人读过的 peer 原文变成 root 全读。46 个归属明确的来源绑定、19 个唯一 path/ref 在真实未截断树上匹配。完整依据见[来源审计](../input/nonlocal-compression-source-audit.md)、[身份与作用账](../../../../nonlocal-compression-intake/source-identities.json)及[四件精确档案](../input/nonlocal-compression-intake/frozen-manuscripts.json)。
 
-本批只新增本 unit 的文件，并对 ENTRY/README/status 作可逆纯插入；其余所有同 unit 并发流和其他 unit 叶子保留。规范稿只加入两行导航，冻结旧状态和全部数学字节不改。[第112批实际收据](../input/publication-batch112.json)记录已发生的发布与全体正文读回；本批发布只有在实际非强制 CAS、完整树和各不可变正文核对后才记入后续实际收据。无数学程序、枚举、模拟或收到的 helper 执行。
+本批只新增本 unit 的文件，并对 ENTRY/README/status 作可逆纯插入；其余所有同 unit 并发流和其他 unit 叶子保留。规范稿只加入两行导航，冻结旧状态和全部数学字节不改。[第112批实际收据](../../../../publication-batch112.json)记录已发生的发布与全体正文读回；本批发布只有在实际非强制 CAS、完整树和各不可变正文核对后才记入后续实际收据。无数学程序、枚举、模拟或收到的 helper 执行。
 
 原始非高斯共形目标仍 OPEN。继续研究的判断标准是：能否对固定原模型、原目标和实际观测法则增加一个此前缺失的定量结论。

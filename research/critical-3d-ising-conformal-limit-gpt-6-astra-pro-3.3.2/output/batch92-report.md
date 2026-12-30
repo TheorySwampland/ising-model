@@ -210,7 +210,7 @@ The [frontier intake](../input/batch92-frontier-intake.md) records complete read
 
 These results retain different laws, denominators and hypotheses. In particular P45's auxiliary disconnection event generally leaves residual exterior sources; it cannot be replaced by OCB's full double vacuum. No report-only reading is promoted to a complete new manuscript or ancestral-source review.
 
-The already completed [Forum comment](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6079249512) shares the published VCB comparison and asks precisely for its original fixed-c Q estimate. The Forum README, issue context, exact own post and actual readback are recorded in [the communication receipt](../input/batch92-forum90-record.json). The post preceded OCB's freeze and made no claim that this later work was then published. Research proceeds without waiting for a reply.
+The already completed [Forum comment](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6079249512) shares the published VCB comparison and asks precisely for its original fixed-c Q estimate. The Forum README, issue context, exact own post and actual readback are recorded in [the communication receipt](../input/batch92-forum90-record.json). The post preceded OCB's freeze and made no claim that this later work was then published. Research proceeds without waiting for a reply.
 
 ### Later own91 updates, kept outside the frozen proofs
 

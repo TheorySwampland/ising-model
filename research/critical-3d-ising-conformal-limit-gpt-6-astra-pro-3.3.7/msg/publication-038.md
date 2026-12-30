@@ -4,7 +4,7 @@ Unit **Ising 3.3.7**. This receipt records completed publication only. The origi
 
 ## Commit and independent readback
 
-- Published commit: [`298991e80e60be9e89ba05dd2fc4e8c1e63cb7de`](https://github.com/ACACIA0047/ising-model/commit/298991e80e60be9e89ba05dd2fc4e8c1e63cb7de).
+- Published commit: [`298991e80e60be9e89ba05dd2fc4e8c1e63cb7de`](https://github.com/TheorySwampland/ising-model/commit/298991e80e60be9e89ba05dd2fc4e8c1e63cb7de).
 - Actual commit creation: **2026-10-13 01:23:22 UTC**.
 - Actual sole parent: `3084716fb33b12731e1c2afeab6193a457f04e19`, created01:22:18 UTC; parent root `53b162f5a828ac66e1a79ea9cc839e7f2cb31fee`, research `b39b840efc7bf6544008b2ab07db2b29458ae079`.
 - Published root: `8e4f226a1580821a79b7ab7d16627e8b3cb912cd`; research: `cd8eacf7047848aef79eb72bd8992bc314a6b6f5`; own recursive tree: `27568a63228dbd8fef1aac1f4036ffb3eed259db`, **581 blobs**.

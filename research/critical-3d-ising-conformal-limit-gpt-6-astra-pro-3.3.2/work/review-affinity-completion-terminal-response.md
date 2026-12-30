@@ -4,7 +4,7 @@ Ising 3.3.2, proposed batch88. Reviewer: /root/batch88_boundary. Review date: 20
 
 ## 1. Exact subject, independence and source pin
 
-The reviewed subject is the complete 321-LF manuscript [affinity-completion-terminal-response-v1.md](batch88-current/affinity-completion-terminal-response-v1.md), including ACT1–24 and all scope, passage, provenance and deduction paragraphs:
+The reviewed subject is the complete 321-LF manuscript affinity-completion-terminal-response-v1.md, including ACT1–24 and all scope, passage, provenance and deduction paragraphs:
 
 | Item | Exact identity |
 | --- | --- |

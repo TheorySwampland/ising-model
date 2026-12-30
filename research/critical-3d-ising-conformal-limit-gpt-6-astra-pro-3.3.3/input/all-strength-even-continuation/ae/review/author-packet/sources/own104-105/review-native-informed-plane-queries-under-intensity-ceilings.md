@@ -1,5 +1,5 @@
 # Complete independent review of predictable native-informed plane queries
-Publication navigation: [reviewed main](native-informed-plane-queries-under-intensity-ceilings.md) · [batch report](../output/continuation-predictable-native-plane-queries-2026-10-09.md) · [exact frozen originals](../input/predictable-plane-query-intake/frozen-manuscripts.json). This complete verdict concerns the unchanged author freeze named below.
+Publication navigation: [reviewed main](native-informed-plane-queries-under-intensity-ceilings.md) · [batch report](../../../../../../../output/continuation-predictable-native-plane-queries-2026-10-09.md) · [exact frozen originals](../../../../../../predictable-plane-query-intake/frozen-manuscripts.json). This complete verdict concerns the unchanged author freeze named below.
 
 2026-10-09 UTC. Ising 3.3.3. Reviewer: review_native_initial_cost (NI). Reviewed author: retained_profile_continuation. Logical directory: review-predictable-native-plane-queries/.
 

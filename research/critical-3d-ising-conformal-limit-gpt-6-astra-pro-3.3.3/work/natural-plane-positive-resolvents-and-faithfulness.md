@@ -230,9 +230,9 @@ To advance the original problem further, one still needs a lattice mechanism con
 
 ## References
 
-[NKO]: https://github.com/ACACIA0047/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/natural-plane-continuum-operator-compactness.md
-[CMG]: https://github.com/ACACIA0047/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/positive-potential-resolvents-and-markov-boundary.md
-[CT]: https://github.com/ACACIA0047/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md
+[NKO]: https://github.com/TheorySwampland/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/natural-plane-continuum-operator-compactness.md
+[CMG]: https://github.com/TheorySwampland/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/positive-potential-resolvents-and-markov-boundary.md
+[CT]: https://github.com/TheorySwampland/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md
 [BD]: https://fabricebaudoin.blog/2025/01/11/lecture-3-markov-semigroups-and-dirichlet-forms/
 
 The named repository inputs NKO, CMG and CT refer to the immutable references above. The direct primary [BD] is Fabrice Baudoin's 2025-01-11 lecture, “Markov semigroups and Dirichlet forms”; only the stated standard implication is used. Exact author-object freezing, nonauthor review and repository publication are separate recorded acts.

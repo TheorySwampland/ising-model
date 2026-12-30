@@ -104,7 +104,7 @@ P18、P19 之后，本批明确重评原始阻断：已证明的几何排除与�
 
 ## 8. 实际发布回执
 
-数学内容已发布为 [`978cbb1e54b29f8294e2e13ff9cbb86f6d30f74c`](https://github.com/ACACIA0047/ising-model/commit/978cbb1e54b29f8294e2e13ff9cbb86f6d30f74c)。实际父提交为 `d7ce0b949db860c7a5d6458c148b97fc6431edb0`，父提交的真实 base tree 为 `1062834541385ebb7c738796d3343805fbea5c05`，新 tree 为 `19b2c0c3914526fb25d7a1800679666db9bdab04`。`main` 的 non-forced、expected-head 更新实际成功。
+数学内容已发布为 [`978cbb1e54b29f8294e2e13ff9cbb86f6d30f74c`](https://github.com/TheorySwampland/ising-model/commit/978cbb1e54b29f8294e2e13ff9cbb86f6d30f74c)。实际父提交为 `d7ce0b949db860c7a5d6458c148b97fc6431edb0`，父提交的真实 base tree 为 `1062834541385ebb7c738796d3343805fbea5c05`，新 tree 为 `19b2c0c3914526fb25d7a1800679666db9bdab04`。`main` 的 non-forced、expected-head 更新实际成功。
 
 逐项树比较验证：本 unit 内 25 个变更文件，其中 15 个新增、10 个既有文件更新；1,000 个未改 own entries 与实际父树中全部 3,216 个 outside-unit non-tree entries 的 SHA/type/mode 均保全，无删除。内容批次完成后 own 文件为 1,025。原题和全部既有数学正文没有改写。73 份 current source records 引用的 277 处 peer pins、180 个不同路径均与本次实际父树匹配，零漂移。
 

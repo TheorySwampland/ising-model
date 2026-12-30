@@ -1,6 +1,6 @@
 # Complete independent review of same-SQ native mass and capacity
 
-> 第90批采用的完整非作者审查；所审作者原稿逐字保存在[冻结归档](../input/single-current-mass-and-attachment-intake/frozen-manuscripts.json)。本注记之外逐字保留审稿冻结稿；[来源审计](../input/single-current-mass-and-attachment-source-audit.md)另记冻结文件逻辑别名，未改动原审稿 metadata。
+> 第90批采用的完整非作者审查；所审作者原稿逐字保存在[冻结归档](../../../../../single-current-mass-and-attachment-intake/frozen-manuscripts.json)。本注记之外逐字保留审稿冻结稿；[来源审计](../../../../../single-current-mass-and-attachment-source-audit.md)另记冻结文件逻辑别名，未改动原审稿 metadata。
 
 2026-10-08 UTC. Ising 3.3.3. Reviewer: current_six_degree_continuation. Reviewed author: review_native_initial_cost.
 

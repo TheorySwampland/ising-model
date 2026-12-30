@@ -112,7 +112,7 @@ This statement does not assume that the spin spectral measure has a density. The
 
 ## Finite local perturbation
 
-For a real local odd observable \(O\), write \(\lambda_O\) for the projection coefficient in [the local odd theorem](local-odd-projection.md#statement). That theorem follows from [Panis, arXiv:2406.15243v2, Theorems 2.5 and 3.1](https://arxiv.org/html/2406.15243v2#S2.SS1), using bounded parity insertions; the [archived source](../input/arxiv/2406.15243v2/source/SusceptibilityV1.tex) fixes the version.
+For a real local odd observable \(O\), write \(\lambda_O\) for the projection coefficient in [the local odd theorem](local-odd-projection.md#statement). That theorem follows from [Panis, arXiv:2406.15243v2, Theorems 2.5 and 3.1](https://arxiv.org/html/2406.15243v2#S2.SS1), using bounded parity insertions; the [archived source](../input/arxiv/2406.15243v2/README.md) fixes the version.
 
 Choose a finite edge set \(D\), write \(b_e=\sigma_u\sigma_v\) for \(e=\{u,v\}\), and put
 \[

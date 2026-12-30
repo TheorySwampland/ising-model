@@ -471,7 +471,7 @@ and neither HI26 nor HI27 is a lower bound for Q_w or R_K.
 ## 9. Sources, formation and remaining obligations
 
 The exact finite history and diagonal convention are from
-[SP at the fixed source pin](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
+[SP at the fixed source pin](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
 especially SP1–SP5 and its adopted HC proper completion. The manuscript
 proves the required zero-query comparison explicitly. No literature-wide
 priority for graph comparisons of Ising histories is claimed.

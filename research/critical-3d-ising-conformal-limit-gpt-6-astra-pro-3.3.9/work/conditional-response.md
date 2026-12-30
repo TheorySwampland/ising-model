@@ -29,7 +29,7 @@ The finite mixed-field input is Ding--Song--Sun, [arXiv:2107.09243v3](https://ar
 
 The first inequality is FKG. The second does not assert monotonicity along a mixed-sign field ray; that stronger assertion is false, as the paper explains in Remark 1.4 and Appendix A. The source's graph and field convention, the full induction in Section 2 including Lemma 2.1, and the two deductions of Corollary 1.3 in Section 3 were inspected. The theorem is a cited finite-model result, not a new theorem proved here.
 
-The complete peer note [Ising 3.3.8, amplitude-mechanism.md](https://github.com/ACACIA0047/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md), Git blob
+The complete peer note [Ising 3.3.8, amplitude-mechanism.md](https://github.com/TheorySwampland/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md), Git blob
 
 0641ddbb052f865b888ba03927bf1573dc36a0a0,
 

@@ -12,17 +12,17 @@
 
 ## 2. 冻结包及真实接收
 
-原七件共 **80534 B / 1628 LF**，已按原字节复制至work。 [本批来源](../input/batch72-source.json)绑定实际原件、外门和发布集合；[采用核对](../work/review-batch-72.md)新增0数学票。
+原七件共 **80534 B / 1628 LF**，已按原字节复制至work。 [本批来源](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch72-source.json)绑定实际原件、外门和发布集合；[采用核对](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-batch-72.md)新增0数学票。
 
 | 文件 | Bytes | LF |
 |---|---:|---:|
-| [pendant-leaf-original-cubic-closure.md](../work/pendant-leaf-original-cubic-closure.md) | 14940 | 328 |
-| [pendant-leaf-original-cubic-closure-source.json](../work/pendant-leaf-original-cubic-closure-source.json) | 22599 | 326 |
-| [pendant-leaf-original-cubic-closure-author-freeze.json](../work/pendant-leaf-original-cubic-closure-author-freeze.json) | 4715 | 120 |
-| [review-pendant-leaf-original-cubic-closure.md](../work/review-pendant-leaf-original-cubic-closure.md) | 12859 | 223 |
-| [review-pendant-leaf-original-cubic-closure-evidence.json](../work/review-pendant-leaf-original-cubic-closure-evidence.json) | 11533 | 331 |
-| [pendant-leaf-original-cubic-closure-author-acceptance.md](../work/pendant-leaf-original-cubic-closure-author-acceptance.md) | 5527 | 79 |
-| [pendant-leaf-original-cubic-closure-author-acceptance-evidence.json](../work/pendant-leaf-original-cubic-closure-author-acceptance-evidence.json) | 8361 | 221 |
+| [pendant-leaf-original-cubic-closure.md](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/pendant-leaf-original-cubic-closure.md) | 14940 | 328 |
+| [pendant-leaf-original-cubic-closure-source.json](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/pendant-leaf-original-cubic-closure-source.json) | 22599 | 326 |
+| [pendant-leaf-original-cubic-closure-author-freeze.json](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/pendant-leaf-original-cubic-closure-author-freeze.json) | 4715 | 120 |
+| [review-pendant-leaf-original-cubic-closure.md](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-pendant-leaf-original-cubic-closure.md) | 12859 | 223 |
+| [review-pendant-leaf-original-cubic-closure-evidence.json](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-pendant-leaf-original-cubic-closure-evidence.json) | 11533 | 331 |
+| [pendant-leaf-original-cubic-closure-author-acceptance.md](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/pendant-leaf-original-cubic-closure-author-acceptance.md) | 5527 | 79 |
+| [pendant-leaf-original-cubic-closure-author-acceptance-evidence.json](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/pendant-leaf-original-cubic-closure-author-acceptance-evidence.json) | 8361 | 221 |
 
 作者最终FULL主稿328、source326、freeze120，输出97b883、de1ac4、a44b4b，分别截至04:47:36、04:48:48、04:49:21 UTC；形成外门171保存后实际FULL864cc8至04:49:45。root实际完整读前版328及唯一最终状态词差，数学无改、0必修，仍为共同作者0票。新独审MD223/EV331最终FULL f23fab/0b3d83至05:04:20，审者门197实际FULL54584c至05:04:58。本人实际作者阅读review223/EV331/门197为b14995/724d43/251088至05:05:36；接受MD79及EV221最终FULL36667f至05:08:28，作者门141保存后FULL d237a9至05:09:00。原冻结五件保持不变。
 
@@ -83,7 +83,7 @@ A=√D_q G√D_q、B_C=√D_q(G−T^C)√D_q、M_C=trB_C、τ_C=trB_C²。保留
 
 ## 5. 来源、归属与未付边界
 
-仅使用已接受的[CDF](../work/original-current-cubic-deletion-and-forest.md)与[RSC2](../work/repeated-slot-deletion-covariance-cubic-six.md)：CDF提供原law、三槽协方差缺陷及CF19–21，RSC2提供重复源同列均值与非负协方差。本批新贡献是精确悬叶变换、新根raw行、有效率及一般单点附着树闭包；旧森林结论与旧审查归属不改变。
+仅使用已接受的[CDF](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-cubic-deletion-and-forest.md)与[RSC2](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/repeated-slot-deletion-covariance-cubic-six.md)：CDF提供原law、三槽协方差缺陷及CF19–21，RSC2提供重复源同列均值与非负协方差。本批新贡献是精确悬叶变换、新根raw行、有效率及一般单点附着树闭包；旧森林结论与旧审查归属不改变。
 
 CDF与RSC2各七件映射至work同名原字节。其既有batch62-source.external_gates只嵌selected_record，本批source的dependency_actual_gates补足每份原门的七个精确descriptor节点及所需接受字段，保留原门身份并明确仍是所选原字段。PLC三真实外门及root读取记录完整原JSON嵌入external_gates。AGENTS及problem形成缓存比实际canonical各多一个末尾LF，来源分别绑定，均未改动。 原source按真实RSC2旧字段git_blob/ends_lf显式映射，而不混同为新字段。19个直接对象、15个必要原节点足够，未递归祖先，也未运行数学程序。形成scratch路径仅标识原件，不自动成为发表链接。
 
@@ -91,7 +91,7 @@ CDF与RSC2各七件映射至work同名原字节。其既有batch62-source.extern
 
 ## 6. 自然发表状态
 
-直接前批71已实际提交 **866db00b45b4904d97168b694ae9ba94aa6586a1**；[实际回执](../input/batch71-publication-receipt.json)记录14件 **434433 B** 至 **2026-10-13 05:02:36 UTC** 固定commit raw全等。本批仅采用此实际未截断基线。
+直接前批71已实际提交 **866db00b45b4904d97168b694ae9ba94aa6586a1**；[实际回执](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch71-publication-receipt.json)记录14件 **434433 B** 至 **2026-10-13 05:02:36 UTC** 固定commit raw全等。本批仅采用此实际未截断基线。
 
 本批严格 **14路径=原七件+71回执+报告/source/采用核对+三导航**，即11新文件、3既有导航修改。own树 **1137 blobs/19目录/1156项 → 1148 blobs/19目录/1167项**，1134旧非导航内容继承。其他unit和根共享项由root在最新main上保留并核验。
 

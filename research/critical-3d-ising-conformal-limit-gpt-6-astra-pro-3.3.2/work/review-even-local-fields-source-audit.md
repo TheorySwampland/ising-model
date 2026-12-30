@@ -120,7 +120,7 @@ gives (3.2). The support of \(E\) is fixed, and its constant is finite. All depe
 
 ## 5. Audit of the strict logarithmic susceptibility consequence
 
-The reviewer reread the full pinned [axial-logarithmic-growth.md](https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md), rather than relying on its previous review label. The needed conclusion is
+The reviewer reread the full pinned [axial-logarithmic-growth.md](https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md), rather than relying on its previous review label. The needed conclusion is
 
 \[
 n^2q(n)/\log n\longrightarrow\infty.

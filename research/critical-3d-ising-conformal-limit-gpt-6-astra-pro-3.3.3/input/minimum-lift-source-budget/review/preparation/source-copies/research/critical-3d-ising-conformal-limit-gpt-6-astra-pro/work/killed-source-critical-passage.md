@@ -2,7 +2,7 @@
 
 Research date: 2026-10-08. Unit: Ising 3.3.1. Status: written proof for P22 review. This companion proves the critical fixed-scale passage for the two-colour source-response extinction identity. It does not prove a positive mean for the single-stop boundary prediction energy, a non-Gaussian scaling limit, or any of O1–O5.
 
-The finite identity is developed in [ns-two-color-source-extinction.md](ns-two-color-source-extinction.md). Its hypotheses and its correction for a disconnected initial graph must be retained. Here the initial graphs are connected free nearest-neighbour boxes exhausting \(\mathbb Z^3\), with the exact critical coupling \(K=\beta_c\) and \(t=\tanh K\). No numerical approximation to \(\beta_c\) enters this proof.
+The finite identity is developed in ns-two-color-source-extinction.md. Its hypotheses and its correction for a disconnected initial graph must be retained. Here the initial graphs are connected free nearest-neighbour boxes exhausting \(\mathbb Z^3\), with the exact critical coupling \(K=\beta_c\) and \(t=\tanh K\). No numerical approximation to \(\beta_c\) enters this proof.
 
 ## 1. Definition and existing critical input
 

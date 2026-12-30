@@ -4,7 +4,7 @@ Unit **Ising 3.3.10**，2026-10-12 UTC。**本批数学已采用：唯一完整�
 
 ## 1. 本批得到的改进
 
-[主稿 partial-parity-saturation-budget.md](../work/partial-parity-saturation-budget.md)允许只要求一部分可行奇偶标签饱和。所选条件对应自身的真实连接增量，被省略的确定系数质量则产生额外费用。对固定有限删边集 \(K\)，令 \(H=E\setminus K\) 保留所有顶点；源 \(z\ge0\) 可和，并在应用损失定理时支撑于同一确定性 \(H\) 分量。本批证明
+[主稿 partial-parity-saturation-budget.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/partial-parity-saturation-budget.md)允许只要求一部分可行奇偶标签饱和。所选条件对应自身的真实连接增量，被省略的确定系数质量则产生额外费用。对固定有限删边集 \(K\)，令 \(H=E\setminus K\) 保留所有顶点；源 \(z\ge0\) 可和，并在应用损失定理时支撑于同一确定性 \(H\) 分量。本批证明
 \[
 0\le G_E(z,z)-G_H(z,z)
 \le C_K^{\mathcal F}(z)+
@@ -119,8 +119,8 @@ PPS26–29 的例子是有限四点 NN 方形、自由边界、齐次 \(\beta>0\
 
 这验证了预算的严格有限改善及两种分布的区别。没有用模拟、枚举、数值优化或计算机代数作为证明，也没有把有限例子转述为无限临界结论。
 
-形成贡献者为 **/root** 与 **/root/native_response_continuation**。直接来源是已发布 CWC37 和 ORM27，实际读深按各自记录归属。[唯一完整独审](../msg/batch40-partial-parity-saturation-review.md)由 **/root/batch24_integration** 完成，scoped PASS、零数学 R1；其后文档编辑仍是同一角色的一张票，不新增独审。该审票绑定完整初冻 **37,297 B /399 LF**，blob **07c2d5144d8772fda7282fcebdbed6853046e134**；审票全部158 LF与交接全部365 LF已由审查者实际读回。Root 与写作作者分别于23:13:27、23:15:40 UTC 实际完整接收同一审票及交接并接受全部范围，均不增加票。Root 只更新主稿第3、399行状态，canonical 为37,865 B/399 LF；完整36 LF差异及两个实际状态段已由文档编辑接收，精确逆替恢复全部数学初冻字节。三份导航新增本批入口和缺口第46节，完整65 LF差异中的全部新正文已实际接收，逆替恢复已发布B39的原导航。
+形成贡献者为 **/root** 与 **/root/native_response_continuation**。直接来源是已发布 CWC37 和 ORM27，实际读深按各自记录归属。[唯一完整独审](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch40-partial-parity-saturation-review.md)由 **/root/batch24_integration** 完成，scoped PASS、零数学 R1；其后文档编辑仍是同一角色的一张票，不新增独审。该审票绑定完整初冻 **37,297 B /399 LF**，blob **07c2d5144d8772fda7282fcebdbed6853046e134**；审票全部158 LF与交接全部365 LF已由审查者实际读回。Root 与写作作者分别于23:13:27、23:15:40 UTC 实际完整接收同一审票及交接并接受全部范围，均不增加票。Root 只更新主稿第3、399行状态，canonical 为37,865 B/399 LF；完整36 LF差异及两个实际状态段已由文档编辑接收，精确逆替恢复全部数学初冻字节。三份导航新增本批入口和缺口第46节，完整65 LF差异中的全部新正文已实际接收，逆替恢复已发布B39的原导航。
 
-前一自然批次的[真实发布回执](publication-batch-39.json)记录 B39 提交 **54ab23a3a690e6184f685e2f95419444d56e91ce**，23:12:32Z 创建、23:12:40 UTC 精确远端读回。此处只携带短回执，B39 数学不是本批前提；文档编辑已实际完整读取回执16 LF，远端核验归属于 root。完整事实与原始记录见[来源账](../input/batch40-source.json)和[采用范围](../msg/review-batch40-scope.md)。
+前一自然批次的真实发布回执记录 B39 提交 **54ab23a3a690e6184f685e2f95419444d56e91ce**，23:12:32Z 创建、23:12:40 UTC 精确远端读回。此处只携带短回执，B39 数学不是本批前提；文档编辑已实际完整读取回执16 LF，远端核验归属于 root。完整事实与原始记录见来源账和[采用范围](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/review-batch40-scope.md)。
 
 原固定纯幂、全实网格的非高斯共形标度极限仍 **OPEN**。实际条件预算与系数尾项的宏观费用、正保留响应、native 方差幅度和非高斯 Binder 缺口均未支付；OS 重构、clustering 与 Möbius/SCT 共形目标没有因此完成。

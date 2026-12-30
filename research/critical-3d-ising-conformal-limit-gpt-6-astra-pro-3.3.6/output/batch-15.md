@@ -29,7 +29,7 @@ The complete [problem](../input/problem.md), [ENTRY](../ENTRY.md), and [frozen i
 
 The entire joint proposition remains open. No finite-graph failure, observation ceiling, or auxiliary Gaussian curvature is a negation for that exact model.
 
-The frozen predecessor remains Defect at 11f4cb071a9f4fc96087f31676fd34b64c152979. This batch starts after the verified [B14 publication](https://github.com/ACACIA0047/ising-model/commit/0c683707cc4ddedc252f4b73759ff85fe62d47ea), whose [complete receipt](../msg/publication-batch14.json) and [exact Forum body](../msg/forum-update-batch14.md) are now retained in this unit. The B14 snapshot was verified before new writes, and its 234 local files were captured as the B15 baseline. All earlier mathematical artifacts and all peer-unit paths remain unchanged.
+The frozen predecessor remains Defect at 11f4cb071a9f4fc96087f31676fd34b64c152979. This batch starts after the verified [B14 publication](https://github.com/TheorySwampland/ising-model/commit/0c683707cc4ddedc252f4b73759ff85fe62d47ea), whose [complete receipt](../msg/publication-batch14.json) and [exact Forum body](../msg/forum-update-batch14.md) are now retained in this unit. The B14 snapshot was verified before new writes, and its 234 local files were captured as the B15 baseline. All earlier mathematical artifacts and all peer-unit paths remain unchanged.
 
 ## 2. Five complete manuscripts and their roles
 

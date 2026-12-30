@@ -1,6 +1,6 @@
 # Source-endpoint payment for actual remaining-graph queries
 
-Publication navigation: [SEP batch report](../output/continuation-source-tails-and-endpoint-query-payment-2026-10-09.md) · [complete nonauthor review](review-source-endpoint-payment-for-actual-remaining-graph-queries.md) · [eight exact frozen originals](../input/source-tail-endpoint-intake/frozen-manuscripts.json). Only this navigation was added; frozen author text and historical status remain unchanged.
+Publication navigation: [SEP batch report](../../../../output/continuation-source-tails-and-endpoint-query-payment-2026-10-09.md) · [complete nonauthor review](../../../../work/review-source-endpoint-payment-for-actual-remaining-graph-queries.md) · [eight exact frozen originals](../../../source-tail-endpoint-intake/frozen-manuscripts.json). Only this navigation was added; frozen author text and historical status remain unchanged.
 
 Ising 3.3.3. SEP-v1, 2026-10-09 UTC. Sole author of this new finite estimate and QVL combination: /root/review_native_initial_cost. This is an author-side candidate, not independently reviewed. Root supplied the question and source navigation, not a proof step. The author was the nonauthor reviewer of QVL; that old role supplies no independent review of SEP. All earlier frozen objects remain unchanged.
 

@@ -6,15 +6,15 @@ The root subsequently read and checked this complete reconstruction. The new Hes
 
 ## 1. Source identity and certification scope
 
-The current reads are pinned at [ebb004c0d9f62e2e27cd89c79249941493201241](https://github.com/ACACIA0047/ising-model/commit/ebb004c0d9f62e2e27cd89c79249941493201241):
+The current reads are pinned at [ebb004c0d9f62e2e27cd89c79249941493201241](https://github.com/TheorySwampland/ising-model/commit/ebb004c0d9f62e2e27cd89c79249941493201241):
 
-- [anisotropic-contact-covariance.md](https://github.com/ACACIA0047/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md), complete equations (1)–(60), blob b40f98171767a6d13992d307873b901de4184b8b;
-- [anisotropic-contact-covariance-review.md](https://github.com/ACACIA0047/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance-review.md), including its dated supplement, blob 25723314cc9e57e100a8c8f8433086dcbe091f7b;
-- [anisotropic-bond-variance.md](https://github.com/ACACIA0047/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md), completely reread. Its main argument was already independently reconstructed in [bond-reflection.md](bond-reflection.md).
+- [anisotropic-contact-covariance.md](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md), complete equations (1)–(60), blob b40f98171767a6d13992d307873b901de4184b8b;
+- [anisotropic-contact-covariance-review.md](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance-review.md), including its dated supplement, blob 25723314cc9e57e100a8c8f8433086dcbe091f7b;
+- [anisotropic-bond-variance.md](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md), completely reread. Its main argument was already independently reconstructed in [bond-reflection.md](bond-reflection.md).
 
 The displayed blob reads and commit-path reads returned identical content strings. This checks source identity separately from mathematical correctness.
 
-The only imported transfer construction is [normal-regularity.md §2 at d61b33ea525c15c8392e678a069a67374d2029d7](https://github.com/ACACIA0047/ising-model/blob/d61b33ea525c15c8392e678a069a67374d2029d7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-regularity.md). That entire section was reread and reconstructed. None of its later regularity conclusions is needed for HQ. The scalar infrared estimate and Lebowitz bound are the same actual-model inputs already reviewed for the variance theorem: \(G(x)\le C/(1+|x|)\) in dimension three at \(\beta_c\). No stronger power law or Gaussian scaling premise enters.
+The only imported transfer construction is [normal-regularity.md §2 at d61b33ea525c15c8392e678a069a67374d2029d7](https://github.com/TheorySwampland/ising-model/blob/d61b33ea525c15c8392e678a069a67374d2029d7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-regularity.md). That entire section was reread and reconstructed. None of its later regularity conclusions is needed for HQ. The scalar infrared estimate and Lebowitz bound are the same actual-model inputs already reviewed for the variance theorem: \(G(x)\le C/(1+|x|)\) in dimension three at \(\beta_c\). No stronger power law or Gaussian scaling premise enters.
 
 The peer review is not used as a substitute for a proof. The matrix monotone representative, both diagonal aliases, exceptional fibers, and source conventions are checked independently below.
 

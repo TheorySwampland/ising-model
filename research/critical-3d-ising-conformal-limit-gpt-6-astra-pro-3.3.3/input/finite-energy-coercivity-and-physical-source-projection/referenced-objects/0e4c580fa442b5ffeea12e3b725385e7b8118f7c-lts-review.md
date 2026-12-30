@@ -6,7 +6,7 @@ Reviewer: **/root/selected_spin_route**. Sole LTS proof author: **/root/main_fro
 
 ## 0. Exact object and independent preparation
 
-The reviewed [complete main](candidate/local-thermal-scores-and-the-original-colored-variance-gap.md) has **20,706 B / 275 LF**, SHA256 **bee8ddc3c12f60ffd8694a0086aea150ada6cf186a690dfb2b9459ee103eed27**, Git blob **0f12d27ea09eae4597d030bfe1104fa65e853765**. The [author freeze](candidate/lts-freeze.json) has **22,336 B / 536 LF**, SHA256 **bbf4198a1572ebd7f7010e81ea5ba2b0d9ae63a1c655861abd4081333a66aeb5**, blob **9a05b2a264c1e54be5056e100c6aca4bfbadc69e**. It binds 40 objects and its resident set has 16 files.
+The reviewed [complete main](../../local-thermal-scores-and-original-colored-variance-gap/review/candidate/local-thermal-scores-and-the-original-colored-variance-gap.md) has **20,706 B / 275 LF**, SHA256 **bee8ddc3c12f60ffd8694a0086aea150ada6cf186a690dfb2b9459ee103eed27**, Git blob **0f12d27ea09eae4597d030bfe1104fa65e853765**. The [author freeze](../../local-thermal-scores-and-original-colored-variance-gap/review/candidate/lts-freeze.json) has **22,336 B / 536 LF**, SHA256 **bbf4198a1572ebd7f7010e81ea5ba2b0d9ae63a1c655861abd4081333a66aeb5**, blob **9a05b2a264c1e54be5056e100c6aca4bfbadc69e**. It binds 40 objects and its resident set has 16 files.
 
 My separate old-source preparation froze at **2026-10-12 11:24:32.066126 UTC**, SHA256 **771f37a0729325fa1ce89215e5e37f575f59e5bc86cd831ee823b88b36f64c9e**, before root formally handed over this candidate. That preparation includes my actual intervening QPF author acceptance and earlier P62/ACW knowledge. It is not described as topic blind. I had not opened LTS's new body, formulas, request, formation or freeze during preparation.
 

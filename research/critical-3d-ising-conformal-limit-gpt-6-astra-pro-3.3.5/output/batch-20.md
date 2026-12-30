@@ -93,7 +93,7 @@ s_R=2\log R-(1+\varepsilon)\log\log R,
 
 ## 4. PG：自然平面所支撑目标的整个时间半轴
 
-证明和完整非作者复核入口为 [PG 主稿](../work/plane-supported-native-globalization.md)、[PG 复核](../work/review-plane-supported-native-globalization.md)。作者为 peer_survey_b、root；复核者为 concurrency_audit。输入是 3.3.3 已发布的 [MNP](https://github.com/ACACIA0047/ising-model/blob/f947a5041cab0eba0b5badb1c9fd8c1643704978/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/mixed-native-natural-plane-process.md)，其 finite-head 结论及原有证明归属完整保留。
+证明和完整非作者复核入口为 [PG 主稿](../work/plane-supported-native-globalization.md)、[PG 复核](../work/review-plane-supported-native-globalization.md)。作者为 peer_survey_b、root；复核者为 concurrency_audit。输入是 3.3.3 已发布的 [MNP](https://github.com/TheorySwampland/ising-model/blob/f947a5041cab0eba0b5badb1c9fd8c1643704978/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/mixed-native-natural-plane-process.md)，其 finite-head 结论及原有证明归属完整保留。
 
 本节的“同一 SQ”专指 MNP 自己固定的整数列表与半径约定；不把它与 NE、RC 的列表自由识别，不声称取交集仍保留任意缺陷趋零分支。令 \(\zeta_R\) 为平面 \(P=\{0\}\times\mathbb Z^2\) 上固定非零、非负光滑紧支撑剖面，或指定的完整 Gaussian 平面剖面。保留它的真实算子标定
 \[

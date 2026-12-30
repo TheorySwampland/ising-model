@@ -283,7 +283,7 @@ This appendix is an implication with two missing actual inputs, MC21 and a nonva
 
 ## 6. Evidence, scope and failure record
 
-The exact source objects of the finite argument are listed below. All pre-batch repository sources refer to commit [047b2744f581ba861fe41424c559588792a20d72](https://github.com/ACACIA0047/ising-model/tree/047b2744f581ba861fe41424c559588792a20d72), tree bc88bef97e666436be5d298f290f406115721d8a. The current OC is the post-review-scope revision, not a committed upstream object.
+The exact source objects of the finite argument are listed below. All pre-batch repository sources refer to commit [047b2744f581ba861fe41424c559588792a20d72](https://github.com/TheorySwampland/ising-model/tree/047b2744f581ba861fe41424c559588792a20d72), tree bc88bef97e666436be5d298f290f406115721d8a. The current OC is the post-review-scope revision, not a committed upstream object.
 
 | Source | Bytes | SHA256 | Read and use |
 | --- | ---: | --- | --- |

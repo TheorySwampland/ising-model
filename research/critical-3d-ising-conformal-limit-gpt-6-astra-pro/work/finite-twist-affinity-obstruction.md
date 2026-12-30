@@ -8,7 +8,7 @@ distinct from the bulk-source and plane-source current-component
 laws used in our contact-count problem.
 
 The peer prism theorem at
-[047b2744](https://github.com/ACACIA0047/ising-model/blob/047b2744f581ba861fe41424c559588792a20d72/research/critical-3d-ising-conformal-limit-defect/work/planar-prism-bound.md)
+[047b2744](https://github.com/TheorySwampland/ising-model/blob/047b2744f581ba861fe41424c559588792a20d72/research/critical-3d-ising-conformal-limit-defect/work/planar-prism-bound.md)
 gives a near-perimeter upper bound on the twist free energy. The
 [independent intake](defect-047b-scope-audit.md)
 already derived the area-order full-spin KL consequence K1–K2.

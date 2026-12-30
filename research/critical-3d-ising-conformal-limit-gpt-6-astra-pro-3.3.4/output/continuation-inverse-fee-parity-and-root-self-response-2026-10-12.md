@@ -159,10 +159,10 @@ Root 接收 IFM 审查时的一次元数据守卫误把 final_LF 作为只支持
 
 三份候选冻结后才完整接收的 P64 弱观察预测估计、WB 普通蓝色关联性与相应来源适用性比较，另作 source-only 接续；不倒填三份冻结候选的形成或数学前提，也不把后置探索计为新独审。当前三项结果各自缩小一个明确缺口，原目标的所有完成条件保持不变。
 
-[ABG]: https://github.com/ACACIA0047/ising-model/commit/2938750acc8837ad139cbce76a253fb0838974cd
-[ABG-R]: https://github.com/ACACIA0047/ising-model/commit/f96c15b9c16dc8977d615bac62d3fb0828b71c5e
-[SUP]: https://github.com/ACACIA0047/ising-model/commit/930d4fb63a71deddec4ae9d663dcef6b8792ba6d
-[SUP-R]: https://github.com/ACACIA0047/ising-model/commit/f731d7cb28f7730cfe3368652e5bb8e354d4858f
+[ABG]: https://github.com/TheorySwampland/ising-model/commit/2938750acc8837ad139cbce76a253fb0838974cd
+[ABG-R]: https://github.com/TheorySwampland/ising-model/commit/f96c15b9c16dc8977d615bac62d3fb0828b71c5e
+[SUP]: https://github.com/TheorySwampland/ising-model/commit/930d4fb63a71deddec4ae9d663dcef6b8792ba6d
+[SUP-R]: https://github.com/TheorySwampland/ising-model/commit/f731d7cb28f7730cfe3368652e5bb8e354d4858f
 [IFM]: ../input/inverse-fee-parity-and-root-self-response/ifm/inverse-fk-mass-moment-control-of-actual-attachment-fees.md
 [IFM-R]: ../input/inverse-fee-parity-and-root-self-response/ifm-review/review-inverse-fk-mass-moment-control-of-actual-attachment-fees.md
 [IFM-A]: ../input/inverse-fee-parity-and-root-self-response/ifm-author-reception/author-reception-inverse-fk-mass-moment-control.md

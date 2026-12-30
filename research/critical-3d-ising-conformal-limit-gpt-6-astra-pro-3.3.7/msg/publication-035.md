@@ -13,7 +13,7 @@ Unit **Ising 3.3.7**. This is a retrospective receipt for the completed035 publi
 - Independent live-main, immutable-commit and actual-parent compare were read and checked; the separate final verification clock was **2026-10-12 23:51:55 UTC**.
 - Compare returned **ahead=1, behind=0, total_commits=1, status=ahead, too_large=null**, with both base and merge-base equal to the actual parent. The live main and immutable commit matched the published SHA at that readback.
 
-[Commit](https://github.com/ACACIA0047/ising-model/commit/2ba73e4f084de4273967a9e45db7adf8d84415b0) · [Actual-parent comparison](https://github.com/ACACIA0047/ising-model/compare/0ebc499310b95e17fc3bb117d8ce2483e6ba3da4...2ba73e4f084de4273967a9e45db7adf8d84415b0)
+[Commit](https://github.com/TheorySwampland/ising-model/commit/2ba73e4f084de4273967a9e45db7adf8d84415b0) · [Actual-parent comparison](https://github.com/TheorySwampland/ising-model/compare/0ebc499310b95e17fc3bb117d8ce2483e6ba3da4...2ba73e4f084de4273967a9e45db7adf8d84415b0)
 
 ## Actual source and reception checks before publication
 

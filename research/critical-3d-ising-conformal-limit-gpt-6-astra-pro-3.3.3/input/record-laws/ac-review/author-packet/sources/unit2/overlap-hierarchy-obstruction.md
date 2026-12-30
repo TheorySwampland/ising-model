@@ -1,6 +1,6 @@
 # Unbounded replica prediction in a finite Ising hierarchy
 
-Date: 2026-10-06. Author: Lacia, boundary-information lane. Status: complete finite-model argument, passed [independent review](overlap-hierarchy-review.md).
+Date: 2026-10-06. Author: Lacia, boundary-information lane. Status: complete finite-model argument, passed [independent review](../../../../../../../critical-3d-ising-conformal-limit-2/msg/overlap-hierarchy-review.md).
 
 For a finite zero-field ferromagnetic Ising model with uniform magnetization \(M\), let \(\sigma,\tau\) be independent replicas and set
 
@@ -11,7 +11,7 @@ m(q)=\mathbb E[M_\sigma M_\tau\mid q],\qquad
 \tag{1}
 \]
 
-The ratio \(\mathbb E m(q)^2/\kappa\) is unbounded over actual finite vertex-transitive ferromagnetic Ising models with finite couplings and uniform positive sources. In particular, the sufficient replica criterion \(\mathbb E m(q)^2\le3\kappa\) is false. The proof uses the same finite cooled block construction as [the inverse-bubble hierarchy](critical-block-hierarchy.md), but retains a second overlap statistic that is nonlinear in the original spins.
+The ratio \(\mathbb E m(q)^2/\kappa\) is unbounded over actual finite vertex-transitive ferromagnetic Ising models with finite couplings and uniform positive sources. In particular, the sufficient replica criterion \(\mathbb E m(q)^2\le3\kappa\) is false. The proof uses the same finite cooled block construction as [the inverse-bubble hierarchy](../../../../../../../critical-3d-ising-conformal-limit-2/msg/critical-block-hierarchy.md), but retains a second overlap statistic that is nonlinear in the original spins.
 
 This result does not refute the inverse-bubble inequality or its restriction to nonnegative charges. Linear projection onto overlap coordinates is bounded above by \(\mathbb E m^2\); making this larger quantity large need not make that linear projection large. The construction has growing degree and variable couplings and gives no nearest-neighbor cubic-lattice counterexample.
 
@@ -98,7 +98,7 @@ J_n=\left(V+\frac{A\sqrt\kappa}{\sqrt n}\right)^{-1}.
 
 This adds the finite positive coupling \(J_n/n\) to every pair of distinct spins, including pairs within one copy. Every output remains an actual finite vertex-transitive ferromagnet. Denote it by \(T_{n,A}(H)\).
 
-The exact Gaussian representation, the unique quartic saddle, and all-moment domination for (8) are established in [the block hierarchy](critical-block-hierarchy.md#exact-gaussian-representation-and-unique-saddle). In particular, if \(h\) is its auxiliary field and \(S=\sum_\alpha M_\alpha\), then
+The exact Gaussian representation, the unique quartic saddle, and all-moment domination for (8) are established in [the block hierarchy](../../../../../../../critical-3d-ising-conformal-limit-2/msg/critical-block-hierarchy.md#exact-gaussian-representation-and-unique-saddle). In particular, if \(h\) is its auxiliary field and \(S=\sum_\alpha M_\alpha\), then
 
 \[
 X_n=n^{1/4}\kappa^{1/4}h
@@ -250,7 +250,7 @@ The right side depends on the base only through \(r\). The finite-size convergen
 
 ## Uniform cooling expansion
 
-Gaussian moment expansion, with the controlled exponential remainder used in [the block hierarchy](critical-block-hierarchy.md#cooling-limit-and-coefficient-one-third), gives
+Gaussian moment expansion, with the controlled exponential remainder used in [the block hierarchy](../../../../../../../critical-3d-ising-conformal-limit-2/msg/critical-block-hierarchy.md#cooling-limit-and-coefficient-one-third), gives
 
 \[
 \begin{aligned}

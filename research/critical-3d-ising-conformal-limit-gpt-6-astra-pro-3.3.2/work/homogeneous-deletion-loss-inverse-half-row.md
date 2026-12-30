@@ -364,7 +364,7 @@ review it. Its [complete independent report and actual author reception](review-
 preceded the complete independent HU review and actual reception.
 
 The complete EFNR body was actually read from
-[the immutable original-field-normalizer source](https://github.com/ACACIA0047/ising-model/blob/388e0d5856a451fe6857237ffcade012a7a1a895/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md),
+[the immutable original-field-normalizer source](https://github.com/TheorySwampland/ising-model/blob/388e0d5856a451fe6857237ffcade012a7a1a895/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md),
 Git blob \(\mathtt{33db3c7b16e49cdc48149081f70bf2f6e1fd7d93}\),
 25,009 bytes / 333 LF. Its finite arbitrary-nonnegative-field identity
 and complete-subcritical-component total variation are the adopted
@@ -377,7 +377,7 @@ passage is separately justified above.
 
 For HU3, only the ordinary finite fourth-order Lebowitz bound and GKS
 are used, including repeated marks. The complete self-contained
-[Defect signed-energy-product source](https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md),
+[Defect signed-energy-product source](https://github.com/TheorySwampland/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md),
 blob \(\mathtt{4b31d0e121b4678328a042b8ca4518afc62bb4b0}\),
 11,241 bytes / 303 LF with its literal CR retained, was actually fully
 read. No general higher-Ursell monotonicity is invoked.

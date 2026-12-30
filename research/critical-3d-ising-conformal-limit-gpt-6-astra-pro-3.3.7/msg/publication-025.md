@@ -4,7 +4,7 @@
 
 ## 1. Immutable publication and fresh parent
 
-- Actual commit: [6fedc0d0a35c7ce9e99db1aecff4b1f8496df814](https://github.com/ACACIA0047/ising-model/commit/6fedc0d0a35c7ce9e99db1aecff4b1f8496df814).
+- Actual commit: [6fedc0d0a35c7ce9e99db1aecff4b1f8496df814](https://github.com/TheorySwampland/ising-model/commit/6fedc0d0a35c7ce9e99db1aecff4b1f8496df814).
 - Sole actual parent: **c7becf63cafadb773ff4648c898e11fa6981ce06**.
 - Immutable commit tree: **b7bb35f744a3163a26615df3e8b094fbf78331b2**.
 - Research tree: **56b11f6443624f45458a7466a9966ca3731aa201**.

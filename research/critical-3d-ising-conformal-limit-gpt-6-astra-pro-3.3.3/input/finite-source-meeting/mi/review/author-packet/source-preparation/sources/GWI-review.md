@@ -1,6 +1,6 @@
 # Independent review: growing-window pair-source IIC convergence
 
-Reviewed 2026-10-06 by the source-multiplicity investigator. This is a complete mathematical review of the frozen [growing-window-pair-source-iic.md](growing-window-pair-source-iic.md), after the targeted collaborative checks disclosed in its final section. The author is the reflected-multipoint investigator. The review reconstructs the finite identities and the limiting argument; it does not use another investigator's acceptance as evidence.
+Reviewed 2026-10-06 by the source-multiplicity investigator. This is a complete mathematical review of the frozen [growing-window-pair-source-iic.md](../../../../../../../work/growing-window-pair-source-iic.md), after the targeted collaborative checks disclosed in its final section. The author is the reflected-multipoint investigator. The review reconstructs the finite identities and the limiting argument; it does not use another investigator's acceptance as evidence.
 
 ## 1. Fixed object, verdict, and exact scope
 
@@ -46,7 +46,7 @@ The author's discussion before equation (40) is correct when its varying auxilia
 
 ## 2. Inputs and their applicability
 
-The relative estimate used throughout is the proved bulk result in [adaptive-spectral-regularity.md](adaptive-spectral-regularity.md), equations (10)–(11): for every fixed \(0<\kappa<1/3\), a unit displacement at distance \(D\) changes \(G\) by relative \(O_\kappa(D^{-\kappa})\). Its already reviewed scope is the actual critical free nearest-neighbor model, without a pure-power hypothesis.
+The relative estimate used throughout is the proved bulk result in [adaptive-spectral-regularity.md](../../../../../../../work/adaptive-spectral-regularity.md), equations (10)–(11): for every fixed \(0<\kappa<1/3\), a unit displacement at distance \(D\) changes \(G\) by relative \(O_\kappa(D^{-\kappa})\). Its already reviewed scope is the actual critical free nearest-neighbor model, without a pure-power hypothesis.
 
 For \(v,w\in\Lambda_M\) and \(p\notin\Lambda_N\), choose a coordinate path from \(v\) to \(w\) lying in \(\Lambda_M\). It has at most \(6M\) edges, and each displacement from \(p\) has norm at least \(N-M\). For \(N\ge C_0M\), the single-step relative errors are small and may be converted to logarithmic errors and summed. Thus
 
@@ -426,7 +426,7 @@ The only use of the infinite IIC theorem in this quantitative conclusion was its
 
 ## 10. The local density and the logarithmic \(\chi^2\) window
 
-The density input in [finite-cube-reflection-polynomial-density.md](finite-cube-reflection-polynomial-density.md), equations (26)–(29), was checked at its final pinned object. Its author proof and this reviewer's separate [complete review](review-finite-cube-reflection-polynomial-density.md) are already frozen. Only its exact local statement is needed here, with \(k=1\), \(u=0\), and \(W=\Lambda_n\):
+The density input in [finite-cube-reflection-polynomial-density.md](../../../../../../../work/finite-cube-reflection-polynomial-density.md), equations (26)–(29), was checked at its final pinned object. Its author proof and this reviewer's separate [complete review](../../../../../../../work/review-finite-cube-reflection-polynomial-density.md) are already frozen. Only its exact local statement is needed here, with \(k=1\), \(u=0\), and \(W=\Lambda_n\):
 
 \[
 0\le L=\frac{d(\mu_{0p}|_{E(W)})}
@@ -455,7 +455,7 @@ For \(n=\max\{1,\lfloor(\log N)^\zeta\rfloor\}\), any fixed positive \(\delta<1/
 
 The finite switching identity preserves two inner colors and all total counts, but not each individual exterior color. Its success event only provides an exterior \(zp\) subcurrent that vanishes on the inner edge set. This is sufficient for (R10) and is not sufficient for arbitrary simultaneous inner and exterior color observations. The manuscript therefore has no quantitative bound for the old joint modulus \(\mathfrak c_n(R)\).
 
-I directly checked author equation (51) against equation (28) of [local-odd-cluster-source-channel.md](local-odd-cluster-source-channel.md). The two explicit rejection terms, the factor \(k\mathfrak c_n(R)\), and the pair-local term \(\eta_1(n,N)\) match:
+I directly checked author equation (51) against equation (28) of local-odd-cluster-source-channel.md. The two explicit rejection terms, the factor \(k\mathfrak c_n(R)\), and the pair-local term \(\eta_1(n,N)\) match:
 
 \[
 \eta_k(n,N)\le

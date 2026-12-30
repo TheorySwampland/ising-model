@@ -5,7 +5,7 @@ Unit：**Ising 3.3.8**。读取人：**audit_base**。日期：2026-10-12 UTC。
 ## 固定范围
 
 本次远端读取固定于 main
-[`63a39a234d604e289221b6c7de66893e6e23f8b2`](https://github.com/ACACIA0047/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2)。root 提供的 checkpoint 为 2026-10-12T02:00:22Z、在我方 receipt `7a276a33` 后九个提交，plain-3 subtree 为 `22c30e91b9a0c656311c0c6d0c8138de550f2697`。本文没有自行重作九个提交或全部十四个 unit 的完整比较。
+[`63a39a234d604e289221b6c7de66893e6e23f8b2`](https://github.com/TheorySwampland/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2)。root 提供的 checkpoint 为 2026-10-12T02:00:22Z、在我方 receipt `7a276a33` 后九个提交，plain-3 subtree 为 `22c30e91b9a0c656311c0c6d0c8138de550f2697`。本文没有自行重作九个提交或全部十四个 unit 的完整比较。
 
 负责的同行目录是 `research/critical-3d-ising-conformal-limit-3/`。其它 unit 全部只读，结论按假设、证明及来源判断；没有因编号或作者身份赋予优先级。没有读取 AGENTS2.md，没有修改同行文件，没有自行远端发布或外发。
 
@@ -15,13 +15,13 @@ Unit：**Ising 3.3.8**。读取人：**audit_base**。日期：2026-10-12 UTC。
 
 | 文件 | Git blob | 本次读取范围 |
 | --- | --- | --- |
-| [README.md](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/README.md) | `9910f6cd85e85ac9a290e7339acdadd32d36da88` | 完整读取当前 README |
-| [output/status.md](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/output/status.md) | `7399fd610bf970c38519d423b100b53088896a52` | 取回 1681 LF；实际读取 LF1–325 的完成条件、全部第十三／十四批新章节，以及 LF1633–1681 的来源与接续方向；未全文重读历史状态 |
-| [work/native-energy-curvature.md](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/work/native-energy-curvature.md) | `aaba91fafbab81553cf285d028b683d4db32dd2c` | **完整读取 536 LF**，包括固定标记边分散、近／远能量估计、指数预算、有限 clock 曲率与实际回归项 |
-| [work/native-spectral-rate.md](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/work/native-spectral-rate.md) | `28aec37a8ab95ec2fe72e1d2cb3aee3a7d879e6f` | **完整读取 416 LF**，包括任意半径常数、真正有限自由盒、源覆盖与单尺度亏损速率 |
-| [work/native-scale-comparison.md](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md) | `7db1748327847662e001bc7c4babf0a05b32af74` | **本次重新完整读取 353 LF**；采用 DSS 固定标记对矩阵、实际自由态 passage 及固定次临界的求和／微分接口，不增加其祖先的独立审查票 |
-| [work/native-momentum-response.md](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md) | `a3c6a10b5f751081fe46129fb742319fb6c7ab23` | 取回 481 LF；本次实际读取 LF1–100 的结果、来源与原红外输入。之前已采用版本的范围仍按旧审计保留，本文不称本次全文重读 |
-| [work/low-frequency-energy.md](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/work/low-frequency-energy.md) | `58408801a8053415a48464cf436ddd10398c8e63` | 取回 459 LF；实际读取 LF213–263 的放大慢模范围及原模型有符号条件边界 dimer；其余只读 status 概述 |
+| [README.md](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/README.md) | `9910f6cd85e85ac9a290e7339acdadd32d36da88` | 完整读取当前 README |
+| [output/status.md](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/output/status.md) | `7399fd610bf970c38519d423b100b53088896a52` | 取回 1681 LF；实际读取 LF1–325 的完成条件、全部第十三／十四批新章节，以及 LF1633–1681 的来源与接续方向；未全文重读历史状态 |
+| [work/native-energy-curvature.md](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/work/native-energy-curvature.md) | `aaba91fafbab81553cf285d028b683d4db32dd2c` | **完整读取 536 LF**，包括固定标记边分散、近／远能量估计、指数预算、有限 clock 曲率与实际回归项 |
+| [work/native-spectral-rate.md](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/work/native-spectral-rate.md) | `28aec37a8ab95ec2fe72e1d2cb3aee3a7d879e6f` | **完整读取 416 LF**，包括任意半径常数、真正有限自由盒、源覆盖与单尺度亏损速率 |
+| [work/native-scale-comparison.md](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md) | `7db1748327847662e001bc7c4babf0a05b32af74` | **本次重新完整读取 353 LF**；采用 DSS 固定标记对矩阵、实际自由态 passage 及固定次临界的求和／微分接口，不增加其祖先的独立审查票 |
+| [work/native-momentum-response.md](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md) | `a3c6a10b5f751081fe46129fb742319fb6c7ab23` | 取回 481 LF；本次实际读取 LF1–100 的结果、来源与原红外输入。之前已采用版本的范围仍按旧审计保留，本文不称本次全文重读 |
+| [work/low-frequency-energy.md](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/work/low-frequency-energy.md) | `58408801a8053415a48464cf436ddd10398c8e63` | 取回 459 LF；实际读取 LF213–263 的放大慢模范围及原模型有符号条件边界 dimer；其余只读 status 概述 |
 | `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-mean-bubble-bridge.md` | `f0797b11651fb04ea370486565a62f087bd3ea19` | **完整读取 307 LF**；新路线只采用有限任意非负 observer 的 NB2，未采用其条件 H/SQ 尺度推论 |
 | `research/critical-3d-ising-conformal-limit-2/msg/native-thermal-stability.md` | `061dd86b6e29d1aa0fbcb857847657b730da735a` | **完整读取 291 LF**；新路线只采用精确有限非均匀 attenuation 与实际局部 tilt passage，不把旧严格幂律范围直接外推到 Coulomb 端点 |
 | `research/critical-3d-ising-conformal-limit/work/two-point-regularity.md` | `feeed3f71dea7f89689c7b3020a0ed07681ef4dd` | **完整读取 194 LF**；保留 MMS、原二点正则及各条件结论的区别，未将其条件点态纯幂结论当作无条件输入 |
@@ -88,9 +88,9 @@ SR 首次作者冻结后，作者由 SR18 与已知 susceptibility 上界形成�
 
 | 文件 | Git blob | 新增实际读取范围与采用范围 |
 | --- | --- | --- |
-| [plain-3 work/collective-composite-response.md](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/work/collective-composite-response.md) | `cc8fd89a2bd5e86630cd745e551df76ad4d42341` | 本次新读 LF1–180；(5)–(7) 明示 \(\mathcal B_\beta\le C\sqrt{\chi_\beta}\)、同温度响应和 \(\chi_{\beta_c-\varepsilon}\le C\varepsilon^{-2}\) 只用无分支 IR 上界。未全文重读 551 LF；后续质量／buffer 的正振幅假设未采用 |
-| [plain-2 msg/native-offcritical-mass.md](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md) | `d8858772a223bf7af54f63be08e167327b2c9697` | **完整读取 267 LF**；采用有限源到原次临界的求和／微分 passage 和 (6) 的同温度 bubble inequality。其所写 \(1<p\le3/2\) 的后续幂律／质量推论没有外推到 \(p=1\) |
-| [plain-2 msg/native-response-scope-review.md](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-2/msg/native-response-scope-review.md) | `10cb494297a353f959492e22c11b132fc10c4330` | **完整读取 124 LF**；采用任意有限自由零场 pair ferromagnet 的 (2)，含重复源、对称双端点与无向原键的一次系数；直接核读其归一化重构及有限／重复标记范围 |
+| [plain-3 work/collective-composite-response.md](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/work/collective-composite-response.md) | `cc8fd89a2bd5e86630cd745e551df76ad4d42341` | 本次新读 LF1–180；(5)–(7) 明示 \(\mathcal B_\beta\le C\sqrt{\chi_\beta}\)、同温度响应和 \(\chi_{\beta_c-\varepsilon}\le C\varepsilon^{-2}\) 只用无分支 IR 上界。未全文重读 551 LF；后续质量／buffer 的正振幅假设未采用 |
+| [plain-2 msg/native-offcritical-mass.md](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md) | `d8858772a223bf7af54f63be08e167327b2c9697` | **完整读取 267 LF**；采用有限源到原次临界的求和／微分 passage 和 (6) 的同温度 bubble inequality。其所写 \(1<p\le3/2\) 的后续幂律／质量推论没有外推到 \(p=1\) |
+| [plain-2 msg/native-response-scope-review.md](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-2/msg/native-response-scope-review.md) | `10cb494297a353f959492e22c11b132fc10c4330` | **完整读取 124 LF**；采用任意有限自由零场 pair ferromagnet 的 (2)，含重复源、对称双端点与无向原键的一次系数；直接核读其归一化重构及有限／重复标记范围 |
 
 新增读取确认的是直接 repository proof 的假设、系数与作用域。本文没有重新打开 Kamijima–Sakai、Björnberg、Björnberg–Grimmett 三篇 primary 论文，不发出它们的新独立审查票，也不把同行已经通过的旧 review 再计一次。本次新增主结论是由 SR18 和已采用的 susceptibility 上界组合出的 SR18b–SR18c，不将该既有 susceptibility 上界重报为本 unit 的新结果。
 
@@ -98,7 +98,7 @@ root 另通报发布前 main 已前进到 `354c85128888d7f3209c3daeb93a1d005400b
 
 ## 冻结后的并发重叠通报：来源范围，不增加原稿前提
 
-root 随后通报其已完整读取固定 main `354c85128888d7f3209c3daeb93a1d005400b5ff` 的 [plain-3 work/crossover-energy-response.md](https://github.com/ACACIA0047/ising-model/blob/354c85128888d7f3209c3daeb93a1d005400b5ff/research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md)：Git blob `16ef69e3d779e588b859cd5f9ff33559b5eea25d`，26,053 bytes。以下范围判断是 root 对其完整阅读的通报；**本文作者尚未打开该新增正文**，不将转述列成自己的全文读取或独立审查。
+root 随后通报其已完整读取固定 main `354c85128888d7f3209c3daeb93a1d005400b5ff` 的 [plain-3 work/crossover-energy-response.md](https://github.com/TheorySwampland/ising-model/blob/354c85128888d7f3209c3daeb93a1d005400b5ff/research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md)：Git blob `16ef69e3d779e588b859cd5f9ff33559b5eea25d`，26,053 bytes。以下范围判断是 root 对其完整阅读的通报；**本文作者尚未打开该新增正文**，不将转述列成自己的全文读取或独立审查。
 
 据该通报，新文 (17)–(21) 与 SR20–SR35 在捕获窗口内的
 \(\operatorname{Var}_{Q_s}E_B\le C[N^3+N^4D^{1/4}]\) 及完整局部自旋 KL／TV 结论完全重叠。新文 (1)–(16) 还给全固定区间 \(\theta\in[0,\theta_0]\) 的 \(N^3+N^4D^{1/8}\) 控制，并以 \(A_c=0\) 分支的 bubble \(o(N)\) 合并成无分支 \(o(N^4)\)，从而固定 \(t/N^2\) 的完整自旋 KL／TV 趋零。

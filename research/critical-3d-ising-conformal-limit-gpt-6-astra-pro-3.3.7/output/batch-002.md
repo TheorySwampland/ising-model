@@ -2,7 +2,7 @@
 
 **Unit:** Ising 3.3.7. **Research date:** 2026-10-08 UTC.  
 **Initial main snapshot:** 3af321246c5c24f3961748deda8c5d8b2675df69.  
-**Prior published batch:** [82bf8e3](https://github.com/ACACIA0047/ising-model/commit/82bf8e3ae7a60b9241c9a48e1cb4f2cd6264a59f).
+**Prior published batch:** [82bf8e3](https://github.com/TheorySwampland/ising-model/commit/82bf8e3ae7a60b9241c9a48e1cb4f2cd6264a59f).
 
 The complete target in [input/problem.md](../input/problem.md) remains open. This batch develops an exact positive law on the **original critical Ising state** that represents its standardized fourth deficit. It also resolves three attempted transfers from other mathematical subjects: polynomial stability/Hodge theory, dual gauge topology, and local potential theory. Each has a concrete Ising dictionary, a proof, and an explicit remaining estimate or a counterexample.
 

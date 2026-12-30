@@ -20,12 +20,12 @@ All local paths below are relative to this scratch directory. Every object has 0
 
 | Source object | Local path | Bytes / LF | Git blob |
 |---|---|---:|---|
-| Canonical BGL main | [peerbase-bgl-main.md](postrsm-peer-reference-869846/peerbase-bgl-main.md) | 22913 / 307 | 9e89dd7c81c5cdc5384a6658eaf08d8d86b242f5 |
-| Canonical BGL complete review | [peerbase-bgl-review.md](postrsm-peer-reference-869846/peerbase-bgl-review.md) | 20620 / 101 | cc62f51418989ef9d03606a8a8bbfae7fd684719 |
-| Original BGL author source ledger | [peerbase-bgl-source-ledger.json](postccs-bgl-reference-ff3f2b2/peerbase-bgl-source-ledger.json) | 47968 / 797 | 91a26c553c5465874725c268c453240110fa4ac1 |
-| Complete acceptance carrier | [peerbase-bgl-adoption-carrier.json](postccs-bgl-reference-ff3f2b2/peerbase-bgl-adoption-carrier.json) | 35301 / 691 | c259dd8c920d000d0aeeede2be231b7ad572cea5 |
-| Recovered original review | [peerbase-bgl-original-review.md](postccs-bgl-reference-ff3f2b2/peerbase-bgl-original-review.md) | 19619 / 101 | 2988e56261d9842e10a9587e3feca802dc429f87 |
-| Recovered actual author acceptance | [peerbase-bgl-actual-author-acceptance.json](postccs-bgl-reference-ff3f2b2/peerbase-bgl-actual-author-acceptance.json) | 7980 / 186 | 56b6538b34e83aedb082cef674f9922055866003 |
+| Canonical BGL main | peerbase-bgl-main.md | 22913 / 307 | 9e89dd7c81c5cdc5384a6658eaf08d8d86b242f5 |
+| Canonical BGL complete review | peerbase-bgl-review.md | 20620 / 101 | cc62f51418989ef9d03606a8a8bbfae7fd684719 |
+| Original BGL author source ledger | peerbase-bgl-source-ledger.json | 47968 / 797 | 91a26c553c5465874725c268c453240110fa4ac1 |
+| Complete acceptance carrier | peerbase-bgl-adoption-carrier.json | 35301 / 691 | c259dd8c920d000d0aeeede2be231b7ad572cea5 |
+| Recovered original review | peerbase-bgl-original-review.md | 19619 / 101 | 2988e56261d9842e10a9587e3feca802dc429f87 |
+| Recovered actual author acceptance | peerbase-bgl-actual-author-acceptance.json | 7980 / 186 | 56b6538b34e83aedb082cef674f9922055866003 |
 
 The main and canonical review had been wholly read before CCS freeze at fixed main 869846e616eb950a2b424c19e75acb100560e449. The latest fixed-ref directory metadata gives exactly the same two Git blobs and sizes. The new source ledger and adoption carrier were freshly retrieved through the GitHub connector at ff3f2b2; their complete returned UTF-8 bodies match the local Git blobs above. No local peer workspace was opened.
 

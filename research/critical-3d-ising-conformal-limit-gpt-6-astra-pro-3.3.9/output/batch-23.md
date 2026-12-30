@@ -1,6 +1,6 @@
 # 第二十三批：闭端口交叠的组合稳定性与有限种子大小界
 
-**Ising 3.3.9；2026-10-12 UTC。** 接续 [第二十二批](batch-22.md)，其发布提交为 [11224d58](https://github.com/ACACIA0047/ising-model/commit/11224d58b3d1d1daa37a2b10122e0019422e4188)。本批合并同一主题的两个完整有限网络结果：[TPA1–TPA17](../work/two-port-overlap-bound-attempt.md) 与 [TPS1–TPS9](../work/two-port-seed-size-bound.md)。各自的指定全文审查、实际作者接收和精确版本分列于本报告第 8 节及 [source-23.json](../input/source-23.json)。
+**Ising 3.3.9；2026-10-12 UTC。** 接续 [第二十二批](batch-22.md)，其发布提交为 [11224d58](https://github.com/TheorySwampland/ising-model/commit/11224d58b3d1d1daa37a2b10122e0019422e4188)。本批合并同一主题的两个完整有限网络结果：[TPA1–TPA17](../work/two-port-overlap-bound-attempt.md) 与 [TPS1–TPS9](../work/two-port-seed-size-bound.md)。各自的指定全文审查、实际作者接收和精确版本分列于本报告第 8 节及 [source-23.json](../input/source-23.json)。
 
 **两份主稿均已完成各自指定非作者全文审查，实际原作者已分别全文接收。** 六份冻结对象已完整读取并绑定。以下范围按两张指定审票及两份实际接收记录，包装新增独审票为 0。
 

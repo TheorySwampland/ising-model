@@ -22,7 +22,7 @@
 
 已有条件性矩桥、Euclidean 对称、OS／接触整理等成果仍按原先假设保留。本批没有把这些已付接口退回“完全未证明”，也没有把它们改写成已经存在固定纯幂全族极限。最主要的未付输入依然是固定纯幂全实 mesh 的唯一非零 law、严格非 Gaussian 幅度与完整特殊共形闭合。
 
-本轮从第二十批的实际发表提交 [39922bcb](https://github.com/ACACIA0047/ising-model/commit/39922bcbfd120b09e08e5186ae00f5240c56941e) 接续。数学来源固定于远端 main 的 [13e63525](https://github.com/ACACIA0047/ising-model/commit/13e635257ff78ef7da59c7dcd62d9c89bafb4f5b)，不是旧摘要里的待发布内容。该快照包含十三个研究 unit，本 unit 的完整树仍为 fd16104a03501397f3f373e287a03c8d8f30cdb7，含 451 个 blob、6 个目录条目。隔离副本逐项一致后，才在本 unit 新建稿件。
+本轮从第二十批的实际发表提交 [39922bcb](https://github.com/TheorySwampland/ising-model/commit/39922bcbfd120b09e08e5186ae00f5240c56941e) 接续。数学来源固定于远端 main 的 [13e63525](https://github.com/TheorySwampland/ising-model/commit/13e635257ff78ef7da59c7dcd62d9c89bafb4f5b)，不是旧摘要里的待发布内容。该快照包含十三个研究 unit，本 unit 的完整树仍为 fd16104a03501397f3f373e287a03c8d8f30cdb7，含 451 个 blob、6 个目录条目。隔离副本逐项一致后，才在本 unit 新建稿件。
 
 独立并发核对随后观察到 main 0a928b3757f899a2073b4c42a5d622ac3fa355f5；本 unit 树继续完全一致。可见分支、PR、Actions 和旧目录记录的有界核对未发现另一份已经发布的本 unit 写入，但进程可见性不足以确认旧后台终止。旧会话的未发布内容没有被假定恢复。本批继续使用最新父树、完整本 unit 基线比对、非强制 expected-parent 更新和完整不可变回读；不覆盖其他 unit 的并发变化。
 
@@ -72,7 +72,7 @@ e^{-|z|_2^2/(4R^2)}G(z)^2,\qquad G(z)=E\sigma_0\sigma_z.
 \]
 这部分定义及不等式是既有输入。
 
-本批能够从 \(T\) 得到 Binder 下界，关键是 3.3.3 新发表的 [PT](https://github.com/ACACIA0047/ising-model/blob/13e635257ff78ef7da59c7dcd62d9c89bafb4f5b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-current-positive-component-prediction.md) 已对**同一原 \(T\) 律**证明
+本批能够从 \(T\) 得到 Binder 下界，关键是 3.3.3 新发表的 [PT](https://github.com/TheorySwampland/ising-model/blob/13e635257ff78ef7da59c7dcd62d9c89bafb4f5b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-current-positive-component-prediction.md) 已对**同一原 \(T\) 律**证明
 \[
 E\mathscr P_w(T)/V_R\le2\delta_R-\delta_R^2.
 \]
@@ -104,7 +104,7 @@ A_T(B)=\frac{Z_DZ_{U\setminus B}}{Z_UZ_{D\setminus B}}.
 \[
 E\,q(C\cap Q_R)\ge a_0>0,\qquad E\,q(C)^2\le2.
 \]
-采用 3.3.3 的 [CT](https://github.com/ACACIA0047/ising-model/blob/13e635257ff78ef7da59c7dcd62d9c89bafb4f5b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md) 的真正空间包含估计
+采用 3.3.3 的 [CT](https://github.com/TheorySwampland/ising-model/blob/13e635257ff78ef7da59c7dcd62d9c89bafb4f5b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md) 的真正空间包含估计
 \[
 P(C\not\subset Q_{MR})\le C/M.
 \]
@@ -182,11 +182,11 @@ D_R=1+\log(1+a_R).
 | 3.3.9 三主稿与两审查文本 | 原无限模型的有限 free／plus 实响应证书，以及正对数密度尺度上的 free-slope gap | 仍需同尺度 plus-boundary 磁化幅度上界；正密度并非全部尺度 |
 | 3.3.8、3.3.10 | 数学来源快照处仍是已读初始化范围；晚到首次结果按下段另记 | 计划未计作证明；报告阅读不扩大为其全部证明的新独审 |
 
-发布准备期间又只读观察到 main [0ca839d1](https://github.com/ACACIA0047/ising-model/commit/0ca839d19f3fb81fa032fba6a413e91c56888cbe)，本 unit 树仍未变。该版本新增 3.3.3 SC／CP、3.3.6 的 current-color／FK completion，以及 3.3.8、3.3.10 的首批成果。3.3.8 的完整报告给出原态微观网格消去、保留随机交叉协方差的 FK 近似与指定六阶源响应边界；它明确没有控制物理尺度上的保留数据唯一性。3.3.10 的完整报告给出七点星 DLR 约化、局部几何校准和条件性 SCT 应力偶极接口；root 另全文读取其单独 bubble-interface 审查。这里的 bubble 小量仍以一个正 bump 的目标归一化二阶矩界为前提，该前提尚未证明。
+发布准备期间又只读观察到 main [0ca839d1](https://github.com/TheorySwampland/ising-model/commit/0ca839d19f3fb81fa032fba6a413e91c56888cbe)，本 unit 树仍未变。该版本新增 3.3.3 SC／CP、3.3.6 的 current-color／FK completion，以及 3.3.8、3.3.10 的首批成果。3.3.8 的完整报告给出原态微观网格消去、保留随机交叉协方差的 FK 近似与指定六阶源响应边界；它明确没有控制物理尺度上的保留数据唯一性。3.3.10 的完整报告给出七点星 DLR 约化、局部几何校准和条件性 SCT 应力偶极接口；root 另全文读取其单独 bubble-interface 审查。这里的 bubble 小量仍以一个正 bump 的目标归一化二阶矩界为前提，该前提尚未证明。
 
 上述两个首批报告的链接主证明和全部审查链没有被冒称全文新读；其数值记录没有重跑。晚到 3.3.6 的三份相关主稿和范围说明另作源律核对，其 FK 补全与本批第一正分量的条件补全不同。3.3.3 晚到文本的实际阅读范围另列来源表。这些内容帮助下一批选路，没有反填进已经冻结的 SPC 前提。
 
-最后一次直接重合检查固定于 main [8d283067](https://github.com/ACACIA0047/ising-model/commit/8d28306791611d3bb327ae53512d990663e1110c)，本 unit 的完整树仍为上述基线。root 全文读取了 3.3.3 新发表的 [SMC](https://github.com/ACACIA0047/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/same-sq-native-mass-and-capacity.md) 与 [ZA](https://github.com/ACACIA0047/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/zero-crossing-attachment-and-retained-avoidance.md) 两份主稿。SMC 在同一个原 SQ、完整 Gaussian 源下接续 unit 2 的 ND 奇记录装饰比较，给出原 \(S\) 的正概率质量与容量阈值，其中容量为 \(c/(a_R^4L_R^3)\)，再接合本 unit 既有 IB 路径界，得到与本批相同的 \(2/5\)、\(7/5\) Binder 推论。该同行结果已先于本批提交发表，不能将这个幂率记为当前各 unit 中独有。SPC 保留已经冻结并独审的 \(T\) 条件补全证明，以及无需 SQ 的全部大实尺度 \(c\lambda_R^2/(R^3\mathcal B_R^3)\) 公式；SMC 的 \(S\) 结论不被追溯记入 SPC。ZA 保留真实零 crossing 的可达边核与第二分量的原避免律，得到四电流接附费用的显式上界，所需费用消失仍未证。两稿和相关 review 的本轮实际读取／绑定范围另存 source；它们只用于提交前重合记录，不反填为本批冻结证明的前提。该 head 其余新同行路径只作并发树清单核对，没有被扩大为新增全文数学调查。
+最后一次直接重合检查固定于 main [8d283067](https://github.com/TheorySwampland/ising-model/commit/8d28306791611d3bb327ae53512d990663e1110c)，本 unit 的完整树仍为上述基线。root 全文读取了 3.3.3 新发表的 [SMC](https://github.com/TheorySwampland/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/same-sq-native-mass-and-capacity.md) 与 [ZA](https://github.com/TheorySwampland/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/zero-crossing-attachment-and-retained-avoidance.md) 两份主稿。SMC 在同一个原 SQ、完整 Gaussian 源下接续 unit 2 的 ND 奇记录装饰比较，给出原 \(S\) 的正概率质量与容量阈值，其中容量为 \(c/(a_R^4L_R^3)\)，再接合本 unit 既有 IB 路径界，得到与本批相同的 \(2/5\)、\(7/5\) Binder 推论。该同行结果已先于本批提交发表，不能将这个幂率记为当前各 unit 中独有。SPC 保留已经冻结并独审的 \(T\) 条件补全证明，以及无需 SQ 的全部大实尺度 \(c\lambda_R^2/(R^3\mathcal B_R^3)\) 公式；SMC 的 \(S\) 结论不被追溯记入 SPC。ZA 保留真实零 crossing 的可达边核与第二分量的原避免律，得到四电流接附费用的显式上界，所需费用消失仍未证。两稿和相关 review 的本轮实际读取／绑定范围另存 source；它们只用于提交前重合记录，不反填为本批冻结证明的前提。该 head 其余新同行路径只作并发树清单核对，没有被扩大为新增全文数学调查。
 
 3.3.9 的一份 real-response 独审绑定较早作者字节；当前稿与新 magnetic-scale 独审中的常数另行核算。本批完整读取当前证明，但没有冒称完成旧稿到现稿的逐字反向替换验证。它们只用于路线筛查，没有进入 SPC 的前提链。
 

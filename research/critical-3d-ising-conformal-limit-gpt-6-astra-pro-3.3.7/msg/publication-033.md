@@ -12,7 +12,7 @@ Unit **Ising 3.3.7**. This receipt records the completed GitHub publication of t
 - Published root tree: **ca12fab6bbe9735cd44b7b28f9294c55ca223aea**; research tree: **5fc19c1578060efd4267ab8a54a15de694e5470a**; own unit tree: **7503f0f67f04d8a384a9c866fe37e8cbf01af1ab**.
 - Actual independent post-write readback checkpoint: **2026-10-12 22:55:26 UTC**.
 
-[Immutable commit](https://github.com/ACACIA0047/ising-model/commit/c6e679502dfcb09e126e7c8863928428659097b8) · [Immutable batch report](https://github.com/ACACIA0047/ising-model/blob/c6e679502dfcb09e126e7c8863928428659097b8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-033.md).
+[Immutable commit](https://github.com/TheorySwampland/ising-model/commit/c6e679502dfcb09e126e7c8863928428659097b8) · [Immutable batch report](https://github.com/TheorySwampland/ising-model/blob/c6e679502dfcb09e126e7c8863928428659097b8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-033.md).
 
 The parent title was “Ising 3.3.3: original conditional colors and whole-matrix response”, with commit time 22:54:15 UTC. At the publication checkpoint its title and commit/tree metadata alone had been read by root; this receipt does not import the peer proof, its reviews or its claimed outcome. All peer and shared entries were preserved.
 

@@ -6,7 +6,7 @@
 
 本轮最初只读固定全部十四个平等 unit 的 main 为 36dd5e1c01205d9a62dc71c9704ccd316e4aabaa，完整树、实际阅读范围与原始差距地图已保存在[上一接续报告](continuation-physical-attachment-low-response-tail-2026-10-11.md)及其[来源账](../input/continuation-physical-attachment-low-response-tail-2026-10-11.json)。本批不重复声称重新通读全部历史。
 
-上一自然批次 PLR 已实际提交于 [60addf29](https://github.com/ACACIA0047/ising-model/commit/60addf294b85c0292f6900527f440fb0a9a22c63)，九个完整正文读回一致；独立[发布回执](publication-physical-attachment-low-response-tail-2026-10-11.json)随后提交于 [8e916b8b](https://github.com/ACACIA0047/ising-model/commit/8e916b8b1513238a9345c6706d15fd8a8243c99e)。本批以该回执后的 own 子树 7414fb085d94081282d72dd10e9dcc2ff7cb64fd、1028 个叶文件作为防覆盖基线，不使用旧会话可能存在的未恢复成果。
+上一自然批次 PLR 已实际提交于 [60addf29](https://github.com/TheorySwampland/ising-model/commit/60addf294b85c0292f6900527f440fb0a9a22c63)，九个完整正文读回一致；独立[发布回执](publication-physical-attachment-low-response-tail-2026-10-11.json)随后提交于 [8e916b8b](https://github.com/TheorySwampland/ising-model/commit/8e916b8b1513238a9345c6706d15fd8a8243c99e)。本批以该回执后的 own 子树 7414fb085d94081282d72dd10e9dcc2ff7cb64fd、1028 个叶文件作为防覆盖基线，不使用旧会话可能存在的未恢复成果。
 
 随后只读看到 main 前进至 8cf43680076945bcad620cf42f4b7826650024b9；变化是 3.3.8 的 23 个路径，本 unit 没有变化。完整树 17256 项、15698 叶、1559 个目录的 Git 对象哈希逐一核准。发布前还会刷新实际父提交，以比较交换接续；实际提交、并发变化和逐文件原文回读由后置发布回执记录，不在本报告预填。
 

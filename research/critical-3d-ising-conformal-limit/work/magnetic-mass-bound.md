@@ -70,7 +70,7 @@ In particular, when \((5-\sqrt5)/2<p<3/2\), equations (1)–(2) give a length up
 
 ## Source and dimension
 
-The primary source is archived with [metadata and checksums](../input/arxiv/2608.24868v1/metadata.json); the derivation was checked against its [unchanged TeX source](../input/arxiv/2608.24868v1/source/HighdimIsingExtMagv3.tex). Its main mass-scaling theorems require \(d\ge4\), and those theorems are not applied here.
+The primary source is archived with [metadata and checksums](../input/arxiv/2608.24868v1/metadata.json); the derivation was checked against its [unchanged TeX source](../input/arxiv/2608.24868v1/README.md). Its main mass-scaling theorems require \(d\ge4\), and those theorems are not applied here.
 
 The backbone derivative proposition is explicitly stated for \(d\ge2\). Several subsequent statements are printed under \(d\ge4\), but their proofs separate into a combinatorial part and estimates on zero-field correlations. Below, the combinatorial arguments are retained in dimension three, while every needed correlation estimate is proved from (H) and the conditional susceptibility and sharp-length bounds. The supremum over deleted lattice edges is retained throughout; no monotonicity of \(K\) under arbitrary graph enlargement is assumed.
 

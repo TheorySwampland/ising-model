@@ -12,25 +12,25 @@ the orthogonal compression satisfies
 \[
 0\le T_N\le\tfrac12 I,\qquad \|(I-T_N)^{-1}\|\le2.
 \]
-The [complete proof](work/centered-endpoint-contraction.md) and [independent review](work/review-centered-endpoint-contraction.md) retain the original state, completed domain, repeated marks, exact centering and projection. The actual Gaussian radial score belongs to this space. Positivity on the entire pair space fails: the [native dipole proof](work/native-dipole-translation.md) supplies an explicit centered negative direction with the original Gaussian pair weights.
+The [complete proof](../work/centered-endpoint-contraction.md) and [independent review](../work/review-centered-endpoint-contraction.md) retain the original state, completed domain, repeated marks, exact centering and projection. The actual Gaussian radial score belongs to this space. Positivity on the entire pair space fails: the [native dipole proof](../work/native-dipole-translation.md) supplies an explicit centered negative direction with the original Gaussian pair weights.
 
-The [endpoint coordinate supplement](work/endpoint-resolvent-interface.md) identifies the static inverse through the true partner operator and the actual squared spin field. It also exposes the remaining cubic endpoint forcing. The half-contraction does not identify a transition between lattice scales or supply an integrable scale derivative.
+The [endpoint coordinate supplement](../work/endpoint-resolvent-interface.md) identifies the static inverse through the true partner operator and the actual squared spin field. It also exposes the remaining cubic endpoint forcing. The half-contraction does not identify a transition between lattice scales or supply an integrable scale derivative.
 
-The exact Gaussian scale calculation further cancels the constant-probe polarized term and gives a second-derivative equation for the fourth defect with an explicit signed radial covariance. Together with the [deterministic interface](work/deterministic-scale-interface.md), it proves a uniform bound on the actual polarized operator and its action on the static corrector. Neither a dissipative sign nor an integrable scale bound follows from these size estimates.
+The exact Gaussian scale calculation further cancels the constant-probe polarized term and gives a second-derivative equation for the fourth defect with an explicit signed radial covariance. Together with the [deterministic interface](../work/deterministic-scale-interface.md), it proves a uniform bound on the actual polarized operator and its action on the static corrector. Neither a dissipative sign nor an integrable scale bound follows from these size estimates.
 
 ### Full real-scale observation
 
-The [Gaussian scale proof](work/sequence-scale-germ.md), with [independent review](work/review-sequence-scale-germ.md), gives the all-ratio actual overlap
+The [Gaussian scale proof](../work/sequence-scale-germ.md), with [independent review](../work/review-sequence-scale-germ.md), gives the all-ratio actual overlap
 \[
 0\le E[Y_NY_M]\le C(N/M)^{1/2},\qquad 1\le N\le M.
 \]
 For every fixed bounded Lipschitz cylinder of real Schwartz probes, its empirical average over a logarithmic interval of length \(T\) has a centered sub-Gaussian bound with variance proxy \(C_F/T\). The centering is its actual deterministic moving mean; convergence of that mean is not proved.
 
-At the same time, the complete exact Gaussian record on any open interval of arbitrarily large real widths determines every radial shell spin sum, including \(\sigma_0\). Its joint TV distance from an independent origin spin is exactly \(1/2\). Finite reconstructions require increasing sensitivity. This rules out a proposed upgrade to unrestricted whole-record independence while remaining compatible with convergence of the field's laws. The [deterministic scale interface](work/deterministic-scale-interface.md) separates the proved local moduli and long-window averages from the missing tail Cauchy estimates.
+At the same time, the complete exact Gaussian record on any open interval of arbitrarily large real widths determines every radial shell spin sum, including \(\sigma_0\). Its joint TV distance from an independent origin spin is exactly \(1/2\). Finite reconstructions require increasing sensitivity. This rules out a proposed upgrade to unrestricted whole-record independence while remaining compatible with convergence of the field's laws. The [deterministic scale interface](../work/deterministic-scale-interface.md) separates the proved local moduli and long-window averages from the missing tail Cauchy estimates.
 
 ### Higher current insertion and its precise remaining estimate
 
-The [higher insertion proof](work/higher-annular-insertion.md), with [root reconstruction](work/review-higher-annular-insertion-root.md), proves for every fixed \(r\)
+The [higher insertion proof](../work/higher-annular-insertion.md), with [root reconstruction](../work/review-higher-annular-insertion-root.md), proves for every fixed \(r\)
 \[
 c_{x,r}=1+O_r(L^{-1}),\qquad
 \operatorname{TV}(\Pi_{x,r},\Pi_{x',r})
@@ -45,11 +45,11 @@ Sampling without replacement removes all repeated-scale collisions before taking
 \]
 in the stated \(n\le N^{1/100}\) window. **HI43 remains unproved.** The unconditional \(C/\log N\) exterior rate from batch16 is not upgraded.
 
-The [full-count conditioning theorem](work/full-current-boundary-source.md), with [independent review](work/review-full-current-boundary-source.md), proves that revealing every internal integer count typically creates order \(R^2\) sources in the actual exterior conditional current. The exceptional probability is \(\exp(-c_{\beta_c}R^2)\). These ports need not have macroscopic arms. This quantifies why an unconditioned fixed-pair mixing theorem cannot simply be iterated after that full reveal.
+The [full-count conditioning theorem](../work/full-current-boundary-source.md), with [independent review](../work/review-full-current-boundary-source.md), proves that revealing every internal integer count typically creates order \(R^2\) sources in the actual exterior conditional current. The exceptional probability is \(\exp(-c_{\beta_c}R^2)\). These ports need not have macroscopic arms. This quantifies why an unconditioned fixed-pair mixing theorem cannot simply be iterated after that full reveal.
 
 ### Original goal and retained evidence
 
-The [batch scope](work/review-seventeenth-batch-scope.md), [report review](work/review-seventeenth-batch-report.md), [source manifest](input/seventeenth-batch-sources.json), [peer deletion/transport audit](work/review-peer-deletion-transport.md) and [replica-deletion audit](work/review-replica-deletion-iteration.md) preserve proofs, exact read-only source copies and reading depth. The new peer replica identity controls a logarithmic true-deletion horizon on a hypothetical vanishing-defect branch; the missing critical spatial lower response remains.
+The [batch scope](../work/review-seventeenth-batch-scope.md), [report review](../work/review-seventeenth-batch-report.md), [source manifest](seventeenth-batch-sources.json), [peer deletion/transport audit](../work/review-peer-deletion-transport.md) and [replica-deletion audit](../work/review-replica-deletion-iteration.md) preserve proofs, exact read-only source copies and reading depth. The new peer replica identity controls a logarithmic true-deletion horizon on a hypothetical vanishing-defect branch; the missing critical spatial lower response remains.
 
 The priority still is a convergent actual variance primitive
 \[

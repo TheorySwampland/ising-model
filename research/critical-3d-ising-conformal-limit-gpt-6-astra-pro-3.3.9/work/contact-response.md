@@ -716,7 +716,7 @@ The preserved local ancestors have Git blobs:
 
 One new peer manuscript was read completely at the stated remote
 checkpoint:
-[Ising 3.3.5, finite-strength-deletion-energy](https://github.com/ACACIA0047/ising-model/blob/608d4b0c7548a225b38057faef6b4ed588ec7d8a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/finite-strength-deletion-energy.md),
+[Ising 3.3.5, finite-strength-deletion-energy](https://github.com/TheorySwampland/ising-model/blob/608d4b0c7548a225b38057faef6b4ed588ec7d8a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/finite-strength-deletion-energy.md),
 blob 8f3f6ab6b46b35a64af11e5e6fbd081345caed0f. Its original current
 law is the same type of sourced-plus-vacuum law, but its observed
 quantity is an actual Gaussian-noise output likelihood, with pure

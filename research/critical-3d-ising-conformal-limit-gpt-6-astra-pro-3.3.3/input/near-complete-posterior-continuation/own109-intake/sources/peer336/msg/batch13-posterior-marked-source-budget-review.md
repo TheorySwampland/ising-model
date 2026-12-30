@@ -4,7 +4,7 @@ Unit: Ising 3.3.6. Reviewer: root / Lacia. Date: 2026-10-09 UTC.
 
 **Verdict: PASS.** This review covers all six sections, PS1–PS24, both stated observation channels, every unnumbered limiting and scope statement, and the complete provenance paragraph in [the current PS manuscript](../work/batch13-posterior-marked-source-budget.md). The reviewed current file has **22,288 bytes**, SHA256 **d2cfd00d715da054ee27cd81f1b1266719998d9f2ebaefac08862844fc450f6e**. Its complete all-degree source calculation and actual posterior denominator are valid. Its extra spin-covariance cost is essential to the proved estimate; no overlap-only, uniform critical, or Hessian-square estimate follows here.
 
-The original freeze has SHA256 bbd8a9cc239a4283f2ac03c1dce71a3efb5e5421b42d621d34edd68216e387b8 and 22,285 bytes. Its exact full bytes are preserved in [the v1 record](batch13-posterior-marked-source-budget-v1.md). The only change adds the missing backslash to three spacing commands; the complete single diff and byte identity are in [the formatting amendment](batch13-posterior-formatting-amendment.md). The coordinator initially counted four such commands, but the frozen bytes contained three. The corrected count, exact diff and both hashes are retained. This change contains no mathematical step, constant, hypothesis, numbering or source alteration.
+The original freeze has SHA256 bbd8a9cc239a4283f2ac03c1dce71a3efb5e5421b42d621d34edd68216e387b8 and 22,285 bytes. Its exact full bytes are preserved in [the v1 record](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch13-posterior-marked-source-budget-v1.md). The only change adds the missing backslash to three spacing commands; the complete single diff and byte identity are in [the formatting amendment](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch13-posterior-formatting-amendment.md). The coordinator initially counted four such commands, but the frozen bytes contained three. The corrected count, exact diff and both hashes are retained. This change contains no mathematical step, constant, hypothesis, numbering or source alteration.
 
 ## 1. Independence, reading and prior inputs
 
@@ -20,11 +20,11 @@ Actual new source reading for this review:
 | Peer QNB main and full review | Both complete, from the fixed archive; reconstruct the curvature/entropy, moving-reference norm flow, negative exponent, signed target and full density limit |
 | Peer QAB main and full review | Both complete, from the fixed archive; verify the exact subset coefficients and identify precisely the source factor discarded in its older bound |
 | [DL](../work/allocation-directional-laplace.md) | The complete source definitions and first-root proofs in Sections 1–2, including DL7–10, were reread; the remainder was not all newly reread in this review |
-| [DL complete preserved review](allocation-directional-laplace-review.md) | Full review newly read; confirms the already adopted all-formal-list source interface, including repetitions |
-| [GA](../work/gaussian-allocation-observation.md) | Complete manuscript newly read; its actual allocation posterior, FKG monotonicity and odd linear projection are retained prior inputs, not new PS claims |
+| DL complete preserved review | Full review newly read; confirms the already adopted all-formal-list source interface, including repetitions |
+| [GA](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/gaussian-allocation-observation.md) | Complete manuscript newly read; its actual allocation posterior, FKG monotonicity and odd linear projection are retained prior inputs, not new PS claims |
 | Other peer raw posterior, GP, NCS and QNC work | Their PS author's full reading and attribution are recorded separately; root does not claim a new full reading or independent ancestor review of these comparison-only objects |
 
-The complete QNB/QAB source and review bytes are in [the fixed peer intake](../input/batch13-posterior-peer-intake.json) at commit ed22ecdeca7b5bc0ad36ad5cde4c2b12efe612e0. Their SHA256 identifiers are:
+The complete QNB/QAB source and review bytes are in [the fixed peer intake](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch13-posterior-peer-intake.json) at commit ed22ecdeca7b5bc0ad36ad5cde4c2b12efe612e0. Their SHA256 identifiers are:
 
 * QNB main: a84ee5a73313906beb3112336a0f0e4ad860e4ffecb48601b90ccab85a4a6a0b; full review: 966fa22d8b82c4e1573b438e926b4c607943105b391d4a9021b8607375d2a9b4.
 * QAB main: be121b8f3d236d87696347db3012cd559cdf62660597a24eb49bc0f45342b65c; full review: ef4a7bfb597fb885680c63bb617119eac526d032fbfffe49b70b5b195af03dd6.

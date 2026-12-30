@@ -1,8 +1,8 @@
 # Every positive smooth geometry detects a non-Gaussian tangent
 
-> 第七批接续：[detector-transfer.md](detector-transfer.md) 给出整个实际极限类上一致的定量传播：每个分离紧集有 \(\sup_E q_P\le C_Ed_0(P)^{\alpha_E}\)，全局探针有显式双对数模量。这里旧文未取得的反向线性估计仍未证明；新结果没有制造实际正的检测值。
+> 第七批接续：[detector-transfer.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/detector-transfer.md) 给出整个实际极限类上一致的定量传播：每个分离紧集有 \(\sup_E q_P\le C_Ed_0(P)^{\alpha_E}\)，全局探针有显式双对数模量。这里旧文未取得的反向线性估计仍未证明；新结果没有制造实际正的检测值。
 
-Date: 2026-10-07, sixth batch. This short consequence uses the independently audited separated analyticity in [rotation-audit.md](rotation-audit.md), §5, together with this unit's [positive fourth-defect density](schwinger-measure.md). It concerns the actual block-variance normalized critical Ising tangent class \(\mathcal K\), not an already constructed pure-power conformal field.
+Date: 2026-10-07, sixth batch. This short consequence uses the independently audited separated analyticity in [rotation-audit.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md), §5, together with this unit's [positive fourth-defect density](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/schwinger-measure.md). It concerns the actual block-variance normalized critical Ising tangent class \(\mathcal K\), not an already constructed pure-power conformal field.
 
 ## 1. A fixed compact geometry is sufficient
 
@@ -118,4 +118,4 @@ The stronger detector is a consequence of peer separated analyticity after indep
 
 This result makes the next physical estimate concrete on one compact macroscopic geometry. It removes the need to find where an already nonzero limiting fourth density is located. It does not create a nonzero density, choose the scaling exponent, identify the pure-power amplitude, prove full-sequence uniqueness, or establish special conformal covariance.
 
-Proof dependencies: rotation-audit.md §5 for the analytic representative and its projection-tie passage; schwinger-measure.md §4 and §6 for global fourth absolute continuity and Gaussianity detection; reflection-deficit.md §1 for the actual half-space projection identity; block-correlation.md for common regular-scale positive block covariance. These statements and their scale quantifiers have passed [independent review](review-compact-detector.md); that review also clarified the direction of the comparison with \(h_*\).
+Proof dependencies: rotation-audit.md §5 for the analytic representative and its projection-tie passage; schwinger-measure.md §4 and §6 for global fourth absolute continuity and Gaussianity detection; reflection-deficit.md §1 for the actual half-space projection identity; block-correlation.md for common regular-scale positive block covariance. These statements and their scale quantifiers have passed [independent review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-compact-detector.md); that review also clarified the direction of the comparison with \(h_*\).

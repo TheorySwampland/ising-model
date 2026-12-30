@@ -16,8 +16,8 @@
 
 | 检查点 | 数学研究提交 | 实际发布收据 | 完整研究文件回读 |
 | --- | --- | --- | --- |
-| HC：加权首击与确定窗口覆盖 | [f40a96d](https://github.com/ACACIA0047/ising-model/commit/f40a96d2e8ed86a63cc9374f7c8b7a405cbae7f2) | [1fb9990](https://github.com/ACACIA0047/ising-model/commit/1fb99908b04c69c68ff083776abdfa4c26db736d) | 15 件，290273 B |
-| STC：停止响应尾费用 | [bcf94e6](https://github.com/ACACIA0047/ising-model/commit/bcf94e617514f990df518a3ae4e7cd43cb5e6443) | [6863c9f](https://github.com/ACACIA0047/ising-model/commit/6863c9fbbee0d40971e5a07b8b0648c7583e45ac) | 12 件，195779 B |
+| HC：加权首击与确定窗口覆盖 | [f40a96d](https://github.com/TheorySwampland/ising-model/commit/f40a96d2e8ed86a63cc9374f7c8b7a405cbae7f2) | [1fb9990](https://github.com/TheorySwampland/ising-model/commit/1fb99908b04c69c68ff083776abdfa4c26db736d) | 15 件，290273 B |
+| STC：停止响应尾费用 | [bcf94e6](https://github.com/TheorySwampland/ising-model/commit/bcf94e617514f990df518a3ae4e7cd43cb5e6443) | [6863c9f](https://github.com/TheorySwampland/ising-model/commit/6863c9fbbee0d40971e5a07b8b0648c7583e45ac) | 12 件，195779 B |
 
 各检查点均经过一份完整非作者数学审查和独立报告转录核对；转录、方向、形成、旧来源审查不增加该定理的独立票。上述全部文件均在实际提交后以不限定行范围的读取逐件取回，与冻结原 UTF8 及 bytes/LF/CR/Git blob/SHA256 完全相同。两个实际收据也已分别全文验证。所有写入限本 unit 的新路径，父树已有叶全部保留。
 
@@ -56,7 +56,7 @@ E_P\sum_{\sigma_\rho\le k<\nu}d_ke_k\chi_kB_k
 
 ## 3. 后到 CET 与 NWA：近似误差已改善，原费用仍在输出中
 
-peer 3.3.3 的[第132批 CET 报告](https://github.com/ACACIA0047/ising-model/blob/c25e2dd9b59b8a53287fd802adf69c496131ef8d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-separated-cycle-completed-clock-2026-10-09.md)给出较弱协方差包络下的 proper-\(Q\) 根矩。在同一个既有 \(E_\eta\)、\(0<\eta<1\) 上，同时使用原两对先验的似然矩和原 proper-\(Q\) 根矩，得到平方查询前 Gaussian 时钟下的完成误差趋零。例如 \(E_{1/2}\) 上一组固定参数给 \(O(R^{-1/63})\)。它保留严格阶数端点、实际已答损失和不同的 \(P/Q\) 完成律。
+peer 3.3.3 的[第132批 CET 报告](https://github.com/TheorySwampland/ising-model/blob/c25e2dd9b59b8a53287fd802adf69c496131ef8d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-separated-cycle-completed-clock-2026-10-09.md)给出较弱协方差包络下的 proper-\(Q\) 根矩。在同一个既有 \(E_\eta\)、\(0<\eta<1\) 上，同时使用原两对先验的似然矩和原 proper-\(Q\) 根矩，得到平方查询前 Gaussian 时钟下的完成误差趋零。例如 \(E_{1/2}\) 上一组固定参数给 \(O(R^{-1/63})\)。它保留严格阶数端点、实际已答损失和不同的 \(P/Q\) 完成律。
 
 这里不能继续把该特定完成误差笼统列为未付；也不能把它当作原完成 score 的消失。root 直接读取的 NWA21 仍把模拟目标写成
 \[
@@ -99,10 +99,10 @@ peer 3.3.5 的旧 GW 已有
 
 固定后到版本中的两个 peer333 报告也已完整读入，仍限报告层接续：
 
-- [L/NPF](https://github.com/ACACIA0047/ising-model/blob/275cd8091581d33979283ec4f9c8914fe126da52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-physical-spin-resampling-and-terminal-prediction-2026-10-09.md)：L 对可见双原自旋给出真正共同统计核及两侧精确误差；未付的是条件源概率 \(r_C\) 的小值尾及其与实际记录 TV、完成权的联合控制。NPF 已付原普通完成后的全池接触和新采样自由场的完整非线性预测上界；它没有把新终端自由场识别为原 selected-spin 条件律。报告另明确采用 NWA 的特定完整 colored-FK 核的完成误差，不能遗漏该改善。
-- [VSE](https://github.com/ACACIA0047/ising-model/blob/275cd8091581d33979283ec4f9c8914fe126da52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-visible-domain-energy-self-averaging-2026-10-09.md)：在“两个副本各自都同色”的原可见图 \(D\) 上，可见连接能量 \(d_R\) 沿全部实尺度在 \(L^2\) 收敛到 \(\Theta^2/4\)，原源偏置证书也收敛到同一值。这里 \(\Theta\) 为该原图的根无限簇概率，是否为正未定；没有有效 arm 率、总 \(o(\delta_R)\) 记录误差或所需 completed-weight 付款。
+- [L/NPF](https://github.com/TheorySwampland/ising-model/blob/275cd8091581d33979283ec4f9c8914fe126da52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-physical-spin-resampling-and-terminal-prediction-2026-10-09.md)：L 对可见双原自旋给出真正共同统计核及两侧精确误差；未付的是条件源概率 \(r_C\) 的小值尾及其与实际记录 TV、完成权的联合控制。NPF 已付原普通完成后的全池接触和新采样自由场的完整非线性预测上界；它没有把新终端自由场识别为原 selected-spin 条件律。报告另明确采用 NWA 的特定完整 colored-FK 核的完成误差，不能遗漏该改善。
+- [VSE](https://github.com/TheorySwampland/ising-model/blob/275cd8091581d33979283ec4f9c8914fe126da52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-visible-domain-energy-self-averaging-2026-10-09.md)：在“两个副本各自都同色”的原可见图 \(D\) 上，可见连接能量 \(d_R\) 沿全部实尺度在 \(L^2\) 收敛到 \(\Theta^2/4\)，原源偏置证书也收敛到同一值。这里 \(\Theta\) 为该原图的根无限簇概率，是否为正未定；没有有效 arm 率、总 \(o(\delta_R)\) 记录误差或所需 completed-weight 付款。
 
-base unit 的[最新报告 P53–P55](https://github.com/ACACIA0047/ising-model/blob/275cd8091581d33979283ec4f9c8914fe126da52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.md)已把 P53 原 crossing 信息费用下界、P54 记录区间比较和 P55 三种物理完成费用的有限查询付款分别列为经过完整新审的结果。
+base unit 的[最新报告 P53–P55](https://github.com/TheorySwampland/ising-model/blob/275cd8091581d33979283ec4f9c8914fe126da52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.md)已把 P53 原 crossing 信息费用下界、P54 记录区间比较和 P55 三种物理完成费用的有限查询付款分别列为经过完整新审的结果。
 
 P55 在原 \(\Lambda_R=\delta_R^{-\theta}\)、\(0<\theta<1\) 下，对 \(J_R=\lfloor\delta_R^{-a}\rfloor\)、\(0<a<1-\theta\) 支付 \(k<J_R\) 的部分；同一原实验的大 Gaussian 时钟尾继续由既有 LC 支付。其剩余中段为
 \[

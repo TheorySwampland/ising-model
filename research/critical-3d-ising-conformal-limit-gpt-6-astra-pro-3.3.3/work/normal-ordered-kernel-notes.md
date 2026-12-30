@@ -489,7 +489,7 @@ quadrature theorem or a non-Gaussianity conclusion.
 - The finite recursion NK2 was read directly in peer Ising 3.3.4,
   `work/contact-removal.md`, §1, at fixed commit
   `f245ef496b4de1c8fba44871c6b1f1f2afa9163c`:
-  [fixed source](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-removal.md).
+  [fixed source](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-removal.md).
   Git blob `e3a32559d05ae9c9627b264246d94293fdd4fef3`;
   canonical byte SHA-256
   `5c0d781a2bfdabbbe9b792d1dfb6c28a55618fbfacc4acd1148634fa982faad4`.

@@ -11,7 +11,7 @@ Ising 3.3.7, batch 003. Reviewer: modular_geometry. The complete [response-scale
 ## Review boundary
 
 The adopted
-[unit 2 dynamic-block-corrector](https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md),
+[unit 2 dynamic-block-corrector](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md),
 blob ac8e8df0931bf1ad1326946cf841ab0552e9ba9e, was already checked in this batch from its conditional projections through equations (3)–(20). In particular, the reviewer had verified the energy-loss constant 36, the positive polynomial, coordinate support and equilibrium-pairing cancellation, the two distinct block localizations, and the susceptibility version of the stationary estimate. Those calculations were not repeated here. The independent audit below concerns the new source normalization, passage to the infinite Gaussian weight, shell estimate and scale selection.
 
 The same rate-one heat-bath form acts in both notes. The adopted estimate is used as a bound for that closed reversible form on actual cylinder functions. It does not require importing a finite-volume gap theorem or identifying a different proposed limiting dynamics.

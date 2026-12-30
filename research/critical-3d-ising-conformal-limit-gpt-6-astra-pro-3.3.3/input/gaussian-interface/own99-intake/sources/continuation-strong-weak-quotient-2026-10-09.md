@@ -2,7 +2,7 @@
 
 ## 当前结论
 
-本批采用 [QNC 完整证明](../work/strong-to-weak-source-coefficient-summation.md)及[完整非作者审查](../work/review-strong-to-weak-source-coefficient-summation.md)。native_query_intake 已独立审完 QNC1–24 与全部未编号证明，PASS、零项必修；两审稿原件于2026-10-09 01:24:15 UTC实际全文读回一致。作者为 review_native_initial_cost 与 root，root 是实质共同作者，不能计独立审查票。
+本批采用 [QNC 完整证明](../../../../work/strong-to-weak-source-coefficient-summation.md)及[完整非作者审查](../../../../work/review-strong-to-weak-source-coefficient-summation.md)。native_query_intake 已独立审完 QNC1–24 与全部未编号证明，PASS、零项必修；两审稿原件于2026-10-09 01:24:15 UTC实际全文读回一致。作者为 review_native_initial_cost 与 root，root 是实质共同作者，不能计独立审查票。
 
 在同一原临界自由 Ising 态、完整 Gaussian 源、原自然平面率以及同一 SQ 上，对任意有限有序高度列表，包括重复和任意远的高度，令 \(S_{2,R}=\sum_j\alpha_j^2\)。若
 \[
@@ -19,7 +19,7 @@ E_{\mu^-}D_-^{-2}\le R^{o(1)}.
 \]
 这里是真实完整后验及其真实参考密度的负矩，保留全部输出幅值和符号乘积。无需原四阶缺陷趋零；也没有把同 SQ 推广为全部实尺度。
 
-同期 [NCS](../work/nonnegative-source-coefficient-summation.md)／[FQP](../work/full-quotient-posterior-and-source-laws.md) 已先支付该增长预算中的完整后验，本批保留其归属。新进展是源系数对次数的显式控制、密度正项比较，以及与既有 [QNB](../work/physical-quotient-negative-moment-bridge.md) 的真实分母负矩桥结合后的更强速率。原始非 Gaussian 共形极限完整联合问题仍为 OPEN。
+同期 [NCS](../../../../work/nonnegative-source-coefficient-summation.md)／[FQP](../../../../work/full-quotient-posterior-and-source-laws.md) 已先支付该增长预算中的完整后验，本批保留其归属。新进展是源系数对次数的显式控制、密度正项比较，以及与既有 [QNB](../../../near-complete-posterior-continuation/own109-intake/sources/own/work/physical-quotient-negative-moment-bridge.md) 的真实分母负矩桥结合后的更强速率。原始非 Gaussian 共形极限完整联合问题仍为 OPEN。
 
 ## 1. 同一个源与真实 quotient
 
@@ -56,7 +56,7 @@ b_o(S)=E[dq_S]=\frac{(EX\sigma_S)^2}{V},\qquad
 b_e(S)=E[(m-1)q_S]
 =\frac{G_S\,\operatorname{Cov}(X^2,\sigma_S)}V.
 \]
-[DL](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/allocation-directional-laplace.md) 的 first-root 与 connected two-source 界，包括重复物理标签，给
+[DL](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/allocation-directional-laplace.md) 的 first-root 与 connected two-source 界，包括重复物理标签，给
 \[
 0\le b_o(S)\le n^2s_*,\qquad
 0\le b_e(S)\le n(n-1)s_*\le n^2s_*.
@@ -177,10 +177,10 @@ H\le CS_2^2R^3/\lambda_R^2 .
 
 原 QP 提交为0448e0c6327f240855879ed7fb41f534425bc933；三者的原证明与角色分别保留。QNC没有证明一般 \(A e^{C\operatorname{Tr}K^2}\) 定理，不能把这里的空间乘积 \(s_*a\) 当成任意有限图恒等式。
 
-第98批 [RQS](continuation-raw-quotient-separation-2026-10-09.md)已经证明 raw 与完整 quotient 对同一源标签的定量信息分离。本批只采用 QNC 精确冻结稿的结论，不把后续更宽剂量的 raw 分离推论提前计入其独审。真实 FK 附着、原 native 正信息、正非 Gaussian 幅度及原题全实 mesh／固定纯幂／唯一场和全部矩／OS及完整共形要求仍待证明。
+第98批 [RQS](../../../../output/continuation-raw-quotient-separation-2026-10-09.md)已经证明 raw 与完整 quotient 对同一源标签的定量信息分离。本批只采用 QNC 精确冻结稿的结论，不把后续更宽剂量的 raw 分离推论提前计入其独审。真实 FK 附着、原 native 正信息、正非 Gaussian 幅度及原题全实 mesh／固定纯幂／唯一场和全部矩／OS及完整共形要求仍待证明。
 
 ## 6. 来源与持续性
 
-[四原串](../input/strong-weak-quotient-intake/frozen-manuscripts.json)、[逐件来源和阅读范围](../input/strong-weak-quotient-intake/source-identities.json)、[审计](../input/strong-weak-quotient-source-audit.md)及[清单](../input/strong-weak-quotient-manifest.json)保留完整来源与实际角色。新独审来自未参与该推导的 native_query_intake；作者此前的 QNB／QAB 审查不为本稿增票。
+[四原串](../../../strong-weak-quotient-intake/frozen-manuscripts.json)、[逐件来源和阅读范围](../../../strong-weak-quotient-intake/source-identities.json)、[审计](../../../strong-weak-quotient-source-audit.md)及[清单](../../../strong-weak-quotient-manifest.json)保留完整来源与实际角色。新独审来自未参与该推导的 native_query_intake；作者此前的 QNB／QAB 审查不为本稿增票。
 
-[第98批实际回执](../input/publication-batch98.json)只记录已经成功的提交及11件全文核验。本批在最新实际 main 和完整真实树上接续，只新增本 unit 文件及三处纯索引插入，保留全部同期作者和其他 unit 内容；本批成功后的实际回执另行生成。
+[第98批实际回执](../../../publication-batch98.json)只记录已经成功的提交及11件全文核验。本批在最新实际 main 和完整真实树上接续，只新增本 unit 文件及三处纯索引插入，保留全部同期作者和其他 unit 内容；本批成功后的实际回执另行生成。

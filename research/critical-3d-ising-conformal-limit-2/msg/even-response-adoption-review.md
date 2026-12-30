@@ -8,8 +8,8 @@ The pinned peer commit is 902ef49686749aa4fd7dbe0a9d89c94c959ef4f7. At integrati
 
 | Input | Fixed version | Reading scope |
 | --- | --- | --- |
-| [Even response](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-response.md) | [Pinned main proof](https://github.com/ACACIA0047/ising-model/blob/902ef49686749aa4fd7dbe0a9d89c94c959ef4f7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-response.md) | Complete, including the final §6.4. |
-| [Peer review](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-even-response.md) | [Pinned review](https://github.com/ACACIA0047/ising-model/blob/902ef49686749aa4fd7dbe0a9d89c94c959ef4f7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-even-response.md) | Complete. |
+| [Even response](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-response.md) | [Pinned main proof](https://github.com/TheorySwampland/ising-model/blob/902ef49686749aa4fd7dbe0a9d89c94c959ef4f7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/even-response.md) | Complete, including the final §6.4. |
+| [Peer review](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-even-response.md) | [Pinned review](https://github.com/TheorySwampland/ising-model/blob/902ef49686749aa4fd7dbe0a9d89c94c959ef4f7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-even-response.md) | Complete. |
 
 The main and review blobs are respectively 0e0c5303950b847330c310bd8cc899750a50c54d and 883a856a25954896db14a5e6015f8f1c7d44a8e9. For the scale consequence, [clustering.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/clustering.md) §§1–2 and [variance-field.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/variance-field.md) §3 were also read and reconstructed. This is scoped adoption, not certification of the peer's entire research unit.
 

@@ -1,6 +1,6 @@
 # Spatial localization and four-mark law of the original extinction clock
 
-> 第84批采用（2026-10-08 UTC）：XC1–XC26 已通过 current_six_degree_continuation 的[完整独立非作者审稿](review-localized-source-extinction-clock.md)。冻结正文逐字保留；P23 后冻结接入的较强标记边际另行归属，不回填为本稿前提。加权质量、原概率与容量的边界见[来源审计](../input/native-plane-and-extinction-source-audit.md)。
+> 第84批采用（2026-10-08 UTC）：XC1–XC26 已通过 current_six_degree_continuation 的[完整独立非作者审稿](review-localized-source-extinction-clock.md)。冻结正文逐字保留；P23 后冻结接入的较强标记边际另行归属，不回填为本稿前提。加权质量、原概率与容量的边界见[来源审计](../../../native-plane-and-extinction-source-audit.md)。
 
 Ising 3.3.3. Author-stage continuation, 2026-10-08 UTC. Authors: retained_profile_continuation and root. This is a new application of the existing original NS stop, P22 extinction identities and killed-source passage, and CT component containment. It preserves their source law and normalizers. It is not a new independent review.
 
@@ -299,10 +299,10 @@ P22 [SE] is credited for the original response ratios, the exact two-color budge
 
 The author developed the marked loss measure, its exact Wick decomposition, the killed-clock spatial application and the fully normalized separated-component calculation. Root proposed pursuing a spatial P22 clock, independently supplied the four-label component-count and meeting-mass checks, and contributed normalizer, limit-order and scope checks. Both are authors of this new continuation. A new nonparticipant must review this finalized manuscript before adoption. No numerical search, finite enumeration, primary-webpage republication, peer edit or ref update was performed for this proof.
 
-[SP]: https://github.com/ACACIA0047/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md
-[SE]: https://github.com/ACACIA0047/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-two-color-source-extinction.md
-[KS]: https://github.com/ACACIA0047/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md
-[CT]: https://github.com/ACACIA0047/ising-model/blob/0eb10c152860aa4cde9131324bb10ef709541679/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md
-[CTR]: https://github.com/ACACIA0047/ising-model/blob/0eb10c152860aa4cde9131324bb10ef709541679/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-component-containment-and-reflected-hilbert-tails.md
-[SQS]: https://github.com/ACACIA0047/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-defect/work/source-query-spatial-spread.md
-[SQSR]: https://github.com/ACACIA0047/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-defect/msg/source-query-spatial-spread-review.md
+[SP]: https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md
+[SE]: https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-two-color-source-extinction.md
+[KS]: https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md
+[CT]: https://github.com/TheorySwampland/ising-model/blob/0eb10c152860aa4cde9131324bb10ef709541679/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md
+[CTR]: https://github.com/TheorySwampland/ising-model/blob/0eb10c152860aa4cde9131324bb10ef709541679/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-component-containment-and-reflected-hilbert-tails.md
+[SQS]: https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-defect/work/source-query-spatial-spread.md
+[SQSR]: https://github.com/TheorySwampland/ising-model/blob/270a51cc4d694e9473bfcdac0670a0fbf13ffb99/research/critical-3d-ising-conformal-limit-defect/msg/source-query-spatial-spread-review.md

@@ -1,6 +1,6 @@
 # Complete independent review of DPS: dual post-source TIP information localization
 
-Publication navigation: [batch report](../output/continuation-dual-post-source-information-2026-10-09.md) · [reviewed main](dual-post-source-tip-information-localization.md) · [exact frozen originals](../input/dual-post-source-intake/frozen-manuscripts.json). Historical author/reviewer freeze statements below retain their original scope. Only this navigation was added; the reviewed mathematical body is unchanged.
+Publication navigation: [batch report](../../../../../../../output/continuation-dual-post-source-information-2026-10-09.md) · [reviewed main](../../../../../../../work/dual-post-source-tip-information-localization.md) · [exact frozen originals](../../../../../../dual-post-source-intake/frozen-manuscripts.json). Historical author/reviewer freeze statements below retain their original scope. Only this navigation was added; the reviewed mathematical body is unchanged.
 
 Reviewer: /root/review_native_initial_cost (NI), Ising 3.3.3. Author of DPS: /root/native_query_intake. Verdict: **PASS for the exact frozen DPS-v1 pair, all DPS1–37 and every unnumbered argument, with zero mandatory mathematical, normalization, limit-order or source-role repairs.** This is one new nonauthor review of DPS. It does not add an independent vote to any ancestor and does not solve the original critical non-Gaussian conformal-limit problem.
 

@@ -27,7 +27,7 @@ This round freshly fetched and identified all 25 bodies in the TI author ledger.
 
 Eight further immutable peer bodies were fetched to check substantive inputs. Six were fully read: spatial-score-concentration, replica-remainder-moment, charge-stopping-core, queried-edge-cost-refund, retained-plaquette-cost-floor, and parity-moment-transport-obstruction. The necessary local-score text was read at LF1–255 of 666, and the complete actual-critical stopping-entropy section and adjacent consequence at LF189–294 of 494. The first overlarge combined print of the latter was not used to claim a whole-file read. The full TI reprint was also too large in one later combined call; its earlier three complete bounded readings and the subsequent LF201–263 reread, rather than that truncated return, establish author coverage.
 
-The main peer pin is [efeb51bbb2bec68335758c0cc140759982ebdf80](https://github.com/ACACIA0047/ising-model/commit/efeb51bbb2bec68335758c0cc140759982ebdf80). Every fetched file was checked against its provider Git blob and independently computed complete UTF-8 identity. The author reports a 4,377-entry metadata tree at that pin; this reviewer did not newly fetch that whole tree and does not claim to have reverified its count. Exact mathematical source bytes were independently checked. The requested ddc33261 predecessor comparison is exact: control differs only by current LF97–98; spatial response differs only at LF443. Both old/new pointer texts were read. Neither the later tree-sector proof nor SHF was read or used.
+The main peer pin is [efeb51bbb2bec68335758c0cc140759982ebdf80](https://github.com/TheorySwampland/ising-model/commit/efeb51bbb2bec68335758c0cc140759982ebdf80). Every fetched file was checked against its provider Git blob and independently computed complete UTF-8 identity. The author reports a 4,377-entry metadata tree at that pin; this reviewer did not newly fetch that whole tree and does not claim to have reverified its count. Exact mathematical source bytes were independently checked. The requested ddc33261 predecessor comparison is exact: control differs only by current LF97–98; spatial response differs only at LF443. Both old/new pointer texts were read. Neither the later tree-sector proof nor SHF was read or used.
 
 The proof audit below reconstructs the mathematical interfaces rather than counting prior PASS statements. The fan, morphology and resampling reports explicitly disclose development input; this review does not count them as blind votes. It does not recursively certify every ancestral research file. Named antecedents retained include the established critical state and propagator bounds, the original fixed-source charged-flow/internal-record construction, the finite GKS/switching and allocation inequalities, the signed coefficient-one energy-product bound, and the cited row/fluctuation/endpoint-entropy theorems. Their actual scope is kept at each use.
 
@@ -37,11 +37,11 @@ TI correctly distinguishes six experiments. Its thermal source law is a positive
 
 These differ in source multiplicity, the conditioned variables, the remaining graph, or the likelihood. Equal language such as response, retained loss or conditional variance supplies no equality of their joint laws. In particular \(-\partial_u\log D_R(u)\), the thermal logarithmic response, is different from the original \(\delta_R=-\kappa_4(X_R)/(2V_R^2)\). No transfer in TI equates them.
 
-The [NG frozen main](https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/4f30d7cfb21b7916906dc2f17c0061d7995c12a8) keeps its original independent native record and the entire flags/geometry sigma-field. Its NG17 bound first takes \(R\) along an actually specified same-SQ branch with \(\delta_R\to0\), at each fixed \(t>0\), and then sends \(t\downarrow0\). It gives \(\limsup_R J_R(t)/V_R\le t^2/(1+t)\). It neither makes the gain vanish at each fixed \(t\) nor proves a positive lower bound of order \(tV_R\). TI retains precisely this missing direction. The [DV frozen main](https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/2755aa4147ace9231ae2d6d874a45f7bcd6e0cc6), particularly DV27?, allows a positive deterministic remaining mean. Its fluctuation result cannot pay the mean-screen problem by itself.
+The [NG frozen main](https://api.github.com/repos/TheorySwampland/ising-model/git/blobs/4f30d7cfb21b7916906dc2f17c0061d7995c12a8) keeps its original independent native record and the entire flags/geometry sigma-field. Its NG17 bound first takes \(R\) along an actually specified same-SQ branch with \(\delta_R\to0\), at each fixed \(t>0\), and then sends \(t\downarrow0\). It gives \(\limsup_R J_R(t)/V_R\le t^2/(1+t)\). It neither makes the gain vanish at each fixed \(t\) nor proves a positive lower bound of order \(tV_R\). TI retains precisely this missing direction. The [DV frozen main](https://api.github.com/repos/TheorySwampland/ising-model/git/blobs/2755aa4147ace9231ae2d6d874a45f7bcd6e0cc6), particularly DV27?, allows a positive deterministic remaining mean. Its fluctuation result cannot pay the mean-screen problem by itself.
 
 ## R3. TI1: the actual quartic normalization and thermal budgets
 
-The complete [parity response control](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/parity-response-control.md) and [spatial response](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/parity-spatial-response.md) retain the original four independent nonnegative source sums. Write \(A\) for their product, \(\bar c=D/(2A)\), \(G=G_e\), \(C_e\) for the single-bond clock covariance and \(Q_e\) for the doubled-bond one. The positive parity law has density \(P/\bar c\), and its spin lift retains the vacuum conditional kernel given parity.
+The complete [parity response control](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/parity-response-control.md) and [spatial response](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/parity-spatial-response.md) retain the original four independent nonnegative source sums. Write \(A\) for their product, \(\bar c=D/(2A)\), \(G=G_e\), \(C_e\) for the single-bond clock covariance and \(Q_e\) for the doubled-bond one. The positive parity law has density \(P/\bar c\), and its spin lift retains the vacuum conditional kernel given parity.
 
 I reconstructed the replica expansion. The two pure-replica quartic terms have coefficient \(-1/4\), and the six mixed two-plus-two terms have coefficient \(1/4\). Multiplication by the two centered bond variables kills both pure terms. Each of the three unordered source pairings occurs twice among the mixed terms. If \(\widetilde B\) is the sum of the three pair-energy covariance products, this gives
 \[
@@ -56,7 +56,7 @@ Consequently
 \]
 This verifies TI1, including both factors of two. Positive source coefficients and finite GKS give \(B_e\ge0\). The doubled-character Gram comparison \(Q_e\le2\coth(2J_e)C_e\) gives the lower response comparison, while the exact nonnegative remainder gives the upper one. All divisions concern positive physical bonds. This does not authorize the same divided formula at a hypothetical long edge of coupling zero.
 
-The newly read [spatial-score proof](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/spatial-score-concentration.md) supplies a finite labelled-endpoint matrix \(P(d)\), including duplicate physical endpoints. Its positive reference satisfies \(P_s'\le P_sSP_s\) entrywise. The explicit comparator
+The newly read [spatial-score proof](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/spatial-score-concentration.md) supplies a finite labelled-endpoint matrix \(P(d)\), including duplicate physical endpoints. Its positive reference satisfies \(P_s'\le P_sSP_s\) entrywise. The explicit comparator
 \[
  Q_s=P_0^{1/2}(I-sP_0^{1/2}SP_0^{1/2})^{-1}P_0^{1/2}
 \]
@@ -74,7 +74,7 @@ The cooling conversion is \(ds/du=\frac12\sinh(2J)\). Critical \(\eta(0)\le6\log
 
 The source-pair floor retains the deterministic posterior accounting weights \(\omega_{\boldsymbol x}c_{\boldsymbol x}/\bar c\) of the original tuple mixture. Its critical \(G_{ab}\ge cR^{-2}\), together with finite energy and the clock pair identity, yields the stated total \(cR^{-4}\) and maximal \(cR^{-10}\) pair excesses. Neither changes the original source law nor supplies a nearest-neighbor collar lower bound.
 
-I additionally read the complete [comparison-law construction](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/msg/parity-moment-transport-obstruction.md). Its
+I additionally read the complete [comparison-law construction](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/msg/parity-moment-transport-obstruction.md). Its
 \[
  \Psi_A=\frac{\chi_A}{2^{|A|}\kappa_A(p_A\mid p_{A^c})}
 \]
@@ -82,7 +82,7 @@ has zero conditional mean on the entire outside-\(A\) parity field. Uniform Wals
 
 ## R4. Actual signed-defect endpoint transport
 
-The complete [endpoint theorem](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/endpoint-susceptibility-transfer.md), including E1–E25 and D1–D18/D8a–D8c, and its full audit were read. Its observable is the bounded finite row energy \(B_N=2\beta\sum_{-N}^N\sigma_{(0,0,k)}\sigma_{(1,0,k)}\). The actual interpolation moves those rungs from \(-\beta\) to \(+\beta\).
+The complete [endpoint theorem](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/endpoint-susceptibility-transfer.md), including E1–E25 and D1–D18/D8a–D8c, and its full audit were read. Its observable is the bounded finite row energy \(B_N=2\beta\sum_{-N}^N\sigma_{(0,0,k)}\sigma_{(1,0,k)}\). The actual interpolation moves those rungs from \(-\beta\) to \(+\beta\).
 
 The entropy argument keeps \(U_s=\operatorname{Var}_{\mu_s}(B_N\mid\mathscr O)\) and \(\mathcal V_s=\operatorname{Var}_{\mu_s}B_N\). A Bernstein score bound, together with the deterministic support bound \(|B_N-\mu_sB_N|\le4\beta m\), yields a global exponential-square estimate. Conditional Jensen transfers it to \(U_s\). If \(\omega=\|U_s/\mathcal V_s-1\|_{L^2(P_s)}\), the small exponential remainder is \(O(\lambda\omega)\), not merely \(O(\omega)\). Entropy variation therefore gives
 \[
@@ -99,21 +99,21 @@ TI invokes none of these as unrestricted fixed-strength transport. The inherited
 
 ## R5. TI2: full discrete parity, a fixed kernel, and the positive floor
 
-The complete [parity information theorem](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/parity-thermal-information-transfer.md) and its full review were read. Its finite real perturbation satisfies
+The complete [parity information theorem](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/parity-thermal-information-transfer.md) and its full review were read. Its finite real perturbation satisfies
 \[
  0\le J_{u,e}\le\beta_c,\qquad
  J_{u,e}\ge J_->0\quad(e\in\operatorname{supp}d,\ 0\le u\le1).
 \]
 The constant depends on \(J_-\). These are physical bond perturbations on the cubic graph, not VT's internal twin coordinates.
 
-The exact local-score identity was checked directly in [local parity score, LF1–255](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/parity-local-score.md). For \(m_e=\mu_uY_e\), the parity statistic
+The exact local-score identity was checked directly in [local parity score, LF1–255](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/parity-local-score.md). For \(m_e=\mu_uY_e\), the parity statistic
 \[
  Z_u=\sum_e\frac{d_e}{m_e^3}(p_e-m_e^4)
      =T_u+H_{d/m^3}
 \]
 is observed. Thus \(U_u=\operatorname{Var}(H_{d/m^3}\mid p)\), with the variance still defined under the matching vacuum.
 
-The complete [higher-replica source proof](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/msg/replica-remainder-moment.md) was independently reconstructed. Two auxiliary replicas symmetrize two centered bond factors. The \(s/d\) allocation expansion retains every touched physical vertex in its occupancy constraint, including repeated labels. Conditional color moments and the established allocation inequality reduce to raw-spin pairing bounds at the original physical coupling; the induced \(2J\) color coupling is not inserted into the critical infrared estimate. Four pairing layers and Hölder produce \(\sum_{e,f}|a_ea_f|k(e,f)^4\), whose row sum is finite in three dimensions. The constants are \(16p^2\sqrt{\mathcal B}\) for two centered replicas, then the coefficient count \(6+8+4=18\), giving \(288p^2\sqrt{\mathcal B}\) for even \(p\). Rounding up to an even order gives \(C_0=1152\sqrt{\mathcal B}\) for real \(p\ge2\).
+The complete [higher-replica source proof](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/msg/replica-remainder-moment.md) was independently reconstructed. Two auxiliary replicas symmetrize two centered bond factors. The \(s/d\) allocation expansion retains every touched physical vertex in its occupancy constraint, including repeated labels. Conditional color moments and the established allocation inequality reduce to raw-spin pairing bounds at the original physical coupling; the induced \(2J\) color coupling is not inserted into the critical infrared estimate. Four pairing layers and Hölder produce \(\sum_{e,f}|a_ea_f|k(e,f)^4\), whose row sum is finite in three dimensions. The constants are \(16p^2\sqrt{\mathcal B}\) for two centered replicas, then the coefficient count \(6+8+4=18\), giving \(288p^2\sqrt{\mathcal B}\) for even \(p\). Rounding up to an even order gives \(C_0=1152\sqrt{\mathcal B}\) for real \(p\ge2\).
 
 Consequently, conditional Jensen and \(m_e\ge\tanh J_-\) prove
 \[
@@ -145,7 +145,7 @@ The fixed kernel \(K_0\) reconstructs \(\pi_tK_0\), whose parity marginal is exa
 
 ## R6. TI3: original stopping law and positive retained fraction
 
-The complete [query-retained theorem](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/query-retained-cost.md), [full-window theorem](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/query-full-window-cost.md), and their listed complete reviews were read. Additional complete reads of the charge-stopping, refund and plaquette sources checked the original-law interfaces.
+The complete [query-retained theorem](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/query-retained-cost.md), [full-window theorem](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/query-full-window-cost.md), and their listed complete reviews were read. Additional complete reads of the charge-stopping, refund and plaquette sources checked the original-law interfaces.
 
 In the finite charged-flow law, \(\operatorname{div}r=-p\pmod4\) and the edge weight is \(t_e^{h(r_e)}\). The original ordered tuple coefficient is retained. A complete record \((\boldsymbol x,F,\eta)\) includes every queried zero. The rule queries at nonzero residual charge and stops when all residual charges vanish. Every active exposed component contains a source and has a source count divisible by four at termination; hence the active core contains all four marks. Fixing the complete record leaves exactly an unrestricted vacuum remainder on the edge-deleted graph \(G\setminus F\). The record mass contains
 \[
@@ -155,7 +155,7 @@ In the finite charged-flow law, \(\operatorname{div}r=-p\pmod4\) and the edge we
 \]
 There is no unrecorded final check on unqueried edges that would change this fiber.
 
-The [plaquette floor](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/retained-plaquette-cost-floor.md) has a self-contained finite switching proof. For distinct plaquette edges \(e,f\), place unit current on the other two edges and zero on every other edge incident to the four plaquette vertices, with the second current zero there. This has the required parity and disconnection for adjacent as well as opposite edges. The remaining vacuum normalizer is \(Z_{G\setminus S}^2\); at most twenty edges meet \(S\), so \(Z_G\le e^{20\beta}Z_{G\setminus S}\). Integrating the positive response of \(J_f\) gives \(\beta^3e^{-40\beta}\). Restoring all other deleted edges first and then using GKS avoids any false monotonicity of energy covariance. Thus
+The [plaquette floor](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/retained-plaquette-cost-floor.md) has a self-contained finite switching proof. For distinct plaquette edges \(e,f\), place unit current on the other two edges and zero on every other edge incident to the four plaquette vertices, with the second current zero there. This has the required parity and disconnection for adjacent as well as opposite edges. The remaining vacuum normalizer is \(Z_{G\setminus S}^2\); at most twenty edges meet \(S\), so \(Z_G\le e^{20\beta}Z_{G\setminus S}\). Integrating the positive response of \(J_f\) gives \(\beta^3e^{-40\beta}\). Restoring all other deleted edges first and then using GKS avoids any false monotonicity of energy covariance. Thus
 \[
  \mathcal M_W^{\rm ret}\ge c_\square B_W^\square,\qquad
  c_\square=2a_c\beta_c^3e^{-40\beta_c}.
@@ -176,7 +176,7 @@ Internal edges, and a possible pendant, are connected through ambient plaquette 
  d_*=\frac{c_\square\kappa_*}{600}>0.
 \]
 
-The exact fixed-\(R\) entropy passage was checked in [stopping-core-cost, LF189–294](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/stopping-core-cost.md). At a finite window of \(m\) edges, the cooled record density lies between \(e^{-2mu}\) and \(e^{2mu}\). On each positive limiting record atom, finite edge deletion and cooling are bounded local spin tilts. Combined with the established baseline complete-record TV theorem, these bounds pass the actual cooled record laws, their KL, and bounded window costs. The older core theorem's entropy statement was finite-volume; it is this subsequent bounded-density argument that justifies the actual critical entropy used here.
+The exact fixed-\(R\) entropy passage was checked in [stopping-core-cost, LF189–294](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/stopping-core-cost.md). At a finite window of \(m\) edges, the cooled record density lies between \(e^{-2mu}\) and \(e^{2mu}\). On each positive limiting record atom, finite edge deletion and cooling are bounded local spin tilts. Combined with the established baseline complete-record TV theorem, these bounds pass the actual cooled record laws, their KL, and bounded window costs. The older core theorem's entropy statement was finite-volume; it is this subsequent bounded-density argument that justifies the actual critical entropy used here.
 
 At a fixed record,
 \[
@@ -206,7 +206,7 @@ All counts and costs needed at fixed \(R,W\) are bounded. This uses no unproved 
 
 ## R7. TI4–TI5: the forced annealed law is retained
 
-The complete [VT main](https://github.com/ACACIA0047/ising-model/blob/43beb99b2c5dac62920efebc07dbd18657c8c059/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/twin-activity-response-and-contact-cancellation.md) and its full independent review were freshly read. At site \(i\), the forced-minus model removes \(i\); the forced-plus model puts back an ordinary spin. The other activities remain fixed but their masks are reannealed separately with the respective partition functions. Therefore
+The complete [VT main](https://github.com/TheorySwampland/ising-model/blob/43beb99b2c5dac62920efebc07dbd18657c8c059/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/twin-activity-response-and-contact-cancellation.md) and its full independent review were freshly read. At site \(i\), the forced-minus model removes \(i\); the forced-plus model puts back an ordinary spin. The other activities remain fixed but their masks are reannealed separately with the respective partition functions. Therefore
 \[
  \varrho_i=\frac{\Xi_i^-}{\Xi_i^+}
  =(\mathbb E_{\mu_i^-}\cosh H_i)^{-1},\quad
@@ -225,7 +225,7 @@ The plane rate is \(q_{R,i}=w_R(i)/\lambda_R^{\mathrm{pl,G}}\), with \(\lambda_R
 
 ## R8. TI6–TI9: current determinant, normalization, and the actual reduction
 
-The complete [finite determinant proof](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/msg/parity-pair-determinant-transfer.md) uses two currents with four physical sources in one and vacuum sources in the other. For distinct marks the all-connected mass \(m_0\) and three pairing masses partition the total. Switching gives each Wick product as \(m_0\) plus its corresponding pair mass. The energy covariance is the sum of the two crossed masses; the determinant is their difference. This proves TI6 without division by a possibly zero correlation.
+The complete [finite determinant proof](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/msg/parity-pair-determinant-transfer.md) uses two currents with four physical sources in one and vacuum sources in the other. For distinct marks the all-connected mass \(m_0\) and three pairing masses partition the total. Switching gives each Wick product as \(m_0\) plus its corresponding pair mass. The energy covariance is the sum of the two crossed masses; the determinant is their difference. This proves TI6 without division by a possibly zero correlation.
 
 In the reflected application only \(x=a\) and/or \(y=b\) can coincide. When \(x=a\),
 \[
@@ -236,7 +236,7 @@ which is exactly the determinant and is nonnegative by GKS. The other single coi
 
 The sign \(a_i-b_i\ge0\) is proved in the actual finite graph: condition on the remaining three-valued separating plane. Its two halves are independent reflected Ising kernels with their actual possibly signed fields. Their difference is the average of the half-space covariance of \(Z\) and \(\sigma_{i+e_1}\), which is nonnegative by FKG. Global zero-field ferromagnetism also gives \(a_i,b_i\ge0\). No infinite conditional-half assertion is needed to pass the resulting scalar inequalities.
 
-TI7 imports [PS10–PS12](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/plane-deletion-local-response.md). Precisely, let
+TI7 imports [PS10–PS12](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/plane-deletion-local-response.md). Precisely, let
 \[
  Z_R=\sum_x c_x\sigma_x,\qquad
  c_x=f(x/R)/\sqrt{V_R},

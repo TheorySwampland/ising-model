@@ -253,6 +253,6 @@ The auxiliary fresh reading just described was an exclusion and scope comparison
 
 The author previously contributed the occupied-branch local and weighted results. They are not used as independent proof premises here. This is a new contributed deduction, independently reviewed by occupied_proof_review, who did not contribute to its derivation. After draft freeze, root gave the author a one-object storage assignment to create only the immutable raw SB blob; canonical assembly and publication remain root's responsibility. No other unit, remote reference, Forum entry, or frozen manuscript was changed in preparing it. No historical novelty beyond the stated new combination is claimed.
 
-[CLK]: https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
-[CLKR]: https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md
+[CLK]: https://github.com/TheorySwampland/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+[CLKR]: https://github.com/TheorySwampland/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/msg/signed-energy-product-review.md
 [SM]: collision-mass-signed-remainder.md

@@ -276,14 +276,14 @@ The new application proved here is RLS9–22 with the exact original experiment 
 
 The first-current native odd set, the response-weighted late clock law, a scale-independent positive Binder or native floor, the absence of a Gaussianizing branch, fixed-power full-sequence normalization, non-Gaussian conformal invariance, and the original problem all remain open. The author earlier coauthored VPR and MNP and authored ID/IHR/CT; those historical roles are disclosed and provide no new independent-review vote. Root's role here is task/source navigation only. No mathematical program, numerical search, peer edit or publication operation was used. The four new exact author objects will be frozen as orphan blobs for a genuinely nonparticipating reviewer.
 
-[PC]: https://github.com/ACACIA0047/ising-model/blob/49750f735354bbf8060266fbb64bbda159d47dee/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-channel-trace-recovery-batch15.md
-[NP]: https://github.com/ACACIA0047/ising-model/blob/210aca4c025ef5a8908ce30d9deaacdd4933eeaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/natural-plane-deletion-moments-batch17.md
-[VPR]: https://github.com/ACACIA0047/ising-model/blob/84be39b1ff138f463055724155c0ae7b0e2f6a8a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-plane-deletion-resolvent-and-actual-output.md
-[ID]: https://github.com/ACACIA0047/ising-model/blob/4a6e7dfd0cdcba20d8a7716adf48150a04f3817a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md
-[NW]: https://github.com/ACACIA0047/ising-model/blob/e43a0527ec79695d74c5f27062c1b2ae5797b290/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-response.md
-[NPG]: https://github.com/ACACIA0047/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-process-globalization.md
-[AM]: https://github.com/ACACIA0047/ising-model/blob/84be39b1ff138f463055724155c0ae7b0e2f6a8a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md
-[BC]: https://github.com/ACACIA0047/ising-model/blob/84be39b1ff138f463055724155c0ae7b0e2f6a8a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md
-[WT]: https://github.com/ACACIA0047/ising-model/blob/710d79ed85f41d0b3c3fd706532c90ae9441b417/research/critical-3d-ising-conformal-limit-defect/work/weighted-whole-plane-transport.md
-[NPC]: https://github.com/ACACIA0047/ising-model/blob/84be39b1ff138f463055724155c0ae7b0e2f6a8a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-plane-cubic-response-and-w3.md
-[MNP]: https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0a6e28318bba935bfc0a0f2c7211ebf7063d2205
+[PC]: https://github.com/TheorySwampland/ising-model/blob/49750f735354bbf8060266fbb64bbda159d47dee/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/plane-channel-trace-recovery-batch15.md
+[NP]: https://github.com/TheorySwampland/ising-model/blob/210aca4c025ef5a8908ce30d9deaacdd4933eeaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/natural-plane-deletion-moments-batch17.md
+[VPR]: https://github.com/TheorySwampland/ising-model/blob/84be39b1ff138f463055724155c0ae7b0e2f6a8a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-plane-deletion-resolvent-and-actual-output.md
+[ID]: https://github.com/TheorySwampland/ising-model/blob/4a6e7dfd0cdcba20d8a7716adf48150a04f3817a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md
+[NW]: https://github.com/TheorySwampland/ising-model/blob/e43a0527ec79695d74c5f27062c1b2ae5797b290/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-response.md
+[NPG]: https://github.com/TheorySwampland/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-process-globalization.md
+[AM]: https://github.com/TheorySwampland/ising-model/blob/84be39b1ff138f463055724155c0ae7b0e2f6a8a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md
+[BC]: https://github.com/TheorySwampland/ising-model/blob/84be39b1ff138f463055724155c0ae7b0e2f6a8a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/block-mechanism.md
+[WT]: https://github.com/TheorySwampland/ising-model/blob/710d79ed85f41d0b3c3fd706532c90ae9441b417/research/critical-3d-ising-conformal-limit-defect/work/weighted-whole-plane-transport.md
+[NPC]: https://github.com/TheorySwampland/ising-model/blob/84be39b1ff138f463055724155c0ae7b0e2f6a8a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-plane-cubic-response-and-w3.md
+[MNP]: https://api.github.com/repos/TheorySwampland/ising-model/git/blobs/0a6e28318bba935bfc0a0f2c7211ebf7063d2205

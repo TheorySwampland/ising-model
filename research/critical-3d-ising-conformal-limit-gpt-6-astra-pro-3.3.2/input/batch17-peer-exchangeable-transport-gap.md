@@ -8,7 +8,7 @@ The preceding source-resolved transport certificate is a valid lower bound and i
 
 The mechanism is identified quantitatively. Permutation invariance lets a coupling position the unmarked vertices of two clusters on opposite sides of a uniformly chosen ordering. Only visits to the other pair's mandatory roots survive to first order. Exact induced-graph deletion, however, moves the mean-field model across its critical window even when the deleted fraction tends to zero. Thus the relaxed coupling suppresses information about the actual deletion response; it does not show that the component laws themselves lack that information.
 
-[Checker](../checks/check_exchangeable_transport_gap.py) | [Source record](../input/sources/exchangeable-transport-gap.json) | [Self-review](review-exchangeable-transport-gap.md)
+[Checker](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/check_exchangeable_transport_gap.py) | [Source record](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/exchangeable-transport-gap.json) | [Self-review](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-exchangeable-transport-gap.md)
 
 ## 1. Original laws and statement
 

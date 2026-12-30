@@ -207,7 +207,7 @@ SPR24 是精确但**尚未支付**的充分条件：原高斯 \(w_R\)、原尺�
 
 本票正文、相应 handoff 将在写完后实际分段全文读回并登记准确身份及完成钟；准确最终读回事实记录于交接和发送消息，不在写作时预填尚未发生的动作。候选主稿、镜像、source、初冻、其他 unit、NAV 与远端均不由本审阅者修改。贡献者后续接收本票不增加第二票。
 
-[ORM]: https://github.com/ACACIA0047/ising-model/blob/4903a290a54b0547c9d31fc6ddbceeede021ccf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md
-[LOR]: https://github.com/ACACIA0047/ising-model/blob/0acc2201db77f7135287e407847aa3467cb3b3fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/local-obstacle-response-floor.md
+[ORM]: https://github.com/TheorySwampland/ising-model/blob/4903a290a54b0547c9d31fc6ddbceeede021ccf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md
+[LOR]: https://github.com/TheorySwampland/ising-model/blob/0acc2201db77f7135287e407847aa3467cb3b3fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/local-obstacle-response-floor.md
 [RC]: https://www.unige.ch/~duminil/publi/2016EMS_proceedings.pdf
 [ADS]: https://arxiv.org/html/1311.1937v3

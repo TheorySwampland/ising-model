@@ -14,7 +14,7 @@ The mathematical text reviewed has SHA256
 
 The author's final review-link metadata update is recorded below. The proof equations and mathematical scope are unchanged from the reviewed version.
 
-The reviewer is the query-bridge contributor. The reviewer did not develop this current-color manuscript or its integer-current proof. Earlier authorship of the allocation-source theorem is explicitly an inherited input; it is not counted as a second independent review of that theorem. That source theorem already has its own [complete nonparticipant review](query-bridge-review.md). The new current construction, its source normalization, information statements, response formulas, and critical output-law passage were checked separately here.
+The reviewer is the query-bridge contributor. The reviewer did not develop this current-color manuscript or its integer-current proof. Earlier authorship of the allocation-source theorem is explicitly an inherited input; it is not counted as a second independent review of that theorem. That source theorem already has its own [complete nonparticipant review](../../../../../../../../allocation-variance/mp/author/sources/query-bridge-review.md). The new current construction, its source normalization, information statements, response formulas, and critical output-law passage were checked separately here.
 
 This review used algebra and probability-law reconstruction. It did not rerun earlier tree probes, source enumerations, or a broad numerical scan.
 

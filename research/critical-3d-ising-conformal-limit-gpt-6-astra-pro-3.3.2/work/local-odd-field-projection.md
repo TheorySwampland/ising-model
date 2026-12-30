@@ -285,13 +285,13 @@ The finite-distance error in (6.3) is exactly \((r_x(v)-1)\sinh s/(\cosh s+g_e\s
 
 Two retained inputs at the read-only baseline were inspected directly:
 
-* [two-point-regularity.md](https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/two-point-regularity.md): the proof uses the positive transverse spectral measure and explicit diagonal MMS reflections to establish
+* [two-point-regularity.md](https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/two-point-regularity.md): the proof uses the positive transverse spectral measure and explicit diagonal MMS reflections to establish
   \[
   |G(x\pm e_i)-G(x)|\le\frac{16}{|x|_\infty}q(\lfloor |x|_\infty/4\rfloor).
   \tag{7.1}
   \]
   Its source is ADC arXiv:1912.07973v4, Propositions 5.1 and 5.3 and the proof of Proposition 5.9. The displayed relative ratio in (5.45) appears inverted relative to that proof; (7.1) avoids it.
-* [axial-logarithmic-growth.md](https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md): its spectral cutoff proof combines DCP arXiv:2404.05700v2, Theorem 1.3, with the critical sliding infrared bound and gives
+* [axial-logarithmic-growth.md](https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md): its spectral cutoff proof combines DCP arXiv:2404.05700v2, Theorem 1.3, with the critical sliding infrared bound and gives
   \[
   N^2q(N)/\log N\longrightarrow\infty.
   \tag{7.2}
@@ -475,7 +475,7 @@ Q_N^+(f)=b_N^2\sum_{x,y}|f(x/N)||f(y/N)|G(x-y).
 \tag{10.7}
 \]
 
-The one-test block comparison in [compactness-route.md](https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/compactness-route.md), equation (5), gives for every fixed \(s>3\)
+The one-test block comparison in [compactness-route.md](https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/compactness-route.md), equation (5), gives for every fixed \(s>3\)
 
 \[
 \sup_{N\ge2}Q_N^+(f)\le C_s p_s(f)^2,

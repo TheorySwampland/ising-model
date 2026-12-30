@@ -261,7 +261,7 @@ Consequently GF24 with GF25 and the polynomial approximation target have the sam
 
 ## 7. The strict Riesz gap and the stronger two-point-only budget
 
-The strict projection gap used in GF27 is imported from the original [Markov route at f245ef4](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit/work/markov-non-gaussian-route.md), rather than proved for the first time by the observation construction. The following reconstruction checks its exact role.
+The strict projection gap used in GF27 is imported from the original [Markov route at f245ef4](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit/work/markov-non-gaussian-route.md), rather than proved for the first time by the observation construction. The following reconstruction checks its exact role.
 
 Put \(\alpha=(3-p)/2\in(1/2,1)\). After Fourier transformation parallel to the plane, the Riesz covariance at nonzero transverse frequency \(q=|\xi|\) has the form
 \[
@@ -410,13 +410,13 @@ The manuscript correctly excludes use of the original field-only DSS comparison 
 
 ## 10. Source audit, completed checks and remaining task
 
-The initial repository checkpoint is [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/ACACIA0047/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c). The review does not promote a peer review label to a theorem and does not automatically import changes from later snapshots.
+The initial repository checkpoint is [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/TheorySwampland/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c). The review does not promote a peer review label to a theorem and does not automatically import changes from later snapshots.
 
 | Source object | Exact content identifier | Independent read/reconstruction scope |
 |---|---|---|
-| Original unit, [markov-non-gaussian-route.md](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit/work/markov-non-gaussian-route.md) | Git blob 695c16a17507d62f26aa7a051770ab11c870bdd8 | Full note read; finite reflection projection, same-sequence trace hypotheses, two-point near-diagonal passage and the strict Riesz projection gap independently checked |
-| Original unit, [boundary-regression-obstruction.md](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit/work/boundary-regression-obstruction.md) | Git blob 9162ad31f6d595ffc49f70bb62cc9fc6494bfa26 | Full note read; the finite conditional polynomial and linear regression recomputed; the new observation-time coefficient checked in RO19–RO21 |
-| Peer 3.3.5, [boundary-response.md](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-response.md) | Git blob 622088025b787697c1551857dc269369bb8f55ed | Earlier complete read; finite pinning and conditional-law scope checked against the primary DSS statement |
+| Original unit, [markov-non-gaussian-route.md](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit/work/markov-non-gaussian-route.md) | Git blob 695c16a17507d62f26aa7a051770ab11c870bdd8 | Full note read; finite reflection projection, same-sequence trace hypotheses, two-point near-diagonal passage and the strict Riesz projection gap independently checked |
+| Original unit, [boundary-regression-obstruction.md](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit/work/boundary-regression-obstruction.md) | Git blob 9162ad31f6d595ffc49f70bb62cc9fc6494bfa26 | Full note read; the finite conditional polynomial and linear regression recomputed; the new observation-time coefficient checked in RO19–RO21 |
+| Peer 3.3.5, [boundary-response.md](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/boundary-response.md) | Git blob 622088025b787697c1551857dc269369bb8f55ed | Earlier complete read; finite pinning and conditional-law scope checked against the primary DSS statement |
 | Own [markov-boundary-gluing.md](markov-boundary-gluing.md) | Frozen SHA256 7f620fdd97dcba64120c16152bdc78590a7f5b5bf7014c960efcc52e29a2a772 | SG1–SG4b reread; covered by the separate independent [gluing review](review-markov-boundary-gluing.md); RO5 and RO10 reconstructed here |
 | Ding–Song–Sun, [arXiv:2107.09243v3](https://arxiv.org/html/2107.09243v3) | Theorem 1.1 and Corollary 1.3 | Primary statements and pinning hypotheses reread; only the proven finite pin bound is imported |
 | Klartag–Putterman, [arXiv:2107.09496v2](https://arxiv.org/html/2107.09496v2) | §4, Proposition 4.1 and (46)–(50) | Primary Bayesian formulation and density hypothesis read; finite binary posterior, innovation and terminal isometry independently proved in this review |

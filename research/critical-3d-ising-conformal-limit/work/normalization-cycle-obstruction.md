@@ -84,7 +84,7 @@ D_n(G)=\sum_{\substack{x,y\in[-n,n]^3\cap\mathbb Z^3\\y\sim x}}
 \tag{8}
 \]
 
-The exact summation geometry was checked in the [archived source](../input/arxiv/2404.05700v2/source/mainv3.tex), theorem label `prop: intermediate step lower bound`. Every summand in (8) is nonnegative for the present kernels: the one-dimensional heat-kernel comparison used in [the fixed-mixture proof](lattice-mixture-plateau.md#the-unsimplified-reflected-inequality) gives \(g_m(x)\ge g_m(\mathcal R_nx)\) for \(x\) in the box, and integration preserves it.
+The exact summation geometry was checked in the [archived source](../input/arxiv/2404.05700v2/README.md), theorem label `prop: intermediate step lower bound`. Every summand in (8) is nonnegative for the present kernels: the one-dimensional heat-kernel comparison used in [the fixed-mixture proof](lattice-mixture-plateau.md#the-unsimplified-reflected-inequality) gives \(g_m(x)\ge g_m(\mathcal R_nx)\) for \(x\) in the box, and integration preserves it.
 
 That proof also supplies the uniform gradient lower bound
 

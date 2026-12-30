@@ -26,7 +26,7 @@ F^2+F_x^2+F_y^2+F_{xy}^2
 \tag{1}
 \]
 
-Here is a derivation from the usual multivariate Lee–Yang theorem. Its finite-graph statement is available as Theorem 2 of the [archived Srivastava–Szegedy paper](../input/arxiv/1407.5991v1/paper.pdf); for disconnected graphs, apply it to each component. The source's edge activity is \(e^{-2J}\).
+Here is a derivation from the usual multivariate Lee–Yang theorem. Its finite-graph statement is available as Theorem 2 of the [archived Srivastava–Szegedy paper](../input/arxiv/1407.5991v1/README.md); for disconnected graphs, apply it to each component. The source's edge activity is \(e^{-2J}\).
 
 First, every zero-field Ising characteristic function \(H\) on a finite ferromagnetic graph obeys the trigonometric Rayleigh inequality
 

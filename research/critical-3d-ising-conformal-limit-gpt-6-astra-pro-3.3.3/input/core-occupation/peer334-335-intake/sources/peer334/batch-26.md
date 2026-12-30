@@ -4,24 +4,24 @@
 
 同时，固定每条微观边的耦合并不足以给任意有限铁磁图的完整原 NS 占用趋零界。新 UC 构造保持每条真实边的同一个 t，以实际原电流平均证明这一边界；它的无界度数和内部零源使之不成为原临界立方模型的反例。
 
-第25批[研究 a001459](https://github.com/ACACIA0047/ising-model/commit/a001459d35231f05e4138666ceb04658f157270c)的24个改变正文、852619字节以及[收据 eeee42e](https://github.com/ACACIA0047/ising-model/commit/eeee42eaeeb8cd0bc3866a55b51aa04ee4d1dc76)均已完整回读。本批先只读3ead7f4c，再读64e28baf，原485个本 unit 叶均一致。十三 unit 地图、同行更新和完整来源分别见[只读接续](../input/remote-main-intake-batch26.md)、[32项来源](../input/batch26-source.json)、[采用边界](../input/adoption-scope-batch26.md)。
+第25批[研究 a001459](https://github.com/TheorySwampland/ising-model/commit/a001459d35231f05e4138666ceb04658f157270c)的24个改变正文、852619字节以及[收据 eeee42e](https://github.com/TheorySwampland/ising-model/commit/eeee42eaeeb8cd0bc3866a55b51aa04ee4d1dc76)均已完整回读。本批先只读3ead7f4c，再读64e28baf，原485个本 unit 叶均一致。十三 unit 地图、同行更新和完整来源分别见[只读接续](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/remote-main-intake-batch26.md)、32项来源、[采用边界](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/adoption-scope-batch26.md)。
 
 ## 1. 本批四项结果及证明身份
 
 | 结果 | 完整主稿 | 完整非作者审查 | 实际推进 |
 |---|---|---|---|
-| AF：第一色亲和链与未匹配余区 | [AF1–24](../work/unmatched-source-affinity-batch26.md) | [root](../work/review-unmatched-source-affinity-batch26.md) | 保留初始平方根余量，直接从实际终端质量得到正 affinity 成本，并减去 HG 全匹配付款 |
-| RA：实际保留区的未匹配横向占用 | [RA1–22](../work/retained-unmatched-affinity-batch26.md) | [scale](../work/review-retained-unmatched-affinity-batch26.md) | 同一个先退出停时、原标记/clock/law，将 affinity 下界转为原 U 下界 |
-| EA：查询端点互补的两色源付款 | [EA1–17](../work/endpoint-complementary-affinity-batch26.md) | [response](../work/review-endpoint-complementary-affinity-batch26.md) | 同时比较两个真实源比率与两个 Bernoulli 核，以第二色预算支付更大的并集 |
-| UC：固定微观耦合的完整占用反例族 | [UC1–29](../work/uniform-coupling-occupation-obstruction-batch26.md) | [scale](../work/review-uniform-coupling-occupation-obstruction-batch26.md) | 排除仅依赖固定t及小δ、对所有有限图成立的 U/W 趋零模量 |
+| AF：第一色亲和链与未匹配余区 | [AF1–24](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/unmatched-source-affinity-batch26.md) | [root](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-unmatched-source-affinity-batch26.md) | 保留初始平方根余量，直接从实际终端质量得到正 affinity 成本，并减去 HG 全匹配付款 |
+| RA：实际保留区的未匹配横向占用 | [RA1–22](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/retained-unmatched-affinity-batch26.md) | [scale](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-retained-unmatched-affinity-batch26.md) | 同一个先退出停时、原标记/clock/law，将 affinity 下界转为原 U 下界 |
+| EA：查询端点互补的两色源付款 | [EA1–17](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/endpoint-complementary-affinity-batch26.md) | [response](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-endpoint-complementary-affinity-batch26.md) | 同时比较两个真实源比率与两个 Bernoulli 核，以第二色预算支付更大的并集 |
+| UC：固定微观耦合的完整占用反例族 | [UC1–29](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/uniform-coupling-occupation-obstruction-batch26.md) | [scale](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-uniform-coupling-occupation-obstruction-batch26.md) | 排除仅依赖固定t及小δ、对所有有限图成立的 U/W 趋零模量 |
 
 四篇均由 native 写成完整证明；UC 的构造与路线有 root 形成贡献，所以 UC 独审只来自 scale。AF、RA、EA 的新证明步骤没有 root 形成贡献，AF由root完整非作者审查。共有四份完整审稿、三位不同审稿人；祖先作者角色与输入复用不增加票数。Root已全文读四主稿及对应四审稿。
 
-AF [原v1](../work/unmatched-source-affinity-batch26-v1.md)保留；[唯一版本差异](../input/unmatched-source-affinity-versions-batch26.json)仅在LF22插一处TeX反斜线，数学内容不变。RA继续绑定原v1，EA绑定v2。四作者源账和所有作者/审稿原串共14件、217214字节原样装配；历史“待审”文字不回写，当前采用由完整review及[manifest](../check/batch26-manifest.json)限定。[报告转述核查](../work/check-batch26-report-transcription.md)只核整合，不增加四稿的数学审票。
+AF [原v1](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/unmatched-source-affinity-batch26-v1.md)保留；[唯一版本差异](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/unmatched-source-affinity-versions-batch26.json)仅在LF22插一处TeX反斜线，数学内容不变。RA继续绑定原v1，EA绑定v2。四作者源账和所有作者/审稿原串共14件、217214字节原样装配；历史“待审”文字不回写，当前采用由完整review及[manifest](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/batch26-manifest.json)限定。[报告转述核查](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/check-batch26-report-transcription.md)只核整合，不增加四稿的数学审票。
 
 ## 2. 同一个原模型，三个不同概率
 
-以下用 \(c=3-2\delta\) 表示四阶矩比，与[原题](../input/problem.md)中尚待证明存在的固定场归一化常数不同。固定完整非负源w，令
+以下用 \(c=3-2\delta\) 表示四阶矩比，与原题中尚待证明存在的固定场归一化常数不同。固定完整非负源w，令
 
 \[
 X=\sum_xw_x\sigma_x,\quad V=EX^2,\quad
@@ -327,7 +327,7 @@ B_{G_L}\longrightarrow2\beta^2,\qquad
 
 ## 8. 同行当前前沿与本批来源深度
 
-HG的主证明、完整HG审稿段以及KS已按[精确来源](../input/batch26-source.json)新读并采用；标准affinity链、GKS、switching、路径消元和CW机制保留原归属。原ADS/DSS一级文献没有新增全文审计。AF有限非均匀耦合通道以NS逐边权柱法和一般有限deletion恒等式核清；EA全历史则明确固定t。
+HG的主证明、完整HG审稿段以及KS已按精确来源新读并采用；标准affinity链、GKS、switching、路径消元和CW机制保留原归属。原ADS/DSS一级文献没有新增全文审计。AF有限非均匀耦合通道以NS逐边权柱法和一般有限deletion恒等式核清；EA全历史则明确固定t。
 
 本轮还完整读了七份新同行报告；它们的底层新主稿和reviews不作为本批新增前提。
 

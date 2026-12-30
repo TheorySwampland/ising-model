@@ -4,7 +4,7 @@ Unit Ising 3.3.6. Date 2026-10-12 UTC. Joint development: `/root` proposed the h
 
 ## 1. Purpose and boundary
 
-The original equal-status unit already constructed a two-mass *family* in [susceptibility-bound.md](https://github.com/ACACIA0047/ising-model/blob/7ba29d5ef91d706ed84c3a845880e4b312dd9a67/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md), Git blob `4e52753101323f8d104c95965d2e9829aebdff97`. That family rules out one uniform scalar interpolation inference across the family; it expressly does not refute a model-dependent eventual bound for one fixed profile. The present construction joins that credited mechanism into one fixed profile.
+The original equal-status unit already constructed a two-mass *family* in [susceptibility-bound.md](https://github.com/TheorySwampland/ising-model/blob/7ba29d5ef91d706ed84c3a845880e4b312dd9a67/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md), Git blob `4e52753101323f8d104c95965d2e9829aebdff97`. That family rules out one uniform scalar interpolation inference across the family; it expressly does not refute a model-dependent eventual bound for one fixed profile. The present construction joins that credited mechanism into one fixed profile.
 
 It concerns only an explicitly listed scalar comparison system. No spatial covariance, Gibbs measure, reflection-positive spatial field, or Ising realization is constructed. In particular the geometric reflected inequality (1.12) of Duminil-Copin–Panis is not simulated. A scalar analogue of the denominator inequality (1.13) is verified directly, not imported as a theorem about this auxiliary object. No claim is made that every exact-model input reduces to this scalar system.
 

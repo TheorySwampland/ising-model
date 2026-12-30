@@ -198,9 +198,9 @@ All statements were derived on actual fixed-radius laws. Finite observers are co
 
 ## Source links
 
-- [GA](https://github.com/ACACIA0047/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/gaussian-allocation-observation.md).
-- [DL](https://github.com/ACACIA0047/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/allocation-directional-laplace.md).
-- [WS](https://github.com/ACACIA0047/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-observation-gaussian-source.md).
-- [WA](https://github.com/ACACIA0047/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-allocation-observation.md).
-- [RLS](https://github.com/ACACIA0047/ising-model/blob/d9e22797bd21cd536d18bb0bf04b99bca742ecf4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/random-natural-plane-recovery-and-section-mass.md).
+- [GA](https://github.com/TheorySwampland/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/gaussian-allocation-observation.md).
+- [DL](https://github.com/TheorySwampland/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/allocation-directional-laplace.md).
+- [WS](https://github.com/TheorySwampland/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-observation-gaussian-source.md).
+- [WA](https://github.com/TheorySwampland/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-allocation-observation.md).
+- [RLS](https://github.com/TheorySwampland/ising-model/blob/d9e22797bd21cd536d18bb0bf04b99bca742ecf4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/random-natural-plane-recovery-and-section-mass.md).
 

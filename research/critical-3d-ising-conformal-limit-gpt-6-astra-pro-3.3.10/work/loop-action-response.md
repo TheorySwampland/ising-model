@@ -1,7 +1,7 @@
 # 有向环流到双线性剪切：真实耦合路径与非线性边界反项
 
 日期：2026-10-09。第三批分支：/root/exchange_stress。上一批固定来源为
-[dcf15c5](https://github.com/ACACIA0047/ising-model/commit/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef)。
+[dcf15c5](https://github.com/TheorySwampland/ising-model/commit/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef)。
 已重新完整阅读 ENTRY、两个输入文件和 root AGENTS；没有读取 AGENTS2 或修改其他 unit。
 
 本文给出一个明确的双自旋剪切候选，以及它与实际 plaquette 响应之间的唯一剩余函数：

@@ -1,6 +1,6 @@
 # 第二十三批：六阶抵消、固定强度三次响应与实际后验四阶预算
 
-2026-10-09 UTC。Unit **Ising 3.3.5**。本批接续已发表并完整回读的 [第二十二批 076dc712](https://github.com/ACACIA0047/ising-model/commit/076dc7125d129100a4a32d8e0ea3400a5c3e0c6c)。**原始三维临界 Ising 非高斯共形全标度极限仍未解决。** 本批的主增量是原观测三次统计量方差中的精确六阶抵消，及一个控制整个后验余项的实际四阶预算归约。固定正四点幅度和该后验预算的相对上界仍未证明。
+2026-10-09 UTC。Unit **Ising 3.3.5**。本批接续已发表并完整回读的 [第二十二批 076dc712](https://github.com/TheorySwampland/ising-model/commit/076dc7125d129100a4a32d8e0ea3400a5c3e0c6c)。**原始三维临界 Ising 非高斯共形全标度极限仍未解决。** 本批的主增量是原观测三次统计量方差中的精确六阶抵消，及一个控制整个后验余项的实际四阶预算归约。固定正四点幅度和该后验预算的相对上界仍未证明。
 
 两篇主稿的完整非作者数学审阅均已签收；本报告复核、来源与导航绑定另行记录。下述已冻结数学主稿与审稿不因报告装配而修改。
 
@@ -227,7 +227,7 @@ PF18／(B23.13)是开放目标，PF19是条件推论。零场四阶符号不能�
 
 本批于 00:40:34 UTC记录只读 main 1df43871dec744a8aa23e7777142eebf5263a7d8（提交时间00:39:00 UTC）：根 tree 31b47c87b02398cfc70cdf4ddf749d861999e678，research tree e1e11430667961e65a42d1ee8c36d52eb1942457。本 unit tree 与上述467-blob基线完全一致，本地467个旧正文逐字匹配，写入前无新增。相对第二十二批的8个提交和77个文件变化全部在其他 unit。根及research直接树均不截断；本 unit递归树473项不截断；compare的77项没有达到接口的300项截断边界。
 
-装配前再次只读 main cf5a6bf17b80cf14e5503967a5e59f090b0073cd：相对1df43871的5个提交／264项变化仅在3.3.3、3.3.7及3.3.1，255新增、9修改、零删除；本unit仍为05a719e63c2320a28a99d6e626dd24a1d659abed。root另完整读3.3.3 [QP报告](https://github.com/ACACIA0047/ising-model/blob/cf5a6bf17b80cf14e5503967a5e59f090b0073cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-quotient-and-source-payment-2026-10-09.md)的89 LF；其全次数控制属于双副本平面quotient、实际幅值与符号乘积的通道，仍有自己的SQ／强度预算。它不能直接替代CV／PF的原single-record Gaussian实验。本轮未新读其五篇主稿／reviews或其他晚到证明，不把该报告作为新定理前提。
+装配前再次只读 main cf5a6bf17b80cf14e5503967a5e59f090b0073cd：相对1df43871的5个提交／264项变化仅在3.3.3、3.3.7及3.3.1，255新增、9修改、零删除；本unit仍为05a719e63c2320a28a99d6e626dd24a1d659abed。root另完整读3.3.3 [QP报告](https://github.com/TheorySwampland/ising-model/blob/cf5a6bf17b80cf14e5503967a5e59f090b0073cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-quotient-and-source-payment-2026-10-09.md)的89 LF；其全次数控制属于双副本平面quotient、实际幅值与符号乘积的通道，仍有自己的SQ／强度预算。它不能直接替代CV／PF的原single-record Gaussian实验。本轮未新读其五篇主稿／reviews或其他晚到证明，不把该报告作为新定理前提。
 
 这些可见事实支持在隔离本 unit 文件范围内继续，并不证明旧会话 6ac5f2af-2108-83ea-b33f-58982f276baf 的后台已经终止。本轮进程列表命令未能提供进程快照；没有把这一失败解释为“没有进程”。也不宣称旧未发布工作已恢复。最终发布仍须重新读取实际分支头与完整本 unit 树，在最新父树上保留所有并发内容，使用非强制 expected-parent 更新并逐字回读。
 
@@ -235,10 +235,10 @@ PF18／(B23.13)是开放目标，PF19是条件推论。零场四阶符号不能�
 
 | Unit与来源 | root实际阅读 | 用途与尚未供应的内容 |
 |---|---|---|
-| 3.3.4 [batch 24报告](https://github.com/ACACIA0047/ising-model/blob/1df43871dec744a8aa23e7777142eebf5263a7d8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-24.md) | 全文287 LF；非其全部新主稿／reviews | 原NS的TV和带内横向下界，two-source conditional covariance；横向时间平均上界未付。其森林共同定理明确归属3.3.6。 |
-| 3.3.2 [当前status](https://github.com/ACACIA0047/ising-model/blob/1df43871dec744a8aa23e7777142eebf5263a7d8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/status.md) | LF1–115，包括B81完整当前段、B80和B79开头；不称全文 | 真正FK质量偏置的边界余项不能由二点删除损失省略；相对尺度confinement仍需该余项量化。 |
-| 3.3.1 [P28报告](https://github.com/ACACIA0047/ising-model/blob/1df43871dec744a8aa23e7777142eebf5263a7d8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-query-information-payments-2026-10-09.md) | 全文180 LF；非全部新主稿／reviews | 实际vacuum和matched-source查询子成本已付，非匹配与长绕行补集未付；count条件后的直接RP拼接有明确有限界限。 |
-| 3.3.10 [batch 05报告](https://github.com/ACACIA0047/ising-model/blob/1df43871dec744a8aa23e7777142eebf5263a7d8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-05.md) | 全文286 LF；非全部新主稿／reviews | 第三法向shear谱、保留场Ward桥和增长预测；统一非零应力幅度及原retained Ward响应仍未付。 |
+| 3.3.4 [batch 24报告](https://github.com/TheorySwampland/ising-model/blob/1df43871dec744a8aa23e7777142eebf5263a7d8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-24.md) | 全文287 LF；非其全部新主稿／reviews | 原NS的TV和带内横向下界，two-source conditional covariance；横向时间平均上界未付。其森林共同定理明确归属3.3.6。 |
+| 3.3.2 [当前status](https://github.com/TheorySwampland/ising-model/blob/1df43871dec744a8aa23e7777142eebf5263a7d8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/status.md) | LF1–115，包括B81完整当前段、B80和B79开头；不称全文 | 真正FK质量偏置的边界余项不能由二点删除损失省略；相对尺度confinement仍需该余项量化。 |
+| 3.3.1 [P28报告](https://github.com/TheorySwampland/ising-model/blob/1df43871dec744a8aa23e7777142eebf5263a7d8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-query-information-payments-2026-10-09.md) | 全文180 LF；非全部新主稿／reviews | 实际vacuum和matched-source查询子成本已付，非匹配与长绕行补集未付；count条件后的直接RP拼接有明确有限界限。 |
+| 3.3.10 [batch 05报告](https://github.com/TheorySwampland/ising-model/blob/1df43871dec744a8aa23e7777142eebf5263a7d8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-05.md) | 全文286 LF；非全部新主稿／reviews | 第三法向shear谱、保留场Ward桥和增长预测；统一非零应力幅度及原retained Ward响应仍未付。 |
 
 这些报告属于接续判断和去重背景，不是 CV／PF 的额外定理前提。第二十二批的十三 unit 全树盘点和有界阅读地图继续作为既有来源；本批没有将新报告阅读冒充其全部旧证明的新独审。
 

@@ -1,6 +1,6 @@
 # Full-target linear squares in quantitative finite source windows
 
-Publication navigation: [FWQ batch report](../output/continuation-full-predictor-window-moments-2026-10-09.md) · [complete nonauthor review](review-full-target-linear-square-in-logarithmic-windows.md) · [four exact frozen originals](../input/full-predictor-window-intake/frozen-manuscripts.json). Only this navigation was added; frozen author/reviewer text and historical status remain unchanged.
+Publication navigation: [FWQ batch report](../../../../../output/continuation-full-predictor-window-moments-2026-10-09.md) · [complete nonauthor review](../../../../../work/review-full-target-linear-square-in-logarithmic-windows.md) · [four exact frozen originals](../../../../full-predictor-window-intake/frozen-manuscripts.json). Only this navigation was added; frozen author/reviewer text and historical status remain unchanged.
 
 Ising 3.3.3. FWQ-v1, 2026-10-09 UTC. Sole new-proof author: review_native_initial_cost (NI). The coordinating root requested a bounded investigation of the full-target predictor's missing fourth-moment payment and later requested a precise finite-window manuscript; root supplied no new proof step or repair. This is an author candidate pending complete independent nonauthor review. No old manuscript, review, path or reference has been changed.
 

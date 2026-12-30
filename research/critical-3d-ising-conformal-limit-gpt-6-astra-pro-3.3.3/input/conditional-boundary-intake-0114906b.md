@@ -1,14 +1,14 @@
 # 固定0114906b：条件边界投影的完整来源核查
 
-日期：2026-10-07 UTC。Unit：Ising 3.3.3。root 只读核查 peer Ising 3.3.2 在 [0114906b](https://github.com/ACACIA0047/ising-model/commit/0114906b853b3c24112d5ec7b465352d0a11ee36) 的新条件投影接口。它不是 FC 上界的前提。本记录不修改 peer，也不把其尚未证明的实际边界条件升级为定理。
+日期：2026-10-07 UTC。Unit：Ising 3.3.3。root 只读核查 peer Ising 3.3.2 在 [0114906b](https://github.com/TheorySwampland/ising-model/commit/0114906b853b3c24112d5ec7b465352d0a11ee36) 的新条件投影接口。它不是 FC 上界的前提。本记录不修改 peer，也不把其尚未证明的实际边界条件升级为定理。
 
 ## 固定对象与完整读取
 
 | 文件 | 完整行数 | Git blob |
 |---|---:|---|
-| [conditional-boundary-projection-continuity.md](https://github.com/ACACIA0047/ising-model/blob/0114906b853b3c24112d5ec7b465352d0a11ee36/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/conditional-boundary-projection-continuity.md) | 264 | 6502f046c222f34dda3718408c8605705b318bc5 |
-| [review-conditional-boundary-projection-continuity.md](https://github.com/ACACIA0047/ising-model/blob/0114906b853b3c24112d5ec7b465352d0a11ee36/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-conditional-boundary-projection-continuity.md) | 115 | 8194bd713f80324abc4cc8d76b283f2868547da2 |
-| [review-conditional-boundary-projection-peer.md](https://github.com/ACACIA0047/ising-model/blob/0114906b853b3c24112d5ec7b465352d0a11ee36/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-conditional-boundary-projection-peer.md) | 176 | 38f6cfb57f98f9cbb134b83b75293793b50c2253 |
+| [conditional-boundary-projection-continuity.md](https://github.com/TheorySwampland/ising-model/blob/0114906b853b3c24112d5ec7b465352d0a11ee36/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/conditional-boundary-projection-continuity.md) | 264 | 6502f046c222f34dda3718408c8605705b318bc5 |
+| [review-conditional-boundary-projection-continuity.md](https://github.com/TheorySwampland/ising-model/blob/0114906b853b3c24112d5ec7b465352d0a11ee36/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-conditional-boundary-projection-continuity.md) | 115 | 8194bd713f80324abc4cc8d76b283f2868547da2 |
+| [review-conditional-boundary-projection-peer.md](https://github.com/TheorySwampland/ising-model/blob/0114906b853b3c24112d5ec7b465352d0a11ee36/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-conditional-boundary-projection-peer.md) | 176 | 38f6cfb57f98f9cbb134b83b75293793b50c2253 |
 
 三份全部读取、重算 CP1–CP17，下载字节重算 blob 相符；没有发现尚需修复项。已发布稿纳入两份审查要求的 bounded-continuous decoder 限制，修复有效。该文的 BL、PS 输入正是本 unit 已完成完整作者／非作者工作并发表的对应版本；其公开 blob 在该文与本记录的机器清单一致。这次核查不重复认领原 DSS 或 CR 历史证明链。
 

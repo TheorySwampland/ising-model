@@ -2,7 +2,7 @@
 
 Unit: Ising 3.3.6. Batch 11. Reviewer: thermal contributor. **Verdict: PASS for HG1–HG16 and the four-way equivalence as stated. No mathematical revision is requested.**
 
-Reviewed manuscript: [batch11-spatial-growth-criterion.md](../work/batch11-spatial-growth-criterion.md).
+Reviewed manuscript: [batch11-spatial-growth-criterion.md](../../../../quotient-and-source-payment/peer336-batch11-intake/sources/work/batch11-spatial-growth-criterion.md).
 
 Reviewed mathematical freeze SHA256: `edbae054deece1a4550a0482307f4ae37c8a88bb7da5b22d1c0e9515a0ff08e0`.
 
@@ -18,7 +18,7 @@ h_n=2^{-3n}\chi(2^n)^2,\qquad H_n=\sum_{j=0}^n h_j.
 
 No assumed critical exponent or regular variation enters their definitions. The four assertions concern existence of finite constants uniform over their displayed scales. In particular HG4 is a lower bound for every ordered pair of scales, not just an absolute lower envelope.
 
-For the required MMS direction, the reviewer independently read Aizenman–Duminil-Copin [arXiv:1912.07973v4](https://arxiv.org/pdf/1912.07973v4), Proposition 5.1 and its surrounding reflection argument. The adopted inequalities put the off-axis correlation between its infinity-norm and one-norm axial values, and the axis sequence decreases. Their scope includes this three-dimensional model. The second inherited input is the positive-definite mass bound SP4 for \(G^2\), at canonical [batch 10 spatial manuscript](../work/batch10-spatial-response-bridge.md) SHA256 `2248a84855dd6701be418bc702c27ccd382d76c7f1eec271f9d3fb4cc6df2ad3`. Its full argument was read. No sharp two-point lower theorem or selected-regular-scale result is needed here.
+For the required MMS direction, the reviewer independently read Aizenman–Duminil-Copin [arXiv:1912.07973v4](https://arxiv.org/pdf/1912.07973v4), Proposition 5.1 and its surrounding reflection argument. The adopted inequalities put the off-axis correlation between its infinity-norm and one-norm axial values, and the axis sequence decreases. Their scope includes this three-dimensional model. The second inherited input is the positive-definite mass bound SP4 for \(G^2\), at canonical [batch 10 spatial manuscript](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-spatial-response-bridge.md) SHA256 `2248a84855dd6701be418bc702c27ccd382d76c7f1eec271f9d3fb4cc6df2ad3`. Its full argument was read. No sharp two-point lower theorem or selected-regular-scale result is needed here.
 
 ## 2. The Hardy comparison in both directions
 

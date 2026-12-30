@@ -65,7 +65,7 @@ root 使用本轮自写且通过标准向量和 Unicode 校准的 SHA-256 函数
 
 ## 7. 发布前实际同 unit 并发与无损整合
 
-首次第87批尝试在创建12件 payload blobs 后，被 own-subtree 检查发现同 unit 新提交而停止；尚未创建 tree、commit 或更新 ref。该新提交为 [TC 命名接续 ec07a689](https://github.com/ACACIA0047/ising-model/commit/ec07a6891cf5df29513a72388be60b37542496bc)，tree b4054d12f62a651b5fa64f588d0ba013ccafb230。它新增8个本 unit 文件，并在 ENTRY／README／status 分别纯增2／12／12 LF；没有删除或改写第86批正文，也明确未占用下一编号。
+首次第87批尝试在创建12件 payload blobs 后，被 own-subtree 检查发现同 unit 新提交而停止；尚未创建 tree、commit 或更新 ref。该新提交为 [TC 命名接续 ec07a689](https://github.com/TheorySwampland/ising-model/commit/ec07a6891cf5df29513a72388be60b37542496bc)，tree b4054d12f62a651b5fa64f588d0ba013ccafb230。它新增8个本 unit 文件，并在 ENTRY／README／status 分别纯增2／12／12 LF；没有删除或改写第86批正文，也明确未占用下一编号。
 
 root 完整取得并核对这三个远端入口，验证删除 TC 插入段后均逐字等于已发布第86批的原入口。另完整读 TC 的 [main intake](continuation-2026-10-08-main-intake.md) 340 LF 与[接续报告](../output/continuation-tc-2026-10-08.md)126 LF。此处没有声称全文审查 TC 的628 LF主证明、416 LF独审或运行其checker；同 unit 文件和 PASS 字样也不因此成为 CIC 的新前提。TC 对其旧会话可观察性的描述只作为该提交的来源记录，不推断后台身份或改写本会话 Owner 的授权。
 

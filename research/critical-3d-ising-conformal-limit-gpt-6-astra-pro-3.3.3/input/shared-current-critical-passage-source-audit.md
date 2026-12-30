@@ -83,7 +83,7 @@ SC／VS 原冻结输入中的四个 CR 字节仍原样保留在此来源包。�
 
 ## 7. 接续与仍缺的估计
 
-SC 已实际发布为 [84be39b1](https://github.com/ACACIA0047/ising-model/commit/84be39b1ff138f463055724155c0ae7b0e2f6a8a)，其 22 件完整字节回读及树作用域核验保存在[真实回执](continuation-sc-publication-readback.json)。本批以这一已读主线为准备基底，保留 TC、SC、同 unit 第86–89批和所有其他 unit。三个入口只作可逆前置插入；发布仍须重新核对实际最新 main、同 unit 变化与全部 tree，用 expected_sha、force=false 更新并完整回读。自身未来发布结果不预写。
+SC 已实际发布为 [84be39b1](https://github.com/TheorySwampland/ising-model/commit/84be39b1ff138f463055724155c0ae7b0e2f6a8a)，其 22 件完整字节回读及树作用域核验保存在[真实回执](continuation-sc-publication-readback.json)。本批以这一已读主线为准备基底，保留 TC、SC、同 unit 第86–89批和所有其他 unit。三个入口只作可逆前置插入；发布仍须重新核对实际最新 main、同 unit 变化与全部 tree，用 expected_sha、force=false 更新并完整回读。自身未来发布结果不预写。
 
 新的量化问题仍是
 \[

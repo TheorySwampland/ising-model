@@ -10,10 +10,10 @@
 
 | 本文简称及固定来源 | Bytes / LF | Git blob |
 | --- | ---: | --- |
-| [UE：all-strength-smooth-record-energy.md](https://github.com/ACACIA0047/ising-model/blob/324884dcd41e0c99312cc2a5fd0d880ad4154af3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-smooth-record-energy.md) | 16,151 / 221 | 517b70813e586a9c8ec60024eddb8e3b3b076b90 |
-| [UE 完整审稿](https://github.com/ACACIA0047/ising-model/blob/324884dcd41e0c99312cc2a5fd0d880ad4154af3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-all-strength-smooth-record-energy.md) | 25,599 / 256 | 3d1177e763c083a91ecb8dcdb40a4ca0d42fabdf |
-| [WF：whitened-fisher-and-growing-strength.md](https://github.com/ACACIA0047/ising-model/blob/324884dcd41e0c99312cc2a5fd0d880ad4154af3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whitened-fisher-and-growing-strength.md) | 17,136 / 288 | 26c3e539023ba34837f2b566fd024e790df7ea0b |
-| [WF 完整审稿](https://github.com/ACACIA0047/ising-model/blob/324884dcd41e0c99312cc2a5fd0d880ad4154af3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-whitened-fisher-and-growing-strength.md) | 28,617 / 278 | b0698725aea30d91bb311b046728ec3ae89f23fa |
+| [UE：all-strength-smooth-record-energy.md](https://github.com/TheorySwampland/ising-model/blob/324884dcd41e0c99312cc2a5fd0d880ad4154af3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-smooth-record-energy.md) | 16,151 / 221 | 517b70813e586a9c8ec60024eddb8e3b3b076b90 |
+| [UE 完整审稿](https://github.com/TheorySwampland/ising-model/blob/324884dcd41e0c99312cc2a5fd0d880ad4154af3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-all-strength-smooth-record-energy.md) | 25,599 / 256 | 3d1177e763c083a91ecb8dcdb40a4ca0d42fabdf |
+| [WF：whitened-fisher-and-growing-strength.md](https://github.com/TheorySwampland/ising-model/blob/324884dcd41e0c99312cc2a5fd0d880ad4154af3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whitened-fisher-and-growing-strength.md) | 17,136 / 288 | 26c3e539023ba34837f2b566fd024e790df7ea0b |
+| [WF 完整审稿](https://github.com/TheorySwampland/ising-model/blob/324884dcd41e0c99312cc2a5fd0d880ad4154af3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-whitened-fisher-and-growing-strength.md) | 28,617 / 278 | b0698725aea30d91bb311b046728ec3ae89f23fa |
 
 上述四份均全文实际读完，包括角色、限制和极限顺序。首次合并显示两份审稿时发生显示截断，随后分别补读 UE 审稿 200–256 与 WF 审稿 1–112，补齐完整范围。每个缓存的字节数及 Git blob 均与完整树独立匹配。当前主稿的第 3 行采用说明及随后空行删除后：
 
@@ -26,11 +26,11 @@
 
 本次新读直接上游仅取所需部分：
 
-- [RP](https://github.com/ACACIA0047/ising-model/blob/324884dcd41e0c99312cc2a5fd0d880ad4154af3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-profile-retained-smooth-sufficiency.md) 1–165：原始 source、profile、完整实验 RP8 和原 retained 规则 RP9–RP12；没有新全审 RP 的其余证明。
-- [SA](https://github.com/ACACIA0047/ising-model/blob/324884dcd41e0c99312cc2a5fd0d880ad4154af3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-strength-smooth-record-sufficiency.md) 1–105：bulk 固定有界强度输入 SA8、原始坐标及其谱多项式开头。
-- [LG](https://github.com/ACACIA0047/ising-model/blob/324884dcd41e0c99312cc2a5fd0d880ad4154af3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/lipschitz-target-complete-channel-comparison.md) 1–180：归一化 half-jump、有序耦合、单通道精确能量与完整两通道比较的不同适用条件。
-- [FA](https://github.com/ACACIA0047/ising-model/blob/324884dcd41e0c99312cc2a5fd0d880ad4154af3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fisher-moment-complete-density.md) 1–88：FA1–FA8 的完整有限 Gaussian Fisher/矩引理及其证明。
-- [OP](https://github.com/ACACIA0047/ising-model/blob/324884dcd41e0c99312cc2a5fd0d880ad4154af3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/odd-prediction-response.md) 79–201：OP4–OP14 的绝对共同正源阶乘常数及显式 fractional-diagram 计数。这个实际固定 blob 是 3f5b82316720a6fbe8fb1e981a5f4f626e80a871，与 WF 声明的不可变输入一致；没有使用名字相近而身份不同的旧 scratch 候选。
+- [RP](https://github.com/TheorySwampland/ising-model/blob/324884dcd41e0c99312cc2a5fd0d880ad4154af3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-profile-retained-smooth-sufficiency.md) 1–165：原始 source、profile、完整实验 RP8 和原 retained 规则 RP9–RP12；没有新全审 RP 的其余证明。
+- [SA](https://github.com/TheorySwampland/ising-model/blob/324884dcd41e0c99312cc2a5fd0d880ad4154af3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-strength-smooth-record-sufficiency.md) 1–105：bulk 固定有界强度输入 SA8、原始坐标及其谱多项式开头。
+- [LG](https://github.com/TheorySwampland/ising-model/blob/324884dcd41e0c99312cc2a5fd0d880ad4154af3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/lipschitz-target-complete-channel-comparison.md) 1–180：归一化 half-jump、有序耦合、单通道精确能量与完整两通道比较的不同适用条件。
+- [FA](https://github.com/TheorySwampland/ising-model/blob/324884dcd41e0c99312cc2a5fd0d880ad4154af3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fisher-moment-complete-density.md) 1–88：FA1–FA8 的完整有限 Gaussian Fisher/矩引理及其证明。
+- [OP](https://github.com/TheorySwampland/ising-model/blob/324884dcd41e0c99312cc2a5fd0d880ad4154af3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/odd-prediction-response.md) 79–201：OP4–OP14 的绝对共同正源阶乘常数及显式 fractional-diagram 计数。这个实际固定 blob 是 3f5b82316720a6fbe8fb1e981a5f4f626e80a871，与 WF 声明的不可变输入一致；没有使用名字相近而身份不同的旧 scratch 候选。
 
 本次没有重新全读上述五份各自审稿、FO 全证明、Lee–Yang 原论文或 Gaussian hypercontractivity 原始证明。WF 审稿中的重构全文已读，和这里新核对的原始数学段落不相混。DSS 的前批直接阅读仍是保留阅读，本次没有虚称重新打开全文。
 

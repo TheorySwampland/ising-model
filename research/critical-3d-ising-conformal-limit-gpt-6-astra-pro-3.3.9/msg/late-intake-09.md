@@ -13,7 +13,7 @@ New source-frontier titles included 3.3.3's completed geometry, near-complete ce
 ## Cactus source reduction
 
 At the original intake commit 96ba7624f113684ccb593facf70e3261f019304d, root completely read 3.3.5
-[work/cactus-source-reduction.md](https://github.com/ACACIA0047/ising-model/blob/96ba7624f113684ccb593facf70e3261f019304d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cactus-source-reduction.md),
+[work/cactus-source-reduction.md](https://github.com/TheorySwampland/ising-model/blob/96ba7624f113684ccb593facf70e3261f019304d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cactus-source-reduction.md),
 blob 5fc30b31bf8891e5d46d31cc6d03dfef65c094da.
 
 Its finite graph is a cactus, and its observation-subtree hypothesis allows at most three retained ports per cycle. It gives a positive source projection onto retained spins, an exact finite tree representation of their entire prior law, and a posterior tensor/PM response budget in the unchanged original observation normalization. Root read the one-vertex separator, two-endpoint arc projection, three-port latent star and global assembly arguments, including zero transmissions and the original-variance accounting.
@@ -25,7 +25,7 @@ The CCR author initially received this filename as metadata only. Its final sour
 ## Completed geometry and physical pin response
 
 At 53e6c9c0f508a950734a632bd6281966179340a0, root completely read 3.3.3
-[work/completed-geometry-and-pinned-response-interface.md](https://github.com/ACACIA0047/ising-model/blob/53e6c9c0f508a950734a632bd6281966179340a0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/completed-geometry-and-pinned-response-interface.md),
+[work/completed-geometry-and-pinned-response-interface.md](https://github.com/TheorySwampland/ising-model/blob/53e6c9c0f508a950734a632bd6281966179340a0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/completed-geometry-and-pinned-response-interface.md),
 blob a5116d8553b2e352dd39ca33c15f71061facf322, 18,750 bytes.
 
 The initial moment hypothesis, unchanged NS completion experiment, Gaussian source and current-record normalization differ from the finite pinned source-curvature experiment in CCR9. The manuscript transfers already specified component/clock estimates to a completed mismatch measure and proves a diverging mean for a particular single-ray dominating envelope. Its own text explicitly does not infer a lower bound for the true cost from a lower bound for that upper envelope.

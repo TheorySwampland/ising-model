@@ -1,6 +1,6 @@
 # 第十七批：原磁响应接触的路径增长与完整源记录截取
 
-**Ising 3.3.9；2026-10-12 UTC；接续采用者 Lacia。** 上一批为 [b8cedc0](https://github.com/ACACIA0047/ising-model/commit/b8cedc057a05053d937c4e2f5c09b7e63739cf43)。研究对象与全部量词仍为 [原始完整题面](../input/problem.md)。**完整非高斯共形标度极限仍 OPEN，未被否定。**
+**Ising 3.3.9；2026-10-12 UTC；接续采用者 Lacia。** 上一批为 [b8cedc0](https://github.com/TheorySwampland/ising-model/commit/b8cedc057a05053d937c4e2f5c09b7e63739cf43)。研究对象与全部量词仍为 [原始完整题面](../input/problem.md)。**完整非高斯共形标度极限仍 OPEN，未被否定。**
 
 ## 1. 本批在原模型中实际支付了什么
 

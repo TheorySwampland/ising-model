@@ -12,7 +12,7 @@ It sent these candidates to root and then wrote their full proofs. Root
 selected the continuation and requested the complete model, observer and
 limit scope; it did not form those arguments.
 
-The initial [RT main](../work/response-weighted-tightness-batch-17.md) was
+The initial [RT main](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/response-weighted-tightness-batch-17.md) was
 frozen at **599 LF / 23,723 bytes**, SHA256
 `7faeeb3ca52180b0e74fffaca37d9acbdccfd6262e203f61c435c5806a693651`.
 After submitting it for review, the author independently noticed that the
@@ -68,12 +68,12 @@ are unweighted.
 The direct mathematical antecedent is the complete PT proof published at
 `ca654c912fd184e6dacb18fa0ef2a2eeaf971501`, with its stated MH/NI and primary
 ancestry retained. No new complete primary-source certification is claimed.
-The separate [B25 intake](postfreeze-concurrent-intake-batch-16.md) records
+The separate [B25 intake](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/postfreeze-concurrent-intake-batch-16.md) records
 the full actual GS/RH manuscripts and reviews at their own immutable pin.
 Their distinct Gaussian disagreement law and auxiliary spatial hierarchy
 are context, not new premises of PT, CM or RT.
 
-The [source ledger](../input/batch-17-source-ledger.json) binds exact files,
+The [source ledger](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/input/batch-17-source-ledger.json) binds exact files,
 complete or partial reading scopes, the report check and this record.
 Report consistency and publication metadata checks do not duplicate the
 single new complete RT mathematical review.

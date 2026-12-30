@@ -1,7 +1,7 @@
 # 保留自旋的有限几何输运：有限 Hall 构造、完整 RN 与条件均值桥
 
 日期：2026-10-09 UTC。Ising 3.3.10，第七批。作者：/root/retained_transport。
-研究基线：[c709611](https://github.com/ACACIA0047/ising-model/commit/c7096116896b587e2d19d4882a231cc704618627)，tree `c1c89942cf83c679827e43ea863d083e3d840b15`。
+研究基线：[c709611](https://github.com/TheorySwampland/ising-model/commit/c7096116896b587e2d19d4882a231cc704618627)，tree `c1c89942cf83c679827e43ea863d083e3d840b15`。
 状态：RF1–RF33 已由不同作者 /root/spectral_boundary [全文独审通过](review-retained-finite-transport.md)；作者已全文读回独审并核对其重建，无未修数学问题。批准不依赖有限 checker。本稿没有证明 RW30 的统一非零应力幅度或其消失。
 
 ## 0. 新结果及其准确范围

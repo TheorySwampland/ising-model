@@ -4,7 +4,7 @@
 
 MWA-v1 已取得 **1 份完整非作者审查，限定范围 PASS；必改 0、可选修订 0、未决正文阻塞 0**。作者已完整接收，原冻结主文与来源账保持原字节。root 完整读取并采用这份审查，不增加独立票。
 
-完整数学正文是 [MWA](../work/physical-multi-witness-reliability-budget.md)，[作者来源账](../input/physical-multi-witness-reliability-budget-sources.json)明确每条输入、读域和既有归属；本报告只作采用、接续与缺口说明。
+完整数学正文是 [MWA](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/physical-multi-witness-reliability-budget.md)，[作者来源账](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-multi-witness-reliability-budget-sources.json)明确每条输入、读域和既有归属；本报告只作采用、接续与缺口说明。
 
 ## 1. 首先核对当前远端与原目标
 
@@ -16,13 +16,13 @@ root 重新完整读取本 unit 的 18-LF 原始题面。目标是零场、临�
 \[
  \Phi_a(f)=c\,a^{3-\Delta_\sigma}\sum_x\sigma_xf(ax)
 \]
-沿**所有正实 mesh** \(a\downarrow0\) 收敛到同一个实 \(\mathcal S'\) 随机场，并有全部实 Schwartz 混合矩、非高斯性、OS（含 clustering）、分离点光滑核、规范化二点函数 \(|x-y|^{-2\Delta_\sigma}\)，以及所有有限可容许 Möbius 变换（含 SCT）的标量共形协变。[完整原题](../input/problem.md)
+沿**所有正实 mesh** \(a\downarrow0\) 收敛到同一个实 \(\mathcal S'\) 随机场，并有全部实 Schwartz 混合矩、非高斯性、OS（含 clustering）、分离点光滑核、规范化二点函数 \(|x-y|^{-2\Delta_\sigma}\)，以及所有有限可容许 Möbius 变换（含 SCT）的标量共形协变。完整原题
 
 子序列构造、依实际方差归一化的条件 Gaussian 比较，以及下文的离散费用上界，各自保留已经证明的范围。它们没有给出固定纯幂、全 mesh 唯一极限或完整共形结论。
 
 ## 2. 各 unit 的已发布 frontier 与读取层级
 
-完整分配审读由 [frontier 备忘录](../input/frontier-source-audit-2026-10-12.md)、[逐来源账](../input/frontier-source-audit-2026-10-12.json)及 [leaf 差异](../input/frontier-leaf-comparison-2026-10-12.json)保存。root 已全文读取备忘录及来源账，并独立核对其中 29 份缓存正文的五项身份与各自固定树 leaf；这不把审读代理的直接正文阅读记到 root 名下。
+完整分配审读由 [frontier 备忘录](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/frontier-source-audit-2026-10-12.md)、[逐来源账](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/frontier-source-audit-2026-10-12.json)及 [leaf 差异](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/frontier-leaf-comparison-2026-10-12.json)保存。root 已全文读取备忘录及来源账，并独立核对其中 29 份缓存正文的五项身份与各自固定树 leaf；这不把审读代理的直接正文阅读记到 root 名下。
 
 | unit | 与上一回执相比的 leaf 变化 | 本轮实际接入与判断范围 |
 |---|---:|---|
@@ -58,7 +58,7 @@ root 从该不可变 ref 完整读取 plain handoff 新增 P59/P60 段 LF818–1
 
 root 还读了 peer333 新 ENTRY LF13–18（实际新结论为 LF15–16），以及完整 **153-LF PPD/LPO 报告**。PPD 的原池质量矩和保留 \(V_R^2\) 单位的混合系数衰减，与同观察上含倒池质量的单位噪声响应 \(\mathcal J_R\) 是不同的已声明结论。LPO 的完整一次回答 posterior 在其原子上趋零，而原双 prior 总质量是 \(\Theta(V_R^{-2})\)；报告没有反驳固定正总质量 IRM family。root 本批未读 PPD/LPO 直接主文与审稿，也没有据报告改动 MWA 的已冻结前提。两份报告和 changed ENTRY 的完整字节身份均与该树叶核同。
 
-[plain 当前报告](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.md)与 [peer333 PPD/LPO 报告](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-padding-pool-and-pointwise-obstruction-2026-10-12.md)均只读；精确不可变 ref、身份和读域另存本批 root 采用账。
+[plain 当前报告](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.md)与 [peer333 PPD/LPO 报告](../../../../output/continuation-padding-pool-and-pointwise-obstruction-2026-10-12.md)均只读；精确不可变 ref、身份和读域另存本批 root 采用账。
 
 ## 3. 新预算：完整粗数据可靠性
 
@@ -166,9 +166,9 @@ root 还读了 peer333 新 ENTRY LF13–18（实际新结论为 LF15–16），�
 
 数学作者为 /root/explore_activation。root 提出研究任务、提供已发布来源定位，并在冻结前提醒“所选族瓶颈”与“全部见证瓶颈”的区别及 root-access 的来源边界；这属于形成阶段贡献，root 不担当本稿独审。/root/frontier_review 未参与 MWA 的新证明形成，冻结后逐段审查 364-LF 主文与 258-LF 作者账，并全文读取 AEV、CK、P58 三对直接原稿／完整审稿共 1697 LF。
 
-[完整新审稿](../work/review-physical-multi-witness-reliability-budget.md)为 26645 B / 234 LF；[审查来源账](../input/physical-multi-witness-reliability-budget-review-sources.json)为 24350 B / 491 LF；[最终身份回执](../input/physical-multi-witness-reliability-budget-review-identities.json)为 4363 B / 119 LF。最终审查冻结于 **04:26:41 UTC**，一份连续 MWA 新非作者票、零祖先新票。root 完整读取三件并逐一重算五项身份。审者对七件源复制中一个额外末尾 LF 的恢复过程完整保留，没有修改远端来源。
+[完整新审稿](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-physical-multi-witness-reliability-budget.md)为 26645 B / 234 LF；[审查来源账](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-multi-witness-reliability-budget-review-sources.json)为 24350 B / 491 LF；[最终身份回执](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-multi-witness-reliability-budget-review-identities.json)为 4363 B / 119 LF。最终审查冻结于 **04:26:41 UTC**，一份连续 MWA 新非作者票、零祖先新票。root 完整读取三件并逐一重算五项身份。审者对七件源复制中一个额外末尾 LF 的恢复过程完整保留，没有修改远端来源。
 
-作者在其另一个 AGO 独审阶段结束后，于 **04:36:38 UTC** 才打开本 MWA 审稿，全文读完 234＋491＋119 LF，接受范围内结论而不更改冻结作者对。[作者接收记录](../input/physical-multi-witness-reliability-budget-author-acceptance.md)于 **04:37:49 UTC** 固定，4172 B / 22 LF；root 也完整读回该接收。原主文与作者账中“未独审／publication null”的声明保留其冻结时态，由本采用层记录后来实际获得的审查。
+作者在其另一个 AGO 独审阶段结束后，于 **04:36:38 UTC** 才打开本 MWA 审稿，全文读完 234＋491＋119 LF，接受范围内结论而不更改冻结作者对。[作者接收记录](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-multi-witness-reliability-budget-author-acceptance.md)于 **04:37:49 UTC** 固定，4172 B / 22 LF；root 也完整读回该接收。原主文与作者账中“未独审／publication null”的声明保留其冻结时态，由本采用层记录后来实际获得的审查。
 
 root 本轮还完整读取当前 AEV 主文、CCL 主文及全审、LC-v2 主文及全审、OQ 主文及全审，按原稿分别保留其实际测度、停时及来源合同。完整读取 MWA 与作者账、frontier 备忘录及来源账；对 plain handoff 的 P58 与后续 P59/P60 节、peer333 两份新报告按上述精确范围作报告层接入。不同人的阅读与审查不互相代计。
 

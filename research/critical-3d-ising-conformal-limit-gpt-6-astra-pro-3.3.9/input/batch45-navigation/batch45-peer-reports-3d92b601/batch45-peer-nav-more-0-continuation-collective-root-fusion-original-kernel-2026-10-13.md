@@ -2,7 +2,7 @@
 
 Unit：**Ising 3.3.3**。原始“三维临界 Ising 模型的非高斯共形标度极限”仍 **OPEN**。本批只处理原物理核中的集体根响应，不证明正的响应下界或共形极限。
 
-[完整原题](../input/problem.md)要求同一个临界自由态存在固定 c>0、Delta_sigma 属于(1/2,1)，使 c a^(3-Delta_sigma) sum_x sigma_x f(ax) 在所有实 a趋零时无须取子序列地收敛于 S'(R³)，并有全部 Schwartz 混合矩收敛。极限还须满足 OS/聚类、同一场非Gaussian性、非重合点光滑 n点函数、精确归一化 S2=|x-y|^(-2Delta_sigma)，以及含特殊共形变换在内的完整 Möbius 协变。root于04:36:25 UTC在固定83d72523版本重新完整阅读原题，未缩减任何量词。
+[完整原题](../../problem.md)要求同一个临界自由态存在固定 c>0、Delta_sigma 属于(1/2,1)，使 c a^(3-Delta_sigma) sum_x sigma_x f(ax) 在所有实 a趋零时无须取子序列地收敛于 S'(R³)，并有全部 Schwartz 混合矩收敛。极限还须满足 OS/聚类、同一场非Gaussian性、非重合点光滑 n点函数、精确归一化 S2=|x-y|^(-2Delta_sigma)，以及含特殊共形变换在内的完整 Möbius 协变。root于04:36:25 UTC在固定83d72523版本重新完整阅读原题，未缩减任何量词。
 
 ## 本批的数学内容
 
@@ -35,7 +35,7 @@ Q_R 使用原 full-graph kernel 和同一 V_R；其所依赖的实际 residual c
 
 ## 证据与来源
 
-本报告对应[完整批次包](../input/collective-root-fusion-original-kernel/README.md)。主要证明为原248 LF、25式稿；来源/形成账69 LF，完整自检与8组请求35 LF。实际唯一作者为 /root/positive_response_recovery，整篇非作者审查人为 /root/blc_adoption_recovery。完整审查覆盖全部9节、25式和未编号断言，结论限定为所述范围通过，0要求修补。实际作者在04:35:55完成103 LF审稿的全文读取，04:36:18完成三原稿再次完整接收，并于04:37:11作出实际接受决定；原候选0修改、0补证明。其完整回应和原基准保存确认见包内记录。
+本报告对应[完整批次包](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/collective-root-fusion-original-kernel/README.md)。主要证明为原248 LF、25式稿；来源/形成账69 LF，完整自检与8组请求35 LF。实际唯一作者为 /root/positive_response_recovery，整篇非作者审查人为 /root/blc_adoption_recovery。完整审查覆盖全部9节、25式和未编号断言，结论限定为所述范围通过，0要求修补。实际作者在04:35:55完成103 LF审稿的全文读取，04:36:18完成三原稿再次完整接收，并于04:37:11作出实际接受决定；原候选0修改、0补证明。其完整回应和原基准保存确认见包内记录。
 
 SP 提供原 connected queried core、真实 double-even padding 和实际 residual law；RPF 提供合法 j 的可测性及原 J>=p² R。主文没有把这些旧合同重报为新证明。root亲自完整接收 SP/RPF 六个直接对象共1099 LF，审者另有其真实1392 LF纯旧准备，双方读域分立。SP另份原作者接受在本次限定读域未新定位的缺项保持公开。
 

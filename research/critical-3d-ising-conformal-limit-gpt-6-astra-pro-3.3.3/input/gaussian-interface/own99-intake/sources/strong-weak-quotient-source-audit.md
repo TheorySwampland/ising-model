@@ -11,7 +11,7 @@
 | QNC review | 84ef9a1229e25644cfaf8c343a0eb5a47f755e5b | 24082 / 171 | 2fbf6e71cb080f131201b45ae08c747368e4624d61726092e881c018f0a0d3b6 |
 | QNC review_meta | e7bd0d9eccd196be82eaea693361e6a2e029d611 | 24355 / 464 | 8c0adf23acfbb65548da412fd80938736505803985c3ee6b6caee47d3e242f69 |
 
-四件均完整获取、逐字核对 UTF8／LF／SHA256，实际原串留在[冻结包](strong-weak-quotient-intake/frozen-manuscripts.json)。两件 canonical 只在首标题后添加两行导航，删除该精确插入恢复全部原串，所有数学 display 相同。root 没有独立计算 Git SHA1，Git 身份由真实不可变请求对象及随后 tree/path 绑定。
+四件均完整获取、逐字核对 UTF8／LF／SHA256，实际原串留在[冻结包](../../../strong-weak-quotient-intake/frozen-manuscripts.json)。两件 canonical 只在首标题后添加两行导航，删除该精确插入恢复全部原串，所有数学 display 相同。root 没有独立计算 Git SHA1，Git 身份由真实不可变请求对象及随后 tree/path 绑定。
 
 作者于01:11:02 UTC准备，01:11:17完成两件创建身份核同，01:11:32完成实际两件全文读回。较早较弱草稿只在瞬时内存中，未冻结、未发布；当前唯一 v1 在第一次冻结前已加入 root 的次数加权源界。审查者在该冻结后才收到两作者原件，其较早单件主审稿读回为01:22:31，两份审稿完整读回为01:24:15。历史未审／未采用文字保持原样，不借改写旧记录改变时序。
 
@@ -31,7 +31,7 @@ NI 在本次写作前完整读 QP 的七件正文／审稿／报告共967 LF，�
 
 新独审者自主全文读取六件原证明：NCS185、QNB190、DL260、PAI canonical206、FQP127和QAB235，共1203 LF；另选读 QT1–112、263–306与PC1–107，共263 LF。八件全量 fetch/hash 与选读的语义范围严格分开。其实际 QP commit→tree 为0448e0c6327f240855879ed7fb41f534425bc933→5e5e7ef5988b040f69f1aa7e5bea61c37456f8ba，7073 entries未截断；六个 canonical leaf 真实绑定，QNB／QAB则按精确 blob读取，不虚构新的路径查询。
 
-root 此前第97批已完整读 QNB／QAB 四正文与四元数据；本次组合前新鲜全文读 NCS185与NCSR143，QT本轮仅1–85。root 的 QP 报告89 LF读取不等于完整 PTA/FQP证明／审稿。作者和独审者的其余来源阅读没有归到 root 名下。[逐件身份及范围](strong-weak-quotient-intake/source-identities.json)完整记录以上差别及继承的原临界态、SQ／GLM、MMS／sliding前提。
+root 此前第97批已完整读 QNB／QAB 四正文与四元数据；本次组合前新鲜全文读 NCS185与NCSR143，QT本轮仅1–85。root 的 QP 报告89 LF读取不等于完整 PTA/FQP证明／审稿。作者和独审者的其余来源阅读没有归到 root 名下。[逐件身份及范围](../../../strong-weak-quotient-intake/source-identities.json)完整记录以上差别及继承的原临界态、SQ／GLM、MMS／sliding前提。
 
 本批没有新增外部原论文全文审计，也没有运行数学程序、枚举、模拟或 checker。root 只运行此前自己写的身份 helper，SHA256为729d993be0f891ca91d88906e95ef36128ec4e4b71d64c399f07ef703fe2fe34；完整实现存于原串包。无文件系统调用，无收到代码执行。
 
@@ -53,4 +53,4 @@ NI的peer339 PC／CT／VR及相应审稿／来源共十件完整接入、native�
 
 根AGENTS.md仍为a25aef365903faa0f4faed1f8b6255385620b25d；第98批全文重读的30 LF适用规则未变，本unit无新增下级AGENTS。未读AGENTS2。只写本unit新增路径和三项纯索引插入，完整保存旧字节及所有其他作者／unit叶对象。
 
-第98批于01:19:19条件更新成功、01:19:36完成全部11件正文1019424 bytes与树／唯一父提交／main核验，其[既成回执](publication-batch98.json)实际orphan为069799588c1d384f6bd90fdcef8b062ba22d7b3f，01:20:10已全文读回。本批只安装该既成对象。新的[发布清单](strong-weak-quotient-manifest.json)不预先断言未来提交成功；仅在实际发布及全部不可变路径检查后另生成本批回执。
+第98批于01:19:19条件更新成功、01:19:36完成全部11件正文1019424 bytes与树／唯一父提交／main核验，其[既成回执](../../../publication-batch98.json)实际orphan为069799588c1d384f6bd90fdcef8b062ba22d7b3f，01:20:10已全文读回。本批只安装该既成对象。新的[发布清单](../../../strong-weak-quotient-manifest.json)不预先断言未来提交成功；仅在实际发布及全部不可变路径检查后另生成本批回执。

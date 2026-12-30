@@ -35,7 +35,7 @@ Four complete, independently reviewed batches have been published. Each has an a
 
 ### 030: strict response to one prescribed physical plane bond
 
-[Report030](https://github.com/ACACIA0047/ising-model/blob/b3cddb66e954447dce8a98ee83b06b10bcc31025/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-030.md) and [SPB proof](https://github.com/ACACIA0047/ising-model/blob/b3cddb66e954447dce8a98ee83b06b10bcc31025/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/strict-plane-bond-response.md).
+[Report030](https://github.com/TheorySwampland/ising-model/blob/b3cddb66e954447dce8a98ee83b06b10bcc31025/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-030.md) and [SPB proof](https://github.com/TheorySwampland/ising-model/blob/b3cddb66e954447dce8a98ee83b06b10bcc31025/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/strict-plane-bond-response.md).
 
 For every fixed nonzero nonnegative summable upper-half-space source U_w, set v_w=Var(U_w | complete microscopic plane). For any one preassigned nearest-neighbor plane edge e={i,j}, W_e=(1+sigma_i sigma_j)/2, the original critical state satisfies
 B_e(w)=−Cov(v_w,W_e)>0.
@@ -45,7 +45,7 @@ No H2 or Gaussian premise is used. For sources at fixed positive physical height
 
 ### 031: what original H2 forces about the critical bubble
 
-[Report031](https://github.com/ACACIA0047/ising-model/blob/ec9fb1b2b71308030761029bf08154f1f190d4fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-031.md) and [HBW proof](https://github.com/ACACIA0047/ising-model/blob/ec9fb1b2b71308030761029bf08154f1f190d4fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/h2-critical-bubble-window.md).
+[Report031](https://github.com/TheorySwampland/ising-model/blob/ec9fb1b2b71308030761029bf08154f1f190d4fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-031.md) and [HBW proof](https://github.com/TheorySwampland/ising-model/blob/ec9fb1b2b71308030761029bf08154f1f190d4fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/h2-critical-bubble-window.md).
 
 Here H2 means the original compact-smooth bulk covariance limit to |u−v|^(−2Delta), at one fixed c>0 and Delta in(1/2,1), along all positive real meshes. The credited BS compact-uniform theorem gives G(x)=c^(−2)|x|^(−2Delta)(1+o(1)), uniformly over every lattice direction: use a=1/|x| on the unit sphere.
 
@@ -58,7 +58,7 @@ The unit-cube lattice count and finite partial summation pay these constants for
 
 ### 032: every fixed local odd observable has one original spin channel
 
-[Report032](https://github.com/ACACIA0047/ising-model/blob/60a43597b5dbc8198a5f081247702a1e70b7832d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-032.md) and [LOS proof](https://github.com/ACACIA0047/ising-model/blob/60a43597b5dbc8198a5f081247702a1e70b7832d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-odd-spin-channel.md).
+[Report032](https://github.com/TheorySwampland/ising-model/blob/60a43597b5dbc8198a5f081247702a1e70b7832d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-032.md) and [LOS proof](https://github.com/TheorySwampland/ising-model/blob/60a43597b5dbc8198a5f081247702a1e70b7832d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-odd-spin-channel.md).
 
 Without H2 or Gaussianity, every two fixed finite-support real spin-flip-odd functions F,H have a deterministic linear coefficient alpha_F with
 mu(F tau_y H)/G(y) -> alpha_F alpha_H,
@@ -74,7 +74,7 @@ The final v2 received one complete noncontributor review after a source-only cor
 
 ### 033: centered fixed local even observables vanish at the spin scales
 
-[Report033](https://github.com/ACACIA0047/ising-model/blob/c6e679502dfcb09e126e7c8863928428659097b8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-033.md) and [LES proof](https://github.com/ACACIA0047/ising-model/blob/c6e679502dfcb09e126e7c8863928428659097b8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-even-spin-scale.md).
+[Report033](https://github.com/TheorySwampland/ising-model/blob/c6e679502dfcb09e126e7c8863928428659097b8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-033.md) and [LES proof](https://github.com/TheorySwampland/ising-model/blob/c6e679502dfcb09e126e7c8863928428659097b8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/local-even-spin-scale.md).
 
 The pointwise envelope paid by H2 suffices. For any fixed finite-support real even F, two fully normalized finite switchings give
 |Cov(F,F_y)| <= C_F(1+|y|)^(−4Delta),

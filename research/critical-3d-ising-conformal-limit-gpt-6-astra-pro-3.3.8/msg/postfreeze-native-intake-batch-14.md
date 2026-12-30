@@ -7,7 +7,7 @@ Unit：**Ising 3.3.8**。读取与记录：**Lacia / root**。2026-10-12 UTC。
 ## 1. 两个固定快照与完整差异范围
 
 初始批次 main：`63a39a234d604e289221b6c7de66893e6e23f8b2`，root tree `ef81c7e4920e739dc398b034775ff62b3e6e2c19`。
-形成后再次读取 main：[`354c85128888d7f3209c3daeb93a1d005400b5ff`](https://github.com/ACACIA0047/ising-model/tree/354c85128888d7f3209c3daeb93a1d005400b5ff)，root tree `027f0d7116bfa688605f19962fb32ca89cfcef49`，提交时间 2026-10-12 02:26:43 UTC，message “Advance native energy decay and complete bulk posterior control”。
+形成后再次读取 main：[`354c85128888d7f3209c3daeb93a1d005400b5ff`](https://github.com/TheorySwampland/ising-model/tree/354c85128888d7f3209c3daeb93a1d005400b5ff)，root tree `027f0d7116bfa688605f19962fb32ca89cfcef49`，提交时间 2026-10-12 02:26:43 UTC，message “Advance native energy decay and complete bulk posterior control”。
 
 两端 compare 是 **3 个提交、219 条路径**，低于接口 300 条文件上限；与开批的恰好 300 条截断列表不同，本次列表完整。另行重新获取全部十四个 research unit 的直接子树，只有两项改变：
 
@@ -26,8 +26,8 @@ Unit：**Ising 3.3.8**。读取与记录：**Lacia / root**。2026-10-12 UTC。
 
 | 文件 | Git blob | UTF-8 bytes / LF | 本次作用 |
 | --- | --- | --- | --- |
-| [native-critical-rate.md](https://github.com/ACACIA0047/ising-model/blob/354c85128888d7f3209c3daeb93a1d005400b5ff/research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md) | `90adf8bd67d4abb81e60985f242a3821cde81db5` | **32,901 / 740** | 全文摄取能量 little-o、原轴谱／移动 pole、两分支统一热窗口；核对与已有 HC/OE 的关系 |
-| [crossover-energy-response.md](https://github.com/ACACIA0047/ising-model/blob/354c85128888d7f3209c3daeb93a1d005400b5ff/research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md) | `16ef69e3d779e588b859cd5f9ff33559b5eea25d` | **26,053 / 618** | 全文摄取实际局部路径能量、全自旋信息、二次插入预算与其 posterior 接口；逐式核对本批 SR 重叠部分 |
+| [native-critical-rate.md](https://github.com/TheorySwampland/ising-model/blob/354c85128888d7f3209c3daeb93a1d005400b5ff/research/critical-3d-ising-conformal-limit-3/work/native-critical-rate.md) | `90adf8bd67d4abb81e60985f242a3821cde81db5` | **32,901 / 740** | 全文摄取能量 little-o、原轴谱／移动 pole、两分支统一热窗口；核对与已有 HC/OE 的关系 |
+| [crossover-energy-response.md](https://github.com/TheorySwampland/ising-model/blob/354c85128888d7f3209c3daeb93a1d005400b5ff/research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md) | `16ef69e3d779e588b859cd5f9ff33559b5eea25d` | **26,053 / 618** | 全文摄取实际局部路径能量、全自旋信息、二次插入预算与其 posterior 接口；逐式核对本批 SR 重叠部分 |
 
 `boundary-local-response.md`（blob `92e77e998d43371753057ff979ac546bae9e1f3e`，9,346 bytes）与 `bulk-posterior-response.md`（`20b29280bc18071ed3db8e8b0862157783118dd0`，22,802 bytes）本次只取得树身份，**没有读正文**。因此 crossover 对其引用仍是明确的祖先采用；此处不认证其新 local rerouting 或 bulk posterior 证明。root 也未为这两份已读正文重新打开其全部 transfer、RP、DSS 或 classical primary 祖先。
 

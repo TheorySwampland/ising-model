@@ -1,6 +1,6 @@
 # 方差归一化场的独立复核
 
-日期：2026-10-07。复核对象：[variance-field.md](variance-field.md)，并读回其依据的 [moment-transfer.md](moment-transfer.md)、[block-amplitude.md](block-amplitude.md) 和[完整题面](../input/problem.md)。本记录只复核和补充推导，不修改其他单元。
+日期：2026-10-07。复核对象：[variance-field.md](variance-field.md)，并读回其依据的 [moment-transfer.md](moment-transfer.md)、[block-amplitude.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/block-amplitude.md) 和完整题面。本记录只复核和补充推导，不修改其他单元。
 
 **结论。** 在题面指定的无限体积、零场、自由边界、最近邻立方 Ising 态中，该稿的方差规范场构造、真实 `S′` 紧性、每个子序列极限非零、全部固定 Schwartz 混合矩传递，以及所列有限对称性与坐标反射正性均通过。它确实不需要一个预先给定的临界指数。本文没有将这种结论升级为题面的纯幂规范、唯一极限、非高斯性、完整 OS 条件或 Möbius 协变。
 

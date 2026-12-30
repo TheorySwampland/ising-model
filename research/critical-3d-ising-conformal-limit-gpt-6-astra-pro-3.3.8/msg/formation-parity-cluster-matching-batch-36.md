@@ -127,7 +127,7 @@ the infinite inequalities pass from the proved finite ones.
 
 ### 3.2 Immutable unit 3.3.10 sources
 
-SP: [source-pair-response.md](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
+SP: [source-pair-response.md](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
 pin 63a39a234d604e289221b6c7de66893e6e23f8b2,
 blob eb56daf5ed8006712e83bbf71421c4c724e27535,
 677 LF / 29306 B, SHA256
@@ -141,7 +141,7 @@ through SP; no new complete HC or primary proof read occurred
 here. The source table's authors' reads are not inherited.
 
 The previously fully read
-[SP review](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response-review.md)
+[SP review](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response-review.md)
 is 652 LF / 32230 B,
 blob e2d647a73b325e4c644873a479074b35169c437a, SHA256
 15da9b7a856edcd1b4a30c1c2251314457d7380fba627f52edbc0a4852c0198a.
@@ -154,7 +154,7 @@ claims only a status change, but this author does not turn
 that claim into a newly verified old/current byte equality.
 The operative current proof range above was actually read.
 
-MH: [macroscopic-history-loss.md](https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md),
+MH: [macroscopic-history-loss.md](https://github.com/TheorySwampland/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md),
 pin e2b23524f92a8807ac1993f75d6ca8f174e81fa8,
 blob b6c3f672efa74661a22e5d0118b1b03fe135aea2,
 914 LF / 39049 B, SHA256

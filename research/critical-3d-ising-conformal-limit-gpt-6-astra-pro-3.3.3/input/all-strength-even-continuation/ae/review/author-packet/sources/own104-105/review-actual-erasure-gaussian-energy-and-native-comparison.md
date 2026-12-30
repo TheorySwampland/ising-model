@@ -1,5 +1,5 @@
 # Independent review of the actual erasure–Gaussian energy comparison
-Publication navigation: [reviewed main](actual-erasure-gaussian-energy-and-native-comparison.md) · [batch report](../output/continuation-erasure-gaussian-native-comparison-2026-10-09.md) · [exact frozen originals](../input/erasure-gaussian-intake/frozen-manuscripts.json). The complete verdict below concerns the unchanged author freeze named in the review.
+Publication navigation: [reviewed main](actual-erasure-gaussian-energy-and-native-comparison.md) · [batch report](../../../../../../../output/continuation-erasure-gaussian-native-comparison-2026-10-09.md) · [exact frozen originals](../../../../../../erasure-gaussian-intake/frozen-manuscripts.json). The complete verdict below concerns the unchanged author freeze named in the review.
 
 2026-10-09 UTC. Ising 3.3.3. Reviewer: review_native_initial_cost (NI). Author under review: retained_profile_continuation. Logical review directory: review-erasure-gaussian-local-bias/.
 

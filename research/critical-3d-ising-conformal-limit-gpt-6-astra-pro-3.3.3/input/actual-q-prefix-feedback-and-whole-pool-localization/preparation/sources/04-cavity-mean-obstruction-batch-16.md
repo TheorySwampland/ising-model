@@ -258,12 +258,12 @@ does not rely on dropping a potentially helpful response term.
 
 ## 5. Source and observer boundaries
 
-- [OE] is this unit's [thermal observation escape, batch 14](thermal-observation-escape-batch-14.md),
+- [OE] is this unit's [thermal observation escape, batch 14](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/thermal-observation-escape-batch-14.md),
   OE1--4, used only for the adopted original \(\chi_c=\infty\).
-- [ER] is this unit's [leaf obstruction, batch 15](edge-response-obstruction-batch-15.md),
+- [ER] is this unit's [leaf obstruction, batch 15](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/edge-response-obstruction-batch-15.md),
   ER12--16. Its finite local FK comparison is extended above with the
   three-vertex set explicitly checked.
-- NI refers to this unit's [information response, batch 14](information-response-batch-14.md),
+- NI refers to this unit's [information response, batch 14](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/information-response-batch-14.md),
   Section 8, solely for the original source-normalization and history
   terminology. No history identity is needed to prove CM3--17.
 

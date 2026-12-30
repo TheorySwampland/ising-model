@@ -17,7 +17,7 @@ The following three actual source objects were already fully reviewed in the pre
 
 ### Fixed dependency metadata
 
-All three files in this table belong to this unit and are pinned at [c3f887a7934a827d2c85c051f08d11357a605a7a](https://github.com/ACACIA0047/ising-model/commit/c3f887a7934a827d2c85c051f08d11357a605a7a).
+All three files in this table belong to this unit and are pinned at [c3f887a7934a827d2c85c051f08d11357a605a7a](https://github.com/TheorySwampland/ising-model/commit/c3f887a7934a827d2c85c051f08d11357a605a7a).
 
 | Work file | Bytes / lines | Git blob | SHA-256 |
 |---|---|---|---|

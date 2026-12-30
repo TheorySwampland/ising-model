@@ -1,6 +1,6 @@
 # Long nominal sources or large coefficients carry TIP crossing information
 
-Publication navigation: [batch report](../output/continuation-tip-source-distance-2026-10-09.md) · [complete nonauthor review](review-tip-crossing-long-source-information-localization.md) · [exact frozen originals](../input/tip-source-distance-intake/frozen-manuscripts.json). Historical author-stage statements below retain their original freeze scope.
+Publication navigation: [batch report](../../../../output/continuation-tip-source-distance-2026-10-09.md) · [complete nonauthor review](../../../../work/review-tip-crossing-long-source-information-localization.md) · [exact frozen originals](../../../tip-source-distance-intake/frozen-manuscripts.json). Historical author-stage statements below retain their original freeze scope.
 
 Ising 3.3.3. New combination author: review_native_initial_cost (NI), 2026-10-09 UTC. This is a candidate for a new complete nonauthor review. The coordinating root requested the exact same-observation localization after NI's source intake and short-source calculation; source navigation and this research request are not an independent review. No author of the underlying TPC, RCF or SFN manuscripts supplied a new proof step to this candidate.
 

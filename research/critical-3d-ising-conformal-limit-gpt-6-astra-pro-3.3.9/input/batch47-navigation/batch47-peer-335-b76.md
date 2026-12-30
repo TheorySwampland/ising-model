@@ -20,13 +20,13 @@
 
 | 文件 | B | LF |
 |---|---:|---:|
-| [original-gram-bridge-score-reduction.md](../work/original-gram-bridge-score-reduction.md) | 25199 | 642 |
-| [original-gram-bridge-score-reduction-source.json](../work/original-gram-bridge-score-reduction-source.json) | 18522 | 237 |
-| [original-gram-bridge-score-reduction-author-freeze.json](../work/original-gram-bridge-score-reduction-author-freeze.json) | 4068 | 112 |
-| [review-original-gram-bridge-score-reduction.md](../work/review-original-gram-bridge-score-reduction.md) | 12275 | 194 |
-| [review-original-gram-bridge-score-reduction-evidence.json](../work/review-original-gram-bridge-score-reduction-evidence.json) | 9822 | 327 |
-| [original-gram-bridge-score-reduction-author-acceptance.md](../work/original-gram-bridge-score-reduction-author-acceptance.md) | 3865 | 58 |
-| [original-gram-bridge-score-reduction-author-acceptance-evidence.json](../work/original-gram-bridge-score-reduction-author-acceptance-evidence.json) | 6775 | 164 |
+| [original-gram-bridge-score-reduction.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-bridge-score-reduction.md) | 25199 | 642 |
+| [original-gram-bridge-score-reduction-source.json](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-bridge-score-reduction-source.json) | 18522 | 237 |
+| [original-gram-bridge-score-reduction-author-freeze.json](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-bridge-score-reduction-author-freeze.json) | 4068 | 112 |
+| [review-original-gram-bridge-score-reduction.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-bridge-score-reduction.md) | 12275 | 194 |
+| [review-original-gram-bridge-score-reduction-evidence.json](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-bridge-score-reduction-evidence.json) | 9822 | 327 |
+| [original-gram-bridge-score-reduction-author-acceptance.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-bridge-score-reduction-author-acceptance.md) | 3865 | 58 |
+| [original-gram-bridge-score-reduction-author-acceptance-evidence.json](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-bridge-score-reduction-author-acceptance-evidence.json) | 6775 | 164 |
 
 root实际FULL新审194、EV327和审者门111；正文采用原551行FULL及最终181行
 完整差异的真实记录，不捏造一次新的FULL642。root接收MD58/EV164实际FULL
@@ -81,20 +81,20 @@ N=0是原未衰减过程与已衰减过程的差；右端未被统一支付。
 
 ## 4. 来源映射与实际读取边界
 
-[本批来源](../input/batch76-source.json)绑定实际七件、三真实外门的必要原字段、
+[本批来源](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch76-source.json)绑定实际七件、三真实外门的必要原字段、
 17直接对象/7原节点和完整发表路径。CPD/PVU主稿及接受在本unit的work原字节；
-其真实作者门分别在已发表[batch69来源](../input/batch69-source.json)与
-[batch70来源](../input/batch70-source.json)中按准确JSON位置绑定。
+其真实作者门分别在已发表[batch69来源](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch69-source.json)与
+[batch70来源](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch70-source.json)中按准确JSON位置绑定。
 整理者本轮核对原JSON与已发表carrier一致，并实际读取所选状态和角色字段；
 不声称新FULL整个69/70 source。
 
-旧[RP](../work/root-pair-posterior-budget.md)、[HM](../work/gram-component-second-moment.md)、
-[DC](../work/gram-deletion-covariance-fee.md)的形成缓存比基线发表正文多一个末尾LF；
-精确两侧身份在source记录，不修改任一版本。[PT](../work/original-gram-mass-trace-moments.md)
+旧[RP](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md)、[HM](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-component-second-moment.md)、
+[DC](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-deletion-covariance-fee.md)的形成缓存比基线发表正文多一个末尾LF；
+精确两侧身份在source记录，不修改任一版本。[PT](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-mass-trace-moments.md)
 及其实际接受原字节绑定。DSS只调用有限任意实场协方差定理。
 
 WDM只读参考定位为固定提交
-[9ccfb541中的3.3.9原稿](https://github.com/ACACIA0047/ising-model/blob/9ccfb541d3f8a832137ec1d4a69ba93993e58c77/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-dobrushin-actual-gram-mass-damping.md)，
+[9ccfb541中的3.3.9原稿](https://github.com/TheorySwampland/ising-model/blob/9ccfb541d3f8a832137ec1d4a69ba93993e58c77/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-dobrushin-actual-gram-mass-damping.md)，
 Git blob为13cb564b8b9eac8c31a7a87bb105d0d61d38d56b。仅使用已明示的endpoint
 曲率/Poincaré和原漂移，不采用额外weighted-Dobrushin结论或给peer新增审票，
 不复制修改peer unit。作者旧551稿+完整diff仅证明其实际阅读身份，不列为新数学前提。
@@ -103,8 +103,8 @@ Git blob为13cb564b8b9eac8c31a7a87bb105d0d61d38d56b。仅使用已明示的endpo
 
 ## 5. 发布边界与后续目标
 
-[零票采用核对](../work/review-batch-76.md)完成后交root实际发布。
-[第75批真实回执](../input/batch75-publication-receipt.json)确认提交d1c5ec75581d6f970d027875e89c7f9e01cdb5da，
+[零票采用核对](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-batch-76.md)完成后交root实际发布。
+[第75批真实回执](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch75-publication-receipt.json)确认提交d1c5ec75581d6f970d027875e89c7f9e01cdb5da，
 14件450654 B固定commit raw全等，完成于05:54:45 UTC。
 本批严格14路径=7件原包+前批回执+report/source/采用+3导航，11新、3既有修改；
 1181 blobs/19目录/1200项变为1192 blobs/19目录/1211项，1178旧非导航继承。
@@ -113,4 +113,4 @@ Git blob为13cb564b8b9eac8c31a7a87bb105d0d61d38d56b。仅使用已明示的endpo
 
 原平均正时间对角/两时刻HS控制、原未衰减恢复费用、moving signed Hessian、
 非线性预算、无限组件与完整观察的极限以及原三维非高斯共形全标度极限仍OPEN。
-原始任务要求的完整题面见[problem](../input/problem.md)。
+原始任务要求的完整题面见[problem](../problem.md)。

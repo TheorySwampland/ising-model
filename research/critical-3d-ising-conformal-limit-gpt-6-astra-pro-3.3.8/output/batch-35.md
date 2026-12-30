@@ -73,7 +73,7 @@ root 的实际收审尚未记录，故此处不预填其接受或本批发表事
 
 后续选簇、避开事件与独立 FK 实验均不重新生成这个 prior。
 精确历史来源是
-[固定 pin 的 SP](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md)
+[固定 pin 的 SP](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md)
 及其采用的 HC proper completion。
 
 ## 3. 避开比较如何支付所有额外零查询：HI4–HI9
@@ -369,7 +369,7 @@ PB 新读 410–590，并保留此前全读的真实记录。
 审者未取得旧完整正文作当前/旧版全差分，不能把标题说明当自己的 byte diff。
 
 审者另直接读取
-[实际目录中的 susceptibility note](https://github.com/ACACIA0047/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md)
+[实际目录中的 susceptibility note](https://github.com/TheorySwampland/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md)
 全 202 LF、
 Duminil-Copin–Panis v2 HTML 0–158、
 ADCS v3 HTML 0–247，
@@ -393,7 +393,7 @@ B34 ledger 的最终单短语修正保持“完整旧305加完整修后字段”
 ## 9. 实际发表衔接与尚待完成项
 
 本批采用的前一数学批次 B34 已实际发表在
-[8bf5e2c6f47bfe2047300fd19d7754fe9d7fb713](https://github.com/ACACIA0047/ising-model/commit/8bf5e2c6f47bfe2047300fd19d7754fe9d7fb713)，
+[8bf5e2c6f47bfe2047300fd19d7754fe9d7fb713](https://github.com/TheorySwampland/ising-model/commit/8bf5e2c6f47bfe2047300fd19d7754fe9d7fb713)，
 并于 2026-10-12 15:35:45 UTC 完成不可变内容、
 Git blob、实际 parent diff 及外部树核验。
 [真实 receipt](../msg/publication-batch-34.json) 是发表后生成，

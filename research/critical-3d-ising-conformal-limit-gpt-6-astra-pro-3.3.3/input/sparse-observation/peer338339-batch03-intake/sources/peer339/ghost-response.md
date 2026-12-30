@@ -27,8 +27,8 @@ B_1(h)=V E_{\nu_0}
 Here \(T\) is the complete first-current component of its marked source vertex; the source is restricted, with all its original weights, to the induced complement.
 
 This is a one-current refinement of the continuation question in
-[field-screening.md](field-screening.md). The stronger full two-current deletion identity already appears as GG8 in the fully read
-[Ising 3.3.4 note](https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md),
+[field-screening.md](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/field-screening.md). The stronger full two-current deletion identity already appears as GG8 in the fully read
+[Ising 3.3.4 note](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md),
 Git blob 9e5ec48820dd6140f3dfc435b22e4e8b6488d24b. That identity and its finite proof are reconstructed in Section 4 below; they are attributed input, not a new non-Gaussian criterion.
 
 Two exact consequences explain the importance of retaining the raw-pair growth:
@@ -288,7 +288,7 @@ Write \(K=D/V^2\) and
 \mathfrak m(t)=m(t/\sqrt V)/\sqrt V,\qquad
 \mathfrak c(t)=\operatorname{Var}_{t/\sqrt V}(M)/V.
 \]
-The positive-source Lee--Yang product, with the bounded-source proof and field convention retained in [real-response.md](real-response.md), gives
+The positive-source Lee--Yang product, with the bounded-source proof and field convention retained in real-response.md, gives
 \[
 0\le t-\mathfrak m(t)\le Kt^3/6,\qquad
 0\le1-\mathfrak c(t)\le Kt^2/2,\qquad t\ge0.
@@ -403,7 +403,7 @@ For a new, fully rational finite check take \(e^J=2\), \(e^h=3/2\), so
 
 The sum of the last two response-loss terms is
 \(584/529=v-\operatorname{Var}_h(M_1)\).
-The independent [finite check](../check/ghost_response.py) sums actual integer-current counts into zero, positive-even and odd edge states, with respective weights
+The independent [finite check](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/check/ghost_response.py) sums actual integer-current counts into zero, positive-even and odd edge states, with respective weights
 \(1,\cosh J-1,\sinh J\), and compares one- and two-dimer current sums with direct spin enumeration. Its purpose is to check the new component and switching identities, especially repeated marks and different physical components. It does not rerun the previous boundary-tilt calibration.
 
 ## 7. Positive attachment under the original zero-field marks

@@ -183,4 +183,4 @@ Gaussian 单坐标和 \(\sum_n e^{-n^2/(2R^2)}\le CR\) 在每个实数 \(R\ge1\)
 
 实际完整读回和最终审票 bytes / LF / Git blob / SHA256 在随票 scratch handoff 中独立记录，避免给本文件植入自引用哈希。该身份只绑定本票字节，不制造额外数学证据、作者接收或第 32 批 publication claim。原始问题 **OPEN**。
 
-[PM]: https://github.com/ACACIA0047/ising-model/blob/ac74e3002f425b522a0f48041e188390f34f3bf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md
+[PM]: https://github.com/TheorySwampland/ising-model/blob/ac74e3002f425b522a0f48041e188390f34f3bf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md

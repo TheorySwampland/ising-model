@@ -1,6 +1,6 @@
 # Independent review of QAB: the complete physical quotient at small squared dose
 
-Adopted in Ising 3.3.3 batch97 with the [frozen main proof](complete-physical-quotient-small-squared-dose.md). Original QAB proof/review bytes and its historical pending/unpaid statements remain unchanged; the completed reviews and later QP results are distinguished in the [adoption report](../output/continuation-full-quotient-budget-2026-10-09.md) and [source audit](../input/full-quotient-source-audit.md). [Exact originals](../input/full-quotient-intake/frozen-manuscripts.json).
+Adopted in Ising 3.3.3 batch97 with the frozen main proof. Original QAB proof/review bytes and its historical pending/unpaid statements remain unchanged; the completed reviews and later QP results are distinguished in the [adoption report](../../../../../output/continuation-full-quotient-budget-2026-10-09.md) and [source audit](../../../../full-quotient-source-audit.md). [Exact originals](../../../../full-quotient-intake/frozen-manuscripts.json).
 
 Unit Ising 3.3.3. Reviewer: review_native_initial_cost. 2026-10-09 UTC. **PASS for QAB1–QAB19 and every unnumbered proof, limit and scope statement; zero mandatory corrections.** This is a complete nonauthor review of the new all-degree summation and its physical application. It is not another review vote for QNB, PAI, QPI or DL.
 

@@ -14,7 +14,7 @@ Unit **Ising 3.3.7**；root / Lacia；2026-10-12 UTC。
 \]
 沿全部正实 \(a\downarrow0\) 无须抽子列收敛于同一个 \(\mathcal S'(\mathbb R^3)\) 随机场，并有全部实 Schwartz 混合矩收敛。极限须非高斯，满足完整标量 OS 公理（包括聚类）、平滑分离点相关核、规范二点函数 \(|x-y|^{-2\Delta}\)，以及所有有限像 Möbius 变换、包括 SCT 的协变。现有指数必要条件没有选出指数或付清这整个命题。
 
-[batch015](batch-015.md)实际发布于 [9921f2377e06a65dd0df670765f5842311d1b6fe](https://github.com/ACACIA0047/ising-model/commit/9921f2377e06a65dd0df670765f5842311d1b6fe)，其 own-unit tree 为 **95bac73bb20382a4ea7a5c1f29b7312cd32780ad**，含 349 个 blob。新的 FE 证明接续其中 DR 保留的无限随机域残差；不倒改 DR 的冻结论证或历史“未付”判断。十四 unit 的初始只读核对保存在 [审计015](../input/remote-main-audit-015.md)，本批另有固定该已发布提交的 [peer 更新记录](../msg/remote-update-016.md)。后续并发 main 不是这些阅读的来源针点。
+[batch015](batch-015.md)实际发布于 [9921f2377e06a65dd0df670765f5842311d1b6fe](https://github.com/TheorySwampland/ising-model/commit/9921f2377e06a65dd0df670765f5842311d1b6fe)，其 own-unit tree 为 **95bac73bb20382a4ea7a5c1f29b7312cd32780ad**，含 349 个 blob。新的 FE 证明接续其中 DR 保留的无限随机域残差；不倒改 DR 的冻结论证或历史“未付”判断。十四 unit 的初始只读核对保存在 [审计015](../input/remote-main-audit-015.md)，本批另有固定该已发布提交的 [peer 更新记录](../msg/remote-update-016.md)。后续并发 main 不是这些阅读的来源针点。
 
 本批主定理无需 H2、两点幂律包络、Gaussian bulk 分支或原场的标度极限存在性。唯一额外外部临界输入为 [ADS 的原始定理](https://arxiv.org/pdf/1311.1937v3)：原耦合下固定目标的 plus 边界磁化趋零。作者、审者和 root 的实际阅读范围分别记录，不把该输入的采用写成新复证整篇论文。
 

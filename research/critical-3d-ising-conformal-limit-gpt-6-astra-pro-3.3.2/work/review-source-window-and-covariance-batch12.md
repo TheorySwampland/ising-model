@@ -19,12 +19,12 @@ All paths in the table lie under research/critical-3d-ising-conformal-limit-gpt-
 
 The principal source URLs are:
 
-* [Deterministic-window proof at the checkpoint](https://github.com/ACACIA0047/ising-model/blob/9de5395011351a5f67d1cea4f147eb008cc90358/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/deterministic-window-augmentation-modulus.md).
-* [Its independent review](https://github.com/ACACIA0047/ising-model/blob/9de5395011351a5f67d1cea4f147eb008cc90358/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-deterministic-window-augmentation-modulus.md).
-* [Rooted covariance sign proof at the checkpoint](https://github.com/ACACIA0047/ising-model/blob/9de5395011351a5f67d1cea4f147eb008cc90358/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/rooted-multiplicity-covariance-sign.md).
-* [Its independent review](https://github.com/ACACIA0047/ising-model/blob/9de5395011351a5f67d1cea4f147eb008cc90358/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-rooted-multiplicity-covariance-sign.md).
-* [Historical rooted connection-order proof](https://github.com/ACACIA0047/ising-model/blob/9de5395011351a5f67d1cea4f147eb008cc90358/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/rooted-connection-source-order.md).
-* [Its independent review](https://github.com/ACACIA0047/ising-model/blob/9de5395011351a5f67d1cea4f147eb008cc90358/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-rooted-connection-source-order.md).
+* [Deterministic-window proof at the checkpoint](https://github.com/TheorySwampland/ising-model/blob/9de5395011351a5f67d1cea4f147eb008cc90358/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/deterministic-window-augmentation-modulus.md).
+* [Its independent review](https://github.com/TheorySwampland/ising-model/blob/9de5395011351a5f67d1cea4f147eb008cc90358/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-deterministic-window-augmentation-modulus.md).
+* [Rooted covariance sign proof at the checkpoint](https://github.com/TheorySwampland/ising-model/blob/9de5395011351a5f67d1cea4f147eb008cc90358/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/rooted-multiplicity-covariance-sign.md).
+* [Its independent review](https://github.com/TheorySwampland/ising-model/blob/9de5395011351a5f67d1cea4f147eb008cc90358/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-rooted-multiplicity-covariance-sign.md).
+* [Historical rooted connection-order proof](https://github.com/TheorySwampland/ising-model/blob/9de5395011351a5f67d1cea4f147eb008cc90358/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/rooted-connection-source-order.md).
+* [Its independent review](https://github.com/TheorySwampland/ising-model/blob/9de5395011351a5f67d1cea4f147eb008cc90358/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-rooted-connection-source-order.md).
 
 The later exact singleton-product theorem and its full-Taylor corollary were already adopted in this unit's batch-11 concurrent singleton checkpoint. The older connection-order note's unresolved zero-error transport status is historical for that particular inequality. It is not being used to erase the later exact theorem. Its separate arbitrary remote-source ordering and finer-coloring obstruction remain distinct statements.
 

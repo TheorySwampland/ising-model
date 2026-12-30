@@ -287,9 +287,9 @@ This result concerns whole independent-mask experiments at fixed finite doses. I
 [DSS] supplies the normalized single-pin bound; [HP], [NA] and [NP] supply the original native initial prediction bound; [MNP] supplies its already proved complete Gaussian-native vanishing. [CS] previously gave fixed-constant Gaussian/erasure sandwiches and equality of their unproved large-dose hard gaps. The new ingredient here is the averaged local-bias interpolation paying the same-dose discrepancy, followed by the explicit original rational-mask coupling. No new independent-review vote is assigned to any ancestor.
 
 [DSS]: https://arxiv.org/html/2107.09243v3
-[GN]: https://github.com/ACACIA0047/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-gain-response.md
-[HP]: https://github.com/ACACIA0047/ising-model/blob/140d7bffe8643d9d196b846f1ed2aa037e2b5c74/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md
-[NA]: https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md
-[NP]: https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md
-[MNP]: https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/0a6e28318bba935bfc0a0f2c7211ebf7063d2205
-[CS]: https://github.com/ACACIA0047/ising-model/blob/7375f3d992300d152cd9d1520b876c5309cb0c78/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-channel-sandwich.md
+[GN]: https://github.com/TheorySwampland/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-gain-response.md
+[HP]: https://github.com/TheorySwampland/ising-model/blob/140d7bffe8643d9d196b846f1ed2aa037e2b5c74/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md
+[NA]: https://github.com/TheorySwampland/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md
+[NP]: https://github.com/TheorySwampland/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md
+[MNP]: https://api.github.com/repos/TheorySwampland/ising-model/git/blobs/0a6e28318bba935bfc0a0f2c7211ebf7063d2205
+[CS]: https://github.com/TheorySwampland/ising-model/blob/7375f3d992300d152cd9d1520b876c5309cb0c78/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-channel-sandwich.md

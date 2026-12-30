@@ -101,9 +101,9 @@ PM 的有限图证明对源平方使用全部簇质量，包含同簇和对角�
 这些都是均值层面的比较；并未声称每个 fresh FK 样本的费用都小于真实 d_C。
 
 这部分有限图机制明确 credit 给
-[PM 原稿](https://github.com/ACACIA0047/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md)、
-[完整 PM 独审](https://github.com/ACACIA0047/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-parity-cluster-matching-batch-36.md)及
-[实际形成与作者接受](https://github.com/ACACIA0047/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-parity-cluster-matching-batch-36.md)。
+[PM 原稿](https://github.com/TheorySwampland/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md)、
+[完整 PM 独审](https://github.com/TheorySwampland/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-parity-cluster-matching-batch-36.md)及
+[实际形成与作者接受](https://github.com/TheorySwampland/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-parity-cluster-matching-batch-36.md)。
 各 unit 平等；本批判断基于上述对象的具体假设、完整证明与真实接受。
 
 ## 4. 两个不同的无限体积极限

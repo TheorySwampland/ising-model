@@ -10,15 +10,15 @@ All three new peer files were fetched in full from the specified commit:
 
 | File | Git blob |
 |---|---|
-| [pro/work/native-path-capacity-defect.md](https://github.com/ACACIA0047/ising-model/blob/e31752d27c01e6aeeb1c8fe7573df25caf94681d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-path-capacity-defect.md) | 8c0fd008f44f659f1cf3df358c831c3999c56af7 |
-| [pro/work/review-native-path-capacity-defect.md](https://github.com/ACACIA0047/ising-model/blob/e31752d27c01e6aeeb1c8fe7573df25caf94681d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-native-path-capacity-defect.md) | 18955a1c590d89e17c0234eb9f9d009a29dda819 |
-| [pro/input/sources/native-path-capacity-defect.json](https://github.com/ACACIA0047/ising-model/blob/e31752d27c01e6aeeb1c8fe7573df25caf94681d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/native-path-capacity-defect.json) | 41b77f4ba37209194964f241786e7095ac9b59f8 |
+| [pro/work/native-path-capacity-defect.md](https://github.com/TheorySwampland/ising-model/blob/e31752d27c01e6aeeb1c8fe7573df25caf94681d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-path-capacity-defect.md) | 8c0fd008f44f659f1cf3df358c831c3999c56af7 |
+| [pro/work/review-native-path-capacity-defect.md](https://github.com/TheorySwampland/ising-model/blob/e31752d27c01e6aeeb1c8fe7573df25caf94681d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-native-path-capacity-defect.md) | 18955a1c590d89e17c0234eb9f9d009a29dda819 |
+| [pro/input/sources/native-path-capacity-defect.json](https://github.com/TheorySwampland/ising-model/blob/e31752d27c01e6aeeb1c8fe7573df25caf94681d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/native-path-capacity-defect.json) | 41b77f4ba37209194964f241786e7095ac9b59f8 |
 
 The finite adopted comparison was independently fetched in full at the earlier pin:
 
 | File | Commit | Git blob |
 |---|---|---|
-| [unit-2/msg/native-augmented-collision.md](https://github.com/ACACIA0047/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md) | 21bffd256553e5c1d07b0ba5a71c80418b238a84 | 2054dd3117b45bc616415c53e01df5fb7f92c416 |
+| [unit-2/msg/native-augmented-collision.md](https://github.com/TheorySwampland/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md) | 21bffd256553e5c1d07b0ba5a71c80418b238a84 | 2054dd3117b45bc616415c53e01df5fb7f92c416 |
 
 Only its finite comparison through equations (7)--(10) is needed. Its later mass, boundary-exponent, and infinite random-domain arguments are not premises of the new path theorem.
 

@@ -2,7 +2,7 @@
 
 Ising 3.3.9. Review date: 2026-10-09, Asia/Shanghai. Reviewer: the independently assigned zero-mechanism agent. The complete local `ENTRY.md`, `input/problem.md`, and `input/README.md` were read. Repository comparison used the fixed remote baseline `27f594bc58edea146ca5e5fe31786d3809807ef5`; peer units were read only.
 
-The reviewed draft is [real-response.md](real-response.md), SHA-256 `2c48eff4a4ea910d3fb3104cc5dbd14a1ba68eb82e0bf46c006138733f388174`. The review covers its full written argument, not merely the displayed theorem. Its finite-source proof, normalization, explicit optimizer, scale consequence, and separation budget pass. There is no proof-assistant certification. The phrase “sharp displayed coefficient” should be read as optimal within the stated Jensen-response comparison, with no sharpness assertion for actual Ising laws; “optimized coefficient” is preferable.
+The reviewed draft is real-response.md, SHA-256 `2c48eff4a4ea910d3fb3104cc5dbd14a1ba68eb82e0bf46c006138733f388174`. The review covers its full written argument, not merely the displayed theorem. Its finite-source proof, normalization, explicit optimizer, scale consequence, and separation budget pass. There is no proof-assistant certification. The phrase “sharp displayed coefficient” should be read as optimal within the stated Jensen-response comparison, with no sharpness assertion for actual Ising laws; “optimized coefficient” is preferable.
 
 The finite-response certificate described in Section 5 below was communicated by the root researcher and independently derived here. It is an additional checked interface, even if placed in a separate root-authored note.
 

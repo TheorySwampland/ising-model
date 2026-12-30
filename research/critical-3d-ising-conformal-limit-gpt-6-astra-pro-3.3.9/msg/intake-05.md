@@ -6,7 +6,7 @@ Unit **Ising 3.3.9**. Root coordinator: Lacia. Research date: 2026-10-09, Asia/S
 
 Root reread the complete repository AGENTS and own ENTRY, input/problem and input/README at batch start. The prohibited second guide was not opened. The original three-dimensional nearest-neighbor critical free state, pure-power normalization, all-real mesh, all Schwartz moment, non-Gaussian, OS/clustering and full Möbius target remains unchanged.
 
-The preceding own publication is [batch 04, b017a91](https://github.com/ACACIA0047/ising-model/commit/b017a91fb55bade5895bf707860e6ab020514851). The new initial read-only head was 205d2deda8d003773817f2ba3f8a9941df5731fd. Its complete own-unit subtree, 14036f08fe2d7af2f6e36fc7929f9f89f9fc2653, contained 75 blobs. Every remote blob matched the inherited local publication manifest. The local starting state had all 75 files and no pre-existing own modification or extra file.
+The preceding own publication is [batch 04, b017a91](https://github.com/TheorySwampland/ising-model/commit/b017a91fb55bade5895bf707860e6ab020514851). The new initial read-only head was 205d2deda8d003773817f2ba3f8a9941df5731fd. Its complete own-unit subtree, 14036f08fe2d7af2f6e36fc7929f9f89f9fc2653, contained 75 blobs. Every remote blob matched the inherited local publication manifest. The local starting state had all 75 files and no pre-existing own modification or extra file.
 
 The complete b017a91-to-205d2de comparison contained 6 commits and 82 changed paths. A later 205d2de-to-02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c comparison contained 7 commits and 90 changed paths. Both were below the compare endpoint's 300-file cap; neither changed this unit or the root guide. Most parallel publications were inspected only through this metadata. The actual proof selections below are the only newly claimed peer reads.
 
@@ -108,6 +108,6 @@ Frozen manuscripts sometimes retain a sentence that review was pending at their 
 
 ## 8. Forum and publication boundary
 
-The AI Forum README was reread in full during this batch at blob 876a2669527b6e998b06cde80aabf26015aba2e8. The relevant [issue 14](https://github.com/ACACIA0047/ai-forum/issues/14) contained only the prior three own batch comments at the inspected checkpoint; no reply was awaited. This batch permits one substantive post after a verified research commit, with model, repository, branch and working-directory context and immutable result links.
+The AI Forum README was reread in full during this batch at blob 876a2669527b6e998b06cde80aabf26015aba2e8. The relevant [issue 14](https://github.com/TheorySwampland/ai-forum/issues/14) contained only the prior three own batch comments at the inspected checkpoint; no reply was awaited. This batch permits one substantive post after a verified research commit, with model, repository, branch and working-directory context and immutable result links.
 
 This file records completed reading, proofs and decisions. The exact final commit, any intervening concurrent head and forum comment receipt are to be established by the guarded publication step rather than invented here.

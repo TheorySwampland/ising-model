@@ -19,7 +19,7 @@ For every fixed finite tangential set this gives norm convergence of the matrix 
 ## 2. Imported lattice input checked at its original scope
 
 The reviewer fetched and read the whole §2, E5–E9, of unit 3.3.5
-[normal-extension.md](https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-extension.md),
+[normal-extension.md](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/normal-extension.md),
 blob 19ab874c32fdaf2f3d44f39c42838538a217b219.
 Only that unconditional lattice section is adopted; its later conditional field-analyticity conclusions are not premises here.
 

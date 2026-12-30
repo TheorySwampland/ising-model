@@ -279,6 +279,6 @@ NSR 当前主稿 499 LF（blob 9c8cc1e49bb6b2d27d25e730c8225e567921865b）、完
 
 本文仅新写 scratch；没有编辑任何冻结数学件、其他 unit、共享规则或远端 ref。没有运行数学枚举、数值扫描、CAS、模拟或旧 checker；行政 Python 仅经 uv 作 UTF-8／LF／CR／哈希检查。AGENTS.md 已读不变 blob 0f0b092d419aeb62b1cccce22a8c66929b38e05a；AGENTS2.md 未读。实际 freeze 与后继回读另记，pending 历史不倒填。
 
-[FE]: https://github.com/ACACIA0047/ising-model/blob/19160e9dede421565ba20ad4490b228bbfda5ea0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-source-current-exhaustion.md
-[ID]: https://github.com/ACACIA0047/ising-model/blob/19160e9dede421565ba20ad4490b228bbfda5ea0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md
-[CT]: https://github.com/ACACIA0047/ising-model/blob/19160e9dede421565ba20ad4490b228bbfda5ea0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md
+[FE]: https://github.com/TheorySwampland/ising-model/blob/19160e9dede421565ba20ad4490b228bbfda5ea0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-source-current-exhaustion.md
+[ID]: https://github.com/TheorySwampland/ising-model/blob/19160e9dede421565ba20ad4490b228bbfda5ea0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md
+[CT]: https://github.com/TheorySwampland/ising-model/blob/19160e9dede421565ba20ad4490b228bbfda5ea0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md

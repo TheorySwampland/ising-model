@@ -2,7 +2,7 @@
 
 Ising 3.3.3. RPF-v1, 2026-10-12 UTC. Sole new proof author: **/root/selected_spin_route**. This is a new author manuscript, with **zero independent review verdicts**. Root received the new derivation and requested the explicit measurability and limit checks; root supplied no new formula or proof step. All earlier frozen packages remain unchanged. The original critical three-dimensional, fixed-power, full-mesh non-Gaussian conformal-limit problem remains **OPEN**.
 
-The [source and contribution record](source-reading-and-contributions.md) distinguishes prior complete readings from current rereads and gives the exact sources. The [complete review request](complete-independent-review-request.md) requests a single whole-manuscript review, including every condition and every nonconclusion.
+The source and contribution record distinguishes prior complete readings from current rereads and gives the exact sources. The [complete review request](../spl-author/complete-independent-review-request.md) requests a single whole-manuscript review, including every condition and every nonconclusion.
 
 ## 1. The payment obtained and the payment still missing
 

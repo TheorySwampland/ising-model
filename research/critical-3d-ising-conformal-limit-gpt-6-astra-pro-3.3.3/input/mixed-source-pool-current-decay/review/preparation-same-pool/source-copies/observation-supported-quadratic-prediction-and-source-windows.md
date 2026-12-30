@@ -1,6 +1,6 @@
 # Observation-supported quadratic prediction and nearly complete source windows
 
-Publication navigation: [batch report and post-freeze NC/NQ comparison](../output/continuation-observation-supported-windows-2026-10-09.md) · [complete nonauthor review](review-observation-supported-quadratic-prediction-and-source-windows.md) · [four exact frozen originals](../input/observation-supported-window-intake/frozen-manuscripts.json). Only this navigation was added; frozen author/review text and historical status remain unchanged.
+Publication navigation: [batch report and post-freeze NC/NQ comparison](../../../../../output/continuation-observation-supported-windows-2026-10-09.md) · [complete nonauthor review](review-observation-supported-quadratic-prediction-and-source-windows.md) · [four exact frozen originals](../../../../observation-supported-window-intake/frozen-manuscripts.json). Only this navigation was added; frozen author/review text and historical status remain unchanged.
 
 SWQ-v1. Ising 3.3.3, 2026-10-09 UTC. New author: coordinating /root. This is a new author manuscript requiring complete nonauthor review. No prospective reviewer has received or contributed this new proof. All existing author/reviewer objects, other units and concurrent same-unit streams remain unchanged.
 
@@ -319,9 +319,9 @@ Author self-check reconstructed SWQ1--30 and every unnumbered estimate, includin
 
 Fixed sources (the same exact blobs are also bound at the actual complete published tree of commit 5529b376b2298f489d2c5f0fec5fdd0cb1dcb665):
 
-- [UT](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-enveloped-target-prediction.md)
-- [UT complete review](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-enveloped-target-prediction.md)
-- [WTC](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-tail-posterior-tensors-in-partial-windows.md)
-- [IFP](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/innovation-flow-poincare-and-centered-source-variance.md)
-- [AE](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-even-quadratic-prediction.md)
-- [AE complete review](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-all-strength-even-quadratic-prediction.md)
+- [UT](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-enveloped-target-prediction.md)
+- [UT complete review](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-enveloped-target-prediction.md)
+- [WTC](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-tail-posterior-tensors-in-partial-windows.md)
+- [IFP](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/innovation-flow-poincare-and-centered-source-variance.md)
+- [AE](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-even-quadratic-prediction.md)
+- [AE complete review](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-all-strength-even-quadratic-prediction.md)

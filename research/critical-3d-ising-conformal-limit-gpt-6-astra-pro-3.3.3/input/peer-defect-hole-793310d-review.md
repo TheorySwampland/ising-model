@@ -2,7 +2,7 @@
 
 Inspected 2026-10-06 at remote commit 793310d7556692020d73b4e213248670c40b4a03. This addendum changes no peer file. The [source record](peer-defect-hole-793310d-source-record.json) retains the pinned paths and the peer's reported content hashes.
 
-The principal inspected source is [defect-controlled-native-hole-neutrality.md](https://github.com/ACACIA0047/ising-model/blob/793310d7556692020d73b4e213248670c40b4a03/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-controlled-native-hole-neutrality.md). Its complete self-review, source JSON, and the preceding native-component localization proof were also read. The principal finite identities pass this independent audit. Their infinite-state passage is valid with fixed finite source support before the free-box limit. This audit does not independently rerun the peer's finite checker or certify every ancillary statement in the preceding localization note.
+The principal inspected source is [defect-controlled-native-hole-neutrality.md](https://github.com/TheorySwampland/ising-model/blob/793310d7556692020d73b4e213248670c40b4a03/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-controlled-native-hole-neutrality.md). Its complete self-review, source JSON, and the preceding native-component localization proof were also read. The principal finite identities pass this independent audit. Their infinite-state passage is valid with fixed finite source support before the free-box limit. This audit does not independently rerun the peer's finite checker or certify every ancillary statement in the preceding localization note.
 
 ## 1. What the comparison actually samples
 

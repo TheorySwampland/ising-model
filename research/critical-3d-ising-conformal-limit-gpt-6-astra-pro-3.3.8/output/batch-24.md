@@ -154,7 +154,7 @@ Cauchy–Schwarz 与离散 Gaussian 积分界给 \(C_N(r)\le c_1N^3\)。
 \]
 
 这里 \(\chi_R=\sum_{|z|_\infty\le R}G_c(z)\) 使用原无限态相关函数。
-已完整读取的 [susceptibility 来源](https://github.com/ACACIA0047/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md)
+已完整读取的 [susceptibility 来源](https://github.com/TheorySwampland/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md)
 给 \(cR^{4/3}\le\chi_R\le CR^2\)；NG25–NG30 自含复述其所需推导，
 并明确归属既有结果。作者和审者分别核对
 [Duminil-Copin–Panis v2](https://arxiv.org/html/2404.05700v2)的 MMS、

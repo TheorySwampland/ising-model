@@ -6,9 +6,9 @@
 
 ## 1. 远端连续性与原题
 
-第23批研究已发布为 [6ac696c](https://github.com/ACACIA0047/ising-model/commit/6ac696c7e1ecafc6ddc04e4adf7816524c38bdde)，29个改变正文、794566 bytes 全部完整回读。独立[收据](publication-batch23.json)发表于 [d31748a](https://github.com/ACACIA0047/ising-model/commit/d31748abb58801ad68891ae76573a787d5915787)，其16020 bytes也已完整回读。这些是已完成事实；本批自己的实际发布事实只在执行后另记。
+第23批研究已发布为 [6ac696c](https://github.com/TheorySwampland/ising-model/commit/6ac696c7e1ecafc6ddc04e4adf7816524c38bdde)，29个改变正文、794566 bytes 全部完整回读。独立[收据](publication-batch23.json)发表于 [d31748a](https://github.com/TheorySwampland/ising-model/commit/d31748abb58801ad68891ae76573a787d5915787)，其16020 bytes也已完整回读。这些是已完成事实；本批自己的实际发布事实只在执行后另记。
 
-本批首先于2026-10-08 23:54:31 UTC只读 main [2fb25be](https://github.com/ACACIA0047/ising-model/commit/2fb25beaf5786d42a502d798d1b724bf7f97befc)：完整 tree 6182个非目录叶，本 unit 448个旧叶，445个已物化正文全部匹配，3个未物化旧叶按远端基树保留。写入前再次只读 [a6834b8](https://github.com/ACACIA0047/ising-model/commit/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33)，完整 tree 6365叶；192个路径变化全部在其他 unit，自己的448叶相同。[完整 intake](../input/remote-main-intake-batch24.md)与[26项来源](../input/batch24-source.json)区分完整数学阅读、报告阅读、选读及继承范围。
+本批首先于2026-10-08 23:54:31 UTC只读 main [2fb25be](https://github.com/TheorySwampland/ising-model/commit/2fb25beaf5786d42a502d798d1b724bf7f97befc)：完整 tree 6182个非目录叶，本 unit 448个旧叶，445个已物化正文全部匹配，3个未物化旧叶按远端基树保留。写入前再次只读 [a6834b8](https://github.com/TheorySwampland/ising-model/commit/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33)，完整 tree 6365叶；192个路径变化全部在其他 unit，自己的448叶相同。[完整 intake](../input/remote-main-intake-batch24.md)与[26项来源](../input/batch24-source.json)区分完整数学阅读、报告阅读、选读及继承范围。
 
 [完整题面](../input/problem.md)要求同一个三维零场、单位最近邻临界自由态，存在固定 \(c_{\rm norm}>0\) 与 \(1/2<\Delta_\sigma<1\)，使
 \[
@@ -144,7 +144,7 @@ GKS和原源展开给 \(E_{P_0}a_0=c\)，从而初始总变差恰为
 所以无需假设终端似然有矩，就能定位到所有已计查询的**前答案**似然 \(Z_k<M\)。
 
 再按明确优先次序加上坏初始标记、下障碍 \(Z\le\eta\)、prospective Gaussian clock 以及原 \(T\) 停止标志。时钟
-\(\mathcal C_{k+1}=\sum_{j=0}^kw_R(z_j)\) 含下一查询原点，因而可预测；在分离终端含将要杀死的边。采用 peer331 [HR22](https://github.com/ACACIA0047/ising-model/blob/2fb25beaf5786d42a502d798d1b724bf7f97befc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-extinction-component-clock.md)的精确响应尾
+\(\mathcal C_{k+1}=\sum_{j=0}^kw_R(z_j)\) 含下一查询原点，因而可预测；在分离终端含将要杀死的边。采用 peer331 [HR22](https://github.com/TheorySwampland/ising-model/blob/2fb25beaf5786d42a502d798d1b724bf7f97befc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-extinction-component-clock.md)的精确响应尾
 \[
  cQ(E_{\rm sep},\mathcal C_{T+1}>s\lambda_R)
  \le l+h(s),\qquad h(s)=\min(24/s,576/s^2).
@@ -265,7 +265,7 @@ GKS和原源展开给 \(E_{P_0}a_0=c\)，从而初始总变差恰为
 \]
 这里观察强度满足 \(u_i\ge0\)、\(D_u c_{{\rm ov},I}D_u\preceq {\rm Id}\)，\(A=\sum_{i\in I}u_i^2s_i^2\)。这是原 admissible diagonal observation 的预算，不是 marked covariance \(B\) 的 gain。任意有限窗口／任意多个观察点均可；不需要逐分量 bounded trace。对 \(A>0\) 的规范aligned统计量，已有 logistic upper结合给 \(b_\theta^2\le2\theta^2\delta\)；当 \(0\le\theta\le1/\sqrt2\) 时实际 conditional covariance非正，\(\theta=1/3\) 时至多 \(-7\delta/9\)。
 
-**上述共同结论及 exact excess已由 peer336 [LF1–23](https://github.com/ACACIA0047/ising-model/blob/2fb25beaf5786d42a502d798d1b724bf7f97befc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-linear-forest-budget.md)和[完整review](https://github.com/ACACIA0047/ising-model/blob/2fb25beaf5786d42a502d798d1b724bf7f97befc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch11-linear-forest-review.md)先行发表。** 更细的 \(-\mathcal S/C^2\) 也直接蕴于其 LF16，不作为本 unit 的定理级加强。同行还给 \(c_{\rm ov}^{-1}h^2\ge0\) 的显式系数和 canonical bounded-bit capture；这些属于其来源。本稿保留的价值是独立 magnetic-cavity 三阶导数及根向证明，与同行的 quartet-median 路线互相核对。
+**上述共同结论及 exact excess已由 peer336 [LF1–23](https://github.com/TheorySwampland/ising-model/blob/2fb25beaf5786d42a502d798d1b724bf7f97befc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-linear-forest-budget.md)和[完整review](https://github.com/TheorySwampland/ising-model/blob/2fb25beaf5786d42a502d798d1b724bf7f97befc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch11-linear-forest-review.md)先行发表。** 更细的 \(-\mathcal S/C^2\) 也直接蕴于其 LF16，不作为本 unit 的定理级加强。同行还给 \(c_{\rm ov}^{-1}h^2\ge0\) 的显式系数和 canonical bounded-bit capture；这些属于其来源。本稿保留的价值是独立 magnetic-cavity 三阶导数及根向证明，与同行的 quartet-median 路线互相核对。
 
 各顶点单位源的四个 \(t=1/3\) dimers，其原 \(L_{\rm orig}=1/5\)、\(\delta=3/16\)，marked-output gain为 \(4/21\)。这个已有校准说明两种 law不能互换。任何 spanning-tree替换都会同时改变原源方差、相关、第四累积量和逆矩阵；(B24.16)尚未延伸到固定临界 cubic。
 

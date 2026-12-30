@@ -1,6 +1,6 @@
 # 第二十一批：四异源连接的直接增长下界
 
-**Ising 3.3.9；2026-10-12 UTC。** 接续 [第二十批](batch-20.md)，其发布提交为 [e20a83bc](https://github.com/ACACIA0047/ising-model/commit/e20a83bce859ae5f700cf39fd66c99092a9c25fd)。本批完整原作是 [SSG1–SSG28](../work/source-split-contact-growth.md)，配套 [指定非作者完整审查](../work/source-split-contact-growth-review.md) 与 [实际作者接收](../work/source-split-contact-growth-acceptance.md)。实际采用身份与字节见 [source-21.json](../input/source-21.json)。
+**Ising 3.3.9；2026-10-12 UTC。** 接续 [第二十批](batch-20.md)，其发布提交为 [e20a83bc](https://github.com/TheorySwampland/ising-model/commit/e20a83bce859ae5f700cf39fd66c99092a9c25fd)。本批完整原作是 [SSG1–SSG28](../work/source-split-contact-growth.md)，配套 [指定非作者完整审查](../work/source-split-contact-growth-review.md) 与 [实际作者接收](../work/source-split-contact-growth-acceptance.md)。实际采用身份与字节见 [source-21.json](../input/source-21.json)。
 
 全部 SSG1–SSG28 已获指定非作者全文审查 PASS，实际作者已全文接收，无数学修订。**原三维临界非高斯共形标度极限仍为 OPEN，未被否定。** 本批把已有的二源真实连接转成四个不同物理源的真实单流连接，并在原磁响应 law 内重新计算全部权重。四异源项得到与先前重复根项相同的增长因子；六个两两距离同时超过一个增长的对数晶格半径后，仍有显式增长下界。所选子事件同时具有趋零上界，因而没有得到非消失四点振幅。
 

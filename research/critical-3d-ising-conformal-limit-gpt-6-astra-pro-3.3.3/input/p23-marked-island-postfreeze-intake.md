@@ -61,7 +61,7 @@ The unclosed interface is a scale-uniform bound for the original history's respo
 
 Only new orphan blobs are saved for this checkpoint. All peer paths, existing XC author/review artifacts, other frozen objects, trees, refs and Forum remain unchanged.
 
-[ME]: https://github.com/ACACIA0047/ising-model/blob/ab21816fcb5a6f2c9b21cb491057806e7345d060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-marked-extinction-localization.md
-[FI]: https://github.com/ACACIA0047/ising-model/blob/ab21816fcb5a6f2c9b21cb491057806e7345d060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-finite-island-retention.md
-[P23R]: https://github.com/ACACIA0047/ising-model/blob/ab21816fcb5a6f2c9b21cb491057806e7345d060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p23-marked-island.md
-[P23F]: https://github.com/ACACIA0047/ising-model/blob/ab21816fcb5a6f2c9b21cb491057806e7345d060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/continuation-frontier-p23-2026-10-08.md
+[ME]: https://github.com/TheorySwampland/ising-model/blob/ab21816fcb5a6f2c9b21cb491057806e7345d060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-marked-extinction-localization.md
+[FI]: https://github.com/TheorySwampland/ising-model/blob/ab21816fcb5a6f2c9b21cb491057806e7345d060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-finite-island-retention.md
+[P23R]: https://github.com/TheorySwampland/ising-model/blob/ab21816fcb5a6f2c9b21cb491057806e7345d060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p23-marked-island.md
+[P23F]: https://github.com/TheorySwampland/ising-model/blob/ab21816fcb5a6f2c9b21cb491057806e7345d060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/continuation-frontier-p23-2026-10-08.md

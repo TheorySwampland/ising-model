@@ -12,17 +12,17 @@
 
 ## 2. 实际冻结包与接收
 
-原七件共 **65047 B / 1612 LF**，按原字节复制至work。[来源](../input/batch74-source.json)记录真实原件、外门及发表路径；[采用核对](../work/review-batch-74.md)新增0票。
+原七件共 **65047 B / 1612 LF**，按原字节复制至work。[来源](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch74-source.json)记录真实原件、外门及发表路径；[采用核对](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-batch-74.md)新增0票。
 
 | 文件 | Bytes | LF |
 |---|---:|---:|
-| [one-vertex-gluing-original-cubic-closure.md](../work/one-vertex-gluing-original-cubic-closure.md) | 13334 | 338 |
-| [one-vertex-gluing-original-cubic-closure-source.json](../work/one-vertex-gluing-original-cubic-closure-source.json) | 19376 | 564 |
-| [one-vertex-gluing-original-cubic-closure-author-freeze.json](../work/one-vertex-gluing-original-cubic-closure-author-freeze.json) | 1805 | 50 |
-| [review-one-vertex-gluing-original-cubic-closure.md](../work/review-one-vertex-gluing-original-cubic-closure.md) | 10591 | 183 |
-| [review-one-vertex-gluing-original-cubic-closure-evidence.json](../work/review-one-vertex-gluing-original-cubic-closure-evidence.json) | 8123 | 231 |
-| [one-vertex-gluing-original-cubic-closure-author-acceptance.md](../work/one-vertex-gluing-original-cubic-closure-author-acceptance.md) | 4566 | 62 |
-| [one-vertex-gluing-original-cubic-closure-author-acceptance-evidence.json](../work/one-vertex-gluing-original-cubic-closure-author-acceptance-evidence.json) | 7252 | 184 |
+| [one-vertex-gluing-original-cubic-closure.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/one-vertex-gluing-original-cubic-closure.md) | 13334 | 338 |
+| [one-vertex-gluing-original-cubic-closure-source.json](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/one-vertex-gluing-original-cubic-closure-source.json) | 19376 | 564 |
+| [one-vertex-gluing-original-cubic-closure-author-freeze.json](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/one-vertex-gluing-original-cubic-closure-author-freeze.json) | 1805 | 50 |
+| [review-one-vertex-gluing-original-cubic-closure.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-one-vertex-gluing-original-cubic-closure.md) | 10591 | 183 |
+| [review-one-vertex-gluing-original-cubic-closure-evidence.json](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-one-vertex-gluing-original-cubic-closure-evidence.json) | 8123 | 231 |
+| [one-vertex-gluing-original-cubic-closure-author-acceptance.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/one-vertex-gluing-original-cubic-closure-author-acceptance.md) | 4566 | 62 |
+| [one-vertex-gluing-original-cubic-closure-author-acceptance-evidence.json](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/one-vertex-gluing-original-cubic-closure-author-acceptance-evidence.json) | 7252 | 184 |
 
 作者三件最终实际FULL为main338（53d829）、source564两段（cee35c/064398）、freeze50（958df7）；形成门98保存后实际FULL2e740f至05:04:50 UTC。审者实际FULL主稿338（edf4fb）、source564（903c12/95c8e6）、freeze50和形成门98（95c8e6），并逐步手核全部有限论证。独审MD183/EV231最终FULL43f447至05:25:38，独立审者门191保存后FULL3d6b38至05:26:23，原三件未改。root接受MD62/EV184最终FULL9ef5fe，无后改；作者门179于05:31:34保存后实际FULL8059fa。本人发表准备实际FULL接受62、EV184、门179为276a33至05:32:11。
 
@@ -103,7 +103,7 @@ F_kE_{Q_k}[M_D^3+3M_D\tau_D+2J_D]
 
 ## 5. 直接来源、归属和未付边界
 
-数学前提仅为已接受[CDF](../work/original-current-cubic-deletion-and-forest.md)与[RSC2](../work/repeated-slot-deletion-covariance-cubic-six.md)：前者提供原law、命中及CF19–21，后者提供重复源同列均值和符号。原七件各映射至work同名精确副本；其真实作者门的必要原字段和七节点已在batch72-source的dependency_actual_gates中精确保留，此处只是行政载体，不采用PLC结论作前提。
+数学前提仅为已接受[CDF](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-current-cubic-deletion-and-forest.md)与[RSC2](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/repeated-slot-deletion-covariance-cubic-six.md)：前者提供原law、命中及CF19–21，后者提供重复源同列均值和符号。原七件各映射至work同名精确副本；其真实作者门的必要原字段和七节点已在batch72-source的dependency_actual_gates中精确保留，此处只是行政载体，不采用PLC结论作前提。
 
 本批来源只核18直接对象、14原节点及必要外门，不递归祖先。AGENTS与problem形成缓存比canonical各多一个末尾LF，分别绑定，均未修改。OG三真实外门按各自身份嵌入来源；原scratch路径只标识形成文件，不自动成为发表链接。新主贡献是一般单点附着块的核心及跨根精确分解与全率图性质闭包。
 
@@ -111,6 +111,6 @@ F_kE_{Q_k}[M_D^3+3M_D\tau_D+2J_D]
 
 ## 6. 自然发表状态
 
-直接前批73实际提交 **1278e93056b733b41e3c0c7e06955df3e2e95f46**；[实际回执](../input/batch73-publication-receipt.json)记录14件 **438533 B** 固定commit raw至 **2026-10-13 05:27:52 UTC** 全等。本批使用其实际未截断基线。
+直接前批73实际提交 **1278e93056b733b41e3c0c7e06955df3e2e95f46**；[实际回执](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch73-publication-receipt.json)记录14件 **438533 B** 固定commit raw至 **2026-10-13 05:27:52 UTC** 全等。本批使用其实际未截断基线。
 
 本批严格 **14路径=原七件+73回执+报告/source/采用核对+三导航**，11新文件、3既有导航；own树 **1159 blobs/19目录/1178项 → 1170 blobs/19目录/1189项**，1156旧非导航继承。三导航仅增加本批并将73当前标题标为历史。其他unit、共享根项及旧树路径由root在最新main中保留；后续实际非force提交与固定commit raw核验另立真实回执，不预签。

@@ -15,7 +15,7 @@ C=\mathbb EX^2,\quad q_x=\sigma_x\tau_x,
 \tag{GA1}
 \]
 
-The allocation law is \(\mu\). Retain the original hidden-mark source densities from the independently reviewed [query-bridge.md](query-bridge.md):
+The allocation law is \(\mu\). Retain the original hidden-mark source densities from the independently reviewed [query-bridge.md](../../../../allocation-variance/mp/author/sources/query-bridge.md):
 
 \[
 f=\frac{2}{C}\mathbb E\!\left[\left(\frac{X+X'}2\right)^2\middle|q\right],\quad
@@ -281,7 +281,7 @@ h=\frac{T_4-376T_2+11904Z_*}{(64)_4 Z_*}.
 \tag{GA23}
 \]
 
-The attached [exact integer certificate](../check/gaussian_allocation_certificate.py) checks the two strict rational inequalities
+The attached [exact integer certificate](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/gaussian_allocation_certificate.py) checks the two strict rational inequalities
 
 \[
 0\leq g<\frac{13}{100},\qquad h>\frac4{125}>0.
@@ -333,7 +333,7 @@ Gaussian fields \(z_i\) have both signs, so its vertical couplings are not all f
 
 ## 7. Actual critical and summable-source scope
 
-For the actual critical free state on \(\mathbb Z^3\), retain the independently reviewed complete-allocation definitions and source factorization from [query-bridge.md](query-bridge.md), including its finite boundary exploration and full-allocation disintegration. Fix a nonzero finite source and a finite observation set \(I\). Then \(f,g,m,r\) are bounded actual allocation observables, with the monotone versions supplied by the free induced-domain construction. The actual allocation is FKG, and finite external-field tilts preserve that property by finite-cylinder approximation. Equations (GA5)–(GA14) apply directly to this actual law with finite-dimensional noise. They do not require passing a quenched posterior through a thermodynamic limit.
+For the actual critical free state on \(\mathbb Z^3\), retain the independently reviewed complete-allocation definitions and source factorization from [query-bridge.md](../../../../allocation-variance/mp/author/sources/query-bridge.md), including its finite boundary exploration and full-allocation disintegration. Fix a nonzero finite source and a finite observation set \(I\). Then \(f,g,m,r\) are bounded actual allocation observables, with the monotone versions supplied by the free induced-domain construction. The actual allocation is FKG, and finite external-field tilts preserve that property by finite-cylinder approximation. Equations (GA5)–(GA14) apply directly to this actual law with finite-dimensional noise. They do not require passing a quenched posterior through a thermodynamic limit.
 
 The initial identities (GA16) are ordinary original-spin moment identities and pass to the actual critical state. GKS and the repeated-label four-point bound pass from finite free boxes. Thus (GA17)–(GA20) hold for each such fixed experiment with the actual critical \(G,C,a_i\). No conclusion about the missing averaged kernel estimate is obtained by this passage.
 
@@ -352,7 +352,7 @@ This section was added after the initial GA1–GA26 mathematical freeze. It give
 
 Thus the average operator bound always holds under (GA15), including in the K64 example. That example rejects the pathwise bound only.
 
-Now use the original unforced allocation source \(\mu^m=m\mu\), with the unchanged Gaussian observation mechanism. At a fixed finite or summable nonzero source, \(m\geq \sum_xw_x^2/C>0\). For both the finite and actual critical laws, the reviewed source projection [current-fk-completion.md](current-fk-completion.md), (F10), and [fk-source-information-sharpening.md](fk-source-information-sharpening.md), (FI11), give \(m=\mathbb E_{\mathcal B}(\rho\mid q)\), where \(\rho=C^{-1}\sum_D(\sum_{x\in D}w_x)^2\geq C^{-1}\sum_xw_x^2\). This proves the lower bound using the actual conditional source moment, without a new full-spin disintegration claim. The same lower bound holds for \(m_t\). Consequently the source posterior is precisely \(m(q)\mu_t(dq)/m_t\). Define
+Now use the original unforced allocation source \(\mu^m=m\mu\), with the unchanged Gaussian observation mechanism. At a fixed finite or summable nonzero source, \(m\geq \sum_xw_x^2/C>0\). For both the finite and actual critical laws, the reviewed source projection current-fk-completion.md, (F10), and fk-source-information-sharpening.md, (FI11), give \(m=\mathbb E_{\mathcal B}(\rho\mid q)\), where \(\rho=C^{-1}\sum_D(\sum_{x\in D}w_x)^2\geq C^{-1}\sum_xw_x^2\). This proves the lower bound using the actual conditional source moment, without a new full-spin disintegration claim. The same lower bound holds for \(m_t\). Consequently the source posterior is precisely \(m(q)\mu_t(dq)/m_t\). Define
 
 \[
 z_t^m=\mathbb E_m(Z\mid\mathcal F_t),\qquad
@@ -399,8 +399,8 @@ Completed: the actual Gaussian posterior kernel; signed physical-deficit derivat
 
 ## Review status and revision history
 
-The endpoint contributor's [complete nonparticipant review](../msg/gaussian-allocation-observation-review.md) passed GA1–GA26 at the initial mathematical freeze `e201ad1fc74893c7918eb75619d2f9f9a3354df56ad115fd4e7cff3c80b61838`, including the actual critical and fixed summable-source scopes, direct primary-source scope checks, and an independent reconstruction and replay of the exact 65-term certificate. No mathematical correction to that version was requested.
+The endpoint contributor's [complete nonparticipant review](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/gaussian-allocation-observation-review.md) passed GA1–GA26 at the initial mathematical freeze `e201ad1fc74893c7918eb75619d2f9f9a3354df56ad115fd4e7cff3c80b61838`, including the actual critical and fixed summable-source scopes, direct primary-source scope checks, and an independent reconstruction and replay of the exact 65-term certificate. No mathematical correction to that version was requested.
 
 The coordinator then requested preservation of the newly developed source-weighted identities in the same natural batch. Section 8, GA27–GA29, was added while the old provenance heading was renumbered. The first revision-2 submission was `f5198b0f75390caa60612747909e62083e688eb764f05501004f209b9cc7ce85`. The incremental reviewer requested only that the positive diagonal lower bound cite the already reviewed actual source projection, avoiding wording that could suggest a new full-spin disintegration assertion. After that scope clarification the mathematical freeze was `4fc139aea1b90ba9c63be8d16ec50f8a4d90d1d2a9a3db1573e5279b186c8d3f`.
 
-The same reviewer independently checked all of the new section and verified mechanically that deleting it and restoring the provenance heading recovers the initial mathematical file exactly. Verdict: **PASS** for GA1–GA29. The [strict mathematical revision patch](../msg/gaussian-allocation-v2.patch), SHA-256 `e0db3ddd5990442c5a6f43b34a20747b284d20c5d1e45a30c1599582784cd346`, preserves this change. The incremental check is completion of one nonparticipant review, not a second independent review of the original material. Later header and closing review edits are metadata only.
+The same reviewer independently checked all of the new section and verified mechanically that deleting it and restoring the provenance heading recovers the initial mathematical file exactly. Verdict: **PASS** for GA1–GA29. The [strict mathematical revision patch](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/gaussian-allocation-v2.patch), SHA-256 `e0db3ddd5990442c5a6f43b34a20747b284d20c5d1e45a30c1599582784cd346`, preserves this change. The incremental check is completion of one nonparticipant review, not a second independent review of the original material. Later header and closing review edits are metadata only.

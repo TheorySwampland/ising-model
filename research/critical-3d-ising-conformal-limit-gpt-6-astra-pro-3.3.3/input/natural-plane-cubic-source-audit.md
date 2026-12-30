@@ -55,9 +55,9 @@ root 完整读取两份新数学正文及七份元数据：作者元数据 688 L
 
 | 冻结审稿简写 | 原 LF → 发布 LF | 精确所指 |
 | --- | --- | --- |
-| PH11 | 90 → 92 | [PH 原稿](https://github.com/ACACIA0047/ising-model/blob/ab21816fcb5a6f2c9b21cb491057806e7345d060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/plane-heavy-source-and-hermite-obstruction.md)公式 PH11：四槽 \(1/17\) |
-| VPR15 | 90 → 92 | [VPR 发布稿](https://github.com/ACACIA0047/ising-model/blob/ab21816fcb5a6f2c9b21cb491057806e7345d060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-plane-deletion-resolvent-and-actual-output.md)公式 VPR15：完整辅助源四阶预算 |
-| DE18 | 94 → 96 | [DE 原稿](https://github.com/ACACIA0047/ising-model/blob/f93465ecf39d2ed5e3d463e269f907ab161a1e03/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/deletion-energy-response.md)公式 DE18：三对物理标签的 minimum 界 |
+| PH11 | 90 → 92 | [PH 原稿](https://github.com/TheorySwampland/ising-model/blob/ab21816fcb5a6f2c9b21cb491057806e7345d060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/plane-heavy-source-and-hermite-obstruction.md)公式 PH11：四槽 \(1/17\) |
+| VPR15 | 90 → 92 | [VPR 发布稿](https://github.com/TheorySwampland/ising-model/blob/ab21816fcb5a6f2c9b21cb491057806e7345d060/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/natural-plane-deletion-resolvent-and-actual-output.md)公式 VPR15：完整辅助源四阶预算 |
+| DE18 | 94 → 96 | [DE 原稿](https://github.com/TheorySwampland/ising-model/blob/f93465ecf39d2ed5e3d463e269f907ab161a1e03/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/deletion-energy-response.md)公式 DE18：三对物理标签的 minimum 界 |
 
 自动引用检查只对这三个原串、原 hash、原 LF、精确一次出现及发布 LF 作严格保留例外；不允许任意未定义引用。原 VPR 的 FP 公式号更正按第83批已发布映射保留，不重写该旧稿。
 

@@ -6,7 +6,7 @@ Own unit **Ising3.3.7**; root / Lacia. This is a read-only intake of another equ
 
 The intake is pinned to commit **6e8d611d948f763d39df4cc336813ea020f6e668**, which subsequently became the actual parent of own020. It is not asserted to remain the latest remote main or to be the future021 publication parent. The fetched unit3.3.6 recursive tree was **4ab023d6a5fe2dca1e104533da129a949164ea13**, with `truncated=false`.
 
-Root actually read the complete returned [batch31 report](https://github.com/ACACIA0047/ising-model/blob/6e8d611d948f763d39df4cc336813ea020f6e668/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-31.md), blob **d457120ffa20020cb98c27285a1f679f4b70810e**. Root did **not** newly read the complete four mathematical bodies or their complete review/acceptance files. Their reported theorems, identities, reviews and acceptances below are therefore attributed to that report. They are not root review votes and are not adopted as premises of FQE, CWR or MSC in own021.
+Root actually read the complete returned [batch31 report](https://github.com/TheorySwampland/ising-model/blob/6e8d611d948f763d39df4cc336813ea020f6e668/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-31.md), blob **d457120ffa20020cb98c27285a1f679f4b70810e**. Root did **not** newly read the complete four mathematical bodies or their complete review/acceptance files. Their reported theorems, identities, reviews and acceptances below are therefore attributed to that report. They are not root review votes and are not adopted as premises of FQE, CWR or MSC in own021.
 
 The report identifies these four bodies:
 

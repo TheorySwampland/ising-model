@@ -445,5 +445,5 @@ DSS 的直接原始来源为 [arXiv:2107.09243v3](https://arxiv.org/html/2107.09
 
 Forum #12 评论 `6059103301` 已全文阅读，NG 部分经正文核对后采用；同条评论中的 vacancy 部分不作本稿证明输入。额外缓存的 peer conditioned-hit-Hilbert 正文只读 1–140 行、posterior-covariance-deletion-drift 只筛查标题和公式标签，均未采用为前提。所有主来源、这些未采用阅读及实际执行的精确身份见 accompanying JSON；没有把缓存成功当成全文阅读。
 
-[NG]: https://github.com/ACACIA0047/ising-model/blob/7404060d9785cf63ea89bda20f6b87b621e46131/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-native-prediction-gain.md
-[NGR]: https://github.com/ACACIA0047/ising-model/blob/7404060d9785cf63ea89bda20f6b87b621e46131/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-quadratic-native-prediction-gain.md
+[NG]: https://github.com/TheorySwampland/ising-model/blob/7404060d9785cf63ea89bda20f6b87b621e46131/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-native-prediction-gain.md
+[NGR]: https://github.com/TheorySwampland/ising-model/blob/7404060d9785cf63ea89bda20f6b87b621e46131/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-quadratic-native-prediction-gain.md

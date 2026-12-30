@@ -1,6 +1,6 @@
 # The actual color law after the complete FK edges are observed
 
-Unit: Ising 3.3.6. Author: energy-bridge contributor. Research date: 2026-10-09. This manuscript keeps the base and original-source laws of [current-fk-completion.md](current-fk-completion.md), with the sharper full-output bounds of [fk-source-information-sharpening.md](fk-source-information-sharpening.md). No existing frozen manuscript is changed.
+Unit: Ising 3.3.6. Author: energy-bridge contributor. Research date: 2026-10-09. This manuscript keeps the base and original-source laws of current-fk-completion.md, with the sharper full-output bounds of fk-source-information-sharpening.md. No existing frozen manuscript is changed.
 
 **Result.** Conditional on the entire finite FK edge graph \(\Omega\), its component colors have an exact zero-field **antiferromagnetic** Ising law on the graph obtained by contraction. The coupling between distinct components is the sum of their original intervening ferromagnetic couplings, with a minus sign in the conditional exponent. Colors are generally dependent, and contraction of a bipartite graph can produce frustrated odd cycles. The original unforced source density \(\rho\) depends only on \(\Omega\), so it leaves this complete conditional color law unchanged.
 
@@ -208,7 +208,7 @@ Both conditional second moments are \(C\rho(\omega)\). The original replicas are
 
 Equivalently, the squared fields acquire a negative **averaged** conditional covariance when the FK geometry is observed; this cancels the variance of their common conditional mean. The weighted sum on the right is nonpositive only after averaging over the actual edge law. The path example above makes it positive on an individual record, so (QC14) cannot be used by discarding a presumed fixed sign term by term.
 
-The fuller fourth-moment geometry, including \(\delta=\mathbb E\eta^2-\operatorname{Var}\rho\) and the equal odd/even conditional increment, is developed in [fk-fourth-geometry.md](fk-fourth-geometry.md). Both contributors independently derived the overlapping identities before exchanging formulas; this is development overlap, not an independent review. Only the quotient-correlation form (QC14) is used here.
+The fuller fourth-moment geometry, including \(\delta=\mathbb E\eta^2-\operatorname{Var}\rho\) and the equal odd/even conditional increment, is developed in fk-fourth-geometry.md. Both contributors independently derived the overlapping identities before exchanging formulas; this is development overlap, not an independent review. Only the quotient-correlation form (QC14) is used here.
 
 ## 6. The actual critical conditional kernel
 
@@ -286,6 +286,6 @@ A useful further bound must use the **actual** spatially distributed FK componen
 
 ## Review status
 
-The [complete nonparticipant review by root](../msg/fk-quotient-color-review.md) passed QC1–QC18, including every finite normalization, the source kernels, analytic sign examples, signed covariance identity, actual critical finite-block disintegration, and fixed summable-source passage. No mathematical correction was required. The sole requested terminology clarification after QC10 specifies that \(a_D/\rho\) selects the blue component containing the original marks, while the original current component \(K\subseteq D\) may be smaller. The clarified mathematical freeze is SHA256 `9d94caf4b1cf91d568401480dd1c899226429aca8a0f1683efc03bed6adb5197`; only this closing review-status paragraph changed subsequently.
+The [complete nonparticipant review by root](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/fk-quotient-color-review.md) passed QC1–QC18, including every finite normalization, the source kernels, analytic sign examples, signed covariance identity, actual critical finite-block disintegration, and fixed summable-source passage. No mathematical correction was required. The sole requested terminology clarification after QC10 specifies that \(a_D/\rho\) selects the blue component containing the original marks, while the original current component \(K\subseteq D\) may be smaller. The clarified mathematical freeze is SHA256 `9d94caf4b1cf91d568401480dd1c899226429aca8a0f1683efc03bed6adb5197`; only this closing review-status paragraph changed subsequently.
 
 Query-bridge's independent discovery and subsequent coordination concerning the quotient and fourth-moment identities are disclosed development contributions, not a review of this manuscript. Root's classical CMR source pointer and separate red-refinement development are also disclosed in the review. Neither is counted as a second independent invention of the classical representation. No numerical verification was needed.

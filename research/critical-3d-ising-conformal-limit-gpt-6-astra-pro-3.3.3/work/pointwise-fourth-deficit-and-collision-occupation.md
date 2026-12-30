@@ -213,7 +213,7 @@ OI12 的占据概率与 OI14 的单标记概率不同；\(q_R\) 是三次源收�
 
 ## 7. 来源交集与剩余边界
 
-直接输入为 peer 3.3.2 的 [SX1–15](https://github.com/ACACIA0047/ising-model/blob/4bfe526073b4ebd0e62311300de114f03e05a41a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-self-source-mass-budget.md)：原全标签固定-\(R\) law、非负四核、正锥 Minkowski、实际 occupation 常数 1 与 4、整数 cube 铺砌、全空间 potential 与固定倍数 susceptibility。其 canonical 作者 295 LF 与[完整审稿 250 LF](https://github.com/ACACIA0047/ising-model/blob/4bfe526073b4ebd0e62311300de114f03e05a41a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-schwartz-self-source-mass-budget.md) 在此次 continuation 均全文重读；原主证明和本次三线性比较也分别重构。本文未复述为一次新的祖先 primary 全文审计；精确来源和既有读取深度在 ledger 保留。
+直接输入为 peer 3.3.2 的 [SX1–15](https://github.com/TheorySwampland/ising-model/blob/4bfe526073b4ebd0e62311300de114f03e05a41a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-self-source-mass-budget.md)：原全标签固定-\(R\) law、非负四核、正锥 Minkowski、实际 occupation 常数 1 与 4、整数 cube 铺砌、全空间 potential 与固定倍数 susceptibility。其 canonical 作者 295 LF 与[完整审稿 250 LF](https://github.com/TheorySwampland/ising-model/blob/4bfe526073b4ebd0e62311300de114f03e05a41a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-schwartz-self-source-mass-budget.md) 在此次 continuation 均全文重读；原主证明和本次三线性比较也分别重构。本文未复述为一次新的祖先 primary 全文审计；精确来源和既有读取深度在 ledger 保留。
 
 按 root 要求，对 OC、MS、PC 的三个精确源先各做了全文只读比较：OC 已给 core 的 \(F\) 界和积分 occupation liminf；MS 给固定倍数 susceptibility 及 ordinary-fold 的近标签误差，其分母为 \(V^2\)；PC 给正锥及固定 profile 的标量亏量比较，并有不同的 pair-plus-vacuum clock。SX 自身给全空间 \(F\) 和混合收缩。这四个已读对象未写出 OI8、OI11 的单个 \(q_R(z)/D_R\) 双向式。这个限定的交集说明不宣称穷尽所有 unit 历史或外部文献，也不按 unit 名称或层级判断结论。
 

@@ -147,6 +147,6 @@ GitHub plugin 的 repo-scoped 查询 quenched disagreement、folded boundary、d
 
 ## 7. 追加：batch015 的实际已发布定位
 
-在上述 A、B 两次历史读取之后，本审计者又实际通过 GitHub plugin 按不可变提交 **9921f2377e06a65dd0df670765f5842311d1b6fe** 获取了本 unit 的 [work/disagreement-reveal.md](https://github.com/ACACIA0047/ising-model/blob/9921f2377e06a65dd0df670765f5842311d1b6fe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-reveal.md)。该次获取成功，返回完整文件内容及 Git blob **01372e4e49b8c54ce205ad510bd96064ff9000af**，与 §2 已实际阅读的本地冻结体身份一致。
+在上述 A、B 两次历史读取之后，本审计者又实际通过 GitHub plugin 按不可变提交 **9921f2377e06a65dd0df670765f5842311d1b6fe** 获取了本 unit 的 [work/disagreement-reveal.md](https://github.com/TheorySwampland/ising-model/blob/9921f2377e06a65dd0df670765f5842311d1b6fe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/disagreement-reveal.md)。该次获取成功，返回完整文件内容及 Git blob **01372e4e49b8c54ce205ad510bd96064ff9000af**，与 §2 已实际阅读的本地冻结体身份一致。
 
 因此 DR 现在已有此实际回读的已发布来源针点。§2 关于 A、B 下 404 及当时仅有本地来源的记载保留为历史观察；不能把它误读成对上述后续提交发布状态的否定。本追加核验的是已发布对象身份，没有声称在此追加中再次全文独审 DR，也不增加 batch016 的数学形成或独审贡献。

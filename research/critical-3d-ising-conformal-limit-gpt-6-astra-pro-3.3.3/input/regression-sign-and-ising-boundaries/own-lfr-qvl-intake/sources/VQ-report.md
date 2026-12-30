@@ -2,7 +2,7 @@
 
 Ising 3.3.3 · 2026-10-09 UTC · 原始非高斯共形目标：**OPEN**。
 
-本批对象为 [QVL 主证明](../work/proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md)及[完整非作者复核](../work/review-proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md)。QVL1–24及全部未编号论证经真冻结后完整非作者审查，**PASS、零必修、零未解决数学异议**；本批在该确切范围内采用。
+本批对象为 [QVL 主证明](../../../mixed-source-pool-current-decay/review/preparation-fresh-terminal/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md)及[完整非作者复核](../../../mixed-source-pool-current-decay/review/preparation-fresh-terminal/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md)。QVL1–24及全部未编号论证经真冻结后完整非作者审查，**PASS、零必修、零未解决数学异议**；本批在该确切范围内采用。
 
 新增结论在原 proper \(Q\) 四源法则下控制真正的普通自旋方差损失，既不换成一对源法则，也不使用加权 occupation 代替方差。有限图先有完整四个物理根分量之并的精确等式；再由原查询边的路径包含得到原 NS 查询预算。固定前缀、自由外盒、完整可和源以及非负时域的逐步过渡，支付真实临界无限体积的查询上界。
 
@@ -34,7 +34,7 @@ e_1=E_\mu\frac{D_{G\setminus C}(w)}{2V^2}.
 
 ## 2. 完整根分量的精确普通方差身份
 
-[现有 XC](../work/localized-source-extinction-clock.md)在同一个有序物理标记与总整数流空间上证明
+[现有 XC](../../../../work/localized-source-extinction-clock.md)在同一个有序物理标记与总整数流空间上证明
 \[
 \sum_{\pi\in\{ab|xy,\ ax|by,\ ay|bx\}}M_\pi
 =\bar N+2\bar N|_{\mathcal A},
@@ -42,7 +42,7 @@ e_1=E_\mu\frac{D_{G\setminus C}(w)}{2V^2}.
 \]
 其中 \(\mathcal A\) 表示四个物理根全在一个总流分量中。每个可行颜色分配纤维的大小相同；四根在一个分量时三种配对都可行，分成两个根分量时只有一种可行。重复标记同样按实际出现次数计数。
 
-\(\ell(K_*)\) 与颜色分配无关，且在全部标记置换下不变，因此可合法测试这个等式。[已有 RC](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-residual-covariance-budget.md)的完整物理 pair-pair 分量计算给
+\(\ell(K_*)\) 与颜色分配无关，且在全部标记置换下不变，因此可合法测试这个等式。[已有 RC](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-residual-covariance-budget.md)的完整物理 pair-pair 分量计算给
 \[
 E_{P_{\rm phys}}\ell(K_{\rm phys})=2\delta-s_2,\qquad
 E_{P_{\rm phys}}[1_{\mathcal A}\ell(K_{\rm phys})]=\delta-e_1.
@@ -64,7 +64,7 @@ QVL 重新展开非负的二源、四源连通活动度，核对有序不交分�
 
 proper \(Q\) 的实际源是 \((abxy,\varnothing)\)，原 nominal NS 残余源从 \((ab,\varnothing)\) 开始。查询次序、两色实际 parity 答案、更新规则与共同停止 \(T\) 全保持原定义；\(T\) 在 target-separating query 之前停止，排除其答案。
 
-[既有 OQ](../work/original-query-occupation-and-polynomial-core-cost.md)的 rooted-origin 归纳表明：每个 nominal 活跃点都通过已见奇边接到物理 \(a\) 或 \(b\)，或本身是保留的初始根。因此实际查询边均接触 \(K_a\cup K_b\subset K_*\)。这包含第二色奇答案、多个残余源、double-zero answers、重合标记以及原停止前合法的 guard-exit 答案。
+[既有 OQ](../../../../work/original-query-occupation-and-polynomial-core-cost.md)的 rooted-origin 归纳表明：每个 nominal 活跃点都通过已见奇边接到物理 \(a\) 或 \(b\)，或本身是保留的初始根。因此实际查询边均接触 \(K_a\cup K_b\subset K_*\)。这包含第二色奇答案、多个残余源、double-zero answers、重合标记以及原停止前合法的 guard-exit 答案。
 
 记 \(H_k\) 为只删除前 \(k\) 条实际查询边的图。所有端点均在 \(K_*\) 外的边仍被保留；普通 GKS 给
 \[
@@ -110,7 +110,7 @@ E_Q\frac{|f^{\mathsf T}(G_G-G_{H_T})h|}{V}
 
 ## 5. 已有 FK 构造给新法则下的新鲜自旋推论
 
-[既有 source-martingale coupling](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-martingale-deletion-coupling.md)已提供更强的源加权颜色继承耦合，本批明确复用。单调嵌套 FK 几何中，下层各子分量先取独立公平符号；上层分量按各子分量的 \(w\)-质量选择继承颜色，删点失去的质量选新符号。删边时所有顶点保留，失去质量为零。上、下完整自旋边缘均正确。
+[既有 source-martingale coupling](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-martingale-deletion-coupling.md)已提供更强的源加权颜色继承耦合，本批明确复用。单调嵌套 FK 几何中，下层各子分量先取独立公平符号；上层分量按各子分量的 \(w\)-质量选择继承颜色，删点失去的质量选新符号。删边时所有顶点保留，失去质量为零。上、下完整自旋边缘均正确。
 
 该同一耦合对全部 \(|f|\le A w\) 给
 \[
@@ -147,12 +147,12 @@ QVL 新证明唯一作者是 native_query_intake；root 提供问题与旧来源
 
 作者主稿 281 LF 与元数据 556 LF 于 07:28:17 UTC 完成终末全文语义回读及远端原串核同。NI首次正文接触为07:29:37，完整审稿与元数据07:39:27创建、07:39:35终末全文核同；root对四件1475 LF完整读取完成于07:56:14。完整主稿、作者元数据、审稿和审稿元数据分别保留，不把来源卡阅读当成所有底层来源全读，也不增加祖先独审票。MC 的旧伴随审稿明示 self-review，未升级为独立认证。
 
-[冻结原件](../input/proper-q-variance-intake/frozen-manuscripts.json)、[身份账](../input/proper-q-variance-intake/source-identities.json)和[来源审计](../input/proper-q-variance-source-audit.md)保留实际对象及范围。安装的[第115批实际收据](../input/publication-batch115.json)只记既成事件。发布从真实新 main 保留全部未声明叶，三个旧索引只插入新段，再作唯一父提交、expected-parent 非强推及完整已发布内容回读；实际结果在成功验证后另存回执。
+[冻结原件](../../../proper-q-variance-intake/frozen-manuscripts.json)、[身份账](../../../proper-q-variance-intake/source-identities.json)和[来源审计](../../../proper-q-variance-source-audit.md)保留实际对象及范围。安装的[第115批实际收据](../../../publication-batch115.json)只记既成事件。发布从真实新 main 保留全部未声明叶，三个旧索引只插入新段，再作唯一父提交、expected-parent 非强推及完整已发布内容回读；实际结果在成功验证后另存回执。
 
 ## 8. 同步的有界来源核查与未采用探索
 
-本批原样归档[post-LFR 正尾回归 checkpoint](../input/peer-audits/post-lfr-regression-2026-10-09/positive-tail-normal-equations.md)，共73 LF。它明确仍是未独审探索，非QVL前提：遗漏目标系数非负给 normal-equation 约束，但没有推出实际预测器负系数能量的统一上界；抽象大抵消代数例子没有被称作 Ising 反例。其限制强度小量与一般全强度缺口保留。
+本批原样归档[post-LFR 正尾回归 checkpoint](../../../peer-audits/post-lfr-regression-2026-10-09/positive-tail-normal-equations.md)，共73 LF。它明确仍是未独审探索，非QVL前提：遗漏目标系数非负给 normal-equation 约束，但没有推出实际预测器负系数能量的统一上界；抽象大抵消代数例子没有被称作 Ising 反例。其限制强度小量与一般全强度缺口保留。
 
-[尺度漂移来源卡](../input/peer-audits/scale-drift-frontier-2026-10-09/source-card.json)由native完成，原样归档223 LF。它记录实际2919 LF底层全文和33 LF选读，root只完整读这张卡，不继承全部底层阅读。卡中保留GD/GHSC/WP的既有幅度、径向矩与精确漂移接口：有限径向矩及有界对数导数并未支付同一固定指数的长尺度中心化原函数收敛。本卡零新定理、零新独审票，三个近期报告的结论仍停留在报告级使用范围。
+[尺度漂移来源卡](../../../peer-audits/scale-drift-frontier-2026-10-09/source-card.json)由native完成，原样归档223 LF。它记录实际2919 LF底层全文和33 LF选读，root只完整读这张卡，不继承全部底层阅读。卡中保留GD/GHSC/WP的既有幅度、径向矩与精确漂移接口：有限径向矩及有界对数导数并未支付同一固定指数的长尺度中心化原函数收敛。本卡零新定理、零新独审票，三个近期报告的结论仍停留在报告级使用范围。
 
-对空间窗口的来源归属作明确补充：[BW主稿](../work/spatial-budget-for-full-target-predictor.md)及[完整审稿](../work/review-spatial-budget-for-full-target-predictor.md)在第115批发布父树中已经存在，root本次完整读211+100 LF。BW17的双槽Gaussian比较已经给出 \(r_I\le a^{-3}e^{-(1-a)M^2}\)，BW18–20已支付任意固定 \(A>1\) 的 \(R\sqrt{A\log(e+R)}\) 球窗。因此第115批的 \(2\log R+\omega_R\) 窗口仅是一个充分类例子，不能称为当前最小窗口；LFR新增归属在实际四阶矩的无对数改进。旧冻结稿和旧索引字节保持不变，这一比较在此新段追加。
+对空间窗口的来源归属作明确补充：[BW主稿](../../../../work/spatial-budget-for-full-target-predictor.md)及[完整审稿](../../../../work/review-spatial-budget-for-full-target-predictor.md)在第115批发布父树中已经存在，root本次完整读211+100 LF。BW17的双槽Gaussian比较已经给出 \(r_I\le a^{-3}e^{-(1-a)M^2}\)，BW18–20已支付任意固定 \(A>1\) 的 \(R\sqrt{A\log(e+R)}\) 球窗。因此第115批的 \(2\log R+\omega_R\) 窗口仅是一个充分类例子，不能称为当前最小窗口；LFR新增归属在实际四阶矩的无对数改进。旧冻结稿和旧索引字节保持不变，这一比较在此新段追加。

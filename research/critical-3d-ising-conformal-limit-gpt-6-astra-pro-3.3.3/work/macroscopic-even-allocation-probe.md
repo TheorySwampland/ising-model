@@ -205,9 +205,9 @@ The complete [QB] manuscript and its review, [CC], [FI] and its review, [CCC] an
 
 Root proposed the separated-box quadratic probe, the total-defect error control, and its proposed bubble consequence on the author side. Foundation_audit reconstructed the finite MP5 inequality, completed the fourth-moment and same-real-H-family argument, and wrote this draft. Both are authors; neither is an independent reviewer of this note. A later review must be by an agent who did not participate in these derivations.
 
-[QB]: https://github.com/ACACIA0047/ising-model/blob/e54ba3dbd8d74a7ef0a2efaba49f7201c82d8c23/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md
-[CC]: https://github.com/ACACIA0047/ising-model/blob/e54ba3dbd8d74a7ef0a2efaba49f7201c82d8c23/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-color-source.md
-[FI]: https://github.com/ACACIA0047/ising-model/blob/e54ba3dbd8d74a7ef0a2efaba49f7201c82d8c23/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-source-information-sharpening.md
-[CCC]: https://github.com/ACACIA0047/ising-model/blob/0ca839d19f3fb81fa032fba6a413e91c56888cbe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-cluster-comparison.md
-[IM]: https://github.com/ACACIA0047/ising-model/blob/78f6b73a64659dce9db4ea8d816ecd09305727e4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md
-[IB]: https://github.com/ACACIA0047/ising-model/blob/efe591db16eb819b7cc0e745f8dafb1765b4ef99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mixed-envelope-capacity-bounds.md
+[QB]: https://github.com/TheorySwampland/ising-model/blob/e54ba3dbd8d74a7ef0a2efaba49f7201c82d8c23/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md
+[CC]: https://github.com/TheorySwampland/ising-model/blob/e54ba3dbd8d74a7ef0a2efaba49f7201c82d8c23/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-color-source.md
+[FI]: https://github.com/TheorySwampland/ising-model/blob/e54ba3dbd8d74a7ef0a2efaba49f7201c82d8c23/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-source-information-sharpening.md
+[CCC]: https://github.com/TheorySwampland/ising-model/blob/0ca839d19f3fb81fa032fba6a413e91c56888cbe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-cluster-comparison.md
+[IM]: https://github.com/TheorySwampland/ising-model/blob/78f6b73a64659dce9db4ea8d816ecd09305727e4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md
+[IB]: https://github.com/TheorySwampland/ising-model/blob/efe591db16eb819b7cc0e745f8dafb1765b4ef99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mixed-envelope-capacity-bounds.md

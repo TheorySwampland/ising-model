@@ -1,6 +1,6 @@
 # Proof self-review: actual colored-fragment capture
 
-Research date: 2026-10-06. Baseline: `b9f89a746ec93a45897366370e86a1d2cbf63a2c`. This is a self-review of [the written proof](current-colored-variance-capture.md). It is not an independent-agent review or a proof-assistant certificate.
+Research date: 2026-10-06. Baseline: `b9f89a746ec93a45897366370e86a1d2cbf63a2c`. This is a self-review of [the written proof](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-colored-variance-capture.md). It is not an independent-agent review or a proof-assistant certificate.
 
 ## Critical checks of the bridge
 

@@ -13,7 +13,7 @@ The existence of \(A_c\ge0\), and the classical Gaussian-or-zero field theorem, 
 
 ## 1. The published theorem really concerns homogeneous cooling
 
-At the immutable commit \(36dd5e1c01205d9a62dc71c9704ccd316e4aabaa\), unit 3's [homogeneous thermal window](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-3/work/homogeneous-thermal-window.md), Git blob \(\texttt{cc442e3ceae0cc216ccecf69fcbf31055afdbd11}\), proves the following on branch EFNT1. For every fixed nonzero \(0\le f\in C_c^\infty((-1,1)^3)\), every fixed \(\Lambda<\infty\), and every real sequence \(N\to\infty\) with
+At the immutable commit \(36dd5e1c01205d9a62dc71c9704ccd316e4aabaa\), unit 3's [homogeneous thermal window](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-3/work/homogeneous-thermal-window.md), Git blob \(\texttt{cc442e3ceae0cc216ccecf69fcbf31055afdbd11}\), proves the following on branch EFNT1. For every fixed nonzero \(0\le f\in C_c^\infty((-1,1)^3)\), every fixed \(\Lambda<\infty\), and every real sequence \(N\to\infty\) with
 \[
  0\le N^2(\beta_c-\beta_N)\le\Lambda,
 \]
@@ -30,7 +30,7 @@ The earlier compact cooling bound in unit 3's shape-response note alone did not 
 
 For clarity, put \(B_{N,L}=\{x\in\mathbb Z^3:|x|_\infty<\lceil LN\rceil\}\) and \(V_{N,L}^{\rm f}=E_{B_{N,L},\beta_c}^{\rm f}M_N^2\). The bridge can be reconstructed using just the following finite and critical inputs. All native laws in this paragraph are the **single sourced parity component**, with ordered marks, repeated marks retained, and their own source-variance normalizers.
 
-1. P331's [uniform free-box localization](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md), equations (17), (21), (22), (26), gives the actual free-box variance capture
+1. P331's [uniform free-box localization](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md), equations (17), (21), (22), (26), gives the actual free-box variance capture
    \[
     V_{N,L}^{\rm f}\ge(1-\rho_L)V_N,\qquad
     \rho_L\le C/(L-1)\longrightarrow0.
@@ -38,7 +38,7 @@ For clarity, put \(B_{N,L}=\{x\in\mathbb Z^3:|x|_\infty<\lceil LN\rceil\}\) and 
    \]
    A common reflection-symmetric torus and finite first-exit cylinder events precede the critical limit. The full native record is then localized by its exact even-partition factorization. The result is uniform in the nonnegative source and does not require a power exponent. Rounding real \(N\) to \(\lceil N\rceil\) changes only fixed constants.
 
-2. Defect's separately proved [signed-energy-product theorem](https://github.com/ACACIA0047/ising-model/blob/c70b75741b7c07cd559acbfcfb434bf24c40c240/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md), equations (2)–(16), supplies finite fourth-only coupling monotonicity, including repeated labels. Embed the free box by zero couplings in a larger free graph, retain the same source, apply that inequality, and exhaust at fixed \(N,L\). For
+2. Defect's separately proved [signed-energy-product theorem](https://github.com/TheorySwampland/ising-model/blob/c70b75741b7c07cd559acbfcfb434bf24c40c240/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md), equations (2)–(16), supplies finite fourth-only coupling monotonicity, including repeated labels. Embed the free box by zero couplings in a larger free graph, retain the same source, apply that inequality, and exhaust at fixed \(N,L\). For
    \[
     K_N=3V_N^2-E_cM_N^4,\qquad
     \delta_N=K_N/(2V_N^2),
@@ -51,7 +51,7 @@ For clarity, put \(B_{N,L}=\{x\in\mathbb Z^3:|x|_\infty<\lceil LN\rceil\}\) and 
    \]
    for each fixed \(L\) with \(\rho_L<1/2\). The last limit uses the critical classical Gaussian theorem with its fourth moments. There is no assertion that separately standardized defects are monotone.
 
-3. Unit 2's [finite native second-moment estimate](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md), equations (9)–(10), gives, for a genuine finite free box \(B\),
+3. Unit 2's [finite native second-moment estimate](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-2/msg/native-capacity.md), equations (9)–(10), gives, for a genuine finite free box \(B\),
    \[
     (E_Q|S|)^4\le
     \frac{4\delta\,|B|^2\|(G_B(x,y)^2)_{x,y\in B}\|_{\rm op}
@@ -66,7 +66,7 @@ For clarity, put \(B_{N,L}=\{x\in\mathbb Z^3:|x|_\infty<\lceil LN\rceil\}\) and 
    \]
    No positive lower bound on the source potential near the free boundary is used.
 
-4. The exact finite [native attenuation comparison](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-2/msg/native-thermal-stability.md), equation (4), applies to all internal edges of this finite graph. If \(t'_e=s_et_e\), its component density retains the changed variance and implies
+4. The exact finite [native attenuation comparison](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-2/msg/native-thermal-stability.md), equation (4), applies to all internal edges of this finite graph. If \(t'_e=s_et_e\), its component density retains the changed variance and implies
    \[
     1-\frac{V'_B}{V_B}\le E_Q\!\left(1-\prod_{e\in\xi}s_e\right).
    \]

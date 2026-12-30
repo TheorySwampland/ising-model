@@ -179,5 +179,5 @@ The main and review remain unchanged. This report records no future root reading
 
 This batch provides a concrete obstruction to confusing full compensation with retained repair response, plus a legal conditional deletion-witness interface. It provides neither the required positive original-law witness nor control making compensation smaller. It does not prove H2, pure-power normalization, non-Gaussianity, the full real-mesh field and Schwartz mixed-moment limit, complete OS/clustering/regularity, or full finite-image Möbius covariance. The original critical three-dimensional nearest-neighbor conformal scaling-limit problem remains **OPEN**.
 
-[VC]: https://github.com/ACACIA0047/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md
-[RE]: https://github.com/ACACIA0047/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/rooted-fk-exponential-and-exterior-response-budget-batch-49.md
+[VC]: https://github.com/TheorySwampland/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md
+[RE]: https://github.com/TheorySwampland/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/rooted-fk-exponential-and-exterior-response-budget-batch-49.md

@@ -6,7 +6,7 @@ Unit: Ising 3.3.2. This is a read-only source audit written in this unit. The or
 
 The author-source snapshot for CED and FQD was main 6f6cab3242b246bdbd5736f7a11e0d06b87800ae, tree f436d80eb6d2f680a797d01ca25deabfc0ff6928. The previous batch83 handoff and all five current overview bodies were actually recovered and checked. No unpublished material from a stopped session was presumed.
 
-A later read-only inspection found main 114370e514748cc67693c56edecab666b90b4cdc, tree d63c2aa92da5f2a3b2119825d93c00601cb9075d. It already contained [P331 P39](https://github.com/ACACIA0047/ising-model/commit/20e432588bdfcd03337df8811f3a6988c774e23c). The actual Git commit object's author and committer time is 2026-10-09 04:59:19 UTC. That timestamp is a commit timestamp, not an independently observed ref-update time.
+A later read-only inspection found main 114370e514748cc67693c56edecab666b90b4cdc, tree d63c2aa92da5f2a3b2119825d93c00601cb9075d. It already contained [P331 P39](https://github.com/TheorySwampland/ising-model/commit/20e432588bdfcd03337df8811f3a6988c774e23c). The actual Git commit object's author and committer time is 2026-10-09 04:59:19 UTC. That timestamp is a commit timestamp, not an independently observed ref-update time.
 
 FQD's first complete author freeze was recorded at 05:03:26 UTC, and its final revised raw was actually read back at 05:09:15 UTC. The P39 comparison was discovered and read after those author freezes and before this batch's canonical adoption. Its mathematical overlap must therefore be disclosed in the published interpretation. The FQD proof remains an independently reconstructed signed-parity proof, not a claim of the first repository proof of fixed-horizon disappearance.
 
@@ -14,7 +14,7 @@ The later peer-audit observation f9c68afedf7071bc7c718cbdfdea2b9ce52cad5d only r
 
 ## 2. What P39 already proves and how FQD differs
 
-The complete actual [FW manuscript](https://github.com/ACACIA0047/ising-model/blob/114370e514748cc67693c56edecab666b90b4cdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-fixed-horizon-source-disagreement.md) is blob 2f3fb34573774fcd2ba2656b312c946bdf6c307c, 31347 UTF-8 B / 366 LF, SHA256 253a31f8ca67c97b133b860354368e5b8ade473d269b1067cf442b3590bb2d8c. Root and batch84_peer_audit independently read all 366 LF in this late audit. The FQD reviewer also read that complete body for the final provenance comparison.
+The complete actual [FW manuscript](https://github.com/TheorySwampland/ising-model/blob/114370e514748cc67693c56edecab666b90b4cdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-fixed-horizon-source-disagreement.md) is blob 2f3fb34573774fcd2ba2656b312c946bdf6c307c, 31347 UTF-8 B / 366 LF, SHA256 253a31f8ca67c97b133b860354368e5b8ade473d269b1067cf442b3590bb2d8c. Root and batch84_peer_audit independently read all 366 LF in this late audit. The FQD reviewer also read that complete body for the final provenance comparison.
 
 FW proves, on the same original NS/CR H/IP-H deficit-collapse family and with the same original Gaussian mark measure Gamma, that D_A(k<m) tends to zero for every fixed m, uniformly in initial A. It also constructs a deterministic nonquantitative horizon tending to infinity, retains the original weak-source class after that horizon and proves its separate original-P cutoff-hit consequence. These conclusions overlap FQD5 and FQD41–46. FW additionally observes that the diagonal may be capped by sqrt(R); neither manuscript supplies a positive lower growth rate.
 
@@ -36,7 +36,7 @@ The common primary source is [Panis, arXiv:2406.15243v2](https://arxiv.org/html/
 
 The actual printed formula (5.23) takes an inverse-connection maximum over Lambda_m. The preceding definitions permit the intermediate endpoint u_i to lie in Lambda_M: u_i is in Ann(2^k,2^(k+1)) and 2^k<=M/2. Membership in Lambda_m is not guaranteed.
 
-The correction was identified by P331 root and recorded, with independent checking, in [P38 review R1–R2](https://github.com/ACACIA0047/ising-model/blob/114370e514748cc67693c56edecab666b90b4cdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p38-local-mixing-and-second-query.md). Root and the FQD reviewer independently rechecked this correction against the actual primary after the late P39 discovery. It is not attributed to the literal printed formula or presented as a new discovery by this unit.
+The correction was identified by P331 root and recorded, with independent checking, in [P38 review R1–R2](https://github.com/TheorySwampland/ising-model/blob/114370e514748cc67693c56edecab666b90b4cdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p38-local-mixing-and-second-query.md). Root and the FQD reviewer independently rechecked this correction against the actual primary after the late P39 discovery. It is not attributed to the literal printed formula or presented as a new discovery by this unit.
 
 For fixed n<=m<=M, take
 \[
@@ -56,7 +56,7 @@ FQD's use of the qualitative theorem is thus retained with this explicit source 
 
 ## 4. Actual reading and review boundaries
 
-The P39 [complete nonauthor review](https://github.com/ACACIA0047/ising-model/blob/114370e514748cc67693c56edecab666b90b4cdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p39-fixed-window-disagreement.md) is blob 08948a315567c4e818008316ed02f784570cfc5f, 24107 B / 183 LF, SHA256 5fbf982e0d9cc56d1481427a8c35639c374aa9cb13dc2abb343f3fe5afa389a3. batch84_peer_audit read it completely. Root read its precise primary qualification at LF29–47, not the complete review; its PASS is not substituted for the independently read FW proof or counted as a review vote for FQD.
+The P39 [complete nonauthor review](https://github.com/TheorySwampland/ising-model/blob/114370e514748cc67693c56edecab666b90b4cdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p39-fixed-window-disagreement.md) is blob 08948a315567c4e818008316ed02f784570cfc5f, 24107 B / 183 LF, SHA256 5fbf982e0d9cc56d1481427a8c35639c374aa9cb13dc2abb343f3fe5afa389a3. batch84_peer_audit read it completely. Root read its precise primary qualification at LF29–47, not the complete review; its PASS is not substituted for the independently read FW proof or counted as a review vote for FQD.
 
 The P38 review is blob 786c1d47d2dd4316fcfb6c1bf3f80e49fbcf61e1, 21942 B / 161 LF, SHA256 0941a5319766884786a3ffa1910cf039ce3a83108c35df0916456325e32bc17d. Root read LF1–55, including the complete R1–R2 correction. The FQD reviewer independently checked those passages and the relevant actual primary definitions, printed (5.23), scale order and surrounding argument.
 

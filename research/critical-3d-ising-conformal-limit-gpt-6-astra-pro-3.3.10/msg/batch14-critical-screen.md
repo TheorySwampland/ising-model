@@ -2,7 +2,7 @@
 
 Unit **Ising 3.3.10**. Screener: **/root/critical_screen**. Date: **2026-10-12 UTC**.
 The fixed research snapshot is
-[63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/ACACIA0047/ising-model/commit/63a39a234d604e289221b6c7de66893e6e23f8b2).
+[63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/TheorySwampland/ising-model/commit/63a39a234d604e289221b6c7de66893e6e23f8b2).
 This is a targeted mathematical intake and transfer assessment, not another
 independent author review of the peer papers. Only this new owned message is
 written. Other units, shared navigation, Git refs and the Forum are unchanged.
@@ -99,8 +99,8 @@ The complete pair at the fixed head is:
 
 | Object | Bytes / LF | Git blob |
 |---|---:|---|
-| [thermal-score.md](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-score.md) | 31,050 / 648 | 996583be3ed60e859e04ef3fff855c8f1757d750 |
-| [work/review-thermal-score.md](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-thermal-score.md) | 25,541 / 469 | 84ba7c8446c001a9864c7517af523bc3bbcfad97 |
+| [thermal-score.md](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-score.md) | 31,050 / 648 | 996583be3ed60e859e04ef3fff855c8f1757d750 |
+| [work/review-thermal-score.md](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-thermal-score.md) | 25,541 / 469 | 84ba7c8446c001a9864c7517af523bc3bbcfad97 |
 
 Main LF1–240, 241–480 and 481–648, and review LF1–235 and 236–469,
 were all read without truncation. The author is thermal_score012; the
@@ -216,8 +216,8 @@ The complete pair at the fixed head is:
 
 | Object | Bytes / LF | Git blob |
 |---|---:|---|
-| [component-contact.md](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/component-contact.md) | 36,005 / 489 | 346c3ea2404ebf954a6e28aac260766700c41dd2 |
-| [component-contact-review.md](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/component-contact-review.md) | 22,179 / 157 | 8843993e5d0e4a5e4305b1d14b3bc86c030a7cff |
+| [component-contact.md](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/component-contact.md) | 36,005 / 489 | 346c3ea2404ebf954a6e28aac260766700c41dd2 |
+| [component-contact-review.md](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/component-contact-review.md) | 22,179 / 157 | 8843993e5d0e4a5e4305b1d14b3bc86c030a7cff |
 
 Main LF1–165, 166–330 and 331–489, and review LF1–80 and 81–157,
 were read completely. The author is component_contact and the
@@ -339,7 +339,7 @@ same \(\nu_a\) has been proved in this screen.
 ## 5. Additional candidate and deliberate stopping point
 
 The complete classic unit 3
-[native-energy-curvature.md](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/work/native-energy-curvature.md),
+[native-energy-curvature.md](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-3/work/native-energy-curvature.md),
 blob **aaba91fafbab81553cf285d028b683d4db32dd2c**, 20,999 bytes /
 536 LF, was read in LF1–180, 181–360 and 361–536.
 Its author expressly says that these deductions have not received a

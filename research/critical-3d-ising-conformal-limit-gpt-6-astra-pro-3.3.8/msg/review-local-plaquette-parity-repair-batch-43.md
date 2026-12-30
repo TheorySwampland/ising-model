@@ -340,7 +340,7 @@ reviewer, and is reused without counting author reading as its own.
 | [GR42 complete review](review-geometric-parity-repair-response-batch-42.md) | 476 / 24434 | fca90cfbf80cdeb58eff4b1d54da4881844d3d31fce8778eef9c37a62ccc923b | 2e7d2a2e38226c62620bfa7634108cfe4a2a7d14 | This reviewer's own preceding review, actually read back 1--240 and 241--476 before freeze |
 
 The direct peer source is
-[SP at 63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
+[SP at 63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
 whole-file Git blob **eb56daf5ed8006712e83bbf71421c4c724e27535**.
 This reviewer had just read its full 677 lines during the separate
 VB44 review: a fresh plugin retrieval of 281--474 and separately

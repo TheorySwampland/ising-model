@@ -1,9 +1,9 @@
 # SAT-author-v1：完整非作者独立审阅
 
 Ising 3.3.5，2026-10-12 UTC。审阅者：/root/review_current_occupation。
-审阅对象是 [SAT 正文](single-clock-actual-fourth-transport.md)、
-[source](single-clock-actual-fourth-transport-source.json) 和
-[author-freeze](single-clock-actual-fourth-transport-author-freeze.json) 三件冻结对象。
+审阅对象是 [SAT 正文](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-clock-actual-fourth-transport.md)、
+[source](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-clock-actual-fourth-transport-source.json) 和
+[author-freeze](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-clock-actual-fourth-transport-author-freeze.json) 三件冻结对象。
 
 **PASS；required 冻结修订为 0；新增完整 SAT 非作者独审票 1。**
 本票覆盖 SAT1–SAT29、全部无编号证明、原 source/current/Gram/实际输出接口、

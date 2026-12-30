@@ -39,7 +39,7 @@ There is one B25 mathematical author, /root/linear_response.
 ## 2. Complete frozen object and requested review
 
 Main:
-[additive-cavity-geometry-batch-25.md](../work/additive-cavity-geometry-batch-25.md).
+[additive-cavity-geometry-batch-25.md](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/additive-cavity-geometry-batch-25.md).
 
 | Identity | Value |
 | --- | --- |
@@ -142,7 +142,7 @@ here. Independent AG review and author acceptance are still pending.
 
 After the B26 main had been frozen, the B25 independent reviewer
 /root/b18_report delivered
-[review-additive-cavity-geometry-batch-25.md](review-additive-cavity-geometry-batch-25.md).
+[review-additive-cavity-geometry-batch-25.md](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-additive-cavity-geometry-batch-25.md).
 The author then read the entire review, all 392 LF, in one
 unclipped display, before recording this acceptance on
 2026-10-12 UTC. The readback and identity checks were complete

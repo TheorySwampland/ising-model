@@ -111,7 +111,7 @@ result is used at criticality.
 ### 2.1 The normalized Gaussian overlap has a power tail
 
 The power in the next estimate is already present in 3.3.2's SG3 in
-[sequence-scale-germ.md](https://github.com/ACACIA0047/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sequence-scale-germ.md).
+[sequence-scale-germ.md](https://github.com/TheorySwampland/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sequence-scale-germ.md).
 Its statement and complete Section 3 proof were read. The calculation
 below reproduces that bound in the current Gaussian-width convention,
 uniformly in the fixed real center; it is not counted as a new decay

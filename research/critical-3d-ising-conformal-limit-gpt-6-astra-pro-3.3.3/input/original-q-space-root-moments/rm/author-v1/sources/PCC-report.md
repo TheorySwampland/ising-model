@@ -2,13 +2,13 @@
 
 Ising 3.3.3 · 2026-10-09 UTC · 原始问题 OPEN。
 
-本批采用 [PCC 主稿](../work/common-prefix-core-response-capture.md)与[完整非作者审稿](../work/review-common-prefix-core-response-capture.md)：PCC1–33 及全部未编号论证 PASS，必修修改 0。新作者为 native_query_intake；retained_profile_continuation 完成非作者独审。Root 负责方向、来源导航与采用核读，没有贡献 PCC 新证明，也不另计独审票。
+本批采用 [PCC 主稿](../../../../../work/common-prefix-core-response-capture.md)与[完整非作者审稿](../../../../../work/review-common-prefix-core-response-capture.md)：PCC1–33 及全部未编号论证 PASS，必修修改 0。新作者为 native_query_intake；retained_profile_continuation 完成非作者独审。Root 负责方向、来源导航与采用核读，没有贡献 PCC 新证明，也不另计独审票。
 
 ## 原始目标与本批位置
 
-[完整题面](../input/problem.md)仍要求同一个三维临界自由最近邻 Ising 模型、同一个 \(1/2<\Delta_\sigma<1\) 与固定正纯幂幅度、全部实 mesh 的唯一强 \(\mathcal S'\) 极限及全部 Schwartz 混合矩，并同时取得非高斯、指定标量 OS/Euclidean/clustering、公度一致的离对角光滑关联与规定两点归一化、完整可容许 Möbius/SCT 协变；或者对这些确切量词作严格否定。子列、条件式、归一化协方差切向量与实际查询命中都没有替代这一目标。
+完整题面仍要求同一个三维临界自由最近邻 Ising 模型、同一个 \(1/2<\Delta_\sigma<1\) 与固定正纯幂幅度、全部实 mesh 的唯一强 \(\mathcal S'\) 极限及全部 Schwartz 混合矩，并同时取得非高斯、指定标量 OS/Euclidean/clustering、公度一致的离对角光滑关联与规定两点归一化、完整可容许 Möbius/SCT 协变；或者对这些确切量词作严格否定。子列、条件式、归一化协方差切向量与实际查询命中都没有替代这一目标。
 
-本批处理的是假设原 Binder 缺口沿给定尺度族趋于零时，原 NS 电流记录必须在哪里保留怎样的局部核响应。它不把这样的响应直接认作物理自旋信号。[第109批 SOA](continuation-squared-source-odd-allocation-2026-10-09.md)支付的是另一类真实双副本观测的完整奇后验上预算；这两个结论的概率律、源权重与可观测量均保持各自定义。
+本批处理的是假设原 Binder 缺口沿给定尺度族趋于零时，原 NS 电流记录必须在哪里保留怎样的局部核响应。它不把这样的响应直接认作物理自旋信号。[第109批 SOA](../../../../near-complete-posterior-continuation/own109-intake/sources/output/continuation-squared-source-odd-allocation-2026-10-09.md)支付的是另一类真实双副本观测的完整奇后验上预算；这两个结论的概率律、源权重与可观测量均保持各自定义。
 
 ## 1. 完整四源测度的一次访问公式
 
@@ -116,12 +116,12 @@ TK 的实际 canonical determinant 给出 \(J^0\le t^{-2}\Delta_{xy}\)。保留�
 
 ## 5. 来源、审查与保存
 
-[完整冻结原件](../input/common-prefix-core-response-intake/frozen-manuscripts.json)保留作者主稿、作者来源 metadata、独审主稿和独审 metadata 四串。作者终核为 05:18:17 UTC；审者首次完整取得为 05:19:04 UTC，四件终核为 05:29:11 UTC。Root 实际完整核读四件共 1,695 LF，于 05:38:18 UTC 完成。两份 canonical 只增加可逆的两行导航，公式及原冻结状态文字均保持。
+[完整冻结原件](../../../../common-prefix-core-response-intake/frozen-manuscripts.json)保留作者主稿、作者来源 metadata、独审主稿和独审 metadata 四串。作者终核为 05:18:17 UTC；审者首次完整取得为 05:19:04 UTC，四件终核为 05:29:11 UTC。Root 实际完整核读四件共 1,695 LF，于 05:38:18 UTC 完成。两份 canonical 只增加可逆的两行导航，公式及原冻结状态文字均保持。
 
-[来源与角色审计](../input/common-prefix-core-response-source-audit.md)、[精确身份账本](../input/common-prefix-core-response-intake/source-identities.json)分开记录作者、审者和 root 的完整/限定阅读。Root 另已完整读取 P37 ID/OC/审稿/报告共 815 LF，这不扩张任何旧独审票。作者的旧 TPC/DPS 作者、TSD/PAT 审者角色，审者的 XC 共著与 CT 旧独审角色均保持真实归属。
+[来源与角色审计](../../../../common-prefix-core-response-source-audit.md)、[精确身份账本](../../../../common-prefix-core-response-intake/source-identities.json)分开记录作者、审者和 root 的完整/限定阅读。Root 另已完整读取 P37 ID/OC/审稿/报告共 815 LF，这不扩张任何旧独审票。作者的旧 TPC/DPS 作者、TSD/PAT 审者角色，审者的 XC 共著与 CT 旧独审角色均保持真实归属。
 
 FW/VW/P39 的已刊 proof/review 被作者与审者完整阅读；审者对官方 Panis v2 只新核读指定定理及局部 Cauchy 片段。其固定外盒常数修正和无定量三维 rate 的边界保留。Root 没有在本批新全读该 primary 或 §5，也没有把库内祖先审稿重计成新 primary PASS。
 
-本批从实际已核验的第109批接续，并安装其[实际发布收据](../input/publication-batch109.json)。只新增本 unit 文件并对 ENTRY/README/status 作纯插入；提交前重新读取实际 main、完整树与并行索引，使用实际父提交的非强制 CAS。完整发布后读回结果由随后独立收据记录，不能由本预提交文字提前宣称。
+本批从实际已核验的第109批接续，并安装其[实际发布收据](../../../../publication-batch109.json)。只新增本 unit 文件并对 ENTRY/README/status 作纯插入；提交前重新读取实际 main、完整树与并行索引，使用实际父提交的非强制 CAS。完整发布后读回结果由随后独立收据记录，不能由本预提交文字提前宣称。
 
 后到 CGP 作者稿及窗口后验方向单独研究和审查，不作为 PCC 冻结证明的前提。原始问题保持 OPEN；下一步继续检验真实终末自旋响应与源扇区混合，而不是从本批 parity 命中省略那一层证明。

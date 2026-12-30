@@ -672,9 +672,9 @@ is in [the author handoff](../msg/iic-capacity.md).
 The primary finite results above have complete proofs here.
 
 The principal inspected repository input is Ising 3.3.3's
-[AR manuscript](https://github.com/ACACIA0047/ising-model/blob/9f7235e8a95a757cba67f6eb201b43ddcd9e910a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/short-source-switching-and-gaussian-return.md)
+[AR manuscript](https://github.com/TheorySwampland/ising-model/blob/9f7235e8a95a757cba67f6eb201b43ddcd9e910a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/short-source-switching-and-gaussian-return.md)
 and its
-[complete nonauthor review](https://github.com/ACACIA0047/ising-model/blob/9f7235e8a95a757cba67f6eb201b43ddcd9e910a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-short-source-switching-and-gaussian-return.md).
+[complete nonauthor review](https://github.com/TheorySwampland/ising-model/blob/9f7235e8a95a757cba67f6eb201b43ddcd9e910a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-short-source-switching-and-gaussian-return.md).
 Both were read in full before adoption. FE and its complete review were
 also read in full, together with the actual plain-unit finite signed-ghost
 component identity, reflected-screen proof through its critical-state

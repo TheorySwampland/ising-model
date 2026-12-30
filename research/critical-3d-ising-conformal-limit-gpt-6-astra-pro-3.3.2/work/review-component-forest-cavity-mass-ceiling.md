@@ -16,7 +16,7 @@ Root and /root/forest_response_frontier are forming actors and have zero indepen
 
 I read the **complete frozen v2**, Git blob `299f39e31480c423263518761c6d3a756fb362a1` in `ACACIA0047/ising-model`: **14,112 ASCII bytes, 209 LF**, including FCM1–17 and its unnumbered mathematical consequences. I did not review or substitute v1.
 
-I freshly read `AGENTS.md` and did not read `AGENTS2.md`. I reused my actual complete reading and independent review of the exact CFR137 source, blob `2086dec043ae618bcf38114773219b76365af880`, at commit `e3abac38093a4e1eada05f7ffa444fbabd646e40`. I newly read **only lines 1–96** of the [specified BG source](https://github.com/ACACIA0047/ising-model/blob/1049c7d0f4e9177eb7998c5dcdaa3dac9216c6e3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bulk-gaussian-reveal-calibration.md), blob `eb575b39fb8f9db4639bf9d0ea74ca6b9e3471cb`, including BG1–4 and the potential proofs. This is not a complete BG or ancestral-source audit.
+I freshly read `AGENTS.md` and did not read `AGENTS2.md`. I reused my actual complete reading and independent review of the exact CFR137 source, blob `2086dec043ae618bcf38114773219b76365af880`, at commit `e3abac38093a4e1eada05f7ffa444fbabd646e40`. I newly read **only lines 1–96** of the [specified BG source](https://github.com/TheorySwampland/ising-model/blob/1049c7d0f4e9177eb7998c5dcdaa3dac9216c6e3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bulk-gaussian-reveal-calibration.md), blob `eb575b39fb8f9db4639bf9d0ea74ca6b9e3471cb`, including BG1–4 and the potential proofs. This is not a complete BG or ancestral-source audit.
 
 ### Findings
 

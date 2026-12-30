@@ -1,6 +1,6 @@
 # Single-current positive-component prediction and the remaining vacuum attachment
 
-> 第88批采用（2026-10-08 UTC）：PT1–PT17 与全部相应极限论证已通过[完整独立非作者审稿](review-single-current-positive-component-prediction.md)。冻结正文逐字保留；共同作者为 retained_profile_continuation 与 root，额外真空扩张仍未控制。[来源与采用边界](../input/single-positive-current-source-audit.md)。
+> 第88批采用（2026-10-08 UTC）：PT1–PT17 与全部相应极限论证已通过[完整独立非作者审稿](../../received-mpc/candidate/sources/review-single-current-positive-component-prediction.md)。冻结正文逐字保留；共同作者为 retained_profile_continuation 与 root，额外真空扩张仍未控制。[来源与采用边界](../../../../../single-positive-current-source-audit.md)。
 
 Ising 3.3.3. Authors: retained_profile_continuation and root. This is a new author manuscript, awaiting a complete nonauthor review. No preceding frozen object is changed.
 

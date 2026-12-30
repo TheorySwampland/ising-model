@@ -381,7 +381,7 @@ The result does not prove a positive non-Gaussian defect, all-mesh covariance or
 ## 8. Prior results, precise differences and actual source scope
 
 The old .3.2 results below are fixed at public commit
-[7ae1b559dda523210d29d6ce7c0ca5764bd082ad](https://github.com/ACACIA0047/ising-model/tree/7ae1b559dda523210d29d6ce7c0ca5764bd082ad/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work).
+[7ae1b559dda523210d29d6ce7c0ca5764bd082ad](https://github.com/TheorySwampland/ising-model/tree/7ae1b559dda523210d29d6ce7c0ca5764bd082ad/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work).
 All units have equal standing; the comparison concerns hypotheses and proofs, not their names or sequence numbers.
 
 - [gaussian-law-flow-entropy-and-score.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-entropy-and-score.md), blob **543f20d59f014c964fbc96ef9c2c4fbc8fdf90af**, already proves Gaussian-probe \(N^{-1}\) even-local self-averaging (1.7), \(\mathbb E[TY^3]-3=O(N^{-1})\) (4.3), scalar projected-score bounds, and an integrable fixed-noise entropy error (7.1)–(7.8). Its (7.5) is

@@ -2,9 +2,9 @@
 
 日期：2026-10-07。Unit：**Ising 3.3.3**。本稿给出一个辅助 Gaussian 比较场及完全显式的谱计算，不是实际 Ising 模型的反例。
 
-**来源与新增范围。** 最近邻格点 GFF 的方向 Hessian 比较，及其普通方差／反射范数区别，已由 unit 3.3.4 的 [bond-reflection.md §§3–5](https://github.com/ACACIA0047/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/bond-reflection.md) 给出；本次直接读取了该固定版本并独立复算所用部分，Git blob 为 `73ad69adb4c941fdcd623bc95f6d8df875e08a27`。不得把该构造重新认领为本 unit 的原创。
+**来源与新增范围。** 最近邻格点 GFF 的方向 Hessian 比较，及其普通方差／反射范数区别，已由 unit 3.3.4 的 [bond-reflection.md §§3–5](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/bond-reflection.md) 给出；本次直接读取了该固定版本并独立复算所用部分，Git blob 为 `73ad69adb4c941fdcd623bc95f6d8df875e08a27`。不得把该构造重新认领为本 unit 的原创。
 
-主研究会话提出从该比较的完整 Fourier 式检验联合二阶展开。本稿作者 audit_old_unit 推导下面的联合余项恒等式、显式切向谱聚集，以及无向边 Gaussian 的有限程接触补法。主研究会话另行重算了主要代数和接触补法；本文完成后的独立审查另行记录。作为对照的实际 Ising 定理是 unit 2 的 [anisotropic-contact-covariance.md (1)–(60)](https://github.com/ACACIA0047/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md)，Git blob `b40f98171767a6d13992d307873b901de4184b8b`。其在本 unit 的独立审查为 [review-peer-anisotropic-contact.md](review-peer-anisotropic-contact.md)。
+主研究会话提出从该比较的完整 Fourier 式检验联合二阶展开。本稿作者 audit_old_unit 推导下面的联合余项恒等式、显式切向谱聚集，以及无向边 Gaussian 的有限程接触补法。主研究会话另行重算了主要代数和接触补法；本文完成后的独立审查另行记录。作为对照的实际 Ising 定理是 unit 2 的 [anisotropic-contact-covariance.md (1)–(60)](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md)，Git blob `b40f98171767a6d13992d307873b901de4184b8b`。其在本 unit 的独立审查为 [review-peer-anisotropic-contact.md](review-peer-anisotropic-contact.md)。
 
 本稿的结论只限制从所列二点谱与反射条件推出新结论的逻辑接口。原题的固定幂次、全尺度、非高斯共形极限目标没有因本稿而解决。
 

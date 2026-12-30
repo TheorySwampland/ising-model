@@ -24,7 +24,7 @@ Ising 3.3.4；读取者 `/root/frontier_review`；2026-10-12 UTC。阶段为 sou
 | 3.3.6 | Batch22：正场下真实倾斜 complete-current 流；另一有限 star OS 接口 | 选读 TF 报告段落，OS 仅读导航标题及报告导言；TF 明示 moving exterior budget 的独立下界未证。 |
 | 3.3.7 | Batch014：原条件协方差响应符号及有限揭示和；弱观测与三 pin 接口 | 选读 CC 报告段落及最终范围表；正的宏观揭示幅度仍未付，H2 自身仍是假设。没有全文接入三份正文。 |
 
-这些选择依据 actual P、normalizer 和正下界的相关性，不按 unit 序号或贡献排名。选择在导航完成后、任何选定主文读取之前向 Root 交付，且当时已给出四个主文/审稿的精确 Git blob。全部 13 件本次实际下载文件的五项身份、完整/局部读域及观察时钟在来源账中逐项保存；导航报告和源作者的阅读不会自动变成本人的直接祖先阅读。[N1][N2][N3][N4][N5][N6]
+这些选择依据 actual P、normalizer 和正下界的相关性，不按 unit 序号或贡献排名。选择在导航完成后、任何选定主文读取之前向 Root 交付，且当时已给出四个主文/审稿的精确 Git blob。全部 13 件本次实际下载文件的五项身份、完整/局部读域及观察时钟在来源账中逐项保存；导航报告和源作者的阅读不会自动变成本人的直接祖先阅读。N1N3N5
 
 ## 3. BCR：实际原双 pair 律下的新归约
 
@@ -118,15 +118,9 @@ BCR 原作者文字保留形成期 RPF/FNC pending；后来完整审稿明确记
 
 本次 52 次 GitHub connector GET 均成功：39 次 metadata、13 次 exact file acquisition；没有数学程序、模拟、枚举、收到 helper 的代码体读取/执行/import、Git CLI、远端写入、peer 修改或 own 新候选目录访问。RADM/RRC 的形成与审查目录均未访问。已有大树 Transport closed 是前次任务背景，本次分层读取无该故障。全部全文读取均无显示截断。最终报告、完整来源账和 freeze 的真实自读与字节闭合另外记录，不预记 Root 已完整接收或采用。
 
-[BCR]: https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md
-[BCR-R]: https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-boundary-cluster-pairs-in-the-actual-root-response.md
-[BCR-A]: https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/boundary-cluster-pairs-and-actual-root-response/author/source-reading-and-contributions.md
-[BCR-S]: https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/boundary-cluster-pairs-and-actual-root-response/complete-review/source-reading-and-scope.md
-[FM]: https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/physical-fk-source-mass-separation.md
-[FM-R]: https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-physical-fk-source-mass-separation.md
-[N1]: navigation-sources/332-batch104-report.md
-[N2]: navigation-sources/333-continuation-boundary-cluster-pairs-and-actual-root-response-2026-10-12.md
-[N3]: navigation-sources/335-batch-38.md
-[N4]: navigation-sources/335-batch-39.md
-[N5]: navigation-sources/336-batch-22.md
-[N6]: navigation-sources/337-batch-014.md
+[BCR]: https://github.com/TheorySwampland/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md
+[BCR-R]: https://github.com/TheorySwampland/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-boundary-cluster-pairs-in-the-actual-root-response.md
+[BCR-A]: https://github.com/TheorySwampland/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/boundary-cluster-pairs-and-actual-root-response/author/source-reading-and-contributions.md
+[BCR-S]: https://github.com/TheorySwampland/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/boundary-cluster-pairs-and-actual-root-response/complete-review/source-reading-and-scope.md
+[FM]: https://github.com/TheorySwampland/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/physical-fk-source-mass-separation.md
+[FM-R]: https://github.com/TheorySwampland/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-physical-fk-source-mass-separation.md

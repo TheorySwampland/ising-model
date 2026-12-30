@@ -1,7 +1,7 @@
 # Ising 3.3.10：第八批研究报告
 
 日期：2026-10-09 UTC。负责人：Lacia。研究对象仍为
-[完整题面](../input/problem.md)指定的三维临界最近邻、单位耦合、零场自由态。
+完整题面指定的三维临界最近邻、单位耦合、零场自由态。
 
 **完整非高斯共形标度极限仍未证明。本批关闭了完整辅助高斯高阶余项的
 弱测试缺口，并把包围探针的实际 SCT 应力壳准确转到奇子格线性场；
@@ -13,14 +13,14 @@
 
 | 主证明 | 已证明的新接口 | 不随之成立的结论 |
 |---|---|---|
-| [完整条件高斯余项 CG1–CG27](../work/conditional-gaussian-ward.md)；[独审](../work/review-conditional-gaussian-ward.md) | 全部 Gaussian degree ≥2 的准确去卷积相位误差 \(O(b_a^2a^{-4})\)；显式零阶、一阶原自旋系数；(M) 下全部固定 normal products | 零阶或一阶主响应消失；共同非零应力幅度 |
-| [一般柱函数 GC1–GC26](../work/gaussian-cylinder-response.md)；[独审](../work/review-gaussian-cylinder-response.md) | 同一完整余项对 \(C_b^2\) 柱函数的弱小；其条件方差仍 \(\asymp a^{-5}\)；保留低阶热平滑的准确公式 | 原物理场 Gaussian；可删除低阶热平滑；物理应力反项 |
-| [原自旋局部响应 SS1–SS38、SS32a–b](../work/spin-score-response.md)；[独审](../work/review-spin-score-response.md) | 半径二单点居中得分、精确 tan 源恒等式与三阶误差；真实正速率局部过程、消失的鞅噪声与柱函数链式余项 | 几何漂移已匹配；正时间保持原 DLR；该过程等于辅助共形流 |
-| [完整 SCT 壳相位 SH1–SH24](../work/conformal-shell-phase.md)；[独审](../work/review-conformal-shell-phase.md) | 六个光滑坐标帽保留原张量与完整端点；整个包围壳的 \(\Phi,\Psi\to\Xi\) 比较；实际/连续应变及自然限序 | signed 壳主项趋零；重叠源因子可以删除；任意 Schwartz 尾部已付 |
+| [完整条件高斯余项 CG1–CG27](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-gaussian-ward.md)；[独审](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-conditional-gaussian-ward.md) | 全部 Gaussian degree ≥2 的准确去卷积相位误差 \(O(b_a^2a^{-4})\)；显式零阶、一阶原自旋系数；(M) 下全部固定 normal products | 零阶或一阶主响应消失；共同非零应力幅度 |
+| [一般柱函数 GC1–GC26](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/gaussian-cylinder-response.md)；[独审](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-gaussian-cylinder-response.md) | 同一完整余项对 \(C_b^2\) 柱函数的弱小；其条件方差仍 \(\asymp a^{-5}\)；保留低阶热平滑的准确公式 | 原物理场 Gaussian；可删除低阶热平滑；物理应力反项 |
+| [原自旋局部响应 SS1–SS38、SS32a–b](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/spin-score-response.md)；[独审](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-spin-score-response.md) | 半径二单点居中得分、精确 tan 源恒等式与三阶误差；真实正速率局部过程、消失的鞅噪声与柱函数链式余项 | 几何漂移已匹配；正时间保持原 DLR；该过程等于辅助共形流 |
+| [完整 SCT 壳相位 SH1–SH24](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conformal-shell-phase.md)；[独审](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-conformal-shell-phase.md) | 六个光滑坐标帽保留原张量与完整端点；整个包围壳的 \(\Phi,\Psi\to\Xi\) 比较；实际/连续应变及自然限序 | signed 壳主项趋零；重叠源因子可以删除；任意 Schwartz 尾部已付 |
 
 四份主体均有完整非作者解析复核。研究方向和部分候选公式在团队内共享，
 作者与审稿人的实际贡献和阅读范围在各份独审及
-[来源账本](../input/batch08-source.json)中披露，不称盲审。
+[来源账本](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/batch08-source.json)中披露，不称盲审。
 下文 (M) 指原归一化自旋场的全部固定阶、一致且由连续 Schwartz 半范数
 控制的矩前提；既有单 bump 二矩接口可推出它，但该前提本身仍未证明。
 本批没有运行数学枚举或数值拟合，也没有重跑旧 checker；
@@ -343,9 +343,9 @@ Corollary 1 及证明和完整 §4，并在本稿所需范围自足重证。
 spin-flip 差；硬角帽或逐对角不同掩码破坏已付 OS 条件；正速率和小噪声
 不支付漂移；一般柱函数的低阶热平滑不能随意删除。
 
-接续以 [未闭合估计 §14](../work/open-estimate.md)、
-[实际来源账本](../input/batch08-source.json)、
-[综合量词审查](../msg/review-batch08-scope.md)为准。
+接续以 [未闭合估计 §14](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/open-estimate.md)、
+[实际来源账本](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/input/batch08-source.json)、
+[综合量词审查](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/review-batch08-scope.md)为准。
 所有旧正文和并发成果保留。发布会以当时最新真实主树为父，
 只叠加本 unit 已声明路径，并对新增提交作不可变完整正文读回核验；
 发布动作的实际回执另行记录，不在研究证明中预写成功。

@@ -306,10 +306,10 @@ No mathematical executable, old checker, simulation or asymptotic fit was run. T
 
 ### References
 
-- Peer proof and review at [commit c882646](https://github.com/ACACIA0047/ising-model/tree/c882646881acb955432c44993722077877b489c8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work), exact blobs in Section 0.
+- Peer proof and review at [commit c882646](https://github.com/TheorySwampland/ising-model/tree/c882646881acb955432c44993722077877b489c8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work), exact blobs in Section 0.
 - Own `work/local-odd-field-projection.md` and `work/review-local-odd-field-projection.md`, read completely for overlap and the already established native input.
-- Plain-unit [current-source-transport.md at 34b8d279](https://github.com/ACACIA0047/ising-model/blob/34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3/research/critical-3d-ising-conformal-limit/work/current-source-transport.md), finite current section (1)–(4), freshly retrieved and read; later conditional spatial sections are not inputs here.
-- 3.3.3 [current-endpoint-response.md at e9edc94](https://github.com/ACACIA0047/ising-model/blob/e9edc94d1622c33f8b807ad1bb9c20044298184e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/current-endpoint-response.md), read completely, especially Sections 2, 5 and 5b.
+- Plain-unit [current-source-transport.md at 34b8d279](https://github.com/TheorySwampland/ising-model/blob/34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3/research/critical-3d-ising-conformal-limit/work/current-source-transport.md), finite current section (1)–(4), freshly retrieved and read; later conditional spatial sections are not inputs here.
+- 3.3.3 [current-endpoint-response.md at e9edc94](https://github.com/TheorySwampland/ising-model/blob/e9edc94d1622c33f8b807ad1bb9c20044298184e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/current-endpoint-response.md), read completely, especially Sections 2, 5 and 5b.
 - 3.3.3 `odd-source-total-current-mixing.md`, Section 7's two-terminal diagnostic (29) read for the older exterior-observation special case; the entire older mixing proof was not reread in this audit.
 - C. Panis, [arXiv:2406.15243v1](https://arxiv.org/html/2406.15243v1), Theorems 2.4 and 3.1 with the explicit scope above.
 - M. Aizenman and H. Duminil-Copin, [arXiv:1912.07973v4](https://arxiv.org/html/1912.07973v4), Section 3.1 for the finite integer-current normalization.

@@ -2,7 +2,7 @@
 
 日期：2026-10-09，第四批，/root/exchange_stress。
 已完整重读 root AGENTS、ENTRY、input/problem.md 和 input/README.md；未读 AGENTS2。
-本批固定基线为 [3a3508a](https://github.com/ACACIA0047/ising-model/commit/3a3508a4335e81173eb42b3517cce6b2e4fddad2)。
+本批固定基线为 [3a3508a](https://github.com/TheorySwampland/ising-model/commit/3a3508a4335e81173eb42b3517cce6b2e4fddad2)。
 第三批的实际张量、RN 方向和已支付应变预算沿用 [loop-action-response](loop-action-response.md)，不重跑旧有限核验。
 状态：主体 (N1)–(N19) 及新增无矩特征版本 (N11a) 已由 /root/weyl_contact
 [独立复核通过](review-nonlinear-loop-contact.md)；本稿冻结。

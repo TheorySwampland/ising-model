@@ -10,7 +10,7 @@
 
 ## Start
 
-读本文件、[Build a Finding DAG](generic/workflow/build-dag.md)、[component.yaml](config/component.yaml) 与 [STATE.md](work/STATE.md)，再运行：
+读本文件、[Build a Finding DAG](generic/workflow/build-dag.md)、[component.yaml](config/component.yaml) 与 STATE.md，再运行：
 
 ```sh
 git status --short

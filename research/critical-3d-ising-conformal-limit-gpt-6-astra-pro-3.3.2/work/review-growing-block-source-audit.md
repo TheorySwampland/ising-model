@@ -38,7 +38,7 @@ The two additional quantitative inputs are the ordinary ferromagnetic pairing bo
 
 Its proof and endpoint scope were already reviewed from the repository's pinned source TeX. The prior audit recorded the harmless intermediate Fourier-prefactor bookkeeping issue rather than silently treating the source proof as an unexplained black box. Nothing in the present note needs a pointwise power-law asymptotic or a positive anomalous exponent.
 
-The one-test variance normalization and common covariance seminorm are from the independently checked, commit-pinned [compactness-route.md](https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/compactness-route.md), equations (1)–(5). In the notation of the reviewed note,
+The one-test variance normalization and common covariance seminorm are from the independently checked, commit-pinned [compactness-route.md](https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/compactness-route.md), equations (1)–(5). In the notation of the reviewed note,
 
 \[
 Q_N^+(f)\le C_s p_s(f)^2,

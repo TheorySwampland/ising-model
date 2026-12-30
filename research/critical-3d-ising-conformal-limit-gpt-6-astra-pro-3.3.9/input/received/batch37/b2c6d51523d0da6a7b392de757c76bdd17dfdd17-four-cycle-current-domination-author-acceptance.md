@@ -10,10 +10,10 @@ Unit：Ising 3.3.5。作者及本接收人：`/root/review_sixth_curvature`。�
 
 | 对象 | bytes / LF | SHA256 | Git blob |
 |---|---:|---|---|
-| [FC 正文](four-cycle-current-domination.md) | 36237 / 604 | `f9f819279f162b36b3e9a3c3f66ba55249cd135a7d47b7d801c93be08b6bb1cf` | `738ebd9e701914d40cd3644722b098d3dcb59938` |
-| [FC 来源](four-cycle-current-domination-source.json) | 20160 / 337 | `1a0da15d1a71f80e62eab0860a4ccd544228bbd34db19ef37fea16bdfe22ee4b` | `1ee4a0bbf7891e6cac6f4db0079606f04bec77a6` |
-| [FC 作者冻结](four-cycle-current-domination-author-freeze.json) | 5351 / 87 | `72a321ce11a2b17668c78888f70957a3c7e794ddfa418443092ccc3b090382b4` | `5bae06e4a1163b446be601372173eee8068ea074` |
-| [FC 完整独审](review-four-cycle-current-domination.md) | 39967 / 442 | `89398e9a8c6811469fb93e8e566b4e880c332423dc2a641f1141a5f4e1986094` | `e17b7608d4da2af7170850af3b74830ac402157a` |
+| [FC 正文](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/four-cycle-current-domination.md) | 36237 / 604 | `f9f819279f162b36b3e9a3c3f66ba55249cd135a7d47b7d801c93be08b6bb1cf` | `738ebd9e701914d40cd3644722b098d3dcb59938` |
+| [FC 来源](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/four-cycle-current-domination-source.json) | 20160 / 337 | `1a0da15d1a71f80e62eab0860a4ccd544228bbd34db19ef37fea16bdfe22ee4b` | `1ee4a0bbf7891e6cac6f4db0079606f04bec77a6` |
+| [FC 作者冻结](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/four-cycle-current-domination-author-freeze.json) | 5351 / 87 | `72a321ce11a2b17668c78888f70957a3c7e794ddfa418443092ccc3b090382b4` | `5bae06e4a1163b446be601372173eee8068ea074` |
+| [FC 完整独审](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-four-cycle-current-domination.md) | 39967 / 442 | `89398e9a8c6811469fb93e8e566b4e880c332423dc2a641f1141a5f4e1986094` | `e17b7608d4da2af7170850af3b74830ac402157a` |
 
 冻结前的作者全文回读仍按原 freeze 记录：正文 1–160、161–320、321–480、481–604 LF；source 最终 337 LF 全读。那些是我的作者工作，不充当本次非作者审查。本轮没有冒称重新审完 RP、DC、AC、MC 全部旧证明；其精确采用和实际既有阅读范围以 FC source、TG 完整独审及此次 FC review 为准。根 `AGENTS.md` 本轮又全文读取 31 LF，没有读取 `AGENTS2`。
 

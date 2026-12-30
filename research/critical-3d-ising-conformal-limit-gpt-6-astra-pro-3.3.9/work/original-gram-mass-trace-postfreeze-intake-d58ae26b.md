@@ -16,7 +16,7 @@ PT can be used directly for this unit's original finite initial \(\Pi_0\) under 
 
 All seven source paths have the common repository prefix:
 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/.
-The [PT main at the fixed public reference](https://github.com/ACACIA0047/ising-model/blob/d58ae26b836d28c8f5928c2770705423856a6b58/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-mass-trace-moments.md) is the mathematical source. Local byte-identical copies are in postdht-pt-source-d58ae26b/.
+The [PT main at the fixed public reference](https://github.com/TheorySwampland/ising-model/blob/d58ae26b836d28c8f5928c2770705423856a6b58/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-mass-trace-moments.md) is the mathematical source. Local byte-identical copies are in postdht-pt-source-d58ae26b/.
 
 | Filename | B / LF | SHA256 | Git blob |
 | --- | --- | --- | --- |

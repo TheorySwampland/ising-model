@@ -1,8 +1,8 @@
 # Annealing the deleted domain before applying source mixing
 
-Written 2026-10-06. This note continues [the bounded domain response](bounded-domain-conformal-response.md). It obtains a genuine estimate after averaging over the reference cluster, without division by its small vacuum probability. Established critical three-dimensional two-point bounds, axial spectral positivity, and an additive gradient estimate then give uniform escape of the cluster from fixed observation windows when both reference sources recede. The resulting local source continuity and zeroth-order global one-edge occupation covariance limit are unconditional for the actual critical lattice model. They have no first-order rate and do not prove conformal covariance.
+Written 2026-10-06. This note continues [the bounded domain response](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-domain-conformal-response.md). It obtains a genuine estimate after averaging over the reference cluster, without division by its small vacuum probability. Established critical three-dimensional two-point bounds, axial spectral positivity, and an additive gradient estimate then give uniform escape of the cluster from fixed observation windows when both reference sources recede. The resulting local source continuity and zeroth-order global one-edge occupation covariance limit are unconditional for the actual critical lattice model. They have no first-order rate and do not prove conformal covariance.
 
-**Subsequent sharpening, 2026-10-06.** [Adaptive spectral regularity](adaptive-spectral-regularity.md), independently [reviewed](review-adaptive-spectral-regularity.md), replaces the convenient bridge exponent \(1/191\) below by any fixed \(0<\kappa<1/3\), with a constant depending on \(\kappa\). The exact annealed, erasure, outside-cluster exchange and occupation identities below are unchanged. Their deterministic hit-probability errors can use the sharper power; the separate Panis exterior mixing tolerance remains qualitative.
+**Subsequent sharpening, 2026-10-06.** [Adaptive spectral regularity](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/adaptive-spectral-regularity.md), independently [reviewed](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-adaptive-spectral-regularity.md), replaces the convenient bridge exponent \(1/191\) below by any fixed \(0<\kappa<1/3\), with a constant depending on \(\kappa\). The exact annealed, erasure, outside-cluster exchange and occupation identities below are unchanged. Their deterministic hit-probability errors can use the sharper power; the separate Panis exterior mixing tolerance remains qualitative.
 
 ## 1. Finite notation and the useful annealed estimate
 
@@ -381,7 +381,7 @@ E=\{r\leftrightarrow s\text{ in }n_1+n_2\}.
 \tag{O1}
 \]
 
-The exact finite factorial identity from [the endpoint response note](current-endpoint-response.md) gives
+The exact finite factorial identity from [the endpoint response note](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/current-endpoint-response.md) gives
 
 \[
 \operatorname{Cov}^{ur,st}(L_e,\mathbf1_E)
@@ -562,7 +562,7 @@ Before taking the infinite-volume limit, both integrands depend on only finitely
 
 ### Fixed local even spin insertions and finite bond defects
 
-The bounded parity insertion needed to transfer (S1) to spin observables is already present in the read-only original unit's [local odd projection note, equations (5)–(6)](https://github.com/ACACIA0047/ising-model/blob/34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md). The pinned blob is \(40cf3fb0a2a7ea00f7eb6ac4f6a7415c2bc98bdd\). Only its elementary insertion identity is used here, with the new even-sector local comparison (S1).
+The bounded parity insertion needed to transfer (S1) to spin observables is already present in the read-only original unit's [local odd projection note, equations (5)–(6)](https://github.com/TheorySwampland/ising-model/blob/34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md). The pinned blob is \(40cf3fb0a2a7ea00f7eb6ac4f6a7415c2bc98bdd\). Only its elementary insertion identity is used here, with the new even-sector local comparison (S1).
 
 For a fixed finite even vertex set \(A\), choose a finite edge set \(F\) with \(\partial F=A\). Such an \(F\) exists by taking symmetric differences of paths pairing the vertices of \(A\). Set \(t_e=\tanh J_e\), \(\eta_e=n_e\bmod2\), and
 
@@ -653,7 +653,7 @@ Also \(\mathbb E K_B^2=(\cosh J)^L\) and \(\mathbb E K_B\log K_B=L\log\cosh J\).
 
 ### The global density also has a large essential supremum in the actual model
 
-There is a direct statement for the critical \(\mathbb Z^3\) erasure density itself. For every fixed finite \(C\), the finite-hole partition calculation in [the preceding note](bounded-domain-conformal-response.md), equations (13)–(15), passes to the critical free state and gives
+There is a direct statement for the critical \(\mathbb Z^3\) erasure density itself. For every fixed finite \(C\), the finite-hole partition calculation in [the preceding note](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-domain-conformal-response.md), equations (13)–(15), passes to the critical free state and gives
 
 \[
 0<\delta_C\le
@@ -704,7 +704,7 @@ The rigorous inputs used in (18) are exactly (10), Panis's one-near/one-far sour
 
 ## 7. Reproducible finite audit and remaining target
 
-[check_annealed_domain_response.py](../code/check_annealed_domain_response.py) enumerates current support/parity states exactly with rational weights, summing all integer counts without truncation. It checks (6) for windows that exclude \(r\), (4), the one-edge factorial response, the exact erasure density (23), and its local projection bound (24). It also checks the exterior-exchange involution, its source and weight preservation, the source-current coupling bound (S1), and the bounded insertion identities and inequality (S5)–(S6). It evaluates the finite path counterchecks as well. The output is retained in [annealed-domain-checks.json](../output/annealed-domain-checks.json). These checks test the finite identities, not the critical infinite-volume theorem.
+[check_annealed_domain_response.py](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/code/check_annealed_domain_response.py) enumerates current support/parity states exactly with rational weights, summing all integer counts without truncation. It checks (6) for windows that exclude \(r\), (4), the one-edge factorial response, the exact erasure density (23), and its local projection bound (24). It also checks the exterior-exchange involution, its source and weight preservation, the source-current coupling bound (S1), and the bounded insertion identities and inequality (S5)–(S6). It evaluates the finite path counterchecks as well. The output is retained in [annealed-domain-checks.json](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/annealed-domain-checks.json). These checks test the finite identities, not the critical infinite-volume theorem.
 
 From this unit's directory, reproduce the retained output with
 

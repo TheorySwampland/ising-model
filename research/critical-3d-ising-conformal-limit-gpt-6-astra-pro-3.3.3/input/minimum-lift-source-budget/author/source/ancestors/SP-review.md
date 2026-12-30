@@ -8,7 +8,7 @@ This is a nonauthor whole-manuscript review. I did not propose or draft these th
 
 ## 1. Final payload binding and correction history
 
-Adoption targets in the same work directory are [EJ](exchangeable-source-shadow-bound.md), [SR](ns-sequential-stopping-retention.md) and [SP](single-stop-prediction-budget.md). The table below binds their exact author payloads by the scratch basenames under which they were reviewed.
+Adoption targets in the same work directory are [EJ](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/exchangeable-source-shadow-bound.md), [SR](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sequential-stopping-retention.md) and [SP](../../../review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md). The table below binds their exact author payloads by the scratch basenames under which they were reviewed.
 
 Every line of all three final payloads was displayed and read after their last substantive or editorial revisions. Earlier complete reads were supplemented by complete final rereads, not merely a diff scan.
 

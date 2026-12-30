@@ -8,7 +8,7 @@
 
 ## 1. 原问题与本批推进位置
 
-原始要求仍为 [input/problem.md](../input/problem.md)：对三维最近邻、零外场、临界自由 Ising 态，找到固定的 \(\Delta\in(1/2,1)\) 和常数归一化，使
+原始要求仍为 input/problem.md：对三维最近邻、零外场、临界自由 Ising 态，找到固定的 \(\Delta\in(1/2,1)\) 和常数归一化，使
 \[
  \Phi_a(f)=c\,a^{3-\Delta}\sum_{x\in\mathbb Z^3}\sigma_x f(ax)
 \]
@@ -249,7 +249,7 @@ DE20/FD22 已证明 \(F_i\le\lambda\)，并已固定这一原始校准。有限�
 
 ## 8. 与原四阶及共形目标之间的缺口
 
-[RP5](../work/root-pair-posterior-budget.md) 仍要求原始同输出联合似然之下的移动 Hessian/Gram 平方预算；[CV28](../work/cubic-variance-cancellation.md) 仍要求固定正强度时以原 \(J=\mathcal T_0/(6V)\) 为尺度的相对上界。新 \(\mathcal E_k\) 是一阶场导数的时间积分，不是这两个对象。
+[RP5](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md) 仍要求原始同输出联合似然之下的移动 Hessian/Gram 平方预算；[CV28](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cubic-variance-cancellation.md) 仍要求固定正强度时以原 \(J=\mathcal T_0/(6V)\) 为尺度的相对上界。新 \(\mathcal E_k\) 是一阶场导数的时间积分，不是这两个对象。
 
 特别地，不能把 \(O(T^2)\) 得分界直接代入 CV25 的加性余项并宣称余项降阶；CV 的原流实验、三次抵消及所控制的误差对象必须另行识别。MS/RM 也没有推出任意组件事件、任意有效源或全部高阶累积量的符号与相对控制。
 

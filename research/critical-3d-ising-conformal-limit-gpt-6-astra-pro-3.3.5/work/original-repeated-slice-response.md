@@ -79,7 +79,7 @@ The full source and original denominator are still those of SL1. We do not use t
 
 ## 2. The earlier Gaussian input and explicit constants
 
-The Gaussian lower comparison is already present in peer Ising 3.3.4 **SR20**, in [shared-root source splitting at the immutable checkpoint](https://github.com/ACACIA0047/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/shared-root-source-splitting-batch17.md), and is adopted in own [RC5](original-component-riesz-capacity.md). It is not a new lemma of this manuscript. Evenness of \(G\), nonnegativity, and the exact Gaussian product give
+The Gaussian lower comparison is already present in peer Ising 3.3.4 **SR20**, in [shared-root source splitting at the immutable checkpoint](https://github.com/TheorySwampland/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/shared-root-source-splitting-batch17.md), and is adopted in own [RC5](original-component-riesz-capacity.md). It is not a new lemma of this manuscript. Evenness of \(G\), nonnegativity, and the exact Gaussian product give
 \[
  \begin{aligned}
  F_i

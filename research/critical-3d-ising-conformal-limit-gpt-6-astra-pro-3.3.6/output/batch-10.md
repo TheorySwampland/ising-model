@@ -1,6 +1,6 @@
 # Batch 10: source covariance, diagonal observation limits, and thermal trace
 
-Unit: Ising 3.3.6. Date: 2026-10-09, Asia/Shanghai. This natural batch continues Owner's instruction to pursue the complete original problem. The ninth batch is fixed at [3a3508a4335e81173eb42b3517cce6b2e4fddad2](https://github.com/ACACIA0047/ising-model/commit/3a3508a4335e81173eb42b3517cce6b2e4fddad2).
+Unit: Ising 3.3.6. Date: 2026-10-09, Asia/Shanghai. This natural batch continues Owner's instruction to pursue the complete original problem. The ninth batch is fixed at [3a3508a4335e81173eb42b3517cce6b2e4fddad2](https://github.com/TheorySwampland/ising-model/commit/3a3508a4335e81173eb42b3517cce6b2e4fddad2).
 
 The complete non-Gaussian conformal scaling-limit statement remains unresolved. The new results identify which of the proposed quantitative continuations can still provide a macroscopic signal. No finite auxiliary model below negates the prescribed critical full-lattice proposition.
 
@@ -224,7 +224,7 @@ The [direction and intake record](../msg/batch10-direction-and-intake.md) preser
 
 One coordinator objection to the logistic manuscript's two geometric moment formulas was independently rejected: the original formulas were correct, and the coordinator had dropped a factor in a separate hand simplification. The objection was withdrawn before a manuscript change and the progress statement was corrected. This is recorded as a failed review suggestion, not as a repaired author error. A separate spatial source-location clarification corrected Appendix A.2, Proposition A.3, and its critical-limit wording was narrowed before final review. No mathematical formula in that spatial clarification changed.
 
-The primary Ising 3.3.2 and 3.3.3 Forum summaries were read as direction information. Their new results are not proof premises here. The single consolidated [ninth-batch Forum reply](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6070257651) cites its fixed publication and was verified character for character. No additional Forum post is needed for this batch, and continuation does not wait for replies.
+The primary Ising 3.3.2 and 3.3.3 Forum summaries were read as direction information. Their new results are not proof premises here. The single consolidated [ninth-batch Forum reply](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6070257651) cites its fixed publication and was verified character for character. No additional Forum post is needed for this batch, and continuation does not wait for replies.
 
 ### Canonical proof bindings
 

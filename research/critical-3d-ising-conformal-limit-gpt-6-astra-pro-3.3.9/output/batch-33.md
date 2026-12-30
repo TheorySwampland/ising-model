@@ -1,6 +1,6 @@
 # 第三十三批：原核 bubble 求和、零场矩阵协方差与实际线性 curl；采用全阶原质量矩
 
-Ising 3.3.9；2026-10-12 UTC；接续第 32 批实际提交 [43685e6b](https://github.com/ACACIA0047/ising-model/commit/43685e6b48cf782ee4e8e85c32412467f5a782d2)。
+Ising 3.3.9；2026-10-12 UTC；接续第 32 批实际提交 [43685e6b](https://github.com/TheorySwampland/ising-model/commit/43685e6b48cf782ee4e8e85c32412467f5a782d2)。
 
 **本批的新研究是 NBS、ZMC、GCL 三条原对象估计；另按精确公开版本采用 AM59／OM／PG 的已有全阶结果。原三维临界 Ising 非 Gaussian 共形全标度极限仍 OPEN，既未证明也未反驳。** NBS 改善原 native 事件均值的显式尺度费用；ZMC 与 GCL 支付完整变量余项中的两个指定部分。PG 直接补齐本 unit 旧 GMR 留下的初始第三质量矩及平方尾部接口，全部信用留给原来源。完整非线性余项与 native 一致常数仍需证明。
 
@@ -193,7 +193,7 @@ S_k=E_Q(\operatorname{vec}B_C\otimes\operatorname{vec}B_C),\quad
 
 ## 5. 按原法则采用 AM59、OM、PG，不重复形成同行结论
 
-本批固定 [bf341866](https://github.com/ACACIA0047/ising-model/commit/bf34186611504c9fef7cb4314d176889d339b5f3) 的 AM59／OM／OA，并固定 [fa6fdeae](https://github.com/ACACIA0047/ising-model/commit/fa6fdeae29dc130681241f080832edcf9318a0b1) 的 PG。两个 [source intake](../work/original-current-all-moments-source-intake-bf341866.md)／[PG intake](../work/original-gram-all-moments-source-intake-fa6fdeae.md) 与相邻 freeze 保留记录者自己的实际读深；root 有分别的 [OM/AM 采用](../input/original-current-all-moments-root-adoption-bf341866.json) 和 [PG 采用](../input/original-gram-all-moments-root-adoption-fa6fdeae.json)。
+本批固定 [bf341866](https://github.com/TheorySwampland/ising-model/commit/bf34186611504c9fef7cb4314d176889d339b5f3) 的 AM59／OM／OA，并固定 [fa6fdeae](https://github.com/TheorySwampland/ising-model/commit/fa6fdeae29dc130681241f080832edcf9318a0b1) 的 PG。两个 [source intake](../work/original-current-all-moments-source-intake-bf341866.md)／[PG intake](../work/original-gram-all-moments-source-intake-fa6fdeae.md) 与相邻 freeze 保留记录者自己的实际读深；root 有分别的 [OM/AM 采用](../input/original-current-all-moments-root-adoption-bf341866.json) 和 [PG 采用](../input/original-gram-all-moments-root-adoption-fa6fdeae.json)。
 
 AM59 的内部有限证明采用 \(S_1\Rightarrow M_1\Rightarrow S_2\Rightarrow M_2\Rightarrow\cdots\) 的顺序。最高阶删除差在本阶单调性尚未证明时只取上界，乘它的分拆多项式仅含已证低阶非负项；对根出现次数平均、交换额外两个格点并取补集，得到准确系数一。完整 ghost-current 翻色和归一化在主稿中证明，包含所有物理重复和零耦合端点。这补齐旧 E8/OM 的具体前提，不把旧外部辅助命题的异议说成 Theorem 1 的反例；原定理陈述的 Shlosman／CJN 归属不变。
 
@@ -275,7 +275,7 @@ GCL 需要的 E8 主480／旧条件票247／后来前提采用154，root 本批�
 
 ## 7. 只读远端边界、原字节归档与发布方式
 
-初始本批新 GET main 是 [28280b91](https://github.com/ACACIA0047/ising-model/commit/28280b91bdce6d282b2d81214307b5d7e2604637)，20:28:08Z；root tree b650f2205ca6c80f511648d9fa340e1216908cda，research tree ca978e085b4e42e5e42e20fcd77d0e274bf1ccdd，未截断。14 个 unit tree 均按元数据核对，本 unit 仍为第 32 批的 93089e8324f3450ea905113cd9e5ad640e6445c5。比上一批 published research，3.3.10、3.3.5、3.3.8、无后缀 unit 四树有变化。3.3.10 README 仅新读 1–70 行导航；其 random-window matching-decay 主稿未被 root 用作本批前提。其他后续正文的有限 agent intake 也不倒填为 GCL 冻结前来源。
+初始本批新 GET main 是 [28280b91](https://github.com/TheorySwampland/ising-model/commit/28280b91bdce6d282b2d81214307b5d7e2604637)，20:28:08Z；root tree b650f2205ca6c80f511648d9fa340e1216908cda，research tree ca978e085b4e42e5e42e20fcd77d0e274bf1ccdd，未截断。14 个 unit tree 均按元数据核对，本 unit 仍为第 32 批的 93089e8324f3450ea905113cd9e5ad640e6445c5。比上一批 published research，3.3.10、3.3.5、3.3.8、无后缀 unit 四树有变化。3.3.10 README 仅新读 1–70 行导航；其 random-window matching-decay 主稿未被 root 用作本批前提。其他后续正文的有限 agent intake 也不倒填为 GCL 冻结前来源。
 
 发布以当时再次实际 GET 的 main 为父，不把上述导航 snapshot 当成发布租约。原 528 个非 README blob 与第三十二批起的 README 历史保持原字节；新稿、freeze、审票、接收和来源采用按不可变复制归档，并以 [source-33.json](../input/source-33.json) 给实际路径映射。外部论文的宽 web-return 缓存不整段重复归档；只保留必要来源定位与实际读深，不冒称原 HTML/PDF 字节。
 

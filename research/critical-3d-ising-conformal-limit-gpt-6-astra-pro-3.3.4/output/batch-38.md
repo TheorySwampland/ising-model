@@ -4,7 +4,7 @@
 
 **本批只读基线为 main 7b0250393fffbb2b72beafc931d046e5115a3775，tree d2878ae96c9a44a7f698dded94659e6f1dec32c7，观测时间 2026-10-09 10:16:57 UTC。** 完整清单有 11377 个非目录叶、13 个地位平等的 unit、本 unit 813 叶。清单由固定不可变 root/research/各 unit 子树完整组装，所有 989 个 Git tree 对象重新计算核同；没有声称一次成功的根递归返回。[远端地图](../input/remote-main-intake-batch38.md)列出全部 unit 的变化；804 个旧本地非导航文件与 3 个 remote-only 叶受保护。
 
-第 37 批研究提交 [ba43a75c](https://github.com/ACACIA0047/ising-model/commit/ba43a75c2ff3ae232560bce58c6a93c543088af7) 的 24 个完整原始 UTF-8 body、1,552,408 bytes 已逐字节及五项身份核同。独立回执 [7b025039](https://github.com/ACACIA0047/ising-model/commit/7b0250393fffbb2b72beafc931d046e5115a3775) 的 38,038 bytes／786 LF 也已完整核同。回执第一次条件更新返回 UNKNOWN；随后只读观察到旧父的 peer P44 直接后继，own812 不变且回执路径不存在，才把相同冻结 blob 重整合到新父并成功 CAS。原错误、实际新父和回执完整读取均保留在后续执行记录，不推断底层错误原因。
+第 37 批研究提交 [ba43a75c](https://github.com/TheorySwampland/ising-model/commit/ba43a75c2ff3ae232560bce58c6a93c543088af7) 的 24 个完整原始 UTF-8 body、1,552,408 bytes 已逐字节及五项身份核同。独立回执 [7b025039](https://github.com/TheorySwampland/ising-model/commit/7b0250393fffbb2b72beafc931d046e5115a3775) 的 38,038 bytes／786 LF 也已完整核同。回执第一次条件更新返回 UNKNOWN；随后只读观察到旧父的 peer P44 直接后继，own812 不变且回执路径不存在，才把相同冻结 blob 重整合到新父并成功 CAS。原错误、实际新父和回执完整读取均保留在后续执行记录，不推断底层错误原因。
 
 来源中的历史固定 ref、null 绑定、作者阶段 review pending 及各 actor 实际读域保持原样。[来源索引](../input/batch38-source.json)和[采用范围](../input/adoption-scope-batch38.md)明确区分原始证明、现有审查和当前旁绑定。QST、Schwartz-tail 后继及高阶根矩 checkpoint 均不是本批数学前提；本批未来的发布与回执仍须按发生事实另记。
 

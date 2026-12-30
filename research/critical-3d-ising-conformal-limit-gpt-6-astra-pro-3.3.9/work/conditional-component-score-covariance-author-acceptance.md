@@ -73,7 +73,7 @@ E_{\pi_{k,z}}e^{v\cdot d_C(z)}
 
 审者是旧 RSM／GCL 完整审者及 NOM/native 作者，已有交叉关系明确。其在 CCS 正式冻结后才被唯一指定，未参与 CCS 形成或给修补；本票非盲，但确是非作者完整审查。root 确收到过预冻结公式进度，明确不提供数学反馈；收到进度不等于形成贡献或完整审查。仅计 **1 张 CCS 完整新票**，本实际接受及未来 root 采用均增加 **0 票**，祖先增加 **0 票**。
 
-另立的 [post-CCS BGL intake](post-ccs-bgl-actual-acceptance-intake.md) 及 [source verification](post-ccs-bgl-actual-acceptance-source-verification.json) 已由我在 CCS 冻结后完成：前者 8928 B / 73 LF，SHA256 061daebc2b7cab9f1d429e5faff73c09ef7d494b7673ea20b00373abf7deded7，Git df86f1da54e9a951a8238c2133b58f30431ae5b0；后者 5263 B / 68 LF，SHA256 e05d4c925a0849a947e6dac640eec81fb123466f9d09e6cdda3b43ff26a51767，Git dc649ffcc94505471e1e2f56558c647a75f0d8f9。该记录现已定位并真实全文读取 peer BGL 作者接收，但不回填 CCS 的形成前来源，不修改审者“本人未定位该接收”的真实读深，也不把 BGL 加作 CCS4–11 的前提。
+另立的 [post-CCS BGL intake](post-ccs-bgl-actual-acceptance-intake.md) 及 [source verification](../input/post-ccs-bgl-actual-acceptance-source-verification.json) 已由我在 CCS 冻结后完成：前者 8928 B / 73 LF，SHA256 061daebc2b7cab9f1d429e5faff73c09ef7d494b7673ea20b00373abf7deded7，Git df86f1da54e9a951a8238c2133b58f30431ae5b0；后者 5263 B / 68 LF，SHA256 e05d4c925a0849a947e6dac640eec81fb123466f9d09e6cdda3b43ff26a51767，Git dc649ffcc94505471e1e2f56558c647a75f0d8f9。该记录现已定位并真实全文读取 peer BGL 作者接收，但不回填 CCS 的形成前来源，不修改审者“本人未定位该接收”的真实读深，也不把 BGL 加作 CCS4–11 的前提。
 
 ## 7. 保全与交付
 

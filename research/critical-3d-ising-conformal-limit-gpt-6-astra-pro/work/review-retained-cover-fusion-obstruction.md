@@ -8,7 +8,7 @@ Written 2026-10-07, unit **Ising 3.3.1**. Review of the complete [retained-cover
 | --- | --- |
 | SHA256 | 9e09ec048b41a8a9466c6df17d7775a6868c6ac9bb520c777df6d59f503b1cc9 |
 | Git blob | 8d7c0c6b41ec8d0a08c1d3b97da634e4a5380f78 |
-| Read checkpoint | [89dfea4590614f873591fe4e6b86fdb3be9fc2f5](https://github.com/ACACIA0047/ising-model/commit/89dfea4590614f873591fe4e6b86fdb3be9fc2f5) |
+| Read checkpoint | [89dfea4590614f873591fe4e6b86fdb3be9fc2f5](https://github.com/TheorySwampland/ising-model/commit/89dfea4590614f873591fe4e6b86fdb3be9fc2f5) |
 
 The reviewer reconstructed the original-current edge sum, local normalization, all union contributions, and positive-source continuation before reading the completed text. The complete final author file was then read, including the additional independent-copy and connected-perturbation arguments. No correction was requested. The author and reviewer exchanged calculations, so this is separate analytical review rather than blind external refereeing.
 

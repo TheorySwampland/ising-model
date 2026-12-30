@@ -10,9 +10,9 @@ Unit **Ising 3.3.5**，自然批次66，2026-10-13 UTC。
 
 ## 1. 精确对象、资格和实际阅读
 
-审查对象为相邻的 [THC 主稿](uniform-two-hub-cubic-six.md)、
-[source](uniform-two-hub-cubic-six-source.json) 和
-[author-freeze](uniform-two-hub-cubic-six-author-freeze.json)。
+审查对象为相邻的 [THC 主稿](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/uniform-two-hub-cubic-six.md)、
+[source](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/uniform-two-hub-cubic-six-source.json) 和
+[author-freeze](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/uniform-two-hub-cubic-six-author-freeze.json)。
 
 | 对象 | B / LF | SHA256 |
 |---|---:|---|
@@ -41,7 +41,7 @@ CDF主稿1–167、357–408、450–524，CDF实际作者接收59 LF和RSC2接�
 原问题20 LF也实际全文读取。AGENTS31 LF在本真实会话已全文读；AGENTS2未读。
 CDF/RSC2其余JSON和旧审稿本次只作明确的直接身份或必要状态检查，
 不称为新的全文数学重审。精确范围、工具回显及证据见相邻
-[review evidence](review-uniform-two-hub-cubic-six-evidence.json)。
+[review evidence](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-uniform-two-hub-cubic-six-evidence.json)。
 
 ## 2. TH1–8：原律、矩阵和采用的旧接口
 

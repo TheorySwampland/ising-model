@@ -519,7 +519,7 @@ No older search or checker is rerun for this manuscript.
   logarithmic moment budget. Its main proof and its reference
   normalization were inspected directly; RF has its own separate
   nonauthor review. GD's signed interpolation is not part of RF.
-- Unit 3.3.2, [Lee--Yang coordinates](https://github.com/ACACIA0047/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lee-yang-coordinates.md),
+- Unit 3.3.2, [Lee--Yang coordinates](https://github.com/TheorySwampland/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lee-yang-coordinates.md),
   read completely at the batch04 intake: the scalar paired product,
   its Gaussian-limit caveat, and the positive-cone polarization
   distinction. Its new low-root response hypotheses are not adopted.

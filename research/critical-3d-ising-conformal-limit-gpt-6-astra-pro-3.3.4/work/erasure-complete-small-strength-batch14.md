@@ -28,7 +28,7 @@ All mask flags are known. At each fixed scale and strength the full mask is fini
 \]
 The coefficients in \(P_{1,B}\) may depend on the whole mask. Even and constant sectors have zero projection for this odd target. In particular \(0\le\Delta_B\le V\).
 
-The retained spatial and source inputs are [SB6–SB19](https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md):
+The retained spatial and source inputs are [SB6–SB19](https://github.com/TheorySwampland/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md):
 \[
 W\asymp R^3,\quad cR^{3/2}\le\lambda\le CR^2,
 \quad F_i\le\lambda,\quad V\asymp W\lambda,
@@ -88,7 +88,7 @@ First work in a finite zero-field pair-ferromagnet with degree at most D and cou
 -E[\sigma_i\mid\sigma_j=-,\text{other pins}]\bigr|\le G_{ij}.
 \tag{EC10}
 \]
-This is the normalized half-jump statement already reconstructed in [EG4](https://github.com/ACACIA0047/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-posterior-energy-comparison.md). Arbitrary signs of the other pins are allowed.
+This is the normalized half-jump statement already reconstructed in [EG4](https://github.com/TheorySwampland/ising-model/blob/6e7c48b5a02105e248f7ca77c085e90682216006/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/complete-posterior-energy-comparison.md). Arbitrary signs of the other pins are allowed.
 
 For distinct observed sites, order B and let \(m_i\) be the conditional mean of the next spin given all previous pin values. FKG and spin flip bound its absolute value by the mean under all previous plus pins. Adding those plus pins successively increases that mean by at most \(G_{ij}\) per pin: the binary regression increment is \(a(1-m_j)\), with \(0\le a\le G_{ij}\) and \(m_j\ge0\) in the plus background. Thus
 \[

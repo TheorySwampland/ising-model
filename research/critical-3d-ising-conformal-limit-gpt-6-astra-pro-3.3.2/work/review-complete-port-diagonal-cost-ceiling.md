@@ -59,7 +59,7 @@ Canonical editing may update status, actual source/read history and reception po
 
 ### Actual reading and dependency scope
 
-I freshly read `AGENTS.md`, not `AGENTS2.md`. I completely read the ISC subject and its explicit DPC premise, blob `d963e5826536a8ed0e3f9a20b42429b88c923950` (**5,791 ASCII bytes, 73 LF**). I newly read **lines 1–120 only** of the [specified GT manuscript](https://github.com/ACACIA0047/ising-model/blob/4c14d330620cd5d8a42b44c25f04377767e7d44c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md), blob `265ace9dfa1c28dd54d889b71c3f3019e238007a`, including GT1–5. I reused my completed FCM140 review and its actual bounded BG source reading for the FCM8 comparison.
+I freshly read `AGENTS.md`, not `AGENTS2.md`. I completely read the ISC subject and its explicit DPC premise, blob `d963e5826536a8ed0e3f9a20b42429b88c923950` (**5,791 ASCII bytes, 73 LF**). I newly read **lines 1–120 only** of the [specified GT manuscript](https://github.com/TheorySwampland/ising-model/blob/4c14d330620cd5d8a42b44c25f04377767e7d44c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md), blob `265ace9dfa1c28dd54d889b71c3f3019e238007a`, including GT1–5. I reused my completed FCM140 review and its actual bounded BG source reading for the FCM8 comparison.
 
 This is an independent review of **ISC’s conditional deduction** from its stated DPC/DPB19, FCM8 and GT5 inputs. It supplies **no second DPC review vote**, no fresh audit of DPB or GT ancestors, and no broader BG reading.
 

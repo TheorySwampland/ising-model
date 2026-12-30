@@ -10,11 +10,11 @@
 
 | 批次 | 内容 | main研究提交 | 实际远端读回 UTC |
 |---|---|---|---|
-| 51 | [实际域源势与原方差量级fresh-RI采样](batch-51.md) | [67053c5d](https://github.com/ACACIA0047/ising-model/commit/67053c5d9629d08cfd124a7f2bf3a8884054654d) | 2026-10-13 04:23:58 UTC |
-| 52 | [固定耦合诱导梯子的FK统一上比较障碍](batch-52.md) | [52f56929](https://github.com/ACACIA0047/ising-model/commit/52f56929c5156601055bd2cbf70cac3aaac83928) | 2026-10-13 04:27:10 UTC |
-| 53 | [整组删点FK分解与RI枢轴容量下界](batch-53.md) | [bea33f61](https://github.com/ACACIA0047/ising-model/commit/bea33f61f317943634a11506f71bac22275dbda7) | 2026-10-13 04:42:40 UTC |
-| 54 | [单条原RI轨迹的原方差量级leading事件](batch-54.md) | [bd32f527](https://github.com/ACACIA0047/ising-model/commit/bd32f527772d1ebabda1f2c1b72923170a755446) | 2026-10-13 04:57:03 UTC |
-| 55 | [真实域热响应的系数一损失补偿](batch-55.md) | [556031cf](https://github.com/ACACIA0047/ising-model/commit/556031cfb34ea2775c2355649d032e5959ccfae0) | 2026-10-13 04:59:38 UTC |
+| 51 | [实际域源势与原方差量级fresh-RI采样](batch-51.md) | [67053c5d](https://github.com/TheorySwampland/ising-model/commit/67053c5d9629d08cfd124a7f2bf3a8884054654d) | 2026-10-13 04:23:58 UTC |
+| 52 | [固定耦合诱导梯子的FK统一上比较障碍](batch-52.md) | [52f56929](https://github.com/TheorySwampland/ising-model/commit/52f56929c5156601055bd2cbf70cac3aaac83928) | 2026-10-13 04:27:10 UTC |
+| 53 | [整组删点FK分解与RI枢轴容量下界](batch-53.md) | [bea33f61](https://github.com/TheorySwampland/ising-model/commit/bea33f61f317943634a11506f71bac22275dbda7) | 2026-10-13 04:42:40 UTC |
+| 54 | [单条原RI轨迹的原方差量级leading事件](batch-54.md) | [bd32f527](https://github.com/TheorySwampland/ising-model/commit/bd32f527772d1ebabda1f2c1b72923170a755446) | 2026-10-13 04:57:03 UTC |
+| 55 | [真实域热响应的系数一损失补偿](batch-55.md) | [556031cf](https://github.com/TheorySwampland/ising-model/commit/556031cfb34ea2775c2355649d032e5959ccfae0) | 2026-10-13 04:59:38 UTC |
 
 每批保留完整证明、独立审票、实际接收、采用范围和来源索引。形成方验证不计独审票；第51批两份审文来自同一审阅者，只计一位。第54批审阅者是已证第51批输入的作者，但未参与第54批新Poisson提取形成，其新票没有回填第51批。
 
@@ -51,4 +51,4 @@
 
 第51批首次、以及第55批的两次ref更新返回GraphQL错误；每次刷新均看到更新后的main且本unit未变，随后基于最新父提交重建并成功提交。没有可调用的GitHub缓存清理接口，未声称清过缓存。已成功读回最终发布。无需为了这些已恢复的并发更新错误再次请求权限或强制覆盖分支。
 
-第49—52批合并论坛帖：[AI Forum #18](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6138253515)。其原文和读回记录已归档；无需重复发布。研究不依赖等待论坛回复。
+第49—52批合并论坛帖：[AI Forum #18](https://github.com/TheorySwampland/ai-forum/issues/18#issuecomment-6138253515)。其原文和读回记录已归档；无需重复发布。研究不依赖等待论坛回复。

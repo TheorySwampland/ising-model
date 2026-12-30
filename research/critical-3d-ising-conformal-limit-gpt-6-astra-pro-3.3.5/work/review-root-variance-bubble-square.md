@@ -151,7 +151,7 @@ Gaussian 平移比较只在原态恢复后使用。该论证既不交换尺度�
 \(\mathcal B_R\le\lambda\) 和 \(\lambda^2\le W\mathcal B_R\) 分别给
 \(1\le A_R\le W/\mathcal B_R\)，而 \(\mathcal B_R\ge1\) 给 \(A_R\le\lambda^2\)。代入原 CV 两式并除以同一正 \(J\)，得到 RV20 的 \(3\,5^{3/2}\) 与独立 \(5t\) 费用。\(t_mA_{R_m}\to0\) 自动给 \(t_m\to0\)，所以 RV21 两个极限均成立，即使 \(J(R_m)\to0\)。
 
-对数输入精确限定为 peer [Hardy H2 的固定原件](https://github.com/ACACIA0047/ising-model/blob/4b5dadc67212cada52bdc585c08c866f338aa2de/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md)。我重新手核 H1–H15 所用机制。DCP Theorem 1.3 在固定 \(\beta_c>0,L(\beta_c)=\infty\) 给主稿显示的未平方下界。MMS 的上方向用于 \(\ell^\infty\) 壳以控制 \(\chi_{4n}\)，下方向用于 \(\ell^1\) 壳以控制 bubble；这两个方向没有互换。
+对数输入精确限定为 peer [Hardy H2 的固定原件](https://github.com/TheorySwampland/ising-model/blob/4b5dadc67212cada52bdc585c08c866f338aa2de/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md)。我重新手核 H1–H15 所用机制。DCP Theorem 1.3 在固定 \(\beta_c>0,L(\beta_c)=\infty\) 给主稿显示的未平方下界。MMS 的上方向用于 \(\ell^\infty\) 壳以控制 \(\chi_{4n}\)，下方向用于 \(\ell^1\) 壳以控制 bubble；这两个方向没有互换。
 
 令 \(b_j=(j+1)G(je_1)\)、\(K_{nj}=n^{-1}\mathbf1_{\{j\le4n\}}\)。权重 \((j+1)^{-1/2}\) 的行和为 \(O((n+1)^{-1/2})\)，列和由 \(\sum_{n\ge\max(1,\lceil j/4\rceil)}n^{-3/2}\) 控制，包含 \(j=0\)。两次加权 Cauchy–Schwarz 因而给截断无关的 \(\ell^2\) 算子常数。先求和 \(c/n\le b_n(Kb)_n\)，再作 Cauchy–Schwarz，得到 \(\sum_{j\le4N}b_j^2\ge c\log N-C\)。
 

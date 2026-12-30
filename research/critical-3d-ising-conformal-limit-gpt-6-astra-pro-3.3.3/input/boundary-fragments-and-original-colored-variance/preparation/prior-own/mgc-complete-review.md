@@ -8,7 +8,7 @@
 
 ## 1. 精确对象、先冻准备与当前来源处置
 
-[主稿](received/uniform-pool-response-mass-gate-and-density-cost.md)：19,103 B／278 LF／0 CR，SHA256 c9e88ffec1bf252d21607f54ef2f9369ea8e3a99a4358c90b089977b0f93de57，Git blob cb8107ac0aa92aaa0fd10aa58f5799756f474fb1。[作者freeze](received/candidate-freeze.json)：10,837 B／368 LF，SHA256 a51b98ec0fc296609f2eac1e47bcfbbc6e83826604730386f115a00d1fb66233，blob ef703300e303d43c415032849584ac4e311b5892，实际作者冻结03:35:25.721979 UTC。
+[主稿](../../../pool-response-mass-gate/complete-review/received/uniform-pool-response-mass-gate-and-density-cost.md)：19,103 B／278 LF／0 CR，SHA256 c9e88ffec1bf252d21607f54ef2f9369ea8e3a99a4358c90b089977b0f93de57，Git blob cb8107ac0aa92aaa0fd10aa58f5799756f474fb1。作者freeze：10,837 B／368 LF，SHA256 a51b98ec0fc296609f2eac1e47bcfbbc6e83826604730386f115a00d1fb66233，blob ef703300e303d43c415032849584ac4e311b5892，实际作者冻结03:35:25.721979 UTC。
 
 本人旧 MGC preparation 已先于正式新交付冻结：51 bound，SHA256 0b45d44ad194bc142ef6a362f9b9a65d7781c7982f4ab9d99a68a3c9a3d99a6c。Root 报告实际接收全部正文／scope／freeze并核回51绑定与44原副本；其首次并行显示有clipping，随后独立补读，不能描述为root零clipping。本人的新review目录先确认不存在再创建，首个clock04:03:37 UTC，完整37对象实际接收04:04:40.081342 UTC，身份零差异。
 
@@ -20,7 +20,7 @@
 
 PPD旧N1只指出有限记录／可数整数坐标与整个样本集合字面可数性的区别。其证明先在已构造的极限P上使用真实j，未靠全样本可数性或全current TV；MGC main270–272也坚持先构造P再作解析估计。因此该非阻塞来源精度没有造成MGC新缺口。
 
-本人MGC准备末尾关于SWQ/SCPP/RP的旧“unread”措辞须按实际时间消歧：PPD旧prep159形成时四件SWQ/SCPP确为未直接读；此后本人PPD完整review已全文读SWQ327/review153、SCPP241/review220，共941LF。它们在MGC准备时已经是本人旧全文阅读，不是当前未读。RP两件仍未直接读。新[来源／历史核对](source-identity-and-history.json)及接触账明确此点，所有旧freeze不变；这不是MGC候选修补或新增来源证明。
+本人MGC准备末尾关于SWQ/SCPP/RP的旧“unread”措辞须按实际时间消歧：PPD旧prep159形成时四件SWQ/SCPP确为未直接读；此后本人PPD完整review已全文读SWQ327/review153、SCPP241/review220，共941LF。它们在MGC准备时已经是本人旧全文阅读，不是当前未读。RP两件仍未直接读。新[来源／历史核对](../../../pool-response-mass-gate/complete-review/source-identity-and-history.json)及接触账明确此点，所有旧freeze不变；这不是MGC候选修补或新增来源证明。
 
 ## 2. MGC1–6：完整原法与接口
 

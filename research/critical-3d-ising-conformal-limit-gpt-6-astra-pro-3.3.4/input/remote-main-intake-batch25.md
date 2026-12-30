@@ -4,7 +4,7 @@
 
 ## 1. 已完成发表和两次当前核对
 
-第24批[研究提交f765fc2](https://github.com/ACACIA0047/ising-model/commit/f765fc2d8608ebb10daf02ee41620d5db431b3ac)已成功发表，23个改变正文共772385字节逐一完整回读相同。[独立收据a1786bd](https://github.com/ACACIA0047/ising-model/commit/a1786bde87bec23b2e7f0458b58691ff934d54cb)也已发表并全文核准：研究tree为aca8f70655e830eb0268e2d0fdb47c3b98c9bd61，收据tree为6c0158a52e4859d938e245b18b68de5efa4ecd65，完整6403叶，本unit466叶。详见[原收据](../output/publication-batch24.json)。
+第24批[研究提交f765fc2](https://github.com/TheorySwampland/ising-model/commit/f765fc2d8608ebb10daf02ee41620d5db431b3ac)已成功发表，23个改变正文共772385字节逐一完整回读相同。[独立收据a1786bd](https://github.com/TheorySwampland/ising-model/commit/a1786bde87bec23b2e7f0458b58691ff934d54cb)也已发表并全文核准：研究tree为aca8f70655e830eb0268e2d0fdb47c3b98c9bd61，收据tree为6c0158a52e4859d938e245b18b68de5efa4ecd65，完整6403叶，本unit466叶。详见[原收据](../output/publication-batch24.json)。
 
 第25批首先只读main `608d4b0c7548a225b38057faef6b4ed588ec7d8a`，tree `45b601ba9862ae50ba3e0cbd6b61662484b2b8b6`，6423叶且未截断。相对第24批收据，30个路径改变均属于其他unit。本unit466叶的mode/type/blob完全一致。
 

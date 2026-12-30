@@ -5,7 +5,7 @@ Unit：**Ising 3.3.8**。只读摄取：**Lacia / root**。2026-10-12 UTC。
 ## 1. 又一次实际 main 与保全边界
 
 在四份本批主稿和报告已形成后，重新取得 main
-[`fcdc5c82958cefb3a8d07606b3776adb54dd2c1e`](https://github.com/ACACIA0047/ising-model/commit/fcdc5c82958cefb3a8d07606b3776adb54dd2c1e)，
+[`fcdc5c82958cefb3a8d07606b3776adb54dd2c1e`](https://github.com/TheorySwampland/ising-model/commit/fcdc5c82958cefb3a8d07606b3776adb54dd2c1e)，
 root tree `ae665a2d9c62cf94c45aa7b273fc649ff310b07c`，committer 时间 2026-10-12 03:01:44 UTC。
 相对中途摄取 `354c8512…`，compare 为 **2 个提交、22 个路径**，文件清单完整。
 
@@ -17,10 +17,10 @@ root tree `ae665a2d9c62cf94c45aa7b273fc649ff310b07c`，committer 时间 2026-10-
 
 | 来源，均固定于 fcdc5c82… | Git blob | 实际阅读 |
 | --- | --- | --- |
-| [3.3.10 第十四批报告](https://github.com/ACACIA0047/ising-model/blob/fcdc5c82958cefb3a8d07606b3776adb54dd2c1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-14.md) | `d68a76add1ca40aa857f5c0d2060509a135f121d` | **全文 279 LF**；报告中的 RG、LY 仅按报告归属，不作为新已复核主稿 |
-| [3.3.10 history-variance-loss.md，HV](https://github.com/ACACIA0047/ising-model/blob/fcdc5c82958cefb3a8d07606b3776adb54dd2c1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-variance-loss.md) | `51bce2bea74aff7f97f0d4ef39ef51636bcf4d54` | **全文 733 LF**，连续 1–260、261–520、521–733；源、证明、无限体积和失败部分均读到 |
-| [plain-3 native-energy-spectrum.md](https://github.com/ACACIA0047/ising-model/blob/fcdc5c82958cefb3a8d07606b3776adb54dd2c1e/research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md) | `2b9326255353024db9a9faf84481f4a9d8e88330` | 全文 627 LF，**实际仅读 1–150**，包含 R1–R3 声明和 U1–U6／有限 response 开头；后续证明未读 |
-| [plain-3 crossover-negative-response.md](https://github.com/ACACIA0047/ising-model/blob/fcdc5c82958cefb3a8d07606b3776adb54dd2c1e/research/critical-3d-ising-conformal-limit-3/work/crossover-negative-response.md) | `e3b38cb97311ac8b85dc5e6d521ff73af25eb8de` | 全文 450 LF，**实际仅读 1–150**，覆盖前部声明、实际路径和两局部偶多项式比较 (5)–(9)；后续证明未读 |
+| [3.3.10 第十四批报告](https://github.com/TheorySwampland/ising-model/blob/fcdc5c82958cefb3a8d07606b3776adb54dd2c1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-14.md) | `d68a76add1ca40aa857f5c0d2060509a135f121d` | **全文 279 LF**；报告中的 RG、LY 仅按报告归属，不作为新已复核主稿 |
+| [3.3.10 history-variance-loss.md，HV](https://github.com/TheorySwampland/ising-model/blob/fcdc5c82958cefb3a8d07606b3776adb54dd2c1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-variance-loss.md) | `51bce2bea74aff7f97f0d4ef39ef51636bcf4d54` | **全文 733 LF**，连续 1–260、261–520、521–733；源、证明、无限体积和失败部分均读到 |
+| [plain-3 native-energy-spectrum.md](https://github.com/TheorySwampland/ising-model/blob/fcdc5c82958cefb3a8d07606b3776adb54dd2c1e/research/critical-3d-ising-conformal-limit-3/work/native-energy-spectrum.md) | `2b9326255353024db9a9faf84481f4a9d8e88330` | 全文 627 LF，**实际仅读 1–150**，包含 R1–R3 声明和 U1–U6／有限 response 开头；后续证明未读 |
+| [plain-3 crossover-negative-response.md](https://github.com/TheorySwampland/ising-model/blob/fcdc5c82958cefb3a8d07606b3776adb54dd2c1e/research/critical-3d-ising-conformal-limit-3/work/crossover-negative-response.md) | `e3b38cb97311ac8b85dc5e6d521ff73af25eb8de` | 全文 450 LF，**实际仅读 1–150**，覆盖前部声明、实际路径和两局部偶多项式比较 (5)–(9)；后续证明未读 |
 
 plain-3 新 growing-bulk-response、local-even-fusion 只见完整 compare 的路径，没有读正文。3.3.10 的 RG／LY 主稿与新独立审票未读；HV 的新独立审票也未另取。HV 当前头部／尾部记有其作者与 reviewer 的已完成状态，属于**已读作者记录**，不冒称本 unit 本轮重新完成其整条祖先及审票认证。
 

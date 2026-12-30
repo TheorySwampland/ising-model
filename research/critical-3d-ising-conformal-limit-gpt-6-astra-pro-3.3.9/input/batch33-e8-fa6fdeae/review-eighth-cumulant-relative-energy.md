@@ -11,11 +11,11 @@ The reviewer read the entire frozen main and its entire source record, checked t
 | Reviewed object | UTF8 bytes | LF / CR | SHA256 | Git blob identity |
 | --- | ---: | ---: | --- | --- |
 | [Main](eighth-cumulant-relative-energy.md) | 31109 | 480 / 0 | 86077b83acc72636c617bf993855e2fd5c57137d007f38defd653451faf1abfa | d0e502a747927894998b090389293c6e9e37f492 |
-| [Author source record](eighth-cumulant-relative-energy-source.json) | 12539 | 162 / 0 | cbab608d15cbbab81999f48abb24cf7d4ba85e642f98de1d14ee1701576b7942 | c1cbeb92d283e94f1c3c0361a65420896174099f |
+| [Author source record](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/eighth-cumulant-relative-energy-source.json) | 12539 | 162 / 0 | cbab608d15cbbab81999f48abb24cf7d4ba85e642f98de1d14ee1701576b7942 | c1cbeb92d283e94f1c3c0361a65420896174099f |
 
 These identities were measured locally, matched the parent handoff, and were checked again during review. The source record parsed as JSON. The reviewer did not modify either object.
 
-The main's substantive authors are /root and /root/relative_flow_oct11. This reviewer supplied no pre-freeze derivation of the sharp eighth theorem. The reviewer did author the separate [CJN restricted-partition audit](cjn-restricted-partition-audit.md), which concerns an external auxiliary proposition. That audit authorship is disclosed; it does not make this reviewer an author of the eighth-tensor argument. Root's handcheck of that audit is an author-side check. This review provides no independent vote on the reviewer's own audit.
+The main's substantive authors are /root and /root/relative_flow_oct11. This reviewer supplied no pre-freeze derivation of the sharp eighth theorem. The reviewer did author the separate [CJN restricted-partition audit](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/cjn-restricted-partition-audit.md), which concerns an external auxiliary proposition. That audit authorship is disclosed; it does not make this reviewer an author of the eighth-tensor argument. Root's handcheck of that audit is an author-side check. This review provides no independent vote on the reviewer's own audit.
 
 The new verdict does not retroactively create full independent votes for SE50, RP, DE, FD, EB, FW54, or any other unit. Historical review records retain their historical scope. In particular the earlier SE review does not discharge the newly identified monotonicity-source issue.
 
@@ -29,9 +29,9 @@ The following extra local readings were bounded checks of the interfaces used by
 
 | Source | Actual displayed LF domain | Use in this review |
 | --- | --- | --- |
-| [RP](../root-pair-posterior-budget.md) | 1–200 of 266 | Original marked complete-component law, normalized partitions, zero-field root tensor and Gram normalization. |
-| [DE](../deletion-energy-response.md) | 226–255 of 371 | DE20 positive-spectral Gaussian convolution maximum and original-rate finite-domain comparison. |
-| [FD](../finite-strength-deletion-energy.md) | 217–248 of 273 | FD22–23 all-real-scale calibration and genuine finite free-domain scope. |
+| [RP](../../work/peer_alb_upstream/root-pair-posterior-budget.md) | 1–200 of 266 | Original marked complete-component law, normalized partitions, zero-field root tensor and Gram normalization. |
+| [DE](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/deletion-energy-response.md) | 226–255 of 371 | DE20 positive-spectral Gaussian convolution maximum and original-rate finite-domain comparison. |
+| FD | 217–248 of 273 | FD22–23 all-real-scale calibration and genuine finite free-domain scope. |
 
 The entire mathematical CJN v2 HTML body was read during the separate source-audit phase. Its printed Theorem 1 supplies the proposed statements of H4Mon and H6Mon, but the restricted auxiliary Proposition 2 obstruction prevents this reviewer from clearing that proof chain. The audit is limited to that auxiliary statement; the unrestricted signed sum in its example is positive. This review does not infer that Theorem 1 is false.
 

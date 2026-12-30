@@ -324,7 +324,7 @@ a change of endpoint law.
 ## 6. Sources and adoption status
 
 The CP body used only for HU9 is
-[clock-positive-integral-scalar-deletion-bound.md](clock-positive-integral-scalar-deletion-bound.md),
+[clock-positive-integral-scalar-deletion-bound.md](../../work/clock-positive-integral-scalar-deletion-bound.md),
 frozen 2026-10-12 14:25:04 UTC, 21,296 bytes / 522 LF, Git blob
 \(\mathtt{d672225695cf09bb814de8f6e96ecfd10dbc0a0b}\), SHA-256
 \(\mathtt{348d1db2ce2f2d7b89e2bc8a03998af8d8b78c45cc0f703500d27983943c6d62}\).
@@ -333,7 +333,7 @@ review it. Its complete independent review and actual author reception
 must precede adoption of HU14 as a paid theorem.
 
 The complete EFNR body was actually read from
-[the immutable original-field-normalizer source](https://github.com/ACACIA0047/ising-model/blob/388e0d5856a451fe6857237ffcade012a7a1a895/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md),
+[the immutable original-field-normalizer source](https://github.com/TheorySwampland/ising-model/blob/388e0d5856a451fe6857237ffcade012a7a1a895/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md),
 Git blob \(\mathtt{33db3c7b16e49cdc48149081f70bf2f6e1fd7d93}\),
 25,009 bytes / 333 LF. Its finite arbitrary-nonnegative-field identity,
 complete-subcritical-component passage and summable endpoint row
@@ -343,7 +343,7 @@ difference passage is separately justified above.
 
 For HU3, only the ordinary finite fourth-order Lebowitz bound and GKS
 are used, including repeated marks. The complete self-contained
-[Defect signed-energy-product source](https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md),
+[Defect signed-energy-product source](https://github.com/TheorySwampland/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md),
 blob \(\mathtt{4b31d0e121b4678328a042b8ca4518afc62bb4b0}\),
 11,241 bytes / 303 LF with its literal CR retained, was actually fully
 read. No general higher-Ursell monotonicity is invoked.

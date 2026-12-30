@@ -1,6 +1,6 @@
 # Independent review of the tree moment-threshold appendix
 
-Date: 2026-10-09. Reviewer: endpoint-bridge lane. Reviewed complete manuscript: [tree threshold appendix](../work/tree-threshold-appendix.md), equations (A1)–(A33), and its dedicated exact program and recorded output. The reviewer did not participate in this appendix's development. The common finite-tree source definitions and seven-moment recursion were separately reviewed in [the tree-source review](query-even-mode-review.md).
+Date: 2026-10-09. Reviewer: endpoint-bridge lane. Reviewed complete manuscript: [tree threshold appendix](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/tree-threshold-appendix.md), equations (A1)–(A33), and its dedicated exact program and recorded output. The reviewer did not participate in this appendix's development. The common finite-tree source definitions and seven-moment recursion were separately reviewed in [the tree-source review](query-even-mode-review.md).
 
 **Verdict: PASS.** The final main-file SHA-256 is `bd492d1e39d06e49fef56ab8e47c78512924afe485e4ad266b24a39c87c1d5e2`. The mathematical review used `9ba2fcefc30f4fb4705e89e247905f40c9c8feab7c41dcba107a805d4373e1bd`; the final version changes only the review-status paragraph and its link. No mathematical correction was requested.
 

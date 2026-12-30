@@ -49,7 +49,7 @@ Under \(\mathcal Q_R^{fg}\), the marks lie on opposite strict sides of \(P\). Th
 
 ## 2. Exact inputs and the result
 
-The inputs are the published [COT main](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/cross-plane-occupation-and-thin-sections.md) and its [complete review](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-cross-plane-occupation-and-thin-sections.md), [NDT](total-natural-dose-and-growing-plane-comparison.md) and its [complete review](review-total-natural-dose-and-growing-plane-comparison.md), and [MPC](separated-microscopic-plane-linear-continuity.md) and its [complete review](review-separated-microscopic-plane-linear-continuity.md). Their exact immutable identities and actual reading scopes accompany this note.
+The inputs are the published [COT main](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/cross-plane-occupation-and-thin-sections.md) and its [complete review](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-cross-plane-occupation-and-thin-sections.md), [NDT](../../../../matching-and-growth/own93-intake/sources/work/total-natural-dose-and-growing-plane-comparison.md) and its [complete review](../../../../matching-and-growth/own93-intake/sources/work/review-total-natural-dose-and-growing-plane-comparison.md), and [MPC](../../../../matching-and-growth/own93-intake/sources/work/separated-microscopic-plane-linear-continuity.md) and its [complete review](../../../../matching-and-growth/own93-intake/sources/work/review-separated-microscopic-plane-linear-continuity.md). Their exact immutable identities and actual reading scopes accompany this note.
 
 For clarity the three specific paid assertions are recorded here.
 

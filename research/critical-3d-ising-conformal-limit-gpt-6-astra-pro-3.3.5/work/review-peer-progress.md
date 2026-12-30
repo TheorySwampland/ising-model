@@ -420,7 +420,7 @@ peer 的后续临界小孔结论还需要其完整 source-star 和边界 screen�
 
 后续根节点提出 FK 颜色继承候选，触发了早于差分起点的旧稿回溯。由此找到 3.3.1 已有的 source-martingale-deletion-coupling 与 random-deleted-field-transport。两者的固定来源、完整独立复核、软弱化短推论以及本 unit 第六批删边接口，另保存在 [review-magnetization-coupling.md](review-magnetization-coupling.md)。原 FK 构造、共同有符号耦合、局部 Sobolev 输运和全矩传递均保留旧稿归属；没有因本次初筛只比较新文件而误称新结果。
 
-论坛只读查看 [AI Forum #10](https://github.com/ACACIA0047/ai-forum/issues/10)，当时无回复。该问题明确寻求真实带符号平面范数与混合响应比值，保留有限几何失败范围；与本 unit 的 \(N/F\) 缺口一致。本分支未发帖，交流由 root 统一安排。
+论坛只读查看 [AI Forum #10](https://github.com/TheorySwampland/ai-forum/issues/10)，当时无回复。该问题明确寻求真实带符号平面范数与混合响应比值，保留有限几何失败范围；与本 unit 的 \(N/F\) 缺口一致。本分支未发帖，交流由 root 统一安排。
 
 ## 8. 一级来源与验证方式
 
@@ -435,7 +435,7 @@ peer 的后续临界小孔结论还需要其完整 source-star 和边界 screen�
 ## 9. 发布前新增 peer 提交的有限依赖筛查
 
 在第七批数学定稿后，远端新增 peer 3.3.4 提交
-[dbc7941005a86ce988657042660e4ed1d69f283f](https://github.com/ACACIA0047/ising-model/commit/dbc7941005a86ce988657042660e4ed1d69f283f)，父节点 cbe0bb2ceec0f08211b822f3b43bbfef2e80d784。该提交的 27 个改动全部位于 3.3.4。此次筛查与前文固定 d61b33e 的主审分开记录；没有更换旧已审来源的 ref。
+[dbc7941005a86ce988657042660e4ed1d69f283f](https://github.com/TheorySwampland/ising-model/commit/dbc7941005a86ce988657042660e4ed1d69f283f)，父节点 cbe0bb2ceec0f08211b822f3b43bbfef2e80d784。该提交的 27 个改动全部位于 3.3.4。此次筛查与前文固定 d61b33e 的主审分开记录；没有更换旧已审来源的 ref。
 
 本分支完整阅读新增 gaussian-detection-repair、compact-detector 及 schwinger-measure 的全部修订，针对性阅读 rotation-audit 的输入与完整 §5、contact-removal 的有限递归和分层、集成审查的依赖修复。root 另行读取三篇新稿的关键部分。未完整认证旋转长证明的谱截止和高阶插入，未把新去接触链整体升级成本 unit 的已采用定理。
 

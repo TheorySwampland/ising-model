@@ -2,7 +2,7 @@
 
 Date: 2026-10-02. This is a finite-model auxiliary theorem for the unchanged [critical-lattice target](../input/problem.md). The proof is self-contained. It does not assume any unverified continuum construction in the predecessor.
 
-The predecessor's [path-information note at the inherited commit](https://github.com/ACACIA0047/ising-model/blob/5318328d10ccb2f469af4134f4d691abe71783bb/research/critical-3d-ising-conformal-limit/work/overlap-path-information.md) covers arbitrary probes when the observation set is on one geodesic, and geodesic probes with observations throughout a tree. A star with three or more occupied arms can have both source and observation supports outside every geodesic. The theorem below covers that case, uniformly in the number of arms, without asserting the general-tree or lattice estimate.
+The predecessor's [path-information note at the inherited commit](https://github.com/TheorySwampland/ising-model/blob/5318328d10ccb2f469af4134f4d691abe71783bb/research/critical-3d-ising-conformal-limit/work/overlap-path-information.md) covers arbitrary probes when the observation set is on one geodesic, and geodesic probes with observations throughout a tree. A star with three or more occupied arms can have both source and observation supports outside every geodesic. The theorem below covers that case, uniformly in the number of arms, without asserting the general-tree or lattice estimate.
 
 ## 1. Statement
 

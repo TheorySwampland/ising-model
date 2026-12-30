@@ -114,7 +114,7 @@ LM 的唯一新作者是 transport_review，foundation_audit 在独立旧源准�
 
 本批准备时固定 main 为 4ee34ccc3c695d7bc0393f943d43f3b81b48608a，真实 commit.tree 为 5969feb1a47cfcc2eb7556e68bd3a2d2fed74152；相对于已完整回读的 DV/EH 提交有 59 个 peer 叶变化、0 个同 unit 叶变化。此观察不证明旧后台已全部停止。发布仍需刷新真实父提交和每个计划路径的 baseline，以非 force expected-SHA CAS 提交；任何未声明叶的 mode/type/blob 都必须原样保留。这里不预写发布成功。
 
-上一 DV/EH 实际提交为 [1a31f479](https://github.com/ACACIA0047/ising-model/commit/1a31f4795a14620871a13422cc9085e5d9da12f8)，162 个完整正文已经逐字节回读，实际回执已在下一次导航修改前归档：[回执](../input/iic-local-infinite-meetings/deleted-domain-iic-histories-publication-receipt.json)。本批完整来源记录见[审计](../input/iic-local-infinite-meetings-source-audit.md)、[清单](../input/iic-local-infinite-meetings-source-manifest.json)及[原生包说明](../input/iic-local-infinite-meetings/README.md)。
+上一 DV/EH 实际提交为 [1a31f479](https://github.com/TheorySwampland/ising-model/commit/1a31f4795a14620871a13422cc9085e5d9da12f8)，162 个完整正文已经逐字节回读，实际回执已在下一次导航修改前归档：[回执](../input/iic-local-infinite-meetings/deleted-domain-iic-histories-publication-receipt.json)。本批完整来源记录见[审计](../input/iic-local-infinite-meetings-source-audit.md)、[清单](../input/iic-local-infinite-meetings-source-manifest.json)及[原生包说明](../input/iic-local-infinite-meetings/README.md)。
 
 ## 7. 下一自然研究问题与原始目标
 

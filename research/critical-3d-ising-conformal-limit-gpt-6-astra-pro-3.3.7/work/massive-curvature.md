@@ -44,8 +44,8 @@ they do not supply a non-Gaussian Ising amplitude or a critical interpolation.
 
 **Late comparison with an already published peer result.** After this
 derivation and its single exact calibration were complete, root identified
-Ising 3.3.6 B15's [RV manuscript](https://github.com/ACACIA0047/ising-model/blob/2b63a3ed6ada2947a7ee7d42574695effad34a52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-radial-matched-source.md)
-and its [complete review](https://github.com/ACACIA0047/ising-model/blob/2b63a3ed6ada2947a7ee7d42574695effad34a52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch15-radial-matched-source-review.md).
+Ising 3.3.6 B15's [RV manuscript](https://github.com/TheorySwampland/ising-model/blob/2b63a3ed6ada2947a7ee7d42574695effad34a52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-radial-matched-source.md)
+and its [complete review](https://github.com/TheorySwampland/ising-model/blob/2b63a3ed6ada2947a7ee7d42574695effad34a52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch15-radial-matched-source-review.md).
 Both were then read completely at the displayed immutable revision.
 RV24–RV28 already prove the same matched multiplier and the same finite
 \(\log(4/3)\) difference, with the opposite multiplier sign convention.

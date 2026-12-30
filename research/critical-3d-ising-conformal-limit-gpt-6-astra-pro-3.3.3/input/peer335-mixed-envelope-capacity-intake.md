@@ -8,8 +8,8 @@
 
 | 来源 | Bytes / LF | SHA-256 | 服务端 Git blob |
 | --- | ---: | --- | --- |
-| [IB 主稿](https://github.com/ACACIA0047/ising-model/blob/efe591db16eb819b7cc0e745f8dafb1765b4ef99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mixed-envelope-capacity-bounds.md) | 14273 / 239 | eda20dfa5792e0ac75a8f9ed84056b2dcac4315dbac68c97f21ec7d481390c73 | fae51cf77c23b866f732ae2cbf0a3a7ba0048a0b |
-| [IB 既有完整审稿](https://github.com/ACACIA0047/ising-model/blob/efe591db16eb819b7cc0e745f8dafb1765b4ef99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-mixed-envelope-capacity-bounds.md) | 16135 / 140 | 07dc79f866a67902b29d4e53e1b0601b2f7a78a450d07e76cf817ea9e3b8359d | 31de650a54d22a1bbcdac7987c1af8452b27905d |
+| [IB 主稿](https://github.com/TheorySwampland/ising-model/blob/efe591db16eb819b7cc0e745f8dafb1765b4ef99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mixed-envelope-capacity-bounds.md) | 14273 / 239 | eda20dfa5792e0ac75a8f9ed84056b2dcac4315dbac68c97f21ec7d481390c73 | fae51cf77c23b866f732ae2cbf0a3a7ba0048a0b |
+| [IB 既有完整审稿](https://github.com/TheorySwampland/ising-model/blob/efe591db16eb819b7cc0e745f8dafb1765b4ef99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-mixed-envelope-capacity-bounds.md) | 16135 / 140 | 07dc79f866a67902b29d4e53e1b0601b2f7a78a450d07e76cf817ea9e3b8359d | 31de650a54d22a1bbcdac7987c1af8452b27905d |
 
 主稿共同作者是 3.3.5 的 root 与 peer_survey_b；既有审稿者 peer_survey_a 对本批新推导无冻结前贡献，但曾为 RC 作者并收到本批摘要，故保留其真实参与关系，不称盲审。这里的接入只读取和比较结果；未运行任何 peer checker、helper 或模拟，未新读外部原始论文，不作全仓库或文献优先权判断。RCPC 的原生径向路径去重见[独立保存的早先接入](original-component-capacity-intake.md)。
 

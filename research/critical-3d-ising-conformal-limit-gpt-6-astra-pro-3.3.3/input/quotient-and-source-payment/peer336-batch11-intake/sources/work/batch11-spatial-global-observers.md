@@ -71,7 +71,7 @@ The proof has three ingredients: a source-relative spatial tail obtained from th
 
 ## 2. A credited sliding-scale input, with its needed normalization reconstructed
 
-The retained [Gaussian-source proof](weak-observation-gaussian-source.md), WS4–WS6, gives
+The retained Gaussian-source proof, WS4–WS6, gives
 
 \[
 F_R(i)\le\lambda_R\quad(i\in\mathbb Z^3),\qquad
@@ -80,7 +80,7 @@ s_i\asymp\lambda_R/R^3\quad(|i|\le R).
 \tag{GO6}
 \]
 
-The retained [positive-definite mass proof](batch10-spatial-response-bridge.md), SP4–SP6, gives
+The retained [positive-definite mass proof](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-spatial-response-bridge.md), SP4–SP6, gives
 
 \[
 \lambda_R\asymp\chi_E(R),\qquad
@@ -319,7 +319,7 @@ A(I,u)\le C\sqrt{r_2/R},
 \tag{GO23}
 \]
 
-This strengthens the previous [trace compatibility result](batch10-trace-spatial-compatibility.md), TC6–TC7, from the original ball to every finite observer set throughout the lattice. In particular, making the set have order \(R^4\), or still larger cardinality, cannot evade the bounded-trace loss in this diagonal channel.
+This strengthens the previous [trace compatibility result](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-trace-spatial-compatibility.md), TC6–TC7, from the original ball to every finite observer set throughout the lattice. In particular, making the set have order \(R^4\), or still larger cardinality, cannot evade the bounded-trace loss in this diagonal channel.
 
 For the matching construction, define
 

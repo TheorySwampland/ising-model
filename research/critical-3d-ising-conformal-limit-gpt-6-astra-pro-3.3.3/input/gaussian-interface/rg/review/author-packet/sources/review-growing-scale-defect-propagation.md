@@ -34,12 +34,12 @@ The following complete source bodies were actually read. All previously publishe
 | Peer337 SD complete review | 8,518 / 65 | `95a45b2d19e1e59ba26402b8b6fd2397b54253e8` | Exact Gaussian factors and real-scale/record conventions |
 | Peer333 CT main, `work/component-containment-and-reflected-hilbert-tails.md` | 20,968 / 243 | `2b6493be12992cd915ec327625fee959b443fab1` | CT2–CT4 all-real critical far-field and original Gaussian normalization |
 | Peer333 CT complete review | 32,853 / 296 | `6e9002d5d4fcde6cc5ec0131b3ea6185c7448fc2` | Integer sliding input, real rounding, and separation from SQ |
-| [RC main](original-component-riesz-capacity.md) | 16,021 / 251 | `f69e616b5f9132d285a33df8bd3cc67958c647dd` | Exact original H-based SQ list and Gaussian source |
-| [RC complete review](review-original-component-riesz-capacity.md) | 9,339 / 168 | `0e5e9bbbb8181a5274ac16a090f65953da14a21d` | Same-list quantifiers and final published identity |
-| [SPC main](single-positive-component-capacity.md) | 23,400 / 329 | `950e634ffc6b50741c7e857a4304aa2934ba6e39` | Previously proved same-SQ Binder floor |
-| [SPC complete review](review-single-positive-component-capacity.md) | 18,696 / 206 | `2a82acb27ab4322071d092b1aa7a6a6d9e68afd0` | All-real versus SQ scopes and optimized floor |
-| [PE main](posterior-cubic-energy.md) | 18,837 / 283 | `1839577089baefe3086f2005038ed7e530201b0d` | Existing ordered J3 definition and same-SQ upper estimate |
-| [PE complete review](posterior-cubic-energy-review.md) | 21,604 / 264 | `5e69029cbc45b7341a44db0c937aa895d6038957` | Cubic normalization and stronger two-sided/estimator scope |
+| [RC main](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-component-riesz-capacity.md) | 16,021 / 251 | `f69e616b5f9132d285a33df8bd3cc67958c647dd` | Exact original H-based SQ list and Gaussian source |
+| [RC complete review](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-component-riesz-capacity.md) | 9,339 / 168 | `0e5e9bbbb8181a5274ac16a090f65953da14a21d` | Same-list quantifiers and final published identity |
+| [SPC main](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-positive-component-capacity.md) | 23,400 / 329 | `950e634ffc6b50741c7e857a4304aa2934ba6e39` | Previously proved same-SQ Binder floor |
+| [SPC complete review](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-single-positive-component-capacity.md) | 18,696 / 206 | `2a82acb27ab4322071d092b1aa7a6a6d9e68afd0` | All-real versus SQ scopes and optimized floor |
+| [PE main](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-cubic-energy.md) | 18,837 / 283 | `1839577089baefe3086f2005038ed7e530201b0d` | Existing ordered J3 definition and same-SQ upper estimate |
+| [PE complete review](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-cubic-energy-review.md) | 21,604 / 264 | `5e69029cbc45b7341a44db0c937aa895d6038957` | Cubic normalization and stronger two-sided/estimator scope |
 | [FD main](finite-strength-deletion-energy.md) | 16,779 / 273 | `8f3f6ab6b46b35a64af11e5e6fbd081345caed0f` | Actual complete-record all-real upper bound and finite four-point interface |
 | [FD complete review](review-finite-strength-deletion-energy.md) | 17,647 / 197 | `834f036b6f95953ffa7b67fc8861ce03a9e1498e` | Exact one-sided result, accepted source and two-stage limit |
 

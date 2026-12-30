@@ -8,8 +8,8 @@
 
 | Final object | Bytes / LF | SHA256 | Git blob |
 |---|---:|---|---|
-| [odd-source-gas main](../work/odd-source-gas.md) | 26,256 / 423 | b4680bf505bc9ae80ec99d987a7d5ee3cf3e45a079e72a6d074fcdead97564b5 | 49e08922eb59f3782205d2d406f34d19ac55e7ec |
-| [odd-source-gas handoff](odd-source-gas.md) | 12,908 / 83 | ff5883ce64a6ad4cf17c256b29b253563a1da4eb948099bf3987275931adce24 | 4518824eee66dbe1f1621f5572137237a06c3865 |
+| [odd-source-gas main](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/odd-source-gas.md) | 26,256 / 423 | b4680bf505bc9ae80ec99d987a7d5ee3cf3e45a079e72a6d074fcdead97564b5 | 49e08922eb59f3782205d2d406f34d19ac55e7ec |
+| odd-source-gas handoff | 12,908 / 83 | ff5883ce64a6ad4cf17c256b29b253563a1da4eb948099bf3987275931adce24 | 4518824eee66dbe1f1621f5572137237a06c3865 |
 
 Both objects have zero CR and no control characters other than LF. Their actual bytes were checked after the final corrections. The main was displayed completely again in two complementary ranges during final binding; the corrected handoff was also read completely. This vote binds these final objects, not a filename presumed immutable.
 
@@ -287,13 +287,13 @@ The following scopes are my actual reading during this review, or the explicitly
 
 | Retained source | Verified blob | My actual scope and use |
 |---|---|---|
-| [six-source-response](../work/six-source-response.md) | 21eef4243721a455933591a0d37cbc00df896a25 | LF1–132 displayed and read; the complete §3 SR7–SR8 raw zero-field pairing proof is the adopted scope. The unique-cycle response theorem is not needed here. My original designated SR reviewer role is retained; no new full SR vote is added. |
-| [magnetic-scale-10](../work/magnetic-scale-10.md) | 6ea0035516a3711a4d1861556b1c0709b2a3ad57 | LF1–120 read, including complete §1–§2. MS10.8's fixed-source product, actual v normalization and order of limits are used. |
-| [MS10 review](review-magnetic-scale-10.md) | 87c67fbda4b2e1bdf79325ef45ffa9d2bf052fee | LF1–140 read, complete §1–§4 and start of §5; the complete §2 product/normalizer audit is relevant. No new review of its remaining crossover claims. |
-| [field-scale-07](../work/field-scale-07.md) | d930388cc8d84776a8191e8303da838497c12a49 | LF1–110 read, including complete §1 and §2.1, FS7–FS9, and start of §2.2. Only the finite multivariate Lee–Yang contract is needed. |
-| [cycle-scale](../work/cycle-scale.md) | c2b96eafc86eca0f32854a6834abc84174f35ee7 | Initially LF215–315 read, including the complete CS20–CS22 variance/whole-space row argument; the final source-range check additionally read LF247–345, completing §4. Only CS20–CS22 are adopted here. CS23–CS25 are not additional premises, and the critical-divergence and infrared ancestors are not newly re-proved. |
-| [multi-terminal](../work/multi-terminal.md) | 67c33dbc74fcf4fdf59bf28889da452f4acd08ba | Complete §7 freshly read earlier in this same batch for LSD restoration; original whole-space potential derivation, with my MT authorship retained. No claim of a new nonauthor vote on MT. |
-| [real-response](../work/real-response.md) | 11da5317724ca6acf22f66e39651bbfabae14733 | Complete §1–§2 freshly read earlier in the same batch, including the retained finite positive-field GHS contract and its source paragraph. The primary Lebowitz proof was not freshly read in this OSG review. |
+| [six-source-response](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/six-source-response.md) | 21eef4243721a455933591a0d37cbc00df896a25 | LF1–132 displayed and read; the complete §3 SR7–SR8 raw zero-field pairing proof is the adopted scope. The unique-cycle response theorem is not needed here. My original designated SR reviewer role is retained; no new full SR vote is added. |
+| [magnetic-scale-10](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-scale-10.md) | 6ea0035516a3711a4d1861556b1c0709b2a3ad57 | LF1–120 read, including complete §1–§2. MS10.8's fixed-source product, actual v normalization and order of limits are used. |
+| [MS10 review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-magnetic-scale-10.md) | 87c67fbda4b2e1bdf79325ef45ffa9d2bf052fee | LF1–140 read, complete §1–§4 and start of §5; the complete §2 product/normalizer audit is relevant. No new review of its remaining crossover claims. |
+| [field-scale-07](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/field-scale-07.md) | d930388cc8d84776a8191e8303da838497c12a49 | LF1–110 read, including complete §1 and §2.1, FS7–FS9, and start of §2.2. Only the finite multivariate Lee–Yang contract is needed. |
+| [cycle-scale](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/cycle-scale.md) | c2b96eafc86eca0f32854a6834abc84174f35ee7 | Initially LF215–315 read, including the complete CS20–CS22 variance/whole-space row argument; the final source-range check additionally read LF247–345, completing §4. Only CS20–CS22 are adopted here. CS23–CS25 are not additional premises, and the critical-divergence and infrared ancestors are not newly re-proved. |
+| [multi-terminal](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/multi-terminal.md) | 67c33dbc74fcf4fdf59bf28889da452f4acd08ba | Complete §7 freshly read earlier in this same batch for LSD restoration; original whole-space potential derivation, with my MT authorship retained. No claim of a new nonauthor vote on MT. |
+| [real-response](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/real-response.md) | 11da5317724ca6acf22f66e39651bbfabae14733 | Complete §1–§2 freshly read earlier in the same batch, including the retained finite positive-field GHS contract and its source paragraph. The primary Lebowitz proof was not freshly read in this OSG review. |
 
 The current files in this table were also checked by static byte/hash inspection. I did not freshly read the complete old SR review, FS handoff, source-audit, CS review or PSR for this OSG review. The author's different reading scopes remain its own. The old one-sided pressure-deficit attribution to source-audit is retained; OSG23's two inequalities were independently reconstructed above from the actually read bounded-source product, without importing an unread argument.
 

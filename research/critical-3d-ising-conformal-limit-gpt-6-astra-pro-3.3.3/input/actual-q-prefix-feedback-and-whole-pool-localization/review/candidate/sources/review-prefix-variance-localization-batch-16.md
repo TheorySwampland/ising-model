@@ -10,7 +10,7 @@ to the frozen mathematical manuscript is required by this review.
 ## 1. Exact object, independence, and source reading
 
 I read the complete frozen
-[prefix-variance-localization-batch-16.md](../work/prefix-variance-localization-batch-16.md):
+[prefix-variance-localization-batch-16.md](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/prefix-variance-localization-batch-16.md):
 all nine sections, PT1–PT26, all proofs, the history and source limits,
 the final unpaid requirements, and the source/provenance table.
 The reviewed object is:
@@ -23,7 +23,7 @@ stopping argument, or certificate-tail deduction. Before the author
 freeze, root instructed me to prepare the existing MH interfaces
 without helping form the new proof. I followed that separation and
 recorded the prior reading in
-[mh-interface-reading-batch-16.md](mh-interface-reading-batch-16.md).
+[mh-interface-reading-batch-16.md](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/mh-interface-reading-batch-16.md).
 The short advance description was not used as evidence. I began the
 complete PT review only after receiving the frozen path and hash.
 Root's reading for integration and its request that the author state
@@ -40,8 +40,8 @@ source; in particular its blob below is the blob cited by PT.
 | --- | --- | --- |
 | [MH main][MH] | Complete 914-LF current main, including MH1–MH34, both examples, source scope, and later review record. | `b6c3f672efa74661a22e5d0118b1b03fe135aea2` |
 | [MH nonauthor review][MH-review] | Complete 709-LF review, including its independence and antecedent limitations. | `50d392284cd4d9df9b257c3a17f9844662a659a0` |
-| [NI main](../work/information-response-batch-14.md) | Model/source scope at LF20–62, positive-source Wick/envelope passage through NI24 at LF285–309, and complete Section 8 at LF767–871, including NI55–NI61. This is not a new full NI review. | `69b5a5f906a88ad84532d915b7d74522332c8b13` |
-| [NI review](review-information-response-batch-14.md) | Antecedent scope at LF33–55, NI24 check at LF97–110, and complete Section 8 at LF276–324. This is not a claim to have newly read that whole review. | `08648b8614d852aa41298976f3635555f2f670f4` |
+| [NI main](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/information-response-batch-14.md) | Model/source scope at LF20–62, positive-source Wick/envelope passage through NI24 at LF285–309, and complete Section 8 at LF767–871, including NI55–NI61. This is not a new full NI review. | `69b5a5f906a88ad84532d915b7d74522332c8b13` |
+| [NI review](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-information-response-batch-14.md) | Antecedent scope at LF33–55, NI24 check at LF97–110, and complete Section 8 at LF276–324. This is not a claim to have newly read that whole review. | `08648b8614d852aa41298976f3635555f2f670f4` |
 
 The source preparation records the successful byte/blob checks and a
 separate unsuccessful retrieval of MH's older mathematical freeze.
@@ -376,5 +376,5 @@ used exact algebra, probability arguments, and text/identity checks;
 no simulation, numerical mathematical checker, formal prover, forum
 post, remote commit, or peer-unit edit was performed.
 
-[MH]: https://github.com/ACACIA0047/ising-model/blob/2a9b9ecdc6beac08f1381fe39676c4357a057a30/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md
-[MH-review]: https://github.com/ACACIA0047/ising-model/blob/2a9b9ecdc6beac08f1381fe39676c4357a057a30/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss-review.md
+[MH]: https://github.com/TheorySwampland/ising-model/blob/2a9b9ecdc6beac08f1381fe39676c4357a057a30/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md
+[MH-review]: https://github.com/TheorySwampland/ising-model/blob/2a9b9ecdc6beac08f1381fe39676c4357a057a30/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss-review.md

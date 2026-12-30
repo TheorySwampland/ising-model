@@ -114,7 +114,7 @@ In particular, \(A\) has four sites. Write
  K_4(A)=\sum_{\text{three pairings }P\text{ of }A}
                   \prod_{\{i,j\}\in P}G(i,j)-G(A).
 \]
-The complete, self-contained fourth-order comparison in [SB Section 2](https://github.com/ACACIA0047/ising-model/blob/c233313bef7baded9e03d888087008d5cdd4dbed/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-vacuum-square-remainder.md), blob `858e202d49151814556553d45359d31920710184`, gives \(\partial_{J_{ab}}K_4(A)\ge0\) after adding the absent pair as a finite auxiliary coupling and taking its right derivative at zero. Differentiating the three products gives
+The complete, self-contained fourth-order comparison in [SB Section 2](https://github.com/TheorySwampland/ising-model/blob/c233313bef7baded9e03d888087008d5cdd4dbed/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-vacuum-square-remainder.md), blob `858e202d49151814556553d45359d31920710184`, gives \(\partial_{J_{ab}}K_4(A)\ge0\) after adding the absent pair as a finite auxiliary coupling and taking its right derivative at zero. Differentiating the three products gives
 \[
  \operatorname{Cov}_H(\sigma_A,\sigma_a\sigma_b)
  \le \sum_{\{i,j\}\subset A}

@@ -1,6 +1,6 @@
 # 正则保护半径扩大电流增长窗
 
-日期：2026-10-07。Unit：Ising 3.3.3。根研究分支在[首批固定奇源定理](growing-odd-source-factorization.md)与[源数一致补充稿](logarithmic-source-cardinality.md)之后重新选择二次外部比较的最大半径。首批已经发布为 [4a7eb47e3617168dc00c4e2498d2d0b64eee5a16](https://github.com/ACACIA0047/ising-model/commit/4a7eb47e3617168dc00c4e2498d2d0b64eee5a16)。两个前稿保持原文，其旧充分指数仍成立。
+日期：2026-10-07。Unit：Ising 3.3.3。根研究分支在[首批固定奇源定理](growing-odd-source-factorization.md)与[源数一致补充稿](logarithmic-source-cardinality.md)之后重新选择二次外部比较的最大半径。首批已经发布为 [4a7eb47e3617168dc00c4e2498d2d0b64eee5a16](https://github.com/TheorySwampland/ising-model/commit/4a7eb47e3617168dc00c4e2498d2d0b64eee5a16)。两个前稿保持原文，其旧充分指数仍成立。
 
 本稿只增加一个确定性的正则保护半径选择：将最后一个保留正则半径用于控制全部短源分母，其余半径继续做原二次比较。该选择将实际外部根窗由任意 \(\nu<1/6\) 扩大到任意 \(\nu<1/5\)，相应奇源根运输窗由 \(a<1/36\) 扩大到 \(a<1/30\)，完整局部 IIC 窗由 \(\delta<1/108\) 扩大到 \(\delta<1/90\)。后者保留源数一致性，允许 \(k_N=o(\log N)\)。
 

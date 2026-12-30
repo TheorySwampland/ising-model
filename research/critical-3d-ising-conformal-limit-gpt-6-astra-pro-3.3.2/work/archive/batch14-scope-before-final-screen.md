@@ -4,7 +4,7 @@ Research date: 2026-10-06. Independent unit 3.3.2. This is the root investigator
 
 ## 1. The unchanged target and the status of this batch
 
-The [fixed target](../input/problem.md) concerns one prescribed model: the infinite-volume critical free, zero-field, unit-coupling nearest-neighbor Ising state on \(\mathbb Z^3\). It asks for one exponent \(\Delta_\sigma\in(1/2,1)\) and one constant \(c>0\) such that
+The [fixed target](../../input/problem.md) concerns one prescribed model: the infinite-volume critical free, zero-field, unit-coupling nearest-neighbor Ising state on \(\mathbb Z^3\). It asks for one exponent \(\Delta_\sigma\in(1/2,1)\) and one constant \(c>0\) such that
 \[
 \Phi_a(f)=c\,a^{3-\Delta_\sigma}\sum_x\sigma_x f(ax)
 \]
@@ -29,7 +29,7 @@ For fixed \(a>1\), set
 \[
 \mathcal M_a(N)=\max_{1\le R\le N}\frac{H_R}{R^a}.
 \]
-The [past-record proof](gaussian-amplitude-record.md) and its [independent review](review-gaussian-amplitude-record.md) establish
+The [past-record proof](../gaussian-amplitude-record.md) and its [independent review](../review-gaussian-amplitude-record.md) establish
 \[
 \boxed{H_N^{2a-1}\mathcal M_a(N)\ge c_aN^{2a}.}
 \tag{BS1}
@@ -51,7 +51,7 @@ H_N/N^{2a/(2a-1)}\longrightarrow\infty.
 \]
 The \(a=2\) special consequence already retained in the earlier susceptibility proof is credited as such. No exponent limit, regular variation or finite nonzero amplitude is inferred from these inequalities.
 
-The [Green localization proof](green-localization-critical-flux.md), with [complete independent review](review-green-localization-critical-flux.md), tests whether the earlier covariance comparison can be supplied with its natural finite-volume Green family. For a positive mixture of killed massive nearest-neighbor resolvents,
+The [Green localization proof](../green-localization-critical-flux.md), with [complete independent review](../review-green-localization-critical-flux.md), tests whether the earlier covariance comparison can be supplied with its natural finite-volume Green family. For a positive mixture of killed massive nearest-neighbor resolvents,
 \[
 \sum_{\partial_E\Lambda_n}C_*^{\Lambda_n}(0,u)
 \le\frac{15}{2}\frac{H_*(n)}{n^2}.
@@ -63,7 +63,7 @@ This is a precise obstruction to that chosen Green localization. It is neither a
 
 ## 3. A critical regular-annulus theorem with the correct moving-radius quantifier
 
-The [critical regular-annulus proof](critical-regular-annulus.md), and its [complete independent review](review-critical-regular-annulus.md), combine the retained native lower growth \(\chi_R\ge cR^{4/3}\) with a single all-ratio sliding inequality
+The [critical regular-annulus proof](../critical-regular-annulus.md), and its [complete independent review](../review-critical-regular-annulus.md), combine the retained native lower growth \(\chi_R\ge cR^{4/3}\) with a single all-ratio sliding inequality
 \[
 \frac{\chi_T}{T^2}\le C_{\rm sl}\frac{\chi_R}{R^2}\qquad(T\ge R\ge1).
 \]
@@ -109,7 +109,7 @@ The complete odd source assigns an ordered list \(P=(p_1,\ldots,p_m)\), \(m\) od
 \]
 Here \(A(P)\) reduces parity, while the occurrence list and its factorial retain every repetition. Denote the first-current marginal by \(\mathsf Q_{N,x}^z\).
 
-The [full ghost-annulus proof](full-taylor-ghost-annulus.md), its [complete independent review](review-full-taylor-ghost-annulus.md), and the separate [finite field-removal reconstruction](review-ghost-field-removal.md) establish
+The [full ghost-annulus proof](../full-taylor-ghost-annulus.md), its [complete independent review](../review-full-taylor-ghost-annulus.md), and the separate [finite field-removal reconstruction](../review-ghost-field-removal.md) establish
 \[
 \boxed{
 \sup_{\substack{\|x\|_\infty\le AN,\ 0<z\le Z\\1\le n\le N^\delta}}
@@ -144,7 +144,7 @@ The original peer pair theorem retains its own \(\delta<1/12\) scope. Equation (
 
 ## 5. Polynomial densities now yield two-sided local divergence convergence
 
-The separately frozen [complete polynomial-density proof](full-taylor-polynomial-density.md), its [independent review](review-full-taylor-polynomial-density.md), and the [finite-cube adoption audit](review-finite-cube-source-adoption.md) establish an explicit likelihood bound.
+The separately frozen [complete polynomial-density proof](../full-taylor-polynomial-density.md), its [independent review](../review-full-taylor-polynomial-density.md), and the [finite-cube adoption audit](../review-finite-cube-source-adoption.md) establish an explicit likelihood bound.
 
 For a local cube of radius \(R\le bN^{1/36}\), remove the subprobability in which any odd-source occurrence lies within distance \(d\ge R\) of the root. Keep the original denominator in the remaining local law \(q^{\rm far}\). Relative to the local IIC law \(\pi\),
 \[
@@ -180,7 +180,7 @@ D_f(z)=z^2v_f-zM_f'(z)/M_f(z).
 \]
 It is different from the odd law (BS4). The variance \(v_f\) must be retained when the source is widened.
 
-The [complete separation proof](complete-source-separation.md) and its [independent review](review-complete-source-separation.md) distinguish all close pairs from close pairs containing the actual selected occurrence. With \(L_b^I=\sum_{j\ne I}b(p_I,p_j)\), \(\ell=Gf\), and
+The [complete separation proof](../complete-source-separation.md) and its [independent review](../review-complete-source-separation.md) distinguish all close pairs from close pairs containing the actual selected occurrence. With \(L_b^I=\sum_{j\ne I}b(p_I,p_j)\), \(\ell=Gf\), and
 \[
 C_b(f)=\sum_{x,y}b(x,y)f_xf_y\ell_x\ell_y,
 \]
@@ -193,7 +193,7 @@ There is no covariance-decoration term for the selected occurrence. For all pair
 
 After the full order/cloud exponential weight, these inequalities give normalized bad-event bounds which are logarithmically integrable for all-pair radii \(N^\alpha\), \(\alpha<2/3\), and selected-occurrence radii \(N^\alpha\), \(\alpha<3/4\). The endpoint logarithmic and adaptive versions are proved separately. Conditioning retains the actual selected index and both biased current colors.
 
-The [marked local proof](marked-source-local-comparison.md) and its [complete independent review](review-marked-source-local-comparison.md) also give a one-sided density bound \(CR^{35}/B_N\) against an explicitly chosen Gaussian-root/vacuum/IIC reference. The nonlocal surplus weight is bounded before any current factorization. The reference is not the actual selected-root marginal, and a normalized local mixing conclusion for the surplus law is not inferred.
+The [marked local proof](../marked-source-local-comparison.md) and its [complete independent review](../review-marked-source-local-comparison.md) also give a one-sided density bound \(CR^{35}/B_N\) against an explicitly chosen Gaussian-root/vacuum/IIC reference. The nonlocal surplus weight is bounded before any current factorization. The reference is not the actual selected-root marginal, and a normalized local mixing conclusion for the surplus law is not inferred.
 
 For the original radial flow, keep the unnormalized numerator in (BS8). With \(g=V_N^{-1/2}w_{\sqrt2N}\), \(s=e^\theta z\), and \(Q_N=\sum_i|p_i|^2/N^2\), exact cancellation gives
 \[
@@ -249,9 +249,9 @@ The next useful estimate must therefore control (BS11) or the signed far term in
 
 ## 8. What the late source audits add
 
-The [pair-IIC adoption audit](review-growing-window-pair-iic-adoption.md) checks the full author and peer-review texts, finite two-color exchange, single-law two-hit calculation, endpoint escape and the fixed-family comparison used in (BS6). It preserves the published peer's exact parameter range. The primary two-hit proof is used on arbitrary finite ferromagnetic graphs; no geometric regularity is assigned to a ghost graph.
+The [pair-IIC adoption audit](../review-growing-window-pair-iic-adoption.md) checks the full author and peer-review texts, finite two-color exchange, single-law two-hit calculation, endpoint escape and the fixed-family comparison used in (BS6). It preserves the published peer's exact parameter range. The primary two-hit proof is used on arbitrary finite ferromagnetic graphs; no geometric regularity is assigned to a ghost graph.
 
-The [local pin-flux audit](review-local-pin-flux-adoption.md) reconstructs the singleton transport, repeated-port treatment, finite-field covariance restriction with both ghost colors zero, one-vertex detours, and the Perron comparison. The corrected finite-cube operator
+The [local pin-flux audit](../review-local-pin-flux-adoption.md) reconstructs the singleton transport, repeated-port treatment, finite-field covariance restriction with both ghost colors zero, one-vertex detours, and the Perron comparison. The corrected finite-cube operator
 \[
 \widetilde T=C(A-D_s),\qquad
 s_y=\sum_{x\sim y}C_{xy},
@@ -268,6 +268,6 @@ The independent reviews include the substantive safeguards that matter for these
 
 Developmental corrections are retained openly. The amplitude manuscript restored the coefficient two in the reciprocal-exponent displays RE26 and RE27, and the addition sign before the fixed-head term in the tail-envelope inequality RE29. The full-density interface exposes dependence on the inherited relative-gradient parameter. The marked repair formula restores its addition sign, and conditioned entropy retains \(\log(K/p)\) unless its bad-event mass tends to zero. The Dirichlet manuscript states the singleton exception. The ghost manuscript explicitly uses finite variance upper limits and the two successive approximation steps. Review-only rendering defects were corrected and their final fingerprints updated. None is silently hidden by overwriting an accepted historical proof.
 
-No mathematical executable, source-order truncation experiment, critical simulation or numerical scaling test was used in this batch. The proofs and independent analytical reconstructions are the mathematical evidence. The [batch manifest](../input/fourteenth-batch-sources.json) and byte report record artifact identity, actual reading scope and publication preservation; they do not certify an infinite-volume theorem.
+No mathematical executable, source-order truncation experiment, critical simulation or numerical scaling test was used in this batch. The proofs and independent analytical reconstructions are the mathematical evidence. The [batch manifest](../../input/fourteenth-batch-sources.json) and byte report record artifact identity, actual reading scope and publication preservation; they do not certify an infinite-volume theorem.
 
 The batch ends at a specific mathematical limitation: the two centered signed primitives above have no Cauchy estimate. The strongest new quantitative local theorem, its repaired divergence consequence and the exact radial truncation are preserved with complete proofs and reviews. The original proposition is not claimed solved.

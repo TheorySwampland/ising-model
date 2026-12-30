@@ -1,7 +1,7 @@
 # 张量谱滤波、实际源与接触减除的接口
 
 2026-10-07，Batch10。本文是独立推导稿；固定远端
-[713d2ff2239603eeda2f7e7d6db992c04ad1352b](https://github.com/ACACIA0047/ising-model/commit/713d2ff2239603eeda2f7e7d6db992c04ad1352b)。
+[713d2ff2239603eeda2f7e7d6db992c04ad1352b](https://github.com/TheorySwampland/ising-model/commit/713d2ff2239603eeda2f7e7d6db992c04ad1352b)。
 完整来源与读取范围见 [来源记录](../input/source-pins-batch10-tensor.json)。TS1–TS27 已通过 root 的[独立复核](review-tensor-spectral-response.md)，其中新证明、既有输入和同行结果的使用范围分别列出。
 
 本次得到两个可直接使用的实际/代数结论：有限正向滤波若消去全部小动量的 Hessian 极化，必同时消去原源的零频迹零分量；自然逆二阶 OS 原函数的有限键截断虽在 OS 中收敛，其普通方差却按截断长度三次增长。它们说明一种具体投影方案的代价，均不否定一般有增长支撑的有限键近似。实际紧支撑三维源的已证反射平方范数仍为 O(N)；最新同行的 o(N) 对数截断扩大了物理源，本稿保留这个区别。

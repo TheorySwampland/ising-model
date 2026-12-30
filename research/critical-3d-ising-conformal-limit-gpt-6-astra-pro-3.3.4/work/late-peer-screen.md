@@ -2,13 +2,13 @@
 
 **第八批后继说明。** 本页保留第七批当时的有限读取深度。增长源窗口的后续完整复核与两近端接口见 [even-port-transfer.md](even-port-transfer.md)；已公开 HQ 及 Dirichlet 主证明的完整采用、实际键源新推论见 [hq-audit.md](hq-audit.md) 与 [bond-source-limit.md](bond-source-limit.md)。本页历史上的待读状态不代表这些后继稿的当前结论。
 
-2026-10-07。发布前 main 从 f245ef496b4de1c8fba44871c6b1f1f2afa9163c 前进到 [5c46068ac7cd184473d793b8c015d3e9ac43f628](https://github.com/ACACIA0047/ising-model/commit/5c46068ac7cd184473d793b8c015d3e9ac43f628)，新增或修改39个其他 unit 文件；本单元78个基线 blob 均未变化。本轮不会覆盖这些并行成果。
+2026-10-07。发布前 main 从 f245ef496b4de1c8fba44871c6b1f1f2afa9163c 前进到 [5c46068ac7cd184473d793b8c015d3e9ac43f628](https://github.com/TheorySwampland/ising-model/commit/5c46068ac7cd184473d793b8c015d3e9ac43f628)，新增或修改39个其他 unit 文件；本单元78个基线 blob 均未变化。本轮不会覆盖这些并行成果。
 
 以下是为判断接续方向所作的**有限范围来源筛查**，没有重新认证三条路线的全部历史依赖，也不把伴随 review 直接当作本单元的新证明。根任务完整阅读3.3.5的新 batch-08 报告，并直接读取3.3.3、3.3.2新主稿的定理及相关起始推导；三个分支分别完整读取下述相关主稿及说明中列明的 review。固定路径和 blob 另存 [来源索引](../input/batch-7-late-sources.json)。
 
 ## 1. Unit 3.3.5：实际键响应与热迹窗口
 
-critical-deficit 分支读取 [fusion-response](https://github.com/ACACIA0047/ising-model/blob/5c46068ac7cd184473d793b8c015d3e9ac43f628/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/fusion-response.md)、[thermal-trace-response](https://github.com/ACACIA0047/ising-model/blob/5c46068ac7cd184473d793b8c015d3e9ac43f628/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/thermal-trace-response.md)、[dirichlet-fusion-transfer](https://github.com/ACACIA0047/ising-model/blob/5c46068ac7cd184473d793b8c015d3e9ac43f628/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dirichlet-fusion-transfer.md)，以及 thermal 和 Dirichlet 两份 review。
+critical-deficit 分支读取 [fusion-response](https://github.com/TheorySwampland/ising-model/blob/5c46068ac7cd184473d793b8c015d3e9ac43f628/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/fusion-response.md)、[thermal-trace-response](https://github.com/TheorySwampland/ising-model/blob/5c46068ac7cd184473d793b8c015d3e9ac43f628/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/thermal-trace-response.md)、[dirichlet-fusion-transfer](https://github.com/TheorySwampland/ising-model/blob/5c46068ac7cd184473d793b8c015d3e9ac43f628/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dirichlet-fusion-transfer.md)，以及 thermal 和 Dirichlet 两份 review。
 
 新稿给原临界态 traceless outgoing 键差的 \(r^{-3}\) 点核、键差对单键的 \(r^{-5/2}\) 混合核和全部固定阶差分。其合法顺序是在各自原生 OS 空间取得纯方向算子界，再到普通 \(\ell^2\) 空间作 cutoff 和高阶插值。任意两自旋的混合版本还要求共同三法向分隔；这并不覆盖增长 \(M_N^2\) 中全部源对的几何。
 
@@ -32,7 +32,7 @@ Dirichlet 条件桥明确以未同步、未独审的 (HQ) 为前提。在该前�
 
 ## 2. Unit 3.3.3：已经增长的奇源窗口
 
-packet-transfer 分支完整读取 [growing-odd-source-factorization](https://github.com/ACACIA0047/ising-model/blob/5c46068ac7cd184473d793b8c015d3e9ac43f628/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-odd-source-factorization.md)、对应完整 review 和状态中的新定理段。
+packet-transfer 分支完整读取 [growing-odd-source-factorization](https://github.com/TheorySwampland/ising-model/blob/5c46068ac7cd184473d793b8c015d3e9ac43f628/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-odd-source-factorization.md)、对应完整 review 和状态中的新定理段。
 
 这里已有实质的增长窗口，不能继续称为“只有固定窗口”。对固定正奇数 \(k\)，任意 \(k\) 个不同远端端口 \(P\subset\Lambda_N^c\)，全部充分大 \(N\)，近根和观察窗 \(n\le N^\delta\)、固定 \(\delta<1/108\)，新 GO3–GO4 给完整单电流局部 law 到 pair-current/current IIC 的 \(C_{k,\delta}/\sqrt{\log N}\) TV 比较。端口之间不要求互相远离、固定方向或有界直径。
 
@@ -48,7 +48,7 @@ GO5 在根窗 \(N^a\)、固定 \(a<1/36\) 内给奇源 spin ratio、根端口数
 
 ## 3. Unit 3.3.2：完整磁源倾斜的静态控制
 
-reflection 分支完整读取 [finite-tilt-endpoint-response](https://github.com/ACACIA0047/ising-model/blob/5c46068ac7cd184473d793b8c015d3e9ac43f628/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/finite-tilt-endpoint-response.md)、独立推导、最终 review 与状态。
+reflection 分支完整读取 [finite-tilt-endpoint-response](https://github.com/TheorySwampland/ising-model/blob/5c46068ac7cd184473d793b8c015d3e9ac43f628/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/finite-tilt-endpoint-response.md)、独立推导、最终 review 与状态。
 
 它使用原态非负 \(\ell^1\) 磁源，归一化 \(X=\sum f_x\sigma_x\)、\(\mathbb E_0X^2=1\)，取完整实际密度 \(e^{tX}/M(t)\)，对任意实 \(t\) 成立。这是磁场倾斜，不是温度或方向键耦合倾斜。
 

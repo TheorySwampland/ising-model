@@ -24,7 +24,7 @@
 
 初次 README 大范围响应被整体截断，故仅采用随后完整显示的37–43导航。BH、LM曾完整抓取入工具内存，实际正文阅读只计上表区间，其他标题仅作定位。先前 scale 在抓取后 stream disconnection 的失败尝试不贡献本次未见正文、完整读域或任何审票。
 
-[B32报告](https://github.com/ACACIA0047/ising-model/blob/da95b0429269775d7b7aa3119791f7d595e0b2fa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-32.md)及既有审稿绑定[MB主稿](https://github.com/ACACIA0047/ising-model/blob/da95b0429269775d7b7aa3119791f7d595e0b2fa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/mesoscopic-history-buffer-batch-32.md)为408 LF、17,342 B、SHA256 `e2132c92ec9993813160be2b8c0d9fbfe97482a11e4a929646125b51d446ba83`；各次返回主稿 blob 一致。原数学作者 `/root/linear_response`、原完整非作者审者 `/root / Lacia` 属于该来源自己的形成记录，不是本会话的审查身份。已读既有审稿为整稿 PASS、必修0；已读 formation185–225记录作者全文读审稿、随后 clock 14:04:04 UTC及实际接受。冻结主稿开头保留 pending，不抵消其后的真实审稿/接收，也不产生本次新票。
+[B32报告](https://github.com/TheorySwampland/ising-model/blob/da95b0429269775d7b7aa3119791f7d595e0b2fa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-32.md)及既有审稿绑定[MB主稿](https://github.com/TheorySwampland/ising-model/blob/da95b0429269775d7b7aa3119791f7d595e0b2fa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/mesoscopic-history-buffer-batch-32.md)为408 LF、17,342 B、SHA256 `e2132c92ec9993813160be2b8c0d9fbfe97482a11e4a929646125b51d446ba83`；各次返回主稿 blob 一致。原数学作者 `/root/linear_response`、原完整非作者审者 `/root / Lacia` 属于该来源自己的形成记录，不是本会话的审查身份。已读既有审稿为整稿 PASS、必修0；已读 formation185–225记录作者全文读审稿、随后 clock 14:04:04 UTC及实际接受。冻结主稿开头保留 pending，不抵消其后的真实审稿/接收，也不产生本次新票。
 
 ## 2. 原始 law、归一化及必须保留的对象
 

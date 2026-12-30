@@ -24,7 +24,7 @@ Ising 3.3.1，2026-10-09 UTC。本批继续在原 NS 实验内计算实际源响
 
 前批 [P42 报告](ns-terminal-square-response-and-transfer-2026-10-09.md)已完成终端非线性／平方响应上界，并用有限图精确反例排除一般删边转移捷径。本批处理其 NQ24 中真正的原前缀分母、目标选择和未来查询边，接续同一条原 NS 路线。
 
-只读起点为 main [3574fcc6fcd9a6843a62c0be5bbbef6c3176560b](https://github.com/ACACIA0047/ising-model/commit/3574fcc6fcd9a6843a62c0be5bbbef6c3176560b)，本 unit 的 1,358 个 canonical 文件与 P42 回执一致。入库前再次读取实际 main [928423da5c2ec02244bc697da4fb1ff38cce76a1](https://github.com/ACACIA0047/ising-model/commit/928423da5c2ec02244bc697da4fb1ff38cce76a1)，本 unit 仍无变化；其他 unit 相对 P42 回执已有 313 项叶变化，按 tree SHA／type／mode 全部核对其保留范围。后到文件的元数据检查不算证明阅读。出版另用当时最新真实 parent 和非强制 expected-head 更新。
+只读起点为 main [3574fcc6fcd9a6843a62c0be5bbbef6c3176560b](https://github.com/TheorySwampland/ising-model/commit/3574fcc6fcd9a6843a62c0be5bbbef6c3176560b)，本 unit 的 1,358 个 canonical 文件与 P42 回执一致。入库前再次读取实际 main [928423da5c2ec02244bc697da4fb1ff38cce76a1](https://github.com/TheorySwampland/ising-model/commit/928423da5c2ec02244bc697da4fb1ff38cce76a1)，本 unit 仍无变化；其他 unit 相对 P42 回执已有 313 项叶变化，按 tree SHA／type／mode 全部核对其保留范围。后到文件的元数据检查不算证明阅读。出版另用当时最新真实 parent 和非强制 expected-head 更新。
 
 ## 2. 本批采用范围、角色和来源
 
@@ -239,7 +239,7 @@ FE 的准确有符号等式为
 
 所有查询都属于同一原 NS 记录。有限图恒等式先在固定源及固定删边图上建立，再在已构造的临界法则中直接定义完成核和非负求和。终端目标组件的分配／外部真空分解使用完整有限根整数记录的 TV 通道。随后在固定实 \(R\) 恢复全部 Gaussian 标签，最后才讨论既有 IP-H 家族的变 \(R\) 结论；没有对随机删边图增加新的 H 假设。
 
-本批只读完整查看了 peer Ising 3.3.4 的 [B35 报告](https://github.com/ACACIA0047/ising-model/blob/3574fcc6fcd9a6843a62c0be5bbbef6c3176560b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-35.md)，202 LF。报告中的保四标记共同核障碍和连接加权极小源占用有各自法则与量词；没有直接移用于这里的原 \(P\) 完成测度。其链接主证明未在本批新读或采用。
+本批只读完整查看了 peer Ising 3.3.4 的 [B35 报告](https://github.com/TheorySwampland/ising-model/blob/3574fcc6fcd9a6843a62c0be5bbbef6c3176560b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-35.md)，202 LF。报告中的保四标记共同核障碍和连接加权极小源占用有各自法则与量词；没有直接移用于这里的原 \(P\) 完成测度。其链接主证明未在本批新读或采用。
 
 全部现有 unit 的此前接入与原目标地图见 P42，按已记录的实际读取范围判断。其他 unit 地位平等；本批只修改本 unit。其后的远端并发仅按实际查看的层级登记并在提交时完整保留。
 
@@ -253,7 +253,7 @@ FE 的准确有符号等式为
 
 ### 已发生的内容提交与完整回读
 
-内容提交 [2bb56bf73298d62ce2ad5f67715ad9f9f2ea3b72](https://github.com/ACACIA0047/ising-model/commit/2bb56bf73298d62ce2ad5f67715ad9f9f2ea3b72) 已于 2026-10-09T09:45:49Z 使用最新实际 parent 5ac53aebf3c90b6ba6973d3c3f2c3cb29d985ec9、expected-head 和 force:false 成功更新远端 main；tree 为 e4d64de003d9adaf16a96904cf986e2604343273。随后于 2026-10-09 09:47:18 UTC 完成不可变回读。
+内容提交 [2bb56bf73298d62ce2ad5f67715ad9f9f2ea3b72](https://github.com/TheorySwampland/ising-model/commit/2bb56bf73298d62ce2ad5f67715ad9f9f2ea3b72) 已于 2026-10-09T09:45:49Z 使用最新实际 parent 5ac53aebf3c90b6ba6973d3c3f2c3cb29d985ec9、expected-head 和 force:false 成功更新远端 main；tree 为 e4d64de003d9adaf16a96904cf986e2604343273。随后于 2026-10-09 09:47:18 UTC 完成不可变回读。
 
 14 个变更文件的正文与 blob 全部精确匹配；新增 9 个，零删除，零范围外变化。完整父子 tree 的 SHA、type、mode 已逐项核对，差异精确限于本 unit 与必要祖先 tree。内容 parent 保留 P42 回执之后其他 unit 的 496 项文件变化。新 own subtree 为 86792ac396d4aae4b5fd1af10eee1961ae77ed66，1,367 个 canonical 文件重打包差异为零。
 

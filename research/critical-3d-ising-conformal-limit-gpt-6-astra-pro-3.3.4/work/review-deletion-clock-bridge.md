@@ -8,9 +8,9 @@ were reported to the author and corrected before this approval.
 
 The review independently recomputes the matrix argument, heat comparison,
 and all constants in the lifetime estimate. The fixed-version peer
-[deletion-variance-clock.md](https://github.com/ACACIA0047/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/deletion-variance-clock.md)
+[deletion-variance-clock.md](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/deletion-variance-clock.md)
 and
-[visited-deletion-loss.md](https://github.com/ACACIA0047/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md)
+[visited-deletion-loss.md](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md)
 were also read in full by the reviewer. Their blobs agree with the
 source table in the main note. The author's fuller six-file read is
 credited to that branch; this review does not claim to have repeated

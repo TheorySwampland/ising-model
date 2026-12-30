@@ -1,6 +1,6 @@
 # Integer-translation Gaussian tails and endpoint cube windows
 
-Publication navigation: [TGT batch report](../output/continuation-source-tails-and-endpoint-query-payment-2026-10-09.md) · [complete nonauthor review](review-integer-translation-gaussian-tails-and-cube-windows.md) · [eight exact frozen originals](../input/source-tail-endpoint-intake/frozen-manuscripts.json). Only this navigation was added; frozen author text and historical status remain unchanged.
+Publication navigation: [TGT batch report](../../../../output/continuation-source-tails-and-endpoint-query-payment-2026-10-09.md) · [complete nonauthor review](../../../../work/review-integer-translation-gaussian-tails-and-cube-windows.md) · [eight exact frozen originals](../../../source-tail-endpoint-intake/frozen-manuscripts.json). Only this navigation was added; frozen author text and historical status remain unchanged.
 
 Ising 3.3.3. TGT-v1. Sole new-proof author: /root. 2026-10-09 UTC. This is a frozen-author candidate requiring complete independent nonauthor review. The original critical free nearest-neighbor Ising law on \(\mathbb Z^3\) is retained; no Gaussian replacement for the spins is made.
 

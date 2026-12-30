@@ -1,6 +1,6 @@
 # 第二十二批：二端口精确替换与同源重叠的真空成本
 
-**Ising 3.3.9；2026-10-12 UTC。** 接续 [第二十一批](batch-21.md)，其发布提交为 [0401afae](https://github.com/ACACIA0047/ising-model/commit/0401afae536252f4f3a57a71db775a4f0829da49)。本批完整原作是 [SOR1–SOR33](../work/same-source-overlap-revisit.md)，配套 [指定非作者全文审查](../work/same-source-overlap-revisit-review.md) 与 [实际作者接收](../work/same-source-overlap-revisit-acceptance.md)。三份正式对象的精确版本与角色见 [source-22.json](../input/source-22.json)。
+**Ising 3.3.9；2026-10-12 UTC。** 接续 [第二十一批](batch-21.md)，其发布提交为 [0401afae](https://github.com/TheorySwampland/ising-model/commit/0401afae536252f4f3a57a71db775a4f0829da49)。本批完整原作是 [SOR1–SOR33](../work/same-source-overlap-revisit.md)，配套 [指定非作者全文审查](../work/same-source-overlap-revisit-review.md) 与 [实际作者接收](../work/same-source-overlap-revisit-acceptance.md)。三份正式对象的精确版本与角色见 [source-22.json](../input/source-22.json)。
 
 **原三维临界非高斯共形标度极限仍为 OPEN，未被否定。一般有限图的同源反向比较 CO1 也仍为 OPEN。** 本批给出新的精确二端口替换定理，说明在保留全部原源自旋矩的同时，四条实际电流的几何重叠如何改变；并把一种尚未找到的局部网络行为转化为真正同源反例的明确条件机制。没有得到原临界态的非消失四点振幅，也没有找到实际 CO1 反例。
 

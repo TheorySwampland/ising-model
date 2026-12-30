@@ -12,8 +12,8 @@
 
 | 对象 | 字节 / LF | SHA256 | Git blob |
 | --- | --- | --- | --- |
-| [主稿](odd-source-response.md) | 33,942 / 417 | 8653ee7b7c29d4bfda98010a8d367cb9bd7b85ad5ca91cf3153aad1068376a18 | b50a61ea386a27f245d00e658379fbb78fa63423 |
-| [作者交接](../msg/odd-source-response.md) | 15,621 / 95 | 33ef94abe792b8838d99972fffb29d4447ff5b0c25b0342ab325574040db3dd4 | 911f9009ca5959af6b29eca56e0220e49a84ed79 |
+| 主稿 | 33,942 / 417 | 8653ee7b7c29d4bfda98010a8d367cb9bd7b85ad5ca91cf3153aad1068376a18 | b50a61ea386a27f245d00e658379fbb78fa63423 |
+| [作者交接](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/odd-source-response.md) | 15,621 / 95 | 33ef94abe792b8838d99972fffb29d4447ff5b0c25b0342ab325574040db3dd4 | 911f9009ca5959af6b29eca56e0220e49a84ed79 |
 
 数学入口快照为 **36dd5e1c01205d9a62dc71c9704ccd316e4aabaa**。本人在本批开始已完整阅读当前远程 AGENTS、ENTRY、input/problem 与 input/README；当前 AGENTS 为 817 B / 30 LF，Git blob 0f0b092d419aeb62b1cccce22a8c66929b38e05a，SHA256 49ff520dbef71839bf31dc590e8e94e1795d5ef27eb247341e09a6d159f16e25。未读 AGENTS2。
 
@@ -341,14 +341,14 @@ E_{H,b}^{B}e^{\lambda J}
 
 | 本 unit 来源 | 本人实际 proof/read 范围 | 字节 / LF；Git blob |
 | --- | --- | --- |
-| [field-scale-07.md](field-scale-07.md) | LF 1–174，完整 §1–§2 / FS1–FS14 与后续桥接开头；实际只采用局部谱下界 | 23,019 / 370；d930388cc8d84776a8191e8303da838497c12a49 |
-| [review-field-scale-07.md](../msg/review-field-scale-07.md) | LF 1–55，包含所用局部正谱与实响应审查 | 10,571 / 73；22b4a57ae6c8e50185355ccb4935cca00459fed6 |
-| [boundary-scale.md](boundary-scale.md) | LF 140–290，BS11–BS19 的反射、滑动比例、点尾及原源尺度证明 | 35,600 / 620；8b43886278ba9d2129945e87e7a6e660b38796e9 |
-| [review-boundary-scale.md](../msg/review-boundary-scale.md) | LF 1–55，所用反射及红外修复的审查范围 | 12,223 / 158；a57abdf2db754fbf4f0104c331bc743d75d37eca |
-| [cycle-scale.md](cycle-scale.md) | LF 240–345，完整 CS20–CS22 全空间盒行论证及随后上下文 | 28,744 / 486；c2b96eafc86eca0f32854a6834abc84174f35ee7 |
-| [spatial-field-response.md](spatial-field-response.md) | LF 1–140，实际增强图规范、ghost 奇偶与 SFR8 物理边际；后续显示只是上下文 | 25,922 / 372；fbbf83d0c3a8588b92fc46051f74888a8629f34d |
-| [odd-source-gas.md](odd-source-gas.md) | 本次 LF 1–110、211–245；本批此前实际读 LF 125–211。采用真实阶乘 ghost 权重、重复预算及 OSG18 Poisson 对规范 | 26,256 / 423；49e08922eb59f3782205d2d406f34d19ac55e7ec |
-| [infrared-source-reconstruction.md](../msg/infrared-source-reconstruction.md) | 本批此前完整读 LF 1–206；此审不重复旧程序。只沿已审 BS 合同使用修复后的比例/点尾输入 | 10,156 / 206；74be3e4f0ebe1d3653678ce21c3c92c391a4ee83 |
+| field-scale-07.md | LF 1–174，完整 §1–§2 / FS1–FS14 与后续桥接开头；实际只采用局部谱下界 | 23,019 / 370；d930388cc8d84776a8191e8303da838497c12a49 |
+| [review-field-scale-07.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-field-scale-07.md) | LF 1–55，包含所用局部正谱与实响应审查 | 10,571 / 73；22b4a57ae6c8e50185355ccb4935cca00459fed6 |
+| boundary-scale.md | LF 140–290，BS11–BS19 的反射、滑动比例、点尾及原源尺度证明 | 35,600 / 620；8b43886278ba9d2129945e87e7a6e660b38796e9 |
+| [review-boundary-scale.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-boundary-scale.md) | LF 1–55，所用反射及红外修复的审查范围 | 12,223 / 158；a57abdf2db754fbf4f0104c331bc743d75d37eca |
+| cycle-scale.md | LF 240–345，完整 CS20–CS22 全空间盒行论证及随后上下文 | 28,744 / 486；c2b96eafc86eca0f32854a6834abc84174f35ee7 |
+| spatial-field-response.md | LF 1–140，实际增强图规范、ghost 奇偶与 SFR8 物理边际；后续显示只是上下文 | 25,922 / 372；fbbf83d0c3a8588b92fc46051f74888a8629f34d |
+| odd-source-gas.md | 本次 LF 1–110、211–245；本批此前实际读 LF 125–211。采用真实阶乘 ghost 权重、重复预算及 OSG18 Poisson 对规范 | 26,256 / 423；49e08922eb59f3782205d2d406f34d19ac55e7ec |
+| [infrared-source-reconstruction.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/infrared-source-reconstruction.md) | 本批此前完整读 LF 1–206；此审不重复旧程序。只沿已审 BS 合同使用修复后的比例/点尾输入 | 10,156 / 206；74be3e4f0ebe1d3653678ce21c3c92c391a4ee83 |
 
 以上实际本地字节的 SHA256 也作了重新计算：
 
@@ -363,9 +363,9 @@ peer 来源来自作者按同一固定快照保存的只读精确副本。本 re
 
 | peer 主稿 | 本人实际读取范围 | 字节 / LF；Git blob；SHA256 |
 | --- | --- | --- |
-| [ROH](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/regional-odd-source-count-and-single-color-hit.md) | LF 92–130、180–198；ROH10 的局部奇数强度及 ROH18 的实际物理源律完整所用推导 | 28,004 / 305；22937b26a5cd86427a268a179be2b043718b4bf8；b591b772e8a9c02070384b5f79cb18aa74498626ef61a46be3579bff9a2801c4 |
-| [OIA](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/odd-incidence-aggregation-and-radial-response.md) | LF 88–130、210–278；OIA8–OIA9、OIA19–OIA21 的实际权重与完整电流构造；其余为上下文 | 26,043 / 366；47806305e40f29f686af01624c92b196f93a735b；5e69bb5232d478e615eb9b8e10a6d27cfd9e7e85f007b99d29608e94cbe4842c |
-| [ZCC](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/zero-field-complete-component-response.md) | LF 150–180；ZCC13 的固定源 PGF、紧性及有限/无限组件奇偶界线 | 28,896 / 334；8eb785064936b2f29383ca6025a00cf3a0e805c0；fd98a336052971da881b126a42ce41529e6a948aa5449e463e16f783c3f47edd |
+| [ROH](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/regional-odd-source-count-and-single-color-hit.md) | LF 92–130、180–198；ROH10 的局部奇数强度及 ROH18 的实际物理源律完整所用推导 | 28,004 / 305；22937b26a5cd86427a268a179be2b043718b4bf8；b591b772e8a9c02070384b5f79cb18aa74498626ef61a46be3579bff9a2801c4 |
+| [OIA](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/odd-incidence-aggregation-and-radial-response.md) | LF 88–130、210–278；OIA8–OIA9、OIA19–OIA21 的实际权重与完整电流构造；其余为上下文 | 26,043 / 366；47806305e40f29f686af01624c92b196f93a735b；5e69bb5232d478e615eb9b8e10a6d27cfd9e7e85f007b99d29608e94cbe4842c |
+| [ZCC](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/zero-field-complete-component-response.md) | LF 150–180；ZCC13 的固定源 PGF、紧性及有限/无限组件奇偶界线 | 28,896 / 334；8eb785064936b2f29383ca6025a00cf3a0e805c0；fd98a336052971da881b126a42ce41529e6a948aa5449e463e16f783c3f47edd |
 
 副本所在目录为 /workspace/scratch/4c66b6323be0/batch-13-odd-response-source/。本审采用的有限电流强度、改变源与 PGF 构造另在 §§2–4、§8 直接重建，因此没有把 peer 的区域零点定理、聚合到第四缺陷估计或外域完整归一化定理当作 OSR 逃逸的前提。peer 来源地位平等；相同 elementary 接口的先有信用已保留。
 

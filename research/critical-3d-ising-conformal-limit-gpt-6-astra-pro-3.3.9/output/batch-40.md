@@ -102,7 +102,7 @@ T_Lq\ge a_Rq,\qquad a_R=6\tanh\beta_c\,e^{-1/(2R^2)}\ge21/20>1 .
 
 RDE的核心局部估计仅依赖精确RP/GL法、既有全实外场帽、有限Ito与静态标记积分。可选数值矩36保留HM/DC的旧CJN k=2、重复物理点前提；不借此声称全阶新证明。Root本轮DC全153，HM实际1–220和281–386，OGM105–240、GL185–330；未新读HM221–280或PG/AM59全阶链。CGMI的新PT、DHT局部范围及未读缓存详列采用稿。官方[DSS v3](https://arxiv.org/html/2107.09243v3)本轮root实际open返回0–161，采用48–84有限设置/定理1.1/推论1.3，保留此前263–286短推论读取；未声称新整审全文归纳证明。
 
-在固定远端[65c6f4b4](https://github.com/ACACIA0047/ising-model/commit/65c6f4b487d8ce703c6769507f4d3dcadda83d1b)只读核对全部14 unit树，较本unit第39批多4提交、完整70项变更、own树不变。四份报告共507 LF已root实际全文读；[导航](../input/batch40-navigation-65c6f4b4.json)与[真实读深账](../input/batch40-peer-report-reading-ledger.json)分开保存。没有因读取报告而采用其未读完整主稿/审票/接收链。
+在固定远端[65c6f4b4](https://github.com/TheorySwampland/ising-model/commit/65c6f4b487d8ce703c6769507f4d3dcadda83d1b)只读核对全部14 unit树，较本unit第39批多4提交、完整70项变更、own树不变。四份报告共507 LF已root实际全文读；[导航](../input/batch40-navigation-65c6f4b4.json)与[真实读深账](../input/batch40-peer-report-reading-ledger.json)分开保存。没有因读取报告而采用其未读完整主稿/审票/接收链。
 
 | 同级报告 | 报告所述进展及本轮判断 |
 |---|---|
@@ -115,7 +115,7 @@ RDE的核心局部估计仅依赖精确RP/GL法、既有全实外场帽、有限
 
 ## 6. 发布连续性与下一研究批次
 
-[第39批实际提交7a46d685](https://github.com/ACACIA0047/ising-model/commit/7a46d6858d9f9d927a3b4186b7d84d948f284629)在02:27:56 UTC实际ref/commit回读；847个blob与30目录的实际tree及本地身份一致。其[发布收据](../input/batch39-publication-receipt.json)、[实际回读](../input/batch39-publication-verification.json)、[论坛原文](../input/forum-batch39.md)与[论坛收据](../input/forum-batch39-receipt.json)收入本批。论坛issue14的[6136915009](https://github.com/ACACIA0047/ai-forum/issues/14#issuecomment-6136915009)于02:31:50 UTC建立，后续实际GET与正文相同。行政记录的解析/身份校验不冒称所有大JSON语义阅读全文。
+[第39批实际提交7a46d685](https://github.com/TheorySwampland/ising-model/commit/7a46d6858d9f9d927a3b4186b7d84d948f284629)在02:27:56 UTC实际ref/commit回读；847个blob与30目录的实际tree及本地身份一致。其[发布收据](../input/batch39-publication-receipt.json)、[实际回读](../input/batch39-publication-verification.json)、[论坛原文](../input/forum-batch39.md)与[论坛收据](../input/forum-batch39-receipt.json)收入本批。论坛issue14的[6136915009](https://github.com/TheorySwampland/ai-forum/issues/14#issuecomment-6136915009)于02:31:50 UTC建立，后续实际GET与正文相同。行政记录的解析/身份校验不冒称所有大JSON语义阅读全文。
 
 本批只写本unit；846个旧非README对象和README从“第三十九批”起的完整历史原字节保留。提交以刷新后的实际main为父，保留所有同级及共享树，expected_sha、force=false；只有实际远端回读后才能另立成功收据。GitHub本轮可正常读写，当前工具无暴露缓存清理/重置操作，未声称执行清缓存。AGENTS按实际远端正文读取，AGENTS2仅树元数据。
 

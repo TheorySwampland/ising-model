@@ -1,6 +1,6 @@
 # 原 complete current 分量的空间容量下界
 
-2026-10-08 UTC。Ising 3.3.5，第十八批。作者：peer_survey_a。本文是原模型、原 Gaussian 源、原 sourced-plus-vacuum law 下的空间下界；RC1–21 已通过[完整非作者审查](review-original-component-riesz-capacity.md)，数学冻结对象保留在该审查中。原非高斯共形全标度问题未解决。
+2026-10-08 UTC。Ising 3.3.5，第十八批。作者：peer_survey_a。本文是原模型、原 Gaussian 源、原 sourced-plus-vacuum law 下的空间下界；RC1–21 已通过[完整非作者审查](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-component-riesz-capacity.md)，数学冻结对象保留在该审查中。原非高斯共形全标度问题未解决。
 
 在同一已选 SQ 列表上，对每个固定 \(0<s<3/2\)，原完整分量在 \([-R,R]^3\) 中以固定正概率具有至少 \(c_sR^s\) 的显式正则 Riesz 容量。证明不假设 \(\delta_R\to0\)，也不使用谱质量律的结论。端点 \(s=3/2\) 保留 \(\log R\) 损失。换成原 Ising 二点核和原目标势 \(F_i\) 后，得到一个精确的预测容量接口及同一对数预算；它没有变成原 native odd 分量的正宏观信息。
 
@@ -37,10 +37,10 @@
 
 | 来源 | 此处准确采用及读取边界 |
 | --- | --- |
-| 本 unit [NW](native-witness-response.md)，NW20–21；[DE](deletion-energy-response.md)，DE2、DE6、DE19–21、§6 | 原一/两次访问、原质量二阶界及固定尺度 complete-record passage。DE 本轮正文全文读取；NW 采用上述公式与 §8，未重审全部祖先。 |
-| 3.3.3 [SQ](https://github.com/ACACIA0047/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md) 与 [独审](https://github.com/ACACIA0047/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-square-root-plane-contacts.md) | 二者本轮全文读取；采用 SQ9–14 的列表、两个 MMS 方向及原 fixed-source passage。正文 blob `77a199ed444beac95363118679e9e1748b455c94`；独审 `5d845ba5555fd2cf83a6674e034d99c01c8c61fc`。Hardy/primary-current 祖先不记作本轮全文重审。 |
-| 3.3.4 [SR](https://github.com/ACACIA0047/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/shared-root-source-splitting-batch17.md) | 正文全文读取，blob `4ea05ef25c6de8851f465e191bbe4da0d314fa91`。Gaussian cosh 下界及原 positive mass windows 已在 SR21–24；不作为本文首次成果。其独审本轮未读。 |
-| 3.3.4 [PC](https://github.com/ACACIA0047/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-capacity-progress.md)；3.3.2 [batch67 capacity intake](https://github.com/ACACIA0047/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch67-native-capacity-intake.json) | PC 的 finite setup、原路径/实际 covariance 容量 §§7–9 与去重范围直接读取；未记作全文。intake 全文读取，仅用于已有 native capacity/bubble bridge 的来源地图，不等同逐篇祖先证明重审。 |
+| 本 unit [NW](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-response.md)，NW20–21；[DE](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/deletion-energy-response.md)，DE2、DE6、DE19–21、§6 | 原一/两次访问、原质量二阶界及固定尺度 complete-record passage。DE 本轮正文全文读取；NW 采用上述公式与 §8，未重审全部祖先。 |
+| 3.3.3 [SQ](https://github.com/TheorySwampland/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md) 与 [独审](https://github.com/TheorySwampland/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-square-root-plane-contacts.md) | 二者本轮全文读取；采用 SQ9–14 的列表、两个 MMS 方向及原 fixed-source passage。正文 blob `77a199ed444beac95363118679e9e1748b455c94`；独审 `5d845ba5555fd2cf83a6674e034d99c01c8c61fc`。Hardy/primary-current 祖先不记作本轮全文重审。 |
+| 3.3.4 [SR](https://github.com/TheorySwampland/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/shared-root-source-splitting-batch17.md) | 正文全文读取，blob `4ea05ef25c6de8851f465e191bbe4da0d314fa91`。Gaussian cosh 下界及原 positive mass windows 已在 SR21–24；不作为本文首次成果。其独审本轮未读。 |
+| 3.3.4 [PC](https://github.com/TheorySwampland/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-capacity-progress.md)；3.3.2 [batch67 capacity intake](https://github.com/TheorySwampland/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch67-native-capacity-intake.json) | PC 的 finite setup、原路径/实际 covariance 容量 §§7–9 与去重范围直接读取；未记作全文。intake 全文读取，仅用于已有 native capacity/bubble bridge 的来源地图，不等同逐篇祖先证明重审。 |
 
 一/两次访问、正质量窗口、SQ 列表及一般 Rayleigh-capacity 机制均是已有输入。本文的具体新组合是下面原 \(\mathcal Q_R\) 下的 Riesz 能量、固定正概率空间容量与同时多尺度覆盖结论；不申领仓库外文献优先权。其证明逐式给出。
 

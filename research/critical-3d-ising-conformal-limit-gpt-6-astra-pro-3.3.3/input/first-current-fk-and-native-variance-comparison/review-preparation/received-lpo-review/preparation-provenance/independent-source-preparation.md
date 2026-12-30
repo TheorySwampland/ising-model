@@ -45,13 +45,13 @@ NFK 主稿在某份中间复用记录中的 repository path 为 null。本次从
 
 ## 3. IH 与 OC：普通完成、真实整数记录及原测度
 
-IH 的生成源是两个有序原 Gaussian pair prior，碰撞时保留物理坐标重复，只有 source parity 使用对称差。探索仍是原第一 current 与第二 vacuum current，沿固定的 nominal NS 顺序、两色 first-charged/first-unread 规则运行。普通终止要求两色 nominal source 均清空；不能只清目标分量就把剩余 source 忽略。[IH](sources/IH-main.md)
+IH 的生成源是两个有序原 Gaussian pair prior，碰撞时保留物理坐标重复，只有 source parity 使用对称差。探索仍是原第一 current 与第二 vacuum current，沿固定的 nominal NS 顺序、两色 first-charged/first-unread 规则运行。普通终止要求两色 nominal source 均清空；不能只清目标分量就把剩余 source 忽略。IH
 
 Proper stopping 在即将询问可能造成目标分离的答案前停止。正常未成功分支走到普通终点。被比较的固定元组 source kernel 是该 proper stopped law，归一化似然是 `r/r0`；不能省去初始 `r0`，也不能把有 killing drift 的未停比值当作鞅。
 
 完整记录保留整数幅值。给定 parity 后的单边整数分布使用 `J^j/j!` 及对应 `cosh/sinh` 归一化；这些幅值的 ancillary 性质不等于可以删除它们再把任意全记录选择称为 parity 可测。未成功普通终点的 `r_T=G_{H_tau}(x,y)` 所给上界，有其原始停止及 source 条件。
 
-OC 的真实 loss lift 从 `L_0=1_A xi` 起，在实际读到的答案上按 `min(1,q/p)` 更新，并在原 stopping 后冻结。实际 decrement 是 `d_k=L_{k-1}-L_k`，完成密度是 `J=sum g_k d_k`；它保留原重侧答案及从该答案开始的原普通 continuation。[OC](sources/OC-main.md)
+OC 的真实 loss lift 从 `L_0=1_A xi` 起，在实际读到的答案上按 `min(1,q/p)` 更新，并在原 stopping 后冻结。实际 decrement 是 `d_k=L_{k-1}-L_k`，完成密度是 `J=sum g_k d_k`；它保留原重侧答案及从该答案开始的原普通 continuation。OC
 
 `J<=1_A xi` 的逐路径结论属于实际 decrement。预测补偿子 `L TV` 可用于 predictable multiplier 的期望等式；不能把一个依赖未来普通终点的评分无条件塞进补偿子等式，也不能把补偿子和逐路径 J 混成同一对象。
 
@@ -61,7 +61,7 @@ OC 终点的 loss/positive-cone budget 比较原上层方差与 residual graph �
 
 ## 4. LH：已付最优 hit lift 与未付 positivity
 
-LH 的 `chi` 是原 late integrand 的精确表达，其 auxiliary nonconnection 计算使用指定的 changed-source pair；原完成测度的第二色 residual source 并未被重置成 vacuum。Auxiliary root components 与已发生的普通 completion 不是同一对 current。[LH](sources/LH-main.md) [完整 review](sources/LH-review.md)
+LH 的 `chi` 是原 late integrand 的精确表达，其 auxiliary nonconnection 计算使用指定的 changed-source pair；原完成测度的第二色 residual source 并未被重置成 vacuum。Auxiliary root components 与已发生的普通 completion 不是同一对 current。LH 完整 review
 
 在非桥 queried edge 的删除图上，LH 定义带外部 source square 的非负 F，并用 parity sign 分拆 hit / no-hit mass。允许的 thinning 是 `0<=psi<=1` 且总质量等于实际 signed target magnitude `m`。在这个受限类中的最小 hit mass 是 `(m-M0)_+`；零分母情形依原文处理。
 
@@ -75,7 +75,7 @@ LH19 的 late 等价在旧 SSW horizon 与已给定的 delta-collapse family 内
 
 ## 5. IRM：固定 corridor 与同一完成选择
 
-IRM 在一个固定 SQ corridor `U_D` 内工作，D 固定。输入是原 `P_u`，事件却是原 image tuple sector `A_s`；不能把它换成相似但不同的 `A_u`。固定 domination `xi<=K` 只在该 sector 内成立。[IRM](sources/IRM-main.md) [完整 review](sources/IRM-review.md)
+IRM 在一个固定 SQ corridor `U_D` 内工作，D 固定。输入是原 `P_u`，事件却是原 image tuple sector `A_s`；不能把它换成相似但不同的 `A_u`。固定 domination `xi<=K` 只在该 sector 内成立。IRM 完整 review
 
 原 numeric cap、guard、prospective source test、高 `G0` 阈值及 crossing priority 均保留。最后越界答案仍是实际记录的一部分；变换后的 input 保留同一数值 cap 与原 early horizon，fixed-tuple proper transfer 中的 `c_u/c_s` 也不能丢掉。
 
@@ -87,7 +87,7 @@ IRM15 的正 late mass 是条件结论：需要原文指定的 corridor delta-co
 
 ## 6. CD：cap、终点可测性及已知 fresh 分布比较
 
-CD 的计数条件使用 query 前的 `R_k<=Lambda`，最后 query 的 post-answer overshoot 保留。实际 decrement 的 telescope 给 `J_g<=1_A min(xi,Lambda)`；它不是 predictable compensator 的逐路径界，也不提供 `J/R_T` 的无条件固定上界。[CD](sources/CD-main.md) [完整 review](sources/CD-review.md)
+CD 的计数条件使用 query 前的 `R_k<=Lambda`，最后 query 的 post-answer overshoot 保留。实际 decrement 的 telescope 给 `J_g<=1_A min(xi,Lambda)`；它不是 predictable compensator 的逐路径界，也不提供 `J/R_T` 的无条件固定上界。CD 完整 review
 
 P-based completion 可乘以允许的未来 `[0,1]` restriction，terminal upper-loss budget 仍使用真实 J。Proper-Q 的 identity 则需要被除以 `R_T` 的完整密度是 T 可测，或已明确换成相应 T 可测 projection；任意未来 selection 不能直接被当作 T 可测。
 
@@ -97,7 +97,7 @@ CD 旧完整 review 记载的这一 future-measurability 澄清已经体现在�
 
 ## 7. CGP：完成 geometry 可转移什么
 
-CGP 的首次完整阅读覆盖全部 CGP1–15 及未编号论证，完整 review 143 LF 也独立全文读。实际完成密度 `J<=xi` 连同初始 `L^p` 界给 completed-event Holder transfer。其几何正质量结论还需要统一初始范数与选择 mass 的正下界。[CGP](sources/cgp-main.md) [完整 review](sources/cgp-review.md)
+CGP 的首次完整阅读覆盖全部 CGP1–15 及未编号论证，完整 review 143 LF 也独立全文读。实际完成密度 `J<=xi` 连同初始 `L^p` 界给 completed-event Holder transfer。其几何正质量结论还需要统一初始范数与选择 mass 的正下界。[CGP](../received-lpo/sources/cgp-main.md) [完整 review](../../received-rpf/sources/cgp-review.md)
 
 Whole-trace escape 与原 weighted clock 分别从 CT/PCC 的旧合同进入。CGP 使用的是原整个 completed trace 的事件；terminal component 本身没有被错误宣称 parity-record 可测。固定空间截断 M 和 clock 截断 B 后，才有相应正 completed mass；不能删掉先固定这些参数的限序。
 
@@ -111,13 +111,13 @@ CT/PCC/KS 等祖先在本次采用的是 CGP/其完整 review 明确引用的合
 
 ## 8. CFK/NFK/SSG：实际物理 kernel 与信息字段
 
-CFK/NFK 给的是原整图 `K_G(N)` joint construction：current components 上的 fair color、原 augmentation coins、完整 augmented components 上的独立符号以及由此得到的两副物理自旋。它们的 source density、隐藏 generating marks 及整数记录都属于同一个实际 joint law。[CFK](sources/CFK-main.md) [NFK](sources/NFK-main.md)
+CFK/NFK 给的是原整图 `K_G(N)` joint construction：current components 上的 fair color、原 augmentation coins、完整 augmented components 上的独立符号以及由此得到的两副物理自旋。它们的 source density、隐藏 generating marks 及整数记录都属于同一个实际 joint law。CFK NFK
 
 普通完成后 residual currents 的 source 虽为空，实际物理 kernel 仍作用于 `z1+z2+m1+m2` 的原整图 current；它不会自动退化成 fresh residual `K_H(m1+m2)`。固定 generating pair 的物理 density 是原 `kappa_ab/G_ab`。隐藏 marks 的 natural density 使用真实 posterior average，并具有原 L2 界；不能用 quadratic lift 或任意新倾斜替换。
 
 若 j 对所声明的 record 可测，它可以作为该 record 的密度而保留相应条件 kernel。若 j 只对更细 current 信息可测，在更粗 beta 条件下就需要保留 Bayes factor `E[j K_G|beta]/E[j|beta]`。未归一化 selected density 仍为 `h_w E[j|spins]` 并受 `B h_w` 控制；不能约掉一个事实上依赖未来的选择。
 
-SSG 的低维 sufficient statistic 要求 block B 已被真实 revealed positive paths 认证位于同一个原 current root component。整个曾触达的 pool E 若含仅由零答案登记的端点，不能因此被声明单色。[SSG](sources/SSG-main.md) [完整 review](sources/SSG-review.md)
+SSG 的低维 sufficient statistic 要求 block B 已被真实 revealed positive paths 认证位于同一个原 current root component。整个曾触达的 pool E 若含仅由零答案登记的端点，不能因此被声明单色。SSG 完整 review
 
 对这种合法 block，原 Gaussian 统计量为 `L_i=sum_B sqrt(s_z) Y_z^i`，条件上是 `t_B root_i + sqrt(t_B) Z_i`；后验是 `tanh L_i`。原文 `Q(t)=E tanh^2(t+sqrt(t)Z)` 满足 `t/(1+t)<=Q(t)<=min(t,1)`。两副 root sign 的条件独立公平性来自分别的全局 replica 翻转，不靠借用一个 oracle。
 
@@ -129,9 +129,9 @@ SSG 的低维 sufficient statistic 要求 block B 已被真实 revealed positive
 
 ## 9. MPC、SG 与 critical all-real 顺序
 
-本人是 MPC 的完整非作者 reviewer，主稿 390 LF 和本人 review 298 LF 均保持旧精确身份。本次重新选读 MPC 282–362，检查它实际调用的 critical SG 与 raw-certificate 衰减范围。[MPC](sources/MPC-main.md) [本人旧 review](sources/MPC-review.md)
+本人是 MPC 的完整非作者 reviewer，主稿 390 LF 和本人 review 298 LF 均保持旧精确身份。本次重新选读 MPC 282–362，检查它实际调用的 critical SG 与 raw-certificate 衰减范围。MPC 本人旧 review
 
-采用的是实际 critical free state 的弱界：`G(x)<=C/(1+|x|)` 与全整数 `chi_N>=c N^{4/3}`。MMS/IR 假设及 primary locator 在本人已全文读的 SG202 / review164 中明列。取 `floor R` 才得到 all-real `R>=2` 的 `lambda_R>=c R^{4/3}`；这里没有把 SQ subsequence 当作全实轴。[SG](sources/SG-main.md) [SG adoption review](sources/SG-review.md)
+采用的是实际 critical free state 的弱界：`G(x)<=C/(1+|x|)` 与全整数 `chi_N>=c N^{4/3}`。MMS/IR 假设及 primary locator 在本人已全文读的 SG202 / review164 中明列。取 `floor R` 才得到 all-real `R>=2` 的 `lambda_R>=c R^{4/3}`；这里没有把 SQ subsequence 当作全实轴。SG SG adoption review
 
 `bubble/V` 与 `lambda^2/V` 都要趋零，MPC 分别使用固定空间 L、随后真实 R 趋无穷、最后 L 趋无穷的顺序。仅证明一个比值或交换限序不足以得到后续结论。
 
@@ -145,7 +145,7 @@ MPC 的 `X=C_N/V` 是 raw current certificate：一阶小量与四阶界经插�
 
 PPD 主稿的精确身份是 SHA256 `eb13635412e7194c5d1d54364a6fbca56bdd77b300900bb41cc97b85dc6626d1`、Git blob `f069e36cfbbaf904231124a866d3ae08c5040d72`、28,613 B / 296 LF。其 freeze 为 18,385 B / 484 LF、48 绑定，SHA256 `ddf9978fccdf7dbe83e4b8fca623f6dde19aa53da9b92692bac8e0624b8855a8`。这与上述已经独审的旧成果保持状态区分。
 
-我已读全部 27 个编号式及未编号证明，目的是理解单位噪声记号、原 pool 信息字段与研究边界。下面记载其实际主张与限制，不是宣布这些主张已在本任务完成独立审稿。[PPD candidate](received-PPD/genuine-padding-pool-mass-and-response-certificate-decay.md)
+我已读全部 27 个编号式及未编号证明，目的是理解单位噪声记号、原 pool 信息字段与研究边界。下面记载其实际主张与限制，不是宣布这些主张已在本任务完成独立审稿。[PPD candidate](../../../../padding-pool-and-pointwise-obstruction/lpo/review-preparation/received-PPD/genuine-padding-pool-mass-and-response-certificate-decay.md)
 
 PPD 的 genuine padding 使用 coarse parity completed record 加外部目标标记的条件信息；它明确不把整数幅值或选择 j 加入这个条件字段。未选择的条件均值下界把 pool mass 与 genuine padded / root mass 联系；这类条件期望不等式不是每条 realized current 上的点态大小比较。
 

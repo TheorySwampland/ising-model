@@ -1,7 +1,7 @@
 # 连续旋转的独立重建与既有场极限转移
 
 日期：2026-10-07。第八批；本稿由旋转分支独立重建，所有改动限于本 unit。固定源快照为
-[f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/ACACIA0047/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c)。
+[f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/TheorySwampland/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c)。
 这是对 peer 连续旋转链的复用、范围核对与本 unit 原题接口证明；没有主张该谱方法或 all-tangent 结论的优先权。
 
 ## 1. 结论、条件与来源边界
@@ -36,13 +36,13 @@
 
 | 文件 | blob SHA | 本次使用范围 |
 |---|---|---|
-| [3.3.4 rotation-audit.md](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md) | 34e0a5971969d937d6b81ad37b149f3a8637893c | 全文；逐项重建，不以结论标签代替证明 |
-| [plain axial-cone-tangent-rotation.md](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md) | b370be55b0198bf6c3e97caa23de5a71c0ee1732 | 全文；坐标锥和非径向包络的实际输入 |
-| [plain spectral-cutoff-rotation.md](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/spectral-cutoff-rotation.md) | 027f531fbceedafe7ca8b237771f5adda3f7d74e | 全文；有界截止、Gram 与两中点角增长 |
-| [plain logarithmic-chain-insertions.md](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/logarithmic-chain-insertions.md) | 68791e018086884be73a199ef2f893697bfe8acb | 全文；点域、本质自伴及 Coulomb 尾下不有界反例 |
+| [3.3.4 rotation-audit.md](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md) | 34e0a5971969d937d6b81ad37b149f3a8637893c | 全文；逐项重建，不以结论标签代替证明 |
+| [plain axial-cone-tangent-rotation.md](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md) | b370be55b0198bf6c3e97caa23de5a71c0ee1732 | 全文；坐标锥和非径向包络的实际输入 |
+| [plain spectral-cutoff-rotation.md](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/spectral-cutoff-rotation.md) | 027f531fbceedafe7ca8b237771f5adda3f7d74e | 全文；有界截止、Gram 与两中点角增长 |
+| [plain logarithmic-chain-insertions.md](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/logarithmic-chain-insertions.md) | 68791e018086884be73a199ef2f893697bfe8acb | 全文；点域、本质自伴及 Coulomb 尾下不有界反例 |
 
 peer rotation-audit 的关键新增来自
-[dbc7941005a86ce988657042660e4ed1d69f283f](https://github.com/ACACIA0047/ising-model/commit/dbc7941005a86ce988657042660e4ed1d69f283f)；
+[dbc7941005a86ce988657042660e4ed1d69f283f](https://github.com/TheorySwampland/ising-model/commit/dbc7941005a86ce988657042660e4ed1d69f283f)；
 它原来引用三篇主稿的 3697dfc 快照。本次直接读取更新后的固定 ref 并记录实际 blob，未将更早档案链整体认证。
 
 本 unit 的

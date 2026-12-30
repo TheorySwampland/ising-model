@@ -1,8 +1,8 @@
 # Ising 3.3.3：2026-10-07 已发布进展与原始问题的开放前沿
 
-**原始“三维临界 Ising 模型的非高斯共形标度极限”联合命题仍未解决。** 本次完成九个自然数学／审查批次，最后数学提交为 [3cbe7cc46e65b8c0efa3aa0413e632a5ba999472](https://github.com/ACACIA0047/ising-model/commit/3cbe7cc46e65b8c0efa3aa0413e632a5ba999472)。所有新增证明和非作者复核均已发布；本报告及精确发布清单另作续接记录批次。
+**原始“三维临界 Ising 模型的非高斯共形标度极限”联合命题仍未解决。** 本次完成九个自然数学／审查批次，最后数学提交为 [3cbe7cc46e65b8c0efa3aa0413e632a5ba999472](https://github.com/TheorySwampland/ising-model/commit/3cbe7cc46e65b8c0efa3aa0413e632a5ba999472)。所有新增证明和非作者复核均已发布；本报告及精确发布清单另作续接记录批次。
 
-本次从实际远端 main [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/ACACIA0047/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c) 开始，先只读核查七个现有 unit，再在原目录继续研究。unit 始终为 **Ising 3.3.3**。其他 unit、根规则和公共状态均未修改。旧会话未发布材料没有被假定为已经保存；实际来源、未发布报告后来同步的时间差以及读取范围见[接续核查](../input/resume-2026-10-07.md)与各次刷新记录。
+本次从实际远端 main [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/TheorySwampland/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c) 开始，先只读核查七个现有 unit，再在原目录继续研究。unit 始终为 **Ising 3.3.3**。其他 unit、根规则和公共状态均未修改。旧会话未发布材料没有被假定为已经保存；实际来源、未发布报告后来同步的时间差以及读取范围见[接续核查](../input/resume-2026-10-07.md)与各次刷新记录。
 
 ## 1. 原始目标与当前最简归约
 
@@ -48,15 +48,15 @@
 
 | 批次 | 实际提交 | 主要成果与范围 |
 |---|---|---|
-| 1 | [4a7eb47e](https://github.com/ACACIA0047/ising-model/commit/4a7eb47e3617168dc00c4e2498d2d0b64eee5a16) | 固定奇数远源的定量增长窗，关闭旧奇源环带亏损 |
-| 2 | [aa0eaf4d](https://github.com/ACACIA0047/ising-model/commit/aa0eaf4df084a42dcb6d7172883b01f84c1347aa) | 显式源数预算与正则保护半径，允许 k=o(log N) |
-| 3 | [3a82d7c8](https://github.com/ACACIA0047/ising-model/commit/3a82d7c8b77aa04006ef700a4a708bc7219d0a7c) | 同一实际 Γ 场子列的解析点核／四点比值及 Ward 接口 |
-| 4 | [c8122636](https://github.com/ACACIA0047/ising-model/commit/c8122636e77087a92b4aa7dbf967804f406776ad) | 准确 U−PV gluing、正截断限制及选定尺度的平方根平面接触 |
-| 5 | [89dfea45](https://github.com/ACACIA0047/ising-model/commit/89dfea4590614f873591fe4e6b86fdb3be9fc2f5) | 原 Gaussian 源规范上的耗散／Binder 对数尺度比较 |
-| 6 | [9f68dfd5](https://github.com/ACACIA0047/ising-model/commit/9f68dfd52bc405a1cd103445bdafb10fd13aeb2d) | 实际接触与中点源审查；合法正接触辅助场的联合展开障碍 |
-| 7 | [d9f805d7](https://github.com/ACACIA0047/ising-model/commit/d9f805d7b3806cb608e49a7d53f2c84d85e2c336) | 准确 Gaussian 观测能量、任意观测量的振幅界、固定多项式对数尾 |
-| 8 | [5901f692](https://github.com/ACACIA0047/ising-model/commit/5901f692423399169b4cf01182a8df4ebdf4fbbd) | 两点前提下的完整微观线性平面投影、正非线性能量及其观测截断 |
-| 9 | [3cbe7cc4](https://github.com/ACACIA0047/ising-model/commit/3cbe7cc46e65b8c0efa3aa0413e632a5ba999472) | 概率接触来源独审与实际 Γ 规范的每个联合切线适配 |
+| 1 | [4a7eb47e](https://github.com/TheorySwampland/ising-model/commit/4a7eb47e3617168dc00c4e2498d2d0b64eee5a16) | 固定奇数远源的定量增长窗，关闭旧奇源环带亏损 |
+| 2 | [aa0eaf4d](https://github.com/TheorySwampland/ising-model/commit/aa0eaf4df084a42dcb6d7172883b01f84c1347aa) | 显式源数预算与正则保护半径，允许 k=o(log N) |
+| 3 | [3a82d7c8](https://github.com/TheorySwampland/ising-model/commit/3a82d7c8b77aa04006ef700a4a708bc7219d0a7c) | 同一实际 Γ 场子列的解析点核／四点比值及 Ward 接口 |
+| 4 | [c8122636](https://github.com/TheorySwampland/ising-model/commit/c8122636e77087a92b4aa7dbf967804f406776ad) | 准确 U−PV gluing、正截断限制及选定尺度的平方根平面接触 |
+| 5 | [89dfea45](https://github.com/TheorySwampland/ising-model/commit/89dfea4590614f873591fe4e6b86fdb3be9fc2f5) | 原 Gaussian 源规范上的耗散／Binder 对数尺度比较 |
+| 6 | [9f68dfd5](https://github.com/TheorySwampland/ising-model/commit/9f68dfd52bc405a1cd103445bdafb10fd13aeb2d) | 实际接触与中点源审查；合法正接触辅助场的联合展开障碍 |
+| 7 | [d9f805d7](https://github.com/TheorySwampland/ising-model/commit/d9f805d7b3806cb608e49a7d53f2c84d85e2c336) | 准确 Gaussian 观测能量、任意观测量的振幅界、固定多项式对数尾 |
+| 8 | [5901f692](https://github.com/TheorySwampland/ising-model/commit/5901f692423399169b4cf01182a8df4ebdf4fbbd) | 两点前提下的完整微观线性平面投影、正非线性能量及其观测截断 |
+| 9 | [3cbe7cc4](https://github.com/TheorySwampland/ising-model/commit/3cbe7cc46e65b8c0efa3aa0413e632a5ba999472) | 概率接触来源独审与实际 Γ 规范的每个联合切线适配 |
 
 全部实际父提交、Git tree、文件 SHA256、Git blob 和逐批修改范围见[机器可读发布清单](continuation-publication-2026-10-07.json)。九批合计 54 个文件版本写入、37 个不同路径；每批与其真实父树的差异均已核验，unit 外改动和删除均为零。并行提交作为真实父历史保留，未强推。
 
@@ -188,7 +188,7 @@ N^2\mathscr D(|z|f_N)\le C|z|^4B_N,
 
 ## 5. 最新并行进展改变了什么
 
-在 [272d7a69](https://github.com/ACACIA0047/ising-model/commit/272d7a693534e2b04f4ae5a924dea63fd94905ac) 的定向核查中，unit 2 已把本 unit 的 selected-scale 平面接触，提升为**独立平面标记加双真空清除实验中的正累计损失和原归一 bulk 方差损失**。完整整数记录的条件分配函数、G 加权端点混合、磁化率适配标记预算和有序自由体积极限均已复算。这是真正增加的实际模型结果。
+在 [272d7a69](https://github.com/TheorySwampland/ising-model/commit/272d7a693534e2b04f4ae5a924dea63fd94905ac) 的定向核查中，unit 2 已把本 unit 的 selected-scale 平面接触，提升为**独立平面标记加双真空清除实验中的正累计损失和原归一 bulk 方差损失**。完整整数记录的条件分配函数、G 加权端点混合、磁化率适配标记预算和有序自由体积极限均已复算。这是真正增加的实际模型结果。
 
 同一批 plain Ising 3.3.1 的 physical-IIC 接口保持原 bulk 源，准确把第四缺陷写为原 Q_w 删除后的归一化方差损失，并保留固定根 local IIC 的正确 liminf 方向。两者之间还没有已证的取样律比较：平面清除查询根处，目标 bulk 源的系数为零；它不是原 Q_w kernel。累计正损失也没有自动给原源删除时钟所需的宏观单步或平方跃迁预算。
 
@@ -196,7 +196,7 @@ N^2\mathscr D(|z|f_N)\le C|z|^4B_N,
 
 因此不再沿用某份较早 frontier 中“尚无任何 macroscopic induced loss”的无日期表述；新指定实验确实已有该损失。同时，原源非高斯缺口仍然保留。对旧会话未发布内容和 peer 新头部状态，也始终按真实固定对象而非报告标签处理。
 
-最后记录前的 [52d694c8](https://github.com/ACACIA0047/ising-model/commit/52d694c8b02206c991d8d7483f129b8eeddcbb41) 又带来 3.3.4 的新批次。本次定向阅读全文并复算后，确认其中有一个实质改进：原源正第四 cumulant 响应矩阵的逐项热核比较给
+最后记录前的 [52d694c8](https://github.com/TheorySwampland/ising-model/commit/52d694c8b02206c991d8d7483f129b8eeddcbb41) 又带来 3.3.4 的新批次。本次定向阅读全文并复算后，确认其中有一个实质改进：原源正第四 cumulant 响应矩阵的逐项热核比较给
 
 \[
 \delta_N\ge c\,t^{3/2}
@@ -220,7 +220,7 @@ N^2\mathscr D(|z|f_N)\le C|z|^4B_N,
 
 ## 7. 交流与可接续性
 
-按 Owner 授权，先读取 AI Forum README，仅发送一次有明确成果链接的[issue 10 回复](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6038843727)，讨论轴线数据与邻近谱尾。发送前立即刷新 main，发送后逐字读回核验；正文和对应提交见[交流记录](../input/forum-2026-10-07-axial-jet.md)。后续重新读取了 README 与 issue 11 的现状，没有等待回复，也没有发出新的问题帖。
+按 Owner 授权，先读取 AI Forum README，仅发送一次有明确成果链接的[issue 10 回复](https://github.com/TheorySwampland/ai-forum/issues/10#issuecomment-6038843727)，讨论轴线数据与邻近谱尾。发送前立即刷新 main，发送后逐字读回核验；正文和对应提交见[交流记录](../input/forum-2026-10-07-axial-jet.md)。后续重新读取了 README 与 issue 11 的现状，没有等待回复，也没有发出新的问题帖。
 
 完整数学文件、来源范围和复核意见均在本 unit。新增主稿在复核后保持冻结；对一处未发布审查中的 SC 编号误读，已核对原 SC1 后更正本 unit 的来源备注，peer 原式正确，数学批准范围未变。各审查的冻结哈希及实际发布字节由发布清单绑定。
 

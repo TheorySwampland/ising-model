@@ -28,7 +28,7 @@ G(ne_i)+G(ne_i+x_\perp)=\int_0^\infty e^{-ns}\,d\mu_{x_\perp}(s),\qquad n>0.
 \tag{2}
 \]
 
-The axial covariance has the same positive representation. In particular, both sequences in (2) are convex in \(n\). These statements follow first below criticality and pass to the specified critical free state through their finite correlation inequalities. The primary source is [Aizenman–Duminil-Copin, §5, especially the proof of Proposition 5.9](https://arxiv.org/abs/1912.07973), with exact formulas available in the [archived source](../input/arxiv/1912.07973v4/source/4D_triviality_June_2021_final.tex). No four-dimensional triviality assertion is used.
+The axial covariance has the same positive representation. In particular, both sequences in (2) are convex in \(n\). These statements follow first below criticality and pass to the specified critical free state through their finite correlation inequalities. The primary source is [Aizenman–Duminil-Copin, §5, especially the proof of Proposition 5.9](https://arxiv.org/abs/1912.07973), with exact formulas available in the [archived source](../input/arxiv/1912.07973v4/README.md). No four-dimensional triviality assertion is used.
 
 ## Derivative improvement
 

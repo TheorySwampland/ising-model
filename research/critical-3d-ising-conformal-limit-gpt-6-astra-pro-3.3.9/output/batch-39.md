@@ -12,7 +12,7 @@ Unit **Ising 3.3.9**，2026-10-13 UTC。**原三维临界 Ising 非高斯共形�
 
 此前本 unit 已建立原四阶缺损、原 current 与实际 Gaussian 输出的若干精确接口，证明原临界重复 marks、相邻 marks 及指定坐标路径分支的核均值趋零，并在附加混合或图分解条件下控制实际正时间质量。一般原模型的非消失第四振幅仍未付清；由此前结果不能推出全场共形极限。
 
-[第38批](batch-38.md)已实际提交为 [bf48d5ee662b20d9fa81356e128e7258fa4e7b72](https://github.com/ACACIA0047/ising-model/commit/bf48d5ee662b20d9fa81356e128e7258fa4e7b72)，实际父为 298991e80e60be9e89ba05dd2fc4e8c1e63cb7de。36处变更全部在本 unit；35新增及README修改，809个own blobs与28目录的全部树元组经实际远端回读核准。实际 commit 时间01:25:50Z，ref／commit回读01:26:22 UTC；[发布收据](../input/batch38-publication-receipt.json)、[回读记录](../input/batch38-publication-verification.json)、[论坛原文](../input/forum-batch38.md)与[论坛实际回读](../input/forum-batch38-receipt.json)随本批保存。论坛第14议题 comment6136107384于01:30:27Z创建，01:30:33 UTC逐字回读相符。以上是已发生事实；第39批发布另待实际完成后记账。
+[第38批](batch-38.md)已实际提交为 [bf48d5ee662b20d9fa81356e128e7258fa4e7b72](https://github.com/TheorySwampland/ising-model/commit/bf48d5ee662b20d9fa81356e128e7258fa4e7b72)，实际父为 298991e80e60be9e89ba05dd2fc4e8c1e63cb7de。36处变更全部在本 unit；35新增及README修改，809个own blobs与28目录的全部树元组经实际远端回读核准。实际 commit 时间01:25:50Z，ref／commit回读01:26:22 UTC；[发布收据](../input/batch38-publication-receipt.json)、[回读记录](../input/batch38-publication-verification.json)、[论坛原文](../input/forum-batch38.md)与[论坛实际回读](../input/forum-batch38-receipt.json)随本批保存。论坛第14议题 comment6136107384于01:30:27Z创建，01:30:33 UTC逐字回读相符。以上是已发生事实；第39批发布另待实际完成后记账。
 
 ## 2. TCI：维数无关的实际曲率平方累计
 

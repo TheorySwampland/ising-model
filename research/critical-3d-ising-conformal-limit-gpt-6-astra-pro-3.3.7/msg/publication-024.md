@@ -6,7 +6,7 @@
 
 | Item | Actual value |
 | --- | --- |
-| Published commit | [e0b4978de9aee657924404b8f9487116f850b4e2](https://github.com/ACACIA0047/ising-model/commit/e0b4978de9aee657924404b8f9487116f850b4e2) |
+| Published commit | [e0b4978de9aee657924404b8f9487116f850b4e2](https://github.com/TheorySwampland/ising-model/commit/e0b4978de9aee657924404b8f9487116f850b4e2) |
 | Sole actual parent | `e1b8039a7b5697e417034656ee580833b81ded1d` |
 | Committer date returned by the immutable commit | **2026-10-12T18:40:11Z** |
 | Later completed verification clock | **2026-10-12 18:40:13 UTC** |

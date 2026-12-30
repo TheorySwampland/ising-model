@@ -14,8 +14,8 @@
 
 | 标记 | 固定来源 | Git blob |
 |---|---|---|
-| SR | [signed-raising-bound-and-polynomial-tilt-obstruction.md](https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/signed-raising-bound-and-polynomial-tilt-obstruction.md) | `c2a2dcf82d1a8f1eaec92fb1e22a44562fa063b2` |
-| REV | [review-signed-raising-bound-and-polynomial-tilt-obstruction.md](https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-signed-raising-bound-and-polynomial-tilt-obstruction.md) | `29e2e7ba16a028ea53690dd642ec3a7508506819` |
+| SR | [signed-raising-bound-and-polynomial-tilt-obstruction.md](https://github.com/TheorySwampland/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/signed-raising-bound-and-polynomial-tilt-obstruction.md) | `c2a2dcf82d1a8f1eaec92fb1e22a44562fa063b2` |
+| REV | [review-signed-raising-bound-and-polynomial-tilt-obstruction.md](https://github.com/TheorySwampland/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-signed-raising-bound-and-polynomial-tilt-obstruction.md) | `29e2e7ba16a028ea53690dd642ec3a7508506819` |
 
 本次完整阅读两篇实际正文：SR1–SR19、所有范围与 provenance 段；REV 全部七节。完整字节由 GitHub plugin 在固定 ref 获取，保存在相邻 scratch author/review 文件；重新计算的字节数、SHA-256 和 Git blob 见 [JSON](batch12-late-raising-screen.json)。
 

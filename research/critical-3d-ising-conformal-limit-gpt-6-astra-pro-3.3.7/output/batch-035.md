@@ -280,5 +280,5 @@ FRC035 pays an actual finite-rung upper comparison and a legitimate signed delet
 
 All mathematics was checked by hand. Python was used only through uv run for text and byte/line/hash bookkeeping. This report adds no independent vote and asserts no future report reception, publication or Forum action. Later partial-saturation source intake is a separate possible continuation and has changed no FRC035 premise or frozen proof.
 
-[cwc]: https://github.com/ACACIA0047/ising-model/blob/9a4e2c1e9d89a3194ba2450f6162b97d5cd85e26/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-wiring-cavity-bound.md
-[gr]: https://github.com/ACACIA0047/ising-model/blob/9a6b5c08e6a90e8144c29bc3f806f0af009c55d1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md
+[cwc]: https://github.com/TheorySwampland/ising-model/blob/9a4e2c1e9d89a3194ba2450f6162b97d5cd85e26/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-wiring-cavity-bound.md
+[gr]: https://github.com/TheorySwampland/ising-model/blob/9a6b5c08e6a90e8144c29bc3f806f0af009c55d1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md

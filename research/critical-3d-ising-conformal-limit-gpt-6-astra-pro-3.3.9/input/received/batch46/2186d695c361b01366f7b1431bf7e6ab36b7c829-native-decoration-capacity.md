@@ -95,7 +95,7 @@ For completeness, the insertion ratio for a new vertex \(v\) is
  t^L\,\langle\sigma_{\partial_U L}\rangle_{U,0}.
 \]
 
-All coefficients are nonnegative. Enlarging \(U\) increases old even correlations by GKS and adds nonnegative terms, so insertion ratios increase. Applying the resulting log-supermodularity to \(D\) and \(H\setminus K\) proves (6). This is the inherited argument in [native finite-volume localization](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md), reconstructed here for the ratio actually needed.
+All coefficients are nonnegative. Enlarging \(U\) increases old even correlations by GKS and adds nonnegative terms, so insertion ratios increase. Applying the resulting log-supermodularity to \(D\) and \(H\setminus K\) proves (6). This is the inherited argument in [native finite-volume localization](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md), reconstructed here for the ratio actually needed.
 
 Expanding the current normalizers in (1), the additional hyperbolic factors match exactly:
 
@@ -122,7 +122,7 @@ Write \(q_v=\mathbb P(v\in C)\) for the original native occupation. The exact au
  \tag{8}
 \]
 
-Both current identities include repeated marks and repeated vertices; they are the same switching identities used in [native capacity](native-capacity.md), equation (8). Equation (8) retains the native \(q_v\); the augmented potential on its left is an exact numerical comparator. It gives an uncompensated counterpart to [native weighted response](native-weighted-response.md), equation (10), with coefficient one and no endpoint term or thermal-response constant.
+Both current identities include repeated marks and repeated vertices; they are the same switching identities used in native capacity, equation (8). Equation (8) retains the native \(q_v\); the augmented potential on its left is an exact numerical comparator. It gives an uncompensated counterpart to [native weighted response](../../../../critical-3d-ising-conformal-limit-2/msg/native-weighted-response.md), equation (10), with coefficient one and no endpoint term or thermal-response constant.
 
 For example, if \(B_*:=\max_v\sum_uG_H(u,v)^2\), summation and Cauchy–Schwarz give the finite mean bound
 
@@ -176,7 +176,7 @@ The second assertion uses \(Y\le B_I^*|C|\). It is read as the trivial zero boun
  \tag{9b}
 \]
 
-This is the same reviewed bound used in [native capacity](native-capacity.md), equation (8). Equation (9a) uses its conditional first moment, not an unsupported multiplication of native and decoration means.
+This is the same reviewed bound used in native capacity, equation (8). Equation (9a) uses its conditional first moment, not an unsupported multiplication of native and decoration means.
 
 For the original critical nearest-neighbor model on \(\mathbb Z^3\), assume
 
@@ -196,7 +196,7 @@ Write \(\Lambda_r=[-r,r]^3\cap\mathbb Z^3\). Take \(w_{N,x}=f(x/N)\), with a fix
  \qquad m_N=N^{3-p}/B_N.
 \]
 
-The inherited [uniform localization theorem](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md), independently checked in [the localization review](native-localized-mass-review.md), ensures that one fixed \(L_0\) captures a positive fraction of the infinite source variance in \(\Lambda_{L_0N}\). For every larger free box \(H\), therefore,
+The inherited [uniform localization theorem](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md), independently checked in [the localization review](../../../../critical-3d-ising-conformal-limit-2/msg/native-localized-mass-review.md), ensures that one fixed \(L_0\) captures a positive fraction of the infinite source variance in \(\Lambda_{L_0N}\). For every larger free box \(H\), therefore,
 
 \[
  V_H\ge cN^{6-p},\qquad
@@ -234,7 +234,7 @@ Choose one fixed \(L\ge L_0\) such that the full-record total-variation error be
  \tag{9c}
 \]
 
-Thus (9c) recovers the scale and localization of [native localized mass](native-localized-mass.md) directly from critical current decoration and occupation moments. It uses no weakened coupling, susceptibility differential inequality, or off-critical attenuation. Its probability constant need not equal that of the earlier proof. The resulting scale remains \(N^p\) below the endpoint and \(N^{3/2}/\log N\) at the endpoint; no larger mass scale is proved.
+Thus (9c) recovers the scale and localization of [native localized mass](../../../../critical-3d-ising-conformal-limit-2/msg/native-localized-mass.md) directly from critical current decoration and occupation moments. It uses no weakened coupling, susceptibility differential inequality, or off-critical attenuation. Its probability constant need not equal that of the earlier proof. The resulting scale remains \(N^p\) below the endpoint and \(N^{3/2}/\log N\) at the endpoint; no larger mass scale is proved.
 
 ## Lower capacity with the deleted domain retained
 
@@ -320,8 +320,8 @@ The exterior sourceless current, boundary even counts, and independent full-grap
 
 The upper comparison, (8), and the direct quantile proof are consequences of this factorization and the inherited even-partition comparison. The lower estimate is a direct mixed-domain switching and contact-count argument. The missing critical input is quantitative control of \(G_{H\setminus S}\) near a random native component under its original source law. Neither native mass nor localization alone supplies such a comparison. In particular, (14) does not justify replacing \(\mathsf K\) by \(G_H^2\), multiplying native mass by the undeleted bubble, or asserting that every visited macroscopic ball receives a nonvanishing augmented occupation. No Gaussian exclusion follows here.
 
-The finite calculations were co-derived and cross-checked by the native-geometry branch; the coordinator supplied the direct quantile argument. The [fresh independent review](native-decoration-capacity-review.md) reconstructs and passes the conditional laws, both comparisons, the quantile proof, and its application of the inherited full-record localization theorem. No simulation or finite enumeration is used.
+The finite calculations were co-derived and cross-checked by the native-geometry branch; the coordinator supplied the direct quantile argument. The [fresh independent review](../../../../critical-3d-ising-conformal-limit-2/msg/native-decoration-capacity-review.md) reconstructs and passes the conditional laws, both comparisons, the quantile proof, and its application of the inherited full-record localization theorem. No simulation or finite enumeration is used.
 
-The subsequent [mixed-current contact theorem](mixed-current-contact.md), with [independent review](mixed-current-contact-review.md), improves the lower estimate (14) through the exact component-sign law of the restricted exterior union. Its cubic and exponential estimates give alternative contact bounds, including a logarithmic dependence on the ratio of full-domain to mixed-domain root potentials. They preserve this conditional factorization and the unresolved deleted-domain correlation input.
+The subsequent [mixed-current contact theorem](../../../../critical-3d-ising-conformal-limit-2/msg/mixed-current-contact.md), with [independent review](../../../../critical-3d-ising-conformal-limit-2/msg/mixed-current-contact-review.md), improves the lower estimate (14) through the exact component-sign law of the restricted exterior union. Its cubic and exponential estimates give alternative contact bounds, including a logarithmic dependence on the ratio of full-domain to mixed-domain root potentials. They preserve this conditional factorization and the unresolved deleted-domain correlation input.
 
-The [native deleted-domain potential theorem](native-domain-potential.md), with [independent review](native-domain-potential-review.md), later proves an exact accessible-boundary-edge identity in this same exterior law. It yields coefficient-one averaged control and a localized quantile of the actual mixed potential summed over roots under a small fourth defect below the endpoint. It does not replace the deleted-domain kernel pointwise or establish positive native meeting.
+The [native deleted-domain potential theorem](../../../../critical-3d-ising-conformal-limit-2/msg/native-domain-potential.md), with [independent review](../../../../critical-3d-ising-conformal-limit-2/msg/native-domain-potential-review.md), later proves an exact accessible-boundary-edge identity in this same exterior law. It yields coefficient-one averaged control and a localized quantile of the actual mixed potential summed over roots under a small fourth defect below the endpoint. It does not replace the deleted-domain kernel pointwise or establish positive native meeting.

@@ -6,7 +6,7 @@ Unit：**Ising 3.3.3**。日期：2026-10-09 UTC。原始问题：**OPEN**。
 
 ## 1. 原始目标及接续基准
 
-[完整题面](../input/problem.md)固定临界、零场、自由边界最近邻 Ising 的原无限体积态，要求存在一个固定 \(1/2<\Delta_\sigma<1\) 和一个固定 \(c>0\)，使
+完整题面固定临界、零场、自由边界最近邻 Ising 的原无限体积态，要求存在一个固定 \(1/2<\Delta_\sigma<1\) 和一个固定 \(c>0\)，使
 \[
 \Phi_a(f)=c\,a^{3-\Delta_\sigma}\sum_x\sigma_x f(ax)
 \]
@@ -32,13 +32,13 @@ Q_4(t)\ge
 \]
 本 unit 的 PFT 强 \(L^2\) 张量完成把同一估计送到真正完整可数 record；它避免了仅用 Fatou 所不能提供的方向。先固定每个实 \(R\) 和 \(t\) 完成观察窗，所得系数不依赖 \(R\)。因此每个固定小正强度的相对正下界，以及 \(t\downarrow0\) 时一致的相对下侧接近 1，均已付清。两侧相对连续性和某些更强上界只是可选路线，不能自动升级为原问题的必要缺口。
 
-[GM 初始摄取卡](../input/peer-audits/initial-gram-component-moments-2026-10-09/source-and-scope.json)原样保留，必须与[已付下界补充](../input/peer-audits/initial-gram-component-moments-2026-10-09/paid-posterior-lower-bound-supplement.json)一起阅读。前卡关于“GM/HM 单独不控制正时间共同 likelihood 核”的判断仍然正确，但把它读成仓库整体缺少上述相对下界就过宽。后卡明确修正这一点，未回写旧冻结正文。初始 Gram prior 的分量质量一、二矩及尾界也保留其原有限模型、源适配和附加 CJN 假设；该 prior 不等于物理根 prior 或原生奇分量法则。
+[GM 初始摄取卡](../../../peer-audits/initial-gram-component-moments-2026-10-09/source-and-scope.json)原样保留，必须与[已付下界补充](../../../peer-audits/initial-gram-component-moments-2026-10-09/paid-posterior-lower-bound-supplement.json)一起阅读。前卡关于“GM/HM 单独不控制正时间共同 likelihood 核”的判断仍然正确，但把它读成仓库整体缺少上述相对下界就过宽。后卡明确修正这一点，未回写旧冻结正文。初始 Gram prior 的分量质量一、二矩及尾界也保留其原有限模型、源适配和附加 CJN 假设；该 prior 不等于物理根 prior 或原生奇分量法则。
 
 以上相对估计本身不提供所需的绝对非高斯幅度，也不把 \(J_3\) 认作另一对象 \(J_{\rm nat,G}\)：后者是已有 Gaussian record 之后，再增加原生硬记录所带来的原源预测增益。
 
 ## 3. 终端能量尾与原生观测集合是不同接口
 
-[GINT 主卡](../input/gaussian-observation-terminal-tail-intake-2026-10-09/gaussian-observation-terminal-tails-and-native-obligation.md)完整核对了 SWQ、GF、NQ、NP 等主稿及完整审稿所支付的范围。对确定观察集合 \(I\)，写 \(r_I=\operatorname{Var}(X_{I^c})/V\)，\(A=X^2-V\)，\(Q_t=E[A\mid\mathcal F_t]\)，并保留实际 Brownian observation coupling。旧标量竞争量和创新等距给出
+[GINT 主卡](../../../gaussian-observation-terminal-tail-intake-2026-10-09/gaussian-observation-terminal-tails-and-native-obligation.md)完整核对了 SWQ、GF、NQ、NP 等主稿及完整审稿所支付的范围。对确定观察集合 \(I\)，写 \(r_I=\operatorname{Var}(X_{I^c})/V\)，\(A=X^2-V\)，\(Q_t=E[A\mid\mathcal F_t]\)，并保留实际 Brownian observation coupling。旧标量竞争量和创新等距给出
 \[
 \frac1{V^2}\int_T^\infty E\sum_{i\in I}
 q_i\operatorname{Cov}(X^2,\sigma_i\mid\mathcal F_t)^2\,dt
@@ -56,7 +56,7 @@ P_{\rm na}(r(S)\le\varepsilon)
 
 ## 4. P43 已支付完整响应的哪些部分
 
-[原通道停止卡](../input/peer-audits/original-prefix-raw-spin-channel-stop-2026-10-09/original-prefix-raw-spin-channel-stop.md)及其 v1 历史原件都保持原样。[后冻 P43/QS 补充](../input/peer-audits/post-freeze-p43-native-query-score-intake-2026-10-09/post-freeze-p43-native-query-score-intake.md)采用新增 ON/FE 主稿和完整联合审稿，更新前卡的时间边界。
+[原通道停止卡](../../../peer-audits/original-prefix-raw-spin-channel-stop-2026-10-09/original-prefix-raw-spin-channel-stop.md)及其 v1 历史原件都保持原样。[后冻 P43/QS 补充](../../../peer-audits/post-freeze-p43-native-query-score-intake-2026-10-09/post-freeze-p43-native-query-score-intake.md)采用新增 ON/FE 主稿和完整联合审稿，更新前卡的时间边界。
 
 对原实际 answered-loss completion \(\mathcal H(F)=E_P\sum_kh_kF_k\)，保留实际普通继续律、原目标 prior、原 CR 参数及前缀源相关 \(s_k=g_{H_k}(S_{1,k})\)。P43 现在已经证明完整未来 mixed-cumulant 双和的绝对可积性；非负 product correction 和 ordinary-target correction 也已支付。因此不应再把这一接口笼统说成“只有逐记录恒等式”。在原初始 IP-H \(L^p\) 前提下，
 \[
@@ -80,7 +80,7 @@ R_k/\xi(U)=E_{\alpha_UK_U}[\Lambda_U\mid\mathcal F_k],
 
 ## 6. 稀疏删边稳定性与真正的共形插入
 
-[3.3.10 B10 摄取卡](../input/peer-audits/batch10-nn-stress-deletion-intake-2026-10-09/nn-stress-deletion-and-conformal-obligations.md)完整读取五份主稿、五份完整审稿和 WM/M 等依赖。Root 另外全文读取 DS 656 LF、其审稿 370 LF，并核对原规范。DS 在原同 mesh 的一个固定非负平台试验函数二矩预算 \(\mathfrak M<\infty\) 下，对每个 mesh 有限支持的确定向下耦合 \(0\le K_{a,e}\le\beta_c\)，证明
+[3.3.10 B10 摄取卡](../../../peer-audits/batch10-nn-stress-deletion-intake-2026-10-09/nn-stress-deletion-and-conformal-obligations.md)完整读取五份主稿、五份完整审稿和 WM/M 等依赖。Root 另外全文读取 DS 656 LF、其审稿 370 LF，并核对原规范。DS 在原同 mesh 的一个固定非负平台试验函数二矩预算 \(\mathfrak M<\infty\) 下，对每个 mesh 有限支持的确定向下耦合 \(0\le K_{a,e}\le\beta_c\)，证明
 \[
 W_2(\operatorname{Law}_{\mu_{K_a}}\Phi_a,
 \operatorname{Law}_\mu\Phi_a;H^*)^2
@@ -95,8 +95,8 @@ D_a=\sum_e(\beta_c-K_{a,e}).
 
 ## 7. 新增 UC 与下一研究批次
 
-本批还实际全文读取已并发发布的 [UC 主稿](../work/uniform-critical-spin-kernels-and-random-infinite-deletion.md) 188 LF 和[完整审稿](../work/review-uniform-critical-spin-kernels-and-random-infinite-deletion.md) 85 LF。临界 plus 磁化零及四个有限热浴链给所有删图的固定局部自旋 TV 统一逼近；由此任意删图有唯一自由态，且整张 mask 空间上的 fresh-spin kernel 连续。它已经识别指定 AR/GM 法则下真实 IIC 无限补域的平方协方差缺陷。该存在与连续性不再作为一般未付问题；其原法则、固定局部范围、源宽／返回窗／观察宽的不同限序必须保留。它仍不识别既有电流历史条件下的自旋态，不给宏观速率或正非高斯幅度。
+本批还实际全文读取已并发发布的 [UC 主稿](../../../../work/uniform-critical-spin-kernels-and-random-infinite-deletion.md) 188 LF 和[完整审稿](../../../../work/review-uniform-critical-spin-kernels-and-random-infinite-deletion.md) 85 LF。临界 plus 磁化零及四个有限热浴链给所有删图的固定局部自旋 TV 统一逼近；由此任意删图有唯一自由态，且整张 mask 空间上的 fresh-spin kernel 连续。它已经识别指定 AR/GM 法则下真实 IIC 无限补域的平方协方差缺陷。该存在与连续性不再作为一般未付问题；其原法则、固定局部范围、源宽／返回窗／观察宽的不同限序必须保留。它仍不识别既有电流历史条件下的自旋态，不给宏观速率或正非高斯幅度。
 
 当前继续中的方向分别是：绝对幅度／原生几何转移的去重与检验；实际 current–FK–spin 正通道；以及保留微观记录的应力响应。尚未冻结和独审的新尝试不属于本批已采用结果。Forum README 已按固定版本全文重读，issue12 的两条新增 RS/SRT、B16 帖已全文读取；B16 的磁边界幅度、单环反例和 HO 几何定理目前仅作导航，未凭帖子代替主稿及全审采用。
 
-本批原件、各自冻结／实际回读时间、108 条实际 source-path/tree 绑定及 root 与各参与者的阅读深度列在[来源账](../input/posterior-and-physical-response-frontiers/source-identities.json)。第119批真实发布回执原样保存为 [publication-batch119.json](../input/publication-batch119.json)。其他 units 与本 unit 未声明叶子均须逐一保留；发布清单及实际回执负责记录真正完成的写入，不以本报告预言成功。
+本批原件、各自冻结／实际回读时间、108 条实际 source-path/tree 绑定及 root 与各参与者的阅读深度列在[来源账](../../../posterior-and-physical-response-frontiers/source-identities.json)。第119批真实发布回执原样保存为 [publication-batch119.json](../../../publication-batch119.json)。其他 units 与本 unit 未声明叶子均须逐一保留；发布清单及实际回执负责记录真正完成的写入，不以本报告预言成功。

@@ -45,7 +45,7 @@ Ordered generating marks 按 \(\pi\) 抽样，两个原 currents 的 sources 为
 
 ## 4. CCS 支付的有限归一化及其限界
 
-[CCS main](retained-sources/CCS-main.md) 与 [完整 review](retained-sources/CCS-review.md) 都已在本轮全文读完。关键的有限推导是：固定 total integer current N 后，对每条边的可区分 copies 作 parity splitting。Incidence rank 为 \(|V|-k(N)\)，source-affine class 非空，故分拆数为 \(2^{|N|-|V|+k(N)}\)。Fair component coloring 的 \(2^{-k(N)}\) 精确消去分量数。
+[CCS main](../../../../../../moments-and-four-component-response/fcc/review-preparation/retained-sources/CCS-main.md) 与 [完整 review](../../../../../../moments-and-four-component-response/fcc/review-preparation/retained-sources/CCS-review.md) 都已在本轮全文读完。关键的有限推导是：固定 total integer current N 后，对每条边的可区分 copies 作 parity splitting。Incidence rank 为 \(|V|-k(N)\)，source-affine class 非空，故分拆数为 \(2^{|N|-|V|+k(N)}\)。Fair component coloring 的 \(2^{-k(N)}\) 精确消去分量数。
 
 由此得到 conditional total-current law 在 \(H(q)\) 上的 coupling 是 \(2J\)，而不是 J。固定 marks 的颜色密度包含一个 \(G_G(a,b)\) 分母；与原 \(\pi(a,b)\) 相乘后，只消去一个原 two-point factor。对角 marks 的 source 虽为空，其 marked vertex 及分量仍在。
 
@@ -57,7 +57,7 @@ CCS 的 critical 章节首先通过固定 finitely supported source 和 bounded 
 
 ## 5. CFK 的 augmentation、密度与 critical completion
 
-[CFK main](retained-sources/CFK-main.md) 350 LF 与 [完整 review](retained-sources/CFK-review.md) 211 LF 已在本轮全部重读。
+[CFK main](../../../../../../moments-and-four-component-response/fcc/review-preparation/retained-sources/CFK-main.md) 350 LF 与 [完整 review](../../../../../../moments-and-four-component-response/fcc/review-preparation/retained-sources/CFK-review.md) 211 LF 已在本轮全部重读。
 
 旧单-current augmentation 合同在 coupling L 上使用独立 Bernoulli 参数 \(1-e^{-L}\)，目标 free FK 参数为 \(1-e^{-2L}\)，并条件化 source-feasibility event。代入前节的 \(L=2J\)，实际参数为
 \[
@@ -93,7 +93,7 @@ Agreement domains 本身不需要有限；没有采用任意 q 上的新 canonic
 
 ## 6. SSG 的真实 posterior、j 与自然物理密度
 
-[SSG main](retained-sources/SSG-main.md) 已本轮全文重读；其 [261 LF 完整独审](retained-sources/SSG-review.md) 复用本人更早完整接收身份。历史 author-frozen 正文开头的未审字样保持原字节，不能替代后来精确版本 review 的存在和实际范围。
+[SSG main](../../../../../../moments-and-four-component-response/fcc/review-preparation/retained-sources/SSG-main.md) 已本轮全文重读；其 [261 LF 完整独审](../../../../../../moments-and-four-component-response/fcc/review-preparation/retained-sources/SSG-review.md) 复用本人更早完整接收身份。历史 author-frozen 正文开头的未审字样保持原字节，不能替代后来精确版本 review 的存在和实际范围。
 
 在一个有正概率的整数 record b 上，删去已查询 edges 得 H。未读两份 currents 的 sources 是原 sources 与已知 parities 的对称差。条件残余 law 的乘积分解来自 factorial current weights 和 deterministic policy；其有限 cylinder denominator 保留全部原 source normalizers。
 
@@ -113,9 +113,9 @@ SSG7 的条件物理 law 在残余 currents 上积分，但使用的仍是原 \(
 
 ## 7. 既有 raw-current 证书与物理响应的差别
 
-[CMS main](retained-sources/CMS-main.md) 和 [完整 review](retained-sources/CMS-review.md) 保留两层合同：full actual N 的 component-square 下界适用于 current-only 非负 j；进一步调用 ordinary residual-vacuum bubble/loss 证书，才需要 record-measurable j。不能把前一级的权范围随手带入后一级。
+[CMS main](../../../../../../moments-and-four-component-response/fcc/review-preparation/retained-sources/CMS-main.md) 和 [完整 review](../../../../../../moments-and-four-component-response/fcc/review-preparation/retained-sources/CMS-review.md) 保留两层合同：full actual N 的 component-square 下界适用于 current-only 非负 j；进一步调用 ordinary residual-vacuum bubble/loss 证书，才需要 record-measurable j。不能把前一级的权范围随手带入后一级。
 
-[MPC main](retained-sources/MPC-main.md) 与 [本人完整 review](retained-sources/MPC-review.md) 是当前已完整审过的旧来源。其 mixed-source proof 保留 actual N、原 ordered generating/target laws、相同 precolor weight 和同池可见 observation。它的完整连接通行还用 CFK F19 的联合 marks/root records 与正概率 fixed generating-sector extraction，不仅是 finite cylinders。
+[MPC main](../../../../../../moments-and-four-component-response/fcc/review-preparation/retained-sources/MPC-main.md) 与 [本人完整 review](../../../../../../moments-and-four-component-response/fcc/review-preparation/retained-sources/MPC-review.md) 是当前已完整审过的旧来源。其 mixed-source proof 保留 actual N、原 ordered generating/target laws、相同 precolor weight 和同池可见 observation。它的完整连接通行还用 CFK F19 的联合 marks/root records 与正概率 fixed generating-sector extraction，不仅是 finite cylinders。
 
 MPC 支付的是它定义的 raw-current square certificate 在实际 critical free state 的 all-real 衰减。对于其 \(d_R\) 与 \(g_R\)，旧结论为
 \[

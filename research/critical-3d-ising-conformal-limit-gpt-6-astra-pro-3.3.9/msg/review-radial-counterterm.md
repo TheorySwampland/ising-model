@@ -25,8 +25,8 @@ The following two immutable 3.3.7 documents were obtained by their exact Git blo
 
 | Source | Bytes / LF | Git blob | Actual use in this review |
 |---|---:|---|---|
-| [RE main](https://github.com/ACACIA0047/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-endpoint.md) | 28,091 / 461 | 727d7cbc22b3635d3433705f96e640991fea43c5 | Complete reading; independent reconstruction of RE1–RE12 and the stated RE25–RE26 class obstruction. |
-| [RE designated review](https://github.com/ACACIA0047/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/radial-endpoint-review.md) | 22,766 / 232 | 6ead6526c7ee892e5f198c7cdd93d27742be382f | Complete reading for source scope and the already recorded proof review; not substituted for the present finite reconstruction. |
+| [RE main](https://github.com/TheorySwampland/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-endpoint.md) | 28,091 / 461 | 727d7cbc22b3635d3433705f96e640991fea43c5 | Complete reading; independent reconstruction of RE1–RE12 and the stated RE25–RE26 class obstruction. |
+| [RE designated review](https://github.com/TheorySwampland/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/radial-endpoint-review.md) | 22,766 / 232 | 6ead6526c7ee892e5f198c7cdd93d27742be382f | Complete reading for source scope and the already recorded proof review; not substituted for the present finite reconstruction. |
 
 The necessary RE1–RE12 argument is self-contained for signed row-bounded finite arrays. It does not require GC/PT/IF, a spectral gap for the unpinned Gaussian, or RE31–RE33. Those further ancestors were not read for this review and are not adopted as new premises. The RE checker, its source and its output were not obtained or run by this reviewer. Statements about their historical audit are attributable to the existing RE review only.
 

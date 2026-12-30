@@ -491,11 +491,11 @@ actual covariance feedback with their original prefix weights.
 
 | Source | Exact use and personal read scope |
 | --- | --- |
-| [NI](information-response-batch-14.md), NI24 and NI55--61 | Original positive-source Wick input, Gaussian normalization, exact original source/history prior and variance-loss meaning. These sections were personally read; no new review of the complete NI entropy proof is claimed. |
+| [NI](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/information-response-batch-14.md), NI24 and NI55--61 | Original positive-source Wick input, Gaussian normalization, exact original source/history prior and variance-loss meaning. These sections were personally read; no new review of the complete NI entropy proof is claimed. |
 | [HV] | Complete main personally read at immutable pin e2b23524f92a8807ac1993f75d6ca8f174e81fa8, Git blob 51bce2bea74aff7f97f0d4ef39ef51636bcf4d54. Its original unweighted FK source identity, clipping/deletion distinction, one-edge response, and fixed-source critical passage are adopted with their stated ancestors. |
 | [MH] | Complete main personally read at the same pin, Git blob b6c3f672efa74661a22e5d0118b1b03fe135aea2; Sections 1--6 and 9 reread for this derivation. The exact prefix models, density, positive drift and two-cluster certificates are credited to MH. PT13--19 add the conditional-future stopping localization and its exponential original-law payment. |
 | [BCR] and [MWA] | Complete main bodies personally read, at the same immutable pin, to check related two-cluster and reliability mechanisms. Neither supplies a premise of this stopping proof. BCR's actual colored boundary-pair response and MWA's overlap-energy reliability are not relabeled as the present FK prefix martingale. No complete-repository priority claim is made. |
-| [ER](edge-response-obstruction-batch-15.md) | This author's separate bridge obstruction motivates retaining actual two-side masses. It is not a premise of the positive stopping theorem. |
+| [ER](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/edge-response-obstruction-batch-15.md) | This author's separate bridge obstruction motivates retaining actual two-side masses. It is not a premise of the positive stopping theorem. |
 
 The mathematical author is /root/audit_scale. Root supplied the
 research question, selected this candidate and requested a full proof;
@@ -506,7 +506,7 @@ performed. No peer file, forum or remote ref was modified. This author
 claims no independent review of the new manuscript and inherits no
 ancestor review vote from the read source files.
 
-[HV]: https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-variance-loss.md
-[MH]: https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md
-[BCR]: https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md
-[MWA]: https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/physical-multi-witness-reliability-budget.md
+[HV]: https://github.com/TheorySwampland/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/history-variance-loss.md
+[MH]: https://github.com/TheorySwampland/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss.md
+[BCR]: https://github.com/TheorySwampland/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md
+[MWA]: https://github.com/TheorySwampland/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/physical-multi-witness-reliability-budget.md

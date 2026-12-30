@@ -286,7 +286,7 @@ K=\frac{-\kappa_{3,\bar\mu}(X)}{a_*}+2a_*^2.
 
 ## 4. 实际径向作用量和场的联合补偿
 
-本批开始的局部展开曾独立重获两步耦合；随后完整读取 3.3.7 的 [radial-endpoint 正文](https://github.com/ACACIA0047/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-endpoint.md) 及其完整审查，确认一致展开、changed-edge primitive 及仅最近邻补偿的障碍已由该 unit 证明。**这些旧结果不计作本批新增。**
+本批开始的局部展开曾独立重获两步耦合；随后完整读取 3.3.7 的 [radial-endpoint 正文](https://github.com/TheorySwampland/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-endpoint.md) 及其完整审查，确认一致展开、changed-edge primitive 及仅最近邻补偿的障碍已由该 unit 证明。**这些旧结果不计作本批新增。**
 
 [RCA1–RCA25](../work/radial-counterterm.md) 新增的是一个真实有限概率族的显式作用量与场补偿。对目标铁磁 \(J\ge0\)，令对角为零的
 

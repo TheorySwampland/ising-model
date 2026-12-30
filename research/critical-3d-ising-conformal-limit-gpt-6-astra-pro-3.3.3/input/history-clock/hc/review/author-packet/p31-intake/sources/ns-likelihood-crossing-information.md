@@ -6,7 +6,7 @@ The new phase keeps every observed pre-query first-source likelihood below a sca
 
 ## 1. Existing original laws and the full initial source density
 
-At each fixed real R, use the original full-Gaussian four-mark probability P of [IH](ns-predictable-prefix-information.md). Its original generating-pair/current law is mu, its independent target prior is
+At each fixed real R, use the original full-Gaussian four-mark probability P of IH. Its original generating-pair/current law is mu, its independent target prior is
 \[
  \pi(x,y)=w_xw_yG_0(x,y)/V,\qquad
  V=\sum_{x,y}w_xw_yG_0(x,y),\qquad
@@ -27,14 +27,14 @@ N1 is the proper finite measure changing the first current's source to include x
  R_{1,k\wedge T}=E_P[R_{1,T}\mid\mathcal F^T_k].
  \tag{CR3}
 \]
-IH/[KS](killed-source-critical-passage.md) establish its terminal integrability, the exact density identity and almost sure finite T under P and N1/c. Thus CR3 is a genuine uniformly integrable density family. Its initial density
+IH/[KS](../../../../../../minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md) establish its terminal integrability, the exact density identity and almost sure finite T under P and N1/c. Thus CR3 is a genuine uniformly integrable density family. Its initial density
 \[
  \xi(U)=R_{1,0}(U),\qquad d\Gamma=\xi\,dP_U,\qquad\Gamma(1)=c
  \tag{CR4}
 \]
 need not be constant. Neither R1 nor R1/c is a mean-one conditional likelihood at fixed U; R1/R1,0 is that conditional likelihood. The total mean of R1 is c on the complete four-mark mixture.
 
-Let Q=N1 restricted to E, divided by m, and let g=dQ_U/dP_U be exactly IP's original successful four-mark density. [UF](ns-normal-completion-information-budget.md) gives N1 restricted to E-complement as zP on the T-observation, where
+Let Q=N1 restricted to E, divided by m, and let g=dQ_U/dP_U be exactly IP's original successful four-mark density. [UF](../../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-normal-completion-information-budget.md) gives N1 restricted to E-complement as zP on the T-observation, where
 \[
  z=\mathbf1_{E^c}\frac{G_{H_\tau}(x,y)}{G_0(x,y)},\qquad0\le z\le1.
  \tag{CR5}
@@ -44,7 +44,7 @@ Projecting the decomposition N1=N1|E+N1|E-complement onto the initial marks prov
  \boxed{\xi=m g+f,\qquad f=E_P[z\mid U],\quad0\le f\le1.}
  \tag{CR6}
 \]
-No entropy estimate is needed for this identity. On precisely [IP](ns-conditional-prefix-information.md)'s stated H family with 0<delta<=1/2, fix 1<p<2 and its bound ||g||_p<=L_p. Since m<=2 there,
+No entropy estimate is needed for this identity. On precisely [IP](../../../../../../quotient-and-source-payment/ra/history/sources/ns-conditional-prefix-information.md)'s stated H family with 0<delta<=1/2, fix 1<p<2 and its bound ||g||_p<=L_p. Since m<=2 there,
 \[
  \boxed{\|\xi\|_{L^p(P_U)}\le2L_p+1=:B_p.}
  \tag{CR7}
@@ -59,7 +59,7 @@ On the complete original record define
  \Delta\kappa_k=\kappa_k-\kappa_{k+1}\ge0.
  \tag{CR8}
 \]
-Kappa begins at one and is nonincreasing. At an active prefix e_k is already determined, and H_(k+1)=H_k without e_k regardless of its parity answer. Hence the prospective value kappa_(k+1) is known before that answer. After ordinary completion pad the graph and kappa constantly. The original [SP](single-stop-prediction-budget.md) target cancellation gives
+Kappa begins at one and is nonincreasing. At an active prefix e_k is already determined, and H_(k+1)=H_k without e_k regardless of its parity answer. Hence the prospective value kappa_(k+1) is known before that answer. After ordinary completion pad the graph and kappa constantly. The original SP target cancellation gives
 \[
  E_P(1-\kappa_\tau)=l.
  \tag{CR9}
@@ -210,7 +210,7 @@ It applies to the actual original predictable sum, not to a future-conditioned q
 
 ## 6. Core and exterior allocation with the combined coefficient
 
-Use the local factorization proved in [AC](ns-retained-amplification-clock.md) and the combined coefficient of [TK](ns-transverse-query-information.md). At each actual nonbridge prefix choose a connected core containing the queried edge and finitely many genuine one-vertex attachments, predictably from the original graph/source prefix, independently of the target pair. The trivial choice of the entire query component is allowed. This choice does not change the graph or any current law.
+Use the local factorization proved in [AC](ns-retained-amplification-clock.md) and the combined coefficient of [TK](../../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-transverse-query-information.md). At each actual nonbridge prefix choose a connected core containing the queried edge and finitely many genuine one-vertex attachments, predictably from the original graph/source prefix, independently of the target pair. The trivial choice of the entire query component is allowed. This choice does not change the graph or any current law.
 
 For targets with distinct core projections, denote their source attachment factor by mathcal R=R_xR_y and their vacuum factor by v=v_xv_y. AC7–17, proved by finite source-parity factorization, give
 \[

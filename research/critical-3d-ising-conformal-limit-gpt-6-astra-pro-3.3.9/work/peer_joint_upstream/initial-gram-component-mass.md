@@ -43,7 +43,7 @@ in \(|x^{\mathsf T}Ax|\). Its upper bound is
 
 ## 2. The unchanged original component law and initial Gram measure
 
-Use the original source-plus-vacuum complete union root component of [RP](root-pair-posterior-budget.md), not a single-current marked odd component. With
+Use the original source-plus-vacuum complete union root component of [RP](../peer_alb_upstream/root-pair-posterior-budget.md), not a single-current marked odd component. With
 \[
  Z_U(h)=2^{-|U|}\sum_{\sigma_U}
   \exp\left\{\sum_{e\subset U}J_e\sigma_e+\sum_{i\in U}h_i\sigma_i\right\},

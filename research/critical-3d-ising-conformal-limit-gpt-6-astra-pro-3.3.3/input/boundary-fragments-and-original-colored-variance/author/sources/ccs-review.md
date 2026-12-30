@@ -4,7 +4,7 @@ Unit: Ising 3.3.6. Review date: 2026-10-09.
 
 ## Decision and reviewed object
 
-**PASS.** The complete argument (CC1)–(CC23) in [current-color-source.md](../work/current-color-source.md) was read and independently checked. No mathematical correction is required.
+**PASS.** The complete argument (CC1)–(CC23) in current-color-source.md was read and independently checked. No mathematical correction is required.
 
 The mathematical text reviewed has SHA256
 
@@ -14,7 +14,7 @@ The mathematical text reviewed has SHA256
 
 The author's final review-link metadata update is recorded below. The proof equations and mathematical scope are unchanged from the reviewed version.
 
-The reviewer is the query-bridge contributor. The reviewer did not develop this current-color manuscript or its integer-current proof. Earlier authorship of the allocation-source theorem is explicitly an inherited input; it is not counted as a second independent review of that theorem. That source theorem already has its own [complete nonparticipant review](query-bridge-review.md). The new current construction, its source normalization, information statements, response formulas, and critical output-law passage were checked separately here.
+The reviewer is the query-bridge contributor. The reviewer did not develop this current-color manuscript or its integer-current proof. Earlier authorship of the allocation-source theorem is explicitly an inherited input; it is not counted as a second independent review of that theorem. That source theorem already has its own [complete nonparticipant review](../../../allocation-variance/mp/author/sources/query-bridge-review.md). The new current construction, its source normalization, information statements, response formulas, and critical output-law passage were checked separately here.
 
 This review used algebra and probability-law reconstruction. It did not rerun earlier tree probes, source enumerations, or a broad numerical scan.
 
@@ -183,7 +183,7 @@ There are no pending mathematical corrections or required numerical checks. The 
 
 ## Final metadata
 
-The author changed only the final review-status paragraph. The final canonical SHA256 of [current-color-source.md](../work/current-color-source.md) is
+The author changed only the final review-status paragraph. The final canonical SHA256 of current-color-source.md is
 
 \[
 \texttt{24da9c6e407f2de5de428c34322a5eda527beb3ccbc50b7560e47d560530b5fa}.

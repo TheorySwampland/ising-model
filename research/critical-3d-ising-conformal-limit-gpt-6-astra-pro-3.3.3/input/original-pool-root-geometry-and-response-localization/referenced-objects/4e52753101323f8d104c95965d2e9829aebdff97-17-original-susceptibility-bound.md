@@ -2,7 +2,7 @@
 
 Written 2026-09-29. This note derives a bound for the exact critical free state from the archived Duminil-Copin–Panis inequality. It makes no claim of novelty relative to the literature and does not assume a critical exponent or a scaling limit.
 
-The subsequent [growth refinement](susceptibility-growth-refinement.md) strengthens the critical lower bound below to \(\chi_N/N^{4/3}\to\infty\) and \(b_a=o(a^{13/6})\). Its strict divergence is not asserted uniformly for the near-critical extension in this note. The [mass representation](radial-mass-representation.md) also gives asymptotic scale-ratio bounds with constant one, while the [contact criterion](contact-white-noise-criterion.md) identifies the additional strict doubling estimate needed to exclude all white-noise tangents.
+The subsequent [growth refinement](../../../../critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md) strengthens the critical lower bound below to \(\chi_N/N^{4/3}\to\infty\) and \(b_a=o(a^{13/6})\). Its strict divergence is not asserted uniformly for the near-critical extension in this note. The [mass representation](../../../../critical-3d-ising-conformal-limit/work/radial-mass-representation.md) also gives asymptotic scale-ratio bounds with constant one, while the [contact criterion](../../../../critical-3d-ising-conformal-limit/work/contact-white-noise-criterion.md) identifies the additional strict doubling estimate needed to exclude all white-noise tangents.
 
 ## Statement
 
@@ -23,7 +23,7 @@ cN^{4/3}\leq\chi_N\leq CN^2.
 
 This is the susceptibility obtained by summing the infinite-volume two-point function over a box. It is not the susceptibility of a finite box Gibbs measure. The distinction avoids silently changing the boundary condition or the measure.
 
-For the variance normalization in [the compactness route](compactness-route.md), with its fixed compact nonnegative test \(\psi\geq1\) on \([0,1]^3\), (1) implies
+For the variance normalization in [the compactness route](../../../../critical-3d-ising-conformal-limit/work/compactness-route.md), with its fixed compact nonnegative test \(\psi\geq1\) on \([0,1]^3\), (1) implies
 
 \[
 c_\psi a^{-13/3}\leq
@@ -52,7 +52,7 @@ q(n)\geq
 \tag{3}
 \]
 
-All hold for the specified model at criticality. Equation (3) is [Duminil-Copin–Panis, Theorem 1.3](https://arxiv.org/html/2404.05700v2); the MMS and infrared inputs are its footnote 1 and equation (1.6). See the [archived TeX](../input/arxiv/2404.05700v2/source/mainv3.tex). The fixed factor \(\beta_c^{-1}\) is absorbed into \(c_0\).
+All hold for the specified model at criticality. Equation (3) is [Duminil-Copin–Panis, Theorem 1.3](https://arxiv.org/html/2404.05700v2); the MMS and infrared inputs are its footnote 1 and equation (1.6). See the archived TeX. The fixed factor \(\beta_c^{-1}\) is absorbed into \(c_0\).
 
 ## Radial sum comparison
 
@@ -125,7 +125,7 @@ cn^{4/3}\leq\chi_n(\beta)\leq Cn^2
 L(\beta)\leq C\chi(\beta)^{3/4}.
 \]
 
-The small scales are absorbed using \(\chi_n\geq1\); for the last inequality take \(n\) comparable to \(L(\beta)\). This is unconditional for the specified nearest-neighbor model. The [conditional boundary proof](boundary-magnetization-bound.md#sharp-length-from-local-susceptibility) improves the interpolation and length exponent when a stronger critical covariance power upper bound is assumed. It keeps that additional hypothesis explicit.
+The small scales are absorbed using \(\chi_n\geq1\); for the last inequality take \(n\) comparable to \(L(\beta)\). This is unconditional for the specified nearest-neighbor model. The [conditional boundary proof](../../../../critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md#sharp-length-from-local-susceptibility) improves the interpolation and length exponent when a stronger critical covariance power upper bound is assumed. It keeps that additional hypothesis explicit.
 
 ## Normalization consequence
 

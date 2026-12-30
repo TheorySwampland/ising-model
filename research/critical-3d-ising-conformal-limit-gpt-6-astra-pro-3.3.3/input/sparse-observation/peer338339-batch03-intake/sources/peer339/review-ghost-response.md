@@ -5,7 +5,7 @@ Date: 2026-10-09 (Asia/Shanghai).
 
 ## Scope and verdict
 
-The complete [ghost response manuscript](../work/ghost-response.md), including the late Section 7.3, was read and its finite identities reconstructed independently of the author. The complete new checker and its output were read statically. The conclusions below pass under the declared finite ferromagnetic pair-Ising and nonnegative-source hypotheses. The counterexamples concern explicitly different finite graph families; no negative conclusion for the original critical cubic model is inferred.
+The complete [ghost response manuscript](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/ghost-response.md), including the late Section 7.3, was read and its finite identities reconstructed independently of the author. The complete new checker and its output were read statically. The conclusions below pass under the declared finite ferromagnetic pair-Ising and nonnegative-source hypotheses. The counterexamples concern explicitly different finite graph families; no negative conclusion for the original critical cubic model is inferred.
 
 Reviewed mathematical snapshot:
 

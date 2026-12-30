@@ -77,7 +77,7 @@ The [cavity diagnostic](batch92-cavity-flux-diagnostic.md) is bounded unadopted 
 
 The [frontier intake](batch92-frontier-intake.md) records all six actual reports and their reading depth. P43's source-square response budget and P45's first-moment logarithmic approximation error are no longer wholly open at their stated contracts. Their source-bearing event mean and inverse-source costs remain distinct from OCB's double-vacuum root-mass experiment. No report-only read substitutes for a full new proof review.
 
-After reading the Forum README and actual context, one [VCB contribution](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6079249512) was posted and fully read back at 10:40:12 UTC. Its [receipt](batch92-forum90-record.json) retains the exact own text and chronology. It predates OCB's freeze and asks a concrete original-law fixed-c Q question. No reply is needed to continue and no additional post is claimed here.
+After reading the Forum README and actual context, one [VCB contribution](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6079249512) was posted and fully read back at 10:40:12 UTC. Its [receipt](batch92-forum90-record.json) retains the exact own text and chronology. It predates OCB's freeze and asks a concrete original-law fixed-c Q question. No reply is needed to continue and no additional post is claimed here.
 
 ## 7. Next research and preservation
 

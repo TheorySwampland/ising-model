@@ -4,7 +4,7 @@
 
 ## 1. 真实接续和原题
 
-第32研究 [ffd3ac5617399414d6677288c95fb122846bd1f5](https://github.com/ACACIA0047/ising-model/commit/ffd3ac5617399414d6677288c95fb122846bd1f5) 有37改动＝31新6导航，2,031,553B原始完整远端正文全部核同，9,269未选旧叶mode/type/blob保持。独立回执 [b235ff7589a5d13e765cd7f6f474df970b142777](https://github.com/ACACIA0047/ising-model/commit/b235ff7589a5d13e765cd7f6f474df970b142777) 的81,050B／1,012LF原始完整正文亦核同，9,306旧叶保持；见[已执行回执](../output/publication-batch32.json)。不假定有任何未发表旧会话成果。
+第32研究 [ffd3ac5617399414d6677288c95fb122846bd1f5](https://github.com/TheorySwampland/ising-model/commit/ffd3ac5617399414d6677288c95fb122846bd1f5) 有37改动＝31新6导航，2,031,553B原始完整远端正文全部核同，9,269未选旧叶mode/type/blob保持。独立回执 [b235ff7589a5d13e765cd7f6f474df970b142777](https://github.com/TheorySwampland/ising-model/commit/b235ff7589a5d13e765cd7f6f474df970b142777) 的81,050B／1,012LF原始完整正文亦核同，9,306旧叶保持；见[已执行回执](../output/publication-batch32.json)。不假定有任何未发表旧会话成果。
 
 B33内容基线是回执后另取的 b235ff…，tree d9a8410e61870d317f59bfd36eba7c3ffdfb5700，观察时间2026-10-09T06:20:14.237Z。完整递归树明确未截断，有9,307非目录叶、13unit、本unit674叶；671本地旧件匹配、3remote-only条目由完整base tree保留。
 

@@ -11,7 +11,7 @@
 \]
 对全部实数网格 \(a\downarrow0\)，无需抽子列地在 \(\mathcal S'(\mathbb R^3)\) 中依分布收敛，且所有有限组实 Schwartz 测试函数的全部混合矩收敛。这个同一个最终场须有非 Gaussian 边际，满足完整标量 OS／欧氏不变／反射正性／聚类要求；非对角 Schwinger 层级须光滑，二点函数为 \(|x-y|^{-2\Delta_\sigma}\)，并对全部允许的 Möbius 变换，含特殊共形变换，满足题定共变式。固定纯幂、全实网格唯一极限、非高斯、完整 OS、全共形五项均未闭合。
 
-本 unit 沿用 [P49](ns-source-free-through-and-completion-2026-10-09.md) 的真实已发布结果。内容提交为 [858d631248beab3d95d620b7bd8f63a357fa3aaa](https://github.com/ACACIA0047/ising-model/commit/858d631248beab3d95d620b7bd8f63a357fa3aaa)，时间 2026-10-09T13:35:31Z；14 个改变对象、9 个新增对象均已逐个回读完整 UTF8 及 blob，并检查完整父子树作用域。回执提交为 [1a44e7cb07fd52bd2a182731f8d1e244a7c3cda9](https://github.com/ACACIA0047/ising-model/commit/1a44e7cb07fd52bd2a182731f8d1e244a7c3cda9)，时间 13:39:46Z；4 个改变对象同样完整回读，13:41:20 UTC 完成验证，两次 own 再打包均为零差异。内容与回执分别保留其前一 own 发布后发生的 291、175 条同行叶变化。
+本 unit 沿用 [P49](ns-source-free-through-and-completion-2026-10-09.md) 的真实已发布结果。内容提交为 [858d631248beab3d95d620b7bd8f63a357fa3aaa](https://github.com/TheorySwampland/ising-model/commit/858d631248beab3d95d620b7bd8f63a357fa3aaa)，时间 2026-10-09T13:35:31Z；14 个改变对象、9 个新增对象均已逐个回读完整 UTF8 及 blob，并检查完整父子树作用域。回执提交为 [1a44e7cb07fd52bd2a182731f8d1e244a7c3cda9](https://github.com/TheorySwampland/ising-model/commit/1a44e7cb07fd52bd2a182731f8d1e244a7c3cda9)，时间 13:39:46Z；4 个改变对象同样完整回读，13:41:20 UTC 完成验证，两次 own 再打包均为零差异。内容与回执分别保留其前一 own 发布后发生的 291、175 条同行叶变化。
 
 P50 起始只读 main 为 c32d247a473ce3c0b93639282cd39a6ce75cb67a，完整树 14751 个条目、13 个平等 unit；own 1417 个 canonical 文件与 P49 回执一致，另有 33 条同行叶变化。集成前再次只读 main 为 1c3a6cbe255be6c3823fcbd6295b958ee398ffc3（13:54:12Z），树 69b2aef4a8aee5a927ad111e921c33113647fbf8 共 14842 个条目；own 未变，较起始又有 107 条同行叶变化。所有改变的子树均完整取得，未变子树仅在 SHA 完全相同时复用。此库存核对不代表新读了所有同行证明。
 
@@ -177,7 +177,7 @@ K_{\rm conn}=\mathcal H(f_Lc_{\rm conn})\le3.
 
 ### 已发生的内容提交与完整回读
 
-内容提交 [b205c07d5dbcd9fff75e1f5be864ad7c9b9f17b2](https://github.com/ACACIA0047/ising-model/commit/b205c07d5dbcd9fff75e1f5be864ad7c9b9f17b2) 已于 2026-10-09T14:03:26Z 使用实际 parent 1c3a6cbe255be6c3823fcbd6295b958ee398ffc3、expected-head 与 force:false 一次成功更新远端 main；tree 为 6f932075249c2d78f08595c01e2a68d9315f1041。随后于 2026-10-09 14:04:39 UTC 完成不可变回读。
+内容提交 [b205c07d5dbcd9fff75e1f5be864ad7c9b9f17b2](https://github.com/TheorySwampland/ising-model/commit/b205c07d5dbcd9fff75e1f5be864ad7c9b9f17b2) 已于 2026-10-09T14:03:26Z 使用实际 parent 1c3a6cbe255be6c3823fcbd6295b958ee398ffc3、expected-head 与 force:false 一次成功更新远端 main；tree 为 6f932075249c2d78f08595c01e2a68d9315f1041。随后于 2026-10-09 14:04:39 UTC 完成不可变回读。
 
 14 个改变文件的全部 UTF8 正文与 blob 均精确匹配；其中 9 个新增，零删除、零范围外叶变化。完整父子树全部 SHA／type／mode 逐项核对，差异精确限于本 unit 的预期文件及必要祖先 tree。内容 parent 保留 P49 回执以来其他 unit 的 140 条叶变化。新 own subtree 为 53fedac4679e5476d4ff54a85a116ff2c9a39a41，1,426 个 canonical 文件相对该提交再打包为零差异。
 

@@ -208,5 +208,5 @@ The complete operative AM main was read and AM1–AM21 were independently recons
 
 The reviewer wrote only this review file in the unit. The target MS note remains at its pending candidate freeze until its author actually receives the entire report and performs any separately recorded status-only update. The reviewer did not edit the MS main, IT main or review, AM peer files, navigation, other units or remote repository state. Code was used only for file identity and text handling; no numerical experiment, graph enumeration, symbolic proof computation or simulation substitutes for the mathematical checks above.
 
-[AM]: https://github.com/ACACIA0047/ising-model/blob/6b7e5da0cef605f91d518621e50f480cf9ab9e24/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md
-[IT]: https://github.com/ACACIA0047/ising-model/blob/2fd24faa576655fa8f5a339dbb06c2e4ee870736/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-temperature-response.md
+[AM]: https://github.com/TheorySwampland/ising-model/blob/6b7e5da0cef605f91d518621e50f480cf9ab9e24/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md
+[IT]: https://github.com/TheorySwampland/ising-model/blob/2fd24faa576655fa8f5a339dbb06c2e4ee870736/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-temperature-response.md

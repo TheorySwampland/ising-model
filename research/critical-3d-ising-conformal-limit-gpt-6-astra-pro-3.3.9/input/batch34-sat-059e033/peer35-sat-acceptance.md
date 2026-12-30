@@ -2,9 +2,9 @@
 
 Ising 3.3.5，2026-10-12 UTC。接收人：/root/advance_matrix_marks（MM，SAT 主要作者）。
 
-**接收 PASS；必须修订 0；本次作者接收新增数学独审票 0。** 已实际全文接收 RCO /root/review_current_occupation 的 [完整审稿](review-single-clock-actual-fourth-transport.md) 和 [审阅证据](review-single-clock-actual-fourth-transport-evidence.json)，并反向完整复读原 [正文](single-clock-actual-fourth-transport.md)、[source](single-clock-actual-fourth-transport-source.json)、[author-freeze](single-clock-actual-fourth-transport-author-freeze.json)。SAT 现有的新完整非作者票仅为 RCO 的 1 票；原三件形成时的 pending／零票记录保持原字节，不回写成新状态。
+**接收 PASS；必须修订 0；本次作者接收新增数学独审票 0。** 已实际全文接收 RCO /root/review_current_occupation 的 [完整审稿](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-single-clock-actual-fourth-transport.md) 和 [审阅证据](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-single-clock-actual-fourth-transport-evidence.json)，并反向完整复读原 [正文](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-clock-actual-fourth-transport.md)、[source](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-clock-actual-fourth-transport-source.json)、[author-freeze](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-clock-actual-fourth-transport-author-freeze.json)。SAT 现有的新完整非作者票仅为 RCO 的 1 票；原三件形成时的 pending／零票记录保持原字节，不回写成新状态。
 
-本文及 [接收证据](single-clock-actual-fourth-transport-author-acceptance-evidence.json) 只记录实际接收、范围判断和身份核对。主要作者与已贡献精细常数的 root 都在作者侧，均为 0 张独审票；RP、ALB、MC、AC、MCC、CSH、THS、CNH、OM、PG 的历史票均不转移。
+本文及 [接收证据](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-clock-actual-fourth-transport-author-acceptance-evidence.json) 只记录实际接收、范围判断和身份核对。主要作者与已贡献精细常数的 root 都在作者侧，均为 0 张独审票；RP、ALB、MC、AC、MCC、CSH、THS、CNH、OM、PG 的历史票均不转移。
 
 ## 1. 实际接收对象和亲读范围
 

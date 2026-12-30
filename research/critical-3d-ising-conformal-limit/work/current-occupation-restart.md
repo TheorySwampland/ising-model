@@ -65,7 +65,7 @@ E_0S_r^2\le2b^{\mathsf T}Bb\le2\|b\|_2^2
 \tag{6}
 \]
 
-The primary source is locally available in the [archived TeX](../input/arxiv/1912.07973v4/source/4D_triviality_June_2021_final.tex), at the proposition labeled `prop:3`, equations `eq:prop2b`–`eq:prop3b`. Immediately after that proposition, the authors state that their proof “does not extend to \(k>2\).” This is a statement about that proof, not an impossibility theorem for higher moments or a claim about every subsequent result.
+The primary source is locally available in the [archived TeX](../input/arxiv/1912.07973v4/README.md), at the proposition labeled `prop:3`, equations `eq:prop2b`–`eq:prop3b`. Immediately after that proposition, the authors state that their proof “does not extend to \(k>2\).” This is a statement about that proof, not an impossibility theorem for higher moments or a claim about every subsequent result.
 
 For clarity, an all-order tour inequality
 
@@ -161,7 +161,7 @@ G_{\Lambda_M,\beta_c}(0,v)^2
 \tag{13}
 \]
 
-First send \(M\to\infty\) at fixed \(N,s\), using free-volume convergence of each spin correlation. Then send \(N\to\infty\). The right side diverges because the critical three-dimensional bubble is infinite, by Duminil-Copin–Panis, [arXiv:2404.05700v2, Theorem 1.8](https://arxiv.org/abs/2404.05700v2), also in the [archived source](../input/arxiv/2404.05700v2/source/mainv3.tex) under `thm: divergence bubble`. In particular,
+First send \(M\to\infty\) at fixed \(N,s\), using free-volume convergence of each spin correlation. Then send \(N\to\infty\). The right side diverges because the critical three-dimensional bubble is infinite, by Duminil-Copin–Panis, [arXiv:2404.05700v2, Theorem 1.8](https://arxiv.org/abs/2404.05700v2), also in the [archived source](../input/arxiv/2404.05700v2/README.md) under `thm: divergence bubble`. In particular,
 
 \[
 \lim_{N\to\infty}\liminf_{M\to\infty}

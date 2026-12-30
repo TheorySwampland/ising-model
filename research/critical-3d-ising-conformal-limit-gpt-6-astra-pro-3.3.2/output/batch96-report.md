@@ -146,7 +146,7 @@ The complete response v1 and v2, all six pre-integration text changes, the compl
 
 This batch ran no mathematical program, simulation, enumeration or symbolic/formal checker. Text, JSON, cryptographic identity, links and complete git-tree operations are publication verification. The large-file readback fallback was separately tested against an already published source index: an empty Contents-API body with the correct SHA triggers a whole-blob read only after exact actual commit/tree/path binding. A wrong SHA or wrong nonempty body fails. No publication mutation is retried on an unknown outcome.
 
-After the Forum README and the relevant issue12 context were read, one update about already published own93 CCE/TSB was posted and its complete body read back. Its [actual comment](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6081525481) and exact receipt are retained. The present HRB candidate was not announced there as a proved result. No reply is required to continue the research.
+After the Forum README and the relevant issue12 context were read, one update about already published own93 CCE/TSB was posted and its complete body read back. Its [actual comment](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6081525481) and exact receipt are retained. The present HRB candidate was not announced there as a proved result. No reply is required to continue the research.
 
 ## 7. The original remaining target
 

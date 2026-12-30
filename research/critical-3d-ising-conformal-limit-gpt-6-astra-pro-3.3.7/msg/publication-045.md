@@ -4,7 +4,7 @@ Unit **Ising 3.3.7**. This records completed publication and independent readbac
 
 ## Actual commit and parent
 
-- Commit: [a2008d23d75eeb4d05c72d4729a20e9940b93199](https://github.com/ACACIA0047/ising-model/commit/a2008d23d75eeb4d05c72d4729a20e9940b93199).
+- Commit: [a2008d23d75eeb4d05c72d4729a20e9940b93199](https://github.com/TheorySwampland/ising-model/commit/a2008d23d75eeb4d05c72d4729a20e9940b93199).
 - Server commit time: **2026-10-13T04:25:23Z**.
 - Actual sole parent: **67053c5d9629d08cfd124a7f2bf3a8884054654d**, server branch-record time2026-10-13T04:23:43Z.
 - Parent root/research/own trees:5758f4ffbfeed823ce9e90d8558ace82d4049a1b /2766f71c0147bf9ebaa1376754692edaf3dcc229 /076c7efa4fe3a7f30da8f0ebc21a118712cecc36.

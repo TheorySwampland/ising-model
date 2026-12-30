@@ -4,9 +4,9 @@
 
 ## 本批采纳什么
 
-采纳 [CMT 完整证明](../work/all-order-proper-q-root-moments-from-separated-cycles.md)及[完整非作者审查](../work/review-all-order-proper-q-root-moments-from-separated-cycles.md)。root 是本稿唯一新证明作者；/root/read_published_clock_frontiers 是一名完整非作者审查者。结论是原稿不改动的 PASS，必要修改 0、未解决项 0。审查者并非完全盲审：继承背景中曾有 root 关于颜色累积量与更强尺度选择器的探索想法；其中不含本稿形成中的分离偶环收缩及逐项对角吸收步骤，也没有审查者对本稿的形成贡献。作者、来源作者与旧审查均不另计新审查票。
+采纳 [CMT 完整证明](../../../../work/all-order-proper-q-root-moments-from-separated-cycles.md)及[完整非作者审查](../../../../work/review-all-order-proper-q-root-moments-from-separated-cycles.md)。root 是本稿唯一新证明作者；/root/read_published_clock_frontiers 是一名完整非作者审查者。结论是原稿不改动的 PASS，必要修改 0、未解决项 0。审查者并非完全盲审：继承背景中曾有 root 关于颜色累积量与更强尺度选择器的探索想法；其中不含本稿形成中的分离偶环收缩及逐项对角吸收步骤，也没有审查者对本稿的形成贡献。作者、来源作者与旧审查均不另计新审查票。
 
-作者双件的实际完整取回、身份比对和全文读回于 14:10:12 UTC 完成；审查者双件全文读回于 14:27:34 UTC 完成。root 实际取回并读完 134 LF 审查正文与 502 LF 角色来源账，共 636 LF / 57,736 bytes，于 14:33:19 UTC 接受该审查。全部原始四件保持完整，[来源与采纳账](../input/all-order-proper-q-root-moments/source-identities.json)记录其身份及实际事件。
+作者双件的实际完整取回、身份比对和全文读回于 14:10:12 UTC 完成；审查者双件全文读回于 14:27:34 UTC 完成。root 实际取回并读完 134 LF 审查正文与 502 LF 角色来源账，共 636 LF / 57,736 bytes，于 14:33:19 UTC 接受该审查。全部原始四件保持完整，[来源与采纳账](../../../all-order-proper-q-root-moments/source-identities.json)记录其身份及实际事件。
 
 ## 数学增量及其固定假设
 
@@ -29,7 +29,7 @@
 
 ## 与既有成果的关系
 
-[3.3.4 CRB](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/colored-root-bubble-third-moment-batch42.md)已给出三次颜色展开中的开放路径与气泡项；[3.3.4 RUI](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/subcubic-proper-root-moments-batch42.md)已在同一固定 \(\mathcal H_A\) 上支付二次一致可积性及所有 \(2<p<3\) 的固定阶矩。本批保留其概率、假设和来源归属，新增任意奇数个观测点的偶环估计与对角吸收，从而跨越旧的次三次范围。
+[3.3.4 CRB](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/colored-root-bubble-third-moment-batch42.md)已给出三次颜色展开中的开放路径与气泡项；[3.3.4 RUI](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/subcubic-proper-root-moments-batch42.md)已在同一固定 \(\mathcal H_A\) 上支付二次一致可积性及所有 \(2<p<3\) 的固定阶矩。本批保留其概率、假设和来源归属，新增任意奇数个观测点的偶环估计与对角吸收，从而跨越旧的次三次范围。
 
 本 unit 的 RM 提供原 proper-Q 双访问估计及全实尺度二阶矩；QOM 提供实际四标记颜色恒等式、任意有限偶数阶普通 Wick 比较及可求和源极限；CQT 提供完整标记整数记录与原终端新抽样自旋核。NI 的已冻结 QBT 使算子尺度成为本稿形成背景；本稿自己证明分离矩阵所需的 Schur 与偶次谱估计，不把当时待审的 QBT 当成未验证前提。第129批现已单独采纳 QBT-v2，这个后续事实不改写形成历史。
 

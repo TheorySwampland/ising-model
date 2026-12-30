@@ -15,10 +15,10 @@ Ising 3.3.9；2026-10-12 UTC。实际数学作者和接收人：/root（Lacia）
 | 对象 | Bytes / LF / CR | SHA256 | Git blob |
 |---|---:|---|---|
 | [v2 主稿](critical-current-fourth-moment-and-deletion-square-v2.md) | 22,823 / 373 / 0 | 17abce070fa78c515063739a5ffb2ba55c9bd5695f2c2faa3fd61e219b19701f | e62b83ade1ab2e403894fc1f5cbbf1f2c6847295 |
-| [v2 作者 freeze](critical-current-fourth-moment-and-deletion-square-v2-author-freeze.json) | 15,309 / 250 / 0 | e4a79ca1deaccd184c8ae49665b588233995ebad2e5222742e8bda5e967fc09e | a27796ae2f7b09ee5095a417ef7064b8bd7b5de1 |
+| [v2 作者 freeze](../input/critical-current-fourth-moment-and-deletion-square-v2-author-freeze.json) | 15,309 / 250 / 0 | e4a79ca1deaccd184c8ae49665b588233995ebad2e5222742e8bda5e967fc09e | a27796ae2f7b09ee5095a417ef7064b8bd7b5de1 |
 | [最终 v2 完整审票](critical-current-fourth-moment-and-deletion-square-v2-review.md) | 36,516 / 380 / 0 | 9c7b4d0940faa8a6f05374e671c44b1e004c9bdc05478a6357f8cb29a18bc2fd | 652818751372981550bba03d2ae2a65c28aabdc4 |
-| [保留的 v1 主稿](critical-current-fourth-moment-and-deletion-square.md) | 22,284 / 371 / 0 | 1d0daaa4448ae93b8c34b69c6f09f8187f1b87082da07dc17b77392e8dc72bcc | 32e54f4c758b0386e004974fca0177c3734c3148 |
-| [保留的 v1 freeze](critical-current-fourth-moment-and-deletion-square-author-freeze.json) | 13,234 / 221 / 0 | eadc549fee5b998348e53cbb89c755f01451ebf889b895da4b33813bc0545afa | f0144271e7838fbafa962693689d02094545c770 |
+| [保留的 v1 主稿](../input/critical-current-fourth-moment-and-deletion-square.md) | 22,284 / 371 / 0 | 1d0daaa4448ae93b8c34b69c6f09f8187f1b87082da07dc17b77392e8dc72bcc | 32e54f4c758b0386e004974fca0177c3734c3148 |
+| [保留的 v1 freeze](../input/critical-current-fourth-moment-and-deletion-square-author-freeze.json) | 13,234 / 221 / 0 | eadc549fee5b998348e53cbb89c755f01451ebf889b895da4b33813bc0545afa | f0144271e7838fbafa962693689d02094545c770 |
 
 必须明确：v1 冻结后，我在重新读 OGM3 的原 Gram 定义时自行发现，未付范围段把 Gram 权写成了 g²/T0。这是错误记号，不是可以忽略的另一种约定。原定义为
 \[

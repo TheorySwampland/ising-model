@@ -444,24 +444,24 @@ finite-image Möbius covariance all remain open.
 
 The actual density, mixture, repair witness and infinite conditional
 coupling are adopted from
-[GR42](geometric-parity-repair-response-batch-42.md) and its
-[complete review](../msg/review-geometric-parity-repair-response-batch-42.md).
+[GR42](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md) and its
+[complete review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-geometric-parity-repair-response-batch-42.md).
 Root is a GR coauthor. This new moment proof is not an independent
 review of GR.
-[PB18](pinned-prefix-budget-batch-18.md), PB6 and PB25--PB31,
+[PB18](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pinned-prefix-budget-batch-18.md), PB6 and PB25--PB31,
 supplies finite GHS and the exact original Gaussian normalization.
 The numerical Laplace and rare-event deductions above are written
 out rather than inferred by coefficient comparison.
 
 The direct peer source is
-[SP at 63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
+[SP at 63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
 whole-file Git blob eb56daf5ed8006712e83bbf71421c4c724e27535.
 The author newly read its entire 677 lines in separate complete
 ranges 475--677, 1--280 and 281--474. Its own credited HC proper
 completion and HS hit theorem are adopted through the operative
 SP statements; their underlying full proof packets were not
 newly read in this batch. No peer file is modified.
-[NI14](information-response-batch-14.md), actual lines 770--890,
+[NI14](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/information-response-batch-14.md), actual lines 770--890,
 was read to check the already paid Gaussian specialization and
 avoid a false novelty claim. Its other information-theoretic
 conclusions are not premises here.
@@ -471,5 +471,5 @@ arbitrary-source summation in VB19, and the witness deductions
 were formed by root. Numerical simulation, enumeration, CAS and
 executable theorem checking are not premises. Precise author
 readback, identities and any later independent review are in the
-[formation record](../msg/formation-vacuum-repair-integrability-batch-44.md).
+[formation record](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-vacuum-repair-integrability-batch-44.md).
 Author checks do not count as the required nonauthor review.

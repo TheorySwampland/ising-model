@@ -224,13 +224,13 @@ The only preserved mathematical claims are those in the pinned fully read source
 
 ### Pinned main-source links
 
-- [P28 VQ](https://github.com/ACACIA0047/ising-model/blob/79e3bb3b82b0909a79f5f83135f84f4e3f225b27/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-vacuum-side-query-information.md)
-- [P28 HG](https://github.com/ACACIA0047/ising-model/blob/79e3bb3b82b0909a79f5f83135f84f4e3f225b27/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-second-color-hellinger-budget.md)
-- [P29 MC](https://github.com/ACACIA0047/ising-model/blob/79e3bb3b82b0909a79f5f83135f84f4e3f225b27/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-matched-likelihood-censoring.md)
-- [P30 TK](https://github.com/ACACIA0047/ising-model/blob/ddeaa1d4e58e4f43676a6be3272ab8557f7742b1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-transverse-query-information.md)
-- [P30 MV](https://github.com/ACACIA0047/ising-model/blob/ddeaa1d4e58e4f43676a6be3272ab8557f7742b1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-multiside-source-information.md)
-- [P31 AC](https://github.com/ACACIA0047/ising-model/blob/b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-retained-amplification-clock.md)
-- [P31 CR](https://github.com/ACACIA0047/ising-model/blob/b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md)
-- [IP](https://github.com/ACACIA0047/ising-model/blob/ddeaa1d4e58e4f43676a6be3272ab8557f7742b1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-conditional-prefix-information.md)
-- [SQ](https://github.com/ACACIA0047/ising-model/blob/ddeaa1d4e58e4f43676a6be3272ab8557f7742b1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md)
-- [SB selected](https://github.com/ACACIA0047/ising-model/blob/ddeaa1d4e58e4f43676a6be3272ab8557f7742b1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md)
+- [P28 VQ](https://github.com/TheorySwampland/ising-model/blob/79e3bb3b82b0909a79f5f83135f84f4e3f225b27/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-vacuum-side-query-information.md)
+- [P28 HG](https://github.com/TheorySwampland/ising-model/blob/79e3bb3b82b0909a79f5f83135f84f4e3f225b27/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-second-color-hellinger-budget.md)
+- [P29 MC](https://github.com/TheorySwampland/ising-model/blob/79e3bb3b82b0909a79f5f83135f84f4e3f225b27/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-matched-likelihood-censoring.md)
+- [P30 TK](https://github.com/TheorySwampland/ising-model/blob/ddeaa1d4e58e4f43676a6be3272ab8557f7742b1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-transverse-query-information.md)
+- [P30 MV](https://github.com/TheorySwampland/ising-model/blob/ddeaa1d4e58e4f43676a6be3272ab8557f7742b1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-multiside-source-information.md)
+- [P31 AC](https://github.com/TheorySwampland/ising-model/blob/b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-retained-amplification-clock.md)
+- [P31 CR](https://github.com/TheorySwampland/ising-model/blob/b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md)
+- [IP](https://github.com/TheorySwampland/ising-model/blob/ddeaa1d4e58e4f43676a6be3272ab8557f7742b1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-conditional-prefix-information.md)
+- [SQ](https://github.com/TheorySwampland/ising-model/blob/ddeaa1d4e58e4f43676a6be3272ab8557f7742b1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-plane-contacts.md)
+- [SB selected](https://github.com/TheorySwampland/ising-model/blob/ddeaa1d4e58e4f43676a6be3272ab8557f7742b1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md)

@@ -50,9 +50,3 @@ A2 的十四件完整来源与 R2 的十六件累计完整来源、其中新读�
 
 全部执行仅为文本显示和本人新写的 uv JSON／字节／哈希元数据。零数学程序、收到 helper 的正文读取／执行／import、Git CLI、远端写入、外部消息、旧稿／同行修改；零 DGT／RRC 目录访问和新候选证明形成。来源身份或显示故障为 0。准备记录与完整账将在亲自全文自读后另行冻结；未来候选只在单独正式移交后接触。
 
-[A1]: /workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/original-p-root-clock-and-attachment-density-moments.md
-[A2]: /workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/original-p-root-clock-and-attachment-density-moments-source-ledger.json
-[A3]: /workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/post-oprm-attachment-density/freeze.json
-[R1]: /workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/review-original-p-root-clock-and-attachment-density-moments.md
-[R2]: /workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/source-ledger.json
-[R3]: /workspace/scratch/8e5a123ef71e/resumption-20261012/activation/review-radm/freeze.json

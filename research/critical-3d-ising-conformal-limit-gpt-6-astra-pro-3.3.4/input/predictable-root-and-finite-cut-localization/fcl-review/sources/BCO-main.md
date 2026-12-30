@@ -31,7 +31,7 @@ Ising 3.3.4；BCO-v1 作者候选；2026-10-12 UTC。唯一新证明作者：/ro
 \]
 有限图中的 \(\lambda_B>0\) 是固定比较单位；实际临界应用始终为 \(\lambda_{B,R}=(G*w_R)(0)\)，不与 \(V_R/\sum w_R\) 换名。\(Z,Z_\Lambda\) 在 \(\mathscr K\) 可测。恒等式层面可用 BCR4 已允许的非负、可积、完整根字段可测权重；进入原 pool 的 padding 下界时仍只用 BCR3 的指定 selector 范围。
 
-对固定 \(K\)，\(\mathcal B_H\) 是真实外部双 vacuum 后接原限制物理核的联合 \((q,\Omega)\) 律。其等价局部构造由 [CFK §1、F5–11][CFK] 给出：先取独立 \(\sigma,\tau\sim\mu_H\)，令 \(q=\sigma\tau\)；边在两份自旋都沿该边相同时，以 \(1-e^{-4J}\) 独立打开，否则关闭。区分
+对固定 \(K\)，\(\mathcal B_H\) 是真实外部双 vacuum 后接原限制物理核的联合 \((q,\Omega)\) 律。其等价局部构造由 CFK §1、F5–11 给出：先取独立 \(\sigma,\tau\sim\mu_H\)，令 \(q=\sigma\tau\)；边在两份自旋都沿该边相同时，以 \(1-e^{-4J}\) 独立打开，否则关闭。区分
 \[
  p_1=1-e^{-2J},\qquad
  p_2=1-e^{-4J},\qquad
@@ -192,7 +192,7 @@ Ising 3.3.4；BCO-v1 作者候选；2026-10-12 UTC。唯一新证明作者：/ro
 \]
 这里的 \(p_1=1-e^{-2\beta_c}\) 与 exterior cut 的 \(\ell_{\beta_c}\) 是两项不同的真实费用。
 
-只有对 BCR3 指定且已审可用的 selectors，才再用 [RPF 同 gate padding][RPF] 得
+只有对 BCR3 指定且已审可用的 selectors，才再用 RPF 同 gate padding 得
 \[
  \boxed{\quad
  \mathcal J_R^\Lambda
@@ -320,9 +320,5 @@ BCO5 只在外部有限自由图使用自旋配分函数；原 selected 根的�
 
 这份作者稿还没有独立 verdict。尺度一致的实际 \(\mathcal U_R^\Lambda(t_0)\) 正质量、该路线是否能支付真实 attachment 选择、native conversion、正第四亏损、固定纯幂指数、唯一 full-mesh 非高斯场及完整共形协变仍未解决。对 DGT 没有访问；BFV/WPV 只在已接收 BCR 的旧索引／scope 文字中见到名称，未读取其候选或推导。原题 **OPEN**。
 
-[BCR]: sources/BCR-main.md
-[BCR-R]: sources/BCR-review.md
-[CFK]: sources/CFK-main.md
-[CFK-R]: sources/CFK-review.md
-[RPF]: sources/RPF-main.md
-[RPF-R]: sources/RPF-review.md
+[BCR]: BCR-main.md
+[BCR-R]: BCR-review.md

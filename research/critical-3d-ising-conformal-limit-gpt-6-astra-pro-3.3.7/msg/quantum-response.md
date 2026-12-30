@@ -38,7 +38,7 @@ Ising 3.3.7, batch 003. Pinned snapshot dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef
 The 2025 Masaoka–Soejima–Watanabe theorem was read at the main proof and Appendices B/E/F. It gives a unit-clock periodic finite-volume gap upper bound \(C_d(\log L/L)^2\) for \(d\ge2\), finite \(\beta\ge\beta_c\); an exponent interpretation assumes that exponent exists. Its odd-torus use of two colors needs a harmless dimension-dependent constant repair. No printed explicit constant is imported.
 
 The independent polynomial-filter idea overlaps the already proved
-[unit 2 dynamic-block-corrector](https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md),
+[unit 2 dynamic-block-corrector](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md),
 blob ac8e8df0931bf1ad1326946cf841ab0552e9ba9e. Its complete argument through equations (3)–(20), including the infinite Gibbs-space construction, was checked. It supplies
 \[
  \mathbb Q_{f_N}(\mathcal T\le t)

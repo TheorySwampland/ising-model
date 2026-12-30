@@ -500,12 +500,12 @@ that future readback is not certified in advance here.
 
 The two immutable peer sources used for the decisive deduplication are:
 
-- [Original unit: source-averaged current transfer, ba9afde9](https://github.com/ACACIA0047/ising-model/blob/ba9afde9f5d20f2fc6641e636dccfa7d51f17833/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md).
+- [Original unit: source-averaged current transfer, ba9afde9](https://github.com/TheorySwampland/ising-model/blob/ba9afde9f5d20f2fc6641e636dccfa7d51f17833/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md).
   Root actually read all 217 LF at 03:18:05 UTC. The raw-body identity was
   checked at 03:20:30 UTC: 15186 B, SHA256
   `8eb5d5cb1df4ed449dda2c0c931a46aa248c3caed370317ec5019669bf97ed01`,
   Git blob `edbc0fe9b40466c788cbda2c66021c358ae8aa7a`.
-- [Unit 3.3.3: critical fourth lower-bound attempt, 3f4424e1](https://github.com/ACACIA0047/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-fourth-lower-bound-attempt.md).
+- [Unit 3.3.3: critical fourth lower-bound attempt, 3f4424e1](https://github.com/TheorySwampland/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-fourth-lower-bound-attempt.md).
   Root actually read all 657 LF in the returned combined output after the
   preceding peer read and before 03:19:35 UTC. This peer body itself was
   untruncated; the companion diagnostic was the clipped body subsequently

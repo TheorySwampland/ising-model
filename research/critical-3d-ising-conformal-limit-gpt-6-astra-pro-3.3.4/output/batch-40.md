@@ -4,7 +4,7 @@ Unit 仍为 **Ising 3.3.4**。本批按已冻结[CCS主稿](../work/common-cente
 
 本批只读基线 main **0caf41b684c3368b7557ec9b487ee63555499807**，tree **5c2a833d7a60c80328ca7ee2b075b91fcc322e97**，观测于 2026-10-09 11:07:08 UTC。[地图](../input/remote-main-intake-batch40.md)列明13个平等unit；完整11905非目录叶、own857，19部分不可变子树组装，全部1070个Git tree hash独立核同。851旧非导航中848本地逐blob核同、3个remote-only受保护。
 
-第39研究 [b2068144](https://github.com/ACACIA0047/ising-model/commit/b20681446af250714d9774a46c458d0fbaf0760c) 的27个完整原始UTF-8 body／1,893,833 bytes已逐字节与五身份核同，实际父71f1569a；独立回执 [0caf41b6](https://github.com/ACACIA0047/ising-model/commit/0caf41b684c3368b7557ec9b487ee63555499807) 的43,622 bytes／932 LF也已完整核同。两次实际条件更新各首轮成功，分别保留11877个未选叶和全部11904个原叶；v2本地汇总首轮完成。原历史失败记录仍在各自旧批记录中。
+第39研究 [b2068144](https://github.com/TheorySwampland/ising-model/commit/b20681446af250714d9774a46c458d0fbaf0760c) 的27个完整原始UTF-8 body／1,893,833 bytes已逐字节与五身份核同，实际父71f1569a；独立回执 [0caf41b6](https://github.com/TheorySwampland/ising-model/commit/0caf41b684c3368b7557ec9b487ee63555499807) 的43,622 bytes／932 LF也已完整核同。两次实际条件更新各首轮成功，分别保留11877个未选叶和全部11904个原叶；v2本地汇总首轮完成。原历史失败记录仍在各自旧批记录中。
 
 [正式来源索引](../input/batch40-source.json)保全部四原JSON及两处内嵌作者的可逆原字节结构，当前旁匹配另列，不填历史null。[采用范围](../input/adoption-scope-batch40.md)、[最终转录](../work/check-batch40-report-transcription.md)与[manifest](../check/batch40-manifest.json)绑定本批对象；实际发布父、研究commit及回执均在后续真正执行后记录。
 

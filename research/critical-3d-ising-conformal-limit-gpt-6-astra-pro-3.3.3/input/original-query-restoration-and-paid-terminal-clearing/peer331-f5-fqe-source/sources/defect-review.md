@@ -1,10 +1,10 @@
 # Independent review of the signed energy product theorem
 
-Review date: 2026-10-08. **PASS.** The complete current [canonical proof](../work/signed-energy-product.md), equations (1)–(19), was read and independently reconstructed. No mathematical correction is required. The theorem gives coefficient one on every finite free zero-field Ising graph, with arbitrary finite signed couplings and the full positive comparison \(J\ge|\kappa|\). It is independent of the earlier finite certificates and of the qualified general-order Ursell-monotonicity source.
+Review date: 2026-10-08. **PASS.** The complete current [canonical proof](../../../../../critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md), equations (1)–(19), was read and independently reconstructed. No mathematical correction is required. The theorem gives coefficient one on every finite free zero-field Ising graph, with arbitrary finite signed couplings and the full positive comparison \(J\ge|\kappa|\). It is independent of the earlier finite certificates and of the qualified general-order Ursell-monotonicity source.
 
-The separate [clock comparison review](clock-comparison-review.md) was also read. Its independent covering count, positivity calculation, normalization, and replica identities agree with the checks below. No numerical calculation or computational certificate was used in this review.
+The separate [clock comparison review](../../../../../critical-3d-ising-conformal-limit-defect/msg/clock-comparison-review.md) was also read. Its independent covering count, positivity calculation, normalization, and replica identities agree with the checks below. No numerical calculation or computational certificate was used in this review.
 
-The research lead separately read the full canonical equations (1)–(19) and the clock review and reported **PASS**. The canonical uniqueness citation was subsequently changed to the direct [thermodynamic theorem](../work/thermodynamic-limit.md); that is a citation correction, with no change to the reviewed mathematics.
+The research lead separately read the full canonical equations (1)–(19) and the clock review and reported **PASS**. The canonical uniqueness citation was subsequently changed to the direct [thermodynamic theorem](../../../../../critical-3d-ising-conformal-limit-defect/work/thermodynamic-limit.md); that is a citation correction, with no change to the reviewed mathematics.
 
 ## Covering and finite-group positivity
 
@@ -146,7 +146,7 @@ for arbitrary finite \(J\ge|\kappa|\), including repeated labels. Taking both co
 
 For four distinct terminals, the algebraic current identity is \(U_\kappa=-2I_\kappa/z_\kappa^2\), where \(I\) is the all-connected double-current numerator. Dividing the proved Ursell comparison by its positive-reference counterpart gives the phase bound in canonical equation (17), since \(z_\kappa/z_J=Z_\kappa/Z_J\). If \(I_J=0\), absolute domination of its summands gives \(I_\kappa=0\); the stated zero-denominator convention is correct.
 
-This conclusion does not contradict the [current-conditioning obstruction](current-phase-conditioning.md). The normalized phase inequality is now proved by a different representation; the failed step was the transfer of current connectivity to an augmented-FK conditional balancedness indicator.
+This conclusion does not contradict the [current-conditioning obstruction](../../../../../critical-3d-ising-conformal-limit-defect/msg/current-phase-conditioning.md). The normalized phase inequality is now proved by a different representation; the failed step was the transfer of current connectivity to an augmented-FK conditional balancedness indicator.
 
 Likewise, the negative local Hadamard-vector covariances remain correct. The present positivity cone consists of cosine characters and their duplicated sums and differences, not arbitrary coordinate monomials in that vector base.
 

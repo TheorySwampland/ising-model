@@ -200,7 +200,7 @@ SPC17 原样保留 RC2 的 running/quasirecord 列表。这里 \(c_0\le a_R\le C
 
 没有运行数学枚举、模拟、有限-count 截断、临界数值程序、作者 helper 或任何旧 checker；只用 uv 执行文件身份等元数据校验。只新写本 review；所有作者稿、旧 own 文件、peer、导航和远端均未修改。
 
-[PT]: https://github.com/ACACIA0047/ising-model/blob/13e635257ff78ef7da59c7dcd62d9c89bafb4f5b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-current-positive-component-prediction.md
-[PTR]: https://github.com/ACACIA0047/ising-model/blob/13e635257ff78ef7da59c7dcd62d9c89bafb4f5b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-single-current-positive-component-prediction.md
-[CT]: https://github.com/ACACIA0047/ising-model/blob/13e635257ff78ef7da59c7dcd62d9c89bafb4f5b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md
-[CTR]: https://github.com/ACACIA0047/ising-model/blob/13e635257ff78ef7da59c7dcd62d9c89bafb4f5b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-component-containment-and-reflected-hilbert-tails.md
+[PT]: https://github.com/TheorySwampland/ising-model/blob/13e635257ff78ef7da59c7dcd62d9c89bafb4f5b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/single-current-positive-component-prediction.md
+[PTR]: https://github.com/TheorySwampland/ising-model/blob/13e635257ff78ef7da59c7dcd62d9c89bafb4f5b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-single-current-positive-component-prediction.md
+[CT]: https://github.com/TheorySwampland/ising-model/blob/13e635257ff78ef7da59c7dcd62d9c89bafb4f5b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md
+[CTR]: https://github.com/TheorySwampland/ising-model/blob/13e635257ff78ef7da59c7dcd62d9c89bafb4f5b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-component-containment-and-reflected-hilbert-tails.md

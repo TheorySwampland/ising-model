@@ -6,7 +6,7 @@ Unit：**Ising 3.3.3**。日期：2026-10-09 UTC。原始问题：**OPEN**。
 
 本批的进展是排清一种仍可能被误用的原幅度证书：peer 3.3.6 的 PS 已经支付真实分母下的全阶 even 后验上界，但其适用的 spin-operator 范围把现有 **linear odd 下界**同时限制在 \(O(R^{-1})\)。优化观测位置、重复次数或允许时间不能靠这组证书得到常数级正幅度。这个结论不限制完整 nonlinear odd 后验，也不是物理 deficit 的上界。
 
-同批保存此前已冻结的[固定 free patch 与单正 pin 响应接入卡](../input/peer-audits/fixed-patch-pin-response-2026-10-09/fixed-patch-and-single-pin-response-interface.md)及[原来源元数据](../input/peer-audits/fixed-patch-pin-response-2026-10-09/source-and-freeze.json)。它把一个可用的正幅度条件明确写回原自旋条件律，但没有证明所需正响应；该卡按探索记录保存，不增独审票。
+同批保存此前已冻结的[固定 free patch 与单正 pin 响应接入卡](../../../../peer-audits/fixed-patch-pin-response-2026-10-09/fixed-patch-and-single-pin-response-interface.md)及[原来源元数据](../../../../peer-audits/fixed-patch-pin-response-2026-10-09/source-and-freeze.json)。它把一个可用的正幅度条件明确写回原自旋条件律，但没有证明所需正响应；该卡按探索记录保存，不增独审票。
 
 ## 1. 原目标与当前采用边界
 
@@ -14,7 +14,7 @@ Unit：**Ising 3.3.3**。日期：2026-10-09 UTC。原始问题：**OPEN**。
 
 第106批已发表的 WTC/IFP 在同 SQ、原 \(\delta_R\to0\) 假设下，扩充了全强度后验控制；本批 SOC 的原 full-Gaussian \(O(R^{-1})\) 证书限制**不需要**这个假设。正 pin 卡同样保留全部充分大实尺度，没有另加 \(\delta_R\to0\) 或两侧幂律。它所缺的是正响应本身。
 
-参见第106批[固定已发表报告](https://github.com/ACACIA0047/ising-model/blob/b984ce9182c4128a0ad3512f0053fa6624981b74/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-all-strength-source-tails-and-variance-2026-10-09.md)。该提交及13件完整读回的实际凭据在 [publication-batch106.json](../input/publication-batch106.json)。
+参见第106批[固定已发表报告](https://github.com/TheorySwampland/ising-model/blob/b984ce9182c4128a0ad3512f0053fa6624981b74/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-all-strength-source-tails-and-variance-2026-10-09.md)。该提交及13件完整读回的实际凭据在 [publication-batch106.json](../../../../publication-batch106.json)。
 
 ## 2. 原 source/spin 协方差块给出更直接的费用限制
 
@@ -99,7 +99,7 @@ b(r)=E\{E(\varepsilon\mid Y)^2\}\ge r/(1+r),
 \]
 \(e_i=0\) 时两种强度也为零；没有非法除零或不同 congruence 之间的 Loewner 比较。PS6 真实 even 上界仍要满足其余 strict margin 和 determinant 成本假设。
 
-物理 quotient 的局部 reliability 是 \(b(r)^2\)，输出也不同；上述 direct 比较没有迁移到 quotient。参见 SOC8–13、完整审稿 RSOC6–8，以及[固定 PS 原稿](https://github.com/ACACIA0047/ising-model/blob/b9057f247df0f5710b1020c1c8bf2b73db043c0a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-posterior-marked-source-budget.md)。
+物理 quotient 的局部 reliability 是 \(b(r)^2\)，输出也不同；上述 direct 比较没有迁移到 quotient。参见 SOC8–13、完整审稿 RSOC6–8，以及[固定 PS 原稿](https://github.com/TheorySwampland/ising-model/blob/b9057f247df0f5710b1020c1c8bf2b73db043c0a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-posterior-marked-source-budget.md)。
 
 ## 5. 全 Gaussian 原源与全部实尺度
 
@@ -126,7 +126,7 @@ s_*(R)=\sup_iF_R(i)^2/C_R
 
 ## 6. 保存的 pin 响应接口：正幅度仍需原条件律付款
 
-[接入卡](../input/peer-audits/fixed-patch-pin-response-2026-10-09/fixed-patch-and-single-pin-response-interface.md)全文记录 peer 3.3.9 的 FT/FS 和 Defect 的有限第四阶 coupling-order 来源。FT 已给原紧支撑正源在任意合适固定宏观 free patch 内的方差比例 \(v_N^{\rm patch}/V_N\ge q_{f,L}>0\)，并能将 patch 的正 Binder 幅度乘以 \(q_{f,L}^2\) 转回原模型。它没有先付 patch 正幅度。
+[接入卡](../../../../peer-audits/fixed-patch-pin-response-2026-10-09/fixed-patch-and-single-pin-response-interface.md)全文记录 peer 3.3.9 的 FT/FS 和 Defect 的有限第四阶 coupling-order 来源。FT 已给原紧支撑正源在任意合适固定宏观 free patch 内的方差比例 \(v_N^{\rm patch}/V_N\ge q_{f,L}>0\)，并能将 patch 的正 Binder 幅度乘以 \(q_{f,L}^2\) 转回原模型。它没有先付 patch 正幅度。
 
 在一个真实有限 patch 上，写 \(M=\sum w_x\sigma_x\)、\(v=EM^2\)、
 \[
@@ -160,7 +160,7 @@ K=-\kappa_4(M)/v^2.
 
 SOC 审稿人约03:57 UTC收到概要是会话时序估计；04:01:20 UTC首次实际获得完整冻结两件。作者实际两件终核为03:59:55 UTC，审稿四件终核为04:08:58 UTC。无构造反馈即不增加作者，但必须披露先前证明接触；本批审计保留原披露。
 
-[精确来源账本](../input/spin-operator-ceiling-intake/source-identities.json)、[四原件](../input/spin-operator-ceiling-intake/frozen-manuscripts.json)、[采用审计](../input/spin-operator-ceiling-source-audit.md)保存全部实际身份和阅读边界。canonical 只插两行导航，可整串逆回原件，数学显示块全部相等。
+[精确来源账本](../../../../spin-operator-ceiling-intake/source-identities.json)、[四原件](../input/spin-operator-ceiling-intake/frozen-manuscripts.json)、[采用审计](../input/spin-operator-ceiling-source-audit.md)保存全部实际身份和阅读边界。canonical 只插两行导航，可整串逆回原件，数学显示块全部相等。
 
 本批准备基点为真实 commit b984ce9182c4128a0ad3512f0053fa6624981b74、完整 tree c5b8788d1c91b21ac690159afb30b8f767902edd（8844 entries，truncated=false）。其并行 UG/DG、CP/KR/CO/CK、DH/THP/HC、RG/BS/RH、BP/DP 及所有其他 unit 均保留只读。提交前再取当前真实完整树，以其为唯一父树保留所有未声明叶；ENTRY/README/status 只做可逆纯插入。未来 CAS 和提交后全文核验不预写成已发生。
 

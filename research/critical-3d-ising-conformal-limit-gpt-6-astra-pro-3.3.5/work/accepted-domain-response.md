@@ -3,7 +3,7 @@
 日期：2026-10-08（Asia/Shanghai），第十二批。作者：accepted_geometry。
 固定原三维临界零场自由态、完整 Gaussian 源和全部实格距的题面；其他 unit 只读且地位平等。
 基础文件和本次读取范围固定在 main 提交
-[c371505fb782c56d8dc9994101c4b30b297c3179](https://github.com/ACACIA0047/ising-model/tree/c371505fb782c56d8dc9994101c4b30b297c3179)；
+[c371505fb782c56d8dc9994101c4b30b297c3179](https://github.com/TheorySwampland/ising-model/tree/c371505fb782c56d8dc9994101c4b30b297c3179)；
 逐文件 blob、来源认证范围及有限检查见 [来源记录](../input/accepted-domain-source.json)。
 
 本稿给三个有限、可接续的结论。
@@ -280,9 +280,9 @@ AD15 没有以 GKS 的三阶响应单调性替换任何项。不同 i 的 E_i �
 ## 4. 实际删边降幅的配对平方预算
 
 这一节使用固定 c371505 下 defect 同行
-[signed-energy-product.md](https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md)
+[signed-energy-product.md](https://github.com/TheorySwampland/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md)
 及其独审所证明的有限规范化四阶比较，并从
-[clock-response-comparison.md](https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-defect/work/clock-response-comparison.md)
+[clock-response-comparison.md](https://github.com/TheorySwampland/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-defect/work/clock-response-comparison.md)
 的精确删除式继续。基础主稿和两个直接独审均全文读取。
 本段不依赖其无穷 signed Gibbs 唯一性链，也不把有限 all-connected current 条件律识别为无穷条件律。
 

@@ -7,12 +7,12 @@
 ## 1. 结论与读取边界
 
 完整读取并重构的是 plain unit 在固定提交
-[3697dfc93bba9aa679522cf7c0ab0f71cb6f657c](https://github.com/ACACIA0047/ising-model/commit/3697dfc93bba9aa679522cf7c0ab0f71cb6f657c)
+[3697dfc93bba9aa679522cf7c0ab0f71cb6f657c](https://github.com/TheorySwampland/ising-model/commit/3697dfc93bba9aa679522cf7c0ab0f71cb6f657c)
 下的三篇主稿：
 
-* [axial-cone-tangent-rotation.md](https://github.com/ACACIA0047/ising-model/blob/3697dfc93bba9aa679522cf7c0ab0f71cb6f657c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md)；
-* [spectral-cutoff-rotation.md](https://github.com/ACACIA0047/ising-model/blob/3697dfc93bba9aa679522cf7c0ab0f71cb6f657c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/spectral-cutoff-rotation.md)；
-* [logarithmic-chain-insertions.md](https://github.com/ACACIA0047/ising-model/blob/3697dfc93bba9aa679522cf7c0ab0f71cb6f657c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/logarithmic-chain-insertions.md)。
+* [axial-cone-tangent-rotation.md](https://github.com/TheorySwampland/ising-model/blob/3697dfc93bba9aa679522cf7c0ab0f71cb6f657c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md)；
+* [spectral-cutoff-rotation.md](https://github.com/TheorySwampland/ising-model/blob/3697dfc93bba9aa679522cf7c0ab0f71cb6f657c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/spectral-cutoff-rotation.md)；
+* [logarithmic-chain-insertions.md](https://github.com/TheorySwampland/ising-model/blob/3697dfc93bba9aa679522cf7c0ab0f71cb6f657c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/logarithmic-chain-insertions.md)。
 
 也读取其 axial 来源记录。没有把被明确绕开的 round-cone、arbitrary-tangent-covariance 或整个旧档案重新认证。下文把必要的有限反射、Hankel、谱锥、解析性、插入域、截止去除和角频步骤逐一展开，因此判断不依赖这些未审旧链。
 

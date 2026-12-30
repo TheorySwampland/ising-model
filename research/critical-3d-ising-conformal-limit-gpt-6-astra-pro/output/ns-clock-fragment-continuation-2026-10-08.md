@@ -127,7 +127,7 @@ HR、FB 与 P24-I 经[完整非作者审阅](../work/review-p24-clock-fragment.m
 
 ## 发布
 
-数学内容已发布为 [`fbfd8407420b319049dca8f346adb6244d1c6339`](https://github.com/ACACIA0047/ising-model/commit/fbfd8407420b319049dca8f346adb6244d1c6339)，实际父提交 `60be50e24f1e89a5ff4b94bcda71bd9b5473e02c`，父 true tree `d72561cbb8650eea56ee9a62592c9d35cf8ff943`，新 tree `32a5db89ba7aff65cc780f9dee402ee1b57c8ecd`。`main` 的 non-forced、expected-head 更新实际成功。
+数学内容已发布为 [`fbfd8407420b319049dca8f346adb6244d1c6339`](https://github.com/TheorySwampland/ising-model/commit/fbfd8407420b319049dca8f346adb6244d1c6339)，实际父提交 `60be50e24f1e89a5ff4b94bcda71bd9b5473e02c`，父 true tree `d72561cbb8650eea56ee9a62592c9d35cf8ff943`，新 tree `32a5db89ba7aff65cc780f9dee402ee1b57c8ecd`。`main` 的 non-forced、expected-head 更新实际成功。
 
 完整真树比较通过：本 unit 内 38 个变化文件，其中 34 个新增、4 个既有导航／登记文件更新；1,094 个未改 own entries 与父树全部 3,730 个 outside-unit non-tree entries 的 SHA/type/mode 保全，零删除。内容批次共 1,132 个 own 文件。87 份 current records 内的 282 处 peer pins、179 个不同路径与实际父树匹配，零漂移。
 

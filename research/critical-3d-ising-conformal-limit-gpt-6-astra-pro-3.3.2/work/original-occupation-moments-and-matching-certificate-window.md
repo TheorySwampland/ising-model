@@ -40,7 +40,7 @@ currents have sources \(\varnothing\) and
 \(\{0\}\triangle\{y\}\), each with its actual source partition.
 Let \(C\) be the complete positive-union component of the physical
 root 0, including positive even counts and the root when \(y=0\).
-The [EFNR](https://github.com/ACACIA0047/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md) fixed-subcritical construction makes \(C\) finite almost
+The [EFNR](https://github.com/TheorySwampland/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md) fixed-subcritical construction makes \(C\) finite almost
 surely. Retain
 \[
  \nu=\lambda^{-1}\sum_yG(0,y)
@@ -61,7 +61,7 @@ Appendix A, Lemma A.1 and Proposition A.3, specifically
 A.10, A.12 and A.13. Their complete relevant displayed proofs were
 read directly. These finite-current statements are dimension
 independent; the paper's four-dimensional scaling theorem is not
-an input. [OSMP12](https://github.com/ACACIA0047/ising-model/blob/462b7549abcd3e884526f2bce83735e16363dd64/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/one-sided-current-mass-payment.md) already uses their weaker two-chain consequence.
+an input. [OSMP12](https://github.com/TheorySwampland/ising-model/blob/462b7549abcd3e884526f2bce83735e16363dd64/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/one-sided-current-mass-payment.md) already uses their weaker two-chain consequence.
 The extra subtraction below is retained from A.13, with consistent
 physical labels.
 
@@ -240,7 +240,7 @@ periodization. Their convolution is positive definite, so its
 absolute value is at most its value at 0; it is positive in
 position space. For the lower bound, write
 \(F_u=w_u\sum_zG(0,z)w_z\cosh(u\cdot z/R^2)\).
-These are the same full-source facts used in [EG13](https://github.com/ACACIA0047/ising-model/blob/3c981e22bf05d7edd743811f451065a16d0f712d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/endpoint-confinement-and-original-inverse-loss-bound.md) and [SX](https://github.com/ACACIA0047/ising-model/blob/388e0d5856a451fe6857237ffcade012a7a1a895/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-susceptibility-row-sixth-cumulant-bound.md)/[GT](https://github.com/ACACIA0047/ising-model/blob/4c14d330620cd5d8a42b44c25f04377767e7d44c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md).
+These are the same full-source facts used in [EG13](https://github.com/TheorySwampland/ising-model/blob/3c981e22bf05d7edd743811f451065a16d0f712d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/endpoint-confinement-and-original-inverse-loss-bound.md) and [SX](https://github.com/TheorySwampland/ising-model/blob/388e0d5856a451fe6857237ffcade012a7a1a895/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-susceptibility-row-sixth-cumulant-bound.md)/[GT](https://github.com/TheorySwampland/ising-model/blob/4c14d330620cd5d8a42b44c25f04377767e7d44c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md).
 
 For clarity, the last constant retains the original temperature
 and variance normalization. The lower bound on \(F_u\) gives
@@ -310,7 +310,7 @@ lower bound, included to keep the original mass visible.
 For a finite nearest-neighbor graph \(\Lambda\), let
 \(\chi_\Lambda(x)=\sum_zG_\Lambda(x,z)\) and
 \(M_\Lambda(\beta)=\max_x\chi_\Lambda(x)\).
-The finite zero-field Lebowitz derivative bound, retained as [HU3](https://github.com/ACACIA0047/ising-model/blob/3c981e22bf05d7edd743811f451065a16d0f712d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/homogeneous-deletion-loss-inverse-half-row.md),
+The finite zero-field Lebowitz derivative bound, retained as [HU3](https://github.com/TheorySwampland/ising-model/blob/3c981e22bf05d7edd743811f451065a16d0f712d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/homogeneous-deletion-loss-inverse-half-row.md),
 gives, after summing \(z\) and unordered lattice edges,
 \[
  0\le\frac d{d\beta}\chi_\Lambda(x)
@@ -360,7 +360,7 @@ OT22 supplies no lower bound on \(J\).
 
 ## 7. A positive original-current event for the MD application
 
-Use the fixed-hole [MD](https://github.com/ACACIA0047/ising-model/blob/462b7549abcd3e884526f2bce83735e16363dd64/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/matching-cost-dilution-upper-bound.md) cost at the same \(\beta\):
+Use the fixed-hole [MD](https://github.com/TheorySwampland/ising-model/blob/462b7549abcd3e884526f2bce83735e16363dd64/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/matching-cost-dilution-upper-bound.md) cost at the same \(\beta\):
 \[
  M_C=E_{\eta\ {\rm original\ vacuum}}\,
      E_{\omega\ {\rm fresh\ free\ deleted\ FK}}
@@ -370,7 +370,7 @@ Use the fixed-hole [MD](https://github.com/ACACIA0047/ising-model/blob/462b7549a
 All odd clusters, including zero source mass, remain in its
 minimum matching. \(K_C\) contains every edge incident to \(C\).
 This is a conditional auxiliary mean, never a samplewise loss
-lower bound. PM/[PML](https://github.com/ACACIA0047/ising-model/blob/e294524bac94a08eba8a95aebb31375137c06ab3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-current-deletion-parity-matching-bridge.md) gives
+lower bound. PM/[PML](https://github.com/TheorySwampland/ising-model/blob/e294524bac94a08eba8a95aebb31375137c06ab3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-current-deletion-parity-matching-bridge.md) gives
 \(T_C+M_C\le\Delta_C\le C_R\).
 MD supplies
 \[

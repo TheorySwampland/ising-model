@@ -1,6 +1,6 @@
 # 第127批：原四标记 Q 的根簇高阶矩与重叠尺度
 
-Unit 仍为 **Ising 3.3.3**。本批采用 [QOM](../work/proper-q-root-moments-through-replica-overlap.md) 和[完整非作者审查](../work/review-proper-q-root-moments-through-replica-overlap.md)。新结论在原四标记 proper-Q 整数电流实验中控制每个整数阶根簇质量矩；已付 SQ 包络把它转为相对于原 \(\lambda_R\) 的显式对数损失。**所需的尺度一致高矩、平方一致可积性、剩余源倒数及原始非高斯共形极限仍未解决。**
+Unit 仍为 **Ising 3.3.3**。本批采用 [QOM](../../../../work/proper-q-root-moments-through-replica-overlap.md) 和[完整非作者审查](../../../../work/review-proper-q-root-moments-through-replica-overlap.md)。新结论在原四标记 proper-Q 整数电流实验中控制每个整数阶根簇质量矩；已付 SQ 包络把它转为相对于原 \(\lambda_R\) 的显式对数损失。**所需的尺度一致高矩、平方一致可积性、剩余源倒数及原始非高斯共形极限仍未解决。**
 
 ## 1. 真正支付的界
 
@@ -56,7 +56,7 @@ Unit 仍为 **Ising 3.3.3**。本批采用 [QOM](../work/proper-q-root-moments-t
 
 ## 3. 审查、出处与没有改变的历史费用
 
-NI 为 QOM 唯一新证明作者；TGT 在双件冻结后首次取得证明，完整非作者审查 QOM1–19 和全部限序/法则/归属段，结论 **PASS，必改0，未决0**。作者在实际完整读回审稿及元数据后接受；两原作者对象未改。Root 完整接收四件 1254 LF，另亲读原后续停止点卡 122 LF，不增加第二票。各角色、来源实际读取深度、不可变对象与收发时间见[来源账](../input/proper-q-overlap-moments/source-identities.json)。
+NI 为 QOM 唯一新证明作者；TGT 在双件冻结后首次取得证明，完整非作者审查 QOM1–19 和全部限序/法则/归属段，结论 **PASS，必改0，未决0**。作者在实际完整读回审稿及元数据后接受；两原作者对象未改。Root 完整接收四件 1254 LF，另亲读原后续停止点卡 122 LF，不增加第二票。各角色、来源实际读取深度、不可变对象与收发时间见[来源账](../../../proper-q-overlap-moments/source-identities.json)。
 
 已有 switching、簇着色、Wick、SQ/SB、FE/CQT 和原 proper-Q 二阶界均保留原作者信用。HM/TCM/DCI 已给真正同律的高矩接口；QOM 没有把 switched 五标记 \(\Pi\)、FK 质量偏置法则或随机删图双单流核替换为 Q。TCM v1 到 v2 只有两处显示修复，旧审票未扩成新票。
 
@@ -66,11 +66,11 @@ NI 为 QOM 唯一新证明作者；TGT 在双件冻结后首次取得证明，�
 \]
 即使左边获得上界，也不能反推右边 \(Y_R\) 的上界。同一双真空配置的有序分量、真实条件外域和源求和后才取的正部都不能删除。
 
-[原后续卡](../input/proper-q-overlap-moments/postfreeze-continuation-card.json)记录三条实际尝试的停止点：丢掉 DCI 的负容量项仍只得 \(W_R/\lambda_R\) 损失；Gaussian 根质量不能控制完整无权查询时钟；新 P47 的删图查询根双单流重新求和还保留逆剩余源费用。P47 已付的带上限近目标误差明确归 P47，不重复申报为本批成果。卡中的各作者实际读取属于各自范围，root 未继承其尚未亲读的全部原文或祖先。
+[原后续卡](../../../proper-q-overlap-moments/postfreeze-continuation-card.json)记录三条实际尝试的停止点：丢掉 DCI 的负容量项仍只得 \(W_R/\lambda_R\) 损失；Gaussian 根质量不能控制完整无权查询时钟；新 P47 的删图查询根双单流重新求和还保留逆剩余源费用。P47 已付的带上限近目标误差明确归 P47，不重复申报为本批成果。卡中的各作者实际读取属于各自范围，root 未继承其尚未亲读的全部原文或祖先。
 
 这些是已尝试方法的边界，不是所需临界平均界的不可能性。随后仍要寻找真正保留原历史权的估计。原固定纯幂归一化、唯一全实网格极限、全部 Schwartz 矩、非高斯 OS/Euclidean/clustering 及 Möbius/SCT 目标仍为 OPEN。
 
 ## 4. 发布范围
 
-本批只在本 unit 增加新原件、canonical、报告、来源账、上批实际回执，并对三个导航作可逆插入；其他 unit 与同 unit 并行接续的未声明叶全部保护。[发布清单](continuation-proper-q-overlap-moments-publication-2026-10-09.json)记录真正采用的父提交、完整树与非强制条件更新；本批安装[第126批真实回执](../input/publication-batch126.json)，后续回执只记录已发生的不可变正文回读。数学程序、枚举、模拟、符号计算及收到 helper 执行均为零。
+本批只在本 unit 增加新原件、canonical、报告、来源账、上批实际回执，并对三个导航作可逆插入；其他 unit 与同 unit 并行接续的未声明叶全部保护。[发布清单](../../../../output/continuation-proper-q-overlap-moments-publication-2026-10-09.json)记录真正采用的父提交、完整树与非强制条件更新；本批安装[第126批真实回执](../../../publication-batch126.json)，后续回执只记录已发生的不可变正文回读。数学程序、枚举、模拟、符号计算及收到 helper 执行均为零。
 

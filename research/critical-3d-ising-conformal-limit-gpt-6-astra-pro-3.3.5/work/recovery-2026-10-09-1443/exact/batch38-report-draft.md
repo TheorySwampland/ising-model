@@ -6,7 +6,7 @@
 
 ## 1. 原始目标和本批新增内容
 
-[原始题面](../input/problem.md)要求三维最近邻、零场、自由边界临界 Ising 态的完整非高斯共形标度极限：存在固定 \(\Delta_\sigma\in(1/2,1)\) 与 \(c>0\)，使
+[原始题面](../../../input/problem.md)要求三维最近邻、零场、自由边界临界 Ising 态的完整非高斯共形标度极限：存在固定 \(\Delta_\sigma\in(1/2,1)\) 与 \(c>0\)，使
 \[
  \Phi_a(f)=c\,a^{3-\Delta_\sigma}\sum_{x\in\mathbb Z^3}\sigma_x f(ax)
 \]
@@ -20,7 +20,7 @@
 | BU1–29 | 同一原 Gaussian 观察中，三块、四块项的总余项相对于 \(\sqrt{T_0}\) 可控；细分观察区间后趋零 | 一块项、两块项的部分漂移及其组合仍须控制；不是完整四阶能量界 |
 | TF1–11 | 有限实际扩散的全有限时间 Poincaré 常数，以及同一时刻三阶交叉项对当前四阶能量的支付 | 第五阶能量、源腿收缩及其原 \(T_0\) 相对积分仍留在精确方程中 |
 
-正文和独审分别见 [SE](../work/sixth-cumulant-relative-energy.md)／[审稿](../work/review-sixth-cumulant-relative-energy.md)、[BU](../work/binary-gaussian-relative-remainder.md)／[审稿](../work/review-binary-gaussian-relative-remainder.md)、[TF](../work/triple-cumulant-flow-payment.md)／[审稿](../work/review-triple-cumulant-flow-payment.md)。本报告中的压缩展示不改变原文全部假设、重复指标约定或来源范围。
+正文和独审分别见 SE／审稿、BU／审稿、TF／审稿。本报告中的压缩展示不改变原文全部假设、重复指标约定或来源范围。
 
 ## 2. 固定原模型、原速率和实际观察
 

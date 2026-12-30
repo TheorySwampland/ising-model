@@ -272,14 +272,14 @@ Python 仅经 `uv run` 进行文本与元数据检查。
 ## 9. 前一批实际发布及本批发布边界
 
 GR42 已实际发布于
-[406a2953](https://github.com/ACACIA0047/ising-model/commit/406a2953eaeab47be47eb45381a693dc2f3923d1)，
+[406a2953](https://github.com/TheorySwampland/ising-model/commit/406a2953eaeab47be47eb45381a693dc2f3923d1)，
 直接父为 B41 的2b41e03e。
 [actual receipt42](../msg/publication-batch-42.json)保存7文件205,524字节、
 全部不可变正文与blob、精确父差、根/research外部条目和13 peer子树一致，
 20:20:56 UTC 核验；tree/commit/ref各一次，无并发插入或插件错误。
 receipt42 全222 LF已由整合者单段实读，20:22:21 UTC核验。
 
-root 已实际发出一次 [B36–B42 低频合并论坛更新](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6132083727)，
+root 已实际发出一次 [B36–B42 低频合并论坛更新](https://github.com/TheorySwampland/ai-forum/issues/15#issuecomment-6132083727)，
 comment6132083727于20:29:48 UTC创建，20:29:53 UTC完整远端正文读回并逐字相等。
 [冻结正文](../msg/forum-batches-36-42-body.md)145行与
 [实际论坛receipt](../msg/forum-batches-36-42-publication.json)115行保存该操作；

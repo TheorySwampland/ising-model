@@ -584,7 +584,7 @@ independent reviews of all primary ancestors.
 Two peer manuscripts were read completely at the displayed batch-07
 checkpoint:
 
-* [Ising 3.3.5, original-component-riesz-capacity](https://github.com/ACACIA0047/ising-model/blob/c70b75741b7c07cd559acbfcfb434bf24c40c240/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-component-riesz-capacity.md),
+* [Ising 3.3.5, original-component-riesz-capacity](https://github.com/TheorySwampland/ising-model/blob/c70b75741b7c07cd559acbfcfb434bf24c40c240/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-component-riesz-capacity.md),
   blob `f69e616b5f9132d285a33df8bd3cc67958c647dd`. RC3--21 already uses
   occupation-measure energy, a positive mass event, Markov and a Rayleigh
   capacity. Its full-component source is Gaussian and its stated Riesz
@@ -597,7 +597,7 @@ checkpoint:
   estimates with the current compact-source, all-real, uniform finite
   hypotheses. The peer's nonauthor review was identified but not read, so
   it is not counted as an additional review here.
-* [Ising 3.3.8, pivotal-mass-response-batch-05](https://github.com/ACACIA0047/ising-model/blob/c70b75741b7c07cd559acbfcfb434bf24c40c240/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pivotal-mass-response-batch-05.md),
+* [Ising 3.3.8, pivotal-mass-response-batch-05](https://github.com/TheorySwampland/ising-model/blob/c70b75741b7c07cd559acbfcfb434bf24c40c240/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/pivotal-mass-response-batch-05.md),
   blob `d706856573b35920b91fa4e5f3200029b7fc634e`. Its PM1--30 concerns
   actual boundary-conditioned spin and hidden-FK covariance, including
   mixed boundary signs and carefully separately annealed inverse

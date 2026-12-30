@@ -47,9 +47,9 @@ symbolic, finite-graph or old mathematical checker was run.
 ## 2. Source intake and retained hypotheses
 
 The complete period-seven ancestor
-[PD main](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/periodic-decimation.md)
+[PD main](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/periodic-decimation.md)
 and complete
-[PD review](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-periodic-decimation.md)
+[PD review](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-periodic-decimation.md)
 were read at the common initial main snapshot. The main Git blob is
 3bf5b071186c27b871150722e05f392ff5f60def. Its actual infinite conditional
 identification and signed-source localization statements agree with

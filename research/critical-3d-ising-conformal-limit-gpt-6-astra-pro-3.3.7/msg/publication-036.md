@@ -4,7 +4,7 @@ Unit **Ising 3.3.7**. This records an already completed publication and its inde
 
 ## 1. Actual commit, parent and update
 
-Published commit: **[1389b9cada976371cf4f39a73cdb9a94e3bafa50](https://github.com/ACACIA0047/ising-model/commit/1389b9cada976371cf4f39a73cdb9a94e3bafa50)**, author/committer timestamp **2026-10-13 00:14:53 UTC**. Sole actual parent: **b6461f3bd939e4c9b4202dd8ae6c327bfe9b40ef**. A fresh plugin main read immediately before commit equaled that parent.
+Published commit: **[1389b9cada976371cf4f39a73cdb9a94e3bafa50](https://github.com/TheorySwampland/ising-model/commit/1389b9cada976371cf4f39a73cdb9a94e3bafa50)**, author/committer timestamp **2026-10-13 00:14:53 UTC**. Sole actual parent: **b6461f3bd939e4c9b4202dd8ae6c327bfe9b40ef**. A fresh plugin main read immediately before commit equaled that parent.
 
 There was **one candidate tree, one commit, and one successful main update**, with **expected_sha=b6461f3bd939e4c9b4202dd8ae6c327bfe9b40ef** and **force=false**. No rejected or failed mutation occurred. The earlier source-036 observation at 6069f7595c7159faa5e6ecb01a9dc85e15da49ba was a bounded preassembly observation; the later actual parent was fetched and fully preserved before candidate creation.
 

@@ -1,6 +1,6 @@
 # An original-source clock behind plane-vacuum clearing
 
-Date: 2026-10-07, batch 9. Status: passed the complete [independent non-author review](review-plane-clearing-bridge.md). The read checkpoint is [52d694c8b02206c991d8d7483f129b8eeddcbb41](https://github.com/ACACIA0047/ising-model/tree/52d694c8b02206c991d8d7483f129b8eeddcbb41).
+Date: 2026-10-07, batch 9. Status: passed the complete [independent non-author review](review-plane-clearing-bridge.md). The read checkpoint is [52d694c8b02206c991d8d7483f129b8eeddcbb41](https://github.com/TheorySwampland/ising-model/tree/52d694c8b02206c991d8d7483f129b8eeddcbb41).
 
 The selected-scale plane theorem concerns independent marks and two vacuum currents. This note transfers its positive variance loss to an exact **cumulative variance fraction in the genuine original-source deletion history**. The transfer retains the original source, all current multiplicities, every repeated source mark, and the original variance denominator. It gives neither a bounded deletion horizon nor a scale-uniform positive fourth deficit.
 
@@ -27,11 +27,11 @@ The following external texts were read completely at the single checkpoint above
 
 | Source | Blob | Reading used here |
 | --- | --- | --- |
-| [Unit 2: plane-vacuum-clearing.md](https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md) | 95701e60d411ed64ac482d9213d94ff70e9ca154 | Every display (1)–(16), smooth source extension, full exhaustion and scope |
-| [Unit 2: plane-vacuum-clearing-review.md](https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md) | 5f6f2580e8dde75f882b05ea65cf7d6cfb42ddd4 | Entire review |
-| [Plain unit: current-hit-prediction.md](https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md) | 3c3876178ed92e47961d7ee0aaa6c2ab057ca9da | Entire text, including (15b), (15c), repeated labels and component-finiteness qualification |
-| [Unit 2: annealed-defect-deletion.md](https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md) | be85bd3cfddb178eba4159f32a548f4b1445fdb7 | Entire text; intrinsic activities, observing-source contraction, accepted packing and actual loss horizon |
-| [Unit 2: visited-deletion-loss.md](https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md) | 5643076271f091a8193151ca2ae1a05f827703af | Entire text; singleton exchange and Gaussian source profile |
+| [Unit 2: plane-vacuum-clearing.md](https://github.com/TheorySwampland/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md) | 95701e60d411ed64ac482d9213d94ff70e9ca154 | Every display (1)–(16), smooth source extension, full exhaustion and scope |
+| [Unit 2: plane-vacuum-clearing-review.md](https://github.com/TheorySwampland/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md) | 5f6f2580e8dde75f882b05ea65cf7d6cfb42ddd4 | Entire review |
+| [Plain unit: current-hit-prediction.md](https://github.com/TheorySwampland/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md) | 3c3876178ed92e47961d7ee0aaa6c2ab057ca9da | Entire text, including (15b), (15c), repeated labels and component-finiteness qualification |
+| [Unit 2: annealed-defect-deletion.md](https://github.com/TheorySwampland/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md) | be85bd3cfddb178eba4159f32a548f4b1445fdb7 | Entire text; intrinsic activities, observing-source contraction, accepted packing and actual loss horizon |
+| [Unit 2: visited-deletion-loss.md](https://github.com/TheorySwampland/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md) | 5643076271f091a8193151ca2ae1a05f827703af | Entire text; singleton exchange and Gaussian source profile |
 
 The current-hit text was retrieved from the repository's archived identical-blob copy and checked against the canonical path's blob in the fixed tree. The canonical link is given above.
 

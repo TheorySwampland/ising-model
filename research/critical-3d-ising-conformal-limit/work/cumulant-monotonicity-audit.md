@@ -6,7 +6,7 @@ This corrects the source status of part of commit `8257d94`. It does not refute 
 
 ## Source and exact assertion
 
-The original [CJN v2 source](../input/arxiv/2207.12247v2/source/Manuscript.tex), Proposition 2, formula (43), asserts a sign for a constrained sum over partitions of a current multigraph. [Borgnia–Chung–Shapiro, arXiv:2609.25348v1, Appendix A](https://arxiv.org/html/2609.25348v1#A1), gives a counterexample at \(k=2\) and identifies why the induction leaves its stated class. The [original source](../input/arxiv/2609.25348v1/source/main.tex), [HTML](../input/arxiv/2609.25348v1/paper.html), and [retrieval record](../input/arxiv/2609.25348v1/metadata.json) are preserved locally.
+The original [CJN v2 source](../input/arxiv/2207.12247v2/README.md), Proposition 2, formula (43), asserts a sign for a constrained sum over partitions of a current multigraph. [Borgnia–Chung–Shapiro, arXiv:2609.25348v1, Appendix A](https://arxiv.org/html/2609.25348v1#A1), gives a counterexample at \(k=2\) and identifies why the induction leaves its stated class. The [original source](../input/arxiv/2609.25348v1/README.md), [HTML](../input/arxiv/2609.25348v1/README.md), and [retrieval record](../input/arxiv/2609.25348v1/metadata.json) are preserved locally.
 
 The disputed assertion is stronger than the unconstrained partition inequality used to express the actual Ursell derivative. Falsifying that stronger assertion does not determine the sign of the derivative. The newer paper expressly retains that distinction, and so does this audit.
 

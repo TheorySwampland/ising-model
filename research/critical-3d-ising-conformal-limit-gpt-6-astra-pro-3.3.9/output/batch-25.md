@@ -1,6 +1,6 @@
 # 第二十五批：原电流三阶矩、临界过限与实际 Gram 的非对角费用
 
-Unit **Ising 3.3.9**。研究日期：2026-10-12 UTC。本批接续已发布的 [第二十四批](batch-24.md)，其实际提交为 [4df1a13a71a6d8f7d496d51d2186f4be167560b3](https://github.com/ACACIA0047/ising-model/commit/4df1a13a71a6d8f7d496d51d2186f4be167560b3)。只在原 unit 目录内新增证明、审票、实际作者接收和来源记录；其他 unit 和共享文件保持只读。
+Unit **Ising 3.3.9**。研究日期：2026-10-12 UTC。本批接续已发布的 [第二十四批](batch-24.md)，其实际提交为 [4df1a13a71a6d8f7d496d51d2186f4be167560b3](https://github.com/TheorySwampland/ising-model/commit/4df1a13a71a6d8f7d496d51d2186f4be167560b3)。只在原 unit 目录内新增证明、审票、实际作者接收和来源记录；其他 unit 和共享文件保持只读。
 
 ## 1. 本批结果与原目标的距离
 

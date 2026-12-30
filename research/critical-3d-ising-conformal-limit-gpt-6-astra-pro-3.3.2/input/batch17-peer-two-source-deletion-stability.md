@@ -8,7 +8,7 @@ The previous annealed response manuscript proves positivity of the covariance lo
 
 There are two separate inputs and deductions. Ding--Song--Sun (DSS) Corollary 1.3 supplies positive semidefinite fourth-cumulant slices; three such slices imply a four-source Holder inequality. Finite current switching identifies its mixed contraction with the genuine free-deletion response. A source-dependent coupling of nested FK configurations and their signs turns that response into a squared Wasserstein bound with constant one. Both spin marginals remain their actual Gibbs laws; the upper spin field is independent of the sampled hole. The coupling may retain the hole record and can be used for signed probes chosen from that record, provided a deterministic nonnegative envelope is retained.
 
-[Source record](../input/sources/two-source-deletion-stability.json) | [Checker](../checks/check_two_source_deletion_stability.py) | [Self-review](review-two-source-deletion-stability.md)
+[Source record](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/two-source-deletion-stability.json) | [Checker](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/check_two_source_deletion_stability.py) | [Self-review](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-two-source-deletion-stability.md)
 
 ## 1. Fixed model and notation
 

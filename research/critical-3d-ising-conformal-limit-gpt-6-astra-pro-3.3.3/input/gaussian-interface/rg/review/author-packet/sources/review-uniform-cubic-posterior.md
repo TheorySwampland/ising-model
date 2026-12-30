@@ -37,9 +37,9 @@ The complete DE main and review, and the complete PE main, were freshly read ear
 |---|---:|---|---|
 | [FD main](finite-strength-deletion-energy.md) | 16779 /273 | 8f3f6ab6b46b35a64af11e5e6fbd081345caed0f | Complete for its earlier review and again for UC |
 | [FD review](review-finite-strength-deletion-energy.md) | 17647 /197 | 834f036b6f95953ffa7b67fc8861ce03a9e1498e | Complete readback at my earlier freeze; identity rechecked |
-| [DE main](deletion-energy-response.md) | 28592 /371 | 17865c6a8961b1b8f948e45893af0626473bb3e1 | Complete during the FD review; unchanged identity rechecked |
-| [DE review](deletion-energy-review.md) | 19987 /284 | c122309bbd558bd0f0f116463b769df2bbc09e92 | Complete during the FD review; unchanged identity rechecked |
-| [PE main](posterior-cubic-energy.md) | 18837 /283 | 1839577089baefe3086f2005038ed7e530201b0d | Complete during the FD review; LF1–115 additionally reread for UC |
+| [DE main](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/deletion-energy-response.md) | 28592 /371 | 17865c6a8961b1b8f948e45893af0626473bb3e1 | Complete during the FD review; unchanged identity rechecked |
+| [DE review](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/deletion-energy-review.md) | 19987 /284 | c122309bbd558bd0f0f116463b769df2bbc09e92 | Complete during the FD review; unchanged identity rechecked |
+| [PE main](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-cubic-energy.md) | 18837 /283 | 1839577089baefe3086f2005038ed7e530201b0d | Complete during the FD review; LF1–115 additionally reread for UC |
 
 Their SHA-256 values in the same order are:
 

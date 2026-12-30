@@ -170,10 +170,10 @@ CCF10 的概率边缘因子分解适用于任意有界 plane test；partial comp
 
 PPS/CWC/GR 的已有方法、FCS 的原物理 source law 和各 actor 的实际来源域均应继续保留；本文没有 repository-wide novelty 或 global priority 判定。CCF038 在其明确假设与固定对象下的 **CCF1–38、全部未编号证明、完整 pre handoff：PASS**。不要求数学修订；不把这一审查扩成其他对象的新票。原始“三维临界最近邻 Ising 模型的非高斯共形标度极限”完整问题仍为 **OPEN**。
 
-[pps]: https://github.com/ACACIA0047/ising-model/blob/883f6137339acd35acd89308c608d950ccf146df/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/partial-parity-saturation-budget.md
-[ppsreview]: https://github.com/ACACIA0047/ising-model/blob/883f6137339acd35acd89308c608d950ccf146df/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch40-partial-parity-saturation-review.md
-[cwc]: https://github.com/ACACIA0047/ising-model/blob/9a4e2c1e9d89a3194ba2450f6162b97d5cd85e26/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-wiring-cavity-bound.md
-[gr]: https://github.com/ACACIA0047/ising-model/blob/9a6b5c08e6a90e8144c29bc3f806f0af009c55d1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md
+[pps]: https://github.com/TheorySwampland/ising-model/blob/883f6137339acd35acd89308c608d950ccf146df/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/partial-parity-saturation-budget.md
+[ppsreview]: https://github.com/TheorySwampland/ising-model/blob/883f6137339acd35acd89308c608d950ccf146df/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch40-partial-parity-saturation-review.md
+[cwc]: https://github.com/TheorySwampland/ising-model/blob/9a4e2c1e9d89a3194ba2450f6162b97d5cd85e26/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-wiring-cavity-bound.md
+[gr]: https://github.com/TheorySwampland/ising-model/blob/9a6b5c08e6a90e8144c29bc3f806f0af009c55d1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md
 [dss]: https://arxiv.org/html/2107.09243v3
 [ads]: https://arxiv.org/html/1311.1937v3
 [adspdf]: https://www.unige.ch/~duminil/publi/Ising3d.pdf

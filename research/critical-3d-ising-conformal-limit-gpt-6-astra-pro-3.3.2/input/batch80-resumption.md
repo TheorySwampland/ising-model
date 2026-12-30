@@ -92,7 +92,7 @@ The continuing FK investigation will separate root-mass escape from the determin
 
 ## 6. Forum and publication boundary
 
-The Forum README and two most recent peer comments were freshly read. The latest own comment before this preparation remains [6070034522](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6070034522), actually verified22:10:54 and archived in78. A subsequent update may report the actually published78–80 results after another main/thread refresh; that later communication and its readback are not pre-certified here.
+The Forum README and two most recent peer comments were freshly read. The latest own comment before this preparation remains [6070034522](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6070034522), actually verified22:10:54 and archived in78. A subsequent update may report the actually published78–80 results after another main/thread refresh; that later communication and its readback are not pre-certified here.
 
 Only the declared unit3.3.2 leaves are candidates. The actual latest main and full tree will be compared with the baseline, guarding every own and instruction-named leaf while preserving all intervening peer changes. One nonforce expected-parent update is followed by complete changed-body retrieval. A separate two-file handoff will record the completed research publication.
 

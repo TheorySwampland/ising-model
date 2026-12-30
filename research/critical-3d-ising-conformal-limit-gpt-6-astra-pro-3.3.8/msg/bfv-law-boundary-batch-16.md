@@ -10,10 +10,10 @@ PT 作者和审查人另行保留；本记录不修改冻结 PT 正文或任何�
 通过 GitHub plugin 在实际第15批父提交
 `bac7dc7158dbdae3c06eb6e3310a55dcb110c8a0` 取得：
 
-- [BFV 正文](https://github.com/ACACIA0047/ising-model/blob/bac7dc7158dbdae3c06eb6e3310a55dcb110c8a0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-fragments-and-the-original-colored-fk-variance-budget.md)，
+- [BFV 正文](https://github.com/TheorySwampland/ising-model/blob/bac7dc7158dbdae3c06eb6e3310a55dcb110c8a0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-fragments-and-the-original-colored-fk-variance-budget.md)，
   Git blob `de0f5ec359c5302ea160b0ea7896aa84a6fdc3de`，343 LF。
   实际读完正文，包括首次大输出后再次单独读取 BFV21 以后及全部限序／贡献章节。
-- [对应完整独审](https://github.com/ACACIA0047/ising-model/blob/bac7dc7158dbdae3c06eb6e3310a55dcb110c8a0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-boundary-fragments-and-the-original-colored-fk-variance-budget.md)。
+- [对应完整独审](https://github.com/TheorySwampland/ising-model/blob/bac7dc7158dbdae3c06eb6e3310a55dcb110c8a0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-boundary-fragments-and-the-original-colored-fk-variance-budget.md)。
   本次实际使用其 §1–4 的精确对象、法则及两复制矩检查，后面的完整根和选择
   权重检查仅为背景读取；不主张本次重审全部数学或 primary 祖先。
 

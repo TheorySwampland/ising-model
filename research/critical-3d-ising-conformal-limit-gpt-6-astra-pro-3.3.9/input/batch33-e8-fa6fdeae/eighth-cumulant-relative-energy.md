@@ -52,7 +52,7 @@ Define the symmetric observation tensors
 \]
 All sums use ordered occurrence labels and include every physical collision. The letter \(h\) in this manuscript denotes the scalar norm \(\|H\|\), not an external field.
 
-The earlier reviewed [SE50](exact/batch50-sixth-cumulant-relative-energy.checkpoint.md) supplies the original root identity and fixed-matching fourth bound. Its physical sixth-sign and sixth-energy arguments use H4Mon. With that explicit premise retained, the previously derived inputs are
+The earlier reviewed [SE50](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-11-2224/exact/batch50-sixth-cumulant-relative-energy.checkpoint.md) supplies the original root identity and fixed-matching fourth bound. Its physical sixth-sign and sixth-energy arguments use H4Mon. With that explicit premise retained, the previously derived inputs are
 \[
  a,P,H,Q\ge0\quad\hbox{entrywise},\qquad
  h^2\le(28\alpha^2+36\rho^2)T_0\le64\alpha^2T_0 .             \tag{E8-5}

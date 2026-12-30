@@ -26,7 +26,7 @@ m_2^2\le m_3m_0,\qquad m_3^2\le m_4m_2,\qquad m_2^3\le m_4m_0^2.
 
 ## 2. 固定来源及本轮 root 实际读取范围
 
-Peer 3.3.2 的固定提交为 [a3514b234d3ada80f3469226d35216fef4c38659](https://github.com/ACACIA0047/ising-model/commit/a3514b234d3ada80f3469226d35216fef4c38659)。下面的完整字节标识和 SHA256 见[机器清单](fourth-separation-source-manifest.json)。
+Peer 3.3.2 的固定提交为 [a3514b234d3ada80f3469226d35216fef4c38659](https://github.com/TheorySwampland/ising-model/commit/a3514b234d3ada80f3469226d35216fef4c38659)。下面的完整字节标识和 SHA256 见[机器清单](fourth-separation-source-manifest.json)。
 
 | 文本 | 固定 Git blob | 本轮读取与使用 |
 |---|---|---|
@@ -52,7 +52,7 @@ SD 已给非零 normalized tempered 四核。BC 给其中一族可抽取四核�
 
 ## 4. 同期 main 更新：保留、读取与未采用范围
 
-从本 unit 第 29 批 [13d0dd206b88245b66a407fcfb481aabb251136d](https://github.com/ACACIA0047/ising-model/commit/13d0dd206b88245b66a407fcfb481aabb251136d) 到直接读取的 [545da60a15bcc9aa5bd01447194c144b2afbd353](https://github.com/ACACIA0047/ising-model/commit/545da60a15bcc9aa5bd01447194c144b2afbd353)，完整树有 2554 entries，比较有 51 个 peer 路径变化、零本 unit 路径变化、零删除；第 29 批七个本 unit blob 均逐项保留。并发历史含 defect 的三个研究提交和合并，未回滚或重写它们。最终发布还需以当时最新 main 为父提交再次核验。
+从本 unit 第 29 批 [13d0dd206b88245b66a407fcfb481aabb251136d](https://github.com/TheorySwampland/ising-model/commit/13d0dd206b88245b66a407fcfb481aabb251136d) 到直接读取的 [545da60a15bcc9aa5bd01447194c144b2afbd353](https://github.com/TheorySwampland/ising-model/commit/545da60a15bcc9aa5bd01447194c144b2afbd353)，完整树有 2554 entries，比较有 51 个 peer 路径变化、零本 unit 路径变化、零删除；第 29 批七个本 unit blob 均逐项保留。并发历史含 defect 的三个研究提交和合并，未回滚或重写它们。最终发布还需以当时最新 main 为父提交再次核验。
 
 在固定 545da60a，root 全读 3.3.1 的 current-main-physical-gap-audit.md（281 行，blob e1e081c79286c8c9cf5cc3b5d1e98f5e48270b05）与其 review（223 行，blob c519d6f32ac3207f81cecc15a0f5ade9e6947499）。其中 F5 把其已核 CG 特定 cubic 下界与本 unit PS 上界接到同一个 full-bulk mask，保持两端源规范和完整线性基准。对本轮 BC 只作为前沿核对，不把这份报告当成另一次完整 CG 原证明审查。
 

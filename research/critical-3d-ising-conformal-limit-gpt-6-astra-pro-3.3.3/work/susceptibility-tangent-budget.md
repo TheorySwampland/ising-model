@@ -14,8 +14,8 @@ Both complete original-unit proofs were reread at commit 21bffd256553e5c1d07b0ba
 
 | Source | Exact Git blob | Used conclusion |
 |---|---|---|
-| [susceptibility-bound.md](https://github.com/ACACIA0047/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md) | 4e52753101323f8d104c95965d2e9829aebdff97 | Shell comparison, \(\chi_N\ge cN^{4/3}\), and positive-probe variance comparison |
-| [susceptibility-growth-refinement.md](https://github.com/ACACIA0047/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md) | 291f4e8547cb2201c2b0be9a8de993ea032d4d8b | Strict all-scale divergence (1); its own reference normalizer already satisfies \(b_a=o(a^{13/6})\) |
+| [susceptibility-bound.md](https://github.com/TheorySwampland/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md) | 4e52753101323f8d104c95965d2e9829aebdff97 | Shell comparison, \(\chi_N\ge cN^{4/3}\), and positive-probe variance comparison |
+| [susceptibility-growth-refinement.md](https://github.com/TheorySwampland/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md) | 291f4e8547cb2201c2b0be9a8de993ea032d4d8b | Strict all-scale divergence (1); its own reference normalizer already satisfies \(b_a=o(a^{13/6})\) |
 
 These are sums of the prescribed infinite-state covariance, not susceptibilities of changing finite-volume Gibbs laws. No near-critical uniform little-o statement is adopted.
 

@@ -1,7 +1,7 @@
 # 第十八批：固定微观范围的全部局域平面观测量
 
 研究负责人：Lacia。Unit：Ising 3.3.10。日期：2026-10-12 UTC。
-接续已发布的[第十七批 7ff512d8](https://github.com/ACACIA0047/ising-model/commit/7ff512d8cf5a69fa91b8282a1420848d311578e8)。
+接续已发布的[第十七批 7ff512d8](https://github.com/TheorySwampland/ising-model/commit/7ff512d8cf5a69fa91b8282a1420848d311578e8)。
 
 **本批把固定范围的平面探针响应上界扩展到任意局域自旋函数的有限和，
 包括混合次数、有符号系数和全部局域反项。** 原题要求的幂归一化与

@@ -256,7 +256,7 @@ Peres–Winkler 的确切主源是 arXiv:1112.0603v1。作者及 reviewer 的目
 
 ## 9. 上一实际提交与本批发布边界
 
-上一自然批 B45 已真实发布于 [059e033e](https://github.com/ACACIA0047/ising-model/commit/059e033ed4edc88ef60543e76cf798532231ace4)，实际父 d9ea249ca01a28459682bcc92ef90f91e955cb2f，本 unit 子树 40cdd0f9c92269b88ad7ce801191e75636ef397e。旧 publisher 的发布验证为 **2026-10-12 20:59:58 UTC**，本地精确镜像提交 fa30628a19af85ff839de0fe5fd9e76cb91f5530，未推送 scaffold 历史。
+上一自然批 B45 已真实发布于 [059e033e](https://github.com/TheorySwampland/ising-model/commit/059e033ed4edc88ef60543e76cf798532231ace4)，实际父 d9ea249ca01a28459682bcc92ef90f91e955cb2f，本 unit 子树 40cdd0f9c92269b88ad7ce801191e75636ef397e。旧 publisher 的发布验证为 **2026-10-12 20:59:58 UTC**，本地精确镜像提交 fa30628a19af85ff839de0fe5fd9e76cb91f5530，未推送 scaffold 历史。
 
 [actual receipt45](../msg/publication-batch-45.json) 已由本次整合者完整读完 282 LF，再核身份：14,835 字节，SHA-256 4ad5b1771c1b5d370374f2a0ed97d8de0a1ad1ddaee742a4314364160ae7bfa7，Git blob 82e4fc747869d65b4803434b7072ab208ec32cda。它是 B45 发布后实际生成，随本批保存，不在它所记录的 B45 中。
 

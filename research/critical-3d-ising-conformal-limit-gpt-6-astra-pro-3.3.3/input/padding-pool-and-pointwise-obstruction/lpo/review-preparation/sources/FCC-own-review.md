@@ -6,9 +6,9 @@
 
 **结论：PASS within stated scope。必改项 0，未解决阻塞 0，候选数学修补 0。** 本结论覆盖 FCC1–29、全部未编号论证、十组请求、实际原完成测度、同池信息字段、有限及 critical 通行、所有常数与限序。它不支付终端池四分量质量下界，不证明 native surplus，也不解决原题。
 
-被审主文是 [augmentation-certificate-decay-and-four-component-pool-response.md](received-fcc/augmentation-certificate-decay-and-four-component-pool-response.md)，**25,935 B / 301 LF / 0 CR**，SHA256 **87df3bba44528c8fd59e8b8869d4f9fbc03f65b89ef89d8d695c7d22407d0a1e**，Git blob **09b9d37763014f644685a5c5b5d214c4178e4ace**。作者 [fcc-freeze.json](received-fcc/fcc-freeze.json) 为 **11,501 B / 381 LF**，SHA256 **53636ec53ffc3f69f36a94a0dcc3fb69e4179a064afbf7c893de079918155723**，blob **2702fcf7de0bd10f079489655f1a0d9b6e730522**，绑定 41 件。
+被审主文是 augmentation-certificate-decay-and-four-component-pool-response.md，**25,935 B / 301 LF / 0 CR**，SHA256 **87df3bba44528c8fd59e8b8869d4f9fbc03f65b89ef89d8d695c7d22407d0a1e**，Git blob **09b9d37763014f644685a5c5b5d214c4178e4ace**。作者 fcc-freeze.json 为 **11,501 B / 381 LF**，SHA256 **53636ec53ffc3f69f36a94a0dcc3fb69e4179a064afbf7c893de079918155723**，blob **2702fcf7de0bd10f079489655f1a0d9b6e730522**，绑定 41 件。
 
-正式交付还包括单独冻结的 [来源澄清](received-clarification/selected-source-clarification.md)（23 LF，SHA256 **7704085f905bc8e82d0a4802ba68ee3f4e58bccde0b46094d79225128509aa84**）与 [MPC 作者实际接受](received-mpc-acceptance/selected-author-acceptance.md)（15 LF）。前者纠正 CFK review 的文字计数和 Gaussian 上界的定位；不改变任何数学公式。后者记录 MPC 已有那一个独立审查的接受；不增加 FCC 或 MPC 票。两包各自的 2 bound 和 freeze 均保留原字节。
+正式交付还包括单独冻结的 [来源澄清](../../../ppd/review-preparation/received-fcc-review/received-clarification/selected-source-clarification.md)（23 LF，SHA256 **7704085f905bc8e82d0a4802ba68ee3f4e58bccde0b46094d79225128509aa84**）与 [MPC 作者实际接受](../../../ppd/review-preparation/received-fcc-review/received-mpc-acceptance/selected-author-acceptance.md)（15 LF）。前者纠正 CFK review 的文字计数和 Gaussian 上界的定位；不改变任何数学公式。后者记录 MPC 已有那一个独立审查的接受；不增加 FCC 或 MPC 票。两包各自的 2 bound 和 freeze 均保留原字节。
 
 我的 FCC 旧来源准备于 **2026-10-12T02:01:36.891557+00:00** 冻结，39 bound，freeze SHA256 **81e6d22d32a7d1ee3a879156a16e67405258a77ed8751e71963079c3ae95239e**。其后 root 实际接受准备并正式交付候选，我才首次读 FCC 公式与正文。第一遍全读范围是 1–105、106–205、206–301；随后又回查了正文和控制性来源。正式消息和精确第一曝光的墙钟没有另作仪器记录；本目录创建、复制或作者更早冻结的时刻都不冒充该时刻。
 

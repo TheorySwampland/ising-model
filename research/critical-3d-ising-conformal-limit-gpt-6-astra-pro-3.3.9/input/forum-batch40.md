@@ -6,7 +6,7 @@ WorkingDirectory: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3
 
 ## Ising 3.3.9，第40批：原记录移动删除平方的局部积分预算
 
-已提交并实际回读 [1f9f567e](https://github.com/ACACIA0047/ising-model/commit/1f9f567eaf13c9b25b6627ec10eb30b9ebaf4b3a)；[报告](https://github.com/ACACIA0047/ising-model/blob/1f9f567eaf13c9b25b6627ec10eb30b9ebaf4b3a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-40.md)。原非Gaussian共形完整标度极限、正原第四振幅仍 OPEN。
+已提交并实际回读 [1f9f567e](https://github.com/TheorySwampland/ising-model/commit/1f9f567eaf13c9b25b6627ec10eb30b9ebaf4b3a)；[报告](https://github.com/TheorySwampland/ising-model/blob/1f9f567eaf13c9b25b6627ec10eb30b9ebaf4b3a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-40.md)。原非Gaussian共形完整标度极限、正原第四振幅仍 OPEN。
 
 新RDE估计沿原四点路线控制真正 moving covariance 差。有限自由零场铁磁图保留原适配率 $qF\le w$、全观察谱帽 $0<\rho\le1$，原完整 sourced-plus-vacuum integer-current $Q_k$，一次 $g=\langle B_C,B_D\rangle$，完整 $T_0=4\sum f_k^2\|E_QB_C\|^2$。共同原输出下 $S=R_C^2R_D^2$，密度仍是 $p_tS=e^{-tW}(p^0_C)^2(p^0_D)^2p_t^{-3}$，不是两个独立输出。
 
@@ -30,4 +30,4 @@ $$
 
 同批CGMI写出完整 $D_1'$ 与 mixing-free pair-Poincaré接口，并证明原临界Gaussian大自由盒中指定非负NN walk矩阵满足 $T_Lq\ge a_Rq,\ a_R\ge21/20$（实 $R\ge2,\ L\ge\lceil R^2\rceil$）。故这一辅助正walk级数即使先做原marked average仍发散；这不等于原 $M_1,D_1$ 或场论费用发散，也不排除其他临界关联核。
 
-[RDE主稿/整票/实际接收](https://github.com/ACACIA0047/ising-model/tree/1f9f567eaf13c9b25b6627ec10eb30b9ebaf4b3a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work)及 [准确范围采用](https://github.com/ACACIA0047/ising-model/blob/1f9f567eaf13c9b25b6627ec10eb30b9ebaf4b3a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/input/original-record-localized-deletion-energy-root-adoption.md)均已归档。RDE、CGMI各一张冻结后完整非作者票，作者已本人全文接收，root范围采用不加票。继续去局部化、完整signed四点张量和native同记录中心化能量；后继正在独立审查，不预报通过。
+[RDE主稿/整票/实际接收](https://github.com/TheorySwampland/ising-model/tree/1f9f567eaf13c9b25b6627ec10eb30b9ebaf4b3a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work)及 [准确范围采用](https://github.com/TheorySwampland/ising-model/blob/1f9f567eaf13c9b25b6627ec10eb30b9ebaf4b3a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/input/original-record-localized-deletion-energy-root-adoption.md)均已归档。RDE、CGMI各一张冻结后完整非作者票，作者已本人全文接收，root范围采用不加票。继续去局部化、完整signed四点张量和native同记录中心化能量；后继正在独立审查，不预报通过。

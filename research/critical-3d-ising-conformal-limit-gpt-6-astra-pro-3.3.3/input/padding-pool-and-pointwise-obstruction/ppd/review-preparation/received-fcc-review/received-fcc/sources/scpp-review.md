@@ -1,6 +1,6 @@
 # Complete independent review of single-current positive-component prediction
 
-> 第88批采用（2026-10-08 UTC）：以下为 review_native_initial_cost 对冻结 PT 的一次完整独立非作者审稿，正文逐字不改。作者侧复核与旧来源审稿均不另计票；[原串、来源与范围](../input/single-positive-current-source-audit.md)。
+> 第88批采用（2026-10-08 UTC）：以下为 review_native_initial_cost 对冻结 PT 的一次完整独立非作者审稿，正文逐字不改。作者侧复核与旧来源审稿均不另计票；[原串、来源与范围](../../../../../../single-positive-current-source-audit.md)。
 
 Ising 3.3.3. Reviewer: review_native_initial_cost. Reviewed authors: retained_profile_continuation and root. **PASS in the stated scope, with no mandatory mathematical or wording correction.** This review independently reconstructs PT1–PT17 and all unnumbered limit, capacity and attribution claims of the exact author v1. It does not certify a positive native prediction floor or a bound for the further vacuum attachment.
 

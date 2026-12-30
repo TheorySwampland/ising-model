@@ -4,7 +4,7 @@ Ising 3.3.4；RPC-v1 作者候选；2026-10-12 UTC。唯一新证明作者：`/r
 
 ## 1. 本稿实际推进的条件计算
 
-[BCR 主文][BCR]与[匹配完整审稿][BCR-R]已经证明：原两个 ordered priors、真实完成选择器和完整根内部整数必须留在同一个原概率中；固定完整根数据后，外部才是真实双真空。其 BCR24–25 将实际选择权重写成内部两 current 的无限整数和。
+BCR 主文与匹配完整审稿已经证明：原两个 ordered priors、真实完成选择器和完整根内部整数必须留在同一个原概率中；固定完整根数据后，外部才是真实双真空。其 BCR24–25 将实际选择权重写成内部两 current 的无限整数和。
 
 对 BCR3 明确指定的两个奇偶可测选择器，本稿把这个整数和进一步精确聚合为有限内部奇偶和。给定内部奇偶但尚未指定完整根时，double-even 边的 union 正支撑位独立；指定根为整个 D 后，必须以“正支撑连通覆盖 D”的可靠性重新加权。结果给出真实条件权重 Theta(D) 的精确分母、支持等价与带明确大小费用的下界。随后把下界放回 BCO 的实际固定割簇对积分，原根分布 P_K、原图算法、target prior 和原 lambda_B 均不改变。
 
@@ -220,7 +220,7 @@ BCR5 的完整字段条件化已经证明：对非负或有界的真实外部函
 \]
 这是旧 BCR factorization 的使用。原 j 不会在同一个 K 下另改外部 kernel；它通过 Theta 改变 K 的权重。此式没有把 Kscript 与 H_par 认作同一字段，没有宣称内部 eta 与 K 独立。外部 physical q、augmentation 和两份原 Gaussian records 均不重置。
 
-为保持实际目标，沿用 [BCO8、12][BCO] 的 cut 定义：对两个不同完整外部分量 C,C'，c_Omega(C,C') 是仅由未着色图决定、分离它们的完整分量有限顶点并集在 H=G\D 中的最小 cut 边数。计 H 中的边，不计跨回已删根的边。完整组件有限性、可测选择和真实外部 law 均归 BCO 的已审合同。设 D_partial(D,Omega) 为触及原根外边界的有限批完整分量，写
+为保持实际目标，沿用 BCO8、12 的 cut 定义：对两个不同完整外部分量 C,C'，c_Omega(C,C') 是仅由未着色图决定、分离它们的完整分量有限顶点并集在 H=G\D 中的最小 cut 边数。计 H 中的边，不计跨回已删根的边。完整组件有限性、可测选择和真实外部 law 均归 BCO 的已审合同。设 D_partial(D,Omega) 为触及原根外边界的有限批完整分量，写
 \[
  g_{R,t}(D)=\frac1{V_R}
  E_{\mathcal B_{G\setminus D}^{\Omega}}
@@ -292,7 +292,3 @@ RPC14–15 的 p_ee^{n_D-1} 是大小费用。K 几乎处处有限不意味着 n
 
 本候选尚无独审。原 attachment 选择下的尺度一致联合正质量、原 allocation kappa、native comparison、Binder floor、固定纯幂指数、唯一 full-mesh 非高斯 tempered 场、全部 Schwartz 混合矩、OS/clustering 及完整 Möbius/SCT 协变仍未解决。原题 **OPEN**。全程数学程序、枚举、模拟、CAS、formal checker、received-helper 代码体读取/执行/import、Git CLI、远端写入与旧冻结/同行修改均为零；仅自写文本与元数据工具。
 
-[BCR]: sources/BCR-main.md
-[BCR-R]: sources/BCR-review.md
-[BCO]: sources/BCO-main.md
-[BCO-R]: sources/BCO-review.md

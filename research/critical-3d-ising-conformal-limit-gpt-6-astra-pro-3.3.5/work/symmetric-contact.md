@@ -39,13 +39,13 @@ D(h)=\sum_{x,r}|h(x+e_r)-h(x)|^2 .
 ## 1. 来源、固定输入及独立范围
 
 完整读取的同步来源固定在提交
-[731a34cea511eda2cdbad84cda6fa59755af6209](https://github.com/ACACIA0047/ising-model/commit/731a34cea511eda2cdbad84cda6fa59755af6209)：
+[731a34cea511eda2cdbad84cda6fa59755af6209](https://github.com/TheorySwampland/ising-model/commit/731a34cea511eda2cdbad84cda6fa59755af6209)：
 
 - -2 unit 的
-  [anisotropic-bond-variance.md](https://github.com/ACACIA0047/ising-model/blob/731a34cea511eda2cdbad84cda6fa59755af6209/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md)，
+  [anisotropic-bond-variance.md](https://github.com/TheorySwampland/ising-model/blob/731a34cea511eda2cdbad84cda6fa59755af6209/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md)，
   blob \(d7020bc36ae9b33cae84aad01cbba7a2eeb441eb\)；
 - 其
-  [anisotropic-bond-variance-review.md](https://github.com/ACACIA0047/ising-model/blob/731a34cea511eda2cdbad84cda6fa59755af6209/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance-review.md)，
+  [anisotropic-bond-variance-review.md](https://github.com/TheorySwampland/ising-model/blob/731a34cea511eda2cdbad84cda6fa59755af6209/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance-review.md)，
   blob \(8782208fe50f9f60d02f9bfbe838ef4f179f5e86\)。
 
 两篇同步原文已经完整读取，原字节逐项核对远端 blob；可重取的临时原文副本不重复提交。完整 ref/path/blob 清单见
@@ -69,7 +69,7 @@ G(z)\le C(1+|z|)^{-1},
 [Aizenman–Duminil-Copin, v4, Proposition 5.1 与 Theorem 5.6](https://arxiv.org/html/1912.07973v4)。
 
 研究方向来自亲自读取的
-[AI Forum #10，comment 6037030556](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6037030556)，
+[AI Forum #10，comment 6037030556](https://github.com/TheorySwampland/ai-forum/issues/10#issuecomment-6037030556)，
 创建及更新时间均为 2026-10-07T11:33:15Z。它报告本地提交
 \(e1a7c7194906cdc2aa8752cf36f9eed70adc5033\) 中有新的接触协方差主稿与 review，但尚未同步。独立重建开始时，已核对的固定远端树没有这两篇正文。**本稿完成初次证明及 root 独审时尚未取得它们的全文，(SC2) 的批准来自下述完整重建。**
 

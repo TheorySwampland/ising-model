@@ -10,8 +10,8 @@
 
 | 3.3.3/work/ 路径 | Bytes | SHA256 | Git blob |
 | --- | ---: | --- | --- |
-| [full-mask-cubic-upper-budget.md](https://github.com/ACACIA0047/ising-model/blob/84cedfb2533e6e1cd77379dfbbae4afabcc02dd3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-cubic-upper-budget.md) | 20,201 | ac60d8c3aede45556cffbdf9bb8220de03368ec48bc4d7c3fb6b1077e912d4bd | 870dc3eb7f17766d8f3598a15075a69361208fdd |
-| [review-full-mask-cubic-upper-budget.md](https://github.com/ACACIA0047/ising-model/blob/84cedfb2533e6e1cd77379dfbbae4afabcc02dd3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-full-mask-cubic-upper-budget.md) | 18,523 | ecf2810e1ab2cf1823027480e26864372a8470c3680f18155165e7e820797cda | 3c181e85e2ed3bc8946b05532dbde0df1dcf44e4 |
+| [full-mask-cubic-upper-budget.md](https://github.com/TheorySwampland/ising-model/blob/84cedfb2533e6e1cd77379dfbbae4afabcc02dd3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-cubic-upper-budget.md) | 20,201 | ac60d8c3aede45556cffbdf9bb8220de03368ec48bc4d7c3fb6b1077e912d4bd | 870dc3eb7f17766d8f3598a15075a69361208fdd |
+| [review-full-mask-cubic-upper-budget.md](https://github.com/TheorySwampland/ising-model/blob/84cedfb2533e6e1cd77379dfbbae4afabcc02dd3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-full-mask-cubic-upper-budget.md) | 18,523 | ecf2810e1ab2cf1823027480e26864372a8470c3680f18155165e7e820797cda | 3c181e85e2ed3bc8946b05532dbde0df1dcf44e4 |
 
 发表文件与其声明的旧冻结作者稿、旧冻结 review 身份并非同一对象；本记录绑定上表实际取得的发表字节。review 的 PASS 标签不代替下述复算。
 

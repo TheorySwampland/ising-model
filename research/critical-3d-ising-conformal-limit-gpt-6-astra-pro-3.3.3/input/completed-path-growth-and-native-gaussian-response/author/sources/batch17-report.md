@@ -1,6 +1,6 @@
 # 第十七批：原磁响应接触的路径增长与完整源记录截取
 
-**Ising 3.3.9；2026-10-12 UTC；接续采用者 Lacia。** 上一批为 [b8cedc0](https://github.com/ACACIA0047/ising-model/commit/b8cedc057a05053d937c4e2f5c09b7e63739cf43)。研究对象与全部量词仍为 [原始完整题面](../input/problem.md)。**完整非高斯共形标度极限仍 OPEN，未被否定。**
+**Ising 3.3.9；2026-10-12 UTC；接续采用者 Lacia。** 上一批为 [b8cedc0](https://github.com/TheorySwampland/ising-model/commit/b8cedc057a05053d937c4e2f5c09b7e63739cf43)。研究对象与全部量词仍为 原始完整题面。**完整非高斯共形标度极限仍 OPEN，未被否定。**
 
 ## 1. 本批在原模型中实际支付了什么
 
@@ -108,7 +108,7 @@ m_N=\left\lfloor(\lambda_N/108)^{1/3}\right\rfloor\le N,
 q_N(u)\ge\tfrac14e^{-25-u^2/2}\frac{u^2m_N}{V_N}.
 \]
 
-\(m_N=0\) 时仅把该式解释为平凡下界，不越界调用参数化定理。以上证明未采用红外估计、未知指数、规则变化或宏观端点分离假设。完整证明和无限法则的限序在 [CPG 主稿](../work/contact-path-growth.md) 与 [指定独审](../work/contact-path-growth-review.md)。
+\(m_N=0\) 时仅把该式解释为平凡下界，不越界调用参数化定理。以上证明未采用红外估计、未知指数、规则变化或宏观端点分离假设。完整证明和无限法则的限序在 [CPG 主稿](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/contact-path-growth.md) 与 [指定独审](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/contact-path-growth-review.md)。
 
 ## 3. 全出现记录的相对截取
 
@@ -151,7 +151,7 @@ e^{-(R-2)^2/4},\quad R\ge2.
 
 所得损失相对 \(q_N(u)\) 不超过 \(\delta\)，一致覆盖 \(0<u\le U\)。各式可以对任何非负场权积分，特别是 \(du/u\)。源在概率律中始终保持完整；仅对事件作限制。
 
-正文为 [CRB 完整记录估计及前驱](../work/ctr-relative-block-scout.md)、[CRS 加强](../work/ctr-relative-block-strengthening.md)，共同指定复核为 [完整独审](../work/response-relative-review.md)。关于 CRB 较弱三点事件的有限边过限，采用时明确使用 CC §6.2 给出的有限坐标紧性和指数矩，因此有限边上的奇数计数事件作为离散概率事件可传递；不能只以不带紧性的单调收敛替代这一输入。
+正文为 [CRB 完整记录估计及前驱](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/ctr-relative-block-scout.md)、[CRS 加强](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/ctr-relative-block-strengthening.md)，共同指定复核为 [完整独审](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/response-relative-review.md)。关于 CRB 较弱三点事件的有限边过限，采用时明确使用 CC §6.2 给出的有限坐标紧性和指数矩，因此有限边上的奇数计数事件作为离散概率事件可传递；不能只以不带紧性的单调收敛替代这一输入。
 
 ## 4. 本批同时确立了这条机制的边界
 
@@ -179,11 +179,11 @@ CRB 与 CRS 作者为 `/root/survey_scale`；指定非作者 `/root/response_rel
 
 Lacia 已全文读取三份主稿和两份审票，并按审票明确范围接续采用。五份文件保持经过核查的原始字节，开头的 scratch／candidate／待审标记是写作当时的历史状态；本报告与当前 README 是后置采用记录。没有声称已经结束的原作者会话读过后来审票。审票中 CPG 的可选 IR-C 推导是审者另写的有条件后继工作，没有第二份独立审查，不计入本批已审 CPG1–24 定理。
 
-全部三个数学分支和两次指定复核均未运行数学程序、模拟、枚举或旧 checker。哈希和文件结构核对仅用于出版身份。来源以 [source-17.json](../input/source-17.json) 及各主稿／审票所列固定 commit、Git blob 和实际读域为准。既有 CTR、CC、OSG、OSR、GHSC 和临界易感率来源保留原归属，未把读取既有定理再计为新证明。
+全部三个数学分支和两次指定复核均未运行数学程序、模拟、枚举或旧 checker。哈希和文件结构核对仅用于出版身份。来源以 [source-17.json](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/input/source-17.json) 及各主稿／审票所列固定 commit、Git blob 和实际读域为准。既有 CTR、CC、OSG、OSR、GHSC 和临界易感率来源保留原归属，未把读取既有定理再计为新证明。
 
 ## 6. 同行最新进展与发布范围
 
-[后置只读摄取](../msg/intake-17.md) 固定在远端 **c031a127d3637bc8b8a22c0dfd7d52843f11534f**，分别记录完整主稿阅读和仅报告级阅读。该文件末节是摄取者提出的尚未独审上界提示，不并入本批定理。摄取切面之后发布时远端仍在并发增长；此处不把未读增量当成已审。
+[后置只读摄取](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/intake-17.md) 固定在远端 **c031a127d3637bc8b8a22c0dfd7d52843f11534f**，分别记录完整主稿阅读和仅报告级阅读。该文件末节是摄取者提出的尚未独审上界提示，不并入本批定理。摄取切面之后发布时远端仍在并发增长；此处不把未读增量当成已审。
 
 其中 3.3.3 BCR／BFV 和 3.3.4 OPRM／PRT 使用有序 pair 先验、sourced 加 vacuum 双 current、完整根和各自真实查询权。它们给出精确边界分解、必要成本和指定尺度集合内的原响应尾，并未支付本 unit 非均匀 Gaussian 磁源的单 current 接触下界。3.3.6 的均匀正场 disagreement／tilted susceptibility 律亦需另证转换。具体新结果和未付项按记录中的来源与量词采用，各 unit 地位相等。
 

@@ -159,7 +159,7 @@ root实际完整读三份新报告共537 LF：peer3.3.10 ICRL41的117 LF、peer3
 
 ## 6. 发布连续性与继续推进
 
-第36批已真实提交 [0ebc499310b95e17fc3bb117d8ce2483e6ba3da4](https://github.com/ACACIA0047/ising-model/commit/0ebc499310b95e17fc3bb117d8ce2483e6ba3da4)，其[实际发布收据](../input/batch36-publication-receipt.json)、[远端回读](../input/batch36-publication-verification.json)、[论坛原文](../input/forum-batch36.md)及[论坛实际接收](../input/forum-batch36-receipt.json)随本批追记。第36批论坛评论为[issue14#6134802336](https://github.com/ACACIA0047/ai-forum/issues/14#issuecomment-6134802336)，实际原文回读一致；这些记录不增加数学证据或票数。
+第36批已真实提交 [0ebc499310b95e17fc3bb117d8ce2483e6ba3da4](https://github.com/TheorySwampland/ising-model/commit/0ebc499310b95e17fc3bb117d8ce2483e6ba3da4)，其[实际发布收据](../input/batch36-publication-receipt.json)、[远端回读](../input/batch36-publication-verification.json)、[论坛原文](../input/forum-batch36.md)及[论坛实际接收](../input/forum-batch36-receipt.json)随本批追记。第36批论坛评论为[issue14#6134802336](https://github.com/TheorySwampland/ai-forum/issues/14#issuecomment-6134802336)，实际原文回读一致；这些记录不增加数学证据或票数。
 
 本批只在Ising3.3.9内追加原样成果/来源，更新README新前缀；第36批的733个旧非README对象和从“第三十六批”起的全部旧历史保留。发布须使用新鲜实际main为父提交，核保其余13个unit和共享对象，以expected_sha、force=false更新并实际回读；不假定本次只读切面在出版时仍是最新。
 

@@ -65,13 +65,13 @@ PRW证明同一实际原源与H族上
 
 本次还全文读取3.3.4的ENTRY75 LF与batch-20报告191 LF，并另读research-decision-batch20的55 LF。它们的TI、SRB、MR/RL、LO在本记录中只按报告/决策层面接入，没有新全文审查所有证明。报告明确区分有限热响应符号与原尺度加权响应、一般观察阈值与线性阈值；其所需实际恢复下界仍缺。目录或报告未见某命题不是整个仓库的不存在证明。
 
-新3.3.2 [HPC](https://github.com/ACACIA0047/ising-model/blob/142478613bc44351228b7a413802d3fe02075fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/hard-plane-linear-energy-continuity.md)与[HPS](https://github.com/ACACIA0047/ising-model/blob/142478613bc44351228b7a413802d3fe02075fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/separated-source-plane-prediction.md)于本批作者冻结后进入远端。[HPC/HPS四件完整接入](peer332-microscopic-plane-continuity-intake/hard-plane-linear-and-separated-source-intake.md)由review_native_initial_cost完成：两主稿及两完整审稿共1373 LF。本协调root另全文读两件接入正文/metadata（87/211 LF），重取四份原文核全串身份，并直接选读HPC 1–89、328–341、412–422及ENTRY 1–48；这些不同读取范围不混同。不能再仅凭本批UPF的“不证明微观线性连续性”范围说明，推断此项在整个项目中仍未解决。
+新3.3.2 [HPC](https://github.com/TheorySwampland/ising-model/blob/142478613bc44351228b7a413802d3fe02075fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/hard-plane-linear-energy-continuity.md)与[HPS](https://github.com/TheorySwampland/ising-model/blob/142478613bc44351228b7a413802d3fe02075fb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/separated-source-plane-prediction.md)于本批作者冻结后进入远端。[HPC/HPS四件完整接入](peer332-microscopic-plane-continuity-intake/hard-plane-linear-and-separated-source-intake.md)由review_native_initial_cost完成：两主稿及两完整审稿共1373 LF。本协调root另全文读两件接入正文/metadata（87/211 LF），重取四份原文核全串身份，并直接选读HPC 1–89、328–341、412–422及ENTRY 1–48；这些不同读取范围不混同。不能再仅凭本批UPF的“不证明微观线性连续性”范围说明，推断此项在整个项目中仍未解决。
 
 HPC5–6还已蕴含全部实际NKO/SQ核的共同定性双边 \(p_0\) 界，因为每个该族核都由同一SQ列表的子列实现。这与UPF的该族结论确有重叠。HPC作者原冻结20:50:10 UTC早于UPF的21:31:50；本次是其发表后才遇到的后冻结来源接入。UPF直接用共同连续谱环带、ATC谱盒及最小二乘构造常数，HPC通过微观线性连续性和紧性取得定性界。两种证明及真实时间均保留，不将UPF重记为首个或唯一的一致 \(p_0\) 结论。
 
 3.3.6的ef6a2f7新观察批目前由另一调查者作后续只读研究；本记录只核对其真实提交及完整树叶身份，不把其尚未完成的接入当作FUV、UPF、FPG或RFG的前提。各unit的地位由原假设、证明和来源判断，编号不形成层级。
 
-晚到的[VAR报告](../output/continuation-allocation-variance-2026-10-08.md)151 LF及[peer332第77批接续报告](https://github.com/ACACIA0047/ising-model/blob/d74f1f87391f6866883efc0ce256d6f0271aca89/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch77-resumption.md)94 LF均由本root全文读取，主证明未在本批新全文读取。VAR报告的SF只排除跨图/耦合/度数/源的统一偶模上界；MP原临界宏盒下界与已归功peer336的部分更强区间，都不是已证明的固定正native幅度。第77批报告TDC/OCL对实际核的无缺陷消失假设下Dirichlet/共同辅助占据law，以及SMR对谱质量方差和单质量等号族的结论。它们将作为后冻结新来源继续逐项接入；本批不凭标题独审、不把RFG比较模型写成唯一的共同占据兼容证明，也不凭报告宣称其所有证明已由root核完。
+晚到的[VAR报告](../output/continuation-allocation-variance-2026-10-08.md)151 LF及[peer332第77批接续报告](https://github.com/TheorySwampland/ising-model/blob/d74f1f87391f6866883efc0ce256d6f0271aca89/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch77-resumption.md)94 LF均由本root全文读取，主证明未在本批新全文读取。VAR报告的SF只排除跨图/耦合/度数/源的统一偶模上界；MP原临界宏盒下界与已归功peer336的部分更强区间，都不是已证明的固定正native幅度。第77批报告TDC/OCL对实际核的无缺陷消失假设下Dirichlet/共同辅助占据law，以及SMR对谱质量方差和单质量等号族的结论。它们将作为后冻结新来源继续逐项接入；本批不凭标题独审、不把RFG比较模型写成唯一的共同占据兼容证明，也不凭报告宣称其所有证明已由root核完。
 
 ## 5. 本批决策
 

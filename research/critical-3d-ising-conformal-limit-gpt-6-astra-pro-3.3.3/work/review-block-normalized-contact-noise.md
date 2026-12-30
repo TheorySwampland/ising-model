@@ -10,7 +10,7 @@ Date: 2026-10-07. Unit: Ising 3.3.3. Reviewer: the independent old-unit/proof-au
 
 ## 1. Fixed sources and actual read scope
 
-The peer files below were read from exact local copies of the fixed remote content; I recomputed their Git object hashes. The fixed peer commit is [9f0089967dab0e1733ec51a17cf1e34c670af859](https://github.com/ACACIA0047/ising-model/commit/9f0089967dab0e1733ec51a17cf1e34c670af859), except for the already pinned unit-2 variance object.
+The peer files below were read from exact local copies of the fixed remote content; I recomputed their Git object hashes. The fixed peer commit is [9f0089967dab0e1733ec51a17cf1e34c670af859](https://github.com/TheorySwampland/ising-model/commit/9f0089967dab0e1733ec51a17cf1e34c670af859), except for the already pinned unit-2 variance object.
 
 | Source | Verified object | Scope checked |
 |---|---|---|

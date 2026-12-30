@@ -48,7 +48,7 @@ g_*(M)=\min_{\substack{a,b\in\Lambda_M\\a\ne b}}G(a-b).
 \tag{3}
 \]
 
-The already proved [source-normalized-return-flux.md](source-normalized-return-flux.md), (13)–(15), gives
+The already proved source-normalized-return-flux.md, (13)–(15), gives
 
 \[
 \frac{\rho_M(N)}{g_*(M)}
@@ -237,7 +237,7 @@ G^{\Lambda_R}_\beta(a,x)G^{\Lambda_R}_\beta(u,y)
 \tag{13}
 \]
 
-Coincident marks cause no problem; the inequality includes those cases. For example, it is also the zero-field three-port instance of Theorem 2 in [exact-singleton-product-transport.md](exact-singleton-product-transport.md), after subtracting \(G_\beta^{\Lambda_R}(a,u)G_\beta^{\Lambda_R}(x,y)\).
+Coincident marks cause no problem; the inequality includes those cases. For example, it is also the zero-field three-port instance of Theorem 2 in [exact-singleton-product-transport.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md), after subtracting \(G_\beta^{\Lambda_R}(a,u)G_\beta^{\Lambda_R}(x,y)\).
 
 GKS bounds every factor by its critical full-space counterpart. Apply Cauchy–Schwarz to the oriented-edge sum in (13). Each vertex has at most six neighbors, and the translates \(\Lambda_R-a\) and \(\Lambda_R-u\) lie in \(\Lambda_{2R}\). Consequently,
 

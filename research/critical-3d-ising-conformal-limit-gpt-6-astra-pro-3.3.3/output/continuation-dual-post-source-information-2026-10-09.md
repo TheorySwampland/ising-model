@@ -19,7 +19,7 @@ c_R=3-2\delta_R,\qquad t=\tanh\beta_c,\quad b_t=\log(1/t).
 \]
 局部 payment 和有限固定尺度的结论不需要 \(\delta_R\to0\)。末端统一对数义务使用同一个 H envelope family 上的 \(\delta_R\to0\)，不把不同来源的好尺度取未经证明的交集。H 是原未删格点二点函数的既有上界，未被强加到每个随机剩余图。
 
-P35 的固定原稿与完整审稿见[主稿](https://github.com/ACACIA0047/ising-model/blob/b9057f247df0f5710b1020c1c8bf2b73db043c0a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-determinant-retention.md)、[审稿](https://github.com/ACACIA0047/ising-model/blob/b9057f247df0f5710b1020c1c8bf2b73db043c0a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p35-source-determinant-retention.md)。原 TPC/TSD 的 actual-law、UI、priority stopping 和 normalization 分别保留自身已发表证明。
+P35 的固定原稿与完整审稿见[主稿](https://github.com/TheorySwampland/ising-model/blob/b9057f247df0f5710b1020c1c8bf2b73db043c0a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-determinant-retention.md)、[审稿](https://github.com/TheorySwampland/ising-model/blob/b9057f247df0f5710b1020c1c8bf2b73db043c0a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p35-source-determinant-retention.md)。原 TPC/TSD 的 actual-law、UI、priority stopping 和 normalization 分别保留自身已发表证明。
 
 ## 2. 同一个原观察和正确的概率律
 

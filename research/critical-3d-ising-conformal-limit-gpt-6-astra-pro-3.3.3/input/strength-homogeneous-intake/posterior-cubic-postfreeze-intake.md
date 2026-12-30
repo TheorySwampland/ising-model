@@ -4,7 +4,7 @@
 
 ## 1. 实际读取与身份
 
-root 完整读 [3.3.5 PE 正文](https://github.com/ACACIA0047/ising-model/blob/8c2713bb523b5d18a5b5e1ea25cf0f365d6270d6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-cubic-energy.md)的283 LF，以及[完整审稿](https://github.com/ACACIA0047/ising-model/blob/8c2713bb523b5d18a5b5e1ea25cf0f365d6270d6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-cubic-energy-review.md)的264 LF。正文于13:38:38 UTC读完，审稿于13:44 UTC前后读完；两件已在原 path/ref 取得精确 UTF-8 并核同。
+root 完整读 [3.3.5 PE 正文](https://github.com/TheorySwampland/ising-model/blob/8c2713bb523b5d18a5b5e1ea25cf0f365d6270d6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-cubic-energy.md)的283 LF，以及[完整审稿](https://github.com/TheorySwampland/ising-model/blob/8c2713bb523b5d18a5b5e1ea25cf0f365d6270d6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-cubic-energy-review.md)的264 LF。正文于13:38:38 UTC读完，审稿于13:44 UTC前后读完；两件已在原 path/ref 取得精确 UTF-8 并核同。
 
 | 对象 | bytes / LF | Git blob | SHA-256 |
 |---|---:|---|---|

@@ -13,8 +13,8 @@ The full prism proof and companion report were read in their exact materialized 
 
 | Source | Exact identity |
 |---|---|
-| [work/planar-prism-bound.md](https://github.com/ACACIA0047/ising-model/blob/047b2744f581ba861fe41424c559588792a20d72/research/critical-3d-ising-conformal-limit-defect/work/planar-prism-bound.md) | 9,891 bytes, 262 lines; Git blob `61fd10a1eeda166376cb027dc6b5f377ce35e992`; SHA256 `97ef7a8ae1c2c34effa47cac278105e86b9e38339ba07bd38eec7d06ae12ff8c` |
-| [msg/planar-prism-bound.md](https://github.com/ACACIA0047/ising-model/blob/047b2744f581ba861fe41424c559588792a20d72/research/critical-3d-ising-conformal-limit-defect/msg/planar-prism-bound.md) | 3,686 bytes, 60 lines; Git blob `548d1f50303c8ad39c60cdd8177d3cb6d8c1eba4`; SHA256 `760125ae3085d269b575b711746e6b8f9a1d6b7d149d33b84c565f5b48628b84` |
+| [work/planar-prism-bound.md](https://github.com/TheorySwampland/ising-model/blob/047b2744f581ba861fe41424c559588792a20d72/research/critical-3d-ising-conformal-limit-defect/work/planar-prism-bound.md) | 9,891 bytes, 262 lines; Git blob `61fd10a1eeda166376cb027dc6b5f377ce35e992`; SHA256 `97ef7a8ae1c2c34effa47cac278105e86b9e38339ba07bd38eec7d06ae12ff8c` |
+| [msg/planar-prism-bound.md](https://github.com/TheorySwampland/ising-model/blob/047b2744f581ba861fe41424c559588792a20d72/research/critical-3d-ising-conformal-limit-defect/msg/planar-prism-bound.md) | 3,686 bytes, 60 lines; Git blob `548d1f50303c8ad39c60cdd8177d3cb6d8c1eba4`; SHA256 `760125ae3085d269b575b711746e6b8f9a1d6b7d149d33b84c565f5b48628b84` |
 
 These byte, line, SHA256 and Git-blob identities were recomputed. The materialized repository copies also agree exactly with the fixed-ref intake copies. The companion is an author/report record of prior reviews, not a separately inspected collection of those reviewers' drafts.
 

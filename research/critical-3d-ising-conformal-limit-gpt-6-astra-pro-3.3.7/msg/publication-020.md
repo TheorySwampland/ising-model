@@ -5,7 +5,7 @@ Unit **Ising 3.3.7**; root / Lacia. This record was created only after the actua
 ## Observed publication identity
 
 - Repository: ACACIA0047/ising-model; branch: main.
-- Commit: **cfca31fec54b809cc01e42a511132955586356fa**, [actual commit](https://github.com/ACACIA0047/ising-model/commit/cfca31fec54b809cc01e42a511132955586356fa).
+- Commit: **cfca31fec54b809cc01e42a511132955586356fa**, [actual commit](https://github.com/TheorySwampland/ising-model/commit/cfca31fec54b809cc01e42a511132955586356fa).
 - Actual parent: **6e8d611d948f763d39df4cc336813ea020f6e668**.
 - Git committer date: **2026-10-12T15:56:13Z**.
 - Clock observed after the successful comparisons: **2026-10-12 15:56:56 UTC**.

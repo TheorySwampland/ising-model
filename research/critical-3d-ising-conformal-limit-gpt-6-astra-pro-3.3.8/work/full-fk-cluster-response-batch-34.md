@@ -516,13 +516,13 @@ show that the new lower quantity has positive original average.
   subsequent deductions, not changes to BP33's frozen premises.
 - [MB32](mesoscopic-history-buffer-batch-32.md), MB2--4: the actual
   source/history law, endpoint inclusion and prior hit bound.
-  [SP](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md)
+  [SP](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md)
   gives the underlying proper-history conventions and actual
   SP/HS visit inequality before its optional M0-normalized use.
 - [PB18](pinned-prefix-budget-batch-18.md), PB25--31: the same
   all-real Gaussian source, actual spectral input and FH29.
 - The separately read
-  [P67 collective boundary manuscript](https://github.com/ACACIA0047/ising-model/blob/bbe91a15e2cef7d7dc3643922538419f075dacd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bounded-boundary-spin-probes-and-actual-hit-mass.md)
+  [P67 collective boundary manuscript](https://github.com/TheorySwampland/ising-model/blob/bbe91a15e2cef7d7dc3643922538419f075dacd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bounded-boundary-spin-probes-and-actual-hit-mass.md)
   concerns a lower boundary-probe certificate in its actual
   two-replica CFK completion and original cut experiment. Its
   law and selector are not substituted for the ordinary FK law

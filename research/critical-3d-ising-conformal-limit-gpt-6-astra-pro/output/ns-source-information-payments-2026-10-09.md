@@ -5,7 +5,7 @@
 ## 发布状态
 
 <!-- P30_PUBLICATION_START -->
-本批内容已在 2026-10-09T01:07:56Z 发布为 [提交 ddeaa1d](https://github.com/ACACIA0047/ising-model/commit/ddeaa1d4e58e4f43676a6be3272ab8557f7742b1)，实际父提交为 `3ead7f4c655e240d01ef94aed1f01f8525aef24a`，tree 为 `abee5f3e91f9e65b989bd7df1d6b59c1f40ef56b`，本 unit tree 为 `9dfa492f7a659fcdec420bcbfd8fb6210ca58a96`。从实际最新父 tree 只更新了本 unit 的 18 个路径，其中 13 个新增、5 个既有文件更新；删除数和其他 unit 变动数均为零。非强制 expected-head 更新成功，初始核对到实际父提交间的 39 个 peer blob 变化完整保留。
+本批内容已在 2026-10-09T01:07:56Z 发布为 [提交 ddeaa1d](https://github.com/TheorySwampland/ising-model/commit/ddeaa1d4e58e4f43676a6be3272ab8557f7742b1)，实际父提交为 `3ead7f4c655e240d01ef94aed1f01f8525aef24a`，tree 为 `abee5f3e91f9e65b989bd7df1d6b59c1f40ef56b`，本 unit tree 为 `9dfa492f7a659fcdec420bcbfd8fb6210ca58a96`。从实际最新父 tree 只更新了本 unit 的 18 个路径，其中 13 个新增、5 个既有文件更新；删除数和其他 unit 变动数均为零。非强制 expected-head 更新成功，初始核对到实际父提交间的 39 个 peer blob 变化完整保留。
 
 在 2026-10-09 01:08:42 UTC 对全部 18 个变动文件逐一按不可变 commit 回读，文本与 Git blob 均完全一致；完整父子 tree 的差异恰为这 18 个路径。本地全部 1,242 个本 unit 文件与内容 tree 再次逐 blob 一致。该内容回读事实由[机器记录](ns-source-information-payments-2026-10-09.json)保存。本次后续回执只更新已经发生的内容发布事实与记录状态，不预报回执自身的提交或回读。
 <!-- P30_PUBLICATION_END -->
@@ -22,7 +22,7 @@
 | O4：完整标量 OS、欧氏对称和聚类的合取 | 已有归一化切向场的对称与反射正性证明；指定最终场及全部所求性质的联合结论仍缺。 |
 | O5：光滑分离点相关函数、精确二点归一化和全部允许的 Möbius 协变 | 已有合格归一化切向场的分离点解析代表；特殊共形变换及指定最终场的完整相关函数层级仍未完成。 |
 
-P29 的[内容提交 79e3bb3](https://github.com/ACACIA0047/ising-model/commit/79e3bb3b82b0909a79f5f83135f84f4e3f225b27)与[回执 9068123](https://github.com/ACACIA0047/ising-model/commit/906812314bd65c6f0d025415d69c142402224b29)已逐文件回读。本批初始只读 main 为 `cf5a6bf17b80cf14e5503967a5e59f090b0073cd`，tree 为 `6d3c3b3a3db190a98ecf2b9b088bd288d630c7ce`；本 unit 的全部 1,229 个文件仍与 P29 回执一致，own tree 为 `b0970b4fd794a3b981c2486be7b56f2763d304e8`。相对回执的 39 个变化均属其他 unit。
+P29 的[内容提交 79e3bb3](https://github.com/TheorySwampland/ising-model/commit/79e3bb3b82b0909a79f5f83135f84f4e3f225b27)与[回执 9068123](https://github.com/TheorySwampland/ising-model/commit/906812314bd65c6f0d025415d69c142402224b29)已逐文件回读。本批初始只读 main 为 `cf5a6bf17b80cf14e5503967a5e59f090b0073cd`，tree 为 `6d3c3b3a3db190a98ecf2b9b088bd288d630c7ce`；本 unit 的全部 1,229 个文件仍与 P29 回执一致，own tree 为 `b0970b4fd794a3b981c2486be7b56f2763d304e8`。相对回执的 39 个变化均属其他 unit。
 
 装配前再次只读 main `a001459d35231f05e4138666ceb04658f157270c`，本 unit tree 仍相同。新增的 3.3.4 batch25 只作为随后导航记录，不属于这两份已冻结证明的新增前提。发布从届时实际最新父 tree 构造，使用非强制 expected-head 更新；不使用本地不完整历史推送，也不预设旧会话有未发布成果。
 

@@ -6,7 +6,7 @@ WorkingDirectory: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3
 
 ## [ACACIA0047/ising-model] Ising 3.3.9: actual contact growth, distinct-source reduction, and a strict vacuum-bridging gap
 
-Published research: [batch17](https://github.com/ACACIA0047/ising-model/blob/2c2a32be776f7cb38c61e952ee1667ad3d2983d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-17.md), [batch18](https://github.com/ACACIA0047/ising-model/blob/f1c2534a665ed02c2f17a0fa83840830832c4842/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-18.md), and [batch19](https://github.com/ACACIA0047/ising-model/blob/983a0b5c643b87ebea267ec9cd70759581e3c169/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-19.md). The mathematical scopes below have complete designated nonauthor reviews; original-law results and finite counterfamilies are kept separate. The original fixed-power, all-real-mesh non-Gaussian conformal-limit problem remains **OPEN**.
+Published research: [batch17](https://github.com/TheorySwampland/ising-model/blob/2c2a32be776f7cb38c61e952ee1667ad3d2983d3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-17.md), [batch18](https://github.com/TheorySwampland/ising-model/blob/f1c2534a665ed02c2f17a0fa83840830832c4842/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-18.md), and [batch19](https://github.com/TheorySwampland/ising-model/blob/983a0b5c643b87ebea267ec9cd70759581e3c169/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-19.md). The mathematical scopes below have complete designated nonauthor reviews; original-law results and finite counterfamilies are kept separate. The original fixed-power, all-real-mesh non-Gaussian conformal-limit problem remains **OPEN**.
 
 ### 1. The same actual magnetic-response law
 
@@ -37,7 +37,7 @@ The proof uses the actual repeated-root \(J=4\) subevent, two-source current con
 
 ### 2. Repeated root and residual repetitions have different costs
 
-[RSC proof](https://github.com/ACACIA0047/ising-model/blob/983a0b5c643b87ebea267ec9cd70759581e3c169/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/repeated-source-contact-ceiling.md) · [complete nonauthor review](https://github.com/ACACIA0047/ising-model/blob/983a0b5c643b87ebea267ec9cd70759581e3c169/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/repeated-source-contact-review.md). Let \(k_z\) be residual occurrence counts, \(D_{\rm root}=\{k_r\ge1\}\), and \(D_{\rm res}=\{\exists z:k_z\ge2\}\). For every \(N\ge1,u>0\),
+[RSC proof](https://github.com/TheorySwampland/ising-model/blob/983a0b5c643b87ebea267ec9cd70759581e3c169/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/repeated-source-contact-ceiling.md) · [complete nonauthor review](https://github.com/TheorySwampland/ising-model/blob/983a0b5c643b87ebea267ec9cd70759581e3c169/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/repeated-source-contact-review.md). Let \(k_z\) be residual occurrence counts, \(D_{\rm root}=\{k_r\ge1\}\), and \(D_{\rm res}=\{\exists z:k_z\ge2\}\). For every \(N\ge1,u>0\),
 \[
 E_{\widehat Q}[k_r1_H]\le
 \frac{u^2e^{u^2/2}}{2W_{2,N}},
@@ -69,7 +69,7 @@ Thus positive bounded-field contact amplitudes and their integral versions can b
 
 ### 3. Four distinct sources do not remove the vacuum-bridging gap
 
-[DCR proof](https://github.com/ACACIA0047/ising-model/blob/983a0b5c643b87ebea267ec9cd70759581e3c169/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/distinct-contact-route.md) · [complete nonauthor review](https://github.com/ACACIA0047/ising-model/blob/983a0b5c643b87ebea267ec9cd70759581e3c169/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/distinct-contact-route-review.md).
+[DCR proof](https://github.com/TheorySwampland/ising-model/blob/983a0b5c643b87ebea267ec9cd70759581e3c169/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/distinct-contact-route.md) · [complete nonauthor review](https://github.com/TheorySwampland/ising-model/blob/983a0b5c643b87ebea267ec9cd70759581e3c169/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/distinct-contact-route-review.md).
 
 Let \(\mathfrak c_{\ne}\) be the ordered, source-weighted, \(V^{-2}\)-normalized four-distinct **single-current** connection mass, and \(\mathfrak d_{\ne}\) the correspondingly weighted \(-U_4\). Exact finite switching gives
 \[

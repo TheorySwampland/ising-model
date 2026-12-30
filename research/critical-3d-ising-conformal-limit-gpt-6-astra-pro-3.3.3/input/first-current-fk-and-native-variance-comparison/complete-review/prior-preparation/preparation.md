@@ -47,13 +47,13 @@ CGP published218删去唯一导航LF3–4，仅在内存中重建出 review所�
 
 原 law 保留两个完整有序 prior：generating pair及独立 target pair均按 \(\pi_w(a,b)=w_aw_bG(a,b)/V\)。四个 physical labels含碰撞，只有边界取对称差。第一 current有generating source，第二是真vacuum；原 NS 固定规则、实际两色整数答案、prospective proper-\(T\) 和其后的 ordinary future 均不改。
 
-在早期 prefix，真实第二 residual source不能因其核在 likelihood比里相消而置空。proper-\(T\)不读取将目标分开的下一答案；ordinary completion则按原法继续到nominal sources消失。共同proper密度只在共同观察域成立，不能拿其值重置实际后续law。[本人旧 IH／OC 理解](prior-own/ssg-preparation.md)，[LH](received-rpf/sources/lh-main.md)。
+在早期 prefix，真实第二 residual source不能因其核在 likelihood比里相消而置空。proper-\(T\)不读取将目标分开的下一答案；ordinary completion则按原法继续到nominal sources消失。共同proper密度只在共同观察域成立，不能拿其值重置实际后续law。[本人旧 IH／OC 理解](../../review-preparation/prior-own/ssg-preparation.md)，[LH](../late-rpf-review/received-rpf/sources/lh-main.md)。
 
 实际 completion权为沿已回答路径的非负decrement之和；predictable TV补偿式只在其可测范围内成立。任意 terminal函数或后续限制必须留在真实原回答和普通未来中。CD9–14的 \(j\le\min(\xi,\Lambda)\) 依赖原live pre-query cap及下降minimum product；任意未来限制继承原 \(P\) 下的非负上界，但只有明确 \(\mathcal F_T\)-可测的完成密度才可直接放入proper-\(Q\)换测度式。旧v1正是在这个范围得到必改，v2已经澄清。
 
 Ordinary parity record给出exposed core \(A\)、全部queried edges \(F\)、保留zero-query endpoints和isolates的全池 \(E=A\cup V(F)\)。外侧double-even queried edges的**真实**两色positive-padding，在coarse parity conditioning下为独立Bernoulli \(p_{\rm pad}=\tanh^2J\)，独立于deleted graph \(H=G\setminus F\) 上两份真vacuum remainder。给定完整整数答案后这些bits已知；再抽新bits或对任意当前依赖选择保留独立性，均非旧合同。
 
-SP／NPF用原source及原 \(V\) 给fresh-\(H\) prediction／hitting budget，包括全池isolates与原padding覆盖。\(j\le B\) 时可在原完成法下加权，不能据此把fresh spins换成实际 \(K_G(z_1+z_2+m_1+m_2)\) 的selected physical spins。后者保留已查positive support、原graph augmentation及全部source bias。[SP](received-rpf/sources/sp-main.md)，[NPF](prior-source-reuse/npf-main.md)。
+SP／NPF用原source及原 \(V\) 给fresh-\(H\) prediction／hitting budget，包括全池isolates与原padding覆盖。\(j\le B\) 时可在原完成法下加权，不能据此把fresh spins换成实际 \(K_G(z_1+z_2+m_1+m_2)\) 的selected physical spins。后者保留已查positive support、原graph augmentation及全部source bias。[SP](../late-rpf-review/received-rpf/sources/sp-main.md)，[NPF](../../review-preparation/prior-source-reuse/npf-main.md)。
 
 ## 4. HV 的 ordinary FK law 与历史完成
 
@@ -109,7 +109,7 @@ LPO保留固定policy首vertex／首edge和重复physical target slots，在原�
 
 ## 8. GM、原pool质量与旧矩合同保留的分母
 
-GM6固定 \(a,b,i,j\) 的身份保留原 \(G(a,b)\) 分母与完整complement loss的外部平方。Diagonal \(i=j\) 含两相同左项；physical collisions不删除。IIC的relative-root／固定observer Gaussian质量结论属于另一个source与limit层，不是直接给actual ordinary pool一个免费二阶界。[本人精读GM6记录](prior-own/ppd-preparation.md)。
+GM6固定 \(a,b,i,j\) 的身份保留原 \(G(a,b)\) 分母与完整complement loss的外部平方。Diagonal \(i=j\) 含两相同左项；physical collisions不删除。IIC的relative-root／固定observer Gaussian质量结论属于另一个source与limit层，不是直接给actual ordinary pool一个免费二阶界。[本人精读GM6记录](../../review-preparation/prior-own/ppd-preparation.md)。
 
 PPD全文及本人完整审查已在本任务前完成。它使用原parity-conditioned真实padding、fixed-source GM6与实际mixed物理矩，\(W_E=0\)有零约定，full-pool Gaussian统计按原profile归一。原 \(j\)、actual \(\mathbb P\)、true \(K_G\) 均不改。其显式certificate衰减、whole mixed-response余项界及MPC／MGC的density成本并不证明positive selected response或native surplus。
 

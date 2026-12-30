@@ -655,11 +655,11 @@ The three directly adopted owned sources are:
   as new direct reads in this batch.
 
 There is an existing parallel source for the fresh-star mechanism. Unit
-3.3.10's [MCD manuscript at immutable pin d9ea249ca01a28459682bcc92ef90f91e955cb2f](https://github.com/ACACIA0047/ising-model/blob/d9ea249ca01a28459682bcc92ef90f91e955cb2f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/matching-certificate-decay.md)
+3.3.10's [MCD manuscript at immutable pin d9ea249ca01a28459682bcc92ef90f91e955cb2f](https://github.com/TheorySwampland/ising-model/blob/d9ea249ca01a28459682bcc92ef90f91e955cb2f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/matching-certificate-decay.md)
 contains the same sequential conditional finite-energy and Laplace argument
 in MCD17--MCD19, followed in MCD20 by actual-vacuum odd-singleton counting.
 Its complete main288 and
-[review135 at the same pin](https://github.com/ACACIA0047/ising-model/blob/d9ea249ca01a28459682bcc92ef90f91e955cb2f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch30-matching-certificate-decay-review.md)
+[review135 at the same pin](https://github.com/TheorySwampland/ising-model/blob/d9ea249ca01a28459682bcc92ef90f91e955cb2f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch30-matching-certificate-decay-review.md)
 were newly read from exact saved immutable copies for this reconstruction.
 Their computed blobs were respectively
 `f85340acad4ebf91fbdb71777301c64b0db878b1` and

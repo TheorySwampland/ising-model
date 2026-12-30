@@ -128,7 +128,7 @@ marked odd-component scope; current peer commit metadata was inspected.
 This is a bounded comparison, not a repository-wide priority claim.
 
 Batch104 was actually published at
-[80f8b2a6](https://github.com/ACACIA0047/ising-model/commit/80f8b2a6910cee83768b037f71f87714a4e875ee):
+[80f8b2a6](https://github.com/TheorySwampland/ising-model/commit/80f8b2a6910cee83768b037f71f87714a4e875ee):
 all eight intended file blobs matched, every undeclared own file and all
 thirteen peer units were preserved, and both complete main/review pairs
 were fetched at that actual commit and matched byte for byte.

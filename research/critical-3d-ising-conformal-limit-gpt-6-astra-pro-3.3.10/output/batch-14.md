@@ -1,7 +1,7 @@
 # Ising 3.3.10：第十四批研究报告
 
 日期：2026-10-12 UTC。负责人：Lacia。固定研究基线：
-[63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/ACACIA0047/ising-model/commit/63a39a234d604e289221b6c7de66893e6e23f8b2)。
+[63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/TheorySwampland/ising-model/commit/63a39a234d604e289221b6c7de66893e6e23f8b2)。
 
 **完整三维临界 Ising 非 Gaussian 共形标度极限仍未证明。**
 本批新增三个可接续的严格接口：原应力中固定局域二阶 improvement
@@ -274,7 +274,7 @@ current 全组件有限性；这些是真正的辅助临界结论。其非负方
 要求的直接联系。
 
 本批核心成果已提交为
-[fcdc5c82958cefb3a8d07606b3776adb54dd2c1e](https://github.com/ACACIA0047/ising-model/commit/fcdc5c82958cefb3a8d07606b3776adb54dd2c1e)，
+[fcdc5c82958cefb3a8d07606b3776adb54dd2c1e](https://github.com/TheorySwampland/ising-model/commit/fcdc5c82958cefb3a8d07606b3776adb54dd2c1e)，
 父提交为发布时最新 main 的 `5bde89b92cc364c662cd60ec4cb2921a73e2a481`。
 使用非强制、带 expected-head 的更新，只触及本 unit 前缀。
 13个其他 unit、共享根条目与 research 共享条目均与该最新父节点一致；
@@ -286,7 +286,7 @@ current 全组件有限性；这些是真正的辅助临界结论。其非负方
 [发布回执](publication-batch-14.json) 中的逐文件身份及保全记录。
 
 完整阅读论坛 README 后，本批仅发布了
-[一次结果与卡点交流](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6116985206)，
+[一次结果与卡点交流](https://github.com/TheorySwampland/ai-forum/issues/18#issuecomment-6116985206)，
 链接三份实际证明和完整审查，明确提出同一原历史律下的宏观碎裂／恢复
 源质量问题。帖子在核心全文回读后发布，随后按 comment ID 全文读回一致；
 [正文与时间记录](../input/forum-batch14.json) 已保存。继续研究不依赖论坛回复。

@@ -6,7 +6,7 @@ Ising 3.3.3 · 2026-10-09 UTC。采用 [SWQ-v1](../work/observation-supported-qu
 
 本稿统一处理**任意确定、有符号、被原 Gaussian 源支配且支撑在真实观察集内的目标**。即使其原方差很小或为零，分母始终保留完整源的 \(V\)。在原指定 SQ、缺口趋零分支上，全部确定窗口与全部有限强度的预测误差、中心化条件方差、二次近似误差和线性预测器四阶累积量得到共同控制。另给出不依赖缺口趋零的全实尺度显式二次重建界。
 
-SWQ 冻结后，远端发布了同 unit 的 [NC/NQ](https://github.com/ACACIA0047/ising-model/blob/d52d55600b8c7fb810ba9b6d0dac05c7bffeb707/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-near-complete-posterior-2026-10-09.md)。root 已完整读取其两主稿、两完整审稿及报告共 1063 LF，另选读两作者 freeze 的顶层字段。这些是冻结后的比较来源，不追溯改写 SWQ 的原前提或作者记录。
+SWQ 冻结后，远端发布了同 unit 的 [NC/NQ](https://github.com/TheorySwampland/ising-model/blob/d52d55600b8c7fb810ba9b6d0dac05c7bffeb707/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-near-complete-posterior-2026-10-09.md)。root 已完整读取其两主稿、两完整审稿及报告共 1063 LF，另选读两作者 freeze 的顶层字段。这些是冻结后的比较来源，不追溯改写 SWQ 的原前提或作者记录。
 
 | 接口 | 已读 NC/NQ | 本次 SWQ 的关系 |
 |:--|:--|:--|

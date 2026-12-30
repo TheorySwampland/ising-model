@@ -4,7 +4,7 @@
 
 ## 1. Actual commit and immutable trees
 
-- Published commit: [fb22c4ebe822a3ba4c148fbdf56de3b2516a333e](https://github.com/ACACIA0047/ising-model/commit/fb22c4ebe822a3ba4c148fbdf56de3b2516a333e).
+- Published commit: [fb22c4ebe822a3ba4c148fbdf56de3b2516a333e](https://github.com/TheorySwampland/ising-model/commit/fb22c4ebe822a3ba4c148fbdf56de3b2516a333e).
 - Sole actual parent: **f2185fdc71a2ebb7d1b090a8c61c32f231047a50**.
 - Root tree: **abbf29cfbe8571198931765764d3ddbee44a474b**.
 - Research tree: **d624483705b0deed59572f26fdedf5cd2b32dce1**.

@@ -5,7 +5,7 @@
 ## 发布状态
 
 <!-- P31_PUBLICATION_START -->
-本批内容已在 2026-10-09T01:28:32Z 发布为 [提交 b30254c](https://github.com/ACACIA0047/ising-model/commit/b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9)，实际父提交为 `b3248ee0bafd21ddac8af4540888d661ff58d9bd`，tree 为 `9e6564fb10e018b73b90f17b88705840a6631f0d`，本 unit tree 为 `6dbb2b7c9814b7effbf27666d2872a02729864ec`。从实际最新父 tree 只更新了本 unit 的 18 个路径，其中 13 个新增、5 个既有文件更新；删除数和其他 unit 变动数均为零。非强制 expected-head 更新成功，初始核对到实际父提交间的 37 个 peer blob 变化完整保留。
+本批内容已在 2026-10-09T01:28:32Z 发布为 [提交 b30254c](https://github.com/TheorySwampland/ising-model/commit/b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9)，实际父提交为 `b3248ee0bafd21ddac8af4540888d661ff58d9bd`，tree 为 `9e6564fb10e018b73b90f17b88705840a6631f0d`，本 unit tree 为 `6dbb2b7c9814b7effbf27666d2872a02729864ec`。从实际最新父 tree 只更新了本 unit 的 18 个路径，其中 13 个新增、5 个既有文件更新；删除数和其他 unit 变动数均为零。非强制 expected-head 更新成功，初始核对到实际父提交间的 37 个 peer blob 变化完整保留。
 
 在 2026-10-09 01:35:05 UTC 对全部 18 个变动文件逐一按不可变 commit 回读，文本与 Git blob 均完全一致；完整父子 tree 的差异恰为这 18 个路径。本地全部 1,255 个本 unit 文件与内容 tree 再次逐 blob 一致。该内容回读事实由[机器记录](ns-crossing-core-information-2026-10-09.json)保存。本次后续回执只更新已经发生的内容发布事实与记录状态，不预报回执自身的提交或回读。
 <!-- P31_PUBLICATION_END -->
@@ -14,7 +14,7 @@
 
 [原始题面](../input/problem.md)要求固定三维临界最近邻模型，用同一个固定纯幂和正幅度得到沿全部实数细网格的唯一实温和场及所有 Schwartz 混合矩，并同时证明非高斯性、完整 OS 与聚类、光滑分离点相关函数和包含特殊共形变换的完整协变。[研究计划](../input/research-plan.json)继续将这些分别记为 O1–O5。本批只推进 O3 的原 NS 信息路线；既有归一化切向场、条件推论及必要指数限制仍不足以完成该联合命题。
 
-P30 的[内容 ddeaa1d](https://github.com/ACACIA0047/ising-model/commit/ddeaa1d4e58e4f43676a6be3272ab8557f7742b1)与[回执 64e28ba](https://github.com/ACACIA0047/ising-model/commit/64e28baf0c56d2c56039a506192f3edc57d2a3a2)均已发布并逐文件回读。本批初始只读 main 恰为该回执，tree 为 `ab87f253e52ea94f8c899535559aa4026790f30c`，本 unit tree 为 `c4aa591d78cbbd04f7ba710b492605501f275ee1`；全部 1,242 个本 unit 文件完全匹配，没有预设任何未发布旧会话成果。
+P30 的[内容 ddeaa1d](https://github.com/TheorySwampland/ising-model/commit/ddeaa1d4e58e4f43676a6be3272ab8557f7742b1)与[回执 64e28ba](https://github.com/TheorySwampland/ising-model/commit/64e28baf0c56d2c56039a506192f3edc57d2a3a2)均已发布并逐文件回读。本批初始只读 main 恰为该回执，tree 为 `ab87f253e52ea94f8c899535559aa4026790f30c`，本 unit tree 为 `c4aa591d78cbbd04f7ba710b492605501f275ee1`；全部 1,242 个本 unit 文件完全匹配，没有预设任何未发布旧会话成果。
 
 [十三 unit 地图](../work/continuation-frontier-p26-2026-10-08.md)和 [P30 有界更新导航](../input/peer-audits/p30-bounded-peer-intake.md.txt)继续提供平等地位的成果与缺口判断。本批只新增两份直接相关 peer 全文的精确采用：固定 `866213b` 的似然屏障 LB，以及固定 `a001459` 的附件放大 RB。各自有限机制被完整阅读、重构并保留署名；未重读的祖先和下界定理没有随引用自动采用。其他 unit 始终只读。
 

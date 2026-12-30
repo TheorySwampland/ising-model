@@ -1,6 +1,6 @@
 # Log-free fourth moments for actual linear predictors
 
-Publication navigation: [LFR batch report](../output/continuation-log-free-predictor-moments-2026-10-09.md) · [complete nonauthor review](review-log-free-fourth-moments-and-near-critical-windows.md) · [four exact frozen originals](../input/log-free-predictor-intake/frozen-manuscripts.json). Only this navigation was added; frozen author text and historical status remain unchanged.
+Publication navigation: [LFR batch report](../../../../output/continuation-log-free-predictor-moments-2026-10-09.md) · [complete nonauthor review](../../../../work/review-log-free-fourth-moments-and-near-critical-windows.md) · [four exact frozen originals](../../../log-free-predictor-intake/frozen-manuscripts.json). Only this navigation was added; frozen author text and historical status remain unchanged.
 
 Ising 3.3.3. LFR author version 1, 2026-10-09 UTC. Sole new-proof author: retained_profile_continuation. This is an author manuscript pending complete independent nonauthor review. Existing author and review objects are unchanged.
 

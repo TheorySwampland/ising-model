@@ -410,10 +410,10 @@ normalization, or the complete conformal hierarchy.
 
 ## Sources in this continuation
 
-* [LHC, batch 103](https://github.com/ACACIA0047/ising-model/blob/4af10b00ac22092d1e9f75960ca2123916ded156/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-energy-heating-continuation.md): the fixed signed spin likelihood theorem and its declared critical energy-collapse inputs.
-* [GLH, batch 104](https://github.com/ACACIA0047/ising-model/blob/80f8b2a6910cee83768b037f71f87714a4e875ee/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-local-energy-heating-window.md): the actual growing window and fixed-order parameter costs.
-* [FM, batch 104](https://github.com/ACACIA0047/ising-model/blob/80f8b2a6910cee83768b037f71f87714a4e875ee/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/physical-fk-source-mass-separation.md): the original critical physical FK and double-current mass estimates used in CT21--CT22.
-* [Unit 3.3.6, current/FK completion](https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md): F4 and F15--F23, the finite physical augmentation, finite-edge construction and summable marks.
+* [LHC, batch 103](https://github.com/TheorySwampland/ising-model/blob/4af10b00ac22092d1e9f75960ca2123916ded156/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-energy-heating-continuation.md): the fixed signed spin likelihood theorem and its declared critical energy-collapse inputs.
+* [GLH, batch 104](https://github.com/TheorySwampland/ising-model/blob/80f8b2a6910cee83768b037f71f87714a4e875ee/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-local-energy-heating-window.md): the actual growing window and fixed-order parameter costs.
+* [FM, batch 104](https://github.com/TheorySwampland/ising-model/blob/80f8b2a6910cee83768b037f71f87714a4e875ee/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/physical-fk-source-mass-separation.md): the original critical physical FK and double-current mass estimates used in CT21--CT22.
+* [Unit 3.3.6, current/FK completion](https://github.com/TheorySwampland/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md): F4 and F15--F23, the finite physical augmentation, finite-edge construction and summable marks.
 
 These sources are adopted only at the explicit scope stated above and in
 the independent review. Their external and earlier proof dependencies are

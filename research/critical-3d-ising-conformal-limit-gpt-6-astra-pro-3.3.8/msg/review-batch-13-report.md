@@ -232,7 +232,7 @@ CR 主稿中“before discarding the positive part”的词组已由共同作者
 ## 8. 十四个 unit 的固定快照和来源范围
 
 报告所有“当前”明确固定在
-[main f6a7a55e](https://github.com/ACACIA0047/ising-model/commit/f6a7a55ef8675b83486f9123b1b1ed530279616f)。
+[main f6a7a55e](https://github.com/TheorySwampland/ising-model/commit/f6a7a55ef8675b83486f9123b1b1ed530279616f)。
 与 B12 receipt 比较的十四个目录中八个变化、六个不变；source ledger 的
 目录身份与 concurrent-intake 相符。300-file compare 只作为受限差异输出，
 没有被说成完整文件比较。全目录身份盘点也没有被说成全部历史证明的复核。

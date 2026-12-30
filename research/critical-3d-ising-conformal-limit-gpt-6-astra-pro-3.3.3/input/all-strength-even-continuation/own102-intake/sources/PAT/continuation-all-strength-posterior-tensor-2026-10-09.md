@@ -1,12 +1,12 @@
 # 第102批：实际后验四阶张量的全有限强度控制
 
-2026-10-09 UTC，**Ising 3.3.3**。接续第101批实际提交 [ed22ecde](https://github.com/ACACIA0047/ising-model/commit/ed22ecdeca7b5bc0ad36ad5cde4c2b12efe612e0)。本批采用 [PAT 完整正文](../work/posterior-appell-transfer-and-all-strength-tensors.md)和[完整非作者审查](../work/review-posterior-appell-transfer-and-all-strength-tensors.md)，审查结论 PASS、零必修。它将原实际后验四阶张量的消失从第100批的小强度区间推进到每个固定有限强度区间；完整 bulk 记录另有大强度尾控制。**原始非高斯共形全标度极限仍 OPEN。**
+2026-10-09 UTC，**Ising 3.3.3**。接续第101批实际提交 [ed22ecde](https://github.com/TheorySwampland/ising-model/commit/ed22ecdeca7b5bc0ad36ad5cde4c2b12efe612e0)。本批采用 [PAT 完整正文](../../../../../work/posterior-appell-transfer-and-all-strength-tensors.md)和[完整非作者审查](../../../../../work/review-posterior-appell-transfer-and-all-strength-tensors.md)，审查结论 PASS、零必修。它将原实际后验四阶张量的消失从第100批的小强度区间推进到每个固定有限强度区间；完整 bulk 记录另有大强度尾控制。**原始非高斯共形全标度极限仍 OPEN。**
 
 这里控制的是同一真实输出法则下、整个有序三指标四阶累积量张量的平方范数。它没有把绝对趋零升级为初始 \(J_3\) 的线性相对界，也没有证明所假设的 Binder 缺陷趋零分支存在。
 
 ## 1. 原题、实验与精确结论
 
-[完整题面](../input/problem.md)仍要求原临界零场自由最近邻 Ising 模型、固定 \(1/2<\Delta_\sigma<1\)、固定非零纯幂归一化，在全部实 mesh 上收敛为唯一非零温和随机场及全部 Schwartz 混合矩，并同时满足非 Gaussian 性、指定 OS／聚类、分离点光滑核与完整可容许 Möbius／SCT 协变。本批不替换这些联合量词。
+完整题面仍要求原临界零场自由最近邻 Ising 模型、固定 \(1/2<\Delta_\sigma<1\)、固定非零纯幂归一化，在全部实 mesh 上收敛为唯一非零温和随机场及全部 Schwartz 混合矩，并同时满足非 Gaussian 性、指定 OS／聚类、分离点光滑核与完整可容许 Möbius／SCT 协变。本批不替换这些联合量词。
 
 保持原完整 Gaussian 源与归一化
 \[
@@ -188,7 +188,7 @@ PFT 已解决完整张量存在与小强度预算；本批解决其任意固定�
 - 实际 native/current 费用的上界或正捕获下界。
 - 任意部分窗口上的全强度一致趋零。
 
-同期同 unit 的 [RG／BS／RH 报告](https://github.com/ACACIA0047/ising-model/blob/483e944cbb64f1b2b912c506ec8faacc7e53479d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-gaussian-interface-2026-10-09.md)已经区分 quotient 与 raw，并给出采用 PFT 的中心化 Hessian 接口。Root 完整读该报告202 LF，只按报告范围记录；它不是 PAT 的隐藏前提，也不凭报告给全部 RH 证明增加审稿票。后续可按其精确接口继续接入本批结果。
+同期同 unit 的 [RG／BS／RH 报告](https://github.com/TheorySwampland/ising-model/blob/483e944cbb64f1b2b912c506ec8faacc7e53479d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-gaussian-interface-2026-10-09.md)已经区分 quotient 与 raw，并给出采用 PFT 的中心化 Hessian 接口。Root 完整读该报告202 LF，只按报告范围记录；它不是 PAT 的隐藏前提，也不凭报告给全部 RH 证明增加审稿票。后续可按其精确接口继续接入本批结果。
 
 ## 7. 作者、独审、来源与实际发布
 
@@ -196,10 +196,10 @@ PAT 新作者是 retained_profile_continuation。完整非作者审查由 native
 
 作者两件原串为260／324 LF，实际冻结回读完成于02:25:58 UTC。独审主稿287 LF的完整语义回读完成于02:43:07；两审件整串再次核同于02:46:35，971 LF元数据的完整语义回读于02:46:53完成。Root 随后完整读入作者与审者四件共1842 LF；没有把他人的全文阅读转记为自己的来源阅读。
 
-[四件精确原串](../input/all-strength-posterior-tensor-intake/frozen-manuscripts.json)保留每一个旧字符；规范正文只在 H1 后新增两 LF 导航，整个逆操作与全部 display 逐字一致。[来源账本](../input/all-strength-posterior-tensor-intake/source-identities.json)和[采用审计](../input/all-strength-posterior-tensor-source-audit.md)区分作者、审者、root 的完整／选读与复用。
+[四件精确原串](../../../../all-strength-posterior-tensor-intake/frozen-manuscripts.json)保留每一个旧字符；规范正文只在 H1 后新增两 LF 导航，整个逆操作与全部 display 逐字一致。[来源账本](../../../../all-strength-posterior-tensor-intake/source-identities.json)和[采用审计](../../../../all-strength-posterior-tensor-source-audit.md)区分作者、审者、root 的完整／选读与复用。
 
 Native 本轮完整读 UT、PFT、PF 三对主稿与独审及 PM 报告共1869 LF；PM 主稿1–225／857与审稿1–122／332为选读。作者自己的新读／复用范围另列。Root 新读 UT296 LF，UT 完整审稿本轮只有实际取回与身份核对，不冒称本轮全读；PFT 的共同作者阅读与既有独审保留原范围。Root 与审者各自亲开 [DSS v3](https://arxiv.org/html/2107.09243v3) 核对有限设置、外场／pin 含义、Theorem 1.1、Corollary 1.3及非单调性警示，不冒称整篇归纳证明重审。采用版本以2022年的 v3 banner 为准，不以 HTML 生成日期改变定理版本。
 
 准备基线是第101批实际已验证的 ed22ecde／真树 ecf0cb6b37ad712cd8edd2dc30bb46ec80f3dcc5（7980条，无截断）。仅本 unit 的11个明确路径改变，其中三个导航是纯插入；所有同行、同 unit 并发数学稿、来源档案和旧导航字节保留。最终依新鲜实际父树、非强制 expected_sha 和完整 immutable 回读确定实际发布事实，不在本报告预填成功。
 
-[第101批实际回执](../input/publication-batch101.json)记录已经发生的17文件、1502531字节完整回读，以及真正父提交与完整树。当前批次只有成功后才生成自己的后续回执。数学工作仍按原模型的明确缺口继续推进。
+[第101批实际回执](../../../../publication-batch101.json)记录已经发生的17文件、1502531字节完整回读，以及真正父提交与完整树。当前批次只有成功后才生成自己的后续回执。数学工作仍按原模型的明确缺口继续推进。

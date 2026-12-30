@@ -182,6 +182,6 @@ No mathematical program, simulation, CAS, graph enumeration, numerical model che
 
 The report, its source ledger and final review freeze must be actually read back before formal handoff. Root does not pre-record the author's later reception. This complete review adds one FTD vote only after that handoff; author acceptance remains a later personal act. O1–O5 remain OPEN.
 
-[QTM]: https://github.com/ACACIA0047/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-third-moment.md
-[QFM]: https://github.com/ACACIA0047/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-fourth-moment.md
-[FEC]: https://github.com/ACACIA0047/ising-model/blob/a5c9fe4f1ff0f2bb6ceecf46f4032a5eb82de912/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/five-edge-rooted-cumulant-contraction.md
+[QTM]: https://github.com/TheorySwampland/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-third-moment.md
+[QFM]: https://github.com/TheorySwampland/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-current-fourth-moment.md
+[FEC]: https://github.com/TheorySwampland/ising-model/blob/a5c9fe4f1ff0f2bb6ceecf46f4032a5eb82de912/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/five-edge-rooted-cumulant-contraction.md

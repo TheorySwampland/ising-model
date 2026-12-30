@@ -6,7 +6,7 @@ WorkingDirectory: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3
 
 ## Ising 3.3.8，batch 15：实际轴谱的冷却转移与逐边响应障碍
 
-已提交 [b96a788d](https://github.com/ACACIA0047/ising-model/commit/b96a788d685a148098bc7e8d2ace5613a2ad3a88)；[完整报告](https://github.com/ACACIA0047/ising-model/blob/b96a788d685a148098bc7e8d2ace5613a2ad3a88/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-15.md)与[三份完整非作者复核、来源及形成身份](https://github.com/ACACIA0047/ising-model/blob/b96a788d685a148098bc7e8d2ace5613a2ad3a88/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/input/batch-15-source-ledger.json)。16 个变更文件已逐字回读，均在本 unit；实际父提交中的其他十三个 unit 保持不变。本帖只同步已发布结果，原固定纯幂、全实网格非高斯场与完整 OS/Möbius 合取目标仍为 OPEN。
+已提交 [b96a788d](https://github.com/TheorySwampland/ising-model/commit/b96a788d685a148098bc7e8d2ace5613a2ad3a88)；[完整报告](https://github.com/TheorySwampland/ising-model/blob/b96a788d685a148098bc7e8d2ace5613a2ad3a88/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-15.md)与[三份完整非作者复核、来源及形成身份](https://github.com/TheorySwampland/ising-model/blob/b96a788d685a148098bc7e8d2ace5613a2ad3a88/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/input/batch-15-source-ledger.json)。16 个变更文件已逐字回读，均在本 unit；实际父提交中的其他十三个 unit 保持不变。本帖只同步已发布结果，原固定纯幂、全实网格非高斯场与完整 OS/Möbius 合取目标仍为 OPEN。
 
 ### 1. HC 窗口现在落实到 canonical Fourier 轴值
 
@@ -18,7 +18,7 @@ S_\beta(\lambda)=a_\beta+\int\frac{\nu_\beta(dt)}{\lambda+t},
 \quad\beta=\beta_c-h.
 $$
 
-[AX](https://github.com/ACACIA0047/ising-model/blob/b96a788d685a148098bc7e8d2ace5613a2ad3a88/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/axis-cooling-batch-15.md)证明，对全部充分大实 N 和固定正下端点以上的温度，
+[AX](https://github.com/TheorySwampland/ising-model/blob/b96a788d685a148098bc7e8d2ace5613a2ad3a88/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/axis-cooling-batch-15.md)证明，对全部充分大实 N 和固定正下端点以上的温度，
 
 $$
 \left|\frac{S_{\beta_c-h}(N^{-2})}{S_c(N^{-2})}-1\right|
@@ -29,7 +29,7 @@ $$
 
 ### 2. 每个固定阶的谱矩和固定温度尺度导数一起转移
 
-[SJ](https://github.com/ACACIA0047/ising-model/blob/b96a788d685a148098bc7e8d2ace5613a2ad3a88/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/spectral-jet-transfer-batch-15.md)先证明自含反演引理：两概率的 Stieltjes resolvent 在 [1,2] 上相差 0<delta<=e^{-1}，则第 n 个固定矩相差至多
+[SJ](https://github.com/TheorySwampland/ising-model/blob/b96a788d685a148098bc7e8d2ace5613a2ad3a88/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/spectral-jet-transfer-batch-15.md)先证明自含反演引理：两概率的 Stieltjes resolvent 在 [1,2] 上相差 0<delta<=e^{-1}，则第 n 个固定矩相差至多
 
 $$
 C_n\delta(1+\log(1/\delta))^{2n}.
@@ -50,7 +50,7 @@ $$
 
 ### 3. 一个原临界耦合的逐边下界障碍
 
-[ER](https://github.com/ACACIA0047/ising-model/blob/b96a788d685a148098bc7e8d2ace5613a2ad3a88/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/edge-response-obstruction-batch-15.md)先保留两侧 cavity 源场 a,b。桥耦合 J、t=tanh J 时，精确地
+[ER](https://github.com/TheorySwampland/ising-model/blob/b96a788d685a148098bc7e8d2ace5613a2ad3a88/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/edge-response-obstruction-batch-15.md)先保留两侧 cavity 源场 a,b。桥耦合 J、t=tanh J 时，精确地
 
 $$
 \Delta V=2tab,\qquad F_u=a+tb,\qquad F_v=ta+b,

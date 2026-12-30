@@ -75,7 +75,7 @@ q(N)\,[\chi_{4N}+NH_{4N}]\ge c_0
 \tag{6}
 \]
 
-The fixed factor \(\beta_c^{-1}\) is absorbed into \(c_0>0\). The statement and critical quantifier are preserved in the [archived primary source](../../critical-3d-ising-conformal-limit/input/arxiv/2404.05700v2/source/mainv3.tex). By the shell bound in (5), \(\chi_{4N}\le CNH_{4N}\), so
+The fixed factor \(\beta_c^{-1}\) is absorbed into \(c_0>0\). The statement and critical quantifier are preserved in the [archived primary source](../../critical-3d-ising-conformal-limit/input/arxiv/2404.05700v2/README.md). By the shell bound in (5), \(\chi_{4N}\le CNH_{4N}\), so
 
 \[
 \boxed{q(N)NH_{4N}\ge c_1>0}

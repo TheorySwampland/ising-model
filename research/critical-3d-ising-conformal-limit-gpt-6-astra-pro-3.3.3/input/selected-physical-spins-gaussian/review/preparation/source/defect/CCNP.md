@@ -263,7 +263,7 @@ The complete original deficit has the actual absolutely convergent decomposition
 \tag{17}
 \]
 
-The finite formula is the [exact cluster decomposition](colored-cluster-domain-control.md), equation (18). Here its full sum is identified in the actual critical law. The terms may have either sign.
+The finite formula is the exact cluster decomposition, equation (18). Here its full sum is identified in the actual critical law. The terms may have either sign.
 
 More strongly, the signed measures on \((\mathbf x,S)\) in (17) converge in total variation from their finite-volume counterparts. To see this, use (15) and the partner indicator \(\mathbf1_{\{x_4\in C_{x_3}^-\}}\), then multiply by the bounded score \(1-\mathbf1_{\{x_4\in C_{x_3}^-\}}/q_{34,\Lambda}\) and project onto \((\mathbf x,C_{x_1}^+)\). The constants \(q_{34,\Lambda}\) converge to \(q_{34,c}>0\). This proves convergence uniformly over all cluster-sector selections at this fixed source scale.
 
@@ -275,7 +275,7 @@ Since the signed score is uniformly bounded at fixed scale, the signed contribut
 
 ## Whole source-cluster complexity
 
-Use the previously proved [sparse-defect cluster sum](sparse-defect-cluster-sum.md). For a nonempty finite connected ambient induced set \(S\), put
+Use the previously proved sparse-defect cluster sum. For a nonempty finite connected ambient induced set \(S\), put
 
 \[
 n=|S|-1,\qquad
@@ -352,14 +352,14 @@ The source scale and its finite profiles are fixed throughout the total-variatio
 
 Finite energy was proved for the plus-bond marginal after integrating the constrained allocation and minus bonds. It was not assumed for the full joint variables, and Burton–Keane was not applied to the union of the two colors. The no-percolation argument used the connection upper bound before deriving the exact infinite connection identity.
 
-The total-variation identification does not restore FKG for source-only conditioning or for mixtures over fixed cluster sets. The existing [source-conditioned obstruction](../msg/source-conditioned-color-obstruction.md) remains intact. The gain is nonpercolation, tightness, an actual infinite source-conditioned cluster decomposition, and applicability of the sparse estimate to the whole cluster. A positive macroscopic deficit still requires additional control of the deletion-minus-rung compensation in the original cluster interface.
+The total-variation identification does not restore FKG for source-only conditioning or for mixtures over fixed cluster sets. The existing [source-conditioned obstruction](../../../../../../../critical-3d-ising-conformal-limit-defect/msg/source-conditioned-color-obstruction.md) remains intact. The gain is nonpercolation, tightness, an actual infinite source-conditioned cluster decomposition, and applicability of the sparse estimate to the whole cluster. A positive macroscopic deficit still requires additional control of the deletion-minus-rung compensation in the original cluster interface.
 
-The subsequent [positive exploration theorem](source-cluster-exploration-drift.md) constructs a bounded \(\mathcal H\) in this actual source law with \(\delta_c/2\le\mathbb E_c^{12,+}\mathcal H/q_{34,c}\le\delta_c\). Its restriction to the whole high induced-defect cluster sector retains one half of the actual deficit up to the stated exponentially small relative error. That positive certificate is distinct from the sector's signed contribution in (17). A positive macroscopic gap still requires the stated lower bound on the average of \(d_t/\alpha_t\) under the query law; the original profiles, normalizers, and fixed-source-first limit remain unchanged.
+The subsequent positive exploration theorem constructs a bounded \(\mathcal H\) in this actual source law with \(\delta_c/2\le\mathbb E_c^{12,+}\mathcal H/q_{34,c}\le\delta_c\). Its restriction to the whole high induced-defect cluster sector retains one half of the actual deficit up to the stated exponentially small relative error. That positive certificate is distinct from the sector's signed contribution in (17). A positive macroscopic gap still requires the stated lower bound on the average of \(d_t/\alpha_t\) under the query law; the original profiles, normalizers, and fixed-source-first limit remain unchanged.
 
 ## Source and review
 
-This full proof was transferred from [the research source](../msg/colored-cluster-nonpercolation.md). Its mathematical content, equation labels, and proof scope are preserved.
+This full proof was transferred from [the research source](../../../../../../../critical-3d-ising-conformal-limit-defect/msg/colored-cluster-nonpercolation.md). Its mathematical content, equation labels, and proof scope are preserved.
 
 The research lead proposed the finite-energy/nonpercolation direction and the explicit insertion map. The coordinating contributor independently reconstructed the map constants and supplied the root-cluster total-variation and whole-source-sector argument. The author checked the complete finite-energy map, the component count and preimage bound, and developed the joint-cluster and signed-measure passage. A separate contributor verified the primary Burton–Keane statement and its bond scope and independently checked the no-percolation and total-variation route. These are contributor checks.
 
-The completed [nonparticipant source review](../msg/colored-cluster-nonpercolation-review.md) accepts equations (1)–(21), including (21a), after the introductory total-variation scope clarification. The completed [canonical correspondence and pointer audit](../msg/colored-cluster-nonpercolation-review.md#canonical-correspondence-and-pointer-addendum) also accepts the canonical transfer and the final transcript-budget pointer.
+The completed [nonparticipant source review](../../../../../../../critical-3d-ising-conformal-limit-defect/msg/colored-cluster-nonpercolation-review.md) accepts equations (1)–(21), including (21a), after the introductory total-variation scope clarification. The completed [canonical correspondence and pointer audit](../../../../../../../critical-3d-ising-conformal-limit-defect/msg/colored-cluster-nonpercolation-review.md#canonical-correspondence-and-pointer-addendum) also accepts the canonical transfer and the final transcript-budget pointer.

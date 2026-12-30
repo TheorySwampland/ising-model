@@ -2,7 +2,7 @@
 
 Unit: Ising 3.3.6. Reviewer: research coordinator. Developer: query contributor. Verdict: **PASS** for the complete LB1–LB11 manuscript and its stated limitation. No mathematical change is requested.
 
-Reviewed [weak-observation-linked-blocks.md](../work/weak-observation-linked-blocks.md), mathematical freeze SHA-256 a91072407eb19b261bc95b9c767500bdaf11be8fbb15e02df1960a76875a1137. The coordinator requested preservation after the contributor communicated the complete example, without supplying the example or its proof. The reviewer did participate in the earlier abstract weak-channel framework; this review independently reconstructs the new physical block calibration and does not count that shared framework as a new independent proof.
+Reviewed [weak-observation-linked-blocks.md](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-observation-linked-blocks.md), mathematical freeze SHA-256 a91072407eb19b261bc95b9c767500bdaf11be8fbb15e02df1960a76875a1137. The coordinator requested preservation after the contributor communicated the complete example, without supplying the example or its proof. The reviewer did participate in the earlier abstract weak-channel framework; this review independently reconstructs the new physical block calibration and does not count that shared framework as a new independent proof.
 
 Final canonical manuscript SHA-256: 377627141075b77f514733a7d119a64a5a77b45f27bdfe501b1f29d0d16b57db. The author changed only header and closing review metadata after this review; the mathematical freeze remains as recorded above.
 

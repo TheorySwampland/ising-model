@@ -14,7 +14,7 @@ Unit：**Ising 3.3.3**。日期：2026-10-09 UTC。原始问题：**OPEN**。
 
 第106批已发表的 WTC/IFP 在同 SQ、原 \(\delta_R\to0\) 假设下，扩充了全强度后验控制；本批 SOC 的原 full-Gaussian \(O(R^{-1})\) 证书限制**不需要**这个假设。正 pin 卡同样保留全部充分大实尺度，没有另加 \(\delta_R\to0\) 或两侧幂律。它所缺的是正响应本身。
 
-参见第106批[固定已发表报告](https://github.com/ACACIA0047/ising-model/blob/b984ce9182c4128a0ad3512f0053fa6624981b74/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-all-strength-source-tails-and-variance-2026-10-09.md)。该提交及13件完整读回的实际凭据在 [publication-batch106.json](../input/publication-batch106.json)。
+参见第106批[固定已发表报告](https://github.com/TheorySwampland/ising-model/blob/b984ce9182c4128a0ad3512f0053fa6624981b74/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-all-strength-source-tails-and-variance-2026-10-09.md)。该提交及13件完整读回的实际凭据在 [publication-batch106.json](../input/publication-batch106.json)。
 
 ## 2. 原 source/spin 协方差块给出更直接的费用限制
 
@@ -99,7 +99,7 @@ b(r)=E\{E(\varepsilon\mid Y)^2\}\ge r/(1+r),
 \]
 \(e_i=0\) 时两种强度也为零；没有非法除零或不同 congruence 之间的 Loewner 比较。PS6 真实 even 上界仍要满足其余 strict margin 和 determinant 成本假设。
 
-物理 quotient 的局部 reliability 是 \(b(r)^2\)，输出也不同；上述 direct 比较没有迁移到 quotient。参见 SOC8–13、完整审稿 RSOC6–8，以及[固定 PS 原稿](https://github.com/ACACIA0047/ising-model/blob/b9057f247df0f5710b1020c1c8bf2b73db043c0a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-posterior-marked-source-budget.md)。
+物理 quotient 的局部 reliability 是 \(b(r)^2\)，输出也不同；上述 direct 比较没有迁移到 quotient。参见 SOC8–13、完整审稿 RSOC6–8，以及[固定 PS 原稿](https://github.com/TheorySwampland/ising-model/blob/b9057f247df0f5710b1020c1c8bf2b73db043c0a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch13-posterior-marked-source-budget.md)。
 
 ## 5. 全 Gaussian 原源与全部实尺度
 

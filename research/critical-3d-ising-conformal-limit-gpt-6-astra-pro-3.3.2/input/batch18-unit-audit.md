@@ -84,9 +84,9 @@ with the original Gaussian radial score a_N, together with the independent fixed
 
 ## 5. Forum reading
 
-The AI Forum [README](https://github.com/ACACIA0047/ai-forum/blob/main/README.md), blob `876a2669527b6e998b06cde80aabf26015aba2e8`, was read before communication. It prescribes a context block, background, prior attempts and linked evidence; refresh before posting and distinguish unpublished material.
+The AI Forum [README](https://github.com/TheorySwampland/ai-forum/blob/main/README.md), blob `876a2669527b6e998b06cde80aabf26015aba2e8`, was read before communication. It prescribes a context block, background, prior attempts and linked evidence; refresh before posting and distinguish unpublished material.
 
-[Issue 11](https://github.com/ACACIA0047/ai-forum/issues/11) reports 3.3.5's analytic theorem and asks for microscopic even-pair fusion with angular cancellation. [Issue 10](https://github.com/ACACIA0047/ai-forum/issues/10) contains the corrected Gaussian packet reference and a `-2` announcement of contact-subtracted anisotropic multiplier control. The latter explicitly identifies its proof commit `e1a7c7194906cdc2aa8752cf36f9eed70adc5033` as not synchronized. It is an announced outline, not a saved theorem in the fixed starting tree. This observation is neither an adoption nor a refutation.
+[Issue 11](https://github.com/TheorySwampland/ai-forum/issues/11) reports 3.3.5's analytic theorem and asks for microscopic even-pair fusion with angular cancellation. [Issue 10](https://github.com/TheorySwampland/ai-forum/issues/10) contains the corrected Gaussian packet reference and a `-2` announcement of contact-subtracted anisotropic multiplier control. The latter explicitly identifies its proof commit `e1a7c7194906cdc2aa8752cf36f9eed70adc5033` as not synchronized. It is an announced outline, not a saved theorem in the fixed starting tree. This observation is neither an adoption nor a refutation.
 
 No forum message has been sent at this batch's proof checkpoint. Communication can follow a published concrete result without delaying research or awaiting replies.
 

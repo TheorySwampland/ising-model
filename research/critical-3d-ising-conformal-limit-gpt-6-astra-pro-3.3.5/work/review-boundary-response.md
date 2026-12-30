@@ -300,7 +300,7 @@ r_R:=
 
 **归属与复用范围。** 固定参照为提交
 \(\texttt{d61b33ea525c15c8392e678a069a67374d2029d7}\) 的
-[unit 3.3.4 / block-correlation.md](https://github.com/ACACIA0047/ising-model/blob/d61b33ea525c15c8392e678a069a67374d2029d7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/block-correlation.md)，文件 blob 为
+[unit 3.3.4 / block-correlation.md](https://github.com/TheorySwampland/ising-model/blob/d61b33ea525c15c8392e678a069a67374d2029d7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/block-correlation.md)，文件 blob 为
 \(\texttt{a59906e3f56502663c2157c22400f0e842b567c3}\)。其 §1–3 已得到同类的共同临界尺度正块协方差，并可处理固定有限个非负 Schwartz 测试；证明采用 ADC Definition 5.11 的规则环带性质及 Theorem 5.12。这里的记录点推导由本轮根节点提出，本分支独立复核，避开该较长依赖链，只声称本节写明的反射块及其查询残差范围，不声称文献首创或自动认证邻近稿的全部推广。
 
 ## 9. 原始目标与验证边界

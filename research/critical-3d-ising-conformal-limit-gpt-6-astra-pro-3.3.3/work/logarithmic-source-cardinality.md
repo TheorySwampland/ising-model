@@ -1,6 +1,6 @@
 # A current IIC limit with a logarithmically growing number of remote sources
 
-Written 2026-10-07 by the current-mixing investigator, unit Ising 3.3.3. Initial remote main: [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/ACACIA0047/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c). This is a quantitative extension of the companion [growing-odd-source-factorization.md](growing-odd-source-factorization.md). Peer units were read only.
+Written 2026-10-07 by the current-mixing investigator, unit Ising 3.3.3. Initial remote main: [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/TheorySwampland/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c). This is a quantitative extension of the companion [growing-odd-source-factorization.md](growing-odd-source-factorization.md). Peer units were read only.
 
 The companion closes the source-specific annular deficit for each fixed odd port set. Keeping the source count in the relative multiplicity comparison and in the annular variance gives a uniform theorem when that count itself grows. The leading error is the square root of the source count divided by the number of regular annuli.
 

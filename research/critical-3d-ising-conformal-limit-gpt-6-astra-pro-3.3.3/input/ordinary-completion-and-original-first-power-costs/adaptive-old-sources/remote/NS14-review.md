@@ -4,7 +4,7 @@
 
 ## 1. 精确对象和来源深度
 
-对象：[native-two-parity-stopping-batch14.md](native-two-parity-stopping-batch14.md)。
+对象：native-two-parity-stopping-batch14.md。
 
 | 版本 | UTF-8 bytes / LF | SHA-256 | Git blob |
 | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ v2 只追加 2008 bytes / 8 LF；数学 v1 的全部字节、公式、证明和�
 
 本批 peer 固定检查点为 6e7c48b5a02105e248f7ca77c085e90682216006。直接输入的本次阅读范围如下。
 
-- 前序未带版本号单元的 [current-hit-prediction.md](../../critical-3d-ising-conformal-limit/work/current-hit-prediction.md)：实际重读 1–209 行，含完整有限 signed-field 分量论证及这里使用的 HP12–HP14。完整 23256-byte 缓存已按当前树的 blob 3c3876178ed92e47961d7ee0aaa6c2ab057ca9da 核准；不把这个字节核准说成重新全文审查其 474 行。
+- 前序未带版本号单元的 [current-hit-prediction.md](../../../minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md)：实际重读 1–209 行，含完整有限 signed-field 分量论证及这里使用的 HP12–HP14。完整 23256-byte 缓存已按当前树的 blob 3c3876178ed92e47961d7ee0aaa6c2ab057ca9da 核准；不把这个字节核准说成重新全文审查其 474 行。
 - 3.3.2 的 same-source-stopping-core-cloud.md：实际重读 159–238 行的 CK15–CK21，重构三点分量上界及其使用位置。完整对象 blob e9be3d9d07824de95d8215ad5f3bcfaa3e8f75c6 已核准。作者另行全文读过该主稿及其 review；本复核不冒称重新全文审查 SC。
 - 3.3.2 的 native-prediction-hit-kernel.md：实际重读 451–510 行，包括 §7 的局部奇偶倾斜、有限分量、固定源传递。完整对象 blob fe778f350455c9d04d3357d7e81571d00ab7e121 已核准。该真实无限流基础保留此前已接纳的来源链。
 - 作者稿中其余 WI、NI、NR、完整奇偶交叠 2/3、旧路径容量等来源用于比较与界定范围；其作者的阅读深度见批次来源记录。它们没有被我未经复核地升级为新 NS 平均下界。
@@ -162,7 +162,7 @@ P^{00}_{\Lambda_L}(n_1|_F=n_2|_F=0)
 
 两色各自停止后再删去各自已读边的并集，通常不保留另一色的无源性。作者的三角形示例正确；我建议并核对了其最近邻立方格四环版本：第一色只取边 \(01\)，第二色取完整四环且物理根为重复点 \(2\)。第二色自身无源且会立即停止，但删去边 \(01\) 后其残余边界为 \(0\triangle1\)。每个指定奇偶配置在正耦合下有正概率。这个例子证明该普遍代数捷径失效，不是临界平均下界的反例。
 
-我完整阅读 [finite checker](../check/native_two_parity_stopping_batch14.py) 318 行及其 JSON，并用 uv run 独立运行一次，结果与作者捕获逐字节一致。它在 \(t=1/3\) 上枚举全 64 个四顶点简单图，核对 11752 个可行物理标记四元组、63640 对完整奇偶配置、56632 个停止原子及 1024 个空查询原子。NS6 的权重、补全个数、查询入射性和标记几何均按有限精确数核对。
+我完整阅读 [finite checker](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/native_two_parity_stopping_batch14.py) 318 行及其 JSON，并用 uv run 独立运行一次，结果与作者捕获逐字节一致。它在 \(t=1/3\) 上枚举全 64 个四顶点简单图，核对 11752 个可行物理标记四元组、63640 对完整奇偶配置、56632 个停止原子及 1024 个空查询原子。NS6 的权重、补全个数、查询入射性和标记几何均按有限精确数核对。
 
 在三角形、四点路径和四环上，独立自旋求和的原始四点缺陷与未停止支撑平均、以及停止/补边/剩余真空平均精确相等，且最后两种按原子相等。112 个端口例子检验使用**较大有理 Schur 上界**替代 \(\Lambda\) 的较弱证书。程序没有截断整数流阶数，而是精确求和奇偶律和给定奇偶的支撑补边律。有限校准支持归一化排错；它不验证任何临界渐近、无限流输入或尺度一致正振幅。
 

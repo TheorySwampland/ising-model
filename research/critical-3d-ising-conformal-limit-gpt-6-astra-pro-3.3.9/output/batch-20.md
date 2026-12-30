@@ -1,6 +1,6 @@
 # 第二十批：真实完整源记录的微观分离与有界支撑手术
 
-**Ising 3.3.9；2026-10-12 UTC。** 接续 [第十九批](batch-19.md)，其已发布提交为 [983a0b5c](https://github.com/ACACIA0047/ising-model/commit/983a0b5c643b87ebea267ec9cd70759581e3c169)。本批采用 [SSS1–SSS23 完整证明](../work/source-separation-surgery.md)、[完整指定非作者审查](../work/source-separation-review.md) 与 [实际作者接收](../work/source-separation-acceptance.md)。全部新断言均已 PASS，无须数学修订。**原始三维临界非高斯共形标度极限仍为 OPEN，未被否定。**
+**Ising 3.3.9；2026-10-12 UTC。** 接续 [第十九批](batch-19.md)，其已发布提交为 [983a0b5c](https://github.com/TheorySwampland/ising-model/commit/983a0b5c643b87ebea267ec9cd70759581e3c169)。本批采用 [SSS1–SSS23 完整证明](../work/source-separation-surgery.md)、[完整指定非作者审查](../work/source-separation-review.md) 与 [实际作者接收](../work/source-separation-acceptance.md)。全部新断言均已 PASS，无须数学修订。**原始三维临界非高斯共形标度极限仍为 OPEN，未被否定。**
 
 本批直接在原临界态、完整 Gaussian 源与实际 response-root Palm law 上证明：可以把正接触幅度及其场积分等价地归约到全部源位置彼此相隔一个增长的晶格距离的子事件，误差显式趋零。另一个有限路径手术保留每一条原正边，以有界测度成本改变源 parity，得到根附近及接触组件内近邻源的更细上界。两项结果均保留完整 ghost count；它们不要求先截成四源或改用独立点过程。
 

@@ -8,8 +8,8 @@ The fixed late main is 26ebc3e8e93ce3faa28c11520a2e28e4aba868c7, tree 6ec83cf6e6
 
 Under the read-only peer directory research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/, root fetched and read the complete exact current objects:
 
-- [matched-reference-complete-posterior.md](https://github.com/ACACIA0047/ising-model/blob/26ebc3e8e93ce3faa28c11520a2e28e4aba868c7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-complete-posterior.md), blob 048f2557b0e8d47fe43b66fd553752cd8e736916.
-- [review-matched-reference-complete-posterior.md](https://github.com/ACACIA0047/ising-model/blob/26ebc3e8e93ce3faa28c11520a2e28e4aba868c7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-matched-reference-complete-posterior.md), blob af9946718899992cf1c7e23c1b50996c2f07b52c.
+- [matched-reference-complete-posterior.md](https://github.com/TheorySwampland/ising-model/blob/26ebc3e8e93ce3faa28c11520a2e28e4aba868c7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-complete-posterior.md), blob 048f2557b0e8d47fe43b66fd553752cd8e736916.
+- [review-matched-reference-complete-posterior.md](https://github.com/TheorySwampland/ising-model/blob/26ebc3e8e93ce3faa28c11520a2e28e4aba868c7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-matched-reference-complete-posterior.md), blob af9946718899992cf1c7e23c1b50996c2f07b52c.
 
 The first was returned in consecutive ranges 1–205 and 206–end; the second was returned completely. A separate combined README display was truncated and is not a complete README read. The mathematical objects themselves were fully returned. Their adoption banners and historical candidate prose are distinct: the current peer publication records adoption after a complete nonauthor review, while preserving the original scratch text. This intake follows the explicit adopted statement and its review, not a candidate verdict inferred from a title.
 

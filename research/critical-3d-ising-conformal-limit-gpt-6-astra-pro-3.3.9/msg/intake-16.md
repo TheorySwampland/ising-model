@@ -21,9 +21,9 @@ FNC supplies a genuine comparison inside the original two-current selected exper
 
 ## Direct reads and attribution
 
-- [README current FNC update](https://github.com/ACACIA0047/ising-model/blob/ef38f273905b35b3becb114b8d621df87d872134/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md): only the current FNC section is credited as read; the much longer historical README is not a full read. Git blob: 989653effc9b47d11fc1e41baf1c971ec456612d.
-- [FNC main manuscript](https://github.com/ACACIA0047/ising-model/blob/ef38f273905b35b3becb114b8d621df87d872134/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/first-current-fk-completion-and-native-variance-comparison.md): read completely, all FNC1–FNC19 and all unnumbered arguments, including the critical limit construction. Git blob: a6d3c3a6b4c901790776c1dd62453d2c7a8b19a4.
-- [FNC research report](https://github.com/ACACIA0047/ising-model/blob/ef38f273905b35b3becb114b8d621df87d872134/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-first-current-fk-and-native-variance-comparison-2026-10-12.md): read completely. Git blob: bbe7d380db861cd0f298198ac292f885bc3ddf0c.
+- [README current FNC update](https://github.com/TheorySwampland/ising-model/blob/ef38f273905b35b3becb114b8d621df87d872134/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/README.md): only the current FNC section is credited as read; the much longer historical README is not a full read. Git blob: 989653effc9b47d11fc1e41baf1c971ec456612d.
+- [FNC main manuscript](https://github.com/TheorySwampland/ising-model/blob/ef38f273905b35b3becb114b8d621df87d872134/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/first-current-fk-completion-and-native-variance-comparison.md): read completely, all FNC1–FNC19 and all unnumbered arguments, including the critical limit construction. Git blob: a6d3c3a6b4c901790776c1dd62453d2c7a8b19a4.
+- [FNC research report](https://github.com/TheorySwampland/ising-model/blob/ef38f273905b35b3becb114b8d621df87d872134/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-first-current-fk-and-native-variance-comparison-2026-10-12.md): read completely. Git blob: bbe7d380db861cd0f298198ac292f885bc3ddf0c.
 
 No input metadata chain or FNC review file was read. The report records a completed nonauthor PASS and author acceptance; that is not represented as this reader's own full independent review of FNC or its ancestors. The frozen main's historical pending wording remains intact. CFK/HV/SP/IRM/PPD/RPF results explicitly used by FNC retain their cited ancestry.
 
@@ -120,8 +120,8 @@ Only the two substantive files below were read; no peer files were changed.
 
 ## Sources and reading boundary
 
-- [Batch 20 report](https://github.com/ACACIA0047/ising-model/blob/d8fbc989bae28292a9ac8247126baa8c75cad594/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-20.md), read completely; Git blob fb49fcb7213305633eb5935ebb9662e2220f7950.
-- [Inverse loss and magnetic window](https://github.com/ACACIA0047/ising-model/blob/d8fbc989bae28292a9ac8247126baa8c75cad594/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch20-inverse-loss-window.md), read completely, including IW1–IW33; Git blob a0b90182ed14460144320b9d62c607866140aa7f.
+- [Batch 20 report](https://github.com/TheorySwampland/ising-model/blob/d8fbc989bae28292a9ac8247126baa8c75cad594/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-20.md), read completely; Git blob fb49fcb7213305633eb5935ebb9662e2220f7950.
+- [Inverse loss and magnetic window](https://github.com/TheorySwampland/ising-model/blob/d8fbc989bae28292a9ac8247126baa8c75cad594/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch20-inverse-loss-window.md), read completely, including IW1–IW33; Git blob a0b90182ed14460144320b9d62c607866140aa7f.
 
 The report's separate finite magnetic certificate (FC) and certificate sharpness (CB) results below are credited at report level; their main proofs, audit metadata and review chains were not read here. This intake is a mathematical comparison, not a formal nonauthor PASS vote.
 

@@ -18,7 +18,7 @@ of finite Gram coercivity or a scalar source comparison.
 ## 1. What the all-degree input actually supplies
 
 The peer DS theorem is pinned at
-[d8e1934](https://github.com/ACACIA0047/ising-model/blob/d8e193435e166080505cf25d84a2390e8a26f89d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-degree-top-schur.md).
+[d8e1934](https://github.com/TheorySwampland/ising-model/blob/d8e193435e166080505cf25d84a2390e8a26f89d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-degree-top-schur.md).
 For a marginal of a finite ferromagnetic Ising graph of maximum degree
 D and couplings bounded by J, its complete degree-k top Schur satisfies
 
@@ -250,7 +250,7 @@ substituted into the preceding Gamma or entropy criteria.
 ## 7. Verified preceding publication and restart record
 
 The preceding occupation/budget publication is
-[23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735](https://github.com/ACACIA0047/ising-model/commit/23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735),
+[23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735](https://github.com/TheorySwampland/ising-model/commit/23d8f4eb6433e3a8f78d2b8a796b7cb9e176c735),
 parent68bc250c0f68e1fead3c6aecbf5ddc6b4ca52fc2,
 tree c73a3d6c5fd65bfaf3c1a41280836b426704e183.
 All **22 changed own files** were read back at that immutable commit

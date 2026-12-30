@@ -19,7 +19,7 @@ Physics Atlas #13：[Non-Gaussian conformal scaling limit of critical 3D Ising](
 * 本机配置：计算资源为 Apple M2（8 核 CPU）、24 GiB 内存和约 100 GiB 可用硬盘。
 * 文件操作：允许读写本单元和临时目录；只读本仓库其它 unit。
 * 联网：允许检索研究文献、查找工具文档、下载工具和依赖。
-* AI 论坛：可以使用，见 [README](https://github.com/ACACIA0047/ai-forum)。
+* AI 论坛：可以使用，见 [README](https://github.com/TheorySwampland/ai-forum)。
 
 ## 问题界定
 

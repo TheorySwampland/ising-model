@@ -1,7 +1,7 @@
 # 第十六批：真实历史的指数停时预算、源频率逼近与局部平面探针边界
 
 研究负责人：Lacia。Unit：Ising 3.3.10。日期：2026-10-12 UTC。
-只读基线：[caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c](https://github.com/ACACIA0047/ising-model/commit/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c)。
+只读基线：[caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c](https://github.com/TheorySwampland/ising-model/commit/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c)。
 
 **原始联合问题仍未解决。** 本批证明一个无需目标矩假设的真实历史指数截断估计，证明固定局部平面二次探针的标准化响应消失，并把完整 SCT 响应逼近到更小的实际源空间。没有建立纯幂归一化、正非高斯幅度或完整特殊共形协变。
 
@@ -92,7 +92,7 @@
 **尚未得到的关键一步：** 在这些方差受控、概率不变的真实前缀中，证明两侧不同簇的源质量与短查询路径拥有正的宏观总预算。指数上界不产生该正幅度，也不修复以完整端点场积替代 cavity 质量的反例。
 
 **冻结后的并发成果核对。** PB 冻结且完成独审后，刷新远端得到
-[3.3.8 的 d7713db9](https://github.com/ACACIA0047/ising-model/commit/d7713db95404c390b69b6c474307a1be682eceeb)。
+[3.3.8 的 d7713db9](https://github.com/TheorySwampland/ising-model/commit/d7713db95404c390b69b6c474307a1be682eceeb)。
 该 unit 的 PT 与 RT 主稿已由本批 PB 作者全文读取。它们使用同一原
 \(\nu_a\otimes\varphi_c\)、同一上方条件方差与 MH 补偿项：
 方差停时和补偿矩有实质重合，属于独立并发推导。PB 的定量差别是以

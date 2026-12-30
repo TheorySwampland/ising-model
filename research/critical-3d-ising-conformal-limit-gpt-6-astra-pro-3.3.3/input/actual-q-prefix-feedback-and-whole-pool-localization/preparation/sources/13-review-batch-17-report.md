@@ -2,7 +2,7 @@
 
 Unit **Ising 3.3.8**，2026-10-12 UTC。
 复核人：**Lacia / /root/audit_report**。
-对象：[第十七批报告](../output/batch-17.md)，包括其中单独说明的条件 completion 后果。
+对象：第十七批报告，包括其中单独说明的条件 completion 后果。
 结论：**PASS；必须修正项 0。**
 
 本票是完整报告层一致性复核，不是 RT、PT、GS 或 RH 的新增数学独审票。
@@ -19,12 +19,12 @@ RT 按 1–330、331–618 连续读取，独审按 1–250、251–435 连续�
 
 | 文件 | bytes / LF | SHA256 |
 |---|---:|---|
-| [B17 报告](../output/batch-17.md) | 10,178 / 222 | fbf777e914ed7a7542b92871ebcbb308530c2ecd977124bbf5755ee0be601b07 |
-| [RT 最终主稿](../work/response-weighted-tightness-batch-17.md) | 24,794 / 618 | dfcb8f91cc7256f49278dc768179271b1a2ff846cd72c2d42dbbcd9ec2251552 |
-| [RT 完整非作者审查](review-response-weighted-tightness-batch-17.md) | 21,379 / 435 | 4519dc81da6b2fd447f04436c8a93f0e066a306698c995b83c9b9e9b21974486 |
-| [B25 冻结后摄取](postfreeze-concurrent-intake-batch-16.md) | 22,783 / 382 | 2402fad6780b4d472f6aa20078dcfe8d96dd0d03a1cbd24a3b1cb6eef22b22f4 |
-| [B16 发布回执](publication-batch-16.json) | 12,795 / 315 | fe9f2223bd6f55fb972d923c2cbb13c5ad6f3f9a643bdcdd9e55ba9b059d2cfa |
-| [B17 形成与接收](formation-and-acceptance-batch-17.md) | 4,818 / 87 | ef9254b40c2629001e141cfbdb432576b8b2ab14d007b533945301bfe87e8b4a |
+| B17 报告 | 10,178 / 222 | fbf777e914ed7a7542b92871ebcbb308530c2ecd977124bbf5755ee0be601b07 |
+| [RT 最终主稿](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/response-weighted-tightness-batch-17.md) | 24,794 / 618 | dfcb8f91cc7256f49278dc768179271b1a2ff846cd72c2d42dbbcd9ec2251552 |
+| RT 完整非作者审查 | 21,379 / 435 | 4519dc81da6b2fd447f04436c8a93f0e066a306698c995b83c9b9e9b21974486 |
+| [B25 冻结后摄取](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/postfreeze-concurrent-intake-batch-16.md) | 22,783 / 382 | 2402fad6780b4d472f6aa20078dcfe8d96dd0d03a1cbd24a3b1cb6eef22b22f4 |
+| B16 发布回执 | 12,795 / 315 | fe9f2223bd6f55fb972d923c2cbb13c5ad6f3f9a643bdcdd9e55ba9b059d2cfa |
+| B17 形成与接收 | 4,818 / 87 | ef9254b40c2629001e141cfbdb432576b8b2ab14d007b533945301bfe87e8b4a |
 
 本次以已完整读过的题面和 B16 PT／CM 范围为既有基线，不另行重开祖先或
 primary 论文。B25 摄取的九份远端文件（含两份完整审查）及内嵌形成记录已在

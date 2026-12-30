@@ -16,9 +16,9 @@ Reviewer：`/root/main_frontier_audit`。审查对象是正式交付的完整 `a
 
 本人的旧来源准备在 `2026-10-12T03:19:50.751723+00:00` 冻结，57 绑定，freeze SHA256 `6738346c9feca86d54f86896d97c9b70fefe573c29c83ab396be332cd25f7da2`。Root 实际接收后才交付 LPO 新稿。本次新 `lpo-review/` 目录于 `03:22:08.445221 UTC` 确认不存在后排他创建；此前未读 LPO 新正文、公式、角色账或 request。主题已知，不宣称主题盲审。
 
-作者 freeze 是 12,359 B / 319 LF，SHA256 `f1ba716c4e1b70eb24fa70542ca20de9a9e745fd3932111fa779f58a5f5d7bae`。其全部 30 个 absolute bound 路径均在正式交付的作者目录内，已逐字接收；freeze 自身另留完整 copy。21 个旧 source copy 均与本人的独立准备精确匹配，57 个 preparation 绑定也重新核回，差异均为 0。[接收账](received-objects.json)
+作者 freeze 是 12,359 B / 319 LF，SHA256 `f1ba716c4e1b70eb24fa70542ca20de9a9e745fd3932111fa779f58a5f5d7bae`。其全部 30 个 absolute bound 路径均在正式交付的作者目录内，已逐字接收；freeze 自身另留完整 copy。21 个旧 source copy 均与本人的独立准备精确匹配，57 个 preparation 绑定也重新核回，差异均为 0。接收账
 
-本次全文读取 main230、roles43、request16、author-readback11、freeze319、source-manifest518、source-supplement13、source-acquisition24、predecessor-integrity41，以及 helper144 的纯文本。最后一项只审其 metadata 范围，不执行、不 import、不作为本人 checker。全部 source 对象的旧全文/本次选读范围另逐件列出。[贡献账](received-lpo/source-reading-and-contributions.md) [完整请求](received-lpo/complete-independent-review-request.md)
+本次全文读取 main230、roles43、request16、author-readback11、freeze319、source-manifest518、source-supplement13、source-acquisition24、predecessor-integrity41，以及 helper144 的纯文本。最后一项只审其 metadata 范围，不执行、不 import、不作为本人 checker。全部 source 对象的旧全文/本次选读范围另逐件列出。贡献账 完整请求
 
 旧准备中 PPD296/roles46/request25/readback11 已全文理解，但当时尚未接收 PPD 独审。LPO 本体的证明不需要 PPD 的正响应命题：J 的定义在 LPO2 中完整给出，非负性取自已读的 MPC，gate 在本例直接计算。PPD 的审稿接触状态及任何后续正式交付独审只由本轮 source/contact 账按实际时间另记；不会回写旧准备或借用尚未收到的票。
 
@@ -26,7 +26,7 @@ Reviewer：`/root/main_frontier_audit`。审查对象是正式交付的完整 `a
 
 LPO1 保留实际 critical free state、全 Gaussian 权重、原 `lambda_R`、`W_R` 与 `V_R`。固定 R 时 Gaussian 是 summable，`|M_i|<=W_R`，所以所用物理矩和有限池 source sums 都有确定性有限界。`V_R>0`，源的四个物理位置即使重复也没有被删除。
 
-生成 pair 与 target pair 仍是两个独立的 `pi_R`。生成 current 的 source 是 `a triangle b`，第二 current 初始为空；target 的加入没有在原 P 中额外采样一对 current。实际物理 pair 由原完整 total current 的 `C_G` append。这和条件后另抽 `mu_H tensor mu_H` 是不同法则，稿件没有混用。[SSG1–8](received-lpo/sources/ssg-main.md)
+生成 pair 与 target pair 仍是两个独立的 `pi_R`。生成 current 的 source 是 `a triangle b`，第二 current 初始为空；target 的加入没有在原 P 中额外采样一对 current。实际物理 pair 由原完整 total current 的 `C_G` append。这和条件后另抽 `mu_H tensor mu_H` 是不同法则，稿件没有混用。SSG1–8
 
 LPO2 中 `T(w,w1_E)` 是同一实际 kernel 下的四因子矩。其非负性由 MPC 的 mixed-source 正性给出；它不是对 current support 使用未经证明的 FKG。上界可直接核算：`|T|<=W_R^2 W_E^2`，故 `0<=Phi<=W_R^2 W_E/(lambda_R V_R)<=W_R^3/(lambda_R V_R)`。
 
@@ -41,7 +41,7 @@ p_0-q_0=\frac{t(a_0b_1-a_1b_0)}{NN'},
 \qquad p_1-q_1=-\frac{t(a_0b_1-a_1b_0)}{NN'}.
 \]
 
-因此 minor 为正时原重侧是 even，为负时是 odd；TV 是 `t|minor|/(NN')`。第二色 kernel 共同，但它使用实际 `S_2`，并未因此成为 vacuum。两个 count magnitude 的 parity 条件分布相同，故完整整数答案的 q/p 比值只由 first parity 决定。[LH4–6](received-lpo/sources/lh-main.md) [SSG5–8](received-lpo/sources/ssg-main.md)
+因此 minor 为正时原重侧是 even，为负时是 odd；TV 是 `t|minor|/(NN')`。第二色 kernel 共同，但它使用实际 `S_2`，并未因此成为 vacuum。两个 count magnitude 的 parity 条件分布相同，故完整整数答案的 q/p 比值只由 first parity 决定。LH4–6 SSG5–8
 
 LPO5 的 source pair `(S triangle rE, S_2 triangle eta E)` 是已读答案后真实 residual current pair。重建时保留所有先前整数和当前两色整数，再按原 nominal rule 跑到 ordinary tau，最后用原 `C_G` 计算 Phi。这里既不把原 future 改成 proper Q future，也不把它改成 LH auxiliary source law。
 
@@ -56,7 +56,7 @@ p(z)L\left(1-\min\{1,q(z)/p(z)\}\right)
 
 共同的第二色与 count kernels 积分后，剩下重侧的 `L TV` 乘真实 conditional future。LH10 的归一化最小-hit kernel 在该 prefix 下给 hit 概率 `(m_aux-M0)_+/m_aux`；再用 `|minor|=H_aux m_aux`，恰得到 LPO6 的 `t H_aux (m_aux-M0)_+/(NN')`。
 
-这也核定了 normalization：不能额外除一次 `m_aux`，也不能把 LH auxiliary root law 当作生成 Phi 的法则。Whole chi completion 把 hit remainder 换回 `m_aux`。依赖完整原 future 的额外 restriction 留在分支 conditional expectation 内；一般 terminal score 没有被直接移入 OC predictable compensator。[OC8–11](received-lpo/sources/oc-main.md) [CD5–7](received-lpo/sources/cd-main.md)
+这也核定了 normalization：不能额外除一次 `m_aux`，也不能把 LH auxiliary root law 当作生成 Phi 的法则。Whole chi completion 把 hit remainder 换回 `m_aux`。依赖完整原 future 的额外 restriction 留在分支 conditional expectation 内；一般 terminal score 没有被直接移入 OC predictable compensator。OC8–11 CD5–7
 
 Zero minor 时 TV 与实际成本都为零，无需指定重侧。Nonseparating bridges 的两种 first-source parity 被迫一致而成本为零；prospective separating query 在 T 不读答案。无穷 query 和的绝对问题由非负性、`chi,gamma,hit_probability<=1` 及 `sum d_k<=xi` 消除，Phi 的固定 R 上界给总量有限；没有使用 lifetime 的均值。
 
@@ -64,7 +64,7 @@ LPO6 的 scope 正确：这是已有 OC/LH/SSG completion 的显式分支记账�
 
 ## 5. LPO7–9：固定策略下的一次真实原答案
 
-原政策在 first charged vertex 的 first unread incident edge 同步查询两色。取 a 为既定 enumeration 的首顶点，再取其既定 edge order 的首 incident edge e={a,b}，只是在原政策中挑 witness，没有改顺序。a、b 为 distinct nearest neighbors；初始名义 charges 是 `(E,empty)`，target 同为 `(a,b)`。[IH1–3](received-lpo/sources/ih-main.md)
+原政策在 first charged vertex 的 first unread incident edge 同步查询两色。取 a 为既定 enumeration 的首顶点，再取其既定 edge order 的首 incident edge e={a,b}，只是在原政策中挑 witness，没有改顺序。a、b 为 distinct nearest neighbors；初始名义 charges 是 `(E,empty)`，target 同为 `(a,b)`。IH1–3
 
 删除一个 cubic-lattice edge 后仍有固定有限路径连接 a、b。有限自由盒的 ferromagnetic path 下界给 g>0；有限 coupling 的 local finite-energy 上界给 g,c<1。有限盒的单边 spin reweighting 再取固定删除极限给
 
@@ -77,7 +77,7 @@ c-g=\frac{t(1-g^2)}{1+tg}>0.
 
 `S=X=E` 时，LPO8 的四个 deleted-source normalizers 是 `(g,1,1,g)`，minor 是 `g^2-1<0`。第一色原答案重侧因此是 odd。初始 `xi=1/c^2` 来自四个物理 slots 的 spin product 等于1；`chi_0=1-c^2` 来自 LH3 的原 H 上公式，不是删除图上的另一 chi。
 
-CD 的原 cap 先检查 crossing，再检查 T，再检查 prospective covariance guard，随后才读答案。当前 `R_0=xi<Lambda`，删除 e 不分离 targets，covariance fraction 是 `g/c>rho`，故 `0<nu`。候选没有暴露 target-separating answer，没有在停止后重启 proper law。[CD3–5](received-lpo/sources/cd-main.md)
+CD 的原 cap 先检查 crossing，再检查 T，再检查 prospective covariance guard，随后才读答案。当前 `R_0=xi<Lambda`，删除 e 不分离 targets，covariance fraction 是 `g/c>rho`，故 `0<nu`。候选没有暴露 target-separating answer，没有在停止后重启 proper law。CD3–5
 
 原 count answer `(1,0)` 使两色 nominal residual charges 均清空，ordinary tau=1，common proper T=1。Proper first current 初始实际上是 vacuum，但使用原 nominal charges；读到 odd 后，它的真实 source 是 E，仍可在 D 上实现。这里 proper source 非空并不妨碍 common stop；稿件没有把它叫作原 ordinary vacuum 或继续其 proper future。
 
@@ -87,7 +87,7 @@ CD 的原 cap 先检查 crossing，再检查 T，再检查 prospective covarianc
 
 LH 的 auxiliary source 是 `E triangle X=empty`，normalizer `H_aux=1`。a、b 总在 auxiliary 两个 root components 的并集 U 内，所以 `S subset U`，外部 source square 为1。若二根不相连，`|S intersect K_a|=1`，sign 为 -1；no-hit 部分 M0 为0。
 
-LH6 的 exact switching identity 给 vacuum double-current connectivity 为 g²，故 `m_aux=M1=1-g²>0`，`tau_1=1`。最小-hit normalized kernel 整体落在 hit sector。该 appendage 是 prefix 的条件概率 kernel，不能给原 future 添加不同的 current 约束；本例的 hit restriction 概率恰为1，所以不改变 beta0 下的原 current future。[LH5–10](received-lpo/sources/lh-main.md)
+LH6 的 exact switching identity 给 vacuum double-current connectivity 为 g²，故 `m_aux=M1=1-g²>0`，`tau_1=1`。最小-hit normalized kernel 整体落在 hit sector。该 appendage 是 prefix 的条件概率 kernel，不能给原 future 添加不同的 current 约束；本例的 hit restriction 概率恰为1，所以不改变 beta0 下的原 current future。LH5–10
 
 重侧比值可独立化简为
 
@@ -122,7 +122,7 @@ m_R=j_0p_{\beta_0}\frac{w_R(a)^2w_R(b)^2c^2}{V_R^2},
 
 ## 7. LPO15–17：同一条件物理 law 与响应的每质量上界
 
-固定 generating pair 的 CFK/SSG density 为 `h_ab=kappa_ab/c`，其中 kappa 是原 colored-FK joint 下连接事件的条件概率，故在 `[0,1]`。这个 fixed-source 法则不是 hidden-mark natural density h_w，更不是 quadratic lift。[SSG3](received-lpo/sources/ssg-main.md) [CFK](received-lpo/sources/cfk-main.md)
+固定 generating pair 的 CFK/SSG density 为 `h_ab=kappa_ab/c`，其中 kappa 是原 colored-FK joint 下连接事件的条件概率，故在 `[0,1]`。这个 fixed-source 法则不是 hidden-mark natural density h_w，更不是 quadratic lift。SSG3 CFK
 
 对任何非负 physical f，同一个 joint 上的事件限制满足 `E_ab[1_beta f]<=E_ab f<=c^{-1}E_eta f`。这里是 fixed-generating-pair law 的原 ordinary count record；LPO2/6 的 target prior 另列，且固定 targets 为(a,b)不会改变该目标无关记录的概率。beta0 的真实概率是 p_beta，因此得到 normalized probability `nu_beta<=C_beta eta`，其中 `C_beta=1/(c p_beta)` 为固定有限常数。此处只能除真实 record probability，不能丢掉它；LPO15 正确保留。
 
@@ -173,7 +173,7 @@ Normalized selected measure 的记录、marks 和 targets 在本例全是固定�
 
 LPO 的 positivity 是真实原模型的 pointwise 事实：j0 与固定 tuple 下的 completed mass 都是正的固定常数，但两原 prior 下的总质量 m_R 趋零。因此它确实排除仅由这种 pointwise positivity 推出 scale-independent pool response 的论法；它没有排除依赖真实 total-mass 下界的另一命题。
 
-稿件比较的是 IRM17 的 fixed-corridor bounded separated image sector。Repeated physical slots 不属于该旧 separated event；这个理由不应外推成 whole-prior 也禁止碰撞。即使不使用这项几何排除，另外两项 retained masks 在任何 stipulated small-deficit family 上都直接排除本例：`G0=c>0` 最终落入 high-correlation discard，且两原 prospective source values 为 g、1，所以 `Z_src=1` 不满足 `Z_src<delta_R^q`。[IRM10–17](received-lpo/sources/irm-main.md)
+稿件比较的是 IRM17 的 fixed-corridor bounded separated image sector。Repeated physical slots 不属于该旧 separated event；这个理由不应外推成 whole-prior 也禁止碰撞。即使不使用这项几何排除，另外两项 retained masks 在任何 stipulated small-deficit family 上都直接排除本例：`G0=c>0` 最终落入 high-correlation discard，且两原 prospective source values 为 g、1，所以 `Z_src=1` 不满足 `Z_src<delta_R^q`。IRM10–17
 
 唯一 mismatch 的 index 是0，所以也不属于任何 eventual positive late horizon。候选保留这一 late 条件的原用途，没有产生或改变 IRM 的 collapse family。固定 cap/guard 的 witness 被证明合法，不等于把 IRM 的 retained event 修改到可容纳它。
 
@@ -185,7 +185,7 @@ LPO6 对 actual IRM restrictions 下的 branch response 仍是未付接口。CGP
 
 本例的 integer record 只有一个有限 edge cylinder。有限 free boxes 中的 count factorization、heavy-answer algebra、edge restoration、minimum-hit identity 都是真实概率计算。固定 marks 与 e 后，g、c 和 p_beta 依固定删除/free-box limit 收敛，其中 p_beta 的极限严格正；所以条件记录没有出现 probability tending to zero 的外盒归一化问题。
 
-非局部 physical kernel 的通行另有合同，不能由上一句 cylinder convergence 单独推出。CFK 先构造实际整数 currents 的局部法则，再以已给定的 typed-FK nonpercolation/tail transfer 支付有限 roots 的 complete current records：包含 internal integers、完整零边界及所有 coincident roots，countable-state limiting masses 总和为1，才得到 TV。随后识别实际 component coloring、local augmentation 与 complete FK-root kernel。[CFK §§5–9](received-lpo/sources/cfk-main.md)
+非局部 physical kernel 的通行另有合同，不能由上一句 cylinder convergence 单独推出。CFK 先构造实际整数 currents 的局部法则，再以已给定的 typed-FK nonpercolation/tail transfer 支付有限 roots 的 complete current records：包含 internal integers、完整零边界及所有 coincident roots，countable-state limiting masses 总和为1，才得到 TV。随后识别实际 component coloring、local augmentation 与 complete FK-root kernel。CFK §§5–9
 
 固定 generating pair 可从固定有限 source mixture 的正 pair atom 条件化，或使用其 exact fixed-source density。SSG8 的 count 条件法则和 SSG7 的 `C_G` 被这同一 complete-source construction 识别。对 beta0 再条件化因其 p_beta>0 合法；没有把任意非局部 connectivity event 当作 cylinder-continuous。
 

@@ -4,7 +4,7 @@ Unit **Ising 3.3.7**. Original problem remains **OPEN**. This record is written 
 
 ## Published commit and actual parent
 
-- Commit: [9ccfb541d3f8a832137ec1d4a69ba93993e58c77](https://github.com/ACACIA0047/ising-model/commit/9ccfb541d3f8a832137ec1d4a69ba93993e58c77).
+- Commit: [9ccfb541d3f8a832137ec1d4a69ba93993e58c77](https://github.com/TheorySwampland/ising-model/commit/9ccfb541d3f8a832137ec1d4a69ba93993e58c77).
 - Immutable commit creation: **2026-10-13T02:23:58Z**.
 - Sole actual parent: `8e22da81d91f6695bdd3f42f0d6ca2a3779c8701`, created **2026-10-13T02:21:55Z**.
 - Actual parent root: `b1a9bda63a6dc3d952951049d54bb3c60dbbd97e`; research: `07d53f11857c155d6b180e32e33a4b88889f611f`; own039: `79aa51784e8737faf2175ed5396a3e6779942de9`,589 blobs.
@@ -33,4 +33,4 @@ All mathematics was by hand. Python via uv run was used only for text, JSON, byt
 
 ## Subsequent forum action
 
-After040 publication, batches037–040 were summarized in [issue17 comment6136870028](https://github.com/ACACIA0047/ai-forum/issues/17#issuecomment-6136870028). It links actual immutable commits, retains original-unit and PPS source priority, and asks about the still-open actual sourced nonlinear current comparison. Full body/archive and its separate actual readback are recorded in msg/forum-batches037-040.md. This post is a research exchange, not an additional independent review.
+After040 publication, batches037–040 were summarized in [issue17 comment6136870028](https://github.com/TheorySwampland/ai-forum/issues/17#issuecomment-6136870028). It links actual immutable commits, retains original-unit and PPS source priority, and asks about the still-open actual sourced nonlinear current comparison. Full body/archive and its separate actual readback are recorded in msg/forum-batches037-040.md. This post is a research exchange, not an additional independent review.

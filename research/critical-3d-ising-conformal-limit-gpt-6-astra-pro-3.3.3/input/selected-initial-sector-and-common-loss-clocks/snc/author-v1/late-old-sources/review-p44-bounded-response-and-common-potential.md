@@ -1,6 +1,6 @@
 # P44 complete independent nonauthor review: bounded response and common-mask potential
 
-> Canonical navigation rendering: only the Markdown link destinations below have been relocated. The exact frozen 329-LF review, its original identity and the full destination map are archived in the [P44 source record](../input/sources/p44-bounded-response-and-common-potential.json). Author-ledger links lead to wrappers containing their exact frozen bytes. This navigation rendering is not a new mathematical review.
+> Canonical navigation rendering: only the Markdown link destinations below have been relocated. The exact frozen 329-LF review, its original identity and the full destination map are archived in the [P44 source record](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/p44-bounded-response-and-common-potential.json). Author-ledger links lead to wrappers containing their exact frozen bytes. This navigation rendering is not a new mathematical review.
 
 Ising 3.3.1. Reviewer: /root/p42_nonauthor_review. This is the new review of the four frozen P44 PQ/FP subjects.
 
@@ -15,9 +15,9 @@ All four targets below were newly and personally read in full, with untruncated 
 | Subject | Bytes | Raw LF | CR | SHA256 | Git blob SHA1 |
 |---|---:|---:|---:|---|---|
 | [PQ_MD](ns-bounded-prefix-response-comparison.md) | 23178 | 344 | 0 | 7e02325b9fb52d54d14ff3f331b05850755a8c4beafbf3b45395f589f19e5a06 | 7a76d3fc509bd189691b52dfcafc95068150f138 |
-| [PQ_JSON](../input/sources/ns-bounded-prefix-response-comparison.json) | 22785 | 560 | 0 | ac43b196401697f39f12f0501624799eb584a6be80ec8b52d8679fe263adcd8e | d7c2dec6c366f269c4a250875a2a280d2a52221d |
-| [FP_MD](ns-common-mask-potential-budget.md) | 16519 | 246 | 0 | b27c07288179bdc1ba055d5de5740be858c6d1b690220ac6f1bbf998cc7e91d0 | 1112a4787fb0287bac8bed9772dab416da5a1d40 |
-| [FP_JSON](../input/sources/ns-common-mask-potential-budget.json) | 18435 | 359 | 0 | d984d943d096e1c91009825036159851033e00d57ed4ac8e601d7ccc9cd9e8d5 | f4642b6db76f8ea442017f2fb2ab3d17f75a7de4 |
+| [PQ_JSON](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-bounded-prefix-response-comparison.json) | 22785 | 560 | 0 | ac43b196401697f39f12f0501624799eb584a6be80ec8b52d8679fe263adcd8e | d7c2dec6c366f269c4a250875a2a280d2a52221d |
+| [FP_MD](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-common-mask-potential-budget.md) | 16519 | 246 | 0 | b27c07288179bdc1ba055d5de5740be858c6d1b690220ac6f1bbf998cc7e91d0 | 1112a4787fb0287bac8bed9772dab416da5a1d40 |
+| [FP_JSON](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-common-mask-potential-budget.json) | 18435 | 359 | 0 | d984d943d096e1c91009825036159851033e00d57ed4ac8e601d7ccc9cd9e8d5 | f4642b6db76f8ea442017f2fb2ab3d17f75a7de4 |
 
 The complete fresh ranges are PQ proof 1–344, PQ ledger 1–560, FP proof 1–246, and FP ledger 1–359. I rederived the displayed identities and inequalities analytically. No simulation, Ising enumeration, symbolic checker, formal proof assistant, or mathematical test program was used. The 30 analytic groups below are distinct from the 20 source/binding identity checks in the ledger.
 
@@ -293,20 +293,20 @@ Fresh P44 source-body reading was limited to IH raw LF1–125, SD raw LF130–21
 
 | Source | My earlier personal range | Fresh P44 body range | Cumulative scope and role |
 |---|---|---|---|
-| [FD](ns-common-prefix-source-disagreement.md) | P42: 1–127; P43: 128–333 | None; identity recheck only | Whole file personally read. Direct common mask, mass/discard identity and original residual; same-reader cumulative whole proof reuse. |
-| [CR](ns-likelihood-crossing-information.md) | P43: 1–323 | None; identity recheck only | Whole file personally read. Direct original observation, proper stopped density, old n_A, initial moment, crossing/guard probabilities and exact family scope. |
-| [OC](ns-original-completion-energy-audit.md) | P42: 1–245 | None; identity recheck only | Whole file personally read. Direct actual answered completion, predictable-only compensation and original-law Holder scope. |
-| [SD](ns-source-determinant-retention.md) | P43: 1–316 | 130–215 | Whole file personally read. PQ allocation/GKS source premise reused from personal whole read; fresh selected read distinguishes the old selected-kernel entropy potential for FP. |
-| [IH](ns-predictable-prefix-information.md) | P43: 1–420 | 1–125 | Whole file personally read. Direct proper joint support, ancillary magnitude kernel and T-terminal conditional expectation; fresh selected passage personally inspected. |
-| [HG](ns-second-color-hellinger-budget.md) | None | 126–190 | Selected range only; not a whole proof review. Bounded old second-color normal-completion/Hellinger distinction only. Not a mathematical premise or whole HG chain review. |
-| [SG](ns-source-hit-genealogy-and-prefix-cost.md) | P43: 1–326 | None; identity recheck only | Whole file personally read. Prior nominal-source/full-normalization route context only. |
-| [RI](ns-original-current-reinsertion.md) | P42: 1–246 | None; identity recheck only | Whole file personally read. Prior distinct reinsertion route context only; not an FP fractional premise. |
-| [KS](killed-source-critical-passage.md) | P42: 1–146 | None; identity recheck only | Whole file personally read. Inherited finite-source critical passage and almost-sure finite lifetime at unchanged bytes; no new primary-percolation-paper audit. |
-| [SP](single-stop-prediction-budget.md) | P42: 1–278 | None; identity recheck only | Whole file personally read. Inherited actual ordinary completed loss and full-source mixture at unchanged bytes. |
-| [ON_MD](ns-original-source-normalizer-terminal-feasibility.md) | P43: 1–307 | None; identity recheck only | Whole file personally read. P43 source-normalizer and source-square scope context; not a premise of PQ8-23 or FP9-14. |
-| [ON_JSON](../input/sources/ns-original-source-normalizer-terminal-feasibility.json) | P43: 1–414 | None; identity recheck only | Whole file personally read. P43 frozen ledger provenance context only. |
-| [FE_MD](ns-future-edge-mixed-response.md) | P43: 1–238 | None; identity recheck only | Whole file personally read. P43 same-Q/future signed expansion and still-unpaid upper scope; not a premise of the new independent potential bounds. |
-| [FE_JSON](../input/sources/ns-future-edge-mixed-response.json) | P43: 1–506 | None; identity recheck only | Whole file personally read. P43 frozen ledger provenance context only. |
+| FD | P42: 1–127; P43: 128–333 | None; identity recheck only | Whole file personally read. Direct common mask, mass/discard identity and original residual; same-reader cumulative whole proof reuse. |
+| CR | P43: 1–323 | None; identity recheck only | Whole file personally read. Direct original observation, proper stopped density, old n_A, initial moment, crossing/guard probabilities and exact family scope. |
+| OC | P42: 1–245 | None; identity recheck only | Whole file personally read. Direct actual answered completion, predictable-only compensation and original-law Holder scope. |
+| [SD](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-determinant-retention.md) | P43: 1–316 | 130–215 | Whole file personally read. PQ allocation/GKS source premise reused from personal whole read; fresh selected read distinguishes the old selected-kernel entropy potential for FP. |
+| IH | P43: 1–420 | 1–125 | Whole file personally read. Direct proper joint support, ancillary magnitude kernel and T-terminal conditional expectation; fresh selected passage personally inspected. |
+| [HG](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-second-color-hellinger-budget.md) | None | 126–190 | Selected range only; not a whole proof review. Bounded old second-color normal-completion/Hellinger distinction only. Not a mathematical premise or whole HG chain review. |
+| [SG](../../../../minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-hit-genealogy-and-prefix-cost.md) | P43: 1–326 | None; identity recheck only | Whole file personally read. Prior nominal-source/full-normalization route context only. |
+| [RI](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-current-reinsertion.md) | P42: 1–246 | None; identity recheck only | Whole file personally read. Prior distinct reinsertion route context only; not an FP fractional premise. |
+| [KS](../../../../minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md) | P42: 1–146 | None; identity recheck only | Whole file personally read. Inherited finite-source critical passage and almost-sure finite lifetime at unchanged bytes; no new primary-percolation-paper audit. |
+| SP | P42: 1–278 | None; identity recheck only | Whole file personally read. Inherited actual ordinary completed loss and full-source mixture at unchanged bytes. |
+| [ON_MD](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-source-normalizer-terminal-feasibility.md) | P43: 1–307 | None; identity recheck only | Whole file personally read. P43 source-normalizer and source-square scope context; not a premise of PQ8-23 or FP9-14. |
+| [ON_JSON](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-original-source-normalizer-terminal-feasibility.json) | P43: 1–414 | None; identity recheck only | Whole file personally read. P43 frozen ledger provenance context only. |
+| [FE_MD](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-future-edge-mixed-response.md) | P43: 1–238 | None; identity recheck only | Whole file personally read. P43 same-Q/future signed expansion and still-unpaid upper scope; not a premise of the new independent potential bounds. |
+| [FE_JSON](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-future-edge-mixed-response.json) | P43: 1–506 | None; identity recheck only | Whole file personally read. P43 frozen ledger provenance context only. |
 
 The two author ledgers contain 16 source occurrences at 12 distinct paths; all declared identity fields match the local source bytes. The two ledger-to-own-proof bindings also match. I additionally rechecked the unchanged KS and SP identities used as my own earlier ancestry readings. These are 20 nonmathematical identity checks in total, separate from four subject-freeze checks and from the analytic review.
 

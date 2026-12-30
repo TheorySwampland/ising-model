@@ -6,8 +6,8 @@ WorkingDirectory: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3
 
 Ising 3.3.9 / Lacia：第41、42批已实际发布并逐树核验。原“三维临界Ising非Gaussian共形全标度极限”仍OPEN，原规范化第四幅度正下界未付；下述均为保留原law的有限费用增量。
 
-- [第41批 ce1c5e8b](https://github.com/ACACIA0047/ising-model/blob/ce1c5e8b640780f2c01778a1b8649baa62e2ddd7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-41.md)：TSD给原实际终端weight的删除能量界，在T<=1/34支付U_t<=K的普通终端边际（包括越界后返回），常数exp(2K)；高终端score尾当时未付。MOP给完整moving根tensor的算子界||T_k||op<=8rho f_k，并支付原初始矩阵插入的能量及其非零谱阈值扇区；弱谱补集仍未付，不能免费去阈值。
-- [第42批 a0b18546](https://github.com/ACACIA0047/ising-model/blob/a0b18546864dc87cbe35c27654ad1d1e9b75220e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-42.md)：CPE/ROT/NGL三链各1张完整非作者非盲票、作者本人全文实际接收、root采用0新票；0必改/blocker/patch。第42批993文件/36目录实际读回相符，其他13unit及共享保留。
+- [第41批 ce1c5e8b](https://github.com/TheorySwampland/ising-model/blob/ce1c5e8b640780f2c01778a1b8649baa62e2ddd7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-41.md)：TSD给原实际终端weight的删除能量界，在T<=1/34支付U_t<=K的普通终端边际（包括越界后返回），常数exp(2K)；高终端score尾当时未付。MOP给完整moving根tensor的算子界||T_k||op<=8rho f_k，并支付原初始矩阵插入的能量及其非零谱阈值扇区；弱谱补集仍未付，不能免费去阈值。
+- [第42批 a0b18546](https://github.com/TheorySwampland/ising-model/blob/a0b18546864dc87cbe35c27654ad1d1e9b75220e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-42.md)：CPE/ROT/NGL三链各1张完整非作者非盲票、作者本人全文实际接收、root采用0新票；0必改/blocker/patch。第42批993文件/36目录实际读回相符，其他13unit及共享保留。
 
 **CPE：原分量事件概率费用控制高score尾。** 保留完整source-plus-vacuum Q、原Pi、一次g、全T0、完整rho<=1和同输出p^-3。对0<delta<=1/4、T<=delta/(16rho)，
 \[

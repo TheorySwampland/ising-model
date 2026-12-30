@@ -4,7 +4,7 @@ Unit **Ising 3.3.2**, batch28. This intake records the owner's complete reading 
 
 ## Exact source and reading scope
 
-Source: [critical-collision-occupation-budget.md](https://github.com/ACACIA0047/ising-model/blob/995e3259167d8cbda3e8b6b28ae0d73178d0737a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md).
+Source: [critical-collision-occupation-budget.md](https://github.com/TheorySwampland/ising-model/blob/995e3259167d8cbda3e8b6b28ae0d73178d0737a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/critical-collision-occupation-budget.md).
 
 Its full content has **12855 bytes /382 lines**, Git blob **c63824888ac55f4063728e43da1e10a592d3295f**, SHA-256 **7c41d07541d86e864e59c92872ba75f2538e3f90132b910a8f10ebecf20f87d9**.
 

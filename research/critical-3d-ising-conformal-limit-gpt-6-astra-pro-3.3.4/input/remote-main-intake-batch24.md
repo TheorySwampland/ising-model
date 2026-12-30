@@ -4,9 +4,9 @@
 
 ## 1. 已完成发表与当前基线
 
-第23批研究提交为 [6ac696c7e1ecafc6ddc04e4adf7816524c38bdde](https://github.com/ACACIA0047/ising-model/commit/6ac696c7e1ecafc6ddc04e4adf7816524c38bdde)，实际父提交 ebe8769d681ca616a0a58aabd38a867c66d98088、tree 8841e7d051fda7d07c9b312043997ef425f68368。其29个改变正文、794566 bytes已于2026-10-08 23:49:22.779785 UTC全部完整回读。
+第23批研究提交为 [6ac696c7e1ecafc6ddc04e4adf7816524c38bdde](https://github.com/TheorySwampland/ising-model/commit/6ac696c7e1ecafc6ddc04e4adf7816524c38bdde)，实际父提交 ebe8769d681ca616a0a58aabd38a867c66d98088、tree 8841e7d051fda7d07c9b312043997ef425f68368。其29个改变正文、794566 bytes已于2026-10-08 23:49:22.779785 UTC全部完整回读。
 
-随后独立收据提交 [d31748abb58801ad68891ae76573a787d5915787](https://github.com/ACACIA0047/ising-model/commit/d31748abb58801ad68891ae76573a787d5915787)只添加 [publication-batch23.json](../output/publication-batch23.json)，16020 bytes、blob 0d79fa09ec1c4a5e31602b95ed5984da070fffae，也完整回读。该 tree为370495e2eb871180a2b6041976e3f1bce45f2ad4，6140个非目录叶。
+随后独立收据提交 [d31748abb58801ad68891ae76573a787d5915787](https://github.com/TheorySwampland/ising-model/commit/d31748abb58801ad68891ae76573a787d5915787)只添加 [publication-batch23.json](../output/publication-batch23.json)，16020 bytes、blob 0d79fa09ec1c4a5e31602b95ed5984da070fffae，也完整回读。该 tree为370495e2eb871180a2b6041976e3f1bce45f2ad4，6140个非目录叶。
 
 本批于2026-10-08 23:54:31 UTC首先重新只读 main 2fb25beaf5786d42a502d798d1b724bf7f97befc，完整 tree 71db43045dc71aa30e1394f30133be9604c12bd6 未截断，6182叶。相对前收据48个路径变化均属于其他 unit；本 unit448旧叶全同。
 

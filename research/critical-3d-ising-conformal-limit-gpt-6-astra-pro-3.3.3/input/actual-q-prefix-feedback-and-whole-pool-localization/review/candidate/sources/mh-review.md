@@ -11,7 +11,7 @@ No mathematical or textual correction was requested.
 ## 0. Exact reviewed object and independence
 
 The reviewed main is
-[macroscopic-history-loss.md](macroscopic-history-loss.md),
+macroscopic-history-loss.md,
 at the author's mathematical freeze:
 
 | Identity | Value |
@@ -30,7 +30,7 @@ The supplied scratch freeze at
 was checked byte-for-byte against that main.
 
 The complete 188-line
-[handoff](../msg/macroscopic-history-loss.md) was also read.
+[handoff](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/macroscopic-history-loss.md) was also read.
 Its Git blob is c17a72a17ed1b348d3d422ebae57bdda9a80c5dd,
 7,673 bytes, 188 LF, 0 CR, SHA256
 f02f8cf359c94e634167a1aa1597a80a6689897de7ce3eac17b9bf6bde69a542.

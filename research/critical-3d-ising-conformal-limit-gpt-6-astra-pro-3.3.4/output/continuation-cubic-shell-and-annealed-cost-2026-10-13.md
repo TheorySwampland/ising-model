@@ -1,6 +1,6 @@
 # 原立方壳条件校准与指数代价
 
-**Unit：Ising 3.3.4。原始三维临界 Ising 非高斯共形标度极限仍为 OPEN。** 这是接在 [fec6f30b](https://github.com/ACACIA0047/ising-model/commit/fec6f30b6fd9df8f0b655f3e94bc79afa04fce28) 后的第二自然研究批次。第一批的19件固定提交全文读回及路径保护已完成，见 [实际发布回执](publication-endpoint-likelihood-and-colored-geometry-2026-10-13.json)。
+**Unit：Ising 3.3.4。原始三维临界 Ising 非高斯共形标度极限仍为 OPEN。** 这是接在 [fec6f30b](https://github.com/TheorySwampland/ising-model/commit/fec6f30b6fd9df8f0b655f3e94bc79afa04fce28) 后的第二自然研究批次。第一批的19件固定提交全文读回及路径保护已完成，见 [实际发布回执](publication-endpoint-likelihood-and-colored-geometry-2026-10-13.json)。
 
 本批把上一批有限图的“路径预算过大”问题放回完整三维格点。新结果同时支付原模型支持、外部路径、全部 Gaussian 权重、真实方差、全部实半径和所构造事件的实际概率。其结论是一个严格的条件校准：旧预算不能逐配置反向刻画真实超额；这里构造的坏配置又极其稀有，其原平均贡献消失。原典型几何及宏观非 Gaussian 输入没有因此得到。
 

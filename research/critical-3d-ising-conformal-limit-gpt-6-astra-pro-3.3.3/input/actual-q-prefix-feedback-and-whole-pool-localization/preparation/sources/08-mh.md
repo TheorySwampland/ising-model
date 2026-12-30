@@ -820,13 +820,13 @@ input to MH1--MH34. The fixed owned tree for this batch is
 | input/problem.md | 30a1064c0386821a8a3653fa52eb0e8791b92a76 | All 18 lines; the exact model, pure-power normalization and full field/conformal target. |
 | input/README.md | 900acd4fa53f3bb5ce4c5524a1c43387a612e159 | All 23 lines; research and source requirements. |
 | Repository Guide | 0f0b092d419aeb62b1cccce22a8c66929b38e05a | All 30 lines at batch15-remote-repository-guide.md; root AGENTS.md also read in full. AGENTS2 was not read. |
-| [HV](history-variance-loss.md) | 51bce2bea74aff7f97f0d4ef39ef51636bcf4d54 | Lines 1--430 and 459--646 continuously this batch; Sections 2--3 reread to check fixed-prefix application of HV7/HV15. Its complete mathematical freeze was authored/read back in batch 14 and independently reviewed, with only status/provenance changes afterward. |
-| [HV review](history-variance-loss-review.md) | 2fcc1b947198bea8b30471a98b8c763f1a782139 | Full 430-line nonauthor review by /root/gram_response read back in batch 14. Its unchanged identity was rechecked here. The reviewed math freeze is 99b0029106be4eb5947901f1f1bb2f0f85c8b51f. |
-| [EX](source-exterior-response.md) | 47926f3cab0b801b346a5d53af03e1f469566a99 | Lines 1--300 continuously: source-cylinder weights, actual zero-query rule, terminal deletion law. A first filename guess was absent; the correct file was located before any adoption. |
-| [SP](source-pair-response.md) | eb56daf5ed8006712e83bbf71421c4c724e27535 | Lines 1--250, 287--420, and 460--507 continuously: full rooted first-pair recursion and its infinite passage, positive distinct/collision remainders, original positive source sum and SP21. Only the nonnegative remainder is used in MH26. |
-| [HC](source-completion-response.md) | de235532c1b5d48235e7fd14d65fe9a983cb76ff | Lines 55--425 continuously: finite FK/parity coupling, actual critical finite-cluster proof, source toggle, full zero-query completion and normalized terminal law. No differentiated-tail conclusion is needed. |
-| [DS](deletion-stability-response.md) | 385dd89ce08b8d9b6d0e52e757bdeb5e6dc7e353 | Lines 1--195 continuously, including the complete operative response/convolution comparison through DS9; DS9 reread for MH34. |
-| [WM](ward-matching-response.md) | e1ae97ef5265ca174a2da040232b3f767c233050 | Lines 1--170 continuously, including the full original-mesh box-cover convolution proof WM1--WM8. Used only to audit the unconditioned M0 scope, not to bound a wired prefix. |
+| HV | 51bce2bea74aff7f97f0d4ef39ef51636bcf4d54 | Lines 1--430 and 459--646 continuously this batch; Sections 2--3 reread to check fixed-prefix application of HV7/HV15. Its complete mathematical freeze was authored/read back in batch 14 and independently reviewed, with only status/provenance changes afterward. |
+| HV review | 2fcc1b947198bea8b30471a98b8c763f1a782139 | Full 430-line nonauthor review by /root/gram_response read back in batch 14. Its unchanged identity was rechecked here. The reviewed math freeze is 99b0029106be4eb5947901f1f1bb2f0f85c8b51f. |
+| EX | 47926f3cab0b801b346a5d53af03e1f469566a99 | Lines 1--300 continuously: source-cylinder weights, actual zero-query rule, terminal deletion law. A first filename guess was absent; the correct file was located before any adoption. |
+| SP | eb56daf5ed8006712e83bbf71421c4c724e27535 | Lines 1--250, 287--420, and 460--507 continuously: full rooted first-pair recursion and its infinite passage, positive distinct/collision remainders, original positive source sum and SP21. Only the nonnegative remainder is used in MH26. |
+| HC | de235532c1b5d48235e7fd14d65fe9a983cb76ff | Lines 55--425 continuously: finite FK/parity coupling, actual critical finite-cluster proof, source toggle, full zero-query completion and normalized terminal law. No differentiated-tail conclusion is needed. |
+| DS | 385dd89ce08b8d9b6d0e52e757bdeb5e6dc7e353 | Lines 1--195 continuously, including the complete operative response/convolution comparison through DS9; DS9 reread for MH34. |
+| WM | e1ae97ef5265ca174a2da040232b3f767c233050 | Lines 1--170 continuously, including the full original-mesh box-cover convolution proof WM1--WM8. Used only to audit the unconditioned M0 scope, not to bound a wired prefix. |
 
 The batch-14 output was consulted through line 220 for orientation,
 not treated as a proof or claimed to have been read in full.
@@ -879,7 +879,7 @@ limits, both finite examples, and every scope statement.
 ## 11. Complete independent review and unchanged mathematical freeze
 
 The full nonauthor review is
-[macroscopic-history-loss-review.md](macroscopic-history-loss-review.md),
+[macroscopic-history-loss-review.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/macroscopic-history-loss-review.md),
 by /root/gram_response, with verdict **PASS** and no mathematical
 or textual correction request. It covers every MH1--MH34 statement
 and all 876 LF of the frozen main, including the actual source laws,

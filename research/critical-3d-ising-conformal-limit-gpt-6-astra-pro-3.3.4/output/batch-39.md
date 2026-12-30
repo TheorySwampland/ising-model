@@ -4,7 +4,7 @@ Unit 仍为 **Ising 3.3.4**。native 起草，root 完整读取四份主审后�
 
 本批只读基线 main **f477889e237eb88fff6a5b3a64a7beedbb36f338**，tree **6b6d9defdf95a3eb89c9ae39383b2c9f3686b9ac**，观测于 2026-10-09 10:43:16 UTC。完整清单 11607 个非目录叶、13 个平等 unit、本 unit835叶；19部分不可变子树组装，全部 1027 个 Git tree hash独立核同。[地图](../input/remote-main-intake-batch39.md)给出全部 unit 的变化，826旧本地非导航文件与3个remote-only叶受保护。
 
-第38研究提交 [1f03b043](https://github.com/ACACIA0047/ising-model/commit/1f03b04326ade805003edbdf317f21caa71ac083) 的27个完整原始UTF-8 body／1,860,970 bytes 已逐字节及五身份核同；独立回执 [f477889e](https://github.com/ACACIA0047/ising-model/commit/f477889e237eb88fff6a5b3a64a7beedbb36f338) 的42,397 bytes／878 LF也已完整核同。两次实际条件更新各首次成功，分别保留11579个未选叶和全部11606个原叶。后续本地汇总曾因旧helper期待的回执校验文件名不同而停止，另建root v2读取实际已有校验文件后成功；原错误记录保留，这不是CAS或原文核验失败。
+第38研究提交 [1f03b043](https://github.com/TheorySwampland/ising-model/commit/1f03b04326ade805003edbdf317f21caa71ac083) 的27个完整原始UTF-8 body／1,860,970 bytes 已逐字节及五身份核同；独立回执 [f477889e](https://github.com/TheorySwampland/ising-model/commit/f477889e237eb88fff6a5b3a64a7beedbb36f338) 的42,397 bytes／878 LF也已完整核同。两次实际条件更新各首次成功，分别保留11579个未选叶和全部11606个原叶。后续本地汇总曾因旧helper期待的回执校验文件名不同而停止，另建root v2读取实际已有校验文件后成功；原错误记录保留，这不是CAS或原文核验失败。
 
 [来源索引](../input/batch39-source.json)完整保留四原账及四freeze的可逆结构，并把当前旁匹配与历史ref/null分开。[采用范围](../input/adoption-scope-batch39.md)明示本批边界；未来B39发布及回执按实际执行另记。
 

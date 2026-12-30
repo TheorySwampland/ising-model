@@ -187,8 +187,8 @@ No original response or conditional-variance fluctuation floor, lost-connection 
 
 **Final mathematical verdict for the exact v2 main and complete pre-acceptance handoff identified in §1: PASS, no remaining required changes.** Every section, IDU1–IDU34 and every unnumbered proof was assessed in the complete final object, with the necessary original proof scopes actually read and the single source-description revision fully checked. This is the one new IDU independent review. The saved review requires actual complete self-read, final identity checks and a separate post-check clock for formal delivery; those operations and their resulting review identity are reported only after they occur. Author acceptance, root integration and publication are not prerecordable consequences of this verdict. The original problem remains **OPEN**.
 
-[IID]: https://github.com/ACACIA0047/ising-model/blob/ebf4cedc367189b9a986ad778e154d7a9c007c38/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/iid-dilution-calibration.md
-[IIDR]: https://github.com/ACACIA0047/ising-model/blob/ebf4cedc367189b9a986ad778e154d7a9c007c38/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch28-iid-dilution-review.md
-[IF]: https://github.com/ACACIA0047/ising-model/blob/fb22c4ebe822a3ba4c148fbdf56de3b2516a333e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/information-flow.md
+[IID]: https://github.com/TheorySwampland/ising-model/blob/ebf4cedc367189b9a986ad778e154d7a9c007c38/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/iid-dilution-calibration.md
+[IIDR]: https://github.com/TheorySwampland/ising-model/blob/ebf4cedc367189b9a986ad778e154d7a9c007c38/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch28-iid-dilution-review.md
+[IF]: https://github.com/TheorySwampland/ising-model/blob/fb22c4ebe822a3ba4c148fbdf56de3b2516a333e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/information-flow.md
 [GR]: https://arxiv.org/pdf/0901.1625
 [FV]: https://www.unige.ch/math/folks/velenik/smbook/Ising_Model.pdf

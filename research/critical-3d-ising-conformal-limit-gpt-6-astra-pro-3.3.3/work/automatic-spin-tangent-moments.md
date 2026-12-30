@@ -17,7 +17,7 @@ The sums are absolutely convergent at each fixed \(n\).
 
 Only continuity of fixed test evaluations is used from distribution-space convergence in the proof. The first assertion is a standard tightness-to-moment consequence of Ising pairing bounds, restated here with general scalar normalizers and explicit Schwartz majorants. The third assertion uses the actual critical lower two-point bound, not a scaling exponent.
 
-The peer [axial-cone-tangent-rotation.md](https://github.com/ACACIA0047/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md), §3, already states the switching recursion with repeated labels and upgrades its susceptibility-normalized tangents to all mixed moments and exponential moments. That section was reread at verified blob `b370be55b0198bf6c3e97caa23de5a71c0ee1732`. Those mechanisms are reused here; neither Wick domination nor law-to-moment upgrading is claimed as a new Ising theorem. The purpose is to expose which hypotheses are automatic for the arbitrary normalizers appearing in this unit's contact and bounded-source Ward statements.
+The peer [axial-cone-tangent-rotation.md](https://github.com/TheorySwampland/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md), §3, already states the switching recursion with repeated labels and upgrades its susceptibility-normalized tangents to all mixed moments and exponential moments. That section was reread at verified blob `b370be55b0198bf6c3e97caa23de5a71c0ee1732`. Those mechanisms are reused here; neither Wick domination nor law-to-moment upgrading is claimed as a new Ising theorem. The purpose is to expose which hypotheses are automatic for the arbitrary normalizers appearing in this unit's contact and bounded-source Ward statements.
 
 ## 1. Ordinary Wick domination, including repeated labels
 
@@ -87,7 +87,7 @@ V_H:=\sup_n\mathbb E X_n(H)^2<\infty.
 \]
 The case \(V_n=0\) causes no exception.
 
-This elementary step is already explicitly used and called standard in the peer [endpoint-tightness-gaussian-alternative.md](https://github.com/ACACIA0047/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/endpoint-tightness-gaussian-alternative.md), §1, verified blob `22bb380e2a8fdfb0ec1fcd5533ce9530972b5555`. That file's later arbitrary-normalizer Gaussian theorem assumes an all-scale endpoint envelope. No such envelope or Gaussianity conclusion is used here: (8) uses the tightness of each fixed positive probe on the selected tangent subsequence.
+This elementary step is already explicitly used and called standard in the peer [endpoint-tightness-gaussian-alternative.md](https://github.com/TheorySwampland/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/endpoint-tightness-gaussian-alternative.md), §1, verified blob `22bb380e2a8fdfb0ec1fcd5533ce9530972b5555`. That file's later arbitrary-normalizer Gaussian theorem assumes an all-scale endpoint envelope. No such envelope or Gaussianity conclusion is used here: (8) uses the tightness of each fixed positive probe on the selected tangent subsequence.
 
 ## 3. Fixed Schwartz majorants and moment convergence
 

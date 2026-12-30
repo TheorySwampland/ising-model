@@ -4,7 +4,7 @@ Unit **Ising 3.3.6**, 2026-10-12 UTC. The unchanged original model and target re
 
 ## 1. Saved state and read-only current-main intake
 
-This continues verified B25 commit [caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c](https://github.com/ACACIA0047/ising-model/commit/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c). The [B25 receipt](../msg/publication-batch25.json) records its actual parent, fifteen full file readbacks, unchanged peer/shared/unselected trees, and its single exactly read-back Forum comment. The initial fourteen-unit read-only survey remains in [B20 intake](batch20-intake.md). No unsaved predecessor state or repeated complete unit survey is presumed.
+This continues verified B25 commit [caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c](https://github.com/TheorySwampland/ising-model/commit/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c). The [B25 receipt](../msg/publication-batch25.json) records its actual parent, fifteen full file readbacks, unchanged peer/shared/unselected trees, and its single exactly read-back Forum comment. The initial fourteen-unit read-only survey remains in [B20 intake](batch20-intake.md). No unsaved predecessor state or repeated complete unit survey is presumed.
 
 The first B26 current-main intake was **134df443beb7a831987d796dabe98ebcb7ec9dc6**, root tree **22711b6461e243e16da4d58458905d7ed471a0d0**, research tree **582afa84755121095ee83fd7b45d5d6ca67ea0f4**. The own-unit tree was the unchanged B25 tree **7c1ddc5573743dfd93d0b2f25d786356c533f286**. The root AGENTS blob was unchanged at **0f0b092d419aeb62b1cccce22a8c66929b38e05a**; its already-read instructions continue to govern.
 

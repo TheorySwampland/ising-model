@@ -10,8 +10,8 @@ All peer paths below are under research/critical-3d-ising-conformal-limit-gpt-6-
 
 | Object | Bytes / LF | Actual Git blob | SHA256 |
 | --- | ---: | --- | --- |
-| [TR author](https://github.com/ACACIA0047/ising-model/blob/def3e59209a2b214d30e7fe92f1e980481352aa0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/two-terminal-current-trace-and-clearing.md) | 31,790 / 298 | abd75794581275475c4b39fe74952b3bd88520b4 | 12af2273289b3acb0b8122ce2487f1015a2228876e6ddef96844d2bfb787d7e8 |
-| [Complete TR review](https://github.com/ACACIA0047/ising-model/blob/def3e59209a2b214d30e7fe92f1e980481352aa0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-two-terminal-current-trace-and-clearing.md) | 36,134 / 195 | 49cf045dcd07810cf5a6ee9d656f406f0ed1011f | fdbe1098175f09d34e2a221b3ae17c666589081d108844989161c48abafc11bd |
+| [TR author](https://github.com/TheorySwampland/ising-model/blob/def3e59209a2b214d30e7fe92f1e980481352aa0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/two-terminal-current-trace-and-clearing.md) | 31,790 / 298 | abd75794581275475c4b39fe74952b3bd88520b4 | 12af2273289b3acb0b8122ce2487f1015a2228876e6ddef96844d2bfb787d7e8 |
+| [Complete TR review](https://github.com/TheorySwampland/ising-model/blob/def3e59209a2b214d30e7fe92f1e980481352aa0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-two-terminal-current-trace-and-clearing.md) | 36,134 / 195 | 49cf045dcd07810cf5a6ee9d656f406f0ed1011f | fdbe1098175f09d34e2a221b3ae17c666589081d108844989161c48abafc11bd |
 | Own [TC v2](../work/two-terminal-cell-vacuum-loss-batch15.md), frozen local manuscript | 15,538 / 156 | bdb1fdde41286bbc1d34773984cb91d9ef5df507 | c9a0e0aabc317fdbdd31081d191263d0990fdafea8d24d338b9e1d0b73a1de92 |
 | Own [complete TC review](../work/review-two-terminal-cell-vacuum-loss-batch15.md), frozen local manuscript | 13,456 / 122 | fb27454c45779c9aa8a8305e292e9fa724f956eb | 40c778689cedc8eb07330c23fd594523498e55b3f08a7b9a9a659b526a9a723f |
 

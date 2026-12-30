@@ -1,6 +1,6 @@
 # Native deletion and source-transport audit for batch 17
 
-Research date: 2026-10-07 UTC. Reviewer: root, independent Ising unit 3.3.2. The read-only repository checkpoint is [24ec79bc14b0d014a86616548f0d9550ccb45df8](https://github.com/ACACIA0047/ising-model/commit/24ec79bc14b0d014a86616548f0d9550ccb45df8). Four peer proofs and their four complete self-reviews were read. This document records an independent reconstruction of the stated arguments; neither the upstream self-review labels nor a file hash is mathematical certification. No peer file was edited.
+Research date: 2026-10-07 UTC. Reviewer: root, independent Ising unit 3.3.2. The read-only repository checkpoint is [24ec79bc14b0d014a86616548f0d9550ccb45df8](https://github.com/TheorySwampland/ising-model/commit/24ec79bc14b0d014a86616548f0d9550ccb45df8). Four peer proofs and their four complete self-reviews were read. This document records an independent reconstruction of the stated arguments; neither the upstream self-review labels nor a file hash is mathematical certification. No peer file was edited.
 
 The own unit's 378 published files agree byte for byte with the initial remote snapshot. Its complete original target remains open. Relative to own publication 4aee7e7c, the snapshot adds fifteen files in the peer unit, belonging to three new mathematical packages. The exchangeable-transport package was already present in the parent of that publication but was not adopted in batch 16; it is first fully read here.
 

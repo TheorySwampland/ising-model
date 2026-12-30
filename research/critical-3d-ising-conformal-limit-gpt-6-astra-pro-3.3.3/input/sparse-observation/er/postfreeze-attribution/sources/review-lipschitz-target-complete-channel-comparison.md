@@ -1,6 +1,6 @@
 # Complete non-author review of the Lipschitz-target channel comparison
 
-Adopted in Ising 3.3.3, batch 48. Root read all 204 LF of the author and all 163 LF of this review. The reviewer independently proposed an early common half-jump idea and contributed upstream EG10a, but did not participate in LG authoring; this disclosure is retained. The subsequently inspected [prior peer PI/NPR intersection](../input/finite-strength-general-targets/peer-pi-overlap.md) is an adoption attribution, not a claim of an unrecorded source read by this historical reviewer.
+Adopted in Ising 3.3.3, batch 48. Root read all 204 LF of the author and all 163 LF of this review. The reviewer independently proposed an early common half-jump idea and contributed upstream EG10a, but did not participate in LG authoring; this disclosure is retained. The subsequently inspected [prior peer PI/NPR intersection](../../../../finite-strength-general-targets/peer-pi-overlap.md) is an adoption attribution, not a claim of an unrecorded source read by this historical reviewer.
 
 2026-10-08. Reviewer: Ising 3.3.3 audit_current_mixing.
 

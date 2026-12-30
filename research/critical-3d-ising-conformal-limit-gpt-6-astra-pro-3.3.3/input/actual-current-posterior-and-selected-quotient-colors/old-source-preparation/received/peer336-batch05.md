@@ -4,7 +4,7 @@ Unit: Ising 3.3.6. Date: 2026-10-09, Asia/Shanghai. This batch completes the phy
 
 ## Complete FK output with hidden marks
 
-The [FK manuscript](../work/current-fk-completion.md) starts with exactly the original ordered same-source pair, one sourced current and one independent vacuum current. It fairly colors their complete components as in batch 04. Conditional on that color and pair, the total integer current is at twice the original coupling on the agreement graph.
+The FK manuscript starts with exactly the original ordered same-source pair, one sourced current and one independent vacuum current. It fairly colors their complete components as in batch 04. Conditional on that color and pair, the total integer current is at twice the original coupling on the agreement graph.
 
 The credited ADTW/HJK source coupling adds independent Bernoulli edges with probability \(1-e^{-2J_e}\) there and gives the FK law at edge parameter \(1-e^{-4J_e}\), conditioned on the original pair being connected. The three successive correlation factors cancel against the original pair weight. Hence the exact marked output relative to the actual two-replica colored-FK base law \(\mathcal B\) is
 \[
@@ -45,11 +45,11 @@ Every fixed nonnegative summable source is recovered without changing its normal
 \]
 uniformly in containing outer boxes. This recovers a full Gaussian source at each fixed scale and passes the exact density and information identities. It gives no uniform cluster-tail rate while the physical scale grows.
 
-The [prior-scope audit](../msg/current-completion-peer-scope.md) found already published, broader FE/ID current-record and summable-mixture conclusions in Ising 3.3.3. Their priority is explicitly retained. This unit's qualitative completion is an independent reconstruction for its new interface, not a claim to first prove current finiteness or full-record convergence. The proof here does not adopt any unreviewed FE/ID argument as an added premise.
+The [prior-scope audit](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-completion-peer-scope.md) found already published, broader FE/ID current-record and summable-mixture conclusions in Ising 3.3.3. Their priority is explicitly retained. This unit's qualitative completion is an independent reconstruction for its new interface, not a claim to first prove current finiteness or full-record convergence. The proof here does not adopt any unreviewed FE/ID argument as an added premise.
 
 ## Distinct current compensation
 
-Let \(A\) be collision of two independent original sourced-plus-vacuum marked components, and let \(\mathcal C=A-\delta\) be its retained disjoint partition correction. The [comparison manuscript](../work/current-cluster-comparison.md) conditions each complete component and writes its forced-color likelihood \(F_S^\pm\).
+Let \(A\) be collision of two independent original sourced-plus-vacuum marked components, and let \(\mathcal C=A-\delta\) be its retained disjoint partition correction. The [comparison manuscript](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-cluster-comparison.md) conditions each complete component and writes its forced-color likelihood \(F_S^\pm\).
 
 Their opposite-color overlap is exactly
 \[
@@ -86,9 +86,9 @@ The long-path limit has \(\delta,A\to1/2\) and \(\operatorname{Var}(m)\to0\). It
 
 ## Review and next estimate
 
-The [FK review](../msg/current-fk-completion-review.md) independently reconstructs F1–F23, verifies the frozen colored-FK model and source blob, checks the local-exit limit before using nonpercolation, and audits the summable-source total-variation comparison. The [current-comparison review](../msg/current-cluster-comparison-review.md) independently reconstructs NC1–NC28, both current experiments, all overlap kernels and the exact finite certificate. Its sole requested clarification, omission of zero-mass source pairs from conditional sampling, was made before the final mathematical freeze.
+The FK review independently reconstructs F1–F23, verifies the frozen colored-FK model and source blob, checks the local-exit limit before using nonpercolation, and audits the summable-source total-variation comparison. The [current-comparison review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-cluster-comparison-review.md) independently reconstructs NC1–NC28, both current experiments, all overlap kernels and the exact finite certificate. Its sole requested clarification, omission of zero-mass source pairs from conditional sampling, was made before the final mathematical freeze.
 
-The [primary-source audit](../msg/source-variance-literature-note.md) locates the exact finite current-Bernoulli-FK coupling and its normalizer. The bounded search did not locate an additional source-variance comparison theorem; it does not claim that none exists.
+The [primary-source audit](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/source-variance-literature-note.md) locates the exact finite current-Bernoulli-FK coupling and its normalizer. The bounded search did not locate an additional source-variance comparison theorem; it does not claim that none exists.
 
 The remaining task is quantitative: control the same-color overlap weight, compare the original common even variance with the physical deficit, or supply an original-current response lower bound using the actual critical geometry. Containment in a larger FK graph only transfers upper-tail control. Neither completed current records nor a uniform source information ceiling gives the missing positive macroscopic fourth deficit.
 

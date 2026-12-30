@@ -278,12 +278,12 @@ A source-only child inspected older neighboring statements and reported their ex
 
 Only a new main orphan blob and its new source/freeze orphan are authorized. No existing author object, other unit, tree, commit, ref or Forum item is changed. No mathematical program, simulation, graph/count enumeration, symbolic checker, formal prover, received code or received helper was run. Self-written string, UTF8/hash and exact Git tree operations identify objects; all mathematics is analytic.
 
-[LOC]: https://github.com/ACACIA0047/ising-model/blob/21277f0b6d197d5035ccc7b6703dc06f89cfd48e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-odd-cluster-source-channel.md
-[FH]: https://github.com/ACACIA0047/ising-model/blob/21277f0b6d197d5035ccc7b6703dc06f89cfd48e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-fixed-horizon-source-disagreement.md
-[FQD]: https://github.com/ACACIA0047/ising-model/blob/21277f0b6d197d5035ccc7b6703dc06f89cfd48e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fixed-query-source-disagreement-delay.md
-[SG]: https://github.com/ACACIA0047/ising-model/blob/21277f0b6d197d5035ccc7b6703dc06f89cfd48e/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md
-[SG-review]: https://github.com/ACACIA0047/ising-model/blob/21277f0b6d197d5035ccc7b6703dc06f89cfd48e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md
-[IH]: https://github.com/ACACIA0047/ising-model/blob/21277f0b6d197d5035ccc7b6703dc06f89cfd48e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md
-[GOF]: https://github.com/ACACIA0047/ising-model/blob/21277f0b6d197d5035ccc7b6703dc06f89cfd48e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-odd-source-factorization.md
-[P45]: https://github.com/ACACIA0047/ising-model/blob/21277f0b6d197d5035ccc7b6703dc06f89cfd48e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-response-current-event.md
-[BFA]: https://github.com/ACACIA0047/ising-model/blob/21277f0b6d197d5035ccc7b6703dc06f89cfd48e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bounded-source-response-future-alternative.md
+[LOC]: https://github.com/TheorySwampland/ising-model/blob/21277f0b6d197d5035ccc7b6703dc06f89cfd48e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-odd-cluster-source-channel.md
+[FH]: https://github.com/TheorySwampland/ising-model/blob/21277f0b6d197d5035ccc7b6703dc06f89cfd48e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-fixed-horizon-source-disagreement.md
+[FQD]: https://github.com/TheorySwampland/ising-model/blob/21277f0b6d197d5035ccc7b6703dc06f89cfd48e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fixed-query-source-disagreement-delay.md
+[SG]: https://github.com/TheorySwampland/ising-model/blob/21277f0b6d197d5035ccc7b6703dc06f89cfd48e/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md
+[SG-review]: https://github.com/TheorySwampland/ising-model/blob/21277f0b6d197d5035ccc7b6703dc06f89cfd48e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md
+[IH]: https://github.com/TheorySwampland/ising-model/blob/21277f0b6d197d5035ccc7b6703dc06f89cfd48e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-predictable-prefix-information.md
+[GOF]: https://github.com/TheorySwampland/ising-model/blob/21277f0b6d197d5035ccc7b6703dc06f89cfd48e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/growing-odd-source-factorization.md
+[P45]: https://github.com/TheorySwampland/ising-model/blob/21277f0b6d197d5035ccc7b6703dc06f89cfd48e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-bounded-response-current-event.md
+[BFA]: https://github.com/TheorySwampland/ising-model/blob/21277f0b6d197d5035ccc7b6703dc06f89cfd48e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bounded-source-response-future-alternative.md

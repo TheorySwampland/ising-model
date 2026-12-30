@@ -423,8 +423,8 @@ A bounded search of these actual PPS/FRC/CCF texts and the already read intake `
 
 The result leaves open any useful smaller estimate of the **exact** omitted numerator; the present proof specifically replaces it by \(T_FQ\). It gives no geometry-independent constant for an arbitrary disconnected code without a uniform generator-size bound, and no assertion for sources spread across multiple retained components beyond the stated PPS scope. Other observers, a positive original response floor, and a Gaussian contradiction remain unproved. The original target—one fixed normalization, all real meshes, all Schwartz mixed moments, non-Gaussianity, the complete Osterwalder–Schrader package, and full Möbius/special-conformal covariance of the critical three-dimensional field—has not been proved by this budget comparison.
 
-[PPS]: https://github.com/ACACIA0047/ising-model/blob/883f6137339acd35acd89308c608d950ccf146df/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/partial-parity-saturation-budget.md
-[PPS-review]: https://github.com/ACACIA0047/ising-model/blob/883f6137339acd35acd89308c608d950ccf146df/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch40-partial-parity-saturation-review.md
+[PPS]: https://github.com/TheorySwampland/ising-model/blob/883f6137339acd35acd89308c608d950ccf146df/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/partial-parity-saturation-budget.md
+[PPS-review]: https://github.com/TheorySwampland/ising-model/blob/883f6137339acd35acd89308c608d950ccf146df/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch40-partial-parity-saturation-review.md
 [FCS]: folded-cluster-source-law.md
 [FRC]: finite-rung-compensation.md
 [CCF]: component-cavity-factorization.md

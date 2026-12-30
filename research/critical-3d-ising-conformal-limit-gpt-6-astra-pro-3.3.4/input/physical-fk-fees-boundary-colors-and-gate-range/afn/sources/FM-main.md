@@ -1,6 +1,6 @@
 # Physical FK mass and the original double-current mass separate
 
-**Unit Ising 3.3.2. Batch 104. Formation author: /root/survey_middle. Date: 2026-10-12 UTC. Read-only source checkpoint: 070dcdf05c3784093e896738009e50a0c6670f56. The complete independent review by /root passed FM1--FM29; see [the review](review-physical-fk-source-mass-separation.md).**
+**Unit Ising 3.3.2. Batch 104. Formation author: /root/survey_middle. Date: 2026-10-12 UTC. Read-only source checkpoint: 070dcdf05c3784093e896738009e50a0c6670f56. The complete independent review by /root passed FM1--FM29; see [the review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-physical-fk-source-mass-separation.md).**
 
 The parent proposed testing whether the established critical magnetic-response modulus could supply useful original cluster geometry. The author derived the size-biased lower-tail and mass-separation statements below. Parent routing and the existing reviews of their inputs provide no independent review of this manuscript.
 
@@ -432,5 +432,5 @@ The directly inspected primary critical-continuity scope is Aizenman--Duminil-Co
 
 The later-unit surveyor reported no matching lower-tail/current-ratio statement in the particular .8, .9 and .10 mains they fully reviewed, while explicitly not claiming an exhaustive audit. The .6 B19 source-escape/attachment manuscript was searched and its tree-law scope inspected; it is not claimed wholly audited in this continuation and supplies no premise here.
 
-All deductions are analytic. Tools retrieved and archived text and computed file identities only. No remote file, peer unit or GitHub Actions job was modified in this formation task. The [complete independent review](review-physical-fk-source-mass-separation.md) records /root's checks of FM1--FM29 and the directly read source scopes. The author accepted that review and its editorial clarification that the LNR schedule approaches beta_c from below; every FM equation is unchanged from the reviewed freeze.
+All deductions are analytic. Tools retrieved and archived text and computed file identities only. No remote file, peer unit or GitHub Actions job was modified in this formation task. The [complete independent review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-physical-fk-source-mass-separation.md) records /root's checks of FM1--FM29 and the directly read source scopes. The author accepted that review and its editorial clarification that the LNR schedule approaches beta_c from below; every FM equation is unchanged from the reviewed freeze.
 

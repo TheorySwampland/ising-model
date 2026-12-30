@@ -86,7 +86,7 @@ QTS 的有限参数比较是
 
 [完整来源采用核查](../input/fourth-clock-thermal-input/fourth-clock-thermal-source-premise-audit.md)由 review_native_initial_cost 完成。它完整读取十三份既有证明／审稿，另对两份旧 JSON 仅核身份；这些是准确区分的范围，不额外增加祖先独审票。
 
-既有 defect unit 的 [clock 证明](https://github.com/ACACIA0047/ising-model/blob/cfadd1ee6f580f22b2f22d2111ae5d0b2a19f99d/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md)式(16)，以及旧3.3.1 [FC1 的准确采用](https://github.com/ACACIA0047/ising-model/blob/cfadd1ee6f580f22b2f22d2111ae5d0b2a19f99d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fourth-clock-registry-scope-revised.md)，已对任意有限零场成对模型和所有重复标签证明
+既有 defect unit 的 [clock 证明](https://github.com/TheorySwampland/ising-model/blob/cfadd1ee6f580f22b2f22d2111ae5d0b2a19f99d/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md)式(16)，以及旧3.3.1 [FC1 的准确采用](https://github.com/TheorySwampland/ising-model/blob/cfadd1ee6f580f22b2f22d2111ae5d0b2a19f99d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fourth-clock-registry-scope-revised.md)，已对任意有限零场成对模型和所有重复标签证明
 \[
  0\le J\le J'\quad\Longrightarrow\quad U_{4,J'}\le U_{4,J}\le0.
 \]
@@ -114,7 +114,7 @@ QTS 的有限参数比较是
 
 最新3.3.6第11批报告仍以森林 M4 支付这些初始常数。本批对该报告仅阅读目录和第249–275行；并未新审其森林证明或其他新稿。这里指明更一般的既有 clock 来源，不改写其冻结历史，也不把其严格森林分类、桥公式或其他新结果算到本 unit 名下。
 
-发布前又完整核读3.3.1 [QL主稿](https://github.com/ACACIA0047/ising-model/blob/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-allocation-source-tensor.md)全部290 LF，并读其[独审](https://github.com/ACACIA0047/ising-model/blob/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p26-source-capacity-information.md)第1–85行的完整QL部分。QL早已由同一clock输入、TD及CH取得上述2304A／2496A；同期本unit的[MG报告](continuation-matching-and-growth-2026-10-08.md)亦明确保留这项归属。本批Clock–TD包是既有结果的来源接入与交叉复核，既不首报clock定理，也不首报这些初始常数。此前冻结核查包的原字节不回写；此为后冻结发现的来源补记。
+发布前又完整核读3.3.1 [QL主稿](https://github.com/TheorySwampland/ising-model/blob/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-allocation-source-tensor.md)全部290 LF，并读其[独审](https://github.com/TheorySwampland/ising-model/blob/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p26-source-capacity-information.md)第1–85行的完整QL部分。QL早已由同一clock输入、TD及CH取得上述2304A／2496A；同期本unit的[MG报告](continuation-matching-and-growth-2026-10-08.md)亦明确保留这项归属。本批Clock–TD包是既有结果的来源接入与交叉复核，既不首报clock定理，也不首报这些初始常数。此前冻结核查包的原字节不回写；此为后冻结发现的来源补记。
 
 ## 5. 证明、来源和角色
 

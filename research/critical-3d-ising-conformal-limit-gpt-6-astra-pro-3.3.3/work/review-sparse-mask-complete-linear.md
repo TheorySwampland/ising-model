@@ -52,11 +52,11 @@ repository.
 
 ## Source versions directly read
 
-* [sparse-plane-linear-observation.md](https://github.com/ACACIA0047/ising-model/blob/4ed9ab75e9af1c18a3b1684746be01d52e81bcf6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-plane-linear-observation.md):
+* [sparse-plane-linear-observation.md](https://github.com/TheorySwampland/ising-model/blob/4ed9ab75e9af1c18a3b1684746be01d52e81bcf6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-plane-linear-observation.md):
   full SL1–SL25. Published Git blob
   7fc53abfeee95250f5fd8c4670724ccffe7121cc; SHA256
   5c0eccff5905fd707015010bde3cd6d4954a27d657caabc9f58e1d3a51138c19.
-* [linear-plane-projection.md](https://github.com/ACACIA0047/ising-model/blob/4ed9ab75e9af1c18a3b1684746be01d52e81bcf6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-plane-projection.md):
+* [linear-plane-projection.md](https://github.com/TheorySwampland/ising-model/blob/4ed9ab75e9af1c18a3b1684746be01d52e81bcf6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/linear-plane-projection.md):
   LP10 finite-energy proof reread; the two-point premises and
   normalization reread. Published Git blob
   30228b0357c27b2d89bfae101f172be9f104b99b; SHA256

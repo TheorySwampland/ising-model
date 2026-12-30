@@ -129,7 +129,7 @@ g_H(S\triangle xy)\le(1+t)\delta_R^{s+\alpha-\theta/2}.
 
 ## 6. 来源、作者与独立审阅
 
-本批采用既有 IH/KS 的 proper 原记录及临界限序、SE 的两色 kernel、CR 的普通损失／crossing 质量／非负成本分配、HC 的同一假设族高 G0 支付。所有当前输入均按 [P34 receipt](https://github.com/ACACIA0047/ising-model/commit/09c8f860cd9b297fc4a108ae003b79e1ce09c6d2) 的不可变 blob 登记；没有新外部 theorem 或 peer source 被加入主证明。
+本批采用既有 IH/KS 的 proper 原记录及临界限序、SE 的两色 kernel、CR 的普通损失／crossing 质量／非负成本分配、HC 的同一假设族高 G0 支付。所有当前输入均按 [P34 receipt](https://github.com/TheorySwampland/ising-model/commit/09c8f860cd9b297fc4a108ae003b79e1ce09c6d2) 的不可变 blob 登记；没有新外部 theorem 或 peer source 被加入主证明。
 
 Native 提供任意源行列式、实际 TV 预算、共同回答子测度和递增势的信息比较；root 提供一般误差判据、幂次阈值及 pre-source 推论，两者均为作者。旧 280 LF 作者稿保持字节不变；最终 316 LF 稿需要完整非作者独审，不能仅沿用旧稿的读取或 PASS。
 
@@ -145,7 +145,7 @@ Native 提供任意源行列式、实际 TV 预算、共同回答子测度和递
 
 ### 已发生的内容提交与回读
 
-内容提交为 [09afbf398b3634aa15335feadfd08aae871c1be5](https://github.com/ACACIA0047/ising-model/commit/09afbf398b3634aa15335feadfd08aae871c1be5)，实际 parent 为 7ab7d7d6dd94c4be2a4babedcca0c19ee262e293，tree 为 657eb66d596a230e92b31f91a182dd9902f9ffe3。提交时间为 2026-10-09T03:35:20Z，完整回读完成于 2026-10-09 03:35:41 UTC。main 通过 expected-head、非 force 更新成功。
+内容提交为 [09afbf398b3634aa15335feadfd08aae871c1be5](https://github.com/TheorySwampland/ising-model/commit/09afbf398b3634aa15335feadfd08aae871c1be5)，实际 parent 为 7ab7d7d6dd94c4be2a4babedcca0c19ee262e293，tree 为 657eb66d596a230e92b31f91a182dd9902f9ffe3。提交时间为 2026-10-09T03:35:20Z，完整回读完成于 2026-10-09 03:35:41 UTC。main 通过 expected-head、非 force 更新成功。
 
 12 个变更文件均逐一从该 immutable commit 回读，正文与 blob 全部精确一致；新增 7 个，零删除，零范围外变化。完整父子 tree 核查包括每个条目的 SHA、type 和 mode；除了本 unit 及必要祖先 tree 外，其他条目不变。内容 parent 保留 P34 receipt 之后其他 unit 的 133 项文件变化。
 

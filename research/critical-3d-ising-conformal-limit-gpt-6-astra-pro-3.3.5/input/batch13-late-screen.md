@@ -1,7 +1,7 @@
 # 第十三批发布前同行增量筛查
 
 2026-10-08。发布前快照 main 为
-[33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a](https://github.com/ACACIA0047/ising-model/tree/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a)，
+[33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a](https://github.com/TheorySwampland/ising-model/tree/33f097f5ef7352f2e0bbcc09f4285fcc7e42d25a)，
 完整 tree 58f92521ef5b15b5daf8f9a077c30fb656a89b07，共 3368 项，未截断。
 相对本批起点 70e34b6，有 116 项同行 blob 变化；原 210 个本单元文件均未被外部修改。
 本记录是有界增量筛查，不是追认全部新稿。

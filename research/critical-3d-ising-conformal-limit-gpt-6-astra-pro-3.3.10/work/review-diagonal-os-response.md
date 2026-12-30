@@ -14,8 +14,8 @@
 
 | 原文 | 固定 Git blob | 本次采用范围 |
 |---|---|---|
-| [symmetric-contact.md](https://github.com/ACACIA0047/ising-model/blob/c7096116896b587e2d19d4882a231cc704618627/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/symmetric-contact.md) | `a9b34f065952dd8a0e3788cee346935586a7cc1f` | 全文 SC1–SC39 及失败记录已读；独立核验 SC9–SC35 的矩阵方法，SC39 的 contact-to-OS 逻辑；不将其不同 NN observable 或 SC36 下界直接移用于距离二自旋对 |
-| [review-symmetric-contact.md](https://github.com/ACACIA0047/ising-model/blob/c7096116896b587e2d19d4882a231cc704618627/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-symmetric-contact.md) | `72b6acb8e66ba64ea7a8df18c43340e5f2a8f777` | 全文已读；核对谱种子、两个端点、规范零面、高 alias 与矩阵 frame 等审查点。其批准标签不代替本次 DO 重建 |
+| [symmetric-contact.md](https://github.com/TheorySwampland/ising-model/blob/c7096116896b587e2d19d4882a231cc704618627/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/symmetric-contact.md) | `a9b34f065952dd8a0e3788cee346935586a7cc1f` | 全文 SC1–SC39 及失败记录已读；独立核验 SC9–SC35 的矩阵方法，SC39 的 contact-to-OS 逻辑；不将其不同 NN observable 或 SC36 下界直接移用于距离二自旋对 |
+| [review-symmetric-contact.md](https://github.com/TheorySwampland/ising-model/blob/c7096116896b587e2d19d4882a231cc704618627/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-symmetric-contact.md) | `72b6acb8e66ba64ea7a8df18c43340e5f2a8f777` | 全文已读；核对谱种子、两个端点、规范零面、高 alias 与矩阵 frame 等审查点。其批准标签不代替本次 DO 重建 |
 
 另读回本 unit [shear-contact-spectrum.md](shear-contact-spectrum.md) C4–C12 的真实正尾和零纤维/Poisson 差商；[shear-spectral-boundary.md](shear-spectral-boundary.md) SB19–SB20 的全 off-diagonal 接口。SB1–SB26 已由本人上一批全文独审，本批不重复无新风险的 Hardy 证明。也重读自身 RT12–RT19 的原律 Lp 相位桥及正侧记录范围。没有采用 peer 的后续 fusion、点核或 raw O(1) 结论。
 

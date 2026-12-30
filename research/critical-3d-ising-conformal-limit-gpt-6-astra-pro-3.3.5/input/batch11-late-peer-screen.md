@@ -206,7 +206,7 @@ F 第 253–254 行也主动确认其已发表 low-branching budget 与 count re
 
 AI 主稿保持冻结：blob `a47a6371f109c67a4e20d37ed7e4e600166f5905`，SHA256 `284f5abd20c4bb65c0e72d0d5fbd64f5869bfdc54059aa4cfdcc4f7a05ca6f38`，21556 bytes。
 
-[F]: https://github.com/ACACIA0047/ising-model/blob/545da60a15bcc9aa5bd01447194c144b2afbd353/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-main-physical-gap-audit.md
-[FR]: https://github.com/ACACIA0047/ising-model/blob/545da60a15bcc9aa5bd01447194c144b2afbd353/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-current-main-physical-gap-audit.md
-[CG]: https://github.com/ACACIA0047/ising-model/blob/41f8ddf40f30c53f0d0038459e74b143c112a009/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-mask-cubic-gain.md
-[PS]: https://github.com/ACACIA0047/ising-model/blob/13d0dd206b88245b66a407fcfb481aabb251136d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/spectral-posterior-corollary.md
+[F]: https://github.com/TheorySwampland/ising-model/blob/545da60a15bcc9aa5bd01447194c144b2afbd353/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/current-main-physical-gap-audit.md
+[FR]: https://github.com/TheorySwampland/ising-model/blob/545da60a15bcc9aa5bd01447194c144b2afbd353/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-current-main-physical-gap-audit.md
+[CG]: https://github.com/TheorySwampland/ising-model/blob/41f8ddf40f30c53f0d0038459e74b143c112a009/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-mask-cubic-gain.md
+[PS]: https://github.com/TheorySwampland/ising-model/blob/13d0dd206b88245b66a407fcfb481aabb251136d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/spectral-posterior-corollary.md

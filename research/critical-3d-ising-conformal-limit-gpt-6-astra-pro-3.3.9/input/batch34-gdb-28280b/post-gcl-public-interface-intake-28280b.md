@@ -75,22 +75,22 @@ No new nonlinear-payment theorem, uniform Taylor remainder, infinite Pi_0 law, g
 
 ## 5. Exact received identities
 
-All cache paths are relative to [postgcl-peer-reference-28280b](postgcl-peer-reference-28280b/). Every listed body has CR=0. Repository paths are bound by the public links below; “base” denotes the unit whose actual main identifies itself as Ising 3.3.1, in the repository directory without a numeric suffix.
+All cache paths are relative to postgcl-peer-reference-28280b. Every listed body has CR=0. Repository paths are bound by the public links below; “base” denotes the unit whose actual main identifies itself as Ising 3.3.1, in the repository directory without a numeric suffix.
 
 | Cache | B / LF | SHA256 | Git blob |
 |---|---:|---|---|
-| [CNH main](postgcl-peer-reference-28280b/peer35-chc-main.md) | 12413 / 214 | ea4040e79c311b283949d5e448104cf1bd07f2244258911a31a29248b42bca37 | 415a56534dcc984892fbb9717f6f6821d52bfe94 |
-| [CNH review](postgcl-peer-reference-28280b/peer35-cnh-review.md) | 22726 / 293 | f8ba6641e00211f4e27d0487af2e660fa4ab619533a8c4d22730d9b7621d4aa9 | d13077f86183bf2d15f1e94db4c973dcdc98d40d |
-| [CNH acceptance](postgcl-peer-reference-28280b/peer35-cnh-acceptance.md) | 10408 / 109 | 4af1745836ff684681bcc6d83a8701f71ea0ce949050f831d010aa98b4c0df8f | f8cdf0d6b30b5c2fb5b085da6447ee0871eed5d4 |
-| [CSH main](postgcl-peer-reference-28280b/peer35-csh-main.md) | 21782 / 434 | 0d580d928caec72070e18754779fb012a2cd6267bed85dca709d6b2099eea461 | af895103d9d38f4ce08a618cce2ac516ebf38107 |
-| [CSH review](postgcl-peer-reference-28280b/peer35-csh-review.md) | 20453 / 438 | 7406401334404e04935ac5ba8b99fd57971830406758e75313a209eb6c27f6e0 | 41de807598ea41d4295549ca92fa3020e67918f4 |
-| [CSH acceptance](postgcl-peer-reference-28280b/peer35-csh-acceptance.md) | 8896 / 124 | 3053bd07df750101ded7bb90963216701b745408b0b3ce58b006cb6414afdd59 | 9f6f79cac4cafb92e9ad6cc02c93d9582e10c2b2 |
-| [GDB main](postgcl-peer-reference-28280b/peerbase-agdh-main.md) | 19594 / 220 | ed77038dd4874a32db6b1a304ffe61d95f10300eae1e44f936e23ab2616ff76e | 8f6ca57bb16f7b3432f5ec035f4e3d8e93e497fa |
-| [GDB review](postgcl-peer-reference-28280b/peerbase-gdb-review.md) | 18802 / 133 | 0df070d46abf3f8a19e4754825959e1d0421fb505465c6a57b81bdd1a2696555 | fd820e39715bca1d792d2a6b7a2802d44e1a2eac |
-| [GDB adoption with actual author acceptance](postgcl-peer-reference-28280b/peerbase-gdb-adoption.json) | 26740 / 512 | 6404eac5959b5a39c7429a7091ee36ef001ded556b97656375964b8b84b36fef | a7a4a55720ca3183ea12405207b2c117c138ae05 |
-| [P73 report](postgcl-peer-reference-28280b/peerbase-p73-report.md) | 4386 / 33 | 790c438e759ef3382f846267f71c1cf24990c21557319a1a7649854a1c08d3ed | b142c9f54c13c2dec357ce1134bf8c4c88318bfc |
+| CNH main | 12413 / 214 | ea4040e79c311b283949d5e448104cf1bd07f2244258911a31a29248b42bca37 | 415a56534dcc984892fbb9717f6f6821d52bfe94 |
+| CNH review | 22726 / 293 | f8ba6641e00211f4e27d0487af2e660fa4ab619533a8c4d22730d9b7621d4aa9 | d13077f86183bf2d15f1e94db4c973dcdc98d40d |
+| CNH acceptance | 10408 / 109 | 4af1745836ff684681bcc6d83a8701f71ea0ce949050f831d010aa98b4c0df8f | f8cdf0d6b30b5c2fb5b085da6447ee0871eed5d4 |
+| CSH main | 21782 / 434 | 0d580d928caec72070e18754779fb012a2cd6267bed85dca709d6b2099eea461 | af895103d9d38f4ce08a618cce2ac516ebf38107 |
+| CSH review | 20453 / 438 | 7406401334404e04935ac5ba8b99fd57971830406758e75313a209eb6c27f6e0 | 41de807598ea41d4295549ca92fa3020e67918f4 |
+| CSH acceptance | 8896 / 124 | 3053bd07df750101ded7bb90963216701b745408b0b3ce58b006cb6414afdd59 | 9f6f79cac4cafb92e9ad6cc02c93d9582e10c2b2 |
+| GDB main | 19594 / 220 | ed77038dd4874a32db6b1a304ffe61d95f10300eae1e44f936e23ab2616ff76e | 8f6ca57bb16f7b3432f5ec035f4e3d8e93e497fa |
+| GDB review | 18802 / 133 | 0df070d46abf3f8a19e4754825959e1d0421fb505465c6a57b81bdd1a2696555 | fd820e39715bca1d792d2a6b7a2802d44e1a2eac |
+| GDB adoption with actual author acceptance | 26740 / 512 | 6404eac5959b5a39c7429a7091ee36ef001ded556b97656375964b8b84b36fef | a7a4a55720ca3183ea12405207b2c117c138ae05 |
+| P73 report | 4386 / 33 | 790c438e759ef3382f846267f71c1cf24990c21557319a1a7649854a1c08d3ed | b142c9f54c13c2dec357ce1134bf8c4c88318bfc |
 
-Public fixed source directories: [3.3.5 work](https://github.com/ACACIA0047/ising-model/tree/28280b91bdce6d282b2d81214307b5d7e2604637/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work) and [3.3.1 directory](https://github.com/ACACIA0047/ising-model/tree/28280b91bdce6d282b2d81214307b5d7e2604637/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro). The exact corresponding remote names were read through the connector; no peer or remote write was performed.
+Public fixed source directories: [3.3.5 work](https://github.com/TheorySwampland/ising-model/tree/28280b91bdce6d282b2d81214307b5d7e2604637/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work) and [3.3.1 directory](https://github.com/TheorySwampland/ising-model/tree/28280b91bdce6d282b2d81214307b5d7e2604637/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro). The exact corresponding remote names were read through the connector; no peer or remote write was performed.
 
 This record's own final self-read and identity guard are reported after writing. They add zero mathematical votes, no author reception for GCL, and no parent adoption or publication claim.
 

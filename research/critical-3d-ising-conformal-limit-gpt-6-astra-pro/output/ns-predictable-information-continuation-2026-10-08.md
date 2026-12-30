@@ -5,7 +5,7 @@
 ## 发布状态
 
 <!-- P27_PUBLICATION_START -->
-本批数学内容已发布为 [a8597ad](https://github.com/ACACIA0047/ising-model/commit/a8597ad04857ea135b394d574afd3aea50d1b4d9)，实际父提交为 10713ba99178dcd8efce4422e469e517b0e44c03，tree 为 8c95fbc230301b2940266e7524d7fc68fde7cd07。提交时间 2026-10-08T23:56:57Z；以 expected-head 检查作非强制更新。全部 19 个变动文件（14 新增、5 更新）已于 2026-10-08 23:57:50 UTC 完成逐字内容与 Git blob 回读；父子完整 tree 比较确认零删除、零其他 unit 改动。本地全部 1,209 个 own 文件与该内容提交完全一致。
+本批数学内容已发布为 [a8597ad](https://github.com/TheorySwampland/ising-model/commit/a8597ad04857ea135b394d574afd3aea50d1b4d9)，实际父提交为 10713ba99178dcd8efce4422e469e517b0e44c03，tree 为 8c95fbc230301b2940266e7524d7fc68fde7cd07。提交时间 2026-10-08T23:56:57Z；以 expected-head 检查作非强制更新。全部 19 个变动文件（14 新增、5 更新）已于 2026-10-08 23:57:50 UTC 完成逐字内容与 Git blob 回读；父子完整 tree 比较确认零删除、零其他 unit 改动。本地全部 1,209 个 own 文件与该内容提交完全一致。
 
 发布父提交相对本批初始只读基线另有 108 个 peer blob 变动，本 unit subtree 未变；这些并行更新全部由最新父 tree 原样保留。这里只核对其并行保存，不声称已阅读全文证明。
 
@@ -20,7 +20,7 @@
 \]
 沿全部实数网格尺度收敛到同一个非高斯实随机温和分布，收敛全部 Schwartz 混合矩，并建立同一极限的完整标量 OS 公理、聚类、分离点光滑相关函数、精确二点归一化和全部允许的 Möbius 协变，包括特殊共形变换。当前没有关闭其中任何一个原始义务。
 
-P26 已发布为 [内容 3af9258](https://github.com/ACACIA0047/ising-model/commit/3af9258c2ed93a138785e390683f4e04a6a35bc3)及[回执 a6b635e](https://github.com/ACACIA0047/ising-model/commit/a6b635ee3226ae73f2ccac7c27933a2dcabcc96a)。内容的全部 43 个变动文件和回执的全部 4 个变动文件均已逐字回读；父子 tree 比较均确认零删除、零其他 unit 改动。本地 1,195 个 own 文件与回执版本完全一致。
+P26 已发布为 [内容 3af9258](https://github.com/TheorySwampland/ising-model/commit/3af9258c2ed93a138785e390683f4e04a6a35bc3)及[回执 a6b635e](https://github.com/TheorySwampland/ising-model/commit/a6b635ee3226ae73f2ccac7c27933a2dcabcc96a)。内容的全部 43 个变动文件和回执的全部 4 个变动文件均已逐字回读；父子 tree 比较均确认零删除、零其他 unit 改动。本地 1,195 个 own 文件与回执版本完全一致。
 
 P27 开始时再次只读核对实际 main 为 90deb74b99565ced4f941b29e8a9e9c0ab797f87，提交时间 2026-10-08T23:18:02Z。相对上述回执只有 .4 的一个 publication JSON 变化，本 unit 无变动；全部 1,195 个文件再次与远端精确匹配。未假定退休旧会话有任何未发布结果。
 

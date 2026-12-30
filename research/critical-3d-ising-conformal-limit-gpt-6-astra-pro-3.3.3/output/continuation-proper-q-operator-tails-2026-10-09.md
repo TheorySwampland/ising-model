@@ -56,7 +56,7 @@ QBT 的静态 b_R 在原 SQ 上由已有结果控制为 O(log R)，所以本谱�
 \]
 这一显式上界。QBT19 的额外速率仅使这个特定右侧趋零；它没有构造实际 Ising 的该速率支路。
 
-**原 SQ 上基本终端加权 L² 消失不需要这个额外速率。** Ising 3.3.4 的 [RUI 主稿](https://github.com/ACACIA0047/ising-model/blob/09b72d80afc5896c0cdaf5c8d82509468373d1f0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/subcubic-proper-root-moments-batch42.md)及其[完整审稿](https://github.com/ACACIA0047/ising-model/blob/09b72d80afc5896c0cdaf5c8d82509468373d1f0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-subcubic-proper-root-moments-batch42.md)已经为同一原 proper-Q 根质量在每个固定 H_A 上证明平方一致可积性及所有固定 2<p<3 一致矩，无 deficit-collapse 前提。SB／IM 把既有 SQ 放在一个固定 H_A 内。因此在这同一 SQ 上，delta_R→0 与 CQT 的有界终端 loss cap 已足以使基本根平方加权误差趋零。
+**原 SQ 上基本终端加权 L² 消失不需要这个额外速率。** Ising 3.3.4 的 [RUI 主稿](https://github.com/TheorySwampland/ising-model/blob/09b72d80afc5896c0cdaf5c8d82509468373d1f0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/subcubic-proper-root-moments-batch42.md)及其[完整审稿](https://github.com/TheorySwampland/ising-model/blob/09b72d80afc5896c0cdaf5c8d82509468373d1f0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-subcubic-proper-root-moments-batch42.md)已经为同一原 proper-Q 根质量在每个固定 H_A 上证明平方一致可积性及所有固定 2<p<3 一致矩，无 deficit-collapse 前提。SB／IM 把既有 SQ 放在一个固定 H_A 内。因此在这同一 SQ 上，delta_R→0 与 CQT 的有界终端 loss cap 已足以使基本根平方加权误差趋零。
 
 root 完整阅读 CRB/RUI 四件共686 LF后提出这一 A1；NI 实际补读同四件后，只改七处说明文字。全部19显示及连续13031 B／182 LF数学核心逐字不变，完整正反 literal map 恢复 v1。它是一项必要的来源／适用范围修正，由同一完整审查终核，不计为第二票或新数学共同作者。
 

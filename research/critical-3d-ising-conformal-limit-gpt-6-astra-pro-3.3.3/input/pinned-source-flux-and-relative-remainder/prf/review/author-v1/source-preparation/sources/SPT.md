@@ -2,7 +2,7 @@
 
 Written 2026-10-06. This note proves the exact single-root transport inequality and, by a ghost construction, the centered singleton-versus-product correlation inequality at arbitrary finite nonnegative site fields. The latter holds for every finite list of port occurrences, with either parity and with repetitions. The proof uses a source pair placed inside the connection target and retains every current normalization. It does not assume the unresolved rooted source ordering with remote added sources.
 
-The new conclusion supersedes the unresolved status of this particular spin inequality in [rooted-connection-source-order.md](rooted-connection-source-order.md) and [positive-field-singleton-response.md](positive-field-singleton-response.md). Those frozen notes remain unchanged. Their conditional counterexample and their finite Ellis–Monroe cone obstruction remain valid: the proof here uses a different current comparison. No claim of priority over the existing literature is made.
+The new conclusion supersedes the unresolved status of this particular spin inequality in [rooted-connection-source-order.md](../../../../../../../work/rooted-connection-source-order.md) and [positive-field-singleton-response.md](../../../../../../../work/positive-field-singleton-response.md). Those frozen notes remain unchanged. Their conditional counterexample and their finite Ellis–Monroe cone obstruction remain valid: the proof here uses a different current comparison. No claim of priority over the existing literature is made.
 
 ## 1. Statements and conventions
 
@@ -134,7 +134,7 @@ D(x;P)=f_xE_{Q_x}(K_x-1).
 \tag{10}
 \]
 
-This is the same multiplicity identity as [source-multiplicity-response.md, (3)](source-multiplicity-response.md).
+This is the same multiplicity identity as [source-multiplicity-response.md, (3)](../../../../../../../work/source-multiplicity-response.md).
 
 Now use the augmented law
 
@@ -340,7 +340,7 @@ This coefficient-one statement is compatible with the earlier degree-six cone se
 
 The pure-spin inequality (3) passes directly through free-box exhaustion, with all marks fixed first, to the prescribed critical nearest-neighbor free state on \(\mathbb Z^3\). Only finite products and sums of spin correlations occur. This step requires neither a three-current infinite-volume construction nor a rate for component diameters. If the native positive remainder is to be interpreted in that state, (13) identifies the total law of \(\widetilde Q_w\) exactly with the total law of \(Q_u\) conditioned on \(u\leftrightarrow w\). Thus the previously audited fixed-source component passage can be used through this conditional law; no general finiteness theorem for an arbitrary augmented current union is asserted. That interpretation is unnecessary for the spin inequality itself.
 
-For the artificial single-matching-edge geometry already reduced in [reflected-multipoint-response.md](reflected-multipoint-response.md), the possible extra bridge factor \(t\in[0,1]\) is harmless:
+For the artificial single-matching-edge geometry already reduced in [reflected-multipoint-response.md](../../../../../../../work/reflected-multipoint-response.md), the possible extra bridge factor \(t\in[0,1]\) is harmless:
 
 \[
 D(u;P)-tG_{uw}D(w;P)
@@ -398,7 +398,7 @@ Since \(q_u=E_{Q_u}I=G_{uw}f_w/f_u\), equation (13) gives
 
 Interchanging the roots gives the corresponding other-sided formula. Thus retaining the positive transport remainder cancels the fixed root factor algebraically at the cost of a root-multiplicity/connection covariance. It does not bound that covariance. The event \(u\leftrightarrow w\) is a total-current connection event, even when the marked vertices are neighbors; it is not automatically a cylinder observable on their connecting edge.
 
-For a fixed window containing the two roots, the explicit wired exterior observable from [source-multiplicity-response.md, Section 4](source-multiplicity-response.md) satisfies \(\widehat K_W=K_u+M_W^{u,P}\). Consequently
+For a fixed window containing the two roots, the explicit wired exterior observable from [source-multiplicity-response.md, Section 4](../../../../../../../work/source-multiplicity-response.md) satisfies \(\widehat K_W=K_u+M_W^{u,P}\). Consequently
 
 \[
 \left|
@@ -414,7 +414,7 @@ and the right side has the previously established critical \(m^{-\kappa}\) bound
 
 The proof is finite and source-exact. Its ingredients are GKS domain monotonicity, component factorization with the full first-current source partition retained, ordinary switching with the indicated normalizers, and positivity of \(K_u-1\). Repeated marks and both field parities have separate finite algebraic proofs.
 
-The new [exact checker](../code/check_exact_singleton_product_transport.py) and [report](../output/exact-singleton-product-transport-checks.json) use one fixed five-cycle with nonuniform positive couplings. Each single-current edge count is analytically summed into zero, positive even, and odd classes; each double-current edge is summed into five union-support/parity classes. Exhausting all \(3^5=243\) single-current and \(5^5=3125\) double-current compressed configurations therefore sums all native integer counts without a cutoff. The checker verifies every source partition product, the source-pair target comparison, four exact deleted-component ratios with nonempty fixed inside sources, the weighted switch in (13), and the three positive terms of (14). Its zero-field moments are independently matched against a direct spin sum.
+The new [exact checker](../../../../../../../code/check_exact_singleton_product_transport.py) and [report](../../../../../../../output/exact-singleton-product-transport-checks.json) use one fixed five-cycle with nonuniform positive couplings. Each single-current edge count is analytically summed into zero, positive even, and odd classes; each double-current edge is summed into five union-support/parity classes. Exhausting all \(3^5=243\) single-current and \(5^5=3125\) double-current compressed configurations therefore sums all native integer counts without a cutoff. The checker verifies every source partition product, the source-pair target comparison, four exact deleted-component ratios with nonempty fixed inside sources, the weighted switch in (13), and the three positive terms of (14). Its zero-field moments are independently matched against a direct spin sum.
 
 On the same physical graph, direct enumeration of all spin configurations is performed once at zero field and once at a fixed nonuniform nonnegative field. At each field, all 32 port subsets are checked for every root, together with three selected repeated occurrence lists. These are 350 exact covariance comparisons in total, covering both parities and root-port coincidences. Separate direct sums on the corresponding ghost graph verify every physical moment correspondence and the exact equality of the upper-bound slack with the ghost transport polynomial. The checker uses only integer and rational arithmetic. Its single author execution via uv completed successfully; no generic graph search was added.
 

@@ -2,7 +2,7 @@
 
 Unit: Ising 3.3.6. Reviewer: endpoint-bridge contributor. Author: energy contributor. Verdict: **PASS** for the complete manuscript (GA1)–(GA26), its actual critical finite-observation scope, and its fixed nonnegative summable-source passage. No mathematical revision is requested.
 
-Reviewed [gaussian-allocation-observation.md](../work/gaussian-allocation-observation.md), mathematical freeze SHA-256 e201ad1fc74893c7918eb75619d2f9f9a3354df56ad115fd4e7cff3c80b61838. The proof was read in full and independently reconstructed. The reviewer previously performed a bounded literature intake but did not develop this Gaussian proof. The companion BSC manuscript is not a premise of this review. The Gaussian filtering framework and the linear odd projection are overlapping general mechanisms, not separate new theorems obtained by treating one channel as the other.
+Reviewed [gaussian-allocation-observation.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/gaussian-allocation-observation.md), mathematical freeze SHA-256 e201ad1fc74893c7918eb75619d2f9f9a3354df56ad115fd4e7cff3c80b61838. The proof was read in full and independently reconstructed. The reviewer previously performed a bounded literature intake but did not develop this Gaussian proof. The companion BSC manuscript is not a premise of this review. The Gaussian filtering framework and the linear odd projection are overlapping general mechanisms, not separate new theorems obtained by treating one channel as the other.
 
 The sole computational replay was the submitted exact 65-term certificate, after independently checking its grouped-spin law and moment formulas. There was no new graph, parameter, or generic-bound scan.
 
@@ -12,7 +12,7 @@ Final canonical manuscript SHA-256: 11e330c27ac42e7e7aebde514a6883d0f0c1ac93cf92
 
 ## 1. Original source, complete allocation and the observation sigma-field
 
-The retained source densities are those of the separately reviewed [query-bridge.md](../work/query-bridge.md), canonical SHA-256 a9f3af045f852f2c87d4365bc8604020bc201e51a20cce74cce7cc3c7be43bca. In particular their mean-one normalization, opposite allocation monotonicities, and actual critical complete-allocation product identity are inputs at their proved scopes. No newly chosen mark prior or additional vacuum current enters the Gaussian experiment.
+The retained source densities are those of the separately reviewed [query-bridge.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md), canonical SHA-256 a9f3af045f852f2c87d4365bc8604020bc201e51a20cce74cce7cc3c7be43bca. In particular their mean-one normalization, opposite allocation monotonicities, and actual critical complete-allocation product identity are inputs at their proved scopes. No newly chosen mark prior or additional vacuum current enters the Gaussian experiment.
 
 Directly adding and subtracting the two squares in (GA2) gives
 \[
@@ -146,8 +146,8 @@ The checked artifacts are:
 
 | Artifact | SHA-256 |
 | --- | --- |
-| [gaussian_allocation_certificate.py](../check/gaussian_allocation_certificate.py) | 6debf94a0c1dfeed341dab4f7161609aa04db76cab0c78cf595fa202bbbdb7a8 |
-| [gaussian_allocation_certificate.json](../check/gaussian_allocation_certificate.json) | 2259df932d8b6d0128d9f7d2065cdd1aa8f08ffbd8c35cae8d267ed7a2a2e77b |
+| [gaussian_allocation_certificate.py](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/gaussian_allocation_certificate.py) | 6debf94a0c1dfeed341dab4f7161609aa04db76cab0c78cf595fa202bbbdb7a8 |
+| [gaussian_allocation_certificate.json](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/gaussian_allocation_certificate.json) | 2259df932d8b6d0128d9f7d2065cdd1aa8f08ffbd8c35cae8d267ed7a2a2e77b |
 
 The signs used to replace \(g\) by its upper bound and \(h\) by its positive lower bound in (GA24) are correct.
 
@@ -181,7 +181,7 @@ All GA1–GA26 statements pass in their written scopes. The exact flow, initial 
 
 The author submitted a new Section 8 at v2 SHA-256 f5198b0f75390caa60612747909e62083e688eb764f05501004f209b9cc7ce85, without changing GA1–GA26. The reviewer requested one scope clarification in the justification of the positive diagonal lower bound: use the already proved actual density projection \(m=E_{\mathcal B}(\rho\mid q)\), rather than asserting a new complete infinite spin disintegration. The corrected mathematical freeze is SHA-256 4fc139aea1b90ba9c63be8d16ec50f8a4d90d1d2a9a3db1573e5279b186c8d3f. All GA1–GA29 formulas remained unchanged.
 
-The [saved strict v1-to-v2 patch](gaussian-allocation-v2.patch) has SHA-256 e0db3ddd5990442c5a6f43b34a20747b284d20c5d1e45a30c1599582784cd346. I also independently removed the added Section 8 and reversed the sole subsequent section-number change; hashing the reconstructed text reproduced exactly the original e201ad1fc74893c7918eb75619d2f9f9a3354df56ad115fd4e7cff3c80b61838. Thus no earlier proof or certificate was silently modified.
+The [saved strict v1-to-v2 patch](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/gaussian-allocation-v2.patch) has SHA-256 e0db3ddd5990442c5a6f43b34a20747b284d20c5d1e45a30c1599582784cd346. I also independently removed the added Section 8 and reversed the sole subsequent section-number change; hashing the reconstructed text reproduced exactly the original e201ad1fc74893c7918eb75619d2f9f9a3354df56ad115fd4e7cff3c80b61838. Thus no earlier proof or certificate was silently modified.
 
 **Verdict for the added section: PASS.** Its identities were independently reconstructed as follows.
 

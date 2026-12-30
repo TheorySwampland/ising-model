@@ -8,11 +8,11 @@ remains OPEN.
 
 ## 1. Exact objects and actual roles
 
-The [canonical manuscript](original-current-energy-capacity-and-hitting-windows.md)
+The [canonical manuscript](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-current-energy-capacity-and-hitting-windows.md)
 retains all mathematical text of the frozen 477-LF author manuscript. Two
 status passages and twelve local source links have the exact reversible
-translations recorded in the [source index](../input/batch126-source-index.json).
-The [source archive](../input/batch126-source-records.json) preserves the raw
+translations recorded in the [source index](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch126-source-index.json).
+The [source archive](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch126-source-records.json) preserves the raw
 author manuscript and the new formation, source and actual-reception records.
 Already published sources are recovered by immutable JSON members or exact
 reader byte spans, without another copy of their large archive containers.

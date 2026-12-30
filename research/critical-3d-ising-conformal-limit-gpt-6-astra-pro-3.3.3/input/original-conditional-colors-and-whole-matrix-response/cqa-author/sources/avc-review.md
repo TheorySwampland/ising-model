@@ -1,6 +1,6 @@
 # Complete independent review of AV: annealed vacancies and variance collapse
 
-Adopted in Ising 3.3.3, batch 64. Root read the complete author284/review148, both full ledgers/freezes, and CLK303/review163; current_six_degree_continuation supplies the complete independent review. Historical no-publication statements retain their frozen-stage meaning. [Exact frozen objects](../input/annealed-vacancy-intake/frozen-manuscripts.json).
+Adopted in Ising 3.3.3, batch 64. Root read the complete author284/review148, both full ledgers/freezes, and CLK303/review163; current_six_degree_continuation supplies the complete independent review. Historical no-publication statements retain their frozen-stage meaning. [Exact frozen objects](../../../annealed-vacancy-intake/frozen-manuscripts.json).
 
 2026-10-08 UTC. Ising 3.3.3. Reviewer: **current_six_degree_continuation**. **PASS; no required mathematical revision.** This review covers all of AV1–AV23? in the frozen author v1. The reviewer did not read or mathematically participate in the AV derivation before its author freeze. Earlier independent reviews of PD and PS do not constitute AV authorship. The author and source ledger attribute the new AV proof to review_native_initial_cost; root specified the subsequent checks without supplying a new AV proof step.
 

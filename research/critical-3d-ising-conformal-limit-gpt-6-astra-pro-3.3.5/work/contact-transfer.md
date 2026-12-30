@@ -2,7 +2,7 @@
 
 日期：2026-10-07，第八批。模型始终是题面的三维最近邻、单位铁磁耦合、零场、临界自由态。本文固定一个已经存在的实际场 law 子列；不证明该子列存在，不改变题面的规范，不假定全尺度幂上界 (P)。
 
-本稿复用并独立重建 3.3.4 的 Gaussian 配对接触方法；新的本单元接口是任意指定固定幂 law 子列，以及直接的任意阶排除指定配对的累积量界、近碰撞管质量预算和单偶对点态融合上界。固定读取快照为 [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/ACACIA0047/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c)，来源范围在 §12 列明。没有使用已撤回的 ADC actual-spectator 高阶上界。
+本稿复用并独立重建 3.3.4 的 Gaussian 配对接触方法；新的本单元接口是任意指定固定幂 law 子列，以及直接的任意阶排除指定配对的累积量界、近碰撞管质量预算和单偶对点态融合上界。固定读取快照为 [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/TheorySwampland/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c)，来源范围在 §12 列明。没有使用已撤回的 ADC actual-spectator 高阶上界。
 
 ## 1. 精确输入和结论
 
@@ -676,10 +676,10 @@
 
 | 已读来源 | 固定 blob | 本稿使用范围 |
 |---|---|---|
-| [3.3.4 contact-removal.md](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-removal.md) | e3a32559d05ae9c9627b264246d94293fdd4fef3 | 全文；有限递归、精确 pair strata、正规协方差正定和 OS Wick 映射，均重新推导 |
-| [3.3.4 schwinger-measure.md](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/schwinger-measure.md) | e854a54698f3607080dd9816aad6651ba0316af8 | 全文；正测度、全部矩传递及已撤高阶式的边界 |
-| [3.3.4 compact-detector.md](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/compact-detector.md) | 268a782c849f2ef139f05792fa7a538fe0961f46 | 全文；任意正 Schwartz 几何检测的既有方法与无统一反向幅度边界 |
-| [3.3.4 rotation-audit.md](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md) | 34e0a5971969d937d6b81ad37b149f3a8637893c | 仅 §6 完整读取；正规／完整 OS 与严格分离插入的接口 |
+| [3.3.4 contact-removal.md](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-removal.md) | e3a32559d05ae9c9627b264246d94293fdd4fef3 | 全文；有限递归、精确 pair strata、正规协方差正定和 OS Wick 映射，均重新推导 |
+| [3.3.4 schwinger-measure.md](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/schwinger-measure.md) | e854a54698f3607080dd9816aad6651ba0316af8 | 全文；正测度、全部矩传递及已撤高阶式的边界 |
+| [3.3.4 compact-detector.md](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/compact-detector.md) | 268a782c849f2ef139f05792fa7a538fe0961f46 | 全文；任意正 Schwartz 几何检测的既有方法与无统一反向幅度边界 |
+| [3.3.4 rotation-audit.md](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md) | 34e0a5971969d937d6b81ad37b149f3a8637893c | 仅 §6 完整读取；正规／完整 OS 与严格分离插入的接口 |
 
 原始技术来源 [Aizenman–Duminil-Copin, arXiv:1912.07973v4](https://arxiv.org/html/1912.07973v4) 已重新打开，核对有限 switching (3.7) 和第四 Ursell 表达 (3.11)；本稿不借用该文四维结论，也不使用显示式 (6.44) 的 actual-spectator 版本。原生 MMS 的坐标单调形式已在本单元 [two-point-upgrade.md](two-point-upgrade.md) §3 对该文 §5.1 逐几何核对。
 

@@ -397,7 +397,7 @@ Python 均经 uv run。B20 旧诊断没有重跑。
 ## 9. 发表衔接与具体剩余义务
 
 前一自然批次 B35 已实际发表在
-[7eb25bf1a0a5a52027bb88ce7a51736962cd3374](https://github.com/ACACIA0047/ising-model/commit/7eb25bf1a0a5a52027bb88ce7a51736962cd3374)，
+[7eb25bf1a0a5a52027bb88ce7a51736962cd3374](https://github.com/TheorySwampland/ising-model/commit/7eb25bf1a0a5a52027bb88ce7a51736962cd3374)，
 并于 2026-10-12 16:27:37 UTC 完成不可变内容、Git blob、
 actual-parent diff 与外部树核验。
 [实际 receipt](../msg/publication-batch-35.json) 记录 9 文件、

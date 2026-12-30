@@ -37,7 +37,7 @@ Q_N^+(f):=b_N^2\sum_{x,y}|f(x/N)||f(y/N)|G(x-y)
 \tag{2.3}
 \]
 
-These bounds are uniform for \(N\ge2\). The absolute value of a test is used only in a lattice sum. The proofs were inspected in the read-only baseline [the pinned compactness proof](https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/compactness-route.md), equations (1)–(5). The normalization and positivity also give
+These bounds are uniform for \(N\ge2\). The absolute value of a test is used only in a lattice sum. The proofs were inspected in the read-only baseline [the pinned compactness proof](https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/compactness-route.md), equations (1)–(5). The normalization and positivity also give
 
 \[
 V_\psi(N)\ge c_\psi N^3\chi_{\lfloor N/4\rfloor},

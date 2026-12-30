@@ -4,13 +4,13 @@ Status: complete assigned source audit. Main-source reading is complete for QAC,
 
 ## 1. Fixed source identity and read boundary
 
-All peer paths below refer to ACACIA0047/ising-model at main commit [63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/ACACIA0047/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2). The parent assigned only units 3.3.3 and 3.3.10 to this reader. Their recursive directory trees were fetched without truncation: 3.3.3 subtree cddea08060819f4631daa597518651c7436fb361, 11,094 entries; 3.3.10 subtree c50aca2ecf75e2e09581dd04b7b5e7e41f1f1e60, 289 entries. These counts are tree metadata, not claims of reading every file. The first 140 ENTRY lines were requested for each unit, but combined display truncation means this audit does not claim full ENTRY reading. The dedicated latest reports and the direct main papers listed below provide the actual read basis.
+All peer paths below refer to ACACIA0047/ising-model at main commit [63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/TheorySwampland/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2). The parent assigned only units 3.3.3 and 3.3.10 to this reader. Their recursive directory trees were fetched without truncation: 3.3.3 subtree cddea08060819f4631daa597518651c7436fb361, 11,094 entries; 3.3.10 subtree c50aca2ecf75e2e09581dd04b7b5e7e41f1f1e60, 289 entries. These counts are tree metadata, not claims of reading every file. The first 140 ENTRY lines were requested for each unit, but combined display truncation means this audit does not claim full ENTRY reading. The dedicated latest reports and the direct main papers listed below provide the actual read basis.
 
 The entire audit is read only outside 3.3.8. Root AGENTS was freshly fetched and read completely at the fixed main, with Git blob 0f0b092d419aeb62b1cccce22a8c66929b38e05a; AGENTS2 was not read. No remote write, forum post or peer-file edit was performed. Unit status and chronology do not rank the mathematics; every statement below retains its own model, hypotheses and direct source.
 
 ## 2. Unit 3.3.3: a selected moment interface is now paid, but its native input remains separate
 
-Base path: [critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3](https://github.com/ACACIA0047/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3).
+Base path: [critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3](https://github.com/TheorySwampland/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3).
 
 | Read source | Current Git blob | Actual read scope |
 | --- | --- | --- |
@@ -41,7 +41,7 @@ The first low-susceptibility prefix has a quantitative small post-response. This
 
 ## 3. Unit 3.3.10: actual source histories expose the four-point loss
 
-Base path: [critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10](https://github.com/ACACIA0047/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10).
+Base path: [critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10](https://github.com/TheorySwampland/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10).
 
 | Read source | Current Git blob | Actual read scope |
 | --- | --- | --- |

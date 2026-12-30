@@ -19,7 +19,7 @@ The first delay after designation was explicitly required: my own TCI's final wh
 
 I was the sole complete reviewer of this author's older NOM and NRK. The present author has reviewed my older RSM, CCS, TPL and other distinct work; I am the author of separate Gram-route sources appearing among the identity protections. These are real nonblind cross-roles, not a claim of independence from every ancestor. They do not make me a contributor to NGP. Root's old native reviews and adoption acts likewise remain separate. No review draft was shared with the author, no repair was solicited, and no mathematical formation help was obtained from another actor.
 
-At **01:32:46.703875 UTC** I checked all **104 distinct candidate/source/protection paths**, seven fields each, with **0 mismatch**. The administrative record is [review-input-guard](native-counting-potential-and-centered-kernel-review-input-guard.json). Most protected paths were only hashed; that is not semantic reading. The 76 LF historical formation checkpoint was not opened by me. Its exact frozen identity is preserved without treating it as another theorem.
+At **01:32:46.703875 UTC** I checked all **104 distinct candidate/source/protection paths**, seven fields each, with **0 mismatch**. The administrative record is review-input-guard. Most protected paths were only hashed; that is not semantic reading. The 76 LF historical formation checkpoint was not opened by me. Its exact frozen identity is preserved without treating it as another theorem.
 
 ## 2. Original law and deterministic inputs: NGP1–4
 

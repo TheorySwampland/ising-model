@@ -422,14 +422,14 @@ C_h(a,b)\leq G_0(a,b)\qquad(h\in\mathbb R^V).
 \tag{26}
 \]
 
-The signed-field Hessian consequence \([-\kappa_{4,0}(i,j,a,b)]_{ij}\succeq0\) is an **already adopted repository input**. Its earlier source is the pro unit's [field-curvature-and-pinning-budget.md, §2, at commit 34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3](https://github.com/ACACIA0047/ising-model/blob/34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-curvature-and-pinning-budget.md), blob \(\mathtt{1a6895ed4bce411138b7625a74f3c589c77fe08c}\). It is explicitly adopted and reviewed in [paired-defect-contraction.md, §1](paired-defect-contraction.md) and its [review](review-paired-defect-contraction.md). The new peer's correction of its own status does not make this Hessian step a new input to the repository.
+The signed-field Hessian consequence \([-\kappa_{4,0}(i,j,a,b)]_{ij}\succeq0\) is an **already adopted repository input**. Its earlier source is the pro unit's [field-curvature-and-pinning-budget.md, §2, at commit 34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3](https://github.com/TheorySwampland/ising-model/blob/34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/field-curvature-and-pinning-budget.md), blob \(\mathtt{1a6895ed4bce411138b7625a74f3c589c77fe08c}\). It is explicitly adopted and reviewed in [paired-defect-contraction.md, §1](paired-defect-contraction.md) and its [review](review-paired-defect-contraction.md). The new peer's correction of its own status does not make this Hessian step a new input to the repository.
 
 Two files from the 3.3.2 unit were read at immutable commit **7bbe933f4e1fa24d2923d70c6992c4f2c60e5644**:
 
 | File | Fetched Git blob |
 | --- | --- |
-| [fourth-cumulant-matrix-and-field-comparison.md](https://github.com/ACACIA0047/ising-model/blob/7bbe933f4e1fa24d2923d70c6992c4f2c60e5644/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md) | \(\mathtt{0737ca3d32e3fbb2078b86e61830b2560bdb92c7}\) |
-| [review-dss-hessian-and-loewner.md](https://github.com/ACACIA0047/ising-model/blob/7bbe933f4e1fa24d2923d70c6992c4f2c60e5644/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-dss-hessian-and-loewner.md) | \(\mathtt{e4347d547e57c0f841b66add764f598f306f675b}\) |
+| [fourth-cumulant-matrix-and-field-comparison.md](https://github.com/TheorySwampland/ising-model/blob/7bbe933f4e1fa24d2923d70c6992c4f2c60e5644/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md) | \(\mathtt{0737ca3d32e3fbb2078b86e61830b2560bdb92c7}\) |
+| [review-dss-hessian-and-loewner.md](https://github.com/TheorySwampland/ising-model/blob/7bbe933f4e1fa24d2923d70c6992c4f2c60e5644/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-dss-hessian-and-loewner.md) | \(\mathtt{e4347d547e57c0f841b66add764f598f306f675b}\) |
 
 Their two-pin deduction does give the following stronger matrix comparison:
 

@@ -99,6 +99,6 @@ No mathematical program, numerical experiment, CAS, graph enumeration or receive
 
 The complete decision covers F51–F54 (model and unchanged law), F55–F58 (old labelled comparison and zero extension), F59–F515 (exact deficit and finite moment), F516–F521 (critical passage and original pair mixture), F522–F526 (occupation, spatial and given-limit consequences), F527–F529 (same-law mixed costs), and every unnumbered source/scope statement. Fifth-moment uniform integrability, all higher moments, inverse-weighted target costs, positive non-Gaussian amplitude and the original O1–O5 are not concluded.
 
-[Defect]: https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
-[CTP]: https://github.com/ACACIA0047/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/critical-current-third-moment-passage.md
-[C4D]: https://github.com/ACACIA0047/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/critical-current-fourth-moment-and-deletion-square-v2.md
+[Defect]: https://github.com/TheorySwampland/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md
+[CTP]: https://github.com/TheorySwampland/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/critical-current-third-moment-passage.md
+[C4D]: https://github.com/TheorySwampland/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/critical-current-fourth-moment-and-deletion-square-v2.md

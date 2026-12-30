@@ -90,7 +90,7 @@ The posterior derivative formula and (3) imply
 \tag{6}
 \]
 
-The true output has log-Sobolev constant at most \(e^\kappa\), by the [native observation transport argument](https://github.com/ACACIA0047/ising-model/blob/4d2fa58b608b6e7172f8bcff68783c5971e24c5b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-observation-transport.md). Since \(\mathbb E m_i=\mathbb E\sigma_i=0\), the usual log-Sobolev exponential-moment argument makes \(m_i\) sub-Gaussian with variance proxy \(e^\kappa B_i\). Integrating the resulting two-sided tail gives the convenient bound
+The true output has log-Sobolev constant at most \(e^\kappa\), by the [native observation transport argument](https://github.com/TheorySwampland/ising-model/blob/4d2fa58b608b6e7172f8bcff68783c5971e24c5b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/gaussian-observation-transport.md). Since \(\mathbb E m_i=\mathbb E\sigma_i=0\), the usual log-Sobolev exponential-moment argument makes \(m_i\) sub-Gaussian with variance proxy \(e^\kappa B_i\). Integrating the resulting two-sided tail gives the convenient bound
 
 \[
 \mathbb E m_i^4\le16e^{2\kappa}B_i^2.

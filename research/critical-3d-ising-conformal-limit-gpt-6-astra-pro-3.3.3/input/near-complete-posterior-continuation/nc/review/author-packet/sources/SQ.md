@@ -1,6 +1,6 @@
 # A square-root plane-contact lower bound on selected critical scales
 
-Written 2026-10-07 by the current-mixing investigator, unit Ising 3.3.3. Initial remote-main checkpoint: [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/ACACIA0047/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c). This is a separate consequence of the actual logarithmic bubble lower bound. The companion [markov-boundary-gluing.md](markov-boundary-gluing.md), including its \(R^{1/3}\) contact theorem and its original assumptions, remains unchanged.
+Written 2026-10-07 by the current-mixing investigator, unit Ising 3.3.3. Initial remote-main checkpoint: [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/TheorySwampland/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c). This is a separate consequence of the actual logarithmic bubble lower bound. The companion [markov-boundary-gluing.md](../../../../../../work/markov-boundary-gluing.md), including its \(R^{1/3}\) contact theorem and its original assumptions, remains unchanged.
 
 The source-plus-vacuum component joining two opposite macroscopic blocks meets their separating plane at least \(c\sqrt R\) times with a fixed positive probability, on a deterministic unbounded sequence of radii. The statement requires neither a power-law exponent nor any spin-field limit. The radius sequence can be sparse, the probability does not tend to one, and contacts are not the source set of a conditional current law.
 
@@ -54,7 +54,7 @@ The source-pair denominator is positive. No smoothness or reflection matching of
 
 ## 2. The actual bubble lower bound forces a large axial amplitude
 
-The existing [critical-bubble-hardy-growth.md](critical-bubble-hardy-growth.md), Theorem 1, proves
+The existing [critical-bubble-hardy-growth.md](../../../../../../work/critical-bubble-hardy-growth.md), Theorem 1, proves
 
 \[
 \mathcal B_R\ge c_H\log(2+R)\qquad(R\ge1).
@@ -236,9 +236,9 @@ It does show that recording every contact of this marked total component cannot,
 
 | Source | Immutable identity and use |
 |---|---|
-| [critical-bubble-hardy-growth.md](critical-bubble-hardy-growth.md) | Initial-main blob fc7b6a9e885b49b49d32bb7dbfece789aa22b1da; Sections 1–3 and the complete H2 proof reread here |
-| [review-critical-bubble-hardy-growth.md](review-critical-bubble-hardy-growth.md) | Initial-main blob 1ac8e108bdd66cf4eb26aabae48a1ec70af15276; prior own-unit adoption, not a replacement for the H2 derivation |
-| [markov-boundary-gluing.md](markov-boundary-gluing.md) | Same-batch frozen author SHA-256 7f620fdd97dcba64120c16152bdc78590a7f5b5bf7014c960efcc52e29a2a772; SG15–SG23a supplies the plane-moment architecture, reproduced with its new envelope above |
+| [critical-bubble-hardy-growth.md](../../../../../../work/critical-bubble-hardy-growth.md) | Initial-main blob fc7b6a9e885b49b49d32bb7dbfece789aa22b1da; Sections 1–3 and the complete H2 proof reread here |
+| [review-critical-bubble-hardy-growth.md](../../../../../../work/review-critical-bubble-hardy-growth.md) | Initial-main blob 1ac8e108bdd66cf4eb26aabae48a1ec70af15276; prior own-unit adoption, not a replacement for the H2 derivation |
+| [markov-boundary-gluing.md](../../../../../../work/markov-boundary-gluing.md) | Same-batch frozen author SHA-256 7f620fdd97dcba64120c16152bdc78590a7f5b5bf7014c960efcc52e29a2a772; SG15–SG23a supplies the plane-moment architecture, reproduced with its new envelope above |
 | Aizenman–Duminil-Copin, arXiv:1912.07973v4 | Proposition A.3, (A.10)–(A.11), and its finite proof reopened in this investigation |
 | Duminil-Copin–Panis, arXiv:2404.05700v2 | Theorem 1.3 is the primary native lower inequality behind H2; Theorem 1.8 and Remark 1.9 were also reopened, but their bubble statements alone are not quoted as SQ5 |
 

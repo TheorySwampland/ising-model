@@ -1,6 +1,6 @@
 # Source multiplicity: nonroot escape, exterior localization, and a bounded local response
 
-Written 2026-10-06. This continues [the odd-port obstruction](odd-port-ratio-obstruction.md) and [the direct source-switching coupling](parity-discrepancy-source-coupling.md). The new quantitative estimate concerns remote-source components that avoid the distinguished root. Their contribution near a moved source is bounded by the established two-point bridge modulus, even though the current itself has one nearby source. Counting the ports that reach the window in the exterior graph gives one explicit exterior observable, common to both moved-source laws, which differs from each root multiplicity by exactly its nonroot contribution. A source move then has an exact bounded local-score/exterior-observable covariance formula with a quantitative remainder.
+Written 2026-10-06. This continues [the odd-port obstruction](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/odd-port-ratio-obstruction.md) and the direct source-switching coupling. The new quantitative estimate concerns remote-source components that avoid the distinguished root. Their contribution near a moved source is bounded by the established two-point bridge modulus, even though the current itself has one nearby source. Counting the ports that reach the window in the exterior graph gives one explicit exterior observable, common to both moved-source laws, which differs from each root multiplicity by exactly its nonroot contribution. A source move then has an exact bounded local-score/exterior-observable covariance formula with a quantitative remainder.
 
 The remaining local-score/exterior-multiplicity covariance is not estimated here. The results do not establish a quantitative modulus for the full odd-source ratio, a conformal Ward cancellation, or any of the original scaling-limit conclusions. The common-ensemble formula below also shows explicitly where a tempting normalization loses its apparent gain. All finite identities have complete current weights; no count cutoff is used.
 
@@ -47,7 +47,7 @@ q_z^{st}=\frac{G_{zs}G_{zt}}{G_{st}},\qquad \{s,t\}\subset P.
 \tag{5}
 \]
 
-The positivity, upper bound, and current interpretation of \(\omega_{st}\) are the same switching/GKS calculation as in [the multiple-source note](multiple-remote-source-records.md). The switching statement used throughout is [Panis, arXiv:2406.15243v1, Lemma 2.3, equation (2.4)](https://arxiv.org/html/2406.15243v1#S2.SS1). Finite-source free-current convergence, the infinite switching passage, and absence of infinite two-current components in the specified critical state are the inputs audited in [the annealed note, §3](annealed-domain-mixing.md). The model-specific quantitative input is [adaptive spectral regularity](adaptive-spectral-regularity.md): for every fixed \(0<\kappa<1/3\),
+The positivity, upper bound, and current interpretation of \(\omega_{st}\) are the same switching/GKS calculation as in [the multiple-source note](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/multiple-remote-source-records.md). The switching statement used throughout is [Panis, arXiv:2406.15243v1, Lemma 2.3, equation (2.4)](https://arxiv.org/html/2406.15243v1#S2.SS1). Finite-source free-current convergence, the infinite switching passage, and absence of infinite two-current components in the specified critical state are the inputs audited in [the annealed note, §3](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-domain-mixing.md). The model-specific quantitative input is [adaptive spectral regularity](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/adaptive-spectral-regularity.md): for every fixed \(0<\kappa<1/3\),
 
 \[
 q_z^{st}\le C_\kappa
@@ -57,7 +57,7 @@ q_z^{st}\le C_\kappa
 
 in the actual critical nearest-neighbor free state on \(\mathbb Z^3\).
 
-The older [fixed local odd projection proof](https://github.com/ACACIA0047/ising-model/blob/34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md) was read completely at blob `40cf3fb0a2a7ea00f7eb6ac4f6a7415c2bc98bdd`. It already gives direction-independent qualitative projection for fixed local odd observables and two translated fixed local groups, using bounded parity insertions and Panis mixing. The [annealed note](annealed-domain-mixing.md) already gives qualitative four-point continuity when one fixed local source is moved and the other three escape, without assuming those three remain in a fixed-diameter group. Equation (3) and pair regularity therefore already imply qualitative continuity of \(\Omega\) in that three-port geometry. Neither conclusion is claimed anew here. The additional content below is the quantitative nonroot estimate, its exterior localization, and the resulting bounded-score decomposition.
+The older [fixed local odd projection proof](https://github.com/TheorySwampland/ising-model/blob/34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md) was read completely at blob `40cf3fb0a2a7ea00f7eb6ac4f6a7415c2bc98bdd`. It already gives direction-independent qualitative projection for fixed local odd observables and two translated fixed local groups, using bounded parity insertions and Panis mixing. The [annealed note](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-domain-mixing.md) already gives qualitative four-point continuity when one fixed local source is moved and the other three escape, without assuming those three remain in a fixed-diameter group. Equation (3) and pair regularity therefore already imply qualitative continuity of \(\Omega\) in that three-port geometry. Neither conclusion is claimed anew here. The additional content below is the quantitative nonroot estimate, its exterior localization, and the resulting bounded-score decomposition.
 
 ## 2. A root-excluding switching estimate
 
@@ -346,7 +346,7 @@ There is a tempting but insufficient absolute estimate:
 \tag{20}
 \]
 
-The last equality is another switching identity. For fixed neighboring \(u,v\) and remote even \(B\), the bounded local even insertion estimate from [the multiple-source and annealed notes](multiple-remote-source-records.md) bounds \(g_D/g_B-G_{uv}\) by \(O_{\kappa,|B|}(m^{-\kappa})\), with the explicit source-count constant obtained there. However, normalizing (20) for the desired relative source response gives only
+The last equality is another switching identity. For fixed neighboring \(u,v\) and remote even \(B\), the bounded local even insertion estimate from [the multiple-source and annealed notes](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/multiple-remote-source-records.md) bounds \(g_D/g_B-G_{uv}\) by \(O_{\kappa,|B|}(m^{-\kappa})\), with the explicit source-count constant obtained there. However, normalizing (20) for the desired relative source response gives only
 
 \[
 \left|\frac{f_uG_{va}}{f_vG_{ua}}-1\right|
@@ -510,7 +510,7 @@ The first expression is positive for small \(p>0\), while their combination in t
 
 ## 8. Complete finite audit
 
-[check_source_multiplicity_response.py](../code/check_source_multiplicity_response.py) and [its exact output](../output/source-multiplicity-response-checks.json) check (3), (7)–(10), (14), (16)–(19), (23)–(24), the explicit exterior identity (17b), the port-partition and three-port identities (17d), (17f), and covariance formula (23W). The first graph is exactly the five-vertex, seven-edge odd-port convex-envelope counterexample, so the checks include a fixture where an unjustified convex comparison is known to fail. A second seven-vertex graph checks five remote ports. No assertion treats either graph as a homogeneous critical lattice example.
+[check_source_multiplicity_response.py](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/code/check_source_multiplicity_response.py) and [its exact output](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/source-multiplicity-response-checks.json) check (3), (7)–(10), (14), (16)–(19), (23)–(24), the explicit exterior identity (17b), the port-partition and three-port identities (17d), (17f), and covariance formula (23W). The first graph is exactly the five-vertex, seven-edge odd-port convex-envelope counterexample, so the checks include a fixture where an unjustified convex comparison is known to fail. A second seven-vertex graph checks five remote ports. No assertion treats either graph as a homogeneous critical lattice example.
 
 For a single current, the complete edge weights for zero, positive even, and odd counts are
 

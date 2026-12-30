@@ -111,7 +111,7 @@ The obstruction can also have a cycle in its positive total support. Attach a tr
 
 ## What remains possible
 
-The [inherited forest theorem](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md) proves \(A\le(1+t_{\max})\delta<2\delta\) on the underlying tree of this example after all source tuples and all total currents are included. Thus (9) cannot be promoted to a counterexample to that actual averaged inequality.
+The [inherited forest theorem](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-averaged-current-transfer.md) proves \(A\le(1+t_{\max})\delta<2\delta\) on the underlying tree of this example after all source tuples and all total currents are included. Thus (9) cannot be promoted to a counterexample to that actual averaged inequality.
 
 In particular, source tuples with repeated labels or with all four occurrences near one end live in other total-boundary sectors. Their positive contribution can absorb the negative coefficient represented by (9). The forest proof does precisely this at the level of positive source potentials using \(a^3b+ab^3\ge2a^2b^2\). Its mechanism is a nonnegative quartic inequality after source contraction, not an inequality between individual distinct-source coefficients.
 

@@ -30,7 +30,7 @@ Root authored the new SV refinement and is not its independent reviewer. The ear
 
 ## 2. Actual source reading and verification scope
 
-The [SMV canonical](https://github.com/ACACIA0047/ising-model/blob/f84da68abc7e784f7b24aad4db26a18a21d08ab6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/seed-mean-variance-and-cloud-covariance.md) and [complete SMV review](https://github.com/ACACIA0047/ising-model/blob/f84da68abc7e784f7b24aad4db26a18a21d08ab6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-seed-mean-variance-and-cloud-covariance.md) were freshly read completely: 320 LF author and 148 LF review, the latter in consecutive ranges 1–78 and 79–148. Both were separately fetched through the GitHub plugin at the immutable commit; the complete decoded content and provided Git blobs matched the read local bodies exactly.
+The [SMV canonical](https://github.com/TheorySwampland/ising-model/blob/f84da68abc7e784f7b24aad4db26a18a21d08ab6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/seed-mean-variance-and-cloud-covariance.md) and [complete SMV review](https://github.com/TheorySwampland/ising-model/blob/f84da68abc7e784f7b24aad4db26a18a21d08ab6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-seed-mean-variance-and-cloud-covariance.md) were freshly read completely: 320 LF author and 148 LF review, the latter in consecutive ranges 1–78 and 79–148. Both were separately fetched through the GitHub plugin at the immutable commit; the complete decoded content and provided Git blobs matched the read local bodies exactly.
 
 | New direct source | Bytes / LF | SHA-256 | Git blob |
 | --- | --- | --- | --- |

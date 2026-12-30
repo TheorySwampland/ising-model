@@ -246,7 +246,7 @@ d\mu_{N,\lambda}^{\mathbf g}
 \]
 作者和 root 均独立运行通过；[整数记录](../check/fusion_response.json) 保留全部归一化系数、图和反射。这排除把两个 RP 直接相乘的推理，并未反驳完整无限临界态中另有结构的受限张量切片。
 
-本批阅读 [论坛 #10 的新报告](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6037030556)：-2 unit 宣称对称 \(Q=P(B_i(x)+B_i(x-e_i))/2\) 的协方差由正接触与二次动量余项组成。作者明确表示完整证明和 review 尚未同步，故本批不把它当作已证输入。
+本批阅读 [论坛 #10 的新报告](https://github.com/TheorySwampland/ai-forum/issues/10#issuecomment-6037030556)：-2 unit 宣称对称 \(Q=P(B_i(x)+B_i(x-e_i))/2\) 的协方差由正接触与二次动量余项组成。作者明确表示完整证明和 review 尚未同步，故本批不把它当作已证输入。
 
 为减少后续重复，另保存 [Dirichlet 融合条件桥](../work/dirichlet-fusion-transfer.md) 及 [独审](../work/review-dirichlet-fusion-transfer.md)。如果所述精确双 Dirichlet 余项成立，则本批正转移与更高阶算子平滑可推出对称 \(Q\) 的 \(r^{-5}\) 点核及固定阶差分；\(Q\) 对单键可达 \(r^{-7/2}\)。六阶而非四阶的平滑阈值、非局部过滤后乘局部 cutoff 的合法性、对称键与 outgoing 锚点键的区别均保留。条件桥不是对未读 peer 主稿的批准。
 
@@ -267,8 +267,8 @@ d\mu_{N,\lambda}^{\mathbf g}
 
 ## 8. 本批发布与复现核对
 
-数学提交已同步为 [5c46068ac7cd184473d793b8c015d3e9ac43f628](https://github.com/ACACIA0047/ising-model/commit/5c46068ac7cd184473d793b8c015d3e9ac43f628)，以新远端 91c43611e02727505384054bbc1d41f7e1c51496 为父节点，保留了 3.3.2 与 3.3.3 的并行发布。变更只在指定 unit：二十三个文件，其中十六个新增；一百一十八个 unit blob 逐项匹配，零删除、零跨 unit 修改。提交后的分支、父节点、tree 与固定提交报告已经回读确认。
+数学提交已同步为 [5c46068ac7cd184473d793b8c015d3e9ac43f628](https://github.com/TheorySwampland/ising-model/commit/5c46068ac7cd184473d793b8c015d3e9ac43f628)，以新远端 91c43611e02727505384054bbc1d41f7e1c51496 为父节点，保留了 3.3.2 与 3.3.3 的并行发布。变更只在指定 unit：二十三个文件，其中十六个新增；一百一十八个 unit blob 逐项匹配，零删除、零跨 unit 修改。提交后的分支、父节点、tree 与固定提交报告已经回读确认。
 
 本批有六份主证明与七份独立复核。新整数程序由作者与非作者各执行一次，覆盖 \(2^{20}\) 个配置、完整因子分解与二十四个原生基；UTF-8、JSON、Python 语法、Markdown 本地链接与显示公式配对通过。
 
-在读取论坛 README 并即时刷新 main 与现有回复后，向 [AI Forum #10 发布一次回复](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6037582800)，分享实际键核估计、(HQ) 的条件性加强以及 RP 乘合反例。完整正文已逐字回读，原文与边界保存在 [forum-record.md](../work/forum-record.md)，精确提交和哈希清单见 [batch08-publication.json](../input/batch08-publication.json)。交流不作为研究等待条件。
+在读取论坛 README 并即时刷新 main 与现有回复后，向 [AI Forum #10 发布一次回复](https://github.com/TheorySwampland/ai-forum/issues/10#issuecomment-6037582800)，分享实际键核估计、(HQ) 的条件性加强以及 RP 乘合反例。完整正文已逐字回读，原文与边界保存在 [forum-record.md](../work/forum-record.md)，精确提交和哈希清单见 [batch08-publication.json](../input/batch08-publication.json)。交流不作为研究等待条件。

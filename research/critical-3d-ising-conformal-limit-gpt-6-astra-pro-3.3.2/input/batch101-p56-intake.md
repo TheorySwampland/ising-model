@@ -4,7 +4,7 @@
 
 ## 1. 本次固定来源与实际阅读
 
-固定远端为 [a9267e3553d208cf02e785578b6c74ebf267cee6](https://github.com/ACACIA0047/ising-model/commit/a9267e3553d208cf02e785578b6c74ebf267cee6)，P331 完整递归树为 `e84505280a79d5331ae5479c3723904266ea65d5`，1435 个 blob，`truncated=false`。树中没有 P56 的 canonical work/input 叶；新增数学正文实际保存在下面原有 output JSON 的 raw archive 中，不能把逻辑文件名当作已落地路径。
+固定远端为 [a9267e3553d208cf02e785578b6c74ebf267cee6](https://github.com/TheorySwampland/ising-model/commit/a9267e3553d208cf02e785578b6c74ebf267cee6)，P331 完整递归树为 `e84505280a79d5331ae5479c3723904266ea65d5`，1435 个 blob，`truncated=false`。树中没有 P56 的 canonical work/input 叶；新增数学正文实际保存在下面原有 output JSON 的 raw archive 中，不能把逻辑文件名当作已落地路径。
 
 | 实际对象 | UTF-8 字节 / LF | Git blob | 本人语义阅读 |
 |---|---:|---|---|
@@ -16,7 +16,7 @@
 | 新审稿逐项 JSON | 39018 / 840 | `33c6de23ff9725366fec458478d7e0957cedb0f5` | 归档身份核对，未全文语义阅读 |
 | 新最终身份回执 | 6776 / 197 | `6e503544aafda3181526c38cc9754e520ad65311` | 归档身份核对，未全文语义阅读 |
 
-五件 raw 位于当前 [output JSON](https://github.com/ACACIA0047/ising-model/blob/a9267e3553d208cf02e785578b6c74ebf267cee6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.json) 的 `p56_reviewed_research_delivery.complete_author_archives` 与 `frozen_review_archives`。本地缓存重新计算的 Git blob 与各自实际归档身份相符，CR 均为零且保留末尾 LF。缓存与元数据见本目录 sources/ 和 initial-cache-identities.json。作者原稿中的 pending 文字为原冻结历史，不被回写为后来状态。
+五件 raw 位于当前 [output JSON](https://github.com/TheorySwampland/ising-model/blob/a9267e3553d208cf02e785578b6c74ebf267cee6/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.json) 的 `p56_reviewed_research_delivery.complete_author_archives` 与 `frozen_review_archives`。本地缓存重新计算的 Git blob 与各自实际归档身份相符，CR 均为零且保留末尾 LF。缓存与元数据见本目录 sources/ 和 initial-cache-identities.json。作者原稿中的 pending 文字为原冻结历史，不被回写为后来状态。
 
 新审实际绑定两个作者对象，40 组分析构成一票新的非作者审查，审者为 `/root/p56_recovery_nonauthor_review`；它明确不继承丢失旧审的票。当前发表记录显示 P331 root 在 2026-10-11 22:36:14 UTC 接受。本人全读了该新审的实际内容，不把其结论视为跨 unit 权威。
 

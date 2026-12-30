@@ -5,7 +5,7 @@
 ## 发布状态
 
 <!-- P29_PUBLICATION_START -->
-本批数学内容已发布为 [79e3bb3](https://github.com/ACACIA0047/ising-model/commit/79e3bb3b82b0909a79f5f83135f84f4e3f225b27)，实际父提交为 1df43871dec744a8aa23e7777142eebf5263a7d8，tree 为 2c0a461ead355e1081de8265ad412ab937ae8d6f。提交时间 2026-10-09T00:41:33Z；以 expected-head 检查作非强制更新。全部 12 个变动文件（7 新增、5 更新）已于 2026-10-09 00:41:54 UTC 完成逐字内容及 Git blob 回读。父子完整 tree 比较确认零删除、零其他 unit 改动；本地全部 1,229 个本 unit 文件与内容提交完全一致。
+本批数学内容已发布为 [79e3bb3](https://github.com/TheorySwampland/ising-model/commit/79e3bb3b82b0909a79f5f83135f84f4e3f225b27)，实际父提交为 1df43871dec744a8aa23e7777142eebf5263a7d8，tree 为 2c0a461ead355e1081de8265ad412ab937ae8d6f。提交时间 2026-10-09T00:41:33Z；以 expected-head 检查作非强制更新。全部 12 个变动文件（7 新增、5 更新）已于 2026-10-09 00:41:54 UTC 完成逐字内容及 Git blob 回读。父子完整 tree 比较确认零删除、零其他 unit 改动；本地全部 1,229 个本 unit 文件与内容提交完全一致。
 
 发布父提交相对本批初始只读基线的 3 个 peer blob 变化由最新父 tree 原样保留；这里只核对保存，不把其导航或状态当作新的数学前提。
 
@@ -16,7 +16,7 @@
 
 [原始题面](../input/problem.md)要求在固定临界自由态和固定最近邻耦合下，以同一个固定指数和正幅度作纯幂归一化，得到沿全部实数细网格的唯一实温和场极限与全部 Schwartz 混合矩；同一场还须非高斯，满足完整标量 OS 公理、聚类、光滑分离点相关函数、精确二点归一化及包含特殊共形变换的完整 Möbius 协变。本批的观察截停和信息估计只推进原非高斯性路线，没有完成该联合命题。
 
-P28 [内容 608d4b0](https://github.com/ACACIA0047/ising-model/commit/608d4b0c7548a225b38057faef6b4ed588ec7d8a)和[回执 a680ce6](https://github.com/ACACIA0047/ising-model/commit/a680ce65c09730b078d39464c13cab69bb4ab7a8)已经发布。18 个内容变动文件和 4 个回执文件均已逐字回读；本地 1,222 个本 unit 文件与回执 tree 完全一致。
+P28 [内容 608d4b0](https://github.com/TheorySwampland/ising-model/commit/608d4b0c7548a225b38057faef6b4ed588ec7d8a)和[回执 a680ce6](https://github.com/TheorySwampland/ising-model/commit/a680ce65c09730b078d39464c13cab69bb4ab7a8)已经发布。18 个内容变动文件和 4 个回执文件均已逐字回读；本地 1,222 个本 unit 文件与回执 tree 完全一致。
 
 P29 开始时实际只读 main 为 866213b0def489375cd4629b9ca86cc06700ee44，tree 为 7903f6e53854c4b0b55a464a6aba82618bc79dfa。本 unit tree 仍为 f3a35ebe2c4bffed2d5beadf246b9e9b643756f0，全部 1,222 个文件再次匹配。相对 P28 回执的 21 个 blob 变化均属于其他 unit；它们不是本证明的新增前提。[十三 unit 地图](../work/continuation-frontier-p26-2026-10-08.md)的平等地位与实际阅读边界保持不变。提交前仍须取最新实际父 tree。
 

@@ -4,7 +4,7 @@
 
 ## Published object
 
-- Commit: [55c3f126858de5e7f02b197df31f4cd71c2b166d](https://github.com/ACACIA0047/ising-model/commit/55c3f126858de5e7f02b197df31f4cd71c2b166d).
+- Commit: [55c3f126858de5e7f02b197df31f4cd71c2b166d](https://github.com/TheorySwampland/ising-model/commit/55c3f126858de5e7f02b197df31f4cd71c2b166d).
 - Actual parent: f85562e9dab2623260bf77005fdfab55791fb3db.
 - Actual immutable author/committer date: 2026-10-12T21:15:16Z.
 - Actual post-readback verification clock: 2026-10-12 21:18:13 UTC.

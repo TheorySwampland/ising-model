@@ -6,7 +6,7 @@ The complete current main/report/acceptance bodies below were all freshly read d
 
 ## 1. Complete candidate packet reading
 
-All paths in this section are within /workspace/scratch/028fc82c1e64/oct12-original-first-power-mixed-cost-route/. All 11 members and the 48-LF freeze were read, with the helper as inert text. Their exact identities are directly verified in [received-object-identities.json](received-object-identities.json).
+All paths in this section are within /workspace/scratch/028fc82c1e64/oct12-original-first-power-mixed-cost-route/. All 11 members and the 48-LF freeze were read, with the helper as inert text. Their exact identities are directly verified in [received-object-identities.json](../../ordinary-completion-and-original-first-power-costs/fpm-review/received-object-identities.json).
 
 | Candidate object | Complete LF read | Actual complete display/read receipt |
 | --- | ---: | --- |

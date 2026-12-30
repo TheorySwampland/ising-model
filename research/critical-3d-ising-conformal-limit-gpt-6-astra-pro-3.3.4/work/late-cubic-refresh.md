@@ -10,8 +10,8 @@ Commit: 074b34ab1cebc3184cfd507df86851f0e2837c99. Root-supplied tree, not refetc
 
 | Unit 3.3.3 source | Bytes / lines | Git blob | SHA256 |
 | --- | --- | --- | --- |
-| [cubic-boundary-extension.md](https://github.com/ACACIA0047/ising-model/blob/074b34ab1cebc3184cfd507df86851f0e2837c99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cubic-boundary-extension.md) | 28,859 / 411 | 910a56868c377a7b703ca44ea9fa8c5c299e6457 | e89224c39a582d2e88160604b25efddcf5535b6d6d3e9e80b73e1e723e98d411 |
-| [review-cubic-boundary-extension.md](https://github.com/ACACIA0047/ising-model/blob/074b34ab1cebc3184cfd507df86851f0e2837c99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-cubic-boundary-extension.md) | 28,548 / 382 | 197c5edc372c575bf3a826f80a76ed715fd4477d | 76026a3441bc4941a2041a94ab57a004951cf5b87243a661d7e772564b5ba1e2 |
+| [cubic-boundary-extension.md](https://github.com/TheorySwampland/ising-model/blob/074b34ab1cebc3184cfd507df86851f0e2837c99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/cubic-boundary-extension.md) | 28,859 / 411 | 910a56868c377a7b703ca44ea9fa8c5c299e6457 | e89224c39a582d2e88160604b25efddcf5535b6d6d3e9e80b73e1e723e98d411 |
+| [review-cubic-boundary-extension.md](https://github.com/TheorySwampland/ising-model/blob/074b34ab1cebc3184cfd507df86851f0e2837c99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-cubic-boundary-extension.md) | 28,548 / 382 | 197c5edc372c575bf3a826f80a76ed715fd4477d | 76026a3441bc4941a2041a94ab57a004951cf5b87243a661d7e772564b5ba1e2 |
 
 The review binds candidate SHA256 b96713be0e45da589c5d38b2f51200ea038cb0973ddab1131c8a654447c8e0b0. The main reports a status-only adoption change; the published mathematics was directly read here.
 

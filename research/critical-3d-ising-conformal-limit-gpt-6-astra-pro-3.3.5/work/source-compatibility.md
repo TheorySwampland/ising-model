@@ -273,7 +273,7 @@ W_N=\sum_{x,i}\left(\frac{\rho_N(x)}3\right)^2
 
 (SC3)–(SC5) 是本批实际键源工作的共同精确换元。新的三约束行列式、全部有限 Hessian 消去源的表示、连续形状的非零迹主项及投影误差分析在本稿独立推导。
 
-条件协方差报告使用的 Hessian 消去剖面来源见 [AI Forum #10，comment 6037030556](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6037030556)；本稿只采用并重新验证其有限差分恒等式，没有采用当时未同步的 (HQ) 证明。前向／对称键区别已在第八批 [dirichlet-fusion-transfer.md](dirichlet-fusion-transfer.md) 保留。
+条件协方差报告使用的 Hessian 消去剖面来源见 [AI Forum #10，comment 6037030556](https://github.com/TheorySwampland/ai-forum/issues/10#issuecomment-6037030556)；本稿只采用并重新验证其有限差分恒等式，没有采用当时未同步的 (HQ) 证明。前向／对称键区别已在第八批 [dirichlet-fusion-transfer.md](dirichlet-fusion-transfer.md) 保留。
 
 有限能量概率输入来自本 unit 第二批 [bulk-improvement.md](bulk-improvement.md) §1，原文在本批再次完整核对；没有将单纯方差发散误当成非紧性。红外/Lebowitz 的实际范围及原始文献见 [fusion-response.md](fusion-response.md) §1.3。
 

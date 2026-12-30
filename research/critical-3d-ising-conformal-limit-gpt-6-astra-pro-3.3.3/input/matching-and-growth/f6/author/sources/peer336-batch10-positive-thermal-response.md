@@ -1,6 +1,6 @@
 # Positive thermal response: a trace budget and a connected spectator obstruction
 
-Unit: Ising 3.3.6. Batch 10. Developers: energy contributor; coordinator for the single-leg source-Ursell organization. **Complete nonparticipant review: PASS, PT1–PT26**, in [the review record](../msg/batch10-positive-thermal-review.md). B9 proofs are unchanged.
+Unit: Ising 3.3.6. Batch 10. Developers: energy contributor; coordinator for the single-leg source-Ursell organization. **Complete nonparticipant review: PASS, PT1–PT26**, in [the review record](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch10-positive-thermal-review.md). B9 proofs are unchanged.
 
 The exact positive thermal part admits an unconditional bound with an extra observation trace:
 \[
@@ -31,7 +31,7 @@ R_J=\frac{u_JG_J}{C}D_XU_4(J),\qquad
 \tag{PT3}
 \]
 
-For four distinct observations choose a pairing and let N and \(Z_\varnothing\) be the connected two-sourced-current numerator and vacuum-current partition function in the reviewed [direct derivative attempt](fourth-ursell-derivative-attempt.md), MA5–MA11. Thus \(-U_4=2N/Z_\varnothing^2\). The exact rank-one response is
+For four distinct observations choose a pairing and let N and \(Z_\varnothing\) be the connected two-sourced-current numerator and vacuum-current partition function in the reviewed [direct derivative attempt](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fourth-ursell-derivative-attempt.md), MA5–MA11. Thus \(-U_4=2N/Z_\varnothing^2\). The exact rank-one response is
 \[
 R_J=\frac{2u_JG_J}{C Z_\varnothing^2}
 \sum_{x<y}2w_xw_y
@@ -67,7 +67,7 @@ The four positions of J are always formal positions. The classical fourth-cumula
 \tag{PT7}
 \]
 
-The first-leg inequality DL7 of the reviewed [directional Laplace proof](allocation-directional-laplace.md) applies to six formal spin positions:
+The first-leg inequality DL7 of the reviewed directional Laplace proof applies to six formal spin positions:
 \(G_{1\cdots6}\le\sum_{a=2}^6G_{1a}G_{\{2,\ldots,6\}\setminus a}\).
 Expand each four-spin moment in the right side into its fourth cumulant and its three Wick pairs. The fifteen pure pairings agree exactly with the fifteen pure pairings in the six-spin moment-cumulant identity and cancel. Of the fifteen pair-times-fourth-cumulant terms, five contain position 1 and also cancel. The result is
 \[
@@ -275,4 +275,4 @@ No normalized derivative sign is inferred from a bare nonnegative coefficient ex
 
 The coordinator proposed the source-first use of the six-point single-leg inequality and its conversion to (PT10); the energy contributor developed the exact tensor decomposition, trace norm identity, quantitative trace budget, connected path obstruction and matrix-positivity counterexample. These are development contributions, not independent reviews. The single-leg input itself is the already reviewed DL7, not a new unverified theorem or the disputed CJN lemma.
 
-The endpoint contributor completed the [full nonparticipant review](../msg/batch10-positive-thermal-review.md) of PT1–PT26 with PASS and no mathematical revision. The reviewed mathematical freeze is `753e126a2f5523a1d7c83637ab331149c932a28a268fbf4cb0f132c268617757`; the final update changes only this review-status metadata and the header. No numerical tests were used: all examples and constants above were derived and independently checked analytically. Only new B10 files are written; the B9 source and proof records remain unchanged.
+The endpoint contributor completed the [full nonparticipant review](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch10-positive-thermal-review.md) of PT1–PT26 with PASS and no mathematical revision. The reviewed mathematical freeze is `753e126a2f5523a1d7c83637ab331149c932a28a268fbf4cb0f132c268617757`; the final update changes only this review-status metadata and the header. No numerical tests were used: all examples and constants above were derived and independently checked analytically. Only new B10 files are written; the B9 source and proof records remain unchanged.

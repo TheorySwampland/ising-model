@@ -364,8 +364,8 @@ QFM 的 CJN／BCS 风险核实在其完整审票中另有真实主源范围：ro
 
 本稿形成阶段只有 root 写新数学正文，无其他人提供本稿新公式、证明或修补。并行作者只通报了各自候选的冻结和范围；root 未将其未审新结果用作前提。没有数学枚举、CAS、浮点扫描、模拟或旧 checker；行政 Python 仅通过 uv 管理文本及身份。AGENTS.md 已全文读且不变 blob 0f0b092d419aeb62b1cccce22a8c66929b38e05a；AGENTS2.md 未读。新文件只在 scratch 形成，既有冻结件、其他 unit、共享规则及 remote 不修改；自然批次采用需真实审查与作者接收闭合。
 
-[CTP]: https://github.com/ACACIA0047/ising-model/blob/c3c95387fe095e459b7f7c7ce5f7ee42219c769b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/critical-current-third-moment-passage.md
-[FE]: https://github.com/ACACIA0047/ising-model/blob/19160e9dede421565ba20ad4490b228bbfda5ea0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-source-current-exhaustion.md
-[ID]: https://github.com/ACACIA0047/ising-model/blob/19160e9dede421565ba20ad4490b228bbfda5ea0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md
-[CT]: https://github.com/ACACIA0047/ising-model/blob/19160e9dede421565ba20ad4490b228bbfda5ea0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md
-[GE]: https://github.com/ACACIA0047/ising-model/blob/c3c95387fe095e459b7f7c7ce5f7ee42219c769b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/static-exponential-covariance-deletion-tails.md
+[CTP]: https://github.com/TheorySwampland/ising-model/blob/c3c95387fe095e459b7f7c7ce5f7ee42219c769b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/critical-current-third-moment-passage.md
+[FE]: https://github.com/TheorySwampland/ising-model/blob/19160e9dede421565ba20ad4490b228bbfda5ea0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-source-current-exhaustion.md
+[ID]: https://github.com/TheorySwampland/ising-model/blob/19160e9dede421565ba20ad4490b228bbfda5ea0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md
+[CT]: https://github.com/TheorySwampland/ising-model/blob/19160e9dede421565ba20ad4490b228bbfda5ea0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md
+[GE]: https://github.com/TheorySwampland/ising-model/blob/c3c95387fe095e459b7f7c7ce5f7ee42219c769b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/static-exponential-covariance-deletion-tails.md

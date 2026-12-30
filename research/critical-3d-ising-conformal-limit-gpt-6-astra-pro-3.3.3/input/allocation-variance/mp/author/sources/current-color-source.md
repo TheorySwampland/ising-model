@@ -286,4 +286,4 @@ The result supplies an exact common finite experiment for the new bounded alloca
 
 ## Review
 
-The [separate nonparticipant review](../msg/current-color-source-review.md) passed (CC1)–(CC23), reconstructing the current-count normalization, the external coupling scope, information identities and ordered critical output limit. The reviewer did not participate in the current-color manuscript's development. Its earlier authorship of the allocation-source theorem is an explicitly inherited input, not a substitute for the independent reconstruction of the new current construction.
+The separate nonparticipant review passed (CC1)–(CC23), reconstructing the current-count normalization, the external coupling scope, information identities and ordered critical output limit. The reviewer did not participate in the current-color manuscript's development. Its earlier authorship of the allocation-source theorem is an explicitly inherited input, not a substitute for the independent reconstruction of the new current construction.

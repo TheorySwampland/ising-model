@@ -40,7 +40,7 @@ amplitude remains unproved.
 
 ## 2. Complete-mask self-source gain: the stronger current statement
 
-[CG1–CG34 at 41f8ddf4](https://github.com/ACACIA0047/ising-model/blob/41f8ddf40f30c53f0d0038459e74b143c112a009/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-mask-cubic-gain.md)
+[CG1–CG34 at 41f8ddf4](https://github.com/TheorySwampland/ising-model/blob/41f8ddf40f30c53f0d0038459e74b143c112a009/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/complete-mask-cubic-gain.md)
 keeps the full Gaussian source, its original variance, and the independent
 mask with \(t_x=\alpha w_x/\lambda^{\rm bulk}\),
 \(\pi_x=t_x/(1+t_x)\). Its baseline is the complete mask-dependent
@@ -74,7 +74,7 @@ unbiased-record coefficient tends to zero. CG also gives
 leading variance constant on that schedule.
 
 The separate
-[RT theorem at 41f8ddf4](https://github.com/ACACIA0047/ising-model/blob/41f8ddf40f30c53f0d0038459e74b143c112a009/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/rare-three-site-selfsource-calibration.md)
+[RT theorem at 41f8ddf4](https://github.com/TheorySwampland/ising-model/blob/41f8ddf40f30c53f0d0038459e74b143c112a009/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/rare-three-site-selfsource-calibration.md)
 uses \(\alpha_N=N^{-6}\), a different particular cubic, and a mean
 observation count tending to zero. For
 \(\mathcal R_N=6r_N^{-3}\alpha_N^{-3}\mathfrak G_N\), it proves
@@ -95,7 +95,7 @@ or for the full posterior advantage is not automatically a lower bound
 for this calibrated trial. Both results allow \(B_N\to0\).
 
 The older
-[BG theorem](https://github.com/ACACIA0047/ising-model/blob/a3514b234d3ada80f3469226d35216fef4c38659/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bulk-gaussian-reveal-calibration.md)
+[BG theorem](https://github.com/TheorySwampland/ising-model/blob/a3514b234d3ada80f3469226d35216fef4c38659/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bulk-gaussian-reveal-calibration.md)
 remains correct: \(|\mathcal S_N(N^{-1/6})-B_N^2|\le CN^{-1/6}\)
 for its Gaussian-resolvent-based predictor and full linear benchmarks.
 The [a351 intake](../input/peer-audits/new-batch22-a351-independent-audit.md)
@@ -106,7 +106,7 @@ stronger CG construction.
 ## 3. Normalized four-point spread is a geometric restriction, with its bias retained
 
 The independently checked
-[MS theorem at a351](https://github.com/ACACIA0047/ising-model/blob/a3514b234d3ada80f3469226d35216fef4c38659/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/normalized-fourth-macroscopic-spread.md)
+[MS theorem at a351](https://github.com/TheorySwampland/ising-model/blob/a3514b234d3ada80f3469226d35216fef4c38659/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/normalized-fourth-macroscopic-spread.md)
 proves that on a set of real scales of lower logarithmic density at
 least \(5/12\), the defect-weighted endpoint law has at least \(1/128\)
 mass on \(U_N\ge1\). The constants follow from the credited mean interval,

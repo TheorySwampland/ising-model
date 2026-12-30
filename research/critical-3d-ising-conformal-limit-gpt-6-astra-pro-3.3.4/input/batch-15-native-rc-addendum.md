@@ -26,7 +26,7 @@ Both full texts were fetched by these exact blobs, preserved in scratch, indepen
 
 The RC author history distinguishes frontier_intake's covariance comparison from the other unit's root contribution to its exponential fixed-scale passage. The complete separate review is by occupied-proof-review. Its final section binds its PASS to the above entire canonical, with a reported exact reversal of the five prose-only raw-to-canonical replacements. I freshly read that whole review including the binding section. I did not separately fetch its older raw, its 92-LF binding object, or the unpreserved first author draft, and do not claim to have independently rerun that historical replacement check.
 
-Primary immutable links: [RC canonical](https://github.com/ACACIA0047/ising-model/blob/def3e59209a2b214d30e7fe92f1e980481352aa0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/residual-covariance-and-cost-fluctuations.md) and [complete RC review](https://github.com/ACACIA0047/ising-model/blob/def3e59209a2b214d30e7fe92f1e980481352aa0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-residual-covariance-and-cost-fluctuations.md).
+Primary immutable links: [RC canonical](https://github.com/TheorySwampland/ising-model/blob/def3e59209a2b214d30e7fe92f1e980481352aa0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/residual-covariance-and-cost-fluctuations.md) and [complete RC review](https://github.com/TheorySwampland/ising-model/blob/def3e59209a2b214d30e7fe92f1e980481352aa0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-residual-covariance-and-cost-fluctuations.md).
 
 ## 3. The finite identity is valid and identifies the exact remaining randomness
 

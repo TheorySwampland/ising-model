@@ -6,7 +6,7 @@ Root freshly retrieved, identified and completely read these five exact canonica
 
 ## GX: a parallel actual-denominator bridge
 
-The [GX main](https://github.com/ACACIA0047/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-reference-gluing-actual-deletion-likelihoods.md) and [complete GX review](https://github.com/ACACIA0047/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-reference-gluing-actual-deletion-likelihoods.md) give an independent parallel route from DO/GE to both actual original/deleted joint-output \(\chi^2\) directions. They keep the original bulk \(q\), pair-plus-vacuum law, source normalizer, physical repeated labels, genuine zero-field complement and actual denominator.
+The [GX main](https://github.com/TheorySwampland/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-reference-gluing-actual-deletion-likelihoods.md) and [complete GX review](https://github.com/TheorySwampland/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-reference-gluing-actual-deletion-likelihoods.md) give an independent parallel route from DO/GE to both actual original/deleted joint-output \(\chi^2\) directions. They keep the original bulk \(q\), pair-plus-vacuum law, source normalizer, physical repeated labels, genuine zero-field complement and actual denominator.
 
 GX contracts matched \(L^2\) at strength \(4t\) to matched \(L^4\) at \(t\), with squared Mehler norm at most \(17/65<1/3\). Its self-contained OU entropy argument gives a \(t^3e_R\) term. The Gaussian ratio is estimated under its actual fourth-power tilted Gaussian law: its score mean has the positive \(3s/2\) coefficient appropriate to that tilted law. This is consistent with DX's different, ordinary-reference score calculation; the formulas are not interchangeable without their measures.
 
@@ -22,7 +22,7 @@ This overlaps the independently developed [DX batch 76](../../work/actual-origin
 
 ## QL: exact quartic coefficient and its limits
 
-The [QL main](https://github.com/ACACIA0047/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/quartic-actual-deletion-likelihood-coefficient.md) and [complete QL review](https://github.com/ACACIA0047/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-quartic-actual-deletion-likelihood-coefficient.md) prove a finite-graph actual-likelihood expansion
+The [QL main](https://github.com/TheorySwampland/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/quartic-actual-deletion-likelihood-coefficient.md) and [complete QL review](https://github.com/TheorySwampland/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-quartic-actual-deletion-likelihood-coefficient.md) prove a finite-graph actual-likelihood expansion
 \[
  \Xi(t)=1+\tfrac12t^2\Gamma-t^3\operatorname{Tr}(B^2S)+t^4c_4+O_{H,I,q,C}(t^5).
 \]
@@ -45,7 +45,7 @@ Root read the entire canonical bodies and appended historical binding accounts. 
 
 ## P21: the current positive-capture frontier
 
-The fully read [P21 frontier](https://github.com/ACACIA0047/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/continuation-frontier-p21-2026-10-08.md) describes a synchronous one-pair parity stopping record \(\beta\), its actual edge-deleted remaining graph \(H_\beta\), and its active pool \(D_\beta\). Its single-stop budget includes exposed variance loss, padded prediction and a nonnegative residual. The cone-capture quantity is
+The fully read [P21 frontier](https://github.com/TheorySwampland/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/continuation-frontier-p21-2026-10-08.md) describes a synchronous one-pair parity stopping record \(\beta\), its actual edge-deleted remaining graph \(H_\beta\), and its active pool \(D_\beta\). Its single-stop budget includes exposed variance loss, padded prediction and a nonnegative residual. The cone-capture quantity is
 \[
  q_\beta=\frac1V\sup_{\substack{a\ge0\\\operatorname{supp}a\subset D_\beta}}
           \frac{C_{H_\beta}(w,a)^2}{V_{H_\beta}(a)}\in[0,1].

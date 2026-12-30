@@ -12,24 +12,24 @@ SSG's frozen ledger identifies selected as the author of its new root-color and 
 
 ## 2. Exact objects and real reading scope
 
-[source-manifest.json](source-manifest.json) binds 32 copied source objects by bytes, LF, SHA256 and Git blob, identifies the exact read-only original of every copy, and carries inherited fixed-ref locators for the 16 old repository bodies. It also records six older freezes and verifies all their 197 bound objects unchanged. There was no new repository or primary GET in RPF; these are previously verified, fixed-ref cached objects, not a claim about an unchecked local repository or a newly queried main.
+[source-manifest.json](../../source-manifest.json) binds 32 copied source objects by bytes, LF, SHA256 and Git blob, identifies the exact read-only original of every copy, and carries inherited fixed-ref locators for the 16 old repository bodies. It also records six older freezes and verifies all their 197 bound objects unchanged. There was no new repository or primary GET in RPF; these are previously verified, fixed-ref cached objects, not a claim about an unchecked local repository or a newly queried main.
 
 The root AGENTS and own problem were read in full again, 30 and 18 LF. The following table separates earlier personal complete reading from this batch's actual rereads. An earlier complete reading means this author read that actual body in the named earlier phase; it is not a review summary or another agent's reading. No current full-reading assertion is made where only sections were redisplayed.
 
 | Exact source pair in this package | Main / complete-review LF | Earlier personal complete reading retained | Current RPF display/read scope |
 |---|---:|---|---|
-| [CFK main](sources/cfk-main.md), [review](sources/cfk-review.md) | 350 / 211 | Initial fixed-10ca source preparation; later MPC checks | Main 1–176 and 177–272, followed by bounded source searches; complete review not freshly redisplayed |
-| [CCS main](sources/ccs-main.md), [review](sources/ccs-review.md) | 289 / 195 | Initial fixed-10ca source preparation | Entire main 1–155 and 156–289; earlier entire review reading retained |
-| [SSG main](sources/ssg-main.md), [review](sources/ssg-review.md) | 421 / 261 | Own complete manuscript/self-read; actual whole independent review and author acceptance | Main 166–235; frozen 36-LF attribution ledger inspected, including root's coordinator role |
-| [CMS main](sources/cms-main.md), [review](sources/cms-review.md) | 233 / 207 | Own complete coauthored manuscript; actual whole independent review and author acceptance | Main 1–98; earlier entire review reading retained |
-| [SP/P21 main](sources/sp-main.md), [review](sources/sp-review.md) | 278 / 239 | PPD fixed-ref acquisition and full main/full review readings | Main 1–118, 236–278, then 1–121 for the exact SP8 deficit normalization and genuine padding |
-| [GM main](sources/gm-main.md), [review](sources/gm-review.md) | 201 / 114 | Entire main and review personally reread in PPD | Earlier complete readings retained; no new full redisplay; only original finite-source identities are adopted |
-| [LH main](sources/lh-main.md), [review](sources/lh-review.md) | 209 / 83 | Initial preparation and LPO complete rereads | Entire main 1–115 and 116–209; LPO's complete review reading retained |
-| [IRM main](sources/irm-main.md), [review](sources/irm-review.md) | 198 / 95 | CMS preparation and LPO complete rereads | Entire main 1–102 and 103–198; LPO's complete review reading retained |
-| [MPC main](sources/mpc-main.md), [review](sources/mpc-review.md) | 390 / 298 | Own complete manuscript; actual complete independent review and frozen author acceptance | Exact copied identities checked; no new full redisplay |
-| [CGP main](sources/cgp-main.md), [review](sources/cgp-review.md) | 218 / 143 | Entire main and exact complete review personally read in LPO | Targeted bounded source search only; prior full reading retained |
-| [PPD main](sources/ppd-main.md), [author record](sources/ppd-roles.md) | 296 / 46 | Own complete frozen author manuscript and ledger | Main 178–280 and 74–155 plus bounded formula searches; no RPF claim of a PPD independent verdict |
-| [LPO main](sources/lpo-main.md), [author record](sources/lpo-roles.md) | 230 / 43 | Own complete frozen author manuscript and ledger | Main 1–115, then 43–117 and 1–44 to spell out the credited LPO6 specialization; no RPF claim of a LPO independent verdict |
+| CFK main, review | 350 / 211 | Initial fixed-10ca source preparation; later MPC checks | Main 1–176 and 177–272, followed by bounded source searches; complete review not freshly redisplayed |
+| CCS main, review | 289 / 195 | Initial fixed-10ca source preparation | Entire main 1–155 and 156–289; earlier entire review reading retained |
+| SSG main, review | 421 / 261 | Own complete manuscript/self-read; actual whole independent review and author acceptance | Main 166–235; frozen 36-LF attribution ledger inspected, including root's coordinator role |
+| CMS main, review | 233 / 207 | Own complete coauthored manuscript; actual whole independent review and author acceptance | Main 1–98; earlier entire review reading retained |
+| SP/P21 main, review | 278 / 239 | PPD fixed-ref acquisition and full main/full review readings | Main 1–118, 236–278, then 1–121 for the exact SP8 deficit normalization and genuine padding |
+| GM main, review | 201 / 114 | Entire main and review personally reread in PPD | Earlier complete readings retained; no new full redisplay; only original finite-source identities are adopted |
+| LH main, review | 209 / 83 | Initial preparation and LPO complete rereads | Entire main 1–115 and 116–209; LPO's complete review reading retained |
+| IRM main, review | 198 / 95 | CMS preparation and LPO complete rereads | Entire main 1–102 and 103–198; LPO's complete review reading retained |
+| MPC main, review | 390 / 298 | Own complete manuscript; actual complete independent review and frozen author acceptance | Exact copied identities checked; no new full redisplay |
+| CGP main, review | 218 / 143 | Entire main and exact complete review personally read in LPO | Targeted bounded source search only; prior full reading retained |
+| PPD main, author record | 296 / 46 | Own complete frozen author manuscript and ledger | Main 178–280 and 74–155 plus bounded formula searches; no RPF claim of a PPD independent verdict |
+| LPO main, author record | 230 / 43 | Own complete frozen author manuscript and ledger | Main 1–115, then 43–117 and 1–44 to spell out the credited LPO6 specialization; no RPF claim of a LPO independent verdict |
 
 The exact CFK review in this package is **211 LF**, 21,413 bytes, SHA256 8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64, blob 07bd84d90ebf07038b6f313ba83ec99fc6174f55. A copied old PPD metadata field still contains the historical “226-LF” counting typo; those frozen metadata bytes remain untouched. RPF uses the verified 211-LF identity and does not claim a second 226-LF review object. Likewise, the Gaussian upper bound \(F_z\le\lambda\) is GM5/MPC28; SSG31 supplies the other comparison. These already clarified source distinctions are preserved.
 

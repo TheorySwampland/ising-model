@@ -10,17 +10,17 @@
 
 ## 2. 冻结材料与真实接收
 
-原七件共 **83298 B / 1682 LF**，已保持原字节复制到work。 [本批来源](../input/batch70-source.json)绑定实际七件、真实形成/独审/作者接收外门、必要直接前提和发表集合；[采用核对](../work/review-batch-70.md)为0新数学票。
+原七件共 **83298 B / 1682 LF**，已保持原字节复制到work。 [本批来源](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch70-source.json)绑定实际七件、真实形成/独审/作者接收外门、必要直接前提和发表集合；[采用核对](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-batch-70.md)为0新数学票。
 
 | 文件 | Bytes | LF |
 |---|---:|---:|
-| [original-gram-positive-volterra-undamping.md](../work/original-gram-positive-volterra-undamping.md) | 17698 | 365 |
-| [original-gram-positive-volterra-undamping-source.json](../work/original-gram-positive-volterra-undamping-source.json) | 21708 | 328 |
-| [original-gram-positive-volterra-undamping-author-freeze.json](../work/original-gram-positive-volterra-undamping-author-freeze.json) | 4104 | 103 |
-| [review-original-gram-positive-volterra-undamping.md](../work/review-original-gram-positive-volterra-undamping.md) | 14160 | 249 |
-| [review-original-gram-positive-volterra-undamping-evidence.json](../work/review-original-gram-positive-volterra-undamping-evidence.json) | 13091 | 361 |
-| [original-gram-positive-volterra-undamping-author-acceptance.md](../work/original-gram-positive-volterra-undamping-author-acceptance.md) | 4665 | 73 |
-| [original-gram-positive-volterra-undamping-author-acceptance-evidence.json](../work/original-gram-positive-volterra-undamping-author-acceptance-evidence.json) | 7872 | 203 |
+| [original-gram-positive-volterra-undamping.md](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-positive-volterra-undamping.md) | 17698 | 365 |
+| [original-gram-positive-volterra-undamping-source.json](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-positive-volterra-undamping-source.json) | 21708 | 328 |
+| [original-gram-positive-volterra-undamping-author-freeze.json](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-positive-volterra-undamping-author-freeze.json) | 4104 | 103 |
+| [review-original-gram-positive-volterra-undamping.md](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-positive-volterra-undamping.md) | 14160 | 249 |
+| [review-original-gram-positive-volterra-undamping-evidence.json](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-positive-volterra-undamping-evidence.json) | 13091 | 361 |
+| [original-gram-positive-volterra-undamping-author-acceptance.md](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-positive-volterra-undamping-author-acceptance.md) | 4665 | 73 |
+| [original-gram-positive-volterra-undamping-author-acceptance-evidence.json](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-positive-volterra-undamping-author-acceptance-evidence.json) | 7872 | 203 |
 
 最终主稿365 LF、source328 LF和冻结103 LF已由写作者实际FULL读回，分别为1edfeb、01901b、2f7667；形成外门170 LF实际FULL23b2ff，截至2026-10-13 04:27:06 UTC。root实际完整读前版362 LF及最终全部差异，0必修，仍为共同作者0票。新审者最终review249/EV361实际FULL da2a5c/bdff2d至04:37:53，门145实际FULL b99dcb至04:38:19。root实际接受正文73与证据203全文092d6e至04:40:44；真实作者门146保存后全文4e7414，接受VU1–26完整范围，无必修。 历史保存时pending由后续真实外门关闭，原稿字节不回写。
 
@@ -76,15 +76,15 @@ p=2时去掉未来比值后的费用≤7/4，但真正带未来比值的费用�
 
 ## 6. 必要来源及发表路径
 
-本批数学前提是已接受的[CPD](../work/original-gram-component-predictable-damping.md)和[CEA](../work/original-gram-conditional-exit-amplification.md)。CPD已给原衰减、共同噪声SDE、精确Gram、联合质量及衰减率费用与含未来比值的原差；CEA已给有限正连通构造和条件放大。本批贡献是保留原对象的正级数/Gram系数/生成区间及严格条件闭合障碍，不重领旧成果。
+本批数学前提是已接受的[CPD](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-component-predictable-damping.md)和[CEA](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/original-gram-conditional-exit-amplification.md)。CPD已给原衰减、共同噪声SDE、精确Gram、联合质量及衰减率费用与含未来比值的原差；CEA已给有限正连通构造和条件放大。本批贡献是保留原对象的正级数/Gram系数/生成区间及严格条件闭合障碍，不重领旧成果。
 
-CPD七件、CEA七件均映射为本unit work/相同文件名的已发表原字节；各自真实作者门完整JSON及身份分别位于[batch69-source](../input/batch69-source.json)与[batch65-source](../input/batch65-source.json)的actual_author_external_gate。PVU三外门及root作者读取记录完整JSON和身份嵌入本批source的external_gates。原数学稿中的L∞记号 `[0,T]×R^d` 一类区间表达不是Markdown链接；主稿中匹配文本 `](z)` 为数学函数求值，不是待映射页面。
+CPD七件、CEA七件均映射为本unit work/相同文件名的已发表原字节；各自真实作者门完整JSON及身份分别位于[batch69-source](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch69-source.json)与[batch65-source](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch65-source.json)的actual_author_external_gate。PVU三外门及root作者读取记录完整JSON和身份嵌入本批source的external_gates。原数学稿中的L∞记号 `[0,T]×R^d` 一类区间表达不是Markdown链接；主稿中匹配文本 `](z)` 为数学函数求值，不是待映射页面。
 
 来源仅绑定19个直接对象与15个必要原节点；没有递归祖先，也没有数学程序。实际身份及路径核对不替代数学证明。源中的绝对scratch路径保留形成身份，不自动视为远端链接；形成缓存AGENTS.md和problem.md比实际远端canonical各多一个末尾LF，来源同时绑定两种身份，未改任一版本。
 
 ## 7. 自然批次与实际发布
 
-前一自然批69已实际提交 **83d72523f030282aef0a28b5f305d9c0c2c0bcaf**；[实际回执](../input/batch69-publication-receipt.json)记录14件 **422734 B** 在 2026-10-13 04:33:07 UTC 固定commit raw全等。本批导航基于这个真实提交的未截断树。
+前一自然批69已实际提交 **83d72523f030282aef0a28b5f305d9c0c2c0bcaf**；[实际回执](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch69-publication-receipt.json)记录14件 **422734 B** 在 2026-10-13 04:33:07 UTC 固定commit raw全等。本批导航基于这个真实提交的未截断树。
 
 本批发表集合严格为 **14路径 = 原七件 + 前批回执 + 报告/source/采用核对 + 三导航**，即11新文件与3既有导航修改。own树由 **1115 blobs / 19目录 / 1134项** 变为 **1126 blobs / 19目录 / 1145项**；1112旧非导航内容继承。其余unit及根共享项只读，由root在最新main上保留并核验。
 

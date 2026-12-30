@@ -454,10 +454,10 @@ The four direct own-unit files below were independently fetched at the published
 
 | Input | Bytes / LF | Git blob |
 |---|---:|---|
-| [UC main: uniform-cubic-posterior.md](https://github.com/ACACIA0047/ising-model/blob/076dc7125d129100a4a32d8e0ea3400a5c3e0c6c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/uniform-cubic-posterior.md) | 15968 / 278 | 29600010dd0c2aa71d48c72d6f1f78b8e368fbbe |
-| [UC review: review-uniform-cubic-posterior.md](https://github.com/ACACIA0047/ising-model/blob/076dc7125d129100a4a32d8e0ea3400a5c3e0c6c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-uniform-cubic-posterior.md) | 24601 / 343 | 15e060d9d63247d99f5551a7b13c04ebc60fbd69 |
-| [FD main: finite-strength-deletion-energy.md](https://github.com/ACACIA0047/ising-model/blob/076dc7125d129100a4a32d8e0ea3400a5c3e0c6c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/finite-strength-deletion-energy.md) | 16779 / 273 | 8f3f6ab6b46b35a64af11e5e6fbd081345caed0f |
-| [FD review: review-finite-strength-deletion-energy.md](https://github.com/ACACIA0047/ising-model/blob/076dc7125d129100a4a32d8e0ea3400a5c3e0c6c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-finite-strength-deletion-energy.md) | 17647 / 197 | 834f036b6f95953ffa7b67fc8861ce03a9e1498e |
+| [UC main: uniform-cubic-posterior.md](https://github.com/TheorySwampland/ising-model/blob/076dc7125d129100a4a32d8e0ea3400a5c3e0c6c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/uniform-cubic-posterior.md) | 15968 / 278 | 29600010dd0c2aa71d48c72d6f1f78b8e368fbbe |
+| [UC review: review-uniform-cubic-posterior.md](https://github.com/TheorySwampland/ising-model/blob/076dc7125d129100a4a32d8e0ea3400a5c3e0c6c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-uniform-cubic-posterior.md) | 24601 / 343 | 15e060d9d63247d99f5551a7b13c04ebc60fbd69 |
+| [FD main: finite-strength-deletion-energy.md](https://github.com/TheorySwampland/ising-model/blob/076dc7125d129100a4a32d8e0ea3400a5c3e0c6c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/finite-strength-deletion-energy.md) | 16779 / 273 | 8f3f6ab6b46b35a64af11e5e6fbd081345caed0f |
+| [FD review: review-finite-strength-deletion-energy.md](https://github.com/TheorySwampland/ising-model/blob/076dc7125d129100a4a32d8e0ea3400a5c3e0c6c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-finite-strength-deletion-energy.md) | 17647 / 197 | 834f036b6f95953ffa7b67fc8861ce03a9e1498e |
 
 UC main SHA-256: 5c121b330f902572a18a55b5b38a7166b183d4eebe1d009aca4d9bec8da804c3. It was fully read, including every proof paragraph, for the earlier UC review, and freshly reread at LF 1--278 while preparing this author manuscript.
 
@@ -482,8 +482,8 @@ For the specifically flagged sixth-order peer overlap, the following two complet
 
 | Peer source | Bytes / LF | Git blob |
 |---|---:|---|
-| [fixed-matching-sixth-ursell-and-initial-fourth-budget.md](https://github.com/ACACIA0047/ising-model/blob/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-matching-sixth-ursell-and-initial-fourth-budget.md) | 24049 / 277 | 5e3351da943f6e806f4743979ae4b14213e9fb6f |
-| [review-fixed-matching-sixth-ursell-and-initial-fourth-budget.md](https://github.com/ACACIA0047/ising-model/blob/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-matching-sixth-ursell-and-initial-fourth-budget.md) | 21225 / 149 | 7fdc6d795ea7dd41d7a8bd1dde518d1625796246 |
+| [fixed-matching-sixth-ursell-and-initial-fourth-budget.md](https://github.com/TheorySwampland/ising-model/blob/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-matching-sixth-ursell-and-initial-fourth-budget.md) | 24049 / 277 | 5e3351da943f6e806f4743979ae4b14213e9fb6f |
+| [review-fixed-matching-sixth-ursell-and-initial-fourth-budget.md](https://github.com/TheorySwampland/ising-model/blob/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-matching-sixth-ursell-and-initial-fourth-budget.md) | 21225 / 149 | 7fdc6d795ea7dd41d7a8bd1dde518d1625796246 |
 
 Peer main SHA-256: 7b97e16a1bf3b76d537179850143491c6752a769ad8fb7785d3388e09b740d1e. Actual complete reading: LF 1--180 and 181--277. Peer review SHA-256: 7b5d829d5f274d106eaec048a18c3bccb1dfb5933de0b2d8da296126c5ba8857. Actual complete reading: LF 1--75 and 76--149. These explicit ranges completed the reading after an initial larger connector display was truncated.
 

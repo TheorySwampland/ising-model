@@ -71,7 +71,7 @@ review_native_initial_cost 在作者数学正文冻结后取得完整四件安�
 
 DSS 使用官方 [arXiv v3](https://arxiv.org/html/2107.09243v3)，版本日期为2022-03-28。Root 与作者旧范围仅为 finite setup、所需 statement 与 Corollary 1.3 的相应证明范围；本次独立审者另完整读 Theorem 1.1、Lemma 2.1 及 Corollary 1.3 的有限证明，renderer 范围24、45–84、115–286及309–317。这个新增 primary 范围仅属于本次审者，不回填旧 NI 或作者履历。没有宣称整篇 primary 或 critical double-vacuum 原始论文被新全文审查；后者沿用具体 SP/NP 已声明的来源链。本批不存长篇论文正文或完整网页返回。
 
-同行 [3.3.4 SR20](https://github.com/ACACIA0047/ising-model/blob/210aca4c025ef5a8908ce30d9deaacdd4933eeaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/shared-root-source-splitting-batch17.md) 已于作者数学冻结前发表同一 Gaussian cosh 势恒等式。Root 最初直接阅读该处在15:56:42，第二作者的有限 credit 阅读在15:58:04，均在 SPC 数学冻结之后。采用层明确先发表归属，保留独立推导事实；不声称这条恒等式为本批首创，也不将后来完整 SR intake 回填为 SPC 旧前提。
+同行 [3.3.4 SR20](https://github.com/TheorySwampland/ising-model/blob/210aca4c025ef5a8908ce30d9deaacdd4933eeaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/shared-root-source-splitting-batch17.md) 已于作者数学冻结前发表同一 Gaussian cosh 势恒等式。Root 最初直接阅读该处在15:56:42，第二作者的有限 credit 阅读在15:58:04，均在 SPC 数学冻结之后。采用层明确先发表归属，保留独立推导事实；不声称这条恒等式为本批首创，也不将后来完整 SR intake 回填为 SPC 旧前提。
 
 23份受保护历史原串经 root 精确核同，全部保留。作者 helper 源只在安全 protocol 内以数据形式完整核同；root 和审者不执行该 contributor helper。本次未新获取其 standalone blob，不将嵌入文本核同回写成旧 D78 两次404已经成功。审者自有 protocol 中的 helper 与先前保留的函数体逐字相同，也只由 root 作数据核对。
 

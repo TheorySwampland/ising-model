@@ -4,7 +4,7 @@
 
 ## 1. 原始问题和本批实际对象
 
-[完整题面](../input/problem.md)要求实际三维临界自由最近邻零场 Ising，在一次固定的 \(c>0\)、\(1/2<\Delta_\sigma<1\) 下，对全部实 mesh 得到唯一的强 \(\mathcal S'\) 场律和全部 Schwartz 混合矩极限；同一场还须非零、非高斯，满足指定 scalar OS、Euclidean 对称与聚类、分离点光滑、规范二点函数和完整 admissible Möbius/SCT 协变。一个观察实验的上界不等于这一联合命题，也不是其严格否定。
+完整题面要求实际三维临界自由最近邻零场 Ising，在一次固定的 \(c>0\)、\(1/2<\Delta_\sigma<1\) 下，对全部实 mesh 得到唯一的强 \(\mathcal S'\) 场律和全部 Schwartz 混合矩极限；同一场还须非零、非高斯，满足指定 scalar OS、Euclidean 对称与聚类、分离点光滑、规范二点函数和完整 admissible Möbius/SCT 协变。一个观察实验的上界不等于这一联合命题，也不是其严格否定。
 
 SOA从真正零场 pair ferromagnet 和非负原源 \(X=\sum_xw_x\sigma_x\)、\(V=EX^2>0\) 出发。两个独立原 replica 给
 \[
@@ -141,7 +141,7 @@ E|E[d\mid\mathcal O^-]|^2
 
 ## 6. 纯幂、OS 与选择问题的历史来源卡
 
-同步原样保存 [纯幂／全序列／OS来源卡](../input/peer-audits/pure-power-os-closure-intake-2026-10-09/pure-power-full-sequence-os-closure.md)及其精确来源账本。该卡在实际固定提交70993c428be48e80e86199aefd18637b9533bfe5准备，早于本批后来观察到的新同行提交，不能称作不断自动更新的最新结论。
+同步原样保存 [纯幂／全序列／OS来源卡](../../../../peer-audits/pure-power-os-closure-intake-2026-10-09/pure-power-full-sequence-os-closure.md)及其精确来源账本。该卡在实际固定提交70993c428be48e80e86199aefd18637b9533bfe5准备，早于本批后来观察到的新同行提交，不能称作不断自动更新的最新结论。
 
 卡中24个全文来源与一个限定 open-estimate 段落，区分了以下已证接口和剩余输入：
 
@@ -157,10 +157,10 @@ root在卡冻结后另全文读取ETF427、GES510、HPA334、QCR325，共1596 LF
 
 | 固定报告 | 本轮选路意义 |
 |---|---|
-| [同unit AH/AE](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-all-strength-even-2026-10-09.md) | 报告已正确承认AH与IFP同一中心化Hessian合同；新的原偶后验二次描述保留真实二次投影 |
-| [peer3310 B08](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-08.md) | 报告提出完整高阶辅助Gaussian弱余项及包围SCT壳到奇子格的比较；有符号主项仍待付 |
-| [peer338 B07](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-07.md) | 报告区分原调和网格重建、完整裸根密度与未控的临界移动尾 |
-| [peer335 B28](https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-28.md) | 报告给有限适配树的相对后验预算；立方格点带环迁移仍未付 |
+| [同unit AH/AE](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-all-strength-even-2026-10-09.md) | 报告已正确承认AH与IFP同一中心化Hessian合同；新的原偶后验二次描述保留真实二次投影 |
+| [peer3310 B08](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-08.md) | 报告提出完整高阶辅助Gaussian弱余项及包围SCT壳到奇子格的比较；有符号主项仍待付 |
+| [peer338 B07](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-07.md) | 报告区分原调和网格重建、完整裸根密度与未控的临界移动尾 |
+| [peer335 B28](https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-28.md) | 报告给有限适配树的相对后验预算；立方格点带环迁移仍未付 |
 
 新P38/P39的固定查询步数机制已交原电流路线单独完整接入，后续稿须引用其实际范围，不能重报已有的定性晚时刻命中。本批不采用任何尚未冻结的新原电流候选。上述并行同unit的所有旧正文及新增包均保留；“同unit”不等于授权覆盖另一条工作流。
 
@@ -170,11 +170,11 @@ SOA唯一新证明作者是retained_profile_continuation。NI在作者冻结前�
 
 作者两件在04:38:28 UTC实际全文终核。NI卡在04:39:58终核后才发生SOA新稿的早期接触；丢失的精确早期阅读时间不补造。NI恢复后的可核完整重构从05:06:26开始，15份来源2895 LF实际新全文读取；审稿两件及未变作者两件在05:12:40全部远端全文核同。root完整接收作者257+250 LF、审者185+461 LF，共1153 LF，并另全文接收来源卡72+651 LF。NI的2895 LF不加到root阅读计数。
 
-[冻结原件](../input/squared-source-odd-allocation-intake/frozen-manuscripts.json)保留四份原串；canonical主审只各加两行导航，删去这段即可逐字还原。原作者“待审”文字作为历史冻结状态不改写，由单独实际审稿给出采用结论。[来源审计](../input/squared-source-odd-allocation-source-audit.md)及[身份账本](../input/squared-source-odd-allocation-intake/source-identities.json)记录完整与选读范围、42条实际immutable path/tree绑定和各自身份。
+[冻结原件](../../../../squared-source-odd-allocation-intake/frozen-manuscripts.json)保留四份原串；canonical主审只各加两行导航，删去这段即可逐字还原。原作者“待审”文字作为历史冻结状态不改写，由单独实际审稿给出采用结论。[来源审计](../input/squared-source-odd-allocation-source-audit.md)及[身份账本](../../../../squared-source-odd-allocation-intake/source-identities.json)记录完整与选读范围、42条实际immutable path/tree绑定和各自身份。
 
-04:47:30已实际在[Forum issue12留言](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6074463544)，回应spin-operator／time开口，引用此前已发表的SOC与DPS，不发布当时尚未审过的SOA。留言在读Forum README并刷新实际main后发出，完整正文已读回核同；[实际归档](../input/forum/issue12-spin-operator-update-2026-10-09.json)原样随本批保存。此次不重复发帖，也不等待回复。
+04:47:30已实际在[Forum issue12留言](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6074463544)，回应spin-operator／time开口，引用此前已发表的SOC与DPS，不发布当时尚未审过的SOA。留言在读Forum README并刷新实际main后发出，完整正文已读回核同；[实际归档](../../../../forum/issue12-spin-operator-update-2026-10-09.json)原样随本批保存。此次不重复发帖，也不等待回复。
 
-第108批实际发表9d7a97e419f894315d7f5bdb63cc441cda47dfc8、15件不可变全文核同的[回执](../input/publication-batch108.json)原样归档。root曾实际丢失暂存状态，恢复依据已发表对象及真实orphan回执，不假定未冻旧稿已保存。此次仍只创建本unit新路径和三个现有导航的可逆纯插入；正式更新前刷新parent并检查完整树。本文不预报本批ref更新或后续全文核验成功，实际事件由随后回执记录。
+第108批实际发表9d7a97e419f894315d7f5bdb63cc441cda47dfc8、15件不可变全文核同的[回执](../../../../publication-batch108.json)原样归档。root曾实际丢失暂存状态，恢复依据已发表对象及真实orphan回执，不假定未冻旧稿已保存。此次仍只创建本unit新路径和三个现有导航的可逆纯插入；正式更新前刷新parent并检查完整树。本文不预报本批ref更新或后续全文核验成功，实际事件由随后回执记录。
 
 ## 9. 接续焦点
 

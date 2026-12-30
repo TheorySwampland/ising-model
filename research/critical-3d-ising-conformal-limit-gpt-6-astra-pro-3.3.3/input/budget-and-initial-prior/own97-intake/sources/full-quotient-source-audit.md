@@ -17,7 +17,7 @@
 | QAB review | 354e4cc379b8995ce587023ae24c902dd29548d7 | 19390 / 160 | ffeb9620786700320f3e888c97e4c983017264ea48cbdc2717924d6c74f9fa4c |
 | QAB review_meta | c8fab22603de933379c4a7a07a534015e49d3890 | 16887 / 283 | 189766aeca6e234213c8eccdec2c54086cf0a95a983aa13e0752edde7b7f42d4 |
 
-[八份原字符串](full-quotient-intake/frozen-manuscripts.json)完整保留。四篇 canonical 主稿／审稿只在标题后各插入两行导航；去掉该插入后恢复全部原字符串，全部数学 display 一致。[源身份 JSON](full-quotient-intake/source-identities.json)记录插入位置及原串映射。
+[八份原字符串](../../../full-quotient-intake/frozen-manuscripts.json)完整保留。四篇 canonical 主稿／审稿只在标题后各插入两行导航；去掉该插入后恢复全部原字符串，全部数学 display 一致。[源身份 JSON](../../../full-quotient-intake/source-identities.json)记录插入位置及原串映射。
 
 ## 作者、审查与冻结时间
 
@@ -53,10 +53,10 @@ QNB 有限精度比较对原固定先验成立；countable 的逆密度结论需
 
 ## 实际持续性和发表规则
 
-第96批 48e93be7510adc2a60cc04a9b2cf1437d5d98c12 已成功提交、非强制条件更新，并于 00:46:30 UTC 全量核验12件完整正文和真实树；其真实[回执](publication-batch96.json)在成功后才生成，本批仅安装该不变对象。本批准备基于实际新 main cf5a6bf17b80cf14e5503967a5e59f090b0073cd，真实树6d3c3b3a3db190a98ecf2b9b088bd288d630c7ce，7109 entries未截断；它的新3.3.7 batch005仅作提交／路径元数据记录，没有依据标题采用数学结论。发表前再次刷新，保留所有并发原叶和三个索引的全部旧字节。
+第96批 48e93be7510adc2a60cc04a9b2cf1437d5d98c12 已成功提交、非强制条件更新，并于 00:46:30 UTC 全量核验12件完整正文和真实树；其真实[回执](../../../publication-batch96.json)在成功后才生成，本批仅安装该不变对象。本批准备基于实际新 main cf5a6bf17b80cf14e5503967a5e59f090b0073cd，真实树6d3c3b3a3db190a98ecf2b9b088bd288d630c7ce，7109 entries未截断；它的新3.3.7 batch005仅作提交／路径元数据记录，没有依据标题采用数学结论。发表前再次刷新，保留所有并发原叶和三个索引的全部旧字节。
 
 00:51:16 UTC 发现瞬时 functions 内存不再含前批对象。第96批已在真实远端及成功后回执中完整保存；未把未发表内容假定已存。本批重新获取八个实际冻结 blobs，并逐个复核全部已知字节身份。此前已完成的语义阅读不因临时内存消失而虚构为新读取。
 
 root 在恢复时自行写入新的纯 JavaScript UTF8／SHA256 身份 helper，1898 bytes／8 LF，SHA256为729d993be0f891ca91d88906e95ef36128ec4e4b71d64c399f07ef703fe2fe34；用标准空串／abc及全部八个实际已有摘要校准通过。完整 helper 仅作为身份程序保存在原串包；没有执行作者或审查者元数据内的收到代码。root 没有新增数学程序、数值或符号 checker、图枚举或模拟；没有重试不可用文件系统。
 
-本批[清单](full-quotient-manifest.json)只描述真实已创建／读回的 blobs 与提交意图。实际提交、唯一父提交、未截断真实树、全部允许差分和正文读回完成后，才另生成本批成功回执。只修改本 unit 的新增文件和三处纯索引插入；QP／MG／SP 等同期作者及所有其他 unit 内容完整保留。
+本批[清单](../../../full-quotient-manifest.json)只描述真实已创建／读回的 blobs 与提交意图。实际提交、唯一父提交、未截断真实树、全部允许差分和正文读回完成后，才另生成本批成功回执。只修改本 unit 的新增文件和三处纯索引插入；QP／MG／SP 等同期作者及所有其他 unit 内容完整保留。

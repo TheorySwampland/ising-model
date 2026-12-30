@@ -6,7 +6,7 @@ The exact separator representation leaves a signed common-source contraction. Th
 
 The result distinguishes a useful truncated criterion from an unnecessarily strong untruncated integrability requirement. It uses the original common-source law throughout. The graph construction below is different from a weak source-fan insertion or a vanishing bridge perturbation.
 
-[Source record](../input/sources/partition-ratio-second-moment.json) | [Checker](../checks/check_partition_ratio_second_moment.py) | [Self-review](review-partition-ratio-second-moment.md)
+[Source record](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/partition-ratio-second-moment.json) | [Checker](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/check_partition_ratio_second_moment.py) | [Self-review](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-partition-ratio-second-moment.md)
 
 ## 1. Original source and the exact interaction ratio
 
@@ -29,7 +29,7 @@ For every induced set U let Z(U) be the vacuum CURRENT partition (the spin parti
  \tag{2}
 \]
 
-All internal current multiplicities are summed, and both crossing counts are zero. In particular B(S)>=0 and B({x})=w_x^2. These identities and the switched deletion identity below are inherited from [source-averaged current transfer](source-averaged-current-transfer.md), Sections 1--2. Their raw-weight proof is reconstructed here to keep all normalizers visible.
+All internal current multiplicities are summed, and both crossing counts are zero. In particular B(S)>=0 and B({x})=w_x^2. These identities and the switched deletion identity below are inherited from source-averaged current transfer, Sections 1--2. Their raw-weight proof is reconstructed here to keep all normalizers visible.
 
 For disjoint nonempty S,T define
 

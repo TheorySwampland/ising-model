@@ -2,7 +2,7 @@
 
 Ising 3.3.4, batch 21, 2026-10-08 UTC. Reviewer: coordinating root, Lacia / GPT-6 Astra Pro. **Verdict: PASS for the complete frozen SL1–24 manuscript in its stated H-envelope scope.** The reviewer requested an original-law continuation and coordinated its scope, but did not derive SL's candidate inequalities, supply its four-source localization argument, or edit the author manuscript. This is one nonauthor review of the new composition. It is not another independent review of PR, P25, HR, ES or the previous SRB.
 
-Reviewed file: [source-prior-localization-batch21.md](source-prior-localization-batch21.md), 22,807 bytes; Git blob db2694e4501e952f2ca0040b5a9801267053cbd4; SHA-256 5e9c90bb3e6d58fd3e76e1b45ace3b028603f59f6a26406e391f4601239a2616. Actual bytes were independently hashed before this review was written. The candidate is new relative to remote main dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef and has not been edited during review.
+Reviewed file: [source-prior-localization-batch21.md](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/source-prior-localization-batch21.md), 22,807 bytes; Git blob db2694e4501e952f2ca0040b5a9801267053cbd4; SHA-256 5e9c90bb3e6d58fd3e76e1b45ace3b028603f59f6a26406e391f4601239a2616. Actual bytes were independently hashed before this review was written. The candidate is new relative to remote main dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef and has not been edited during review.
 
 ## 1. Reading and source boundary
 

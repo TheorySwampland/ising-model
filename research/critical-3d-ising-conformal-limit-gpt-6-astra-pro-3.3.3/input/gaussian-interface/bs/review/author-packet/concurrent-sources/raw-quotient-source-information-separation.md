@@ -1,6 +1,6 @@
 # Raw and complete-quotient source information on weak random planes
 
-Adopted in Ising 3.3.3 batch98 after the [complete nonauthor review](review-raw-quotient-source-information-separation.md), PASS with no mandatory revisions. The historical pending statement and all original proof bytes are retained. Root is a substantive coauthor, not an independent reviewer. See the [adoption report](../output/continuation-raw-quotient-separation-2026-10-09.md), [source audit](../input/raw-quotient-source-audit.md) and [exact originals](../input/raw-quotient-intake/frozen-manuscripts.json).
+Adopted in Ising 3.3.3 batch98 after the [complete nonauthor review](review-raw-quotient-source-information-separation.md), PASS with no mandatory revisions. The historical pending statement and all original proof bytes are retained. Root is a substantive coauthor, not an independent reviewer. See the [adoption report](../../../../../../output/continuation-raw-quotient-separation-2026-10-09.md), [source audit](../../../../../raw-quotient-source-audit.md) and [exact originals](../../../../../raw-quotient-intake/frozen-manuscripts.json).
 
 Unit Ising 3.3.3. RQS-v1, 2026-10-09 UTC. Authors: current_six_degree_continuation and root. Independent nonauthor review is pending. All earlier frozen author and review objects remain unchanged.
 

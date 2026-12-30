@@ -4,7 +4,7 @@
 
 ## 0. 对象、独立性与正式结论
 
-本次主对象为 [current-certificate-exponential-tail-and-density-cost.md](received/current-certificate-exponential-tail-and-density-cost.md)，19,265 B / 307 LF / 0 CR，SHA256 04728bad8bc36dcbaed97a38f002a5a3137fdd429533d7f0724e6d2595e99daa，Git blob a9f7d7894a63cdb9e1a93a2b29c556be119ec767。作者 [candidate-freeze.json](received/candidate-freeze.json) 为 9,763 B / 327 LF，SHA256 b1b391a65894ba51647f2bceeda66cc4818e8a095812f3c4a04e5376814b1d88，Git blob 94d9a008777d090f293d8010a35a7050a8d38684，实际冻结时间 2026-10-12T02:01:25.241994+00:00，绑定 30 件。
+本次主对象为 [current-certificate-exponential-tail-and-density-cost.md](../../../../moments-and-four-component-response/mce/complete-review/received/current-certificate-exponential-tail-and-density-cost.md)，19,265 B / 307 LF / 0 CR，SHA256 04728bad8bc36dcbaed97a38f002a5a3137fdd429533d7f0724e6d2595e99daa，Git blob a9f7d7894a63cdb9e1a93a2b29c556be119ec767。作者 [candidate-freeze.json](../candidate-freeze.json) 为 9,763 B / 327 LF，SHA256 b1b391a65894ba51647f2bceeda66cc4818e8a095812f3c4a04e5376814b1d88，Git blob 94d9a008777d090f293d8010a35a7050a8d38684，实际冻结时间 2026-10-12T02:01:25.241994+00:00，绑定 30 件。
 
 我的独立旧来源准备已先于新公式接触冻结于 2026-10-12T01:53:22.213950+00:00，147 bound，SHA256 6ff609126103a349ddf1ddd028fa466219f5f8a86eec72d1095c36dcd43dcdf5。Root 接收该准备后才正式交付 MCE。新审查目录先核不存在；本地完整接收记录实际时间为 2026-10-12T02:02:57.905182+00:00。这个阶段我已知道高矩／选择密度的宽主题；不声称主题盲读，也不把收到正文后的工作倒填进准备。
 
@@ -16,17 +16,17 @@
 
 ## 1. 请求第 1 组：原对象与精确输入，MCE1–5
 
-主文保持 \(w_R(z)=\exp(-|z|^2/(2R^2))\)、\(W=\sum w\)、\(M=\sum w\sigma\)、原方差 \(V=\mu M^2\) 和原有序 \(\pi(a,b)=w_aw_bG_{ab}/V\)。生成端点与独立目标端点都取这个原 \(\pi\)；端点重复仍是物理重复，只有 current boundary 使用对称差。MCE5 的 \(\lambda_R\) 按其明确采用的 [MPC13](received/sources/mpc-main.md) 解释为 \(\sum_z w_R(z)G_{0z}\)，没有换成剩余图归一化。
+主文保持 \(w_R(z)=\exp(-|z|^2/(2R^2))\)、\(W=\sum w\)、\(M=\sum w\sigma\)、原方差 \(V=\mu M^2\) 和原有序 \(\pi(a,b)=w_aw_bG_{ab}/V\)。生成端点与独立目标端点都取这个原 \(\pi\)；端点重复仍是物理重复，只有 current boundary 使用对称差。MCE5 的 \(\lambda_R\) 按其明确采用的 MPC13 解释为 \(\sum_z w_R(z)G_{0z}\)，没有换成剩余图归一化。
 
 在固定实数 \(R\) 下，\(W<\infty\)，且由对角项 \(V\ge\sum_z w_z^2>0\)。完整总整数流 \(N=n_1+n_2\) 给出包含孤立顶点的正支撑分区，故 \(0\le C_N\le W^2\)。普通完成记录是这个原空间上的数据；它不删除 \(N\) 中已答出的正偶数或奇数边。原目标 prior 积分为一，只在 integrand 确实不使用目标时才可先积分掉。
 
-MCE3 的第一项是 [CMS10–11](received/sources/cms-main.md) 的完整条件平方下界。原 \(K_G(N)\) 先给完整 \(N\)-分量独立公平 \(q\) 色，加入原 \(1-e^{-2J_e}\) 同色 augmentation，再给完整 augmented 分量公平第一自旋符号。CMS 保留第一自旋方差及非负交叉项后得到 \(V^2E_NU^2\ge C_N^2\)。这不是把 \(U^2\) 当成 augmentation 边的单调函数。MPC11 等源特例提供相同接口；本稿不需要其混合有限引理作为另一条新增前提。
+MCE3 的第一项是 CMS10–11 的完整条件平方下界。原 \(K_G(N)\) 先给完整 \(N\)-分量独立公平 \(q\) 色，加入原 \(1-e^{-2J_e}\) 同色 augmentation，再给完整 augmented 分量公平第一自旋符号。CMS 保留第一自旋方差及非负交叉项后得到 \(V^2E_NU^2\ge C_N^2\)。这不是把 \(U^2\) 当成 augmentation 边的单调函数。MPC11 等源特例提供相同接口；本稿不需要其混合有限引理作为另一条新增前提。
 
-条件化到所有 pre-color 原 marks/current/普通记录数据仍使用这个固定 \(K_G(N)\)。额外原数据不改变已规定的附加物理核。因此该条件下界可用于依赖未查询原流的密度；不需要假设密度只依赖完成记录。普通终止后两残流的真空积分律并不把物理核变成 \(K_{H_\beta}\)。[SSG5–11](received/sources/ssg-main.md) 的原后验区分、[MPC1–3](received/sources/mpc-main.md) 的完成密度合同保持不变。
+条件化到所有 pre-color 原 marks/current/普通记录数据仍使用这个固定 \(K_G(N)\)。额外原数据不改变已规定的附加物理核。因此该条件下界可用于依赖未查询原流的密度；不需要假设密度只依赖完成记录。普通终止后两残流的真空积分律并不把物理核变成 \(K_{H_\beta}\)。SSG5–11 的原后验区分、MPC1–3 的完成密度合同保持不变。
 
-MCE3 的第二项准确使用 [SSG3–4](received/sources/ssg-main.md)：隐藏生成 marks 后的实际物理边缘为 \(h_w\,d\eta\)，\(\eta=\mu\otimes\mu\)，\(E_\eta h_w=1\)，\(\|h_w\|_2\le\sqrt3\)。这里 \(h_w=E_{\mathcal B}[\rho\mid \sigma^1,\sigma^2]\)，\(\rho=V^{-1}\sum_DW_D^2\)。旧 [CFK F11–14](source-reuse/CFK.md) 和条件 Jensen 支付该上界。实际自然或被选两个 replicas 没有独立性断言，也没有配置逐点 \(h_w\le\sqrt3\) 的错误提升。
+MCE3 的第二项准确使用 SSG3–4：隐藏生成 marks 后的实际物理边缘为 \(h_w\,d\eta\)，\(\eta=\mu\otimes\mu\)，\(E_\eta h_w=1\)，\(\|h_w\|_2\le\sqrt3\)。这里 \(h_w=E_{\mathcal B}[\rho\mid \sigma^1,\sigma^2]\)，\(\rho=V^{-1}\sum_DW_D^2\)。旧 [CFK F11–14](../../../../moments-and-four-component-response/mce/complete-review/source-reuse/CFK.md) 和条件 Jensen 支付该上界。实际自然或被选两个 replicas 没有独立性断言，也没有配置逐点 \(h_w\le\sqrt3\) 的错误提升。
 
-我重新检查了 MCE4 的全部阶系数论证。按 [QAC2–3](received/sources/qac-main.md) 的方差一标量表示，
+我重新检查了 MCE4 的全部阶系数论证。按 [QAC2–3](../../../../moments-and-four-component-response/mce/complete-review/received/sources/qac-main.md) 的方差一标量表示，
 \[
 \mathbb E e^{zZ}=e^{bz^2}\prod_j(1+\gamma_jz^2),
 \qquad b,\gamma_j\ge0,\qquad b+\sum_j\gamma_j=\tfrac12.
@@ -38,11 +38,11 @@ MCE3 的第二项准确使用 [SSG3–4](received/sources/ssg-main.md)：隐藏�
 \]
 这对每个整数 \(n\ge1\) 成立，允许重复物理标签和非负实源权。固定有限源先取原 free-volume 极限，再以固定 \(R\) 的确定性 \(\ell^1\) 源尾恢复全 Gaussian，各固定阶矩和正方差都收敛。没有采用已撤回的 actual-spectator 高阶式、带符号源延伸、高阶 cumulant 符号或未证 Ursell 单调性。
 
-MCE5 准确导入 [MPC27–28、MPC35–36](received/sources/mpc-main.md)。原生成 prior 消去其自己的 \(G_{ab}\) 后，
+MCE5 准确导入 MPC27–28、MPC35–36。原生成 prior 消去其自己的 \(G_{ab}\) 后，
 \[
 E_PC_N=V^{-1}\sum_{x,y}w_xw_yG_{xy}\,\mu(M^2\sigma_x\sigma_y).
 \]
-非负源四点上配对给 \(\mu(M^2\sigma_x\sigma_y)\le VG_{xy}+2F_xF_y\)；原齐次 Gaussian 卷积合同给 \(0\le F_x\le\lambda_R\)，于是两项 \(\mathcal B_G(w)/V+2\lambda_R^2/V\) 都保留。SSG31 供应 \(V\ge c_GW\lambda\)；上界 \(F_x\le\lambda\) 的精确来源是 [GM5 及完整审查](source-reuse/GM-review.md)，不是单独 SSG31。
+非负源四点上配对给 \(\mu(M^2\sigma_x\sigma_y)\le VG_{xy}+2F_xF_y\)；原齐次 Gaussian 卷积合同给 \(0\le F_x\le\lambda_R\)，于是两项 \(\mathcal B_G(w)/V+2\lambda_R^2/V\) 都保留。SSG31 供应 \(V\ge c_GW\lambda\)；上界 \(F_x\le\lambda\) 的精确来源是 [GM5 及完整审查](../../../../moments-and-four-component-response/mce/complete-review/source-reuse/GM-review.md)，不是单独 SSG31。
 
 旧 SG 的每个整数尺度 \(\chi_N\ge cN^{4/3}\)、MMS/IR 的 \(G(z)\le C/(1+|z|_\infty)\)、原 Gaussian 离散包络，按 MPC 的原论证给 \(\lambda_R\ge cR^{4/3}\)、\(W_R\asymp R^3\)、bubble 比 \(O(R^{-1/3})\)、第二比 \(O(R^{-1})\)。此处采用的是完整 MPC 源结果；旧固定源完整分量 passage 由 CFK F19 支付，不用 cylinder convergence 擅自传全局连接。MCE 的抽象 \(d_R\) 矩结论先不需要该速率或 Binder collapse；这个依赖分层在主文中正确。
 
@@ -210,7 +210,7 @@ MPC 完整最终 review 的结论确为 stated-scope PASS、必改／阻塞／re
 
 因而本审不作全仓库或全领域“最早高矩／指数矩方法”的断言，也不要求把旧 CFK/FRA 改成新 MCE。被确认的是本稿写出的原法对象、显式常数和后续推论。上述 source-contract 核查没有引入未读的 ACM、FCC 或后续 pool 主稿作为前提。
 
-所有新证明及本审数学均为解析推导。收到的三个 metadata helper 仅全文读过，未 execute/import；我自己的 Python 只经 uv run --no-project 作复制、字节／LF／CR／SHA256／blob／JSON／标签及覆盖 bookkeeping。没有枚举、模拟、CAS、数值或数学程序。实际发生的显示 clipping 及补读、脚本执行和身份记录在 [execution-and-contact.md](execution-and-contact.md)；不把未显示部分当成完整阅读，也不继承作者或其他审者的执行历史。
+所有新证明及本审数学均为解析推导。收到的三个 metadata helper 仅全文读过，未 execute/import；我自己的 Python 只经 uv run --no-project 作复制、字节／LF／CR／SHA256／blob／JSON／标签及覆盖 bookkeeping。没有枚举、模拟、CAS、数值或数学程序。实际发生的显示 clipping 及补读、脚本执行和身份记录在 [execution-and-contact.md](../../prior-preparation/execution-and-contact.md)；不把未显示部分当成完整阅读，也不继承作者或其他审者的执行历史。
 
 原 AGENTS 与原 problem 的本人完整阅读、固定 tree/blob 身份、旧 16 对象读取和十个明确未读来源的边界均由先冻准备保存。本阶段不重复无关 GET，不读 AGENTS2／Forum，不改 repository、他人 unit 或旧 scratch/freeze。当前 review 之外没有新增写入；唯一 publisher 仍是 root。
 

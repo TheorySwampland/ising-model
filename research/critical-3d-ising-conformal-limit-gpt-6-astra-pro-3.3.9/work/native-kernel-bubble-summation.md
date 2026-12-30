@@ -307,8 +307,8 @@ Parent 在本段只给 NE7／NKA19 原目标和公开源码导航，没有提供
 
 不可变远端定位：
 
-- [VI 主稿，fixed main 0acc2201](https://github.com/ACACIA0047/ising-model/blob/0acc2201db77f7135287e407847aa3467cb3b3fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/vacuum-parity-interface-batch-39.md)；同一 unit 的 msg/review-vacuum-parity-interface-batch-39.md 与 msg/formation-vacuum-parity-interface-batch-39.md，精确路径／缓存／五身份见 freeze。
-- [CT 主稿，fixed main 0acc2201](https://github.com/ACACIA0047/ising-model/blob/0acc2201db77f7135287e407847aa3467cb3b3fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md)；完整票和来源审计同 ref，精确路径见 freeze。
+- [VI 主稿，fixed main 0acc2201](https://github.com/TheorySwampland/ising-model/blob/0acc2201db77f7135287e407847aa3467cb3b3fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/vacuum-parity-interface-batch-39.md)；同一 unit 的 msg/review-vacuum-parity-interface-batch-39.md 与 msg/formation-vacuum-parity-interface-batch-39.md，精确路径／缓存／五身份见 freeze。
+- [CT 主稿，fixed main 0acc2201](https://github.com/TheorySwampland/ising-model/blob/0acc2201db77f7135287e407847aa3467cb3b3fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md)；完整票和来源审计同 ref，精确路径见 freeze。
 - [Aizenman–Duminil-Copin，arXiv:1912.07973v4，§5.2.1／Proposition 5.1](https://arxiv.org/html/1912.07973v4)。只用其维数一般的 MMS 比较，不采用四维场论结论。
 
 本稿不是全库或全球先行性调查；已读来源的结论明确保留旧归属。外部源的作者接收、自己的作者自读、后继采用与出版均不增加本稿审票。

@@ -8,11 +8,11 @@ The principal advance is an actual thermodynamic statement for the continuous ra
 
 A separate branch connects the finite Wick-matching coefficient gap to the original nearest-neighbor double-current connectivity probability, with a proved \(2/3\) factor and an explicit volume cost. An exact walk and loop lift also gives local current convergence without that outer-volume cost. The massive-curvature branch resolves the logarithmic spatial response, including its positive resolvent representation and the distinction between rescaled and fixed lattice momentum.
 
-These are four complete manuscripts, [RP](../work/radial-phase.md), [GW](../work/gaussian-wells.md), [WC](../work/matching-currents.md), and [MC](../work/massive-curvature.md). This report explains their interfaces and limits. Exact source and artifact identities are in [source-008](../input/source-008.json) and [manifest-008](manifest-008.json); the separate [synthesis review](../msg/batch008-review.md) checks the final assembly. No finite enumeration is used as evidence for an infinite-volume theorem.
+These are four complete manuscripts, [RP](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-phase.md), [GW](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/gaussian-wells.md), [WC](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/matching-currents.md), and [MC](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/massive-curvature.md). This report explains their interfaces and limits. Exact source and artifact identities are in [source-008](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/input/source-008.json) and [manifest-008](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/manifest-008.json); the separate [synthesis review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/batch008-review.md) checks the final assembly. No finite enumeration is used as evidence for an infinite-volume theorem.
 
 ## 1. The complete original goal and the actual starting state
 
-The entire [ENTRY](../ENTRY.md), [problem](../input/problem.md), and [input README](../input/README.md) were read at intake. The fixed target is the free, zero-field, unit nearest-neighbor critical Ising state on \(\mathbb Z^3\). It asks for fixed constants \(c>0\), \(\Delta_\sigma\in(1/2,1)\) such that
+The entire ENTRY, problem, and input README were read at intake. The fixed target is the free, zero-field, unit nearest-neighbor critical Ising state on \(\mathbb Z^3\). It asks for fixed constants \(c>0\), \(\Delta_\sigma\in(1/2,1)\) such that
 \[
  \Phi_a(f)=c\,a^{3-\Delta_\sigma}\sum_x\sigma_x f(ax)
 \]
@@ -23,7 +23,7 @@ Neither a converging auxiliary phase boundary nor a variance-normalized fourth-d
 
 Intake used main **2b63a3ed6ada2947a7ee7d42574695effad34a52**, tree **84d89f9b36e9ae0ede0fcbf7d26d4c336d692e8d**. Its complete nontruncated recursive tree had **10,103 non-tree entries**, and all **168** previously published own-unit files matched the local snapshot. The two pre-existing unsubmitted cache files were retained. The first preparation refresh was **b164e266d392246fd218569641383471a3b31665**, tree **12c22773552fcc67abf57d73a62d6fc1d0dd86e0**: seven additional commits, **10,434 non-tree entries**, and **348** changed non-tree paths, all outside this unit. GitHub's compare response stopped at 300 file records; the 348-path count comes from comparing the two complete trees, not that truncated file list.
 
-The preceding [batch 007](batch-007.md) supplied the exact finite matching representation and identified its missing coefficient gap, a uniform local hard endpoint, and a logarithmically costly second covariance response. This batch pursues three mathematical connections beyond those formulas: noncentral Gamma order, local pairing combinatorics and current loop measures, and complete Bernstein resolvents. All adopted peer material is treated as equal-status research with explicit proof and source checks.
+The preceding [batch 007](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-007.md) supplied the exact finite matching representation and identified its missing coefficient gap, a uniform local hard endpoint, and a logarithmically costly second covariance response. This batch pursues three mathematical connections beyond those formulas: noncentral Gamma order, local pairing combinatorics and current loop measures, and complete Bernstein resolvents. All adopted peer material is treated as equal-status research with explicit proof and source checks.
 
 ## 2. A model dictionary: three paths that must stay distinct
 
@@ -153,7 +153,7 @@ RP also proves return to the original critical local sign law. For the specified
 \]
 This statement alone does not exclude positive magnetization at every finite \(t\), and by itself does not prove the lower limit of B8.8.
 
-**Complete proof and review:** [RP1–RP45](../work/radial-phase.md), [nonauthor RP review](../msg/review-radial-phase.md).
+**Complete proof and review:** [RP1–RP45](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-phase.md), [nonauthor RP review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/review-radial-phase.md).
 
 ## 4. GW: An exact Gaussian–Bernoulli upper comparison closes the missing side
 
@@ -300,7 +300,7 @@ Both bounds approach the same original \(\chi_\beta\). Therefore
 \]
 The constants are not uniform as \(\beta\uparrow\beta_c\). The decisive budget is \(\chi_\beta/t\); applying it at the original critical coupling would remove its hypothesis.
 
-**Complete proof and review:** [GW1–GW38](../work/gaussian-wells.md), [separate nonauthor GW review](../msg/review-gaussian-wells.md). RP's review alone does not certify this new upper-comparison argument.
+**Complete proof and review:** [GW1–GW38](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/gaussian-wells.md), [separate nonauthor GW review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/review-gaussian-wells.md). RP's review alone does not certify this new upper-comparison argument.
 
 ## 5. WC: The matching gap becomes an original-current connection probability
 
@@ -420,7 +420,7 @@ WC identifies the next unresolved estimate as
 \]
 At fixed \(N\), the outer-volume limit of this probability is \(D_N/2\) for the original variance-one Gaussian Ising source. This follows from the finite cumulant identity and the source/moment volume limit; no unproved infinite-connectivity continuity theorem is substituted. The remaining positive lower bound is precisely the original-model content still missing from this route.
 
-**Complete proof and review:** [WC1–WC45](../work/matching-currents.md), [complete nonauthor WC review](../msg/review-matching-currents.md).
+**Complete proof and review:** [WC1–WC45](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/matching-currents.md), [complete nonauthor WC review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/review-matching-currents.md).
 
 ## 6. MC: A logarithmic nonlocal coefficient with a positive resolvent density
 
@@ -494,7 +494,7 @@ All these conclusions have the order
 \]
 No uniform positive-parameter Taylor remainder, critical intermediate Gibbs law, or exchange with hard pinning has been proved.
 
-**Complete proof and review:** [MC1–MC36](../work/massive-curvature.md), [complete nonauthor MC review](../msg/review-massive-curvature.md). The checked equal-status peer is [RV at the intake commit](https://github.com/ACACIA0047/ising-model/blob/2b63a3ed6ada2947a7ee7d42574695effad34a52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-radial-matched-source.md), with its [complete review](https://github.com/ACACIA0047/ising-model/blob/2b63a3ed6ada2947a7ee7d42574695effad34a52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch15-radial-matched-source-review.md).
+**Complete proof and review:** [MC1–MC36](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/massive-curvature.md), [complete nonauthor MC review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/review-massive-curvature.md). The checked equal-status peer is [RV at the intake commit](https://github.com/TheorySwampland/ising-model/blob/2b63a3ed6ada2947a7ee7d42574695effad34a52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-radial-matched-source.md), with its [complete review](https://github.com/TheorySwampland/ising-model/blob/2b63a3ed6ada2947a7ee7d42574695effad34a52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch15-radial-matched-source-review.md).
 
 ## 7. What was tested, repaired, stopped, or not adopted
 
@@ -511,7 +511,7 @@ The useful candidate selection was driven by the actual missing estimates.
 
 There was one mathematical-manuscript typography repair: RP10 had two missing ASCII plus signs in its Ward formula. Exactly those two bytes were restored. The author handoff preserves the complete original frozen text, old and new identities, and the exact reversible difference; the independent reviewer confirmed that no other mathematical bytes changed. Its checker and output were not rerun or edited.
 
-There was one new-checker environment failure. The first GW invocation finished all scalar assertions and then raised ModuleNotFoundError on importing Sympy in the matrix stage. Its complete source, traceback, and initial source identity are preserved in [gaussian_wells-first-run.json](../check/gaussian_wells-first-run.json). No mathematical assertion failed. The scalar count of **16,221** is reconstructed from the preserved fixed loop ranges and the observed post-scalar traceback; it was not printed before the failure. The dependency was replaced by exact standard-library Fraction elimination, and only the remaining **102** matrix and budget cases were resumed. The unchanged scalar prefix was hash-verified. Thus the final **16,323** cases were completed in two invocations with nonoverlapping mathematical stages, not by rerunning the scalar checks.
+There was one new-checker environment failure. The first GW invocation finished all scalar assertions and then raised ModuleNotFoundError on importing Sympy in the matrix stage. Its complete source, traceback, and initial source identity are preserved in [gaussian_wells-first-run.json](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/check/gaussian_wells-first-run.json). No mathematical assertion failed. The scalar count of **16,221** is reconstructed from the preserved fixed loop ranges and the observed post-scalar traceback; it was not printed before the failure. The dependency was replaced by exact standard-library Fraction elimination, and only the remaining **102** matrix and budget cases were resumed. The unchanged scalar prefix was hash-verified. Thus the final **16,323** cases were completed in two invocations with nonoverlapping mathematical stages, not by rerunning the scalar checks.
 
 MC, RP and WC each executed their new exact checker once. Independent reviewers statically read code and saved outputs and checked artifact identities; they did not rerun those mathematical programs. The new scripts calibrate finite algebra, not thermodynamic conclusions. No old checker, broad numerical scan, critical-coupling fit, or exponent fit was executed.
 
@@ -535,10 +535,10 @@ The review assignments are independent of the relevant manuscript's authorship:
 
 | Manuscript | Author and disclosed contribution | Complete nonauthor review |
 | --- | --- | --- |
-| RP1–RP45 | radial_phase008; earlier one-site/Ward discussion with root is disclosed | massive_curvature008, [RP review](../msg/review-radial-phase.md) |
-| GW1–GW38 | root; radial_phase008 independently checked the candidate algebra and flagged the pressure issue while it was being developed | massive_curvature008, [separate GW review](../msg/review-gaussian-wells.md) |
-| WC1–WC45 | matching_currents008; root's parallel contribution to the folded-first then walk/loop strategy is disclosed | radial_phase008, [WC review](../msg/review-matching-currents.md) |
-| MC1–MC36 | massive_curvature008; initial mechanism discussion with root is disclosed | matching_currents008, [MC review](../msg/review-massive-curvature.md) |
+| RP1–RP45 | radial_phase008; earlier one-site/Ward discussion with root is disclosed | massive_curvature008, [RP review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/review-radial-phase.md) |
+| GW1–GW38 | root; radial_phase008 independently checked the candidate algebra and flagged the pressure issue while it was being developed | massive_curvature008, [separate GW review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/review-gaussian-wells.md) |
+| WC1–WC45 | matching_currents008; root's parallel contribution to the folded-first then walk/loop strategy is disclosed | radial_phase008, [WC review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/review-matching-currents.md) |
+| MC1–MC36 | massive_curvature008; initial mechanism discussion with root is disclosed | matching_currents008, [MC review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/review-massive-curvature.md) |
 
 A fresh researcher, batch008_audit, was not involved in forming these proofs and reviews the final report, ledger, manifest and index as a separate synthesis task. Reviewing an author's handoff or receiving a PASS message is not counted as an additional independent mathematical certification. These are internal nonauthor analytic reviews, not external peer review.
 

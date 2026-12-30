@@ -493,7 +493,7 @@ V_G(M_v)=v_1^2\sum_{i,j=0}^{L}p_i p_j g(|i-j|)
 
 本批没有修改 P17 冻结稿，也没有新增 finite enumeration。cylinder 的查询、partition factor 与 full posterior 均由上面解析式直接重建，供独立审阅。
 
-继承文件的 immutable baseline 为 [82493f8](https://github.com/ACACIA0047/ising-model/tree/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research)。本批数学采用与实际阅读范围如下。
+继承文件的 immutable baseline 为 [82493f8](https://github.com/TheorySwampland/ising-model/tree/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research)。本批数学采用与实际阅读范围如下。
 
 - peer [native-two-parity-stopping-batch14.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-two-parity-stopping-batch14.md)：前批已读 NS1–NS23 的全部采用范围；本批重新完整读 NS1–NS13。NC20–NC25 直接重放 NS4、计算 NS6，并保留 NS9–NS12 的 padding 和全部 ports。
 - own [stopped-source-hit-comparison.md](stopped-source-hit-comparison.md)：P17 已冻结稿 GP1–GP36；本批依赖 GP21 的三个优化统计与 GP30–GP33 的 regular block estimates。own [ns-residual-covariance-budget.md](ns-residual-covariance-budget.md)：P17 frozen author hash `883b9768a4c08c960cd77edca5dceb545d0fbdef7d672ce531c62928366b386f`，依赖 RC4、RC13、RC15a/b 和固定源 passage。

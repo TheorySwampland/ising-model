@@ -6,7 +6,7 @@ The new point is to apply GKS in both source-toggle directions. A retained lower
 
 ## 1. Same original law and the precise observation class
 
-At each fixed real R>=1 use [CR](ns-likelihood-crossing-information.md), [IH](ns-predictable-prefix-information.md), [UF](ns-normal-completion-information-budget.md) and [KS](killed-source-critical-passage.md). The model is the free zero-field nearest-neighbour critical Ising state on Z^3 with its original unit couplings, t=tanh(beta_c) in (0,1). Put
+At each fixed real R>=1 use CR, IH, [UF](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-normal-completion-information-budget.md) and [KS](../../../../../minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md). The model is the free zero-field nearest-neighbour critical Ising state on Z^3 with its original unit couplings, t=tanh(beta_c) in (0,1). Put
 \[
  w_R(z)=e^{-|z|_2^2/(2R^2)},\quad
  G_0(x,y)=g_{\mathbb Z^3}(x\triangle y),\quad
@@ -97,7 +97,7 @@ To justify the complete Gaussian integration before making any bounded-entropy a
  g_{\mathbb Z^3}(a\triangle b\triangle x\triangle y).
  \tag{GI9}
 \]
-Its correlation is in [0,1]. The original-lattice path GKS bound, already [IM](initial-gaussian-source-response.md) IM6, is
+Its correlation is in [0,1]. The original-lattice path GKS bound, already IM IM6, is
 G0(x,y)>=t^{|x-y|_1}. With M_(1,R)=sum_z w_R(z)|z|_1 and b_t=log(1/t),
 \[
  \begin{split}

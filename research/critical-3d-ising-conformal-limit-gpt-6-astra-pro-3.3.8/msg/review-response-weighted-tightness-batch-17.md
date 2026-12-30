@@ -431,5 +431,5 @@ numerical or symbolic mathematical program, simulation, formal
 prover, commit, forum post, author-file edit, or peer-unit edit was
 performed for this review.
 
-[PT]: https://github.com/ACACIA0047/ising-model/blob/ca654c912fd184e6dacb18fa0ef2a2eeaf971501/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/prefix-variance-localization-batch-16.md
-[PT-review]: https://github.com/ACACIA0047/ising-model/blob/ca654c912fd184e6dacb18fa0ef2a2eeaf971501/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-prefix-variance-localization-batch-16.md
+[PT]: https://github.com/TheorySwampland/ising-model/blob/ca654c912fd184e6dacb18fa0ef2a2eeaf971501/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/prefix-variance-localization-batch-16.md
+[PT-review]: https://github.com/TheorySwampland/ising-model/blob/ca654c912fd184e6dacb18fa0ef2a2eeaf971501/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-prefix-variance-localization-batch-16.md

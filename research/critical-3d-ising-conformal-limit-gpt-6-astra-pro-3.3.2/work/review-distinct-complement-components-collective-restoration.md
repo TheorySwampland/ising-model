@@ -74,10 +74,10 @@ Date: 2026-10-12 UTC. This is a whole-manuscript analytic review, not a formatio
 
 | Object actually reviewed | Bytes / LF | Git blob | SHA-256 |
 | --- | ---: | --- | --- |
-| [Final CS author-v2][CS-v2] | 8503 / 183 | `c08c05103e260bcabf23d73889db686cb70311d4` | `fcbb1483864a0d3eb80816e5810f8a128e87509ebd0a073f94102cf58eebae5e` |
+| Final CS author-v2 | 8503 / 183 | `c08c05103e260bcabf23d73889db686cb70311d4` | `fcbb1483864a0d3eb80816e5810f8a128e87509ebd0a073f94102cf58eebae5e` |
 | [Preserved CS author-v1][CS-v1] | 8375 / 181 | `17d51ee48ae6e974143c831cbf67ea8b41aa7d19` | `a741aa66908f9b7c03cbbfb13d54d89baca471d2b36f4d36f23ec5f3f6979522` |
-| [Actual author revision][CS-revision] | 3896 / 69 | `a4cc55769f5d5327a356318f6065d3efc238b79c` | `ba7584878322083179c1256389d5f1114513e843929cb34cd7f051240d0a5780` |
-| [Author-v2 freeze][CS-freeze] | 3382 / 50 | `cbabc2acd684350aa71e9d49e23487992fb6054d` | `97ef99f48efc5fd1ba220d421ef35b7cb711607a4c2da647acd0e14cf88eb470` |
+| Actual author revision | 3896 / 69 | `a4cc55769f5d5327a356318f6065d3efc238b79c` | `ba7584878322083179c1256389d5f1114513e843929cb34cd7f051240d0a5780` |
+| Author-v2 freeze | 3382 / 50 | `cbabc2acd684350aa71e9d49e23487992fb6054d` | `97ef99f48efc5fd1ba220d421ef35b7cb711607a4c2da647acd0e14cf88eb470` |
 
 All four have zero CR and a terminal LF. Exact source snapshots and the reversible one-paragraph difference are in this review directory. All ten complete displayed mathematical blocks are byte-identical between versions. All main bytes outside the identified prose paragraph are identical; the paragraph itself is a mathematical scope correction, so I do not call all mathematical prose unchanged.
 
@@ -91,9 +91,9 @@ This report does not record a subsequent actual CS author acceptance, reviewer a
 
 New whole reads in this CS task are the original main181/freeze56, final main183/revision69/freeze50 and auxiliary report294/receipt102. The first pair preceded the correction request. The final three author objects and the initial identity ledger305 were each displayed in full in independent untruncated outputs of one batch; the two auxiliary objects were then displayed in full in another batch. I make no invented sequential order between independent displays within a batch. Later self-reading and identity-check times are recorded separately from authors' historical times.
 
-The directly needed [ORX body][ORX], all its proofs, complete report and actual acceptance chain were personally read and reconstructed in the immediately preceding completed task. These are retained actual reads, not newly counted whole reads for CS. The accepted [GT canonical main][GT]614, full review446, actual author acceptance103 and reviewer verification43, and [EFNR exact accepted main][EFNR]333, full review182 and actual acceptance104 were also personally read in that immediately preceding task. The accepted GT author raw614 was already fully read in my original GT review; the canonical/raw three-hunk difference was fully read in ORX. EFNR's 334-LF clone is exactly its accepted 333-LF raw plus one LF, not a byte-identical accepted raw.
+The directly needed [ORX body][ORX], all its proofs, complete report and actual acceptance chain were personally read and reconstructed in the immediately preceding completed task. These are retained actual reads, not newly counted whole reads for CS. The accepted GT canonical main614, full review446, actual author acceptance103 and reviewer verification43, and EFNR exact accepted main333, full review182 and actual acceptance104 were also personally read in that immediately preceding task. The accepted GT author raw614 was already fully read in my original GT review; the canonical/raw three-hunk difference was fully read in ORX. EFNR's 334-LF clone is exactly its accepted 333-LF raw plus one LF, not a byte-identical accepted raw.
 
-The [reading ledger](source-reading-ledger.md), [initial exact source identities](initial-reception-and-retained-source-identities.json) and [final version identities](final-source-identities.json) distinguish these scopes and bind the actual paths. Retaining a personal complete read is not inheriting another agent's reading or replacing proof reconstruction with a PASS. ORX's original 283-LF body and all acceptance objects remain unchanged.
+The reading ledger, initial exact source identities and final version identities distinguish these scopes and bind the actual paths. Retaining a personal complete read is not inheriting another agent's reading or replacing proof reconstruction with a PASS. ORX's original 283-LF body and all acceptance objects remain unchanged.
 
 CS1–6 have a self-contained finite comparison and summable-source exhaustion. CS7 uses EFNR20's complete-component convergence at fixed subcritical parameters. CS8–9 use ORX's actual original-law one-visit calculation, Gaussian maximum and susceptibility normalization, together with GT5/29. The older sources behind those accepted interfaces remain named interfaces at their paid scope: GKS, sharpness/current construction, the relevant HP/CL/NW/ZCC chain and the repaired GFR/VE route to the all-real-scale GT bound are not newly subjected to a recursive whole-primary audit here. No erroneous printed intermediate spatial-infrared prefactor is newly adopted.
 
@@ -113,7 +113,7 @@ This calculation includes the entire D_i spin partition. Unselected blocks contr
 \[
  Z_{H_*}=Z_SZ_D\prod_{i=1}^m\cosh J_i.
 \]
-The product is independent of s. Consequently the S marginal is precisely its original internal free law, and the conditional density on each selected D_i is exactly \(1+t_i s_{p_i}\sigma_{a_i}\) relative to \(\mu_{D_i}\). Its integral is one. Thus CS2–3 have the correct true denominator; no spin, current or vacuum normalization has been silently discarded. These finite-spin normalizers are not substitutes for the subsequent original-current mixing mass. [CS-v2, Section 1][CS-v2]
+The product is independent of s. Consequently the S marginal is precisely its original internal free law, and the conditional density on each selected D_i is exactly \(1+t_i s_{p_i}\sigma_{a_i}\) relative to \(\mu_{D_i}\). Its integral is one. Thus CS2–3 have the correct true denominator; no spin, current or vacuum normalization has been silently discarded. These finite-spin normalizers are not substitutes for the subsequent original-current mixing mass. CS-v2, Section 1
 
 Sharing one p between several selected blocks changes none of these integrals. Zero couplings merely give t_i=0. Disconnected internal S is also allowed, with its actual free two-point function. If the selected family is empty, the product and zero-score conventions are consistent. The later infinite-lattice application has a nonempty complement because S is finite.
 
@@ -129,7 +129,7 @@ Different genuine D blocks are independent given S. Their cross moment is theref
 \[
  E_{H_*}(X_iX_j)=t_it_jF_iF_jG_S(p_i,p_j),\qquad i\ne j.
 \]
-If p_i=p_j, the last factor is exactly one by \(\sigma_p^2=1\); no distinct-label inequality is being misapplied. If the marked S sites lie in independent internal components, the last factor can be zero. Unselected D blocks retain zero conditional mean and contribute no new cross term. These observations establish the entire unnumbered calculation between CS3 and CS4. [CS-v2, Section 1][CS-v2]
+If p_i=p_j, the last factor is exactly one by \(\sigma_p^2=1\); no distinct-label inequality is being misapplied. If the marked S sites lie in independent internal components, the last factor can be zero. Unselected D blocks retain zero conditional mean and contribute no new cross term. These observations establish the entire unnumbered calculation between CS3 and CS4. CS-v2, Section 1
 
 ## 5. CS4–5: a simultaneous restoration, including the ordered coefficient
 
@@ -145,7 +145,7 @@ Restore the remaining original nonnegative cut couplings. Every internal couplin
  d_{H,S}(f)=\sum_{u,v\in D}f_uf_v[G_H(u,v)-G_D(u,v)]
  \ge\sum_{i\ne j}t_it_jG_S(p_i,p_j)F_iF_j.
 \]
-The diagonal u=v contributes zero to the surviving-pair difference and causes no exception. This is a genuine lower bound evaluated first on a single jointly restored graph. It is not an arbitrary sum of bounds established on different two-edge graphs. CS4–5 are valid under precisely the distinct-component, one-edge-per-component hypotheses. [CS-v2, Section 1][CS-v2]
+The diagonal u=v contributes zero to the surviving-pair difference and causes no exception. This is a genuine lower bound evaluated first on a single jointly restored graph. It is not an arbitrary sum of bounds established on different two-edge graphs. CS4–5 are valid under precisely the distinct-component, one-edge-per-component hypotheses. CS-v2, Section 1
 
 ## 6. Finite fixed holes and exact stabilization of the available choices
 
@@ -155,7 +155,7 @@ Use connected containing cubes H that eventually include S and A. Every componen
 
 For each pair of A endpoints in the same infinite-complement component, choose a finite connecting path in that component. Finitely many such paths fit into one cube. Beyond it, exactly those endpoints are connected in H minus S; endpoints in different infinite components can never be joined there. This proves the stated endpoint-partition stabilization. Together with the preceding paragraph it proves stabilization of the entire block list, not just a visible subset of it.
 
-After stabilization, the finite block corresponding to D_i is in fact D_i intersected with H. Every vertex of that intersection belongs to a finite block touching A, and the relevant endpoint class is unique. These finite graphs increase to the true induced free D_i graph. All actual cut edges and their division into components are then fixed. No uniform stabilization radius in S is claimed. [CS-v2, Section 2][CS-v2]; the same completeness point was independently checked in the bounded [auxiliary report][auxiliary].
+After stabilization, the finite block corresponding to D_i is in fact D_i intersected with H. Every vertex of that intersection belongs to a finite block touching A, and the relevant endpoint class is unique. These finite graphs increase to the true induced free D_i graph. All actual cut edges and their division into components are then fixed. No uniform stabilization radius in S is claimed. CS-v2, Section 2; the same completeness point was independently checked in the bounded auxiliary report.
 
 ## 7. Full summable source, finite maximum and CS6
 
@@ -171,7 +171,7 @@ The internal S law is fixed and the choice set is finite after stabilization. Ev
  \Delta_S(f)=T_S(f)+d_S(f),\qquad
  T_S(f)=\sum_{u,v}f_uf_vG(u,v)1_{\{u\in S\ {\rm or}\ v\in S\}}.
 \]
-Consequently \(\Delta_S(f)\ge T_S(f)+c_S(f)\), which is CS6. The source f=0 and zero-score cases cause no division here; inverse quantities are introduced only for the strictly positive Gaussian root source later. All limiting statements are for fixed beta, S and f. They do not assert a moving-hole or near-critical uniform estimate. [CS-v2, Section 2][CS-v2]
+Consequently \(\Delta_S(f)\ge T_S(f)+c_S(f)\), which is CS6. The source f=0 and zero-score cases cause no division here; inverse quantities are introduced only for the strictly positive Gaussian root source later. All limiting statements are for fixed beta, S and f. They do not assert a moving-hole or near-critical uniform estimate. CS-v2, Section 2
 
 ## 8. CS7: the actual full-current law, its mass and the whole inverse row
 
@@ -180,7 +180,7 @@ Retain exactly \(\beta=\beta_R(s)=\beta_c-s/(6\lambda_R)\in(0,\beta_c)\), real R
  \nu=\lambda_R^{-1}\sum_yG_\beta(0,y)P_\beta^{\varnothing,\,0\triangle y},
  \qquad D_\chi=\nu(1)=\chi/\lambda_R,\qquad Q=\nu/D_\chi.
 \]
-Here S is the physical-root component in the complete support of the two actual currents. Positive even counts remain support edges. The endpoint y=0 is the original vacuum/vacuum term with the marked physical root retained. No parity-only support, ghost root, radius cutoff, conditioned cluster law or new probability normalization is introduced. [EFNR20][EFNR]; [ORX, Sections 1 and 5][ORX]
+Here S is the physical-root component in the complete support of the two actual currents. Positive even counts remain support edges. The endpoint y=0 is the original vacuum/vacuum term with the marked physical root retained. No parity-only support, ghost root, radius cutoff, conditioned cluster law or new probability normalization is introduced. EFNR20; [ORX, Sections 1 and 5][ORX]
 
 The Gaussian touching term includes the root diagonal \(w_R(0)^2G(0,0)=1\). Hence both the actual inverse-loss integrand and the CS7 certificate integrand are well-defined and at most \(\sqrt{C_R}\). Since \(\Delta_S\ge T_S+c_S\), the inverse square root reverses that pointwise inequality and gives
 \[
@@ -191,7 +191,7 @@ This direction is essential. It will not turn a later lower bound on the certifi
 
 For each fixed finite S, Section 7 passes the finite certificate kernel to its limiting kernel. EFNR20 supplies total-variation convergence of the complete rooted component distribution at each fixed endpoint and fixed subcritical beta. To pass these bounded varying kernels, first restrict to a finite collection of limiting component sets with arbitrarily high probability, pass the finitely many kernels there, and bound the complement by the common \(\sqrt{C_R}\) bound and total variation. Merely knowing a finite-edge pattern law would not suffice; the complete-component theorem is used.
 
-The finite endpoint weight is \(G_{H,\beta}(0,y)/\lambda_R\), and its total mass is \(\chi_H/\lambda_R\), not prematurely the limiting \(D_\chi\). Endpoint-wise convergence and the summable bound \(\sqrt{C_R}G_\beta(0,y)/\lambda_R\) pass the whole row. This is at fixed beta,R,s before any scale limit. The original critical C_R and lambda_R are retained throughout. These facts verify every convergence and normalization claim accompanying CS7. [EFNR20][EFNR]; [EFNR complete review][EFNR-review]
+The finite endpoint weight is \(G_{H,\beta}(0,y)/\lambda_R\), and its total mass is \(\chi_H/\lambda_R\), not prematurely the limiting \(D_\chi\). Endpoint-wise convergence and the summable bound \(\sqrt{C_R}G_\beta(0,y)/\lambda_R\) pass the whole row. This is at fixed beta,R,s before any scale limit. The original critical C_R and lambda_R are retained throughout. These facts verify every convergence and normalization claim accompanying CS7. EFNR20; EFNR complete review
 
 ## 9. CS8 and the actual original-law touching mean
 
@@ -201,14 +201,14 @@ Since \(0\le t_i,G_S(p_i,p_j)\le1\), there are exactly m(S)[m(S)-1] ordered term
 \[
  0\le c_S(w_R)\le m(S)[m(S)-1]F_0^2.
 \]
-The ceiling is an upper bound on the value of a genuine lower score. It does not establish any growth of the score as m grows, or prove the occurrence of large m, large F_i or large internal S correlations. The prose about escaping a single-pair ceiling is valid only as identifying that possible algebraic mechanism; it is not an actual-Q conclusion. [CS8][CS-v2]
+The ceiling is an upper bound on the value of a genuine lower score. It does not establish any growth of the score as m grows, or prove the occurrence of large m, large F_i or large internal S correlations. The prose about escaping a single-pair ceiling is valid only as identifying that possible algebraic mechanism; it is not an actual-Q conclusion. CS8
 
 The retained original one-visit identity is
 \[
  G_\beta(0,y)P^{\varnothing,\,0\triangle y}(x\in S)
  =G_\beta(0,x)G_\beta(x,y).
 \]
-Summing its actual unweighted endpoints and dividing by chi gives \(Q(x\in S)=g(x)\). For finite free boxes the corresponding expression involves \(G_H(0,x)\chi_H(x)/\chi_H(0)\); it is not replaced by a translation-invariant formula before the limit. The physical x=0 and y=0 cases and even support are included in the retained identity. [EFNR][EFNR]; [ORX5–6][ORX]
+Summing its actual unweighted endpoints and dividing by chi gives \(Q(x\in S)=g(x)\). For finite free boxes the corresponding expression involves \(G_H(0,x)\chi_H(x)/\chi_H(0)\); it is not replaced by a translation-invariant formula before the limit. The physical x=0 and y=0 cases and even support are included in the retained identity. EFNR; [ORX5–6][ORX]
 
 Finally the ordered touching decomposition gives
 \[
@@ -239,7 +239,7 @@ The convex function y^(-1/2) and conditional Jensen give exactly
  {F_0\sqrt{2+M(M-1)p}}.
  \end{aligned}
 \]
-The exponent p^(3/2) and the original mass D_chi are both required. This verifies CS9, including its zero-probability convention. The event is evaluated under the actual original Q, not an auxiliary law. The inequality lowers only the explicit restricted CS certificate. Together with \(\mathcal J\le\mathcal B_{\rm comp}\) it yields no lower bound on \(\mathcal J\), restricted or unrestricted. [CS9][CS-v2]
+The exponent p^(3/2) and the original mass D_chi are both required. This verifies CS9, including its zero-probability convention. The event is evaluated under the actual original Q, not an auxiliary law. The inequality lowers only the explicit restricted CS certificate. Together with \(\mathcal J\le\mathcal B_{\rm comp}\) it yields no lower bound on \(\mathcal J\), restricted or unrestricted. CS9
 
 ## 11. All-real-R scale consequence and exact susceptibility normalization
 
@@ -248,7 +248,7 @@ Set \(V=E_\beta X_{w_R}^2\) and \(\rho=V/C_R\in(0,1]\). The retained accepted GT
  \frac{\sqrt{C_R}}{F_0}
  \ge\frac{\sqrt R}{\rho\sqrt{8Le^{3/2}}}.
 \]
-No integer-only estimate, changed Gaussian profile or lower bound on rho has been substituted. [GT5/29][GT]; [ORX9][ORX]
+No integer-only estimate, changed Gaussian profile or lower bound on rho has been substituted. GT5/29; [ORX9][ORX]
 
 The ORX susceptibility proof, not a scale heuristic, supplies \(D_\chi\ge1/s\). Its finite mixed-cumulant bound gives
 \[
@@ -256,7 +256,7 @@ The ORX susceptibility proof, not a scale heuristic, supplies \(D_\chi\ge1/s\). 
  \le\sum_{\{a,b\}\in E(H)}[G_H(0,a)\chi_H(b)+G_H(0,b)\chi_H(a)]
  \le6\chi(\beta)^2.
 \]
-The last bound uses the infinite translation-invariant susceptibility to dominate every finite local susceptibility; it is not the generally unwarranted bound by the square of the finite root susceptibility. The two orientations of each unordered nearest-neighbor edge account for at most six edge-end incidences per vertex. Passing the integrated inequality on fixed subcritical intervals gives local absolute continuity and \((1/\chi)'\ge-6\). Free finite-volume continuity and monotonicity permit the two increasing suprema in volume and beta to be interchanged. Together with the GT critical susceptibility divergence this gives \(\chi_\beta\to\infty\) as beta increases to beta_c, so \(1/\chi_\beta\le6(\beta_c-\beta)\). At the original \(\beta_R(s)\), this is precisely \(\chi/\lambda_R\ge1/s\). These finite-to-infinite steps were fully reconstructed in ORX; I also freshly checked its complete 37-LF susceptibility subsection during this report's accuracy check. No new critical continuity assumption is silently added here. [ORX8][ORX]; [ORX complete review][ORX-review]
+The last bound uses the infinite translation-invariant susceptibility to dominate every finite local susceptibility; it is not the generally unwarranted bound by the square of the finite root susceptibility. The two orientations of each unordered nearest-neighbor edge account for at most six edge-end incidences per vertex. Passing the integrated inequality on fixed subcritical intervals gives local absolute continuity and \((1/\chi)'\ge-6\). Free finite-volume continuity and monotonicity permit the two increasing suprema in volume and beta to be interchanged. Together with the GT critical susceptibility divergence this gives \(\chi_\beta\to\infty\) as beta increases to beta_c, so \(1/\chi_\beta\le6(\beta_c-\beta)\). At the original \(\beta_R(s)\), this is precisely \(\chi/\lambda_R\ge1/s\). These finite-to-infinite steps were fully reconstructed in ORX; I also freshly checked its complete 37-LF susceptibility subsection during this report's accuracy check. No new critical continuity assumption is silently added here. [ORX8][ORX]; ORX complete review
 
 If along a fixed-s tail p_M>=p_*>0, then \(\sqrt{2+M(M-1)p_M}\le\sqrt2 M\) for M>=1. The exact CS9 lower bound therefore implies
 \[
@@ -272,7 +272,7 @@ The unaccepted OR companion is mentioned in the manuscript but is not needed for
  \nu(S=S_0)\le\lambda_R^{-1}\sum_{y\in S_0}G_\beta(0,y)
  \le |S_0|/\lambda_R\longrightarrow0.
 \]
-Also \(Q(S=S_0)\le s|S_0|/\lambda_R\) using D_chi>=1/s. This proves the only vanishing-mass fact used here without accepting OR's separate positivity claim. It does not bound an event made of growing or many component sets, and it neither proves nor refutes a positive mass of connected complements. [EFNR current law][EFNR]; [GT5][GT]
+Also \(Q(S=S_0)\le s|S_0|/\lambda_R\) using D_chi>=1/s. This proves the only vanishing-mass fact used here without accepting OR's separate positivity claim. It does not bound an event made of growing or many component sets, and it neither proves nor refutes a positive mass of connected complements. EFNR current law; GT5
 
 What is now paid is a true simultaneous surviving-pair restoration lower bound for one edge into each of distinct genuine complement blocks, its full-source fixed-hole limit, and an actual-original-row certificate with a conditional cost estimate. What is not paid is a Q event carrying sufficiently many useful blocks with sufficiently large potentials and S correlations, a same-block multiport joint comparison, a useful actual-scale small-loss tail, a bounded true inverse row from this score, a joint magnetic remainder, a Binder margin, or a non-Gaussian conformal limit. No lower bound on actual favorable probability is inferred from CS8's ceiling.
 
@@ -293,7 +293,7 @@ For two edges p--a and q--b into the same block,
 \]
 If p=q this can still be constant. Thus it would also be false to claim that every same-block multiport configuration necessarily changes the S marginal. What is lost in general is the single-edge normalized density and the guarantee furnished by this proof that the original S marginal is unchanged. Even when that marginal remains unchanged, the entire D block law and its cross-response formula need not be those of CS3–4.
 
-I sent the precise scope issue after reading v1 completely; the auxiliary independently identified the same distinction. The author accepted it, retained v1 and its freeze unchanged, and created a complete v2 plus a separate revision/freeze. I then read all 183/69/50 LF, not merely the diff. V2 now explicitly preserves true-block conditional independence, names the true exponential normalizer, limits the one-edge density/marginal argument and allows special constant-normalizer configurations. This resolves R1 without adding a same-block theorem. The actual reversible single-hunk difference is [preserved byte-for-byte](sources/cs-v1-to-v2-exact.diff). [Author revision][CS-revision]
+I sent the precise scope issue after reading v1 completely; the auxiliary independently identified the same distinction. The author accepted it, retained v1 and its freeze unchanged, and created a complete v2 plus a separate revision/freeze. I then read all 183/69/50 LF, not merely the diff. V2 now explicitly preserves true-block conditional independence, names the true exponential normalizer, limits the one-edge density/marginal argument and allows special constant-normalizer configurations. This resolves R1 without adding a same-block theorem. The actual reversible single-hunk difference is preserved byte-for-byte. Author revision
 
 ## 14. Coverage, final limits and work boundary
 
@@ -313,16 +313,8 @@ This is one complete nonforming review of the final author-v2. I wrote only with
 
 The report, reading ledger and exact identity records will be frozen only after their actual full self-reading, with a separate true readback record. Final PASS applies to the exact v2 and scope above. Actual author reception and its subsequent reviewer verification remain later steps and are not supplied by this report.
 
-[CS-v2]: ../distinct-complement-components-collective-restoration-author-v2.md
-[CS-v1]: ../distinct-complement-components-collective-restoration.md
-[CS-revision]: ../collective-author-v2-revision.md
-[CS-freeze]: ../collective-author-v2-freeze.json
-[ORX]: ../maximum-two-cut-edge-certificate-scale-obstruction.md
-[ORX-review]: ../independent-review/review-maximum-two-cut-edge-certificate-scale-obstruction.md
-[GT]: ../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md
-[EFNR]: ../../original_capacity_frontier/sources/EFNR-main.md
-[EFNR-review]: ../../original_capacity_frontier/sources/EFNR-review.md
-[auxiliary]: auxiliary-fixed-hole-challenge/analytic-challenge-v1.md
+[CS-v1]: distinct-complement-components-collective-restoration.md
+[ORX]: maximum-two-cut-edge-certificate-scale-obstruction.md
 
 <!-- END RAW CS-final-review -->
 
@@ -354,7 +346,7 @@ This is not acceptance from its handoff message or a verdict summary.
 
 All four have a terminal LF. Their exact paths, the original v1 and all
 other final reception objects are bound in the just-created
-[actual identity guard](collective-actual-author-reception-identity-guard.json).
+actual identity guard.
 The author-v1 main181 and its freeze56 remain unchanged.
 
 ## 2. Actual new reading and the separate document guard
@@ -540,9 +532,9 @@ The main, final corrected complete report and actual author acceptance bind the 
 
 | Exact complete object | Bytes / LF / CR | Git blob | SHA-256 |
 | --- | ---: | --- | --- |
-| [Final CS author-v2](../distinct-complement-components-collective-restoration-author-v2.md) | 8503 / 183 / 0 | `c08c05103e260bcabf23d73889db686cb70311d4` | `fcbb1483864a0d3eb80816e5810f8a128e87509ebd0a073f94102cf58eebae5e` |
-| [Final complete independent report-v2](review-distinct-complement-components-collective-restoration-v2.md) | 28847 / 260 / 0 | `252da3f79466d517bdc575cf5fc4f6308ff3bec0` | `e8b4bb81874e27fc39a3fa7ef198c4be6cdbd7597ea08be3256fd46398aaf20e` |
-| [Actual author acceptance](../author-acceptance-distinct-complement-components-collective-restoration.md) | 11602 / 191 / 0 | `56dbd2f8f3b572875693eb2b146a22b7504c066b` | `26a6f5c6e0a4384589e374456409c615f01f03734e350ae92a1cd56ea778eb07` |
+| Final CS author-v2 | 8503 / 183 / 0 | `c08c05103e260bcabf23d73889db686cb70311d4` | `fcbb1483864a0d3eb80816e5810f8a128e87509ebd0a073f94102cf58eebae5e` |
+| Final complete independent report-v2 | 28847 / 260 / 0 | `252da3f79466d517bdc575cf5fc4f6308ff3bec0` | `e8b4bb81874e27fc39a3fa7ef198c4be6cdbd7597ea08be3256fd46398aaf20e` |
+| Actual author acceptance | 11602 / 191 / 0 | `56dbd2f8f3b572875693eb2b146a22b7504c066b` | `26a6f5c6e0a4384589e374456409c615f01f03734e350ae92a1cd56ea778eb07` |
 
 All three have a terminal LF. Their bytes were freshly recomputed; this agreement is not inferred from the author's message or a status label.
 
@@ -569,7 +561,7 @@ I reproduced every explicit binding in the five JSON bodies named by the author'
 
 I also independently checked the author's twelve core-object bindings, fourteen acceptance-freeze member bindings and three explicit incoming object pins. The combined check is **94 binding/pin occurrences over 52 distinct paths**, all matching. The five exact author snapshots, whole author paragraph forward/inverse replacement, all ten complete unchanged author display blocks and whole report CR repair/inverse reconstruction also matched. The author freeze has fourteen members and the final reviewer freeze fifteen.
 
-This complete actual check is saved in [actual-author-acceptance-identity-check.json](actual-author-acceptance-identity-check.json), **5880 B / 107 LF / 0 CR**, blob `30725f1e55311f7a295d68881e7a0152e5678eb9`, SHA-256 `c2883eb523f8faadbcff887b7d4bbb6cbf382092f9a0ccff2a7a8755e9759674`. I personally displayed and read all 107 LF of that new record after it was written.
+This complete actual check is saved in actual-author-acceptance-identity-check.json, **5880 B / 107 LF / 0 CR**, blob `30725f1e55311f7a295d68881e7a0152e5678eb9`, SHA-256 `c2883eb523f8faadbcff887b7d4bbb6cbf382092f9a0ccff2a7a8755e9759674`. I personally displayed and read all 107 LF of that new record after it was written.
 
 The source check's scope is explicit document bindings and exact byte relations. It is not a new recursive semantic read of all source ancestors or a programmatic mathematical proof.
 
@@ -595,8 +587,8 @@ The original CS formation-time pending-ORX source language is retained as histor
 
 | Object actually wholly read in this reception | Bytes / LF / CR | Git blob | SHA-256 |
 | --- | ---: | --- | --- |
-| [Author actual identity guard](../collective-actual-author-reception-identity-guard.json) | 7508 / 151 / 0 | `86df5ca9bf6ac3514df9c42215b7a065923814c1` | `f44e73dfe299398d1c3432596c0d56d924a0b945ccde475fe0f96d4ddf4327a4` |
-| [Author actual acceptance freeze](../collective-actual-author-reception-freeze.json) | 8050 / 142 / 0 | `6a018962c0dc6cabbb6aad0dee76baf81f5c5ece` | `e3b9b78767a6f9e34d874e22815cbae3c5f45269a72715337de013a50296267d` |
+| Author actual identity guard | 7508 / 151 / 0 | `86df5ca9bf6ac3514df9c42215b7a065923814c1` | `f44e73dfe299398d1c3432596c0d56d924a0b945ccde475fe0f96d4ddf4327a4` |
+| Author actual acceptance freeze | 8050 / 142 / 0 | `6a018962c0dc6cabbb6aad0dee76baf81f5c5ece` | `e3b9b78767a6f9e34d874e22815cbae3c5f45269a72715337de013a50296267d` |
 
 The final whole-review freeze remains `a36922f5ba3598090e2a6c522a94b4f7e130fc84` and the actual final-review readback remains `201d0adfee7efef073f116aa8ce139aa72d79148`. No existing freeze, body, source, actual acceptance or prior review object was modified by this verification.
 

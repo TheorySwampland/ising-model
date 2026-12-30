@@ -14,7 +14,7 @@ SHA256 `33b2fb71760a26a7025f5765cb50025bad9ecb9b87bac67d54d98b2ae098c95f`。
 
 通过 GitHub connector 读取固定
 `713d2ff2239603eeda2f7e7d6db992c04ad1352b` 的
-3.3.4 [contact-law-control.md](https://github.com/ACACIA0047/ising-model/blob/713d2ff2239603eeda2f7e7d6db992c04ad1352b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-law-control.md)，
+3.3.4 [contact-law-control.md](https://github.com/TheorySwampland/ising-model/blob/713d2ff2239603eeda2f7e7d6db992c04ad1352b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-law-control.md)，
 blob `ec5d3a76d16888a135f585f53540df350906e17b`。
 本次完整重读 CL5–CL23（源行 64–268），并读取 CL24 的初等条件指数界；
 不重新批准该主稿之后的全部场 law、强拓扑或 OS 链。

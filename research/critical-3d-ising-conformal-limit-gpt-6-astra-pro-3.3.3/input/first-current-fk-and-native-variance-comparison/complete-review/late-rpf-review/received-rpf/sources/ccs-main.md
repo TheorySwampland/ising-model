@@ -18,7 +18,7 @@ For two independent physical spin replicas, let
 q_x=\sigma_x\tau_x,\qquad
 P=(X+Y)/2,\qquad Q=(X-Y)/2,
 \]
-where \(Y=\sum_xw_x\tau_x\). Denote the actual law of \(q\) by \(\mu\). The [physical source theorem](query-bridge.md) defines
+where \(Y=\sum_xw_x\tau_x\). Denote the actual law of \(q\) by \(\mu\). The [physical source theorem](../../../../../allocation-variance/mp/author/sources/query-bridge.md) defines
 \[
 f=\frac{2\mathbb E(P^2\mid q)}C,\qquad
 g=\frac{2\mathbb E(Q^2\mid q)}C,\qquad
@@ -286,4 +286,4 @@ The result supplies an exact common finite experiment for the new bounded alloca
 
 ## Review
 
-The [separate nonparticipant review](../msg/current-color-source-review.md) passed (CC1)–(CC23), reconstructing the current-count normalization, the external coupling scope, information identities and ordered critical output limit. The reviewer did not participate in the current-color manuscript's development. Its earlier authorship of the allocation-source theorem is an explicitly inherited input, not a substitute for the independent reconstruction of the new current construction.
+The separate nonparticipant review passed (CC1)–(CC23), reconstructing the current-count normalization, the external coupling scope, information identities and ordered critical output limit. The reviewer did not participate in the current-color manuscript's development. Its earlier authorship of the allocation-source theorem is an explicitly inherited input, not a substitute for the independent reconstruction of the new current construction.

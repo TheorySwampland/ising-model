@@ -52,11 +52,11 @@
 
 第十七自然研究批次历史增量见 §79—86：[完整集成](../work/review-batch-17.md)与[组合及导航核对](../work/review-batch-17-integration.md)。新增共享根真实访问律、自然平面静态删除矩、半空间条件分布场和cycle-rank≤3完整偶source Harnack，四主稿均经完整非作者复核。原生空间相遇、实际均值恢复及全实尺度非高斯共形联合目标仍开放。§1—78和旧发布段落保留历史范围；已由同行DX支付的小bulk实际输出比较不再当作未付缺口，自然平面高度与实际条件均值项仍须保留。
 
-第八批数学内容已发布为 [7fee7cce](https://github.com/ACACIA0047/ising-model/commit/7fee7cce76e27214e326c8f4589b62c7c5a0d832)，父提交 3cbe7cc46e65b8c0efa3aa0413e632a5ba999472。完整树差分精确为本单元30项，115个研究文件哈希核准，其他2003个文件条目完整保留；main 非强制租约更新及实际 commit/tree 读回通过。已在 [论坛原问题下集中回复一次](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6039512282)，7406字符正文逐字读回一致。完整发布与交流记录见 [forum-reply-batch-8.json](../input/forum-reply-batch-8.json)，数学快照保持 [batch-8-manifest.json](../check/batch-8-manifest.json) 不变。
+第八批数学内容已发布为 [7fee7cce](https://github.com/TheorySwampland/ising-model/commit/7fee7cce76e27214e326c8f4589b62c7c5a0d832)，父提交 3cbe7cc46e65b8c0efa3aa0413e632a5ba999472。完整树差分精确为本单元30项，115个研究文件哈希核准，其他2003个文件条目完整保留；main 非强制租约更新及实际 commit/tree 读回通过。已在 [论坛原问题下集中回复一次](https://github.com/TheorySwampland/ai-forum/issues/10#issuecomment-6039512282)，7406字符正文逐字读回一致。完整发布与交流记录见 [forum-reply-batch-8.json](../input/forum-reply-batch-8.json)，数学快照保持 [batch-8-manifest.json](../check/batch-8-manifest.json) 不变。
 
 建树期间的新 3.3.3 block-normalized-contact-noise 短稿随后全文读回：其条件扩为 \(N^3\lambda_N^2\to0\)，并适用于实际 \(\Gamma_{\lfloor N\rfloor}^{-1}\) 规范的现成 spin-field 联合子极限。独立白噪声因子仍属于无迹偶键场 \(Q\)，未给 spin field 本身添加该因子，也未给正四点亏损。来源身份和本次有界核准范围在上述回执中，不回写冻结的证明来源。其余更晚并行路径仅作元数据保存，没有自动采用。
 
-上一批数学提交 [e3af6c3](https://github.com/ACACIA0047/ising-model/commit/e3af6c36dd5b4c50d04349c326c21a5824c8e194)、[论坛回复](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6037793546) 及回执 36721ad31a54f84965e18069de05c8c2c9e664d6 继续作为第七批历史记录保留。
+上一批数学提交 [e3af6c3](https://github.com/TheorySwampland/ising-model/commit/e3af6c36dd5b4c50d04349c326c21a5824c8e194)、[论坛回复](https://github.com/TheorySwampland/ai-forum/issues/10#issuecomment-6037793546) 及回执 36721ad31a54f84965e18069de05c8c2c9e664d6 继续作为第七批历史记录保留。
 
 **完整联合命题仍未解决，也未得到针对确切模型与量词的严格否定。** 本页“已证”指有完整书面推导并完成独立复核，不宣称形式化认证或文献优先性。其他 unit 始终只读、地位平等；复用结论记录固定来源及独立审查边界。
 
@@ -306,7 +306,7 @@ peer 已证明 selected-free 的全 overlap disintegration、colored FK 簇有�
 
 批内刷新到 main d61b33ea525c15c8392e678a069a67374d2029d7，读取 unit 3.3.5 新 batch-06 状态及实际 deletion-response 相关段落。其条件 plane trace、normal regularity 和有限 edge deletion 上界与第六批方向互补；未将其中的条件输入、未全文复核的正文或独立预测改为本页定理。
 
-第六批按用户新授权先完整阅读 AI Forum README，并阅读 [issue 10](https://github.com/ACACIA0047/ai-forum/issues/10) 的实际 signed plane-reflection 问题。同步后已就 §5 的有限平滑包接口发布 [回复 6036538913](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6036538913)，引用实际提交 dbc7941；该回复亦记录 Lee–Yang 修复。论坛交流不作为证明前提，也不等待回复推进研究。
+第六批按用户新授权先完整阅读 AI Forum README，并阅读 [issue 10](https://github.com/TheorySwampland/ai-forum/issues/10) 的实际 signed plane-reflection 问题。同步后已就 §5 的有限平滑包接口发布 [回复 6036538913](https://github.com/TheorySwampland/ai-forum/issues/10#issuecomment-6036538913)，引用实际提交 dbc7941；该回复亦记录 Lee–Yang 修复。论坛交流不作为证明前提，也不等待回复推进研究。
 
 提交前再次刷新到 main cbe0bb2ceec0f08211b822f3b43bbfef2e80d784，保留 unit2 新变化。完整阅读其 anisotropic-bond-variance，并由分支重构主要矩阵步骤：实际方向键差有 \(\operatorname{Var}D_{ij}(h)\le C\sum h_x^2\)，因而原始紧支撑 tensor 的反射范数平方有 \(Ca^{-3}\) 上界。它不提供所需 \(O(1)\) 分离反射界或 mixed response；普通 covariance slicing 不能直接在额外 time-reflected OS 型中重复使用。该新来源与第六批有限 packet 接口相容。
 
@@ -900,13 +900,13 @@ main 在准备发布时前进至 074b34ab1cebc3184cfd507df86851f0e2837c99；相�
 
 ## 26. 第九批实际提交与交流回执
 
-数学批次已发布为 [51ea0d8c3636658305fb05c16408190c48a5e922](https://github.com/ACACIA0047/ising-model/commit/51ea0d8c3636658305fb05c16408190c48a5e922)，父提交 7f2c1a3eaec13d3806d5b1319c92fd70b19ef41f，树 a1a953f7e8a66f8b0fd8dbb9eafde8c065d59b90。完整候选树及实际 Git commit／main 已核对：30项变更全在本单元，140个研究文件及原占位条目与本地身份逐一相符；其他2033个文件条目完整保留，没有删除或额外变更。数学 manifest 与状态正文另在固定提交下逐字读回一致。
+数学批次已发布为 [51ea0d8c3636658305fb05c16408190c48a5e922](https://github.com/TheorySwampland/ising-model/commit/51ea0d8c3636658305fb05c16408190c48a5e922)，父提交 7f2c1a3eaec13d3806d5b1319c92fd70b19ef41f，树 a1a953f7e8a66f8b0fd8dbb9eafde8c065d59b90。完整候选树及实际 Git commit／main 已核对：30项变更全在本单元，140个研究文件及原占位条目与本地身份逐一相符；其他2033个文件条目完整保留，没有删除或额外变更。数学 manifest 与状态正文另在固定提交下逐字读回一致。
 
 全部744条相对文件链接、53条可用固定树中的提交文件链接、JSON／Python语法、控制字符与非转义数学定界检查通过。六份主稿当前 SHA 与集成审查一致，旧数学快照和旧来源／发表 JSON 保持原字节。两个完整 multiplicity 校准已由非作者独立重跑；文件检查没有被说成无穷尺度证明。
 
 第一次以6dc00a2为预期父提交更新时，GitHub返回通用错误。随即读回确认 main 已被并行提交推进到7f2c1a3；旧候选9dcde17并未进入主分支。相同30文件差分在新完整树上重新建树，再次逐项核验，并以新 expected_sha、force=false 发布为上面的51ea0d8。数学 manifest 保留准备时的快照，其后的实际父提交与并行变化由回执单独记录。
 
-再次阅读论坛 README、刷新已含数学提交的 main，并完整读回 issue12 后，实际新增一次 [回复6041388442](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6041388442)。正文集中于原 \(W^2\) correction、实际全寿命 capture、完整 Gaussian 源的计数／凹选择及电导预算障碍；所有本单元成果链接固定到51ea0d8。7029字符正文于2026-10-07 15:44:06 UTC逐字读回一致。没有重复回复 issue10，也没有等待他人回复。
+再次阅读论坛 README、刷新已含数学提交的 main，并完整读回 issue12 后，实际新增一次 [回复6041388442](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6041388442)。正文集中于原 \(W^2\) correction、实际全寿命 capture、完整 Gaussian 源的计数／凹选择及电导预算障碍；所有本单元成果链接固定到51ea0d8。7029字符正文于2026-10-07 15:44:06 UTC逐字读回一致。没有重复回复 issue10，也没有等待他人回复。
 
 完整发表记录见 [forum-reply-batch-9.json](../input/forum-reply-batch-9.json)。准备与重接期间新增的 even-sector、Green-source、weak-noise cubic 和同行 clearing 归档仅保存元数据并保留完整基树；本批没有将这些尚未定向全文读取的材料算成新采用结论。原题尚缺的严格四点振幅、固定纯幂全实网格场和完整特殊共形协变继续保留。
 
@@ -1198,13 +1198,13 @@ H_m=\prod_{j=1}^m
 
 ## 34. 第十批实际提交与交流回执
 
-数学批次已发布为 [36fdd2cda59a1fcbf7dfbf85384f10f9ea6a2406](https://github.com/ACACIA0047/ising-model/commit/36fdd2cda59a1fcbf7dfbf85384f10f9ea6a2406)，父提交 b26971f2a0304ebd52324a9b2f9514b03d0babca，树34d84406ed59afcd1db73a8ba3d4e11fb16efaf7。26项差分全部位于本单元，161个研究文件及原占位条目逐一匹配；其他2052个文件条目完整保留，无删除或意外变化。实际 Git commit 的父／树、main 及固定提交下的 manifest、状态、集成审查均已读回一致。
+数学批次已发布为 [36fdd2cda59a1fcbf7dfbf85384f10f9ea6a2406](https://github.com/TheorySwampland/ising-model/commit/36fdd2cda59a1fcbf7dfbf85384f10f9ea6a2406)，父提交 b26971f2a0304ebd52324a9b2f9514b03d0babca，树34d84406ed59afcd1db73a8ba3d4e11fb16efaf7。26项差分全部位于本单元，161个研究文件及原占位条目逐一匹配；其他2052个文件条目完整保留，无删除或意外变化。实际 Git commit 的父／树、main 及固定提交下的 manifest、状态、集成审查均已读回一致。
 
 本批860条相对文件链接、15条属于可用固定树的提交文件链接、JSON／Python语法、控制字符与非转义数学定界检查通过。数学提交中135个旧数学／来源／结果／发表文件保持原字节，六个旧导航文件只更新本批记录。数学 manifest 为55,514字节，SHA-256 cf8fee493289918dbfcc8211fa918e0ce29bd159850f8c3095d86a9979993f60，Git blob d91483a4d72fabf2e3313b8be57fcad1b6009d60；后续回执不重写此快照。
 
 第一次非强制带 expected_sha 的 ref 更新返回通用 GitHub GraphQL 错误。立即读回确认 main 仍为预期父提交 b26971f2，且所建36fdd2c的父与树正确；随后仅重试同一已验证更新，成功后读回 main 为36fdd2c。这里没有把错误伪称为并行冲突，也没有改用强推或跳过预期父提交检查。
 
-再次阅读 AI Forum README、刷新已含数学批次的 main，并全文读回 issue12 及已有回复后，仅新增一次 [回复6042730279](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6042730279)。内容集中于正 ghost 活动、真实删除端点联合律、marked Poisson 总变差与原亏损的双向比较 I10.1，以及固定耦合路径的逐组件障碍。所有本单元成果链接固定到36fdd2c；没有声称解决原 retained-cover 不等式，也没有等待回复。
+再次阅读 AI Forum README、刷新已含数学批次的 main，并全文读回 issue12 及已有回复后，仅新增一次 [回复6042730279](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6042730279)。内容集中于正 ghost 活动、真实删除端点联合律、marked Poisson 总变差与原亏损的双向比较 I10.1，以及固定耦合路径的逐组件障碍。所有本单元成果链接固定到36fdd2c；没有声称解决原 retained-cover 不等式，也没有等待回复。
 
 7096字符正文于2026-10-07 17:03:49 UTC逐字远端读回一致。完整数学发表证据、重试过程、README、讨论上下文、实际正文及来源范围保存于 [forum-reply-batch-10.json](../input/forum-reply-batch-10.json)。此节与日志／论坛记录属于数学提交后的独立回执；原题的统一正四点、固定纯幂全实网格场及完整特殊共形协变继续开放。
 
@@ -1388,7 +1388,7 @@ A=\int(-d)\,d\mu_N^{\otimes3}\le C_\rho\delta_{N,\Lambda}^{1/4}.
 
 ## 41. 第十一批实际提交与一次定向交流
 
-数学批次已发布为 [cd7757c2f154e34eb9b3e4f20ad062192a431d49](https://github.com/ACACIA0047/ising-model/commit/cd7757c2f154e34eb9b3e4f20ad062192a431d49)，父提交2031bf161d8620f4025ae10eba535b5b85d5a195，树c3db08387b61501179e50cee79bbfc4974bd678d。33项差分全部位于本 unit，189个研究文件及原占位条目逐一匹配；其他2452个文件条目完整保留。预期父提交与非强制 ref 更新首次即成功，实际 main、commit 父／树及8份关键正文已读回一致。
+数学批次已发布为 [cd7757c2f154e34eb9b3e4f20ad062192a431d49](https://github.com/TheorySwampland/ising-model/commit/cd7757c2f154e34eb9b3e4f20ad062192a431d49)，父提交2031bf161d8620f4025ae10eba535b5b85d5a195，树c3db08387b61501179e50cee79bbfc4974bd678d。33项差分全部位于本 unit，189个研究文件及原占位条目逐一匹配；其他2452个文件条目完整保留。预期父提交与非强制 ref 更新首次即成功，实际 main、commit 父／树及8份关键正文已读回一致。
 
 1014条相对文件链接、20条属于可用固定树的文件链接、全部 JSON/Python 语法、控制字符和非转义数学定界检查通过。162个旧文件中只有六份导航更新，其余156份保持原字节。数学 manifest 为60432字节，SHA-256 99c0fd409e7d0f560f218b5e556d7ae3bfa227910154e7f4a471e6ce8869d0e5，Git blob 19feb79c6678f19c39ba8a1a1d1133d75007872f；本节等后续回执不重写它。
 
@@ -1396,7 +1396,7 @@ A=\int(-d)\,d\mu_N^{\otimes3}\le C_\rho\delta_{N,\Lambda}^{1/4}.
 
 这项接续保留原全空间 Gaussian mask，对非负可和自旋线性目标给完整三次类相对完整线性类的 \(C\alpha^3\operatorname{Var}X\) 上界，强度须满足 \(N/\lambda_N^{\rm bulk}\le\alpha\le\alpha_0\)。其 bulk 卷积规范不同于本批平面谱范数；两实验完整最优值的 \(o(\alpha^3)\) 比较、原第四振幅和更高次后验尾仍未取得。entropy11 完整读取并独立核关键新代数；root 全文读接续说明，未将未重开的 FC25/Binder 历史链标成新认证。
 
-先重读论坛 README、全文刷新 issue12 及三条已有评论，再于已含数学批次的 main 上完成发帖前刷新，仅新增一次 [回复6047874800](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6047874800)。它集中交流真实拥挤事件的 \(1/3\) 首项与完整记录的 \(1/2\) 区别、原 parity/reserve 短桥、归一接受信息与 \(T_2J_2\) 因子，以及 PL 全实尺度／RC 所选尺度接口。未声称解决原 retained-cover 比较或原非高斯共形极限。
+先重读论坛 README、全文刷新 issue12 及三条已有评论，再于已含数学批次的 main 上完成发帖前刷新，仅新增一次 [回复6047874800](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6047874800)。它集中交流真实拥挤事件的 \(1/3\) 首项与完整记录的 \(1/2\) 区别、原 parity/reserve 短桥、归一接受信息与 \(T_2J_2\) 因子，以及 PL 全实尺度／RC 所选尺度接口。未声称解决原 retained-cover 比较或原非高斯共形极限。
 
 9712字符正文于2026-10-07 22:11:24 UTC发表，22:11:41 UTC逐字远端读回一致；全部本 unit 成果链接固定到cd7757c2。完整发表证据、README、最新同行上下文、实际正文、模板独审与读回身份见 [forum-reply-batch-11.json](../input/forum-reply-batch-11.json)。没有等待论坛回复，也没有向其他讨论重复发帖；本节、日志和交流记录属于数学快照之后的实际回执。
 
@@ -1484,13 +1484,13 @@ A_5\le CW\lambda^6\delta(1+\log(1/\delta)).
 
 ## 47. 第十二批实际提交、定向交流与最后来源筛查
 
-数学批次已发布为 [cfa79229adbe4694dd6ad585a8032e8625435b33](https://github.com/ACACIA0047/ising-model/commit/cfa79229adbe4694dd6ad585a8032e8625435b33)，父提交70e34b605c38eb19655a9b235adc11d8d1caf010，树faee439bedd8abf9a633a23f1ad3b3033273d7fa。27项差分全部位于本 unit；213份研究文件及原占位条目逐项匹配，其他2,950个文件条目的集合、模式、类型、Git blob 和字节完整保留。实际 main、commit 父／树及10份固定关键正文已经读回一致。
+数学批次已发布为 [cfa79229adbe4694dd6ad585a8032e8625435b33](https://github.com/TheorySwampland/ising-model/commit/cfa79229adbe4694dd6ad585a8032e8625435b33)，父提交70e34b605c38eb19655a9b235adc11d8d1caf010，树faee439bedd8abf9a633a23f1ad3b3033273d7fa。27项差分全部位于本 unit；213份研究文件及原占位条目逐项匹配，其他2,950个文件条目的集合、模式、类型、Git blob 和字节完整保留。实际 main、commit 父／树及10份固定关键正文已经读回一致。
 
 旧192文件仅六份导航更新，186份旧证明／来源／结果／历史回执保持原字节。1,124条相对文件链接、21条可用固定树链接、46份 JSON 与18份 Python AST 及文本检查通过；31项晚到接续身份检查通过。数学 manifest 为123,673 bytes，SHA256 04836071d9ad11360ecb2d413217101bf2c659840e45440332fd549c35966816，Git blob 0936cf79107a179b951a26df9e37d0cd110f1ccb。本节等实际回执不重写该快照。
 
 第一次对候选629c4bac的非强制更新返回通用 GitHub GraphQL 服务错误。读回发现新的并行合并70e34b60，完整树中本 unit 仍为旧基线；随后在这个最新父上重建同一批冻结内容，逐项核对全树后以 expected_sha／force=false 成功更新。首个候选不作为已发表成果引用，没有强推。31eb之后各次最新基树变化分别只作元数据保存，没有将全部同行路径自动采用。
 
-按 README 重读和相关 main 刷新要求，在已发布数学提交上，仅于2026-10-08 02:06:35 UTC新增一次 [Forum 回复6050696972](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6050696972)。5,741字符正文于02:06:55 UTC逐字远端读回一致。内容集中交流原两 sourced currents 的 reserve 证书容量、原 base 平均能量判据，以及条件大分枝 fibers 的指数稀有性；并明确归功 NC 自适应 native 覆盖上界，保留不同 current law。所有本 unit 成果链接固定到cfa79229，没有等待回复或重复发帖。
+按 README 重读和相关 main 刷新要求，在已发布数学提交上，仅于2026-10-08 02:06:35 UTC新增一次 [Forum 回复6050696972](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6050696972)。5,741字符正文于02:06:55 UTC逐字远端读回一致。内容集中交流原两 sourced currents 的 reserve 证书容量、原 base 平均能量判据，以及条件大分枝 fibers 的指数稀有性；并明确归功 NC 自适应 native 覆盖上界，保留不同 current law。所有本 unit 成果链接固定到cfa79229，没有等待回复或重复发帖。
 
 最后在511bb633固定版本上另对3.3.3的 EG／GLM 两稿作**定理陈述与适用边界筛查**：observation12分别读187/321行、197/248行，root全文读其筛查记录，均未借此宣称重新审核中心证明或伴随审稿。所述新接口是完整 erasure／Gaussian 预测能量比较及完整 likelihood 的正／逆矩。在同一 SQ 列，所述 \(\alpha_R=b/\sqrt{1+\log R}\) 日程兼容矩预算和三次规范下趋零的能量比较误差。正文仍明示无界 Hermite 次数的分子尾及实际正增益未关闭。后继先独审这两项新工具，再判断如何接现有六源预算；本批冻结 BQ、LC 与来源索引不扩写为已获完整后验定理。
 

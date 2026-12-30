@@ -12,7 +12,7 @@ Let X_f=sum_x f_x sigma_x with f>=0, V=EX_f^2 and K=3V^2-EX_f^4. Under the actua
  \Delta_C=V-V_D,\qquad \mathscr K_C=K-K_D.
 \]
 
-GKS and the self-contained fourth-order comparison reconstructed in [SB](https://github.com/ACACIA0047/ising-model/blob/c233313bef7baded9e03d888087008d5cdd4dbed/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-vacuum-square-remainder.md) give both losses nonnegative. The latter comparison includes edge cutting and explicit deletion of nonnegative source coefficients. It is not an unqualified import of all-order Ursell coupling monotonicity.
+GKS and the self-contained fourth-order comparison reconstructed in [SB](https://github.com/TheorySwampland/ising-model/blob/c233313bef7baded9e03d888087008d5cdd4dbed/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-vacuum-square-remainder.md) give both losses nonnegative. The latter comparison includes edge cutting and explicit deletion of nonnegative source coefficients. It is not an unqualified import of all-order Ursell coupling monotonicity.
 
 The credited EFNR covariance identity retains the complete Laplace ratio:
 
@@ -120,7 +120,7 @@ The independent reviewer read each complete version and required two one-sentenc
 
 The canonical record preserves the full review and both author records, with exact identities for all versions. Seven reversible status and source-link clarifications recover the accepted v3 exactly. SB, BA, QL, ED and the signed-cumulant source-response manuscript were read for their stated comparisons; the earlier double-vacuum identity, observation-channel tensors and source-response derivatives retain their proper credit. No mathematical program or numerical current approximation is used in DL.
 
-The same-width first-mean result in [published batch111](https://github.com/ACACIA0047/ising-model/commit/c233313bef7baded9e03d888087008d5cdd4dbed) remains valid and unchanged. Post-freeze two-site-source matrix work and later original-row bounds are separate candidates and are not adopted by this review.
+The same-width first-mean result in [published batch111](https://github.com/TheorySwampland/ising-model/commit/c233313bef7baded9e03d888087008d5cdd4dbed) remains valid and unchanged. Post-freeze two-site-source matrix work and later original-row bounds are separate candidates and are not adopted by this review.
 
 ## 5. Remaining original goal
 

@@ -7,7 +7,7 @@ The original three-dimensional critical nearest-neighbor non-Gaussian full confo
 
 ## 1. What this batch proves
 
-The new object is [Renormalized wired boundary rates from field and susceptibility powers](../work/renormalized-wired-boundary-rate.md), RWB1–37. It gives a conditional interface for the original physical Ising model:
+The new object is [Renormalized wired boundary rates from field and susceptibility powers](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/renormalized-wired-boundary-rate.md), RWB1–37. It gives a conditional interface for the original physical Ising model:
 \[
  M(u)\le C_m u^e,\qquad
  \chi(\beta_c-\delta)\le C_\chi\delta^{-s}
@@ -257,11 +257,11 @@ Using the available \(e_\Delta\) leaves a negative mesh power in this pressure u
 
 ## 7. Sources, actual reading and attribution
 
-The full actor-specific ledger is in the [accepted handoff](../msg/renormalized-wired-boundary-rate.md) and [complete review](../work/review-renormalized-wired-boundary-rate.md). The following preserves the boundary between proof inputs, source calibration and reported readings.
+The full actor-specific ledger is in the [accepted handoff](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/renormalized-wired-boundary-rate.md) and [complete review](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-renormalized-wired-boundary-rate.md). The following preserves the boundary between proof inputs, source calibration and reported readings.
 
 - **EGPS:** [arXiv:2510.23423v1](https://arxiv.org/html/2510.23423v1), 27 October 2025. Peer032 actually read model 133–173, statements 174–225, general material 427–537, dimension/direction material 640–658, complete Section 3.2.2 at 722–802, and continuous backbone material 1411–1581 including the full adopted comparison proof. These are returned HTML text readings, not pixels or a byte identity for an entire PDF. The finite comparison and interpolation are credited to EGPS; the new shell estimate/general-power implementation and CWR application are the present contribution.
-- **CWR021:** [conditional-wired-boundary-rate.md](../work/conditional-wired-boundary-rate.md), blob **097f9a24c9ec119e6b1ad5bd47ffa8e131c5b3ec**, 31,283 B / 389 LF. Peer032 freshly read its whole main in 1–155 / 156–389. The fresh historical-review read was only 1–35; the actor's earlier genuine full author reading remains the actual 1–52 / 53–104 / 105–154 event at 2026-10-12 16:17:09 UTC. The existing acceptance was freshly read at handoff 141–161. None of these historical roles supplies RWB's new review.
-- **BS010:** [boundary-screening.md](../work/boundary-screening.md), blob **3add37a3caf73287c6cd0a1f293e3382412204d6**, 28,267 B / 359 LF. Peer032 freshly read 1–180, including the complete needed H2-to-envelope proof through BS16. The unread remainder and old review are not claimed as fresh whole readings.
+- **CWR021:** [conditional-wired-boundary-rate.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/conditional-wired-boundary-rate.md), blob **097f9a24c9ec119e6b1ad5bd47ffa8e131c5b3ec**, 31,283 B / 389 LF. Peer032 freshly read its whole main in 1–155 / 156–389. The fresh historical-review read was only 1–35; the actor's earlier genuine full author reading remains the actual 1–52 / 53–104 / 105–154 event at 2026-10-12 16:17:09 UTC. The existing acceptance was freshly read at handoff 141–161. None of these historical roles supplies RWB's new review.
+- **BS010:** [boundary-screening.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/boundary-screening.md), blob **3add37a3caf73287c6cd0a1f293e3382412204d6**, 28,267 B / 359 LF. Peer032 freshly read 1–180, including the complete needed H2-to-envelope proof through BS16. The unread remainder and old review are not claimed as fresh whole readings.
 - **CGN scope calibration:** [arXiv:1205.6612 PDF](https://arxiv.org/pdf/1205.6612), accessed header v4, 17 June 2013. Peer032 actually read returned text 0–389, including finite GHS, Section 2's upper argument and Remark 2.3. Its planar RSW and two-dimensional exponent are not three-dimensional premises. Root separately reported its own 0–221 / 69–568 reading, including GHS193–223 and Section 2 at232–389, followed by the independent clock **00:20:54 UTC**; root did not claim the entire paper.
 - **Ancestors and new reviewer:** AF and DCT enter through the specified complete CWR proof and its historical source payments. Audit033's new review records that actor's own actual AF, DCT, EGPS, CGN and BS primary ranges in its Section 2. Those readings are not reassigned to peer032 or root, and they create no new review votes for ancestors.
 

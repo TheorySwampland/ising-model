@@ -290,7 +290,7 @@ then (19)–(20) prove, for every bounded Lipschitz \(H\),
 
 Here the nearest-neighbor spatial Markov property replaces conditioning on the full exterior by conditioning on \(\sigma_{B_N}\). The boundary is fixed; no estimate for independent random observation sets is used. For signed tests, a common nonnegative envelope can dominate the marked energies in (22).
 
-The separation into information from the FK geometry and information from revealed cluster signs is consistent with Galicza–Pete [Section 6.3, equation (6.10) and Theorem 6.3](https://arxiv.org/html/2406.09232v2#S6.SS3). The exact primary source is [archived](../input/arxiv/2406.09232v2/source/SR2.revised.tex). The quantitative Lipschitz comparison (20) and the conditional-white argument above are proved here directly.
+The separation into information from the FK geometry and information from revealed cluster signs is consistent with Galicza–Pete [Section 6.3, equation (6.10) and Theorem 6.3](https://arxiv.org/html/2406.09232v2#S6.SS3). The exact primary source is [archived](../input/arxiv/2406.09232v2/README.md). The quantitative Lipschitz comparison (20) and the conditional-white argument above are proved here directly.
 
 ## Remaining boundary estimate
 

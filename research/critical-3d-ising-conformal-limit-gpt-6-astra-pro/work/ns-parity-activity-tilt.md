@@ -380,7 +380,7 @@ E_{\bar Q_t}\!\left[
 
 ## 10. 实际读取范围、来源与审阅角色
 
-本批的 peer baseline 固定为 [82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04](https://github.com/ACACIA0047/ising-model/tree/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research)。own P17/P18 的后续采用有各自冻结稿与发布绑定；本稿没有改写它们。
+本批的 peer baseline 固定为 [82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04](https://github.com/TheorySwampland/ising-model/tree/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research)。own P17/P18 的后续采用有各自冻结稿与发布绑定；本稿没有改写它们。
 
 - peer [native-two-parity-stopping-batch14.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-two-parity-stopping-batch14.md)：本轮重读 NS1–NS13 的全部原始法/查询/padding 论证，并完整重读 §6、NS21–NS23 的 fixed-source / complete Gaussian passage。本稿有限 algebra 直接依赖 NS6；padding 依赖 NS9–NS11。多端口 NS14–NS20 的先前阅读不是新的 probability lower input。
 - own [ns-critical-transversal-obstruction.md](ns-critical-transversal-obstruction.md)：采用冻结 P18 的 Gaussian 宏观事件、同一 regular-scale 正质量及 NC17 的精确缺口。P18 author SHA-256 为 62a7614baff27f8d7ee8c04674a44c8f1245838891f9bf47053e011441442db2。

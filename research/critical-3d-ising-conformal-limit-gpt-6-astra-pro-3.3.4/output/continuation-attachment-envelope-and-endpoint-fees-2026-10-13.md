@@ -1,12 +1,12 @@
 # 附件费用的端点转移与不可达的完整费用充分条件
 
-**Unit：Ising 3.3.4；原始三维临界 Ising 非高斯共形标度极限仍为 OPEN。** 本批接在已发表的 [原立方壳批次 9d96ed43](https://github.com/ACACIA0047/ising-model/commit/9d96ed43a870704293fb940a403c5b555c98980e) 后。该批9件固定版本的全文/Git 身份和路径保护均已核验，见 [实际发布回执](publication-cubic-shell-and-annealed-cost-2026-10-13.json)。
+**Unit：Ising 3.3.4；原始三维临界 Ising 非高斯共形标度极限仍为 OPEN。** 本批接在已发表的 [原立方壳批次 9d96ed43](https://github.com/TheorySwampland/ising-model/commit/9d96ed43a870704293fb940a403c5b555c98980e) 后。该批9件固定版本的全文/Git 身份和路径保护均已核验，见 [实际发布回执](publication-cubic-shell-and-annealed-cost-2026-10-13.json)。
 
 这次选路产生两项不同结论。已证 EL 端点尾可在 Ising 3.3.1 的同一 H/IP-H 家族上改善实际附件费用的定位模量；另外，APT 提出的完整费用充分平衡，在这个固定包络家族内不能成立。后者使一条待补的充分条件明确退出当前选路，但没有给实际附件费用正下界，也没有否定其余定位结论。
 
 ## 1. 对照的原量与固定假设
 
-全部引用固定在 [07defac3](https://github.com/ACACIA0047/ising-model/tree/07defac3fa7c7f36107ebe879569ff79b66e9afe) 的 Ising 3.3.1 既有目录。该 unit 与本 unit 地位相同；采用范围按下面的定义及证明判断。
+全部引用固定在 [07defac3](https://github.com/TheorySwampland/ising-model/tree/07defac3fa7c7f36107ebe879569ff79b66e9afe) 的 Ising 3.3.1 既有目录。该 unit 与本 unit 地位相同；采用范围按下面的定义及证明判断。
 
 保持原三维临界 free 零场 Ising 协方差和完整 Gaussian：
 \[
@@ -28,7 +28,7 @@ A\lambda_RR^{-3},&|z|_\infty>R.
 \end{cases}
 \tag{2}
 \]
-这是 [IP-H](https://github.com/ACACIA0047/ising-model/blob/07defac3fa7c7f36107ebe879569ff79b66e9afe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-conditional-prefix-information.md) 明文定义的家族，亦为 IM-H。IM4 与 IM13–18 在这一家族上提供完整 Gaussian 方差比较及指数相对下包络；它们正好支付 EL 所需的齐次输入。这里没有把两条独立挑选的有利尺度列取交，也没有证明缺损趋零家族存在。
+这是 [IP-H](https://github.com/TheorySwampland/ising-model/blob/07defac3fa7c7f36107ebe879569ff79b66e9afe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-conditional-prefix-information.md) 明文定义的家族，亦为 IM-H。IM4 与 IM13–18 在这一家族上提供完整 Gaussian 方差比较及指数相对下包络；它们正好支付 EL 所需的齐次输入。这里没有把两条独立挑选的有利尺度列取交，也没有证明缺损趋零家族存在。
 
 ## 2. 旧完整费用充分条件在固定 H 族内不可达
 
@@ -39,7 +39,7 @@ V_R\le C_G R^3\lambda_R,\qquad
 \lambda_R\ge1.
 \tag{3}
 \]
-这些行和界是 [IM4](https://github.com/ACACIA0047/ising-model/blob/07defac3fa7c7f36107ebe879569ff79b66e9afe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md) 的原全 Gaussian 结论。将 (2) 代入原位点 \(z=0\)，得到方向明确的**下界**
+这些行和界是 [IM4](https://github.com/TheorySwampland/ising-model/blob/07defac3fa7c7f36107ebe879569ff79b66e9afe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md) 的原全 Gaussian 结论。将 (2) 代入原位点 \(z=0\)，得到方向明确的**下界**
 \[
 1\le A\lambda_RR^{-3/2},
 \qquad \lambda_R\ge A^{-1}R^{3/2}.
@@ -54,7 +54,7 @@ V_R\le C_G R^3\lambda_R,\qquad
 \tag{4}
 \]
 
-[APT §5](https://github.com/ACACIA0047/ising-model/blob/07defac3fa7c7f36107ebe879569ff79b66e9afe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/actual-attachment-prefix-tails-r1-scope.md) 定义
+[APT §5](https://github.com/TheorySwampland/ising-model/blob/07defac3fa7c7f36107ebe879569ff79b66e9afe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/actual-attachment-prefix-tails-r1-scope.md) 定义
 \[
 b_R^\partial=\min\{1,c_Lq_*(R)\},\qquad
 A_R^{\rm fee}=\Lambda_R\lambda_R b_R^\partial,
@@ -90,7 +90,7 @@ APT18–19 的上界不等式仍保留其效力。新判断针对的是其附加
 
 ## 3. EL 改善实际费用的定位模量
 
-令 \(\mathcal C_R(HJ;b)\) 为 [ATW](https://github.com/ACACIA0047/ising-model/blob/07defac3fa7c7f36107ebe879569ff79b66e9afe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/actual-attachment-fees-near-four-marks.md) 的原有限附件测度，\(M_H=\mathcal C_R(H;b)\le3\)。其完整物理 carrier 不能直接当成 \(\xi1_{\mathsf B}\)；使用的是 ATW6 已支付的高初始似然投影，以及低初始似然部分的确定费用上界。
+令 \(\mathcal C_R(HJ;b)\) 为 [ATW](https://github.com/TheorySwampland/ising-model/blob/07defac3fa7c7f36107ebe879569ff79b66e9afe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/actual-attachment-fees-near-four-marks.md) 的原有限附件测度，\(M_H=\mathcal C_R(H;b)\le3\)。其完整物理 carrier 不能直接当成 \(\xi1_{\mathsf B}\)；使用的是 ATW6 已支付的高初始似然投影，以及低初始似然部分的确定费用上界。
 
 EL 的直接尾在同一 (2) 家族上给
 \[

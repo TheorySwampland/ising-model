@@ -241,7 +241,7 @@ This oscillatory decay is what the fixed-noise information argument needs.
 
 For comparison, an all-z bound follows from ordinary pointwise Wick-gap
 domination and the positive-envelope source estimate in the
-[3.3.1 fourth-defect repair](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md):
+[3.3.1 fourth-defect repair](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md):
 \[
  |F_t(z)|\le\frac{\Delta_t}{24}b(z)^4e^{H_tb(z)^2/2},
 \quad

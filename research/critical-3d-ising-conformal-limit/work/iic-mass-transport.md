@@ -10,7 +10,7 @@ c(1+|z|)^{-p}\le G(z)\le C(1+|z|)^{-p},
 \tag{H}
 \]
 
-Write \(K=\beta_c\), \(\mu_{u,u}=P^{u\infty}\otimes P^{u\infty}\), and let \(W=\operatorname{supp}(n+m)\). These are two original currents; no sourceless current is added. The [end dichotomy](iic-end-dichotomy.md) proves that \(W\) has a unique infinite component \(C\), containing \(u\), with a deterministic number of ends equal to one or two. It also establishes IIC tail triviality and the constituent currents' unique one-ended infinite root components. Its inputs are the backbone and mixing results of [Panis, arXiv:2406.15243v2](https://arxiv.org/abs/2406.15243v2), available in the [archived source](../input/arxiv/2406.15243v2/source/SusceptibilityV1.tex).
+Write \(K=\beta_c\), \(\mu_{u,u}=P^{u\infty}\otimes P^{u\infty}\), and let \(W=\operatorname{supp}(n+m)\). These are two original currents; no sourceless current is added. The [end dichotomy](iic-end-dichotomy.md) proves that \(W\) has a unique infinite component \(C\), containing \(u\), with a deterministic number of ends equal to one or two. It also establishes IIC tail triviality and the constituent currents' unique one-ended infinite root components. Its inputs are the backbone and mixing results of [Panis, arXiv:2406.15243v2](https://arxiv.org/abs/2406.15243v2), available in the [archived source](../input/arxiv/2406.15243v2/README.md).
 
 The local count specification and all-measurable Palm identity used below are proved in the [original-IIC mass note](original-iic-mass.md). They pass from finite free volumes to the IIC through local identities; equality of the resulting finite measures extends from cylinders to all measurable events. This avoids passing a global connectivity probability through local weak convergence.
 

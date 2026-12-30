@@ -1,6 +1,6 @@
 # Adaptive spectral interpolation: every exponent below one third
 
-Written 2026-10-06. This note sharpens the actual critical-lattice estimates in [the annealed source proof](annealed-domain-mixing.md) and [microscopic rounding](microscopic-rounding-stability.md). Keeping the truncation scale adjustable, and retaining both source distances in the comparable case, gives the following uniform statements for the prescribed critical nearest-neighbor Ising free state on \(\mathbb Z^3\): for every fixed \(0<\kappa<1/3\),
+Written 2026-10-06. This note sharpens the actual critical-lattice estimates in [the annealed source proof](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-domain-mixing.md) and [microscopic rounding](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/microscopic-rounding-stability.md). Keeping the truncation scale adjustable, and retaining both source distances in the comparable case, gives the following uniform statements for the prescribed critical nearest-neighbor Ising free state on \(\mathbb Z^3\): for every fixed \(0<\kappa<1/3\),
 
 \[
 \left|\frac{G(x\pm e_i)}{G(x)}-1\right|
@@ -34,7 +34,7 @@ v_j=G((j,x_\perp)),\qquad w_j=f(j)+v_j.
 
 The primary source is [Aizenman–Duminil-Copin, arXiv:1912.07973v4](https://arxiv.org/html/1912.07973v4): Proposition 5.1, Eq. (5.3); Proposition 5.3, Eqs. (5.16)–(5.17); Eqs. (5.37), (5.39); and the proof around Eqs. (5.47)–(5.50). Appendix A.3 explains the positive transfer spectrum. These ingredients apply in dimension three. One may first prove the finite spectral inequalities at \(\beta<\beta_c\), then pass each fixed inequality to the critical free state. No limiting spectral density is postulated. The mass formula needed for the finite transverse tests is Eq. (5.16), not an unneeded general \(\ell^2\)-mass estimate.
 
-The earlier additive-gradient argument belongs to the read-only plain unit, [two-point-regularity.md](https://github.com/ACACIA0047/ising-model/blob/34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3/research/critical-3d-ising-conformal-limit/work/two-point-regularity.md), Git blob `feeed3f71dea7f89689c7b3020a0ed07681ef4dd`. The preceding own-unit proofs already reconstructed its reflection argument. This note changes its cutoff and the subsequent interpolation; it does not attribute the spectral representation or reflection mechanism to this unit. It also does not use the apparently reciprocal ratio printed in ADC Eq. (5.45).
+The earlier additive-gradient argument belongs to the read-only plain unit, [two-point-regularity.md](https://github.com/TheorySwampland/ising-model/blob/34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3/research/critical-3d-ising-conformal-limit/work/two-point-regularity.md), Git blob `feeed3f71dea7f89689c7b3020a0ed07681ef4dd`. The preceding own-unit proofs already reconstructed its reflection argument. This note changes its cutoff and the subsequent interpolation; it does not attribute the spectral representation or reflection mechanism to this unit. It also does not use the apparently reciprocal ratio printed in ADC Eq. (5.45).
 
 All constants below may depend on the fixed model and the explicitly fixed interpolation parameters. They are independent of sites and scales. Large-scale estimates extend to the finitely many bounded distances by positivity and the fixed-edge GKS comparison.
 
@@ -263,7 +263,7 @@ The choices in the two branches are compatible: (14) works for every fixed \(K\)
 
 ## 6. Larger windows in the exact source coupling
 
-The source-cluster exchange and root-record identities proved in [the annealed note](annealed-domain-mixing.md) and [the annulus audit](panis-annulus-rate-audit.md) can now use any \(\kappa<1/3\). For a finite root set \(S\) at distance at least \(m\) from both sources,
+The source-cluster exchange and root-record identities proved in [the annealed note](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-domain-mixing.md) and [the annulus audit](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/panis-annulus-rate-audit.md) can now use any \(\kappa<1/3\). For a finite root set \(S\) at distance at least \(m\) from both sources,
 
 \[
 \left\|\mathcal L_{\mu^{st}}(\mathcal R_S)
@@ -310,4 +310,4 @@ Here \(m\) is the distance from the deterministic boundary to \(s,t\). The new p
 
 No sequence of normalized fields, regular variation, pure-power normalization, non-Gaussian lower bound, or emergent rotational invariance is constructed here. The primary two-sided critical bounds and reflection comparisons still allow scale dependence. The gradient bound controls microscopic transport over a strictly submacroscopic budget. Dividing it by the mesh does not give a bounded first derivative, and summing absolute errors over a macroscopic path remains insufficient.
 
-Weak summation by parts may identify derivatives without such pointwise rates, as already explained in [the first-order gap](first-order-conformal-gap.md). The missing actual-model input is still the signed cancellation in the special-conformal direction. The present improvement gives a substantially larger rigorous mesoscopic window for the source comparison while preserving that distinction.
+Weak summation by parts may identify derivatives without such pointwise rates, as already explained in [the first-order gap](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/first-order-conformal-gap.md). The missing actual-model input is still the signed cancellation in the special-conformal direction. The present improvement gives a substantially larger rigorous mesoscopic window for the source comparison while preserving that distinction.

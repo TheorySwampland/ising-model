@@ -454,7 +454,7 @@ The numerical Laplace and rare-event deductions above are written
 out rather than inferred by coefficient comparison.
 
 The direct peer source is
-[SP at 63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
+[SP at 63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
 whole-file Git blob eb56daf5ed8006712e83bbf71421c4c724e27535.
 The author newly read its entire 677 lines in separate complete
 ranges 475--677, 1--280 and 281--474. Its own credited HC proper

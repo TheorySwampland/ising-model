@@ -1,10 +1,10 @@
 # Batch 41: uniform mixed cavity response
 
-Unit: Ising 3.3.6. Author: Lacia. Date: 2026-10-13. **Complete author-checked candidate; independent nonauthor review pending. Original target OPEN.** This batch publishes the previously delivered local candidate with its review boundary unchanged. Its original formation pin is 1b726e87feb0cf8c3c62e7b1fb2874d9e1ce5d7b; current source and replay scope are in [the intake](../input/batch41-intake.md).
+Unit: Ising 3.3.6. Author: Lacia. Date: 2026-10-13. **Complete author-checked candidate; independent nonauthor review pending. Original target OPEN.** This batch publishes the previously delivered local candidate with its review boundary unchanged. Its original formation pin is 1b726e87feb0cf8c3c62e7b1fb2874d9e1ce5d7b; current source and replay scope are in [the intake](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch41-intake.md).
 
 ## Result
 
-The [complete proof MC1-22](../work/batch41-mixed-cavity-response.md) derives the nonnegative-source fourth-cumulant Holder inequality from fixed-pair positive-semidefinite slices of the DSS arbitrary-field covariance theorem. It then derives a marked positive Stieltjes representation for different detector and field sources M,T:
+The [complete proof MC1-22](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch41-mixed-cavity-response.md) derives the nonnegative-source fourth-cumulant Holder inequality from fixed-pair positive-semidefinite slices of the DSS arbitrary-field covariance theorem. It then derives a marked positive Stieltjes representation for different detector and field sources M,T:
 
 \[
  m(t)=\frac{\langle M e^{tT}\rangle}{\langle e^{tT}\rangle}
@@ -34,7 +34,7 @@ The pure exponent/amplitude, full-mesh uniqueness, non-Gaussian field constructi
 
 ## Verification and publication
 
-The [unchanged checker](../check/batch41_mixed_cavity_check.py) was replayed locally. Its full output is byte-identical to the previous local packet. The [compact result](../check/batch41-mixed-cavity-check.json) records 1,536 exact Holder comparisons, 900 exact slice minors and 84 exact Hankel minors, plus the original-normalizer deleted cube and signed-source boundary. All finite-field numeric checks are diagnostics; no numerical evidence is promoted to a scaling theorem.
+The [unchanged checker](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/batch41_mixed_cavity_check.py) was replayed locally. Its full output is byte-identical to the previous local packet. The [compact result](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/batch41-mixed-cavity-check.json) records 1,536 exact Holder comparisons, 900 exact slice minors and 84 exact Hankel minors, plus the original-normalizer deleted cube and signed-source boundary. All finite-field numeric checks are diagnostics; no numerical evidence is promoted to a scaling theorem.
 
 The only proof edit relative to the delivered candidate repairs the broken finite-set TeX subscript in MC19; publication-status prose is updated. The summary replaces the long numeric JSON, and the source ledger is condensed while retaining operative dependencies and the original/current reading distinction. No independent review is asserted.
 

@@ -1,6 +1,6 @@
 # Uniform mass truncation and density cost for the actual terminal-pool response
 
-Ising 3.3.3; MGC-v1 author candidate, 2026-10-12 UTC. Current new-proof author: /root. This manuscript follows the original [derivation record](derivation-notes.md), begun after the actual clock reading 02:25:20 UTC. It supplies an explicit uniform response-tail estimate and a conditional-product refinement of the already established unscaled pool estimate. It is not an independent review of its sources, and has no complete nonauthor review yet.
+Ising 3.3.3; MGC-v1 author candidate, 2026-10-12 UTC. Current new-proof author: /root. This manuscript follows the original derivation record, begun after the actual clock reading 02:25:20 UTC. It supplies an explicit uniform response-tail estimate and a conditional-product refinement of the already established unscaled pool estimate. It is not an independent review of its sources, and has no complete nonauthor review yet.
 
 At this manuscript's formation, MCE has a complete nonauthor review and actual author acceptance. PPD-v1 has been read in full by root and is undergoing its own complete nonauthor review; its source status remains explicit. The Ising applications below use precisely stated PPD inputs, whose separate disposition must be retained when this candidate is adopted. No PPD or MCE frozen source is changed. Selected-spin's separate actual fixed-mass response research is not an input to this proof.
 
@@ -21,7 +21,7 @@ The original probability \(\mathbf P_R\) samples the ordered generating pair and
  \pi_R(a,b)=w_R(a)w_R(b)G(a,b)/V_R.
  \tag{MGC2}
 \]
-The currents have their original generating source \(a\triangle b\) and second vacuum source. Coincident physical marks remain marked. Run the unchanged nominal NS exploration with its stipulated proper history and its actual ordinary completion. The pool \(E\), entire integer record \(\beta\), and complete current \(N=n_1+n_2\) are the original ones. All original positive queried counts remain in \(N\). The physical kernel is \(K_{\mathbb Z^3}(N)\), with its fair component colors and original augmentation, as in [SSG](sources/SSG-main.md) and [PPD](sources/PPD-main.md); it is not the fresh residual-graph kernel.
+The currents have their original generating source \(a\triangle b\) and second vacuum source. Coincident physical marks remain marked. Run the unchanged nominal NS exploration with its stipulated proper history and its actual ordinary completion. The pool \(E\), entire integer record \(\beta\), and complete current \(N=n_1+n_2\) are the original ones. All original positive queried counts remain in \(N\). The physical kernel is \(K_{\mathbb Z^3}(N)\), with its fair component colors and original augmentation, as in SSG and PPD; it is not the fresh residual-graph kernel.
 
 Let \(E_N\) integrate that physical kernel given all pre-color information. Set
 \[
@@ -35,7 +35,7 @@ The sum includes isolated raw components. A legal source \(0\le v_\beta\le w_R1_
 
 All expectations below are under the original probability, unless an actual physical/channel expectation is written. A nonnegative pre-color density \(j_R\) defines the unnormalized finite measure \(d\mathfrak F_R=j_R\,d\mathbf P_R\), then extended by the same physical kernel and Gaussian channel. It may depend on the complete integer current. Write \(m_R=E j_R\). No density is divided by \(m_R\) in the estimates. The bounded branch assumes \(0\le j_R\le B\); growth and \(L^q\) variants will state their own hypotheses.
 
-The already proved [MCE19–21](sources/MCE-main.md) give
+The already proved MCE19–21 give
 \[
  E e^{Y/8}\le1+\sqrt3<3,\qquad E e^{X/4}\le3.
  \tag{MGC4}
@@ -48,7 +48,7 @@ The precise PPD inputs needed here are
  0\le\mathcal T_N(w,v)\le W_E^2 A_N .
  \tag{MGC5}
 \]
-PPD12 and PPD19 prove them on this original probability. PPD19 is obtained by original parity-conditioned genuine queried padding and the old fixed-source [GM6 identity](sources/GM-main.md), before any IIC or moving-root limit. It does not import the moments of a different root law. Its nonnegative mixed-moment statement is under the actual \(K_G\) kernel.
+PPD12 and PPD19 prove them on this original probability. PPD19 is obtained by original parity-conditioned genuine queried padding and the old fixed-source GM6 identity, before any IIC or moving-root limit. It does not import the moments of a different root law. Its nonnegative mixed-moment statement is under the actual \(K_G\) kernel.
 
 For the unscaled refinement, retain the **unselected** coarse field
 \(\mathscr H_{\rm par}=\sigma(\bar\beta,c,d)\), without integer amplitudes, additional selection data, colors, or outputs. The pointwise conditional bound is
@@ -57,7 +57,7 @@ For the unscaled refinement, retain the **unselected** coarse field
  \bar X=E[X\mid\mathscr H_{\rm par}].
  \tag{MGC6}
 \]
-This is PPD5, not a pointwise bound by the realized \(X\). Its [SP source](sources/SP-main.md) supplies independent double-even padding only at the specified original parity conditioning. Neither \(j_R\) nor the richer observer record is added to that conditioning.
+This is PPD5, not a pointwise bound by the realized \(X\). Its SP source supplies independent double-even padding only at the specified original parity conditioning. Neither \(j_R\) nor the richer observer record is added to that conditioning.
 
 ## 2. A uniform tail lemma with no independence assumption
 
@@ -159,7 +159,7 @@ Keep the same two original Gaussian outputs on \(E\),
 \]
 The channel noises \(Z_z^i\) in this display are distinct from the pool mass \(Z\) in MGC5. On a zero-weight pool put \(\widetilde S_i=0\), so \(F_{t,L}=1/2\) and its centered product is zero. On a nonempty pool the coefficient vector has norm one. The observer uses only \((\beta,Y_E^1,Y_E^2)\); latent currents, component signs, augmentation and outside outputs are not added. The statistic changes no observation intensity.
 
-[PPD26–27](sources/PPD-main.md) establish \(F_{t,L}\in[0,1]\), its fixed-record Gaussian Lipschitz bound \(t/\sqrt2\), and
+PPD26–27 establish \(F_{t,L}\in[0,1]\), its fixed-record Gaussian Lipschitz bound \(t/\sqrt2\), and
 \[
  \mathfrak r_{t,L}:=2\int U F_{t,L}\,d\mathfrak F_R
  \ge e^{-t^2}t^2\alpha_R\mathcal J_{R,L}
@@ -244,7 +244,7 @@ Here \(B_R<\infty\) in the first branch and \(B_q(R)=\|j_R\|_{L^q(\mathbf P_R)}<
 
 If \(d_R=0\), \(X=0\) a.s., hence \(\bar X=0\), \(Z_E=0\), and the quantities in MGC25 are zero. If \(d_R>1\), MCE's finite exponential-moment bounds still control each fixed mixed moment, without using the logarithmic formula.
 
-The separately proved [MPC all-real estimate](sources/MPC-main.md), \(d_R\le C R^{-1/3}\), now gives for all sufficiently large **real** \(R\),
+The separately proved MPC all-real estimate, \(d_R\le C R^{-1/3}\), now gives for all sufficiently large **real** \(R\),
 \[
  \kappa_R(v)\le C_pB_R R^{-1/3}\log R,\qquad
  \kappa_R(v)\le C_{p,q}B_q(R)

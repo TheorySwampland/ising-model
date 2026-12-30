@@ -43,7 +43,7 @@ L_J=E[(m-1)Z_iZ_jZ_kZ_l]
 \tag{TD3}
 \]
 
-This is the exact cumulant subtraction, not a difference of separately bounded moments. Repeated-index contributions have a separate [complete bound](source-cumulant-repeated-indices.md); the argument below treats all formal positions at once.
+This is the exact cumulant subtraction, not a difference of separately bounded moments. Repeated-index contributions have a separate [complete bound](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/source-cumulant-repeated-indices.md); the argument below treats all formal positions at once.
 
 Define
 
@@ -189,11 +189,11 @@ D_XU_4(i,j,k,l)\le0
 \tag{TD13}
 \]
 
-The six-spin sign theorem for arbitrary labels implies S6 by multilinearity and nonnegative w. This input has now been supplied by the [complete Sylvester 1975 primary-proof intake](../msg/shlosman-ursell-sign-intake.md), SI1–SI13, and its [full nonparticipant review](../msg/sixth-ursell-sign-independent-review.md). The adopted proof is the non-strict sixth-order part of Sylvester's Theorem 3.1, with direct repeated-label and fixed critical/summable-source passages. The inaccessible Shlosman proof and the CJN monotonicity proof are not premises. Consequently S6 is a verified classical input in the stated Ising setup, so (TD17) and (TD20) are unconditional there. The displayed S6 labels are retained to show precisely which deduction uses that input.
+The six-spin sign theorem for arbitrary labels implies S6 by multilinearity and nonnegative w. This input has now been supplied by the [complete Sylvester 1975 primary-proof intake](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/shlosman-ursell-sign-intake.md), SI1–SI13, and its [full nonparticipant review](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/sixth-ursell-sign-independent-review.md). The adopted proof is the non-strict sixth-order part of Sylvester's Theorem 3.1, with direct repeated-label and fixed critical/summable-source passages. The inaccessible Shlosman proof and the CJN monotonicity proof are not premises. Consequently S6 is a verified classical input in the stated Ising setup, so (TD17) and (TD20) are unconditional there. The displayed S6 labels are retained to show precisely which deduction uses that input.
 
 The bondwise fourth-Ursell monotonicity statement, if established for all nonnegative pair couplings, implies M4 by the expansion of X squared in (TD5). These implications have different proof requirements. S6 alone does not state the sign of \(D_XU_4\).
 
-The fixed primary Camia–Jiang–Newman source states the required bondwise monotonicity, but its supplied proof is currently blocked for intake by the [external audit](../msg/source-cumulant-thermal-decomposition-review.md) and the [coordinator's independent review](../msg/cjn-proposition2-independent-review.md). The exact example refutes its auxiliary Proposition 2(43), not the main monotonicity theorem. After the unit independently reconstructed it, the same example was found in Borgnia, Chung and Shapiro, [arXiv:2609.25348v1](https://arxiv.org/html/2609.25348v1), Appendix A, equations (A.1)–(A.3); that source is credited with the prior result. This manuscript therefore does not claim M4 as proved. The [separate direct derivative attempt](fourth-ursell-derivative-attempt.md) proves it for repeated observation labels by GKS and records the remaining normalized-current comparison for four distinct observations.
+The fixed primary Camia–Jiang–Newman source states the required bondwise monotonicity, but its supplied proof is currently blocked for intake by the [external audit](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/source-cumulant-thermal-decomposition-review.md) and the [coordinator's independent review](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/cjn-proposition2-independent-review.md). The exact example refutes its auxiliary Proposition 2(43), not the main monotonicity theorem. After the unit independently reconstructed it, the same example was found in Borgnia, Chung and Shapiro, [arXiv:2609.25348v1](https://arxiv.org/html/2609.25348v1), Appendix A, equations (A.1)–(A.3); that source is credited with the prior result. This manuscript therefore does not claim M4 as proved. The [separate direct derivative attempt](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fourth-ursell-derivative-attempt.md) proves it for repeated observation labels by GKS and records the remaining normalized-current comparison for four distinct observations.
 
 ## 5. Source legs in the single-spin sixth cumulant
 
@@ -282,7 +282,7 @@ The sharper maximum bound is legitimate because both terms have known signs. Add
 \tag{TD18}
 \]
 
-The [reviewed Gaussian hierarchy](connected-observation-hierarchy.md), CH14, supplies
+The reviewed Gaussian hierarchy, CH14, supplies
 \(V_m''''(0)\le\|L\|_{\rm HS}^2+192A\).
 It therefore gives the further conditional consequence
 
@@ -332,7 +332,7 @@ For a fixed nonnegative summable source, truncate w in finite sets. The spin sum
 
 ## 9. Evidence and next gap
 
-The coordinator and query contributor obtained the allocation thermal decomposition, the chain counting and the conditional constants independently before comparing their derivations. This is development agreement. The generic single-spin product-cumulant identity and the auxiliary-lemma counterexample have the prior sources credited above; the unit's new contribution is their explicit separation and application to the original allocation source tensor and its Hilbert–Schmidt budgets. The endpoint contributor, who did not participate in that development, completed the [full nonparticipant review](../msg/thermal-decomposition-manuscript-review.md) of TD1–TD19 and the subsequent targeted review of TD20. Both passed without mathematical changes. The earlier source-proof audit is a different task and is not counted as that manuscript review.
+The coordinator and query contributor obtained the allocation thermal decomposition, the chain counting and the conditional constants independently before comparing their derivations. This is development agreement. The generic single-spin product-cumulant identity and the auxiliary-lemma counterexample have the prior sources credited above; the unit's new contribution is their explicit separation and application to the original allocation source tensor and its Hilbert–Schmidt budgets. The endpoint contributor, who did not participate in that development, completed the [full nonparticipant review](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/thermal-decomposition-manuscript-review.md) of TD1–TD19 and the subsequent targeted review of TD20. Both passed without mathematical changes. The earlier source-proof audit is a different task and is not counted as that manuscript review.
 
 The initial mathematical freeze was d1ee7f63eb1825b843b08b45e81e391674b7e0e337e9c280942874024205a0e7; the priority-corrected version was 9f6560df5c9b639c659c380c285bc7e31b11bfd625818e9c66a0c3617478f9a6. The separate TD20 mathematical extension froze at b819ccc936c528a07d0b6a50d546451c3caffeeb92c1da50c10658f7ce2dc7db. The subsequent source-status update supplies the already isolated S6 premise from the separately reviewed classical proof and changes no equation or tensor argument. The primary intake's canonical SHA-256 is cc513f95c1aa277bbff661b18afa5faf133e95337eb120a6fe42234b33cd861f.
 

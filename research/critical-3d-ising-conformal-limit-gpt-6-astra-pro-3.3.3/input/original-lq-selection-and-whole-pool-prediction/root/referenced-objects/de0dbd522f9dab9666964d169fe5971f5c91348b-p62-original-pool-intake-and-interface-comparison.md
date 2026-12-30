@@ -10,10 +10,10 @@ A fresh main-ref GET returned **f96c15b9c16dc8977d615bac62d3fb0828b71c5e**. The 
 
 | Actual P62 object, all read in full | Bytes / LF | Git blob at fixed main |
 | --- | ---: | --- |
-| [Main: original-pool-optimal-prediction.md](sources/p62-main.md) | 20,508 / 322 | 828f922f3aacaa38292a28295ac14edf203b1d8d |
-| [Complete independent review](sources/p62-review.md) | 28,943 / 284 | 9cfac670504138f0aa267241e5ff919c0f870188 |
-| [Source and contribution record](sources/p62-source-record.json) | 11,144 / 157 | ad43a6f419e894856b8c181fcaf3232f5abb540a |
-| [Subsequent P62 report](sources/p62-report.md) | 8,005 / 99 | 3df362f723f064c7950f24271f4b61110005841e |
+| Main: original-pool-optimal-prediction.md | 20,508 / 322 | 828f922f3aacaa38292a28295ac14edf203b1d8d |
+| Complete independent review | 28,943 / 284 | 9cfac670504138f0aa267241e5ff919c0f870188 |
+| Source and contribution record | 11,144 / 157 | ad43a6f419e894856b8c181fcaf3232f5abb540a |
+| Subsequent P62 report | 8,005 / 99 | 3df362f723f064c7950f24271f4b61110005841e |
 
 Each of these four current returned blobs equals the corresponding added leaf in the actual a8c380 commit response. The main and source record also exactly match the two subjects identified in the complete review. No candidate-to-review mathematical delta is being inferred from a filename.
 
@@ -21,7 +21,7 @@ The peer proof authors are its Lacia /root and /root/peer_audit_b; /root/peer_au
 
 The current peer ENTRY was read only through LF38. It identifies a later P63 selected-physical anti-concentration manuscript, adoption record and review. Their bodies were not opened here; the ENTRY's all-site versus pool distinction is navigation/status contact, not adoption of SAC formulas. No P63 result is needed for the conclusions below. The optional calibration is known only through the complete P62 report and review: its program and output were not run or used as mathematical evidence.
 
-The exact full source scope, old personal-reading reuse, primary contact, and display recoveries are separately recorded in [the reading ledger](source-reading-and-role-ledger.md) and [the execution record](execution-and-contact.md).
+The exact full source scope, old personal-reading reuse, primary contact, and display recoveries are separately recorded in the reading ledger and the execution record.
 
 ## 2. One original probability and one actual observer
 
@@ -193,9 +193,9 @@ This is a useful paid selection-transfer interface. Its direction preserves a se
 
 | Contract | Original law and information | What is controlled | Restriction that remains |
 | --- | --- | --- | --- |
-| [QPF-v1](sources/qpf-main.md), QPF16,22,24–33 | Same original \(P,K_G,j,\beta,Y_E^1,Y_E^2\); its raw-\(q\) scan is analytic extra information | Nonnegative feedback plus terminal-pair decomposition of \(\mathcal J\), original-law tail payment and response-relative localization | No positive weighted response supplied. The \(q\)-cutoffs and response-tilted laws are not the original observer or original selected law. |
-| [PGR-v1](sources/pgr-main.md), PGR13,19–25 | Same original priors, true counts and \(K_G\); a positive answered path gives a \(\beta\)-measurable block inside the actual pool | Explicit actual \(\mathcal J\) and nonlinear pool-energy lower bounds | With fixed \(m_0,B_0\), bounds of order \((V_R\lambda_R^{2/3})^{-1}\) and \(\alpha_R^2/V_R^2\) decay; no fixed liminf floor. |
-| [ACW-v1](sources/acw-main.md), ACW9,21–27 | Same unselected original \(P,K_G\) and Gaussian profile; genuine attachment density \(j_F\) may be unbounded | The complete unit-noise coefficient \(\mathcal J\), via \(L^q\) density and original attachment-cost norms | Not an optimal-energy upper. Higher pool moments are paid only on the specified \(E_\eta\) family; cost, actual cap and normalized masses remain. |
+| [QPF-v1](../../../original-pool-collisions-and-two-surviving-responses/preparation/sources/qpf-main.md), QPF16,22,24–33 | Same original \(P,K_G,j,\beta,Y_E^1,Y_E^2\); its raw-\(q\) scan is analytic extra information | Nonnegative feedback plus terminal-pair decomposition of \(\mathcal J\), original-law tail payment and response-relative localization | No positive weighted response supplied. The \(q\)-cutoffs and response-tilted laws are not the original observer or original selected law. |
+| PGR-v1, PGR13,19–25 | Same original priors, true counts and \(K_G\); a positive answered path gives a \(\beta\)-measurable block inside the actual pool | Explicit actual \(\mathcal J\) and nonlinear pool-energy lower bounds | With fixed \(m_0,B_0\), bounds of order \((V_R\lambda_R^{2/3})^{-1}\) and \(\alpha_R^2/V_R^2\) decay; no fixed liminf floor. |
+| ACW-v1, ACW9,21–27 | Same unselected original \(P,K_G\) and Gaussian profile; genuine attachment density \(j_F\) may be unbounded | The complete unit-noise coefficient \(\mathcal J\), via \(L^q\) density and original attachment-cost norms | Not an optimal-energy upper. Higher pool moments are paid only on the specified \(E_\eta\) family; cost, actual cap and normalized masses remain. |
 | P62/OPP6–7 | Same actual bounded-density original pool observer | Entire optimal nonlinear energy | Requires pointwise \(j\le B\), the exact pool norm, and the stated joint \(s,\alpha,B,m\) balances. No positive response. |
 | P62/OPP23–26 | The two particular full-mark observable whole-\(\chi\)/minimum-hit densities on the same original family | Entire unscaled optimal-energy difference | Observable-density cancellation and the actual \(\epsilon,m_\chi,m_{\min},\alpha\) costs are essential. |
 

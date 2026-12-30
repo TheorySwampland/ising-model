@@ -226,7 +226,7 @@ For finite \(w\geq0\), write \(F_y=(G_0w)_y\) and \(V_0=w^TG_0w\). Multiplicatio
  \tag{F15}
 \]
 
-This is a positive-source contraction, not a positive-semidefinite matrix comparison for arbitrary signed weights. Its nonnegative-field specialization overlaps the known pinned-GHS mechanism; see the fully read [unit 3.3.1 note](https://github.com/ACACIA0047/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/pinned-ghs-macroscopic-defect.md), Git blob `1f87808f431124106d803016a70bf63693fd09af`. No general-new-inequality claim is made.
+This is a positive-source contraction, not a positive-semidefinite matrix comparison for arbitrary signed weights. Its nonnegative-field specialization overlaps the known pinned-GHS mechanism; see the fully read [unit 3.3.1 note](https://github.com/TheorySwampland/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/pinned-ghs-macroscopic-defect.md), Git blob `1f87808f431124106d803016a70bf63693fd09af`. No general-new-inequality claim is made.
 
 Suppose an original outer Ising measure \(\mu\) is conditioned on the exterior of a finite region \(A\) containing the support of \(w\). Let \(\mathcal F_{A^c}\) be that exterior sigma algebra, \(T=\mathbb E_\mu[M\mid\mathcal F_{A^c}]\), and \(m_y(\eta)\) the conditional local means. Conditional fields on \(A\) may have mixed signs, so (F15) applies with the **free zero-field covariance on \(A\)**, denoted \(G_A^0\). The law of total variance gives
 

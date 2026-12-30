@@ -413,8 +413,8 @@ Other units were read-only and treated as equal research contributions.
 
 | Peer artifact | Bytes | SHA-256 | Git blob |
 | --- | ---: | --- | --- |
-| [RV proof](https://github.com/ACACIA0047/ising-model/blob/2b63a3ed6ada2947a7ee7d42574695effad34a52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-radial-matched-source.md) | 25,268 | `7f51892ad35a12c0f5d049bd3f464e581685bda6631ed84fc2ba8ce63e4653ba` | `c0194526e0feceec0cac4fb0a776c270b2138109` |
-| [RV review](https://github.com/ACACIA0047/ising-model/blob/2b63a3ed6ada2947a7ee7d42574695effad34a52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch15-radial-matched-source-review.md) | 26,314 | `965ba39d4e8682f51f6a845d8fc3df013b5f5ffc1f4cac213006b8588cbfed4a` | `87d94066130f7b0e7ce38563c05bf8422ab6d596` |
+| [RV proof](https://github.com/TheorySwampland/ising-model/blob/2b63a3ed6ada2947a7ee7d42574695effad34a52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-radial-matched-source.md) | 25,268 | `7f51892ad35a12c0f5d049bd3f464e581685bda6631ed84fc2ba8ce63e4653ba` | `c0194526e0feceec0cac4fb0a776c270b2138109` |
+| [RV review](https://github.com/TheorySwampland/ising-model/blob/2b63a3ed6ada2947a7ee7d42574695effad34a52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch15-radial-matched-source-review.md) | 26,314 | `965ba39d4e8682f51f6a845d8fc3df013b5f5ffc1f4cac213006b8588cbfed4a` | `87d94066130f7b0e7ce38563c05bf8422ab6d596` |
 
 The recomputed Git blobs agree with the connector's blob identities. A
 scratch intake record preserves those exact returned UTF-8 texts and

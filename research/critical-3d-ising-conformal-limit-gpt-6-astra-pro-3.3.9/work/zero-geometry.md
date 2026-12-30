@@ -189,8 +189,8 @@ No estimate proving the required difference positive at the variance field in gr
 
 Equal-status Ising 3.3.7 has already proved the relevant actual finite-model counterexample in:
 
-- [mean-field-cancellation.md](https://github.com/ACACIA0047/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/mean-field-cancellation.md), blob `e31e8b8ca5eae064d11e44ce64a80f9ff09e2184`;
-- [cluster-stein.md](https://github.com/ACACIA0047/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-stein.md), blob `7719d98be73535d7c7c001197adbba883947cdf3`.
+- [mean-field-cancellation.md](https://github.com/TheorySwampland/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/mean-field-cancellation.md), blob `e31e8b8ca5eae064d11e44ce64a80f9ff09e2184`;
+- [cluster-stein.md](https://github.com/TheorySwampland/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/cluster-stein.md), blob `7719d98be73535d7c7c001197adbba883947cdf3`.
 
 Both complete texts were read. The family and finite Gaussian/FK compensation are adopted and credited, not claimed as a new mechanism of this unit. The independent rediscovery was stopped on finding the exact same window. The alternative derivation below verifies the finite asymptotic conclusion and its implication for complex zeros. The peer's zero-bias endpoint comparison, heat-bath construction and infinite-volume FK completion are not premises here.
 
@@ -330,7 +330,7 @@ The first pair of positive zeros approaches a double zero of the limiting functi
 
 Zeros in the source weights are not essential to this calibration. Give each interior site the positive weight \(\ell^{-2}\). The added raw source is bounded by \(\ell^{-1}\), so variance, fourth moment and normalized entire functions converge to the same limits on every compact set. Rouché's theorem near \(\pi/\sqrt2\), together with the zero-free smaller disks of the limit and the ordinary positive-source Lee–Yang property, gives the same first-zero limit. On every fixed real compact interval the negative depth tends to zero. This is still not a fixed smooth cubic source, and makes no assertion about such a family.
 
-The simplicity statement for actual connected finite sources is already stronger in the baseline [local-lee-yang-response.md](https://github.com/ACACIA0047/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit/work/local-lee-yang-response.md), blob `bc0b49c9bae37464bab9ce40a2b45bfe0979f885`. That complete proof was read and its edge algebra checked. Its positive slope and spacing constants depend on a walk visiting the source support and can deteriorate with that support. The calibration above tests exactly this missing uniformity; it does not claim a new simplicity theorem.
+The simplicity statement for actual connected finite sources is already stronger in the baseline [local-lee-yang-response.md](https://github.com/TheorySwampland/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit/work/local-lee-yang-response.md), blob `bc0b49c9bae37464bab9ce40a2b45bfe0979f885`. That complete proof was read and its edge algebra checked. Its positive slope and spacing constants depend on a walk visiting the source support and can deteriorate with that support. The calibration above tests exactly this missing uniformity; it does not claim a new simplicity theorem.
 
 ## 7. Source audit and next usable estimate
 

@@ -516,7 +516,7 @@ cocycle 中还精确望远镜相消。由此排除了一个具体干扰项：
 
 本批开始完整重读仓库规则及本 unit 的 ENTRY、完整题面和输入说明。
 远端接续固定在提交
-[96ba762](https://github.com/ACACIA0047/ising-model/commit/96ba7624f113684ccb593facf70e3261f019304d)；
+[96ba762](https://github.com/TheorySwampland/ising-model/commit/96ba7624f113684ccb593facf70e3261f019304d)；
 完整非截断树含 9,722 项。与上批回执相比的 486 个非树变更路径
 全部在本 unit 之外。本批不修改其他 unit；发布时另以实际最新父树
 保留这些及之后的并发成果。

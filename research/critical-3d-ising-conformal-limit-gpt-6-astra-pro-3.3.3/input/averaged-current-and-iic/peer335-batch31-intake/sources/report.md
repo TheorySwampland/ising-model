@@ -4,11 +4,11 @@ Ising 3.3.5，2026-10-09 UTC。报告作者：root。本报告已完成正文采
 
 **本批推进。** 将有限 Ising 模型的复解析控制从物理坐标的加权求和区域推进到欧氏虚部管，得到无观测数的方向／算子界；将实际后验四阶张量平方写成由初始能量精确归一化的根对平均，支付两个明确的逐根接口，并证明一个中间 Jensen 支付不能仅靠所给分量质量矩上界完成。完整原题仍为 **OPEN**。本批没有得到原三维尺度一致的相对四阶预算，也没有将有限图结果当作无限非局部分量律的构造。
 
-完整正文与审稿分别见 [ET 主稿](../work/euclidean-tube-source-bounds.md)、[ET 独审](../work/review-euclidean-tube-source-bounds.md)、[RP 主稿](../work/root-pair-posterior-budget.md)、[RP 独审](../work/review-root-pair-posterior-budget.md)。[来源记录](../input/batch31-source.json)保留原始冻结身份、实际阅读范围、同行比较及上一批真实发布收据；[报告独审](../work/review-batch-31.md)与[绑定审计](../input/batch31-source-binding-audit.json)构成后续无环验证。
+完整正文与审稿分别见 [ET 主稿](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/euclidean-tube-source-bounds.md)、[ET 独审](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-euclidean-tube-source-bounds.md)、[RP 主稿](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/root-pair-posterior-budget.md)、[RP 独审](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-root-pair-posterior-budget.md)。来源记录保留原始冻结身份、实际阅读范围、同行比较及上一批真实发布收据；[报告独审](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-batch-31.md)与[绑定审计](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch31-source-binding-audit.json)构成后续无环验证。
 
 ## 1. 原始目标和已完成发布的基线
 
-[原始题面](../input/problem.md)要求同一个三维临界自由态存在固定 \(\Delta_\sigma\in(1/2,1)\)、固定 \(c>0\)，使
+原始题面要求同一个三维临界自由态存在固定 \(\Delta_\sigma\in(1/2,1)\)、固定 \(c>0\)，使
 \[
 \Phi_a(f)=c\,a^{3-\Delta_\sigma}\sum_x\sigma_x f(ax)
 \]

@@ -148,10 +148,10 @@ The local inequalities pass at fixed physical source, finite deleted prefix and 
 
 The unchanged own sources are:
 
-- [IH](ns-predictable-prefix-information.md), blob 20a46f1520944cf769ff1b7f05be05c2660df841: proper original stopped finite source measure, its UI density and actual Bernoulli information identity.
-- [KS](killed-source-critical-passage.md), blob 4a6364627a0be2342d4c55373f211c8c0470926e: fixed-source critical passage on the actual original record.
-- [TP](ns-rare-answer-tail-information.md), blob 78ffedfca7b07a3f1cd54fd532e886618cd248ae: the convex tangent potential and its proper-UI payment. Its whole P32 proof and independent review remain at their original scope. TB1–9 explicitly reconstruct the particular source criterion and extend the potential application to the whole T without borrowing a CR guard.
-- [CR](ns-likelihood-crossing-information.md), blob 1d0474096ce27079b33dad2f3cb36385c39ef168, and [HC](ns-high-covariance-target-information.md), blob 51892ecb052aeeb4425f578de005673434b52054: only the original same-family observation, exact nonnegative core/tail allocation and HC29 complement for TB10–12. The initial mass n_A and all original normalization conventions are preserved.
+- IH, blob 20a46f1520944cf769ff1b7f05be05c2660df841: proper original stopped finite source measure, its UI density and actual Bernoulli information identity.
+- [KS](../../../../../minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md), blob 4a6364627a0be2342d4c55373f211c8c0470926e: fixed-source critical passage on the actual original record.
+- TP, blob 78ffedfca7b07a3f1cd54fd532e886618cd248ae: the convex tangent potential and its proper-UI payment. Its whole P32 proof and independent review remain at their original scope. TB1–9 explicitly reconstruct the particular source criterion and extend the potential application to the whole T without borrowing a CR guard.
+- CR, blob 1d0474096ce27079b33dad2f3cb36385c39ef168, and HC, blob 51892ecb052aeeb4425f578de005673434b52054: only the original same-family observation, exact nonnegative core/tail allocation and HC29 complement for TB10–12. The initial mass n_A and all original normalization conventions are preserved.
 
 All these inputs are the published bytes at P33 receipt 2b2f02e2ebb0c7ef913926a6fa0612bdb2e4d53d. Generic finite GKS and edge monotonicity are the same adopted Ising inputs; the proof does not invoke an uninspected source-conditioned theorem, current-policy transfer or fresh primary result. Native authored/read the complete TP v2 previously and freshly located its potential discussion for the calculation; root previously authored/read the complete TP/HC/CR interfaces and read the entire 106-LF calculation. Their actual historical versus fresh source scopes are not relabelled as new independent or whole-primary audits.
 

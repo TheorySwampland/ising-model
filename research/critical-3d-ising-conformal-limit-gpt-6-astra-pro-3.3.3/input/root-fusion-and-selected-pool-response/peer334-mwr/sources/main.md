@@ -359,6 +359,6 @@ P58's v2 review corrects inaccurate v1 reviewer descriptions of the auxiliary un
 
 No mathematical program, finite-model enumeration, simulation or formal checker was executed. The only programs used were self-written text/JSON/hash metadata operations, with Python run through uv. No received helper, Git CLI, repository mutation, ref update or external communication was performed by this author. Only new local candidate files were created for root integration. No independent review of this candidate has yet been issued.
 
-[AEV]: https://github.com/ACACIA0047/ising-model/blob/e7ac6a699f3cf6bf3d5c5ded392327cae8baad10/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/physical-unread-edge-activation-budget.md
-[CK4–9]: https://github.com/ACACIA0047/ising-model/blob/8cf43680076945bcad620cf42f4b7826650024b9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-current-kernels-and-iic-exterior-disintegration.md
-[P58]: https://github.com/ACACIA0047/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.json
+[AEV]: https://github.com/TheorySwampland/ising-model/blob/e7ac6a699f3cf6bf3d5c5ded392327cae8baad10/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/physical-unread-edge-activation-budget.md
+[CK4–9]: https://github.com/TheorySwampland/ising-model/blob/8cf43680076945bcad620cf42f4b7826650024b9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-current-kernels-and-iic-exterior-disintegration.md
+[P58]: https://github.com/TheorySwampland/ising-model/blob/daa9de820bce9fc90b2a2e055a5bd7ec77c19199/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.json

@@ -1,6 +1,6 @@
 # P17：NS 原始残图的精确 source 方差预算与 port 下界边界
 
-2026-10-08，Ising 3.3.1。本批接续 [P17 group comparison](stopped-source-hit-comparison.md) GP1–GP36。继承结果的只读基线统一为 [82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04](https://github.com/ACACIA0047/ising-model/tree/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research)。各 unit 的结论按其假设、证明和来源使用。
+2026-10-08，Ising 3.3.1。本批接续 [P17 group comparison](stopped-source-hit-comparison.md) GP1–GP36。继承结果的只读基线统一为 [82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04](https://github.com/TheorySwampland/ising-model/tree/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research)。各 unit 的结论按其假设、证明和来源使用。
 
 本稿将已有的完整分量分解、accepted packing 与精确 B2/B4 exchange 组合到 NS 实际查询边删除后的 covariance。完整 physical marked-union 恒等式由这些已署名输入重新构造；不对该恒等式作历史优先权声明。新的研究作用是给真实 NS 残图一个原始 source 法律下的定量预算，并明确剩余的随机 port 捕获缺口。原始 O1–O5 均未完成。
 
@@ -383,7 +383,7 @@ E_{{\rm NS},\Lambda}\left[1-\frac{V_{w,\Lambda}(H)}{V_{w,\Lambda}}\right]
 
 ## 10. 完整输入范围与有限检查
 
-所有继承文件均按本稿开头的不可变 [82493f8 snapshot](https://github.com/ACACIA0047/ising-model/tree/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research) 读取。相对链接方便当前仓库导航；本批同时撰写的 GP 属于同一个 P17 批次，不能标为该旧 snapshot 的文件内容。§9 已逐项区分一组 prior-art 的完整与部分范围；本节记录其余采用范围。
+所有继承文件均按本稿开头的不可变 [82493f8 snapshot](https://github.com/TheorySwampland/ising-model/tree/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research) 读取。相对链接方便当前仓库导航；本批同时撰写的 GP 属于同一个 P17 批次，不能标为该旧 snapshot 的文件内容。§9 已逐项区分一组 prior-art 的完整与部分范围；本节记录其余采用范围。
 
 - [annealed defect deletion](../../critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md)：全文 (1)–(23)，含 (8a)，完整读并重建；RC5/RC10 用 (3)–(10)，RC8 对应 (18)–(21)。同目录 [review](../../critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion-review.md) 全文读取，review 标签本身未作为证明。
 - [deletion variance clock](deletion-variance-clock.md)：§§1–4 及其 (3)–(8) 的 activity contraction / replica 关系；[clock review](review-deletion-variance-clock.md) 读至 §6/R15。未声称重审完整 lifetime extension。本稿最终采用的是已重建的 exact exchange。

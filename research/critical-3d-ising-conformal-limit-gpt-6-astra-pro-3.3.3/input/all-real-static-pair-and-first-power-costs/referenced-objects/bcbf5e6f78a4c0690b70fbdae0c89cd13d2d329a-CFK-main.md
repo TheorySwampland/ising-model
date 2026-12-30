@@ -1,6 +1,6 @@
 # FK completion of the original current source
 
-Unit: Ising 3.3.6. Date: 2026-10-09. This manuscript develops the [current-color interface](current-color-source.md) one step further. It couples the same original sourced-plus-vacuum currents to the actual two-replica colored FK model, bounds the information in that complete FK output after the source marks are hidden, and proves total-variation convergence of complete current components at fixed source in the prescribed critical cubic free state.
+Unit: Ising 3.3.6. Date: 2026-10-09. This manuscript develops the current-color interface one step further. It couples the same original sourced-plus-vacuum currents to the actual two-replica colored FK model, bounds the information in that complete FK output after the source marks are hidden, and proves total-variation convergence of complete current components at fixed source in the prescribed critical cubic free state.
 
 The finite graphical couplings and the predecessor's colored-FK nonpercolation theorem are credited inputs. The new argument joins them with the original hidden-mark normalization and makes the current-component limit explicit. Qualitative current-component completion and summable-source mixtures already have published predecessors, identified below; this manuscript supplies an independent route for the new source-color interface and does not claim priority for those completion conclusions. It does not give a macroscopic fourth-deficit lower bound.
 
@@ -22,7 +22,7 @@ n_2\sim\mathbf P_J^\varnothing,
 \]
 independently conditional on the ordered pair. Put \(N=n_1+n_2\), and let \(K\) be its complete support component containing the marked vertex \(x\).
 
-The [reviewed current-color theorem](current-color-source.md) gives each complete \(N\)-component an independent fair color \(q=\pm1\). Its marked component has sign \(S\). For a fixed pair, conditional on \(q\), the total integer current \(N\) is exactly
+The reviewed current-color theorem gives each complete \(N\)-component an independent fair color \(q=\pm1\). Its marked component has sign \(S\). For a fixed pair, conditional on \(q\), the total integer current \(N\) is exactly
 \[
 \mathbf P_{H(q),2J}^{\{x\}\triangle\{y\}},
 \qquad H(q)=\{uv\in E:q_u=q_v\}.
@@ -48,7 +48,7 @@ For a finite graph at couplings \(L_e>0\), let \(n\sim\mathbf P_L^A\). Add indep
 \]
 Here every FK component must meet \(A\) evenly. For a two-point source this is its connection event; for a repeated mark it is automatic.
 
-The direct primary input is Aizenman, Duminil-Copin, Tassion and Warzel, [Emergent Planarity in two-dimensional Ising Models with finite-range Interactions, author PDF dated 5 March 2018](https://www.unige.ch/~duminil/publi/2018universality_pfaffian.pdf), Section 3.2, Theorem 3.2 and its proof, together with Proposition 3.1, equation (3.6). The graphical statement is for arbitrary finite graphs despite the planar applications elsewhere in the paper. Hansen–Jiang–Klausen [arXiv:2506.10765v2](https://arxiv.org/html/2506.10765v2), equation (4), Proposition B.32 and Appendix B.3 give the same input. The [source audit](../msg/source-variance-literature-note.md) records the parameter and partition conventions.
+The direct primary input is Aizenman, Duminil-Copin, Tassion and Warzel, [Emergent Planarity in two-dimensional Ising Models with finite-range Interactions, author PDF dated 5 March 2018](https://www.unige.ch/~duminil/publi/2018universality_pfaffian.pdf), Section 3.2, Theorem 3.2 and its proof, together with Proposition 3.1, equation (3.6). The graphical statement is for arbitrary finite graphs despite the planar applications elsewhere in the paper. Hansen–Jiang–Klausen [arXiv:2506.10765v2](https://arxiv.org/html/2506.10765v2), equation (4), Proposition B.32 and Appendix B.3 give the same input. The [source audit](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/source-variance-literature-note.md) records the parameter and partition conventions.
 
 For clarity, its elementary parameter check is short. Current parity has the source high-temperature law with weights \(t_e=\tanh L_e\). Given parity, an even edge is positive with probability \(1-\operatorname{sech}L_e\), independently on the even edges; an odd edge is already positive. The extra coins combine to
 \[
@@ -169,7 +169,7 @@ The sharper unforced coloring estimate \(\mathbb Em^2\le2-\delta\) remains the s
 Specialize now to the prescribed homogeneous nearest-neighbor critical free state on \(\mathbb Z^3\), with \(J_e=\beta_c\). The source \(w\) remains finitely supported and fixed throughout this section and the following limit arguments.
 
 The credited predecessor result is Defect Ultra,
-[colored-cluster-nonpercolation.md at the frozen commit](https://github.com/ACACIA0047/ising-model/blob/11f4cb071a9f4fc96087f31676fd34b64c152979/research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md),
+[colored-cluster-nonpercolation.md at the frozen commit](https://github.com/TheorySwampland/ising-model/blob/11f4cb071a9f4fc96087f31676fd34b64c152979/research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md),
 whose Git blob is \(8dfdf81a30e2053922c3c384df079fff39ef6fc7\). Its exact path is also recorded in this unit's intake and the physical-source proof. The proof was read again for the present use; its status label alone is not an input.
 
 The needed conclusions concern exactly the base \(\mathcal B\) just defined:
@@ -333,7 +333,7 @@ Thus (F9)–(F14), (F18)–(F20), and the original allocation information identi
 
 The gain is an exact finite augmentation, a bounded-information full FK output with hidden marks, a quantitative tail transfer from the credited actual critical colored-FK law, and complete original current-component convergence. The integers \(n_1,n_2\), their original couplings, source-pair weights and complete boundaries remain intact. Neither a one-current domain-monotonicity claim nor an extra independent vacuum current has been used.
 
-The [prior-completion scope record](../msg/current-completion-peer-scope.md) identifies Ising 3.3.3's [FE](https://github.com/ACACIA0047/ising-model/blob/9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-source-current-exhaustion.md) and [ID](https://github.com/ACACIA0047/ising-model/blob/9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md), at the explicit commit 9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d. Their published source-sector and finite-hole scopes are broader than the pair-source-plus-vacuum completion needed here, and they already include complete internal integer records and summable marked mixtures. FE itself credits earlier qualitative finiteness inputs. The conclusions (F19) and (F21)–(F23) are accordingly recorded as independent reconstructions, not first proofs of current nonpercolation or full-record convergence.
+The [prior-completion scope record](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-completion-peer-scope.md) identifies Ising 3.3.3's [FE](https://github.com/TheorySwampland/ising-model/blob/9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-source-current-exhaustion.md) and [ID](https://github.com/TheorySwampland/ising-model/blob/9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md), at the explicit commit 9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d. Their published source-sector and finite-hole scopes are broader than the pair-source-plus-vacuum completion needed here, and they already include complete internal integer records and summable marked mixtures. FE itself credits earlier qualitative finiteness inputs. The conclusions (F19) and (F21)–(F23) are accordingly recorded as independent reconstructions, not first proofs of current nonpercolation or full-record convergence.
 
 That read-only scope audit did not create a new independent review of FE/ID, and none of their unreviewed arguments is inserted as an additional premise here. Sections 5–9 give the independent proof through the already audited frozen colored-FK input. The distinct interface in this manuscript is the original hidden-mark FK density, its complete-output information bound, the source-averaged tail transfer without a fixed-pair inverse-correlation factor, and its combination with the actual component coloring.
 
@@ -347,4 +347,4 @@ is unchanged. Current-component completion removes an outer-volume escape issue;
 
 ## Review
 
-The [nonparticipant review](../msg/current-fk-completion-review.md) passed (F1)–(F23), including the separate summable-source extension and the fixed-source order of limits. The reviewer previously checked only the external finite single-current-to-FK coupling and its normalizers; it did not develop the hidden-mark output, information bounds, current generating-function limit, tail transfer, complete-component proof or summable-source extension. The review also records the existing FE/ID completion scope and does not count this independent route as another priority claim.
+The nonparticipant review passed (F1)–(F23), including the separate summable-source extension and the fixed-source order of limits. The reviewer previously checked only the external finite single-current-to-FK coupling and its normalizers; it did not develop the hidden-mark output, information bounds, current generating-function limit, tail transfer, complete-component proof or summable-source extension. The review also records the existing FE/ID completion scope and does not count this independent route as another priority claim.

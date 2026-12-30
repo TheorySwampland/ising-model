@@ -134,7 +134,7 @@ Use the first constituent current's unique global infinite end to select one dir
 
 For precision, this gives a tail version of each directional average. Take the measurable full-probability good set, saturate it under the countable family of finite count edits, and define the average through any good representative. Finite-edit invariance makes this well-defined; choosing the first representative in an enumeration makes it measurable. Set it to zero off that saturated set. The extension is invariant under every finite edit and hence is tail-measurable. This use of ordinary bridges is necessary: deleting a central bridge can make infinitely many former separating bridges cease to have two infinite sides within their new component.
 
-Tail triviality of the colored IIC pair, inherited from [Panis's current mixing theorem](../input/arxiv/2406.15243v2/source/SusceptibilityV1.tex) as proved in the end note, makes each directional average deterministic. Exchanging the two current colors preserves the law and swaps their selected ends. Thus the two constants agree. Either orientation under \(\zeta\) consequently has the same deterministic Birkhoff average, equal to the \(\zeta\)-expectation by stationarity.
+Tail triviality of the colored IIC pair, inherited from [Panis's current mixing theorem](../input/arxiv/2406.15243v2/README.md) as proved in the end note, makes each directional average deterministic. Exchanging the two current colors preserves the law and swaps their selected ends. Thus the two constants agree. Either orientation under \(\zeta\) consequently has the same deterministic Birkhoff average, equal to the \(\zeta\)-expectation by stationarity.
 
 Apply this to a countable generating family of bounded support-cylinder indicators. Their conditional expectations onto the \(T\)-invariant sigma-field are constant; a monotone-class argument makes that sigma-field trivial. This proves ergodicity. No color-preserving reroot identity or spatial stationarity of the original IIC has been assumed.
 
@@ -166,7 +166,7 @@ The first Borel–Cantelli lemma, requiring no independence, proves \(|S_i|/|i|\
 
 As above, these two-direction, index-shift-invariant properties transfer from \(\zeta\) to the ordinary rooted law by block allocation.
 
-Each original current backbone is an oriented edge-self-avoiding path; see the backbone definition in [Panis, Section 4.2](../input/arxiv/2406.15243v2/source/SusceptibilityV1.tex). It cannot recross a separating bridge and therefore visits the blocks in order toward its own constituent's infinite end. Its finite initial block is harmless. At backbone step \(j\) in block \(i\), one has \(j\ge |i|-O(1)\), while (9) controls every vertex in that block. Hence, for either constituent backbone \(\Gamma\),
+Each original current backbone is an oriented edge-self-avoiding path; see the backbone definition in [Panis, Section 4.2](../input/arxiv/2406.15243v2/README.md). It cannot recross a separating bridge and therefore visits the blocks in order toward its own constituent's infinite end. Its finite initial block is harmless. At backbone step \(j\) in block \(i\), one has \(j\ge |i|-O(1)\), while (9) controls every vertex in that block. Hence, for either constituent backbone \(\Gamma\),
 
 \[
 \boxed{\frac{|\Gamma(j)|}{j}\longrightarrow0.}

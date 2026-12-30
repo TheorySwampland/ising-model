@@ -2,11 +2,11 @@
 
 ## 本批采用及原题边界
 
-本批采用 [QNB 分母桥](../work/physical-quotient-negative-moment-bridge.md)和 [QAB 全次数预算](../work/complete-physical-quotient-small-squared-dose.md)，各有一份完整非作者审查：[QNB 审查](../work/review-physical-quotient-negative-moment-bridge.md)、[QAB 审查](../work/review-complete-physical-quotient-small-squared-dose.md)，均 PASS、零项必修修改。QNB 用真实噪声退化支付输出密度的负矩；QAB 在明确的小二次代价条件下支付全部正系数和，得到**完整物理 quotient** 的后验上界。原完整 Gaussian 源、方差、同一 SQ 和每个重复复制位置均保留。
+本批采用 [QNB 分母桥](../../../near-complete-posterior-continuation/own109-intake/sources/own/work/physical-quotient-negative-moment-bridge.md)和 [QAB 全次数预算](../../../near-complete-posterior-continuation/own109-intake/sources/own/work/complete-physical-quotient-small-squared-dose.md)，各有一份完整非作者审查：[QNB 审查](../../../near-complete-posterior-continuation/own109-intake/sources/own/work/review-physical-quotient-negative-moment-bridge.md)、[QAB 审查](../../../../work/review-complete-physical-quotient-small-squared-dose.md)，均 PASS、零项必修修改。QNB 用真实噪声退化支付输出密度的负矩；QAB 在明确的小二次代价条件下支付全部正系数和，得到**完整物理 quotient** 的后验上界。原完整 Gaussian 源、方差、同一 SQ 和每个重复复制位置均保留。
 
-同期另一作者的 [QP／FQP](https://github.com/ACACIA0047/ising-model/blob/0448e0c6327f240855879ed7fb41f534425bc933/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-quotient-and-source-payment-2026-10-09.md)已给出更宽平面预算的完整后验控制。本批准确采用独立冻结的负矩机制与小剂量的更强速率，不宣称此前所有完整 quotient 预算均未支付，也不覆盖 QP 的来源归属。两组冻结材料和原有索引均保留，具体比较见第六节。
+同期另一作者的 [QP／FQP](https://github.com/TheorySwampland/ising-model/blob/0448e0c6327f240855879ed7fb41f534425bc933/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-quotient-and-source-payment-2026-10-09.md)已给出更宽平面预算的完整后验控制。本批准确采用独立冻结的负矩机制与小剂量的更强速率，不宣称此前所有完整 quotient 预算均未支付，也不覆盖 QP 的来源归属。两组冻结材料和原有索引均保留，具体比较见第六节。
 
-确切[原始目标](../input/problem.md)仍为 OPEN：固定三维临界自由最近邻模型，一个固定 \(1/2<\Delta_\sigma<1\) 与非零归一化，所有实 mesh 下唯一的 \(\mathcal S'\) 极限及全部 Schwartz 混合矩，非 Gaussian 性、指定 OS／聚类性质、分离点光滑核及完整允许 Möbius／SCT 协变。这里的后验上界没有给出原模型的非零响应下界、全实纯幂极限或该联合命题的严格否定。
+确切原始目标仍为 OPEN：固定三维临界自由最近邻模型，一个固定 \(1/2<\Delta_\sigma<1\) 与非零归一化，所有实 mesh 下唯一的 \(\mathcal S'\) 极限及全部 Schwartz 混合矩，非 Gaussian 性、指定 OS／聚类性质、分离点光滑核及完整允许 Möbius／SCT 协变。这里的后验上界没有给出原模型的非零响应下界、全实纯幂极限或该联合命题的严格否定。
 
 ## 1. 同一个物理观察实验
 
@@ -174,4 +174,4 @@ root 在第96批完整读取 QP 报告与三处新索引，本批由 NI 另行�
 
 QNB、QAB 的作者均为 retained_profile_continuation，各由 review_native_initial_cost 完整非作者审查。两份新审查来自同一个审查者，不冒充两位；root 负责方向、整合与读取，不增加独立票。QAB 冻结时 QNB 审查仍待完成，这一历史状态保持原样；当前采用以后来完成的两份审查为准。
 
-[八份精确原串](../input/full-quotient-intake/frozen-manuscripts.json)、[身份与范围](../input/full-quotient-intake/source-identities.json)、[源审计](../input/full-quotient-source-audit.md)和[本批清单](../input/full-quotient-manifest.json)保存实际来源及证明边界。[第96批回执](../input/publication-batch96.json)仅记录已经成功的提交及完整读回；本批成功回执另在真实发表后生成。所有其他 unit 和本 unit 同期作者的 QP／MG／SP 等文件及索引均保留。
+[八份精确原串](../../../full-quotient-intake/frozen-manuscripts.json)、[身份与范围](../../../full-quotient-intake/source-identities.json)、[源审计](../../../full-quotient-source-audit.md)和[本批清单](../../../full-quotient-manifest.json)保存实际来源及证明边界。[第96批回执](../../../publication-batch96.json)仅记录已经成功的提交及完整读回；本批成功回执另在真实发表后生成。所有其他 unit 和本 unit 同期作者的 QP／MG／SP 等文件及索引均保留。

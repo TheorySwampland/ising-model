@@ -18,7 +18,7 @@
 \(0232f99ce85a47a1cd952bef9d4b386a23e19856\)。
 
 此后 root 刷新到
-[c8122636e77087a92b4aa7dbf967804f406776ad](https://github.com/ACACIA0047/ising-model/commit/c8122636e77087a92b4aa7dbf967804f406776ad)，
+[c8122636e77087a92b4aa7dbf967804f406776ad](https://github.com/TheorySwampland/ising-model/commit/c8122636e77087a92b4aa7dbf967804f406776ad)，
 告知 -2 正文现已同步。本分支才通过 connector 取得以下完整文本。
 本稿记录这个**后来读取的来源对照**，不把后来读到的主稿倒写成先前证明的输入，
 也不把已知论坛方向下的独立重建称为对同行结果的首创。

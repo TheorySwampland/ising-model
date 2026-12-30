@@ -11,7 +11,7 @@ problem remains open.
 The canonical [M text](monotone-magnetic-loss-envelope.md) has 14534 bytes,
 396 LF, SHA256 `1666f942fef823e459fc39d6ee5e1fd9eb631fc3411d8383797263bef69d5e4d`,
 Git blob `5ed8c409e36d8b5daea4d09a66f12e1ceb75f1df`.
-The canonical [audit](subcritical-susceptibility-current-audit.md) has 7755
+The canonical [audit](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/subcritical-susceptibility-current-audit.md) has 7755
 bytes, 163 LF, SHA256
 `07420405b953b7dabb039fc46fa543a2d4bcb56239ff0d4770cc0ae8f611a2fc`,
 Git blob `11a55439828292e7a926cc9d9e10199e959424db`.

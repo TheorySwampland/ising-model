@@ -36,7 +36,7 @@ The only comparison of those two laws is the already adopted finite peer theorem
 \[
 \delta\le\theta^{na}\le2\delta-\delta^2\le2\delta.
 \]
-Its fixed-commit source is [unit 2, native-augmented-collision.md](https://github.com/ACACIA0047/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md). Our prior complete finite audit explicitly separated this theorem from the unreviewed portions of the full-record localization package. The current proof needs only that finite theorem. No comparison involving two augmented components is substituted.
+Its fixed-commit source is [unit 2, native-augmented-collision.md](https://github.com/TheorySwampland/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md). Our prior complete finite audit explicitly separated this theorem from the unreviewed portions of the full-record localization package. The current proof needs only that finite theorem. No comparison involving two augmented components is substituted.
 
 ## 2. Augmented visit estimates: complete primary proof check
 

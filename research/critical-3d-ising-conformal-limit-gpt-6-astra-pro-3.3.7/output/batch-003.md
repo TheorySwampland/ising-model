@@ -25,7 +25,7 @@ The positive law \(\mathbb Q_N\) constructed in batch 002 selects a configuratio
  \mathbb Q_N(\mathcal T>t)=\langle Y_N,P_tY_N\rangle.
 \]
 
-After an independent quantum-filter candidate was formed, comparison found a stronger existing local correction in the equal-status [unit-2 proof](https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md). Root and modular_geometry checked its adopted proof through the stationary estimate. It supplies
+After an independent quantum-filter candidate was formed, comparison found a stronger existing local correction in the equal-status [unit-2 proof](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md). Root and modular_geometry checked its adopted proof through the stationary estimate. It supplies
 \[
  \langle F_h,(I-P_t)F_h\rangle
  \le C\chi_m(1+t/m^2)\|h\|_2^2

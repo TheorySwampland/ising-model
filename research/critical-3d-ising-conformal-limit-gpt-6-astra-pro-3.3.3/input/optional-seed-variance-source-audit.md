@@ -54,7 +54,7 @@ root 在此前 SV 推导时实际全文读 SMV320 LF与SMVR148 LF，并取得对
 
 独审者自己的范围另见其完整记录：SMV/SMVR全文及 fresh plugin 比对；AQ/LQ 复用其本人已完成的精确全文审查，含 CK/CKR 与 VC/VCR 的完整读。其 HP 累计范围仍为1–365 /474 LF。两人的读取范围没有互相借用。
 
-AQ 于 SV 作者冻结后在[第57批](https://github.com/ACACIA0047/ising-model/commit/93994021add6ea450d79efb8bfeec0472d722618)采用。审查者另行读取两份新 banner，执行完整正向/逆向字节比较并以 plugin 重新获取；root 本批重验这两个变换。[精确绑定](optional-seed-variance-intake/adoption-bindings.json)不修改原 SV 冻结的历史状态。
+AQ 于 SV 作者冻结后在[第57批](https://github.com/TheorySwampland/ising-model/commit/93994021add6ea450d79efb8bfeec0472d722618)采用。审查者另行读取两份新 banner，执行完整正向/逆向字节比较并以 plugin 重新获取；root 本批重验这两个变换。[精确绑定](optional-seed-variance-intake/adoption-bindings.json)不修改原 SV 冻结的历史状态。
 
 本批不进行新的外部主源论文审计。临界 current 屏障、局部整数 current 收敛、infrared/GKS和非严格磁化率增长沿用明确记录的历史来源深度。SMV raw/canonical map 与 HM/BA 数值驱动未在本批重新取得或运行，不作为新的核验声称。
 

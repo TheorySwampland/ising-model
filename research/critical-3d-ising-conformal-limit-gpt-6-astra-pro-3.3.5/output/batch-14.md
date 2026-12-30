@@ -23,7 +23,7 @@
 
 ## 2. 起点、依赖和同尺度约束
 
-本批起点 main 为 3e02da8521761cc4eb9cde1e75f6026c16565fb2，完整 tree 为 45fb2888826361d9261de65d627c3f58cff23fbf，共 3430 项；242 个本单元原有文件与第十三批记录一致。第十三批数学提交为 [3b4b2841](https://github.com/ACACIA0047/ising-model/commit/3b4b2841bb510f558d2b5cb12cfe517d3673e23d)，记录提交为 fd5316950557f887abd76f943ceccea0662ee659。记录到本批起点之间的两项外部变化不改变所用数学前提。
+本批起点 main 为 3e02da8521761cc4eb9cde1e75f6026c16565fb2，完整 tree 为 45fb2888826361d9261de65d627c3f58cff23fbf，共 3430 项；242 个本单元原有文件与第十三批记录一致。第十三批数学提交为 [3b4b2841](https://github.com/TheorySwampland/ising-model/commit/3b4b2841bb510f558d2b5cb12cfe517d3673e23d)，记录提交为 fd5316950557f887abd76f943ceccea0662ee659。记录到本批起点之间的两项外部变化不改变所用数学前提。
 
 本批实际采用的 peer 固定奇次数 FO、平方根尺度 SQ、三次 Binder 张量 SB、全次数 Schur DS、Appell AP 及 likelihood GLM，均绑定明确 ref/blob。OP 作者完整重读这些主稿和独审；PT 只采用其实际所需的 SQ、SB、GLM 部分，并重建有限通道步骤。root 的复核读取与作者读取不相互冒领。完整身份和范围见 [batch14-source](../input/batch14-source.json) 及四组 author/review source。
 
@@ -300,7 +300,7 @@ Gaussian 压强 \(\Gamma_N(t)=-\frac12\log\det(I-2tK_N^G)\) 的高阶余项因�
 
 有界晚期刷新固定于 main 26ebc3e8e93ce3faa28c11520a2e28e4aba868c7，完整 tree 6ec83cf6e6d01aa934d2c44a650fbce18c035067，共 3480 项；本单元原有 242 个 blob 仍全部一致。该快照相对起点的外部变化由完整 tree 差记录，不把全部变化都称为全文阅读。
 
-3.3.3 的 [matched-reference complete posterior](https://github.com/ACACIA0047/ising-model/blob/26ebc3e8e93ce3faa28c11520a2e28e4aba868c7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-complete-posterior.md) 和 [独审](https://github.com/ACACIA0047/ising-model/blob/26ebc3e8e93ce3faa28c11520a2e28e4aba868c7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-matched-reference-complete-posterior.md) 已由 root 完整读完并重建新有限通道论证；另一个非作者分支核读匹配 likelihood 主稿及独审。精确范围和归属见 [late screen](../input/batch14-late-screen.md)。
+3.3.3 的 [matched-reference complete posterior](https://github.com/TheorySwampland/ising-model/blob/26ebc3e8e93ce3faa28c11520a2e28e4aba868c7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-complete-posterior.md) 和 [独审](https://github.com/TheorySwampland/ising-model/blob/26ebc3e8e93ce3faa28c11520a2e28e4aba868c7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-matched-reference-complete-posterior.md) 已由 root 完整读完并重建新有限通道论证；另一个非作者分支核读匹配 likelihood 主稿及独审。精确范围和归属见 [late screen](../input/batch14-late-screen.md)。
 
 这条路线以同协方差 Gaussian 为参照，利用准确 Fisher 消去把控制量从 \(\operatorname{Tr}K^2\) 换成 SQ 上 \(O(\alpha^3)\) 的 \(\operatorname{Tr}K^3\)。更强的原 Gaussian 观测与较弱观测之间的 Mehler 传递必须保留梯度修正；它给完整 matched numerator 的加权指数 Hermite 尾。固定次数再用已发表 FO 的绝对 source-fold 控制。
 

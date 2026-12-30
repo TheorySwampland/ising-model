@@ -1,6 +1,6 @@
 # Self-review: the bubble-marginal pure-power endpoint
 
-Research date: 2026-10-06. Inspected baseline: `d3292f8e5292bf2bfe9588d6b737ab631dd12ea4`. This is a self-review of [the derivation](bubble-marginal-endpoint-gaussianity.md), not an independent-agent review, external referee report or formal certificate. The new infinite-volume deduction merits further independent analytic review, particularly the mixing and event transfers below.
+Research date: 2026-10-06. Inspected baseline: `d3292f8e5292bf2bfe9588d6b737ab631dd12ea4`. This is a self-review of [the derivation](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/bubble-marginal-endpoint-gaussianity.md), not an independent-agent review, external referee report or formal certificate. The new infinite-volume deduction merits further independent analytic review, particularly the mixing and event transfers below.
 
 ## Correction recorded during continuation
 

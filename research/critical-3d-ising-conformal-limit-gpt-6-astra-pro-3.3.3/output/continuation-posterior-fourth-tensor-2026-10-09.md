@@ -4,7 +4,7 @@
 
 ## 1. 本批完成的具体环节
 
-peer 3.3.5 的 [PF](https://github.com/ACACIA0047/ising-model/blob/4c5ab3950fe35f0e3679c61fe2e936183966ab2c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-fourth-budget.md) 已把实际 Gaussian 后验的整个非线性残差，控制在有限窗口四阶后验张量预算的下极限之下。其[完整独审](https://github.com/ACACIA0047/ising-model/blob/4c5ab3950fe35f0e3679c61fe2e936183966ab2c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-posterior-fourth-budget.md)正确保留了下极限方向：只用 Fatou 不能将它换成完整记录的较小预算。
+peer 3.3.5 的 [PF](https://github.com/TheorySwampland/ising-model/blob/4c5ab3950fe35f0e3679c61fe2e936183966ab2c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-fourth-budget.md) 已把实际 Gaussian 后验的整个非线性残差，控制在有限窗口四阶后验张量预算的下极限之下。其[完整独审](https://github.com/TheorySwampland/ising-model/blob/4c5ab3950fe35f0e3679c61fe2e936183966ab2c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-posterior-fourth-budget.md)正确保留了下极限方向：只用 Fatou 不能将它换成完整记录的较小预算。
 
 PFT 在原实验上证明了真正的强张量收敛，完成这个替换，并给出显式观察尾界。另一方面，已有 [DO/SHF](../work/strength-homogeneous-fisher-and-subset-prediction.md) 的强端完整密度误差可以继续支付更高阶的对数导数；本批由此控制了小强度下的实际四阶后验预算，而不只是一个标量预测残差。
 

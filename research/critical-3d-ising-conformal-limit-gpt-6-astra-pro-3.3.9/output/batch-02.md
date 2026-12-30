@@ -1,6 +1,6 @@
 # Ising 3.3.9 — 第二批：二阶边界误差与原态零点转移
 
-研究日期：2026-10-09，Asia/Shanghai。接续第一批提交 [b2bdcc3](https://github.com/ACACIA0047/ising-model/commit/b2bdcc3da72365ff5b98fb35be82206312dda5e7)。本批初始只读远端基线为 [74cbd4b](https://github.com/ACACIA0047/ising-model/tree/74cbd4b46942c393345d1d760e64bcfbc5b38af8)，后续检查至 [8d28306](https://github.com/ACACIA0047/ising-model/tree/8d28306791611d3bb327ae53512d990663e1110c)。这些基线之间的并发更新没有改动本 unit；提交以实际最新父树为基础，仅写本 unit 路径。
+研究日期：2026-10-09，Asia/Shanghai。接续第一批提交 [b2bdcc3](https://github.com/TheorySwampland/ising-model/commit/b2bdcc3da72365ff5b98fb35be82206312dda5e7)。本批初始只读远端基线为 [74cbd4b](https://github.com/TheorySwampland/ising-model/tree/74cbd4b46942c393345d1d760e64bcfbc5b38af8)，后续检查至 [8d28306](https://github.com/TheorySwampland/ising-model/tree/8d28306791611d3bb327ae53512d990663e1110c)。这些基线之间的并发更新没有改动本 unit；提交以实际最新父树为基础，仅写本 unit 路径。
 
 ## 结论与完整题面状态
 

@@ -92,8 +92,8 @@ The actual local fan argument supplies a positive support floor, but its scale i
 The far source-pair floor and the normalization-preserving source-tuple accounting are valid for their specified pairs. They do not transport a positive amount to the required source-excluding nearest-neighbor collar. The separate comparison-law obstruction has the relevant selected anchors, nonnegative Walsh excess and low entropy without that collar response, but is not the actual Gram law. It rules out an inference from those selected summaries alone; it is not an Ising counterexample to a stronger theorem about the actual source law.
 
 These statements and limitations are checked in the two complete canonical manuscripts and their listed audits:
-[control](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/parity-response-control.md) and
-[spatial response](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/parity-spatial-response.md).
+[control](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/parity-response-control.md) and
+[spatial response](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/parity-spatial-response.md).
 
 ## 4. Endpoint transport and the newer information theorem
 
@@ -125,8 +125,8 @@ with the corresponding reverse-endpoint formula. A single baseline kernel gives 
 This is useful same-law endpoint control. It concerns full discrete vacuum parity, not the positive source-conditioned law, continuum parity, the native record, or a site-vacancy law. It provides no positive lower bound for the full information which is being approximated. In VT, \(K_i=-\tfrac12\log(\alpha q_i)\) is an internal twin coupling that diverges as \(q_i\to0\); the physical-bond perturbation hypotheses of this information theorem do not describe that change.
 
 Sources:
-[endpoint transfer](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/endpoint-susceptibility-transfer.md),
-[parity thermal information](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/parity-thermal-information-transfer.md).
+[endpoint transfer](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/endpoint-susceptibility-transfer.md),
+[parity thermal information](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/parity-thermal-information-transfer.md).
 
 ## 5. The full-window retained loss is a real positive fraction in its own law
 
@@ -154,8 +154,8 @@ Thus the limiting fraction along the prescribed staircase is positive. The query
 This is a substantial strengthening of a lower bound inside that thermal stopping experiment. It does not establish the sign of the fully compensated bracket or an upper retained-loss fraction below one. Its edges, source multiplicity, mod-4 stopping law, conditional graph and entropy denominator differ from VT and NG. An equality of one marginal would not suffice to transport TI3.
 
 Sources:
-[retained cost](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/query-retained-cost.md) and
-[full-window cost](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/query-full-window-cost.md).
+[retained cost](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/query-retained-cost.md) and
+[full-window cost](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/work/query-full-window-cost.md).
 
 ## 6. The exact VT quantity and a checked overlap with PS
 
@@ -228,10 +228,10 @@ For each fixed real \(R\), fixed finite dose interval with \(Aq^*\le1\), summabl
 TI8–TI9 are recorded as the direct PS-to-VT reduction, not as a new scale estimate. In particular, they cannot provide a nonvanishing lower Riccati budget at zero dose through the right side of TI9 for the specified smooth targets. A future improvement has to retain more of the covariance in TI8 than the difference of pairing masses in TI6.
 
 Sources:
-[PS main](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/plane-deletion-local-response.md),
-[PS complete review](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-plane-deletion-local-response.md),
-[VT](https://github.com/ACACIA0047/ising-model/blob/43beb99b2c5dac62920efebc07dbd18657c8c059/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/twin-activity-response-and-contact-cancellation.md),
-[direct determinant proof](https://github.com/ACACIA0047/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/msg/parity-pair-determinant-transfer.md).
+[PS main](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/plane-deletion-local-response.md),
+[PS complete review](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-plane-deletion-local-response.md),
+[VT](https://github.com/TheorySwampland/ising-model/blob/43beb99b2c5dac62920efebc07dbd18657c8c059/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/twin-activity-response-and-contact-cancellation.md),
+[direct determinant proof](https://github.com/TheorySwampland/ising-model/blob/efeb51bbb2bec68335758c0cc140759982ebdf80/research/critical-3d-ising-conformal-limit-defect/msg/parity-pair-determinant-transfer.md).
 
 ## 7. The undropped reflected quantity
 

@@ -8,7 +8,7 @@
 
 ## 1. 远端接续与采用边界
 
-本批只读起点为 main [f477889e237eb88fff6a5b3a64a7beedbb36f338](https://github.com/ACACIA0047/ising-model/commit/f477889e237eb88fff6a5b3a64a7beedbb36f338)，本unit的1,383个canonical文件与P45回执 [d1ee0054e22ef613217c1a03efa3a935720de973](https://github.com/ACACIA0047/ising-model/commit/d1ee0054e22ef613217c1a03efa3a935720de973) 一致。入库前再次核对实际main [e632ef49cece3a9f78ad1ef7002bb90f9c820cd0](https://github.com/ACACIA0047/ising-model/commit/e632ef49cece3a9f78ad1ef7002bb90f9c820cd0)，本unit仍无变化；相对P45回执的其他unit叶变化为857项。完整目录树以小型不可变子树读取和同SHA子树复用核对13544个SHA／type／mode条目。树身份核对与后到ENTRY选读不增加证明正文阅读范围。出版时另取最新实际parent，以非强制expected-head更新保留所有同行变化。
+本批只读起点为 main [f477889e237eb88fff6a5b3a64a7beedbb36f338](https://github.com/TheorySwampland/ising-model/commit/f477889e237eb88fff6a5b3a64a7beedbb36f338)，本unit的1,383个canonical文件与P45回执 [d1ee0054e22ef613217c1a03efa3a935720de973](https://github.com/TheorySwampland/ising-model/commit/d1ee0054e22ef613217c1a03efa3a935720de973) 一致。入库前再次核对实际main [e632ef49cece3a9f78ad1ef7002bb90f9c820cd0](https://github.com/TheorySwampland/ising-model/commit/e632ef49cece3a9f78ad1ef7002bb90f9c820cd0)，本unit仍无变化；相对P45回执的其他unit叶变化为857项。完整目录树以小型不可变子树读取和同SHA子树复用核对13544个SHA／type／mode条目。树身份核对与后到ENTRY选读不增加证明正文阅读范围。出版时另取最新实际parent，以非强制expected-head更新保留所有同行变化。
 
 完整的新独立非作者审阅已通过明确范围：[新审稿](../work/review-p46-current-event-target-balls.md)与[完整审稿台账](../input/peer-audits/p46-proof-review.json)覆盖正文468／作者台账664 LF，两件均由该审阅者新鲜完整读取；共27组解析检查，无必需数学修订。Root已完整阅读两件目标及整份新审稿和台账。Root与两位数学贡献者均属作者侧，不计独审票。作者原pending字节保留，由独立采用层说明当前状态。
 
@@ -184,7 +184,7 @@ L_k\,\frac{s_{2,k}}{s'_k}\,|\mathfrak d_k|.
 
 ### 已发生的内容提交与完整回读
 
-内容提交 [ef70d6d6ebb4bd091c7ea62b7b658976a15baf22](https://github.com/ACACIA0047/ising-model/commit/ef70d6d6ebb4bd091c7ea62b7b658976a15baf22) 已于 2026-10-09T11:49:48Z 使用最新实际parent e632ef49cece3a9f78ad1ef7002bb90f9c820cd0、expected-head及force:false成功更新远端main；tree为 6ed8c6ca2ebb4ef755224e0f1e6e5dd7a380566e。随后于 2026-10-09 11:52:30 UTC 完成不可变回读。
+内容提交 [ef70d6d6ebb4bd091c7ea62b7b658976a15baf22](https://github.com/TheorySwampland/ising-model/commit/ef70d6d6ebb4bd091c7ea62b7b658976a15baf22) 已于 2026-10-09T11:49:48Z 使用最新实际parent e632ef49cece3a9f78ad1ef7002bb90f9c820cd0、expected-head及force:false成功更新远端main；tree为 6ed8c6ca2ebb4ef755224e0f1e6e5dd7a380566e。随后于 2026-10-09 11:52:30 UTC 完成不可变回读。
 
 12个变更文件的全部正文与blob均精确匹配；新增7个，零删除、零范围外变化。完整父子tree的SHA／type／mode逐项核对，差异精确限于本unit及必要祖先tree。内容parent保留P45回执之后其他unit的857项叶变化。新own subtree为 4195f92dfd1471dd6ca2d4729d64932d9ed9ba83，1,390个canonical文件相对该提交重打包差异为零。
 

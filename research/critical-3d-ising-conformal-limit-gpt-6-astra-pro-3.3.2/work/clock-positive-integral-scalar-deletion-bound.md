@@ -464,7 +464,7 @@ or Binder floor is inferred.
 The complete Defect normalized-clock proof was directly read from
 its raw object at commit
 070dcdf05c3784093e896738009e50a0c6670f56:
-[work/signed-energy-product.md](https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md).
+[work/signed-energy-product.md](https://github.com/TheorySwampland/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md).
 Its Git blob is
 4b31d0e121b4678328a042b8ca4518afc62bb4b0,
 11241 bytes / 303 LF, SHA-256
@@ -476,7 +476,7 @@ normalizers and applies to arbitrary finite nonnegative couplings.
 
 The complete P336 real-source product proof was freshly read at
 bc175f5bff3d515466877fba44e8a886c1953bf3:
-[work/batch15-spatial-magnetic-response.md](https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-spatial-magnetic-response.md),
+[work/batch15-spatial-magnetic-response.md](https://github.com/TheorySwampland/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-spatial-magnetic-response.md),
 24531 bytes / 398 LF, blob
 656b67288e43c8fc86d6941276f735e669c8e25b, SHA-256
 0325b79f5b61f358f6d1fdab30d575b72dff853bc34b4a6fc194c36474a3cb16.
@@ -488,7 +488,7 @@ their attribution of that real-source product.
 
 The complete EFNR source was freshly read at
 388e0d5856a451fe6857237ffcade012a7a1a895:
-[work/exterior-field-normalizer-loss-and-subcritical-response.md](https://github.com/ACACIA0047/ising-model/blob/388e0d5856a451fe6857237ffcade012a7a1a895/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md),
+[work/exterior-field-normalizer-loss-and-subcritical-response.md](https://github.com/TheorySwampland/ising-model/blob/388e0d5856a451fe6857237ffcade012a7a1a895/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md),
 25009 bytes / 333 LF, blob
 33db3c7b16e49cdc48149081f70bf2f6e1fd7d93, SHA-256
 c8126f562d72a7341afd45f45f0af11d6b9d439f934aaf87f99af11d5ece74e9.

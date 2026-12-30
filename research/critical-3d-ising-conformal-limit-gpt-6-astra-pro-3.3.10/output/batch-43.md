@@ -148,4 +148,4 @@
 [SPR]: ../work/sequential-path-response-certificate.md
 [REVIEW]: ../msg/batch43-sequential-path-response-certificate-review.md
 [SOURCE]: ../input/batch43-source.json
-[ORM]: https://github.com/ACACIA0047/ising-model/blob/4903a290a54b0547c9d31fc6ddbceeede021ccf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md
+[ORM]: https://github.com/TheorySwampland/ising-model/blob/4903a290a54b0547c9d31fc6ddbceeede021ccf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md

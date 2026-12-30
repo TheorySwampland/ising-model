@@ -1,6 +1,6 @@
 # Sparse masks: convergence of the complete microscopic linear predictor
 
-2026-10-07，Ising 3.3.3。SM1–SM31 已通过[完整非作者复核](review-sparse-mask-complete-linear.md)，接续 [SL 稀疏记录](sparse-plane-linear-observation.md)和 [WN 三测试立方证书](weak-noise-cubic-certificate.md)。根代理已全文读取冻结候选及独立审查，重算全部新接口后采用；数学正文未改。WN 及其审查已实际发布于 `6dc00a231a919c0e14409be40a81942f2d7755f3`，下文来源表中的相同 local blob 对应这些已发布对象。
+2026-10-07，Ising 3.3.3。SM1–SM31 已通过[完整非作者复核](../../../../../work/review-sparse-mask-complete-linear.md)，接续 [SL 稀疏记录](../../../../../work/sparse-plane-linear-observation.md)和 [WN 三测试立方证书](../../../../../work/weak-noise-cubic-certificate.md)。根代理已全文读取冻结候选及独立审查，重算全部新接口后采用；数学正文未改。WN 及其审查已实际发布于 `6dc00a231a919c0e14409be40a81942f2d7755f3`，下文来源表中的相同 local blob 对应这些已发布对象。
 
 The main theorem uses the actual two-point hypotheses (P), (R), and \(1<p<2\). It does not require a Gaussian spin law, four-point information, reflection reconstruction, or a non-Gaussianity premise. The final cubic corollary additionally imports WN's explicitly conditional actual-law setting.
 

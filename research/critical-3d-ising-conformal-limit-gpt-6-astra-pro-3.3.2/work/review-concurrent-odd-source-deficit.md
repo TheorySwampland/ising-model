@@ -8,12 +8,12 @@ Research date: 2026-10-06 UTC. Author and independent reviewer: source_batch14, 
 
 Here \(D\) denotes the peer manuscript's distant-port scale \(N\); the letter \(N\) is reserved below for the width of the complete Gaussian source. This change of notation avoids identifying two unrelated scales.
 
-Both following files were fetched and read in full at commit [8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61](https://github.com/ACACIA0047/ising-model/commit/8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61), whose parent is ebfb540c78310f8b4ed4da2ea20fb96508fa8633:
+Both following files were fetched and read in full at commit [8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61](https://github.com/TheorySwampland/ising-model/commit/8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61), whose parent is ebfb540c78310f8b4ed4da2ea20fb96508fa8633:
 
 | Object | Bytes / lines | SHA-256 | Git blob |
 |---|---:|---|---|
-| [odd-source-annular-deficit.md](https://github.com/ACACIA0047/ising-model/blob/8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/odd-source-annular-deficit.md) | 35,165 / 738 | de51edc43e285131f0ef17a3171bae990b265d39d3459fee8855685f9b530aa1 | 562a9d97f36b97b6d8753088c266562f00927f38 |
-| [review-odd-source-annular-deficit.md](https://github.com/ACACIA0047/ising-model/blob/8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-odd-source-annular-deficit.md) | 27,514 / 511 | 9c8159edcb40f584c9de06d8584e4d72e617033b5d0fde1779bc835fc1a0f2eb | a338803043bd2bddaf1fb9d41607707d4394e012 |
+| [odd-source-annular-deficit.md](https://github.com/TheorySwampland/ising-model/blob/8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/odd-source-annular-deficit.md) | 35,165 / 738 | de51edc43e285131f0ef17a3171bae990b265d39d3459fee8855685f9b530aa1 | 562a9d97f36b97b6d8753088c266562f00927f38 |
+| [review-odd-source-annular-deficit.md](https://github.com/TheorySwampland/ising-model/blob/8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-odd-source-annular-deficit.md) | 27,514 / 511 | 9c8159edcb40f584c9de06d8584e4d72e617033b5d0fde1779bc835fc1a0f2eb | a338803043bd2bddaf1fb9d41607707d4394e012 |
 
 The complete supporting source-multiplicity response, adaptive spectral regularity, growing-window pair-source IIC, susceptibility tangent budget and its review were also read, in addition to the previously fully read local odd source-channel proof. Exact fingerprints, identity checks, original proof scopes and the own native inputs appear in the accompanying ledger. The finite identities below were reconstructed from their weights; the peer's numerical checker descriptions were read but no such checker was run or adopted as a proof.
 

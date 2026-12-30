@@ -77,7 +77,7 @@ The first line and macroscopic-root lower bound are recorded and proved in the G
 \tag{TC6}
 \]
 
-The inspected peer input is [local-odd-cluster-source-channel.md at e9edc94](https://github.com/ACACIA0047/ising-model/blob/e9edc94d1622c33f8b807ad1bb9c20044298184e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-odd-cluster-source-channel.md), especially its complete colored proof and equation (28). Its Git blob is \(41eafa7271c43aad16f3ea91eda8871e404ea3f0\). For every fixed observation radius \(n\), odd distinct remote source cardinality \(k\), and \(0<\kappa<1/3\), it gives, for \(n+1\le R<d\),
+The inspected peer input is [local-odd-cluster-source-channel.md at e9edc94](https://github.com/TheorySwampland/ising-model/blob/e9edc94d1622c33f8b807ad1bb9c20044298184e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-odd-cluster-source-channel.md), especially its complete colored proof and equation (28). Its Git blob is \(41eafa7271c43aad16f3ea91eda8871e404ea3f0\). For every fixed observation radius \(n\), odd distinct remote source cardinality \(k\), and \(0<\kappa<1/3\), it gives, for \(n+1\le R<d\),
 
 \[
 \begin{aligned}
@@ -272,7 +272,7 @@ Both (TC19) and (TC20) hold before and after the prescribed fixed-source limit. 
 
 For a current \(n\) and finite vertex set \(S\), let \(\mathcal R_S(n)\) record every single-current support component meeting \(S\), all of its integer edge counts, and all incident zero edges. In the critical finite-source laws these components are almost surely finite. The observation includes more than the internal counts of \(S\).
 
-At a fixed even list, write \(A=P(\mathbf p)\) and let \(C_A\) be the union of all total-current components meeting the parity source set \(A\). If \(A=\varnothing\), use \(C_A=\varnothing\). The finite source-cluster exchange from [multiple-remote-source-records.md at e9edc94](https://github.com/ACACIA0047/ising-model/blob/e9edc94d1622c33f8b807ad1bb9c20044298184e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/multiple-remote-source-records.md), Section 3, gives a coupling of a current with law \(\mu_A^{\rm cur}\) and one with law \(\mu_\varnothing^{\rm cur}\), whose complete \(S\)-records agree whenever \(C_A\cap S=\varnothing\).
+At a fixed even list, write \(A=P(\mathbf p)\) and let \(C_A\) be the union of all total-current components meeting the parity source set \(A\). If \(A=\varnothing\), use \(C_A=\varnothing\). The finite source-cluster exchange from [multiple-remote-source-records.md at e9edc94](https://github.com/TheorySwampland/ising-model/blob/e9edc94d1622c33f8b807ad1bb9c20044298184e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/multiple-remote-source-records.md), Section 3, gives a coupling of a current with law \(\mu_A^{\rm cur}\) and one with law \(\mu_\varnothing^{\rm cur}\), whose complete \(S\)-records agree whenever \(C_A\cap S=\varnothing\).
 
 For completeness, swap the two colors outside \(C_A\). Both exterior source sets are empty, all crossing counts are zero in both colors, and the product weight and total current are unchanged. This involution preserves \(Q^{A,\varnothing}\). Couple the original vacuum current to the transformed sourced current. On \(C_A\cap S=\varnothing\), every component from \(S\) lies outside \(C_A\), so the two records agree exactly. The exchange is justified in the critical law by fixing finite source-component records before exhaustion; no infinite-strand operation is required.
 

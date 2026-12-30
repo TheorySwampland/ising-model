@@ -130,7 +130,7 @@ For the derivative bound, write \(K(t)=g t^2/2+\sum_j\log(1+r_jt^2)\), with \(g+
 \frac{1-u}{(1+u)^2}\ge1-3u\qquad(u\ge0)
 \tag{11}
 \]
-gives the lower second derivative. Finite partial sums followed by locally uniform convergence justify differentiation. The corresponding product and fixed-source passage are already recorded in [the block note](current-route.md#lee–yang-conversion). A possibly negative lower bound in (10) is harmless.
+gives the lower second derivative. Finite partial sums followed by locally uniform convergence justify differentiation. The corresponding product and fixed-source passage are already recorded in [the block note](current-route.md#leeyang-conversion). A possibly negative lower bound in (10) is harmless.
 
 Integrating (10) gives
 \[

@@ -1,6 +1,6 @@
 # Self-review: overlap covariance inflation
 
-Research date: 2026-10-03. This records a self-review, not an independent-agent review or formal certificate. The claim under review is the pair of all-model counterexamples in [the proof](overlap-covariance-inflation.md), not a counterexample to the critical three-dimensional scaling-limit target.
+Research date: 2026-10-03. This records a self-review, not an independent-agent review or formal certificate. The claim under review is the pair of all-model counterexamples in [the proof](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/overlap-covariance-inflation.md), not a counterexample to the critical three-dimensional scaling-limit target.
 
 ## Checked analytic steps
 

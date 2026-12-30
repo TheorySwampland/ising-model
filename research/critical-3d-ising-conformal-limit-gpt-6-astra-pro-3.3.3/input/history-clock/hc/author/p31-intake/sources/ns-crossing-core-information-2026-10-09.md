@@ -10,21 +10,21 @@
 
 ## 1. 原目标及本批的准确位置
 
-[原始题面](../input/problem.md)要求固定三维临界最近邻模型，用同一个固定纯幂和正幅度得到沿全部实数细网格的唯一实温和场及所有 Schwartz 混合矩，并同时证明非高斯性、完整 OS 与聚类、光滑分离点相关函数和包含特殊共形变换的完整协变。[研究计划](../input/research-plan.json)继续将这些分别记为 O1–O5。本批只推进 O3 的原 NS 信息路线；既有归一化切向场、条件推论及必要指数限制仍不足以完成该联合命题。
+原始题面要求固定三维临界最近邻模型，用同一个固定纯幂和正幅度得到沿全部实数细网格的唯一实温和场及所有 Schwartz 混合矩，并同时证明非高斯性、完整 OS 与聚类、光滑分离点相关函数和包含特殊共形变换的完整协变。[研究计划](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json)继续将这些分别记为 O1–O5。本批只推进 O3 的原 NS 信息路线；既有归一化切向场、条件推论及必要指数限制仍不足以完成该联合命题。
 
-P30 的[内容 ddeaa1d](https://github.com/ACACIA0047/ising-model/commit/ddeaa1d4e58e4f43676a6be3272ab8557f7742b1)与[回执 64e28ba](https://github.com/ACACIA0047/ising-model/commit/64e28baf0c56d2c56039a506192f3edc57d2a3a2)均已发布并逐文件回读。本批初始只读 main 恰为该回执，tree 为 `ab87f253e52ea94f8c899535559aa4026790f30c`，本 unit tree 为 `c4aa591d78cbbd04f7ba710b492605501f275ee1`；全部 1,242 个本 unit 文件完全匹配，没有预设任何未发布旧会话成果。
+P30 的[内容 ddeaa1d](https://github.com/TheorySwampland/ising-model/commit/ddeaa1d4e58e4f43676a6be3272ab8557f7742b1)与[回执 64e28ba](https://github.com/TheorySwampland/ising-model/commit/64e28baf0c56d2c56039a506192f3edc57d2a3a2)均已发布并逐文件回读。本批初始只读 main 恰为该回执，tree 为 `ab87f253e52ea94f8c899535559aa4026790f30c`，本 unit tree 为 `c4aa591d78cbbd04f7ba710b492605501f275ee1`；全部 1,242 个本 unit 文件完全匹配，没有预设任何未发布旧会话成果。
 
-[十三 unit 地图](../work/continuation-frontier-p26-2026-10-08.md)和 [P30 有界更新导航](../input/peer-audits/p30-bounded-peer-intake.md.txt)继续提供平等地位的成果与缺口判断。本批只新增两份直接相关 peer 全文的精确采用：固定 `866213b` 的似然屏障 LB，以及固定 `a001459` 的附件放大 RB。各自有限机制被完整阅读、重构并保留署名；未重读的祖先和下界定理没有随引用自动采用。其他 unit 始终只读。
+[十三 unit 地图](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/continuation-frontier-p26-2026-10-08.md)和 [P30 有界更新导航](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p30-bounded-peer-intake.md.txt)继续提供平等地位的成果与缺口判断。本批只新增两份直接相关 peer 全文的精确采用：固定 `866213b` 的似然屏障 LB，以及固定 `a001459` 的附件放大 RB。各自有限机制被完整阅读、重构并保留署名；未重读的祖先和下界定理没有随引用自动采用。其他 unit 始终只读。
 
 ## 2. AC：用真正的源测度支付相对协方差下降
 
-[AC 完整证明](../work/ns-retained-amplification-clock.md)保留原 Gaussian 源和目标律、原查询规则及既有的任意合法停止观察 \(\sigma\le T\)。定义
+[AC 完整证明](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-retained-amplification-clock.md)保留原 Gaussian 源和目标律、原查询规则及既有的任意合法停止观察 \(\sigma\le T\)。定义
 \[
 R_{1,k}=\frac{r_{1,k}}{G_0(x,y)},\qquad
 \kappa_k=\frac{G_{H_k}(x,y)}{G_0(x,y)},\qquad
 \Delta\kappa_k=\kappa_k-\kappa_{k+1}.
 \]
-\(H_k\) 是此前真实查询删边后的图；\(\kappa_0=1\)，且沿每条记录不增加。[IH](../work/ns-predictable-prefix-information.md)与 [KS](../work/killed-source-critical-passage.md)给出真正的第一色有限测度 \(N_1\)，其总质量 \(c=3-2\delta\)，前缀密度正是 \(R_{1,k}\)。所以对非负、查询前已知的量 \(a_k\)，有
+\(H_k\) 是此前真实查询删边后的图；\(\kappa_0=1\)，且沿每条记录不增加。IH与 [KS](../../../../../minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/killed-source-critical-passage.md)给出真正的第一色有限测度 \(N_1\)，其总质量 \(c=3-2\delta\)，前缀密度正是 \(R_{1,k}\)。所以对非负、查询前已知的量 \(a_k\)，有
 \[
 E_P\sum_{k<\sigma}R_{1,k}a_k
 =\int\sum_{k<\sigma}a_k\,dN_1.
@@ -44,7 +44,7 @@ R_{1,k}\frac{\Delta\kappa_k}{\kappa_k}
 \]
 这个界不要求第一色似然有统一上限，也不要求有限平均查询次数。它是原模型中一个已经有限的累计量。
 
-对实际单顶点附件分解，源目标因子 \(\mathcal R_{xy}\) 与普通目标因子 \(v_{xy}\) 不同。已完整阅读并重构的 [RB](../input/peer-audits/p31-peer334-retained-articulation-source.md.txt)给出
+对实际单顶点附件分解，源目标因子 \(\mathcal R_{xy}\) 与普通目标因子 \(v_{xy}\) 不同。已完整阅读并重构的 [RB](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p31-peer334-retained-articulation-source.md.txt)给出
 \[
 1\le\frac{\mathcal R_{xy}}{v_{xy}}
 \le\frac{R_{1,k}}{\kappa_k}.
@@ -59,7 +59,7 @@ AC 将该式与上面的源测度时钟组合，支付附件放大造成的实�
 
 ## 3. CR：另造一个可观察的首次跨越响应
 
-[CR 完整证明](../work/ns-likelihood-crossing-information.md)构造新的停止观察 \(\nu\le T\)，并重新证明其信息下界。P29 的 MC 停止时刻及 P30 文件均未修改。
+[CR 完整证明](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-likelihood-crossing-information.md)构造新的停止观察 \(\nu\le T\)，并重新证明其信息下界。P29 的 MC 停止时刻及 P30 文件均未修改。
 
 先固定 \(\Lambda>1\)、\(0<\rho<1\)。每到一个原记录前缀，按以下次序处理：
 
@@ -77,7 +77,7 @@ AC 将该式与上面的源测度时钟组合，支付附件放大造成的实�
 
 ## 4. 支付整个保护分支，并保留正跨越质量
 
-原 [SP](../work/single-stop-prediction-budget.md) 损失恒等式给 \(E_P(1-\kappa_\tau)=l\le\delta\)。发生保护旗标意味着在原来已有的完整继续记录中，普通相关最终低于 \(\rho\)。因此
+原 SP 损失恒等式给 \(E_P(1-\kappa_\tau)=l\le\delta\)。发生保护旗标意味着在原来已有的完整继续记录中，普通相关最终低于 \(\rho\)。因此
 \[
 P(B)\le\frac{l}{1-\rho}.
 \]
@@ -98,11 +98,11 @@ P(B)\le\frac{l}{1-\rho}.
 
 ## 5. 初始源密度与新的对数信息下界
 
-设 \(g\) 为原成功响应的四标记密度，\(\xi=d\Gamma/dP_U\) 为整个第一色有限测度的初始密度。[UF](../work/ns-normal-completion-information-budget.md)的正常完成分支在原律下有密度至多一，故精确地
+设 \(g\) 为原成功响应的四标记密度，\(\xi=d\Gamma/dP_U\) 为整个第一色有限测度的初始密度。[UF](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-normal-completion-information-budget.md)的正常完成分支在原律下有密度至多一，故精确地
 \[
 \boxed{\xi=mg+f,\qquad0\le f\le1.}
 \]
-在 [IP](../work/ns-conditional-prefix-information.md) 的**同一明确 H 假设族**上，原有每个 \(1<p<2\) 的 \(g\) 矩界给 \(\|\xi\|_p\le2L_p+1\)。这是初始密度的界，没有推成晚时或越界后密度的矩界。
+在 [IP](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-conditional-prefix-information.md) 的**同一明确 H 假设族**上，原有每个 \(1<p<2\) 的 \(g\) 矩界给 \(\|\xi\|_p\le2L_p+1\)。这是初始密度的界，没有推成晚时或越界后密度的矩界。
 
 将 \(N_1^\nu|_C\) 归一化得到新跨越响应，其初始密度至多 \(\xi/n\)，所以初始相对熵一致有界。另一方面，在跨越事件上停止密度大于 \(\Lambda\)，给
 \[
@@ -119,7 +119,7 @@ CR 对这个新停止观察完整重建原 Bernoulli 熵链。分解跨越与非
 
 ## 6. 在该阶段支付普通部分和附件放大
 
-CR 将 AC 的实际三项分配明确推广到 [TK](../work/ns-transverse-query-information.md) 的共同系数
+CR 将 AC 的实际三项分配明确推广到 [TK](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-transverse-query-information.md) 的共同系数
 \[
 \alpha_k=\min\{2\ell_{e_k}\log(1/t),C(p_k)\}.
 \]
@@ -167,15 +167,15 @@ K_R=\delta_R^{-(1-\theta)}
 
 例如固定 \(\theta=\rho=1/2\)，则 \(\Lambda_R=K_R=\delta_R^{-1/2}\)，跨越质量至少 \(2-2\delta_R-3\sqrt{\delta_R}\)，两项已付成本合计至多 \(2t^{-2}\)。剩余核心加尾项仍须承担 \(\tfrac12 n_A\log(1/\delta_R)-O(1)\)。取得与这个必要增长相反的原模型平均上界，才会排除该明确 H 族上的高斯化；本批尚未取得它。
 
-核心可以等于整个查询分量，当前没有保证存在有用的非平凡附件删除。第一色响应上限不等于局部源分母下界，也不控制查询次数。原始纯幂、全尺度完整场与矩、OS 合取及特殊共形协变仍分别开放。不同挑战者仍是固定 \(L\)、原无条件平面参考 \(q\) 下的加权细分箱 KL，包含溢出箱；其 [CB](../work/plane-count-coarse-entropy.md)、[SM](../work/plane-count-source-move-audit.md)、[RP](../work/plane-count-reflection-gluing-audit.md) 边界未变。
+核心可以等于整个查询分量，当前没有保证存在有用的非平凡附件删除。第一色响应上限不等于局部源分母下界，也不控制查询次数。原始纯幂、全尺度完整场与矩、OS 合取及特殊共形协变仍分别开放。不同挑战者仍是固定 \(L\)、原无条件平面参考 \(q\) 下的加权细分箱 KL，包含溢出箱；其 [CB](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/plane-count-coarse-entropy.md)、[SM](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/plane-count-source-move-audit.md)、[RP](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/plane-count-reflection-gluing-audit.md) 边界未变。
 
 ## 8. 审稿、来源和限序
 
-[完整独立审稿](../work/review-p31-amplification-and-crossing.md)与[机器身份记录](../input/peer-audits/p31-proof-review.json)绑定 AC 和 CR 的完整最终稿。AC 由 p26_native 推导；CR 由 root 推导，native 的后续检查属于作者侧核查。p26_review 未贡献这些新定理或扩展，分别重构了全部证明。CR 审稿期间仅将二元非跨越失败熵的记号改为 `fail`，以免与原终止旗标同名；数学内容未变。
+[完整独立审稿](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p31-amplification-and-crossing.md)与[机器身份记录](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p31-proof-review.json)绑定 AC 和 CR 的完整最终稿。AC 由 p26_native 推导；CR 由 root 推导，native 的后续检查属于作者侧核查。p26_review 未贡献这些新定理或扩展，分别重构了全部证明。CR 审稿期间仅将二元非跨越失败熵的记号改为 `fail`，以免与原终止旗标同名；数学内容未变。
 
-[AC 来源](../input/sources/ns-retained-amplification-clock.json)、[CR 来源](../input/sources/ns-likelihood-crossing-information.json)和[本批总记录](../input/sources/p31-crossing-core-information.json)列出精确来源与限序。peer [LB 全文](../input/peer-audits/p31-peer334-likelihood-band-source.md.txt)的首次屏障和保留 overshoot、RB 的普通/源附件权重区别及其区域内删边支付都保留原作者署名。新证明重新建立 prospective guard 和 KL 下界，未把 peer 的 TV 下界跨概率、跨停止规则搬用。
+[AC 来源](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-retained-amplification-clock.json)、[CR 来源](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/ns-likelihood-crossing-information.json)和[本批总记录](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/p31-crossing-core-information.json)列出精确来源与限序。peer [LB 全文](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p31-peer334-likelihood-band-source.md.txt)的首次屏障和保留 overshoot、RB 的普通/源附件权重区别及其区域内删边支付都保留原作者署名。新证明重新建立 prospective guard 和 KL 下界，未把 peer 的 TV 下界跨概率、跨停止规则搬用。
 
-[本批有界 source intake](../input/peer-audits/p31-batch25-source-intake.md.txt)与[范围记录](../input/peer-audits/p31-batch25-source-intake.json)区分完整新读和未采用的祖先。GS 局部上界虽由作者及审稿者完整阅读，未提供本批所需核心平均支付；未采用新的 DSS 或未审完整祖先的幅度定理。root 完整读取了 AC、CR、LB、RB 和总审稿，不把他人的源码阅读范围说成自己的。
+[本批有界 source intake](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p31-batch25-source-intake.md.txt)与[范围记录](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p31-batch25-source-intake.json)区分完整新读和未采用的祖先。GS 局部上界虽由作者及审稿者完整阅读，未提供本批所需核心平均支付；未采用新的 DSS 或未审完整祖先的幅度定理。root 完整读取了 AC、CR、LB、RB 和总审稿，不把他人的源码阅读范围说成自己的。
 
 临界通过始终先固定原物理标记、有限已揭示前缀和实际有限附件集合，再取自由外盒极限。停止旗标在已经构成的真实临界律上定义；随后进行完整固定实数 \(R\) 的 Gaussian 与查询非负求和，最后才选择尺度阈值并使用 H 族。没有假设有限平均寿命、统一源分母或阈值指示函数在弱极限中稳定。无需数值、枚举或模拟程序；装配检查与数学独立审稿分别记录。
 

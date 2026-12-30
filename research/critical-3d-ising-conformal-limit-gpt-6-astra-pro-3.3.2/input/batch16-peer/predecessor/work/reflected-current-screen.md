@@ -1,10 +1,10 @@
 # Reflected current screen
 
-The [positive-cone refinement](positive-cone-boundary-screen.md) makes the relative prediction bound uniform over every nonnegative scale-dependent linear target in an inner cube. Its boundary innovation and current-interface identities retain a quantitative critical-flux gap; the signed and nonlinear maximal-correlation extensions are not established.
+The [positive-cone refinement](../../../../../critical-3d-ising-conformal-limit/work/positive-cone-boundary-screen.md) makes the relative prediction bound uniform over every nonnegative scale-dependent linear target in an inner cube. Its boundary innovation and current-interface identities retain a quantitative critical-flux gap; the signed and nonlinear maximal-correlation extensions are not established.
 
 Written 2026-10-02. In a finite ferromagnetic Ising graph separated into two reflected halves by a set of fixed vertices, the current hitting kernel is at most twice the reflected spin covariance, entry by entry. Combining this estimate with the [current prediction and union bound](current-hit-prediction.md) controls prediction of every nonnegative linear bulk spin sum from a closed cubical boundary. A monotone coupling and association extend the bound to Lipschitz functions of signed bulk smears. Along a hypothetical white covariance tangent, their conditional finite-dimensional laws given the entire cube exterior converge to deterministic white Gaussian laws in the prescribed critical state.
 
-This closes the finite-face joining step for bulk observables with support separated from the cube boundary. It does not prove an absolute sharpness-flux contraction, exclude the white endpoint, or establish the scaling limit required in [the problem](../input/problem.md).
+This closes the finite-face joining step for bulk observables with support separated from the cube boundary. It does not prove an absolute sharpness-flux contraction, exclude the white endpoint, or establish the scaling limit required in [the problem](../../../problem.md).
 
 ## Finite reflection
 
@@ -229,7 +229,7 @@ The distant companion planes are necessary for the common-torus reflection argum
 
 ## Critical-state passage
 
-Keep \(r\) and the finite target \(M\) fixed while taking \(L\to\infty\). Every subsequential local torus limit is a Gibbs state, because any fixed finite-volume conditional specification agrees with the lattice specification once the torus is large enough. Critical uniqueness for the nearest-neighbor Ising model on \(\mathbb Z^3\), following from vanishing critical spontaneous magnetization, identifies that limit with the prescribed free state \(\mu_{\beta_c}^{\rm f}\). The critical-continuity input and the equivalence between vanishing plus magnetization and uniqueness are given in the [archived Aizenman–Duminil-Copin–Sidoravicius source](../input/arxiv/1311.1937v3/source/main.tex), at the corollary labelled `cor:main` and the appendix proposition labelled `prop:GScont`, respectively.
+Keep \(r\) and the finite target \(M\) fixed while taking \(L\to\infty\). Every subsequential local torus limit is a Gibbs state, because any fixed finite-volume conditional specification agrees with the lattice specification once the torus is large enough. Critical uniqueness for the nearest-neighbor Ising model on \(\mathbb Z^3\), following from vanishing critical spontaneous magnetization, identifies that limit with the prescribed free state \(\mu_{\beta_c}^{\rm f}\). The critical-continuity input and the equivalence between vanishing plus magnetization and uniqueness are given in the archived Aizenman–Duminil-Copin–Sidoravicius source, at the corollary labelled `cor:main` and the appendix proposition labelled `prop:GScont`, respectively.
 
 Both sides of (17) depend on finitely many spins once \(r\) is fixed. The predictor uses only the finite external vertex boundary. Its second moment is a continuous function of the corresponding finite joint probabilities, by the finite-observation formula in the [current note](current-hit-prediction.md#exhaustion-and-infinite-observation). The reflected target supports do not wrap around the torus for large \(L\). Thus (17) passes to \(\mu_{\beta_c}^{\rm f}\):
 
@@ -297,7 +297,7 @@ The means of \(F(V)\) need not vanish, and neither \(F\) nor the signed smears n
 
 ## White-sequence consequence
 
-Use the notation of the [white domain-transfer analysis](white-tangent-domain-transfer.md#vanishing-image-loss-along-a-white-tangent):
+Use the notation of the [white domain-transfer analysis](../../../../../critical-3d-ising-conformal-limit/work/white-tangent-domain-transfer.md#vanishing-image-loss-along-a-white-tangent):
 
 \[
 \chi_N=\sum_{|z|_\infty\le N}G(z),\qquad
@@ -348,7 +348,7 @@ For any bounded coordinatewise Lipschitz \(F\), the envelope in (18a) has the fi
 
 A countable bounded-Lipschitz determining family and unconditional tightness imply that the conditional law of \(V_N\) given \(\mathcal E_N\) converges weakly in probability to the deterministic law of \(V\). Conditional tightness follows in probability from the unconditional tail bound by Markov's inequality.
 
-There is also conditional moment convergence. The uniform moments of all orders supplied by the [normalized compactness argument](compactness-route.md) and the [white tangent criterion](contact-white-noise-criterion.md) allow every fixed polynomial \(P\) to be approximated by bounded Lipschitz truncations, uniformly in any fixed finite \(L^p\). Conditional expectation is an \(L^p\) contraction for \(p\ge1\). The bounded approximation in (22) converges in every finite \(L^p\), using boundedness for \(p>2\). The truncation errors tend to zero by a higher moment, so
+There is also conditional moment convergence. The uniform moments of all orders supplied by the [normalized compactness argument](../../../../../critical-3d-ising-conformal-limit/work/compactness-route.md) and the [white tangent criterion](../../../../../critical-3d-ising-conformal-limit/work/contact-white-noise-criterion.md) allow every fixed polynomial \(P\) to be approximated by bounded Lipschitz truncations, uniformly in any fixed finite \(L^p\). Conditional expectation is an \(L^p\) contraction for \(p\ge1\). The bounded approximation in (22) converges in every finite \(L^p\), using boundedness for \(p>2\). The truncation errors tend to zero by a higher moment, so
 
 \[
 \boxed{
@@ -372,4 +372,4 @@ These conclusions supply the previously missing joining of the six faces for com
 
 Three independent readers passed the complete written derivation through (21), including the coefficientwise partition comparison, the sourced component identities and zero-covariance case, the common-torus construction, finite-spin passage to the critical free state, and order of limits. Two independent readers then passed the full updated note, including the explicit normalization, weighted quadratic refinement, nonlinear envelope, conditional weak convergence, conditional polynomial moments in every finite \(L^p\), and decorrelation from uniformly bounded exterior observables.
 
-The [exact rational checker](current-hit-prediction-check.py) passes 690 current-prediction checks on four finite graphs and 10 reflected-pair checks on four mirrored graphs. The latter include a pair connected only through the boundary, with \(g_0=0<g\), and mixed-sign boundary fields. These finite checks verify representative algebra and normalization; the argument above supplies the general proof.
+The [exact rational checker](../../../../../critical-3d-ising-conformal-limit/work/current-hit-prediction-check.py) passes 690 current-prediction checks on four finite graphs and 10 reflected-pair checks on four mirrored graphs. The latter include a pair connected only through the boundary, with \(g_0=0<g\), and mixed-sign boundary fields. These finite checks verify representative algebra and normalization; the argument above supplies the general proof.

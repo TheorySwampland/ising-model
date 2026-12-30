@@ -16,9 +16,9 @@ Each fetched Git blob was independently checked against the returned remote SHA.
 
 | Public chain | Seven actual bodies, LF | Main Git blob | My scope |
 |---|---|---|---|
-| [PVU70](pvu70-full-chain-reference/original-gram-positive-volterra-undamping.md) | 365 / 328 / 103 / 249 / 361 / 73 / 203 | 8dbbe3a0a68be2a89d04b83524f46ce4604cc00b | All seven FULL in this source-reception phase. |
-| [CPD69](pvu70-full-chain-reference/original-gram-component-predictable-damping.md) | 377 / 182 / 113 / 271 / 239 / 98 / 247 | e9cc03e6b4f358040c933b9e0e0ad99ed99a1cb4 | Main FULL in my preceding P82/CPD69 intake, identical fixed bytes refetched here; remaining six FULL now. |
-| [CEA65](pvu70-full-chain-reference/original-gram-conditional-exit-amplification.md) | 357 / 379 / 93 / 321 / 358 / 101 / 308 | 6e70aad2a0544964dcd482ea777f32295ef97d31 | All seven FULL now. |
+| PVU70 | 365 / 328 / 103 / 249 / 361 / 73 / 203 | 8dbbe3a0a68be2a89d04b83524f46ce4604cc00b | All seven FULL in this source-reception phase. |
+| CPD69 | 377 / 182 / 113 / 271 / 239 / 98 / 247 | e9cc03e6b4f358040c933b9e0e0ad99ed99a1cb4 | Main FULL in my preceding P82/CPD69 intake, identical fixed bytes refetched here; remaining six FULL now. |
+| CEA65 | 357 / 379 / 93 / 321 / 358 / 101 / 308 | 6e70aad2a0544964dcd482ea777f32295ef97d31 | All seven FULL now. |
 
 These are respectively 1682, 1527 and 1917 LF. The order in the table is main,
 source, author freeze, complete review, review evidence, actual author acceptance
@@ -43,7 +43,7 @@ silently rewritten. Their original complete reviews remain one per manuscript.
 
 ## 2. Necessary predecessor depth and bounded adoption
 
-I fetched the exact [MCS main](pvu70-full-chain-reference/original-gram-mass-compensated-stopping.md),
+I fetched the exact MCS main,
 Git `0d61fe54b429895fb0f0bd531f6c6c6a679c5aaa`, and directly read **1–220 of462 LF**.
 This covers its full finite/current/once-Gram contract, actual likelihood direction,
 innovation and exact power drift MCS2–12, plus the start of its stopping section.

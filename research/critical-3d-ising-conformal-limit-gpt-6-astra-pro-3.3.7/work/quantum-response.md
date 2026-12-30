@@ -43,9 +43,9 @@ Multiplication by \(\sqrt\mu\) is a unitary map to ordinary counting-measure coo
 ## 2. An inherited observable bound that really applies to this unit
 
 After the candidate was formed, the pinned repository comparison identified
-[unit 2, dynamic-block-corrector.md](https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md),
+[unit 2, dynamic-block-corrector.md](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md),
 blob ac8e8df0931bf1ad1326946cf841ab0552e9ba9e. Its setup and complete proofs through equations (3)–(20) were read and checked, including the infinite-state interpretation. The companion
-[dynamic-response-memory.md](https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-response-memory.md),
+[dynamic-response-memory.md](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-response-memory.md),
 blob 6ac6117cb43dbc3637a1bb3e3aea6eb516b7e73e, was read in full for its stated response and Gaussian-memory scope.
 
 Here is the exact inherited interface, without adopting a power law. All quantities are in the prescribed infinite critical free state. Define

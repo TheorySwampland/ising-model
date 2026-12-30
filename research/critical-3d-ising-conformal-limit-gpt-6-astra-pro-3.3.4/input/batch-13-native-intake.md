@@ -10,8 +10,8 @@ The only new remote mathematical files opened for this intake were the following
 
 | Source | Bytes / LF | Git blob | SHA-256 |
 | --- | --- | --- | --- |
-| [self-source-total-odd-occupation.md](https://github.com/ACACIA0047/ising-model/blob/26ebc3e8e93ce3faa28c11520a2e28e4aba868c7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/self-source-total-odd-occupation.md) | 24,186 / 294 | fe5f9d83bfc8a0b9c00ec1a26f246e1ae544a701 | 34c099a14521cb9250e3de4ddf7e611354c96a01b5b11b690a316c31a300ed3a |
-| [review-self-source-total-odd-occupation.md](https://github.com/ACACIA0047/ising-model/blob/26ebc3e8e93ce3faa28c11520a2e28e4aba868c7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-self-source-total-odd-occupation.md) | 26,673 / 157 | 1f2297b7141cc00c62cf14e2529075b89bf0fc63 | 3bf72571c3657a8a432d8f4cd7b31a5cc92d54ba27fc3dd6c4500a4f3771aae4 |
+| [self-source-total-odd-occupation.md](https://github.com/TheorySwampland/ising-model/blob/26ebc3e8e93ce3faa28c11520a2e28e4aba868c7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/self-source-total-odd-occupation.md) | 24,186 / 294 | fe5f9d83bfc8a0b9c00ec1a26f246e1ae544a701 | 34c099a14521cb9250e3de4ddf7e611354c96a01b5b11b690a316c31a300ed3a |
+| [review-self-source-total-odd-occupation.md](https://github.com/TheorySwampland/ising-model/blob/26ebc3e8e93ce3faa28c11520a2e28e4aba868c7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-self-source-total-odd-occupation.md) | 26,673 / 157 | 1f2297b7141cc00c62cf14e2529075b89bf0fc63 | 3bf72571c3657a8a432d8f4cd7b31a5cc92d54ba27fc3dd6c4500a4f3771aae4 |
 
 **Complete reading:** all author sections 1–8, all SO1–SO22 displays, every limitation and source/provenance paragraph; all review sections 1–9, including its upstream reading scopes and canonical binding statement. The first combined tool display was truncated; the author ending was reread and the entire review was displayed again without truncation. No omitted text is counted as read.
 

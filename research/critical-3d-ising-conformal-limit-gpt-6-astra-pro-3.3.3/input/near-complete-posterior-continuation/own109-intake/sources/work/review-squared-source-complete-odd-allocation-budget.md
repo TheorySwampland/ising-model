@@ -1,6 +1,6 @@
 # Independent review of the squared-source complete odd allocation budget
 
-Publication navigation: [batch report](../output/continuation-squared-source-odd-allocation-2026-10-09.md) · [reviewed main](squared-source-complete-odd-allocation-budget.md) · [exact frozen originals](../input/squared-source-odd-allocation-intake/frozen-manuscripts.json). Only this navigation was added; the complete review and its original reading/role statements remain unchanged.
+Publication navigation: [batch report](../output/continuation-squared-source-odd-allocation-2026-10-09.md) · [reviewed main](squared-source-complete-odd-allocation-budget.md) · [exact frozen originals](../../../../squared-source-odd-allocation-intake/frozen-manuscripts.json). Only this navigation was added; the complete review and its original reading/role statements remain unchanged.
 
 Unit: Ising 3.3.3. Reviewer: review_native_initial_cost (NI). Author: retained_profile_continuation. Date: 2026-10-09 UTC.
 

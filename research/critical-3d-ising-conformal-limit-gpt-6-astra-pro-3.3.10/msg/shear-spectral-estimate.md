@@ -39,9 +39,9 @@ Q_{12}(x)=\sigma_x\sigma_{x+e_1+e_2}
 与本批 [loop-action-response](../work/loop-action-response.md) 的实际能量切向量已逐式核对：其 (L17) 非对角候选在同一 plaquette 中心严格为 \(Q^0_{kl}=-\beta_c Q_{kl}/2\)，故本估计的平方范数常数乘 \(\beta_c^2/4\) 可直接供给该候选。完整对称张量收缩的两次计数另纳入 profile；没有覆盖对角分量或第三法向。
 
 方法复用的原始切片来源是 -2 unit
-[固定 f245ef4 的 anisotropic-bond-variance](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md)；
+[固定 f245ef4 的 anisotropic-bond-variance](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md)；
 谱尾与双 alias 来源是 3.3.5
-[固定 dcf15c5 的 symmetric-contact](https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/symmetric-contact.md)。
+[固定 dcf15c5 的 symmetric-contact](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/symmetric-contact.md)。
 主稿保留 blob、重新核对的反射符号与实际模型适用范围。没有将其他 unit 的 \(E_g\) 第三轴补全直接套给 \(T_{2g}\) 剪切。
 
 最小精确核验已通过，见

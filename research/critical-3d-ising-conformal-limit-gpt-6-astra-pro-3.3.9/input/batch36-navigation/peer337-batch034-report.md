@@ -1,6 +1,6 @@
 # Batch 034 — Sparse plane information at the original critical law
 
-**Unit: Ising 3.3.7. Date: 2026-10-12 UTC. Mathematical contributors: root and audit_response.** This is the scientific report for [SPI034](../work/sparse-plane-information.md), author v1. The sole new complete noncontributor [review](../work/review-sparse-plane-information.md), by audit033, is **PASS** with no mathematical revision; the author actually read and accepted it. Exact identities and actual reception times are recorded below. No future 034 publication or root reception of this report is asserted.
+**Unit: Ising 3.3.7. Date: 2026-10-12 UTC. Mathematical contributors: root and audit_response.** This is the scientific report for [SPI034](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/sparse-plane-information.md), author v1. The sole new complete noncontributor [review](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-sparse-plane-information.md), by audit033, is **PASS** with no mathematical revision; the author actually read and accepted it. Exact identities and actual reception times are recorded below. No future 034 publication or root reception of this report is asserted.
 
 ## 1. Result and the original goal
 
@@ -117,7 +117,7 @@ If the budget tends to zero, transforms converge uniformly on compact complex se
 
 ## 5. Weighted H2 bounds and the full-plane benchmark
 
-The inherited [BS7–8/16](../work/boundary-screening.md) derives \(G(x)\le C(1+|x|)^{-2\Delta}\) from H2. The complete [WC23–26](../work/weak-channel.md) Schwartz convolution estimate is retained with its attribution:
+The inherited [BS7–8/16](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/boundary-screening.md) derives \(G(x)\le C(1+|x|)^{-2\Delta}\) from H2. The complete [WC23–26](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/weak-channel.md) Schwartz convolution estimate is retained with its attribution:
 \[
  b_i(\Phi_a(f))\le C_fa^\Delta(1+|ai|)^{-2\Delta}.
 \]
@@ -134,7 +134,7 @@ Then
 \]
 If \(W_a\to0\), all fixed finite Lp norms and compact entire-transform errors vanish. In particular \(|A_a|=o(a^{-2\Delta})\) suffices uniformly over the sets. This conclusion is obtained at each actual mesh; it does not rely on uniform martingale convergence through an infinite plane exhaustion.
 
-For the positive compact upper source, the original full-plane theorem [IF1–3](../work/information-flow.md), already used in LS37, gives
+For the positive compact upper source, the original full-plane theorem [IF1–3](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/information-flow.md), already used in LS37, gives
 \[
  m_P=E(U_a\mid\sigma_P),\qquad
  \|m_P\|_2^2=E(U_a\theta U_a)\longrightarrow
@@ -188,7 +188,7 @@ A minimum-MSE tuple separately attains the averaged MSE upper bound. These two c
 
 ## 7. The matched observation exponent
 
-The H2-only [BS3/17–22](../work/boundary-screening.md) gives, for the positive compact upper f and plane h,
+The H2-only [BS3/17–22](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/boundary-screening.md) gives, for the positive compact upper f and plane h,
 \[
  q_a\longrightarrow q_{f,h}
  =\int f(t,z)h(w)(t^2+|z-w|^2)^{-\Delta}\,dt\,dz\,dw>0,

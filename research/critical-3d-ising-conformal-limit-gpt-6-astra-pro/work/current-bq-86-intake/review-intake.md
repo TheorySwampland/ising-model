@@ -15,7 +15,7 @@ the complete 24,727-byte current BQR author manuscript, the complete
 audit and manifest. I reconstructed the finite scalar estimate, common-source
 six-point bounds, endpoint interpolation, four mask strata, complete Appell
 correction and both new composition steps. The BQR publication is fixed at
-[86ff8d0](https://github.com/ACACIA0047/ising-model/commit/86ff8d0bd715e1985fde91b003d56257eb9bc960).
+[86ff8d0](https://github.com/TheorySwampland/ising-model/commit/86ff8d0bd715e1985fde91b003d56257eb9bc960).
 The new H and compact-target results are BI12–BI16, written by
 survey_geometry, and are not attributed to the peer's Gaussian/SQ theorem.
 

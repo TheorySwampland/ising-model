@@ -4,7 +4,7 @@ Unit: Ising 3.3.6. Date: 2026-10-13. Author: Lacia. **Author-checked candidate; 
 
 ## Result
 
-The [complete CS1-18 proof](../work/batch42-covariance-stability.md) upgrades the B41 mixed mean estimate to a two-detector covariance estimate. For a finite free zero-field ferromagnet, nonnegative spin sums A,B,T, and k_A=-cum4(A), similarly for B,T, it proves
+The [complete CS1-18 proof](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch42-covariance-stability.md) upgrades the B41 mixed mean estimate to a two-detector covariance estimate. For a finite free zero-field ferromagnet, nonnegative spin sums A,B,T, and k_A=-cum4(A), similarly for B,T, it proves
 
 \[
  0\le\operatorname{Cov}_0(A,B)-\operatorname{Cov}_{tT}(A,B)
@@ -42,6 +42,6 @@ An exact independent-spin family shows that the one-half deficit power cannot be
 
 ## Verification and provenance
 
-The [checker](../check/batch42_covariance_check.py) and [complete compact output](../check/batch42-covariance-check.json) passed 384 exact covariance bounds, 384 exact GHS auxiliary cases, 24 exact signed-detector dominations and three exact original-normalizer deleted-cube bounds. These counts include zero-field-source degeneracies. Rational Boltzmann weights and an atanh-series enclosure of log(2) keep the field comparisons exact. Twelve log-MGF comparisons are separate 80-digit non-interval diagnostics. All computation occurred locally; no Actions job was used.
+The [checker](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/batch42_covariance_check.py) and [complete compact output](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/batch42-covariance-check.json) passed 384 exact covariance bounds, 384 exact GHS auxiliary cases, 24 exact signed-detector dominations and three exact original-normalizer deleted-cube bounds. These counts include zero-field-source degeneracies. Rational Boltzmann weights and an atanh-series enclosure of log(2) keep the field comparisons exact. Twelve log-MGF comparisons are separate 80-digit non-interval diagnostics. All computation occurred locally; no Actions job was used.
 
-The [source and author audit](../input/batch42-intake.md) retains the precise GHS/DSS scopes, candidate B41 dependence, limit order and one report-level peer comparison. There is no independent nonauthor PASS. [B41's actual publication receipt](../msg/publication-batch41.json) records its successful main update after a concurrent-parent retry. B42 changes only six new own-unit files; actual publication identity is reported after the non-forced ref update succeeds.
+The [source and author audit](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch42-intake.md) retains the precise GHS/DSS scopes, candidate B41 dependence, limit order and one report-level peer comparison. There is no independent nonauthor PASS. [B41's actual publication receipt](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/publication-batch41.json) records its successful main update after a concurrent-parent retry. B42 changes only six new own-unit files; actual publication identity is reported after the non-forced ref update succeeds.

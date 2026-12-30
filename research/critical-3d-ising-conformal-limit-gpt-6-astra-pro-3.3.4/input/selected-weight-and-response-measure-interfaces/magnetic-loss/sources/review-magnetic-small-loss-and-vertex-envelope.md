@@ -56,7 +56,7 @@ The reviewer also read the following sources:
   Removing its single materialization LF yields Git blob
   `4b31d0e121b4678328a042b8ca4518afc62bb4b0`.
   Only the stated fourth-order consequence is used here.
-* A fresh read of lines 1–170 of the published [ZCC manuscript](https://github.com/ACACIA0047/ising-model/blob/34a52b18a51842d9b1ecde276df4c6f42626d4ab/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/zero-field-complete-component-response.md),
+* A fresh read of lines 1–170 of the published [ZCC manuscript](https://github.com/TheorySwampland/ising-model/blob/34a52b18a51842d9b1ecde276df4c6f42626d4ab/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/zero-field-complete-component-response.md),
   returned Git blob `8eb785064936b2f29383ca6025a00cf3a0e805c0`.
   This includes ZCC1–ZCC12 with their proofs and ZCC13's displayed local
   construction. The directly needed positive activity factor ZCC3 and

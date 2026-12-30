@@ -25,7 +25,7 @@
 
 已有条件性矩桥、接触分类、Euclidean 对称和 OS 接口继续在各自已付假设下保留。本批没有把它们撤销，也没有把尚缺主 law 的条件桥计为固定纯幂全标度极限。最核心的缺口仍是固定纯幂、全部实 mesh 的唯一非零 law，严格正的非 Gaussian 幅度，以及完整特殊共形闭合。
 
-接续基线是已实际发表、完整不可变回读的第二十一批提交 [434b5816](https://github.com/ACACIA0047/ising-model/commit/434b58166cc80fcf01d4a73bd02287a5b7e1cc16)。本批主要数学来源固定于远端 main 的 [a6b635ee](https://github.com/ACACIA0047/ising-model/commit/a6b635ee3226ae73f2ccac7c27933a2dcabcc96a)，观察时间为 2026-10-08 23:17:28 UTC。该快照的本 unit 完整树仍为 7a6898ed5d1f33028991edd728a75d9de154ebdc，含 457 个 blob、6 个目录。写新稿之前，隔离副本的全部 457 个 blob 与发表基线逐项一致，没有把旧会话的未发布内容当作恢复文件。
+接续基线是已实际发表、完整不可变回读的第二十一批提交 [434b5816](https://github.com/TheorySwampland/ising-model/commit/434b58166cc80fcf01d4a73bd02287a5b7e1cc16)。本批主要数学来源固定于远端 main 的 [a6b635ee](https://github.com/TheorySwampland/ising-model/commit/a6b635ee3226ae73f2ccac7c27933a2dcabcc96a)，观察时间为 2026-10-08 23:17:28 UTC。该快照的本 unit 完整树仍为 7a6898ed5d1f33028991edd728a75d9de154ebdc，含 457 个 blob、6 个目录。写新稿之前，隔离副本的全部 457 个 blob 与发表基线逐项一致，没有把旧会话的未发布内容当作恢复文件。
 
 十三个现有 unit 均做了完整、不截断的递归树盘点。基线到来源 pin 有 39 个提交、778 个新增 blob、31 个修改 blob、零删除，合计 809 项 blob 变化；九个 unit 有变化。GitHub compare 的文件列表恰好截在 300 项，因此它没有被当作完整清单。独立核对使用 22 个不同的完整 unit 树，并重建其 474 个子树哈希。
 
@@ -274,11 +274,11 @@ E[(w/\lambda)(T)].
 | 3.3.9 删域几何与磁化簇 | 实际 complete 簇的直接源占据和细管质量趋零；可能的四阶幅度主要留在删域后的 complement response | 不可丢掉 prediction 与 boundary covariance enhancement 的差；原 3.3.5 NW 的更精确 two-visit 式未被替换 |
 | 3.3.10 最新报告 | 精确 auxiliary 表示、loop-source 接口与所需谱尾条件的分类 | 统一非零 tensor amplitude、trace／Weyl／SCT 和更强谱尾仍未付 |
 
-在准备期间，另读取到 main [02d5dfbc](https://github.com/ACACIA0047/ising-model/commit/02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c)。它比来源 pin 又多四个提交。root 全文读取了其中 3.3.3 的 [root-mass FK/current attachment](https://github.com/ACACIA0047/ising-model/blob/02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-mass-fk-moments-and-current-attachment.md) 和 3.3.2 的 [adaptive vacuum exploration](https://github.com/ACACIA0047/ising-model/blob/02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/adaptive-vacuum-exploration-count.md) 两份主稿，未把其链接审查或祖先冒称新全文读取。
+在准备期间，另读取到 main [02d5dfbc](https://github.com/TheorySwampland/ising-model/commit/02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c)。它比来源 pin 又多四个提交。root 全文读取了其中 3.3.3 的 [root-mass FK/current attachment](https://github.com/TheorySwampland/ising-model/blob/02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-mass-fk-moments-and-current-attachment.md) 和 3.3.2 的 [adaptive vacuum exploration](https://github.com/TheorySwampland/ising-model/blob/02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/adaptive-vacuum-exploration-count.md) 两份主稿，未把其链接审查或祖先冒称新全文读取。
 
 前者给原 FK root-mass 倾斜的矩预算，并把一次 current-to-FK 的空间包含表示为真实 crossing 边计数的 Laplace 因子；所需边界接附计数紧性仍缺。后者允许根据完整第一 current 及已完成 vacuum 分量选择自适应 seed，给出原完整 \(C\) 的 vacuum 分量数下尾 \(P(K\le N)\le C\sqrt{N/\Lambda_R}\)（同一指定 SQ，概率截在一）。计数包含孤点，不等于指定平面的质量或宏观分叉数。二者作为下一步选路来源，不反填为本批冻结证明的前提。
 
-随后只读观察到 [2fb25bea](https://github.com/ACACIA0047/ising-model/commit/2fb25beaf5786d42a502d798d1b724bf7f97befc)，比上一个观察多五个提交、88 个文件变化，本 unit 的已发表树仍为同一个 7a6898ed5d1f33028991edd728a75d9de154ebdc。限定增量核读完整读取了 3.3.2 BQC、3.3.6 GO／VO 三份主稿及 3.3.4／3.3.9／3.3.6 的三份最新报告；332 status 和入口只读来源清单所列段落，链接 reviews 未读。该核读的原文身份、实际行段及完整 findings 归档于本批 source。
+随后只读观察到 [2fb25bea](https://github.com/TheorySwampland/ising-model/commit/2fb25beaf5786d42a502d798d1b724bf7f97befc)，比上一个观察多五个提交、88 个文件变化，本 unit 的已发表树仍为同一个 7a6898ed5d1f33028991edd728a75d9de154ebdc。限定增量核读完整读取了 3.3.2 BQC、3.3.6 GO／VO 三份主稿及 3.3.4／3.3.9／3.3.6 的三份最新报告；332 status 和入口只读来源清单所列段落，链接 reviews 未读。该核读的原文身份、实际行段及完整 findings 归档于本批 source。
 
 BQC 把上述原 complete component 的真空分量数下尾推进到全部实尺度，其归一化由原 Gaussian bubble 比给定，仍未把分量放到指定平面，也没有支付正非 Gaussian 幅度。GO／VO 确定了双副本 allocation 的有限对角观察优化及非负线性方向的 constrained precision energy；它们的物理变量和信号与 UC 不同。GO15 也明确证明了本批 GW 经 CT 使用并归功的同一个全实磁化率滑动幂二输入，因此这里记录实际重合，不宣称该输入属于本批首创。GO／VO 不含本批四／五位置增长尺度传播或单副本 Gaussian 三阶估计器的完整定理；这只是指定已读文本的比较。
 

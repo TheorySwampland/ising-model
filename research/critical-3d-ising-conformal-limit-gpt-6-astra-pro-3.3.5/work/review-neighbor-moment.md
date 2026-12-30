@@ -12,7 +12,7 @@
 | `work/regularity-transfer.md` | `7beaaf6e9ac3fa9777b893c37784d6a35a5e178a` | 闭图连续性、定量包络、全阶共同半范数、Hermite 完整测试函数界 |
 | `work/variance-field.md` | `1c7ccfc72cf2aad1a5794d9a099f65a0ec49e15c` | 块方差规范、真实 Hilbert 紧性、非零性、一般 mesh 比较及有限对称性 |
 
-仓库路径前缀为 `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/`。可在 [固定快照的矩桥接](https://github.com/ACACIA0047/ising-model/blob/9a6f54e80dde7256554c160575daefc5797b2065/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/moment-transfer.md) 及相邻文件查看来源。
+仓库路径前缀为 `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/`。可在 [固定快照的矩桥接](https://github.com/TheorySwampland/ising-model/blob/9a6f54e80dde7256554c160575daefc5797b2065/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/moment-transfer.md) 及相邻文件查看来源。
 
 **结论：上述范围通过独立核查。** 特别是，对原题这类零场铁磁场，已有 `S′` 依分布收敛确实自动给全部固定 Schwartz 混合矩收敛。这是来源单元已完成的桥接，不记作本单元的新发现。下面重新给出本单元后续实际需要的推导，并将共同半范数加强到预极限。
 

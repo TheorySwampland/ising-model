@@ -269,17 +269,17 @@ Only self-authored string, UTF-8, hash and Git administrative operations were ex
 
 Core inputs: [QVL], [SEP], [ARV], [NBB], [FNB], [LTV], [ACO], [RHC], [DR], [DG], [NQ], [OTG], [RS]. Primary scope: [DSS]. The companion ledger binds every completely read review and context body as well.
 
-[QVL]: https://github.com/ACACIA0047/ising-model/blob/2bd8edb45124c287da6ad606b556fe479f3a0698/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md
-[SEP]: https://github.com/ACACIA0047/ising-model/blob/2bd8edb45124c287da6ad606b556fe479f3a0698/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-endpoint-payment-for-actual-remaining-graph-queries.md
-[ARV]: https://github.com/ACACIA0047/ising-model/blob/a598c608fa8dfa37cb3399fad3b920808b0d165b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/affinity-retained-free-variance.md
-[NBB]: https://github.com/ACACIA0047/ising-model/blob/a598c608fa8dfa37cb3399fad3b920808b0d165b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-cut-edge-response-and-boundary-density.md
-[FNB]: https://github.com/ACACIA0047/ising-model/blob/2bd8edb45124c287da6ad606b556fe479f3a0698/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-feasibility-weighted-nonbridge-payment.md
-[LTV]: https://github.com/ACACIA0047/ising-model/blob/2bd8edb45124c287da6ad606b556fe479f3a0698/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-and-vacancy-response.md
-[ACO]: https://github.com/ACACIA0047/ising-model/blob/2bd8edb45124c287da6ad606b556fe479f3a0698/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-cubic-allocation-capacity-obstruction.md
-[RHC]: https://github.com/ACACIA0047/ising-model/blob/2bd8edb45124c287da6ad606b556fe479f3a0698/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-response-height-and-cycle-obstruction.md
-[DR]: https://github.com/ACACIA0047/ising-model/blob/2bd8edb45124c287da6ad606b556fe479f3a0698/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/deletion-response.md
-[DG]: https://github.com/ACACIA0047/ising-model/blob/bff9c50526343056072c624a5748893f97f8d364/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/deletion-geometry.md
-[NQ]: https://github.com/ACACIA0047/ising-model/blob/bff9c50526343056072c624a5748893f97f8d364/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-terminal-nonlinear-square-response.md
-[OTG]: https://github.com/ACACIA0047/ising-model/blob/bff9c50526343056072c624a5748893f97f8d364/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/observed-core-deletion-transfer-guard.md
-[RS]: https://github.com/ACACIA0047/ising-model/blob/bff9c50526343056072c624a5748893f97f8d364/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/raw-spin-complete-overlap-budget.md
+[QVL]: https://github.com/TheorySwampland/ising-model/blob/2bd8edb45124c287da6ad606b556fe479f3a0698/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/proper-q-ordinary-variance-loss-and-fresh-spin-transfer.md
+[SEP]: https://github.com/TheorySwampland/ising-model/blob/2bd8edb45124c287da6ad606b556fe479f3a0698/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-endpoint-payment-for-actual-remaining-graph-queries.md
+[ARV]: https://github.com/TheorySwampland/ising-model/blob/a598c608fa8dfa37cb3399fad3b920808b0d165b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/affinity-retained-free-variance.md
+[NBB]: https://github.com/TheorySwampland/ising-model/blob/a598c608fa8dfa37cb3399fad3b920808b0d165b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-cut-edge-response-and-boundary-density.md
+[FNB]: https://github.com/TheorySwampland/ising-model/blob/2bd8edb45124c287da6ad606b556fe479f3a0698/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-feasibility-weighted-nonbridge-payment.md
+[LTV]: https://github.com/TheorySwampland/ising-model/blob/2bd8edb45124c287da6ad606b556fe479f3a0698/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-and-vacancy-response.md
+[ACO]: https://github.com/TheorySwampland/ising-model/blob/2bd8edb45124c287da6ad606b556fe479f3a0698/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-cubic-allocation-capacity-obstruction.md
+[RHC]: https://github.com/TheorySwampland/ising-model/blob/2bd8edb45124c287da6ad606b556fe479f3a0698/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-response-height-and-cycle-obstruction.md
+[DR]: https://github.com/TheorySwampland/ising-model/blob/2bd8edb45124c287da6ad606b556fe479f3a0698/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/deletion-response.md
+[DG]: https://github.com/TheorySwampland/ising-model/blob/bff9c50526343056072c624a5748893f97f8d364/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/deletion-geometry.md
+[NQ]: https://github.com/TheorySwampland/ising-model/blob/bff9c50526343056072c624a5748893f97f8d364/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-terminal-nonlinear-square-response.md
+[OTG]: https://github.com/TheorySwampland/ising-model/blob/bff9c50526343056072c624a5748893f97f8d364/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/observed-core-deletion-transfer-guard.md
+[RS]: https://github.com/TheorySwampland/ising-model/blob/bff9c50526343056072c624a5748893f97f8d364/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/raw-spin-complete-overlap-budget.md
 [DSS]: https://arxiv.org/html/2107.09243v3

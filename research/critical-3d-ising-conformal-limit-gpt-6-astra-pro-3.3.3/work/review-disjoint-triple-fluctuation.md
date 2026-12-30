@@ -28,7 +28,7 @@ The root read all the following mathematical inputs, rather than using their rev
 | SR author manuscript | 7,422 bytes / 201 lines; SHA256 9d0953e2f6fe03123191a96d50dba31d52eaf14329c60e244cd9ebae3237df67; blob 62edd493f4c00dc80d825b5365f7bf39086c29e1 | Entire author manuscript and 234-line non-author review read. The exact row tail and moment/bad-event deductions justify CO's use of random operator norms. |
 | SL normalization | work/sparse-plane-linear-observation.md at 4ed9ab75e9af1c18a3b1684746be01d52e81bcf6; blob 7fc53abfeee95250f5fd8c4670724ccffe7121cc; SHA256 5c0eccff5905fd707015010bde3cd6d4954a27d657caabc9f58e1d3a51138c19 | Previously complete author and review reading; the exact fixed-strength probabilities are also displayed and independently checked in BF14. No limiting record theorem is used by BF. |
 
-The NK source is available at this [fixed publication](https://github.com/ACACIA0047/ising-model/blob/c64b99d9bf778c90171b1febc2ddc0c763fab6b7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/normal-ordered-kernel-notes.md). CO and SR are same-session frozen sources pending their own adoption. Their statements, not a future publication status, supply the displayed finite estimates.
+The NK source is available at this [fixed publication](https://github.com/TheorySwampland/ising-model/blob/c64b99d9bf778c90171b1febc2ddc0c763fab6b7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/normal-ordered-kernel-notes.md). CO and SR are same-session frozen sources pending their own adoption. Their statements, not a future publication status, supply the displayed finite estimates.
 
 ## 3. The exact Bernoulli covariance and finite constant
 

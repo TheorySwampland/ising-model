@@ -12,7 +12,7 @@ This is an independent analytic check, not an inference from finite numerical ex
 
 ## 1. Source audit and the additive gradient input
 
-The read-only predecessor is [two-point-regularity.md](https://github.com/ACACIA0047/ising-model/blob/34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3/research/critical-3d-ising-conformal-limit/work/two-point-regularity.md), Git blob feeed3f71dea7f89689c7b3020a0ed07681ef4dd. I fetched and read its full proof, rather than relying on the appended review statement.
+The read-only predecessor is [two-point-regularity.md](https://github.com/TheorySwampland/ising-model/blob/34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3/research/critical-3d-ising-conformal-limit/work/two-point-regularity.md), Git blob feeed3f71dea7f89689c7b3020a0ed07681ef4dd. I fetched and read its full proof, rather than relying on the appended review statement.
 
 I checked the needed primary hypotheses in [Aizenman–Duminil-Copin, arXiv:1912.07973v4](https://arxiv.org/html/1912.07973v4): Proposition 5.1 and Eq. (5.3), Proposition 5.3 and Eqs. (5.16)–(5.17), Eqs. (5.37), (5.39), and the proof around (5.47)–(5.50). These nearest-neighbor statements include dimension three. The spectral formula applies to finite transverse tests and every integer axial separation. Appendix A.3 derives positive transfer spectrum from mid-edge reflection positivity. Passing finite inequalities from \(\beta<\beta_c\) to critical free correlations avoids any new assertion about a limiting spectral measure.
 

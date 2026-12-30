@@ -10,8 +10,8 @@ Unit **Ising 3.3.5**。实际接收者及本稿共同数学作者：
 
 ## 1. 实际对象、阅读与资格
 
-本人实际FULL阅读相邻[完整审稿](review-original-gram-component-predictable-damping.md)
-1–271行（7a2bcd）、[审查证据](review-original-gram-component-predictable-damping-evidence.json)
+本人实际FULL阅读相邻[完整审稿](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-component-predictable-damping.md)
+1–271行（7a2bcd）、[审查证据](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-original-gram-component-predictable-damping-evidence.json)
 1–239行（ef1d4e）及审查最终外门1–139行（16471f），
 所有输出无截断，截至2026-10-13 04:14:31 UTC。
 审者实际最终FULL的271行分两段79c55a/d6316b，EV239为484bcc，

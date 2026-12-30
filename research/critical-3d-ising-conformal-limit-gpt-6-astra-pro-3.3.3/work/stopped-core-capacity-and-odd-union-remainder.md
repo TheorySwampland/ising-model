@@ -239,6 +239,6 @@ DSS was freshly read from the official [v3 HTML](https://arxiv.org/html/2107.092
 
 The unresolved quantitative task has two honest forms here: control \(E_\mu\mathscr P_G(A_\beta)/V\) in SPC8, or control the actual additional event \(\varepsilon_T\) in SPC15 together with the relevant stopped-pool capacity. Neither the old native initial energy nor the paid \(H_\beta\) prediction can be substituted for it. This work does not prove a positive capture/native/thermal floor, retained-boundary recovery, or the original non-Gaussian conformal scaling limit.
 
-[SP]: https://github.com/ACACIA0047/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md
-[P21 review]: https://github.com/ACACIA0047/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p21-stopping-interfaces.md
-[PC checkpoint]: https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/137f717ec5b3e3f761a76a8d4878cbb13cc193de
+[SP]: https://github.com/TheorySwampland/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/single-stop-prediction-budget.md
+[P21 review]: https://github.com/TheorySwampland/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p21-stopping-interfaces.md
+[PC checkpoint]: https://api.github.com/repos/TheorySwampland/ising-model/git/blobs/137f717ec5b3e3f761a76a8d4878cbb13cc193de

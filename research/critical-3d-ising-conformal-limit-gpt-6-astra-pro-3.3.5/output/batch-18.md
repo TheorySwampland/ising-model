@@ -415,7 +415,7 @@ extinction 质量为何不能直接用作原 native 的正 NPG 见证。
 ### 5.1 提交前新到 P23 的归属与一个 SQ 强化
 
 提交前刷新发现 3.3.1 已在 16:59:47 UTC 的
-[4825e9fa](https://github.com/ACACIA0047/ising-model/commit/4825e9fab40d862f52de04ed085cb2b318fd624c)
+[4825e9fa](https://github.com/TheorySwampland/ising-model/commit/4825e9fab40d862f52de04ed085cb2b318fd624c)
 发表 P23。本批 ES 主稿和完整审查均先于对该新稿的读取形成。
 随后完整核读的
 [ME](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-marked-extinction-localization.md)

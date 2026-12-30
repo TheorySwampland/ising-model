@@ -9,7 +9,7 @@ Unit Ising 3.3.8，batch 16。日期：2026-10-12 UTC。
 
 ## 1. 冻结对象、形成身份和读取范围
 
-完整读取 [cavity-mean-obstruction-batch-16.md](../work/cavity-mean-obstruction-batch-16.md)：
+完整读取 [cavity-mean-obstruction-batch-16.md](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cavity-mean-obstruction-batch-16.md)：
 283 LF，11,543 bytes，SHA256
 `7a663b031e74a8ee641bddf315585bc9f3c86f30b4c980a10286d6a11301a308`。
 本次显示完整全文，无被省略的中间段。

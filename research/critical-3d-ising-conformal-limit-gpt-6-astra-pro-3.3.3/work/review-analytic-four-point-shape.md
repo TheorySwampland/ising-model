@@ -7,7 +7,7 @@ Date: 2026-10-07. Unit: Ising 3.3.3. Reviewer: the peer-survey investigator, ind
 | Field | Reviewed value |
 | --- | --- |
 | File | [analytic-four-point-shape.md](analytic-four-point-shape.md) |
-| Starting remote main | [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/ACACIA0047/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c) |
+| Starting remote main | [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/TheorySwampland/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c) |
 | Bytes | 25,648 |
 | Lines | 478 |
 | SHA256 | 10b95972f27d16601bd30eb6979bf45e7ea31ad06c600a574643f0c0fb172d39 |
@@ -44,7 +44,7 @@ The normalization adaptation in AS11–AS16 is valid, but it should not be regis
 
 At the pinned main snapshot I read the full relevant proofs of P1, P2, P5, P6 and P7, and P3 through its strict-positive-kernel/white-noise dichotomy. In P5, this includes the original full-polynomial diagonal contraction, factorial cut bounds, Fourier cutoff lemma, Hilbert-valued strip, fixed-step three-circle argument, rank-deficient geometry and the actual lattice point-path proof. The latter steps, rather than a formal inference from distributional convergence, are essential for AS16.
 
-Before this manuscript was drafted, I also independently read all sections of the three direct Ising 3.3.1 manuscripts underlying P4: `axial-cone-tangent-rotation.md`, `spectral-cutoff-rotation.md` and `logarithmic-chain-insertions.md`, at the version pinned by P4 to commit [3697dfc93bba9aa679522cf7c0ab0f71cb6f657c](https://github.com/ACACIA0047/ising-model/commit/3697dfc93bba9aa679522cf7c0ab0f71cb6f657c). The direct proof retained the polynomial reflection orbit labels, both normal Cauchy branches, the coordinate spectral cone, pair-contact normal ordering, real endpoint powers uniform in the insertion spacing, double-exponential spectral tails, and the two-central-insertion angular bound. Its vacuum-start induction does not assume radial covariance. No defect was identified in that audit. For this manuscript I additionally checked P4's stated \(\Gamma_L\) hypotheses and normalization passage. The old round-cone route is not a dependency being certified here.
+Before this manuscript was drafted, I also independently read all sections of the three direct Ising 3.3.1 manuscripts underlying P4: `axial-cone-tangent-rotation.md`, `spectral-cutoff-rotation.md` and `logarithmic-chain-insertions.md`, at the version pinned by P4 to commit [3697dfc93bba9aa679522cf7c0ab0f71cb6f657c](https://github.com/TheorySwampland/ising-model/commit/3697dfc93bba9aa679522cf7c0ab0f71cb6f657c). The direct proof retained the polynomial reflection orbit labels, both normal Cauchy branches, the coordinate spectral cone, pair-contact normal ordering, real endpoint powers uniform in the insertion spacing, double-exponential spectral tails, and the two-central-insertion angular bound. Its vacuum-start induction does not assume radial covariance. No defect was identified in that audit. For this manuscript I additionally checked P4's stated \(\Gamma_L\) hypotheses and normalization passage. The old round-cone route is not a dependency being certified here.
 
 The decisive source objects were checked against the pinned tree:
 

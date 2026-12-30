@@ -4,7 +4,7 @@
 
 本批把同一真实原始实验的矩阵响应比较，从此前需要固定尺度走廊的统一矩费用，扩展到每个实数半径 \(R\ge1\) 上的固定有界密度类。原始全池的第五矩已经足以支付所需三个联合成本。结果控制整个条件矩阵，包括其正交余项，并保留同一实际观察、实际隐藏选择密度和未归一质量。
 
-[完整原稿](../input/all-real-bounded-density-whole-matrix/author/all-real-bounded-density-whole-matrix.md) · [完整独立审稿](../input/all-real-bounded-density-whole-matrix/review/complete-independent-review.md) · [实际作者接受](../input/all-real-bounded-density-whole-matrix/author-acceptance/actual-author-acceptance.md) · [批次索引](../input/all-real-bounded-density-whole-matrix/index.md)
+[完整原稿](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-real-bounded-density-whole-matrix/author/all-real-bounded-density-whole-matrix.md) · [完整独立审稿](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-real-bounded-density-whole-matrix/review/complete-independent-review.md) · [实际作者接受](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-real-bounded-density-whole-matrix/author-acceptance/actual-author-acceptance.md) · [批次索引](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/all-real-bounded-density-whole-matrix/index.md)
 
 ## 1. 原始目标与本批位置
 

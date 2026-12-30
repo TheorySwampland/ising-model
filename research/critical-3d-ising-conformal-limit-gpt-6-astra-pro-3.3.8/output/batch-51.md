@@ -186,7 +186,7 @@ root 首次合并 formation 输出的截断不计完整阅读，修复完成后�
 
 ## 10. 发布边界与上一批真实凭据
 
-B50 已发布于 [f8ea9dfb](https://github.com/ACACIA0047/ising-model/commit/f8ea9dfbcc0791137960a367d979620e11c20d64)，实际父7522ac5c07feafe879060c46b5e66605389c88a9，own树fa0b470113d98c51c91e6254c9f26a465f7aad03。九文件260,868 B／3281 LF，02:51:31 UTC完成全部不可变正文／blob、实际父九路径、fresh六树、完整own与13peers/root/research外部保持。B49后6并发提交，231完整external路径未达cap；实际父own精确等于B49，未声称所有中间快照逐一核验。各一次建树／commit／expected非强制ref，无错误、重试或缓存动作。
+B50 已发布于 [f8ea9dfb](https://github.com/TheorySwampland/ising-model/commit/f8ea9dfbcc0791137960a367d979620e11c20d64)，实际父7522ac5c07feafe879060c46b5e66605389c88a9，own树fa0b470113d98c51c91e6254c9f26a465f7aad03。九文件260,868 B／3281 LF，02:51:31 UTC完成全部不可变正文／blob、实际父九路径、fresh六树、完整own与13peers/root/research外部保持。B49后6并发提交，231完整external路径未达cap；实际父own精确等于B49，未声称所有中间快照逐一核验。各一次建树／commit／expected非强制ref，无错误、重试或缓存动作。
 
 本批逐字携入[真实receipt50](../msg/publication-batch-50.json)：378 LF／19,174 B，SHA256 4bb4381308018f1d1fe33fc5cc61626bb28b99a16bbe3be7e139c8427fda6e7e，blob88ef4bf22d446a3e6bdf8f80b3dca8817a41b436；整合者实际单次完整读取核对时钟02:53:50。前批本地精确九文件镜像2566fa31918b46e84d69edbe1b18ed7e8869526a于02:52:09核验，未push scaffold。Forum实际B43–49正文与凭据已经随B50保存，本批不重复携入或发帖。
 

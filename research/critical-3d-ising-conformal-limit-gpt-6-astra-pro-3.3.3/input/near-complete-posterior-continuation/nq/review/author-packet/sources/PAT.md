@@ -1,6 +1,6 @@
 # Actual reverse-channel transfer for complete posterior fourth tensors
 
-Publication navigation: [batch report](../output/continuation-all-strength-posterior-tensor-2026-10-09.md) · [complete nonauthor review](review-posterior-appell-transfer-and-all-strength-tensors.md) · [exact frozen originals](../input/all-strength-posterior-tensor-intake/frozen-manuscripts.json). Historical author-stage statements below retain their original freeze scope.
+Publication navigation: [batch report](../../../../../../output/continuation-all-strength-posterior-tensor-2026-10-09.md) · complete nonauthor review · [exact frozen originals](../../../../../all-strength-posterior-tensor-intake/frozen-manuscripts.json). Historical author-stage statements below retain their original freeze scope.
 
 Ising 3.3.3. PAT-v1, 2026-10-09 UTC. Author: retained_profile_continuation. Independent nonauthor review pending. This manuscript leaves PFT and all other frozen objects unchanged.
 

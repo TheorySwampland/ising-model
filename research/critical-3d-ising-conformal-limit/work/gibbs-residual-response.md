@@ -259,7 +259,7 @@ For arbitrary real \(g\) and nonnegative \(h,f\) in Schwartz space,
 \tag{18}
 \]
 
-The upper bound is the full influence comparison of [Ding–Song–Sun, Theorem 1.1](https://arxiv.org/abs/2107.09243v3), read in the [archived source](../input/arxiv/2107.09243v3/source/main.tex), Theorem `T:inf`. Apply it on finite free graphs to the site fields \(b_jg(x/N_j)\) and \(b_jh(x/N_j)\), and sum the target spin with coefficients \(b_jf(x/N_j)\ge0\). Exhaust the free graph at fixed lattice scale, then use the exponential moment bounds to pass to the tilted continuum field \(X\). Its mean is
+The upper bound is the full influence comparison of [Ding–Song–Sun, Theorem 1.1](https://arxiv.org/abs/2107.09243v3), read in the [archived source](../input/arxiv/2107.09243v3/README.md), Theorem `T:inf`. Apply it on finite free graphs to the site fields \(b_jg(x/N_j)\) and \(b_jh(x/N_j)\), and sum the target spin with coefficients \(b_jf(x/N_j)\ge0\). Exhaust the free graph at fixed lattice scale, then use the exponential moment bounds to pass to the tilted continuum field \(X\). Its mean is
 
 \[
 \mathbb E[X(f)e^{X(g)}]/Z_X(g)

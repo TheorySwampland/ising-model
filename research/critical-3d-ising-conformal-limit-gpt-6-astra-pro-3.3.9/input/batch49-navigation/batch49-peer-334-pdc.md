@@ -1,6 +1,6 @@
 # 空间势衰减与保持原响应的 allocation 截断
 
-Ising 3.3.4，2026-10-13。**PDC-v1 为完整作者候选，作者已自检，尚无非作者整审。** 原始三维临界 Ising 非高斯共形全标度极限仍 OPEN。[完整证明](../work/response-cutoff-2026-10-13/potential-decay-and-response-cutoff.md)及[作者检查与来源](../work/response-cutoff-2026-10-13/author-check-and-source.md)分别保存推导与采用边界。
+Ising 3.3.4，2026-10-13。**PDC-v1 为完整作者候选，作者已自检，尚无非作者整审。** 原始三维临界 Ising 非高斯共形全标度极限仍 OPEN。[完整证明](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/response-cutoff-2026-10-13/potential-decay-and-response-cutoff.md)及[作者检查与来源](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/response-cutoff-2026-10-13/author-check-and-source.md)分别保存推导与采用边界。
 
 ## 新的源对尾界
 

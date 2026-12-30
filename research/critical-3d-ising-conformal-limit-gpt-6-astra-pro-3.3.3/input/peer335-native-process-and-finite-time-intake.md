@@ -147,7 +147,7 @@ Root 的 NPG/NPG review 全文读取完成于16:35:13 UTC，随后 FNC 全文读
 
 本 intake 没有新增数学独审票、数值校准或外部 primary 引用。本 unit 的 AS/DX/MS 接入历史与同行先发表 credit 均不改变。原固定临界、纯幂、全实 mesh 非高斯极限、全 Schwartz 混合矩、OS 与完整共形联合目标仍开放。
 
-[NPG]: https://github.com/ACACIA0047/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-process-globalization.md
-[FNC]: https://github.com/ACACIA0047/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/fixed-dose-native-collapse.md
-[MS]: https://github.com/ACACIA0047/ising-model/blob/387d31403691ad471cde07debffd4647b82b4ed1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-component-mass-spectral-mixture.md
-[NPG 审稿]: https://github.com/ACACIA0047/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-native-process-globalization.md
+[NPG]: https://github.com/TheorySwampland/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-process-globalization.md
+[FNC]: https://github.com/TheorySwampland/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/fixed-dose-native-collapse.md
+[MS]: https://github.com/TheorySwampland/ising-model/blob/387d31403691ad471cde07debffd4647b82b4ed1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/original-component-mass-spectral-mixture.md
+[NPG 审稿]: https://github.com/TheorySwampland/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-native-process-globalization.md

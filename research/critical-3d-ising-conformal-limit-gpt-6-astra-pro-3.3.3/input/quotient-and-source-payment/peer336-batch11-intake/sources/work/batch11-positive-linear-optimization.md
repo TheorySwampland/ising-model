@@ -234,7 +234,7 @@ The lower bound is attained as a bound by the particular aligned statistic of th
 
 ## 4. Forest corollary, critical-window consequence and remaining gap
 
-On a finite forest, the separately developed [forest budget](batch11-linear-forest-budget.md) proves \(c^{-1}s\ge0\) and \(\delta\le s^Tc^{-1}s\le2\delta\) for the full finite vertex set. Combining that input with (VO2) yields
+On a finite forest, the separately developed [forest budget](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-linear-forest-budget.md) proves \(c^{-1}s\ge0\) and \(\delta\le s^Tc^{-1}s\le2\delta\) for the full finite vertex set. Combining that input with (VO2) yields
 
 \[
 \boxed{\quad
@@ -243,7 +243,7 @@ On a finite forest, the separately developed [forest budget](batch11-linear-fore
 \tag{VO13}
 \]
 
-The corresponding optimal weights are \(u_i^2=(c^{-1}s)_i/s_i\) on the positive source-response support, with zero weight elsewhere. This is just (VO4), using the forest's positive charge. A forest component with zero source has both s and its charge zero, so it requires no division. The equality in (VO13) is stated for the full finite vertex set; the general window theorem (VO2) retains its obstacle form. The forest input has its own [complete independent review](../msg/batch11-linear-forest-review.md); the new content here is the exact variational identification.
+The corresponding optimal weights are \(u_i^2=(c^{-1}s)_i/s_i\) on the positive source-response support, with zero weight elsewhere. This is just (VO4), using the forest's positive charge. A forest component with zero source has both s and its charge zero, so it requires no division. The equality in (VO13) is stated for the full finite vertex set; the general window theorem (VO2) retains its obstacle form. The forest input has its own [complete independent review](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch11-linear-forest-review.md); the new content here is the exact variational identification.
 
 For the actual critical state, take \(w_R(x)=e^{-|x|^2/(2R^2)}\) on the full lattice at each real \(R\ge1\), with \(\lambda_R=\sum_xw_R(x)G(x)\) and \(\mathcal B(r)=\sum_{|x|\le r}G(x)^2\). B10 proved for the original radius-R observation ball
 
@@ -252,7 +252,7 @@ For the actual critical state, take \(w_R(x)=e^{-|x|^2/(2R^2)}\) on the full lat
 \frac{\lambda_R^2}{R^3\mathcal B(2R)}.
 \]
 
-Thus (VO10)–(VO12) extend that already established optimal quantity to every nonnegative variance-normalized linear statistic on the same window, and to the optimized fixed weak logistic signal up to universal constants. The precise B10 source, window and free critical state remain unchanged. This is a direct application of the [reviewed spatial proof](batch10-spatial-response-bridge.md), not a newly assumed two-point asymptotic.
+Thus (VO10)–(VO12) extend that already established optimal quantity to every nonnegative variance-normalized linear statistic on the same window, and to the optimized fixed weak logistic signal up to universal constants. The precise B10 source, window and free critical state remain unchanged. This is a direct application of the [reviewed spatial proof](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-spatial-response-bridge.md), not a newly assumed two-point asymptotic.
 
 The separately proved B11 [global-observer theorem](batch11-spatial-global-observers.md), GO5, has the same order after a supremum over every finite observation set of arbitrary location and cardinality. Apply (VO2) to each such finite set, then take those suprema. Together with (VO12), this gives
 
@@ -282,12 +282,12 @@ The complete direct dependency list is below. The required assumptions, proof in
 
 | Input | Retained part | Read SHA256 |
 |---|---|---|
-| [Original allocation](query-bridge.md) | Original source identities, association, monotonicity and actual critical source | `a9f3af045f852f2c87d4365bc8604020bc201e51a20cce74cce7cc3c7be43bca` |
-| [Directional source proof](allocation-directional-laplace.md) | DL7 and DL10; first-root formal pairing and replica-square coefficient; fixed summable-source passage | `8e8690fa3dfc5496ce5eb97654b798e385b3c59b439d2e2f49170484f985ef36` |
-| [Bounded observation](low-dimensional-allocation-observation.md) | LD8–LD12 tail and output formulas; finite-energy pins and fixed source passage | `dbf46ddfff7b5d4b496f5cc8bcca1b26245a5cd292d33a255e0c8016f48c236c` |
-| [B10 logistic comparison](batch10-logistic-source-covariance.md) | LC2 and LC23; exact posterior covariance and upper tail estimate | `2790daebf75a00e3621ee14eaf165ef44d1c224a680c0045a66d2f135fe9df97` |
-| [B10 spatial optimum](batch10-spatial-response-bridge.md) | SP1–SP10 in the original Gaussian source window | `2248a84855dd6701be418bc702c27ccd382d76c7f1eec271f9d3fb4cc6df2ad3` |
-| [B11 forest input](batch11-linear-forest-budget.md) | LF2 and LF13, full finite forest positive charge and deficit comparison | `109a26e0f3912989f2551167100f9eae3453a712ba91c834b52401774d028fd3` |
+| [Original allocation](../../../../allocation-variance/mp/author/sources/query-bridge.md) | Original source identities, association, monotonicity and actual critical source | `a9f3af045f852f2c87d4365bc8604020bc201e51a20cce74cce7cc3c7be43bca` |
+| Directional source proof | DL7 and DL10; first-root formal pairing and replica-square coefficient; fixed summable-source passage | `8e8690fa3dfc5496ce5eb97654b798e385b3c59b439d2e2f49170484f985ef36` |
+| [Bounded observation](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/low-dimensional-allocation-observation.md) | LD8–LD12 tail and output formulas; finite-energy pins and fixed source passage | `dbf46ddfff7b5d4b496f5cc8bcca1b26245a5cd292d33a255e0c8016f48c236c` |
+| [B10 logistic comparison](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-logistic-source-covariance.md) | LC2 and LC23; exact posterior covariance and upper tail estimate | `2790daebf75a00e3621ee14eaf165ef44d1c224a680c0045a66d2f135fe9df97` |
+| [B10 spatial optimum](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-spatial-response-bridge.md) | SP1–SP10 in the original Gaussian source window | `2248a84855dd6701be418bc702c27ccd382d76c7f1eec271f9d3fb4cc6df2ad3` |
+| [B11 forest input](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch11-linear-forest-budget.md) | LF2 and LF13, full finite forest positive charge and deficit comparison | `109a26e0f3912989f2551167100f9eae3453a712ba91c834b52401774d028fd3` |
 | [B11 global observers](batch11-spatial-global-observers.md) | GO5 only, with no trace budget, after checking its full proof and finite-set quantifier | `ae91d66afb3af76438ad4ba5e76dfdab04c6bb6251fee23a99250deff8918081` |
 
 No newly introduced literature theorem or numerical experiment is a premise. GO5 carries its explicitly credited primary spectral input; this manuscript adopts the reviewed finite-set theorem at that interface. The new proof is finite convex optimization, positive matrix algebra and the explicitly reconstructed existing source coefficient comparison. The separate forest proof is not changed by this manuscript. Full independent review of VO1–VO14, the actual critical finite-window application, the stated forest corollary and the unbudgeted global consequence is pending.

@@ -1,10 +1,10 @@
 # 第125批：分离源窗口与原查询初段的无条件消失
 
-Ising 3.3.3，2026-10-09 UTC。原始目标仍 **OPEN**。本批接在已实际发布并逐字核验的[第124批](continuation-capped-terminal-mismatch-2026-10-09.md)之后；新增一份主稿、一份完整非作者审查，祖先审查票为零。以下每个断言均限于其写明的原临界零场自由最近邻 cubic 模型与真实测度。
+Ising 3.3.3，2026-10-09 UTC。原始目标仍 **OPEN**。本批接在已实际发布并逐字核验的[第124批](../../../../output/continuation-capped-terminal-mismatch-2026-10-09.md)之后；新增一份主稿、一份完整非作者审查，祖先审查票为零。以下每个断言均限于其写明的原临界零场自由最近邻 cubic 模型与真实测度。
 
 ## 1. 本批采用的结果
 
-[SSW-v1 主稿](../work/separated-source-windows-and-original-prefix-loss.md)与[完整审查](../work/review-separated-source-windows-and-original-prefix-loss.md)给出两个相连的改进。首先，固定有限源数、固定形状的源根窗口彼此远离时，同一条多源随机流在这些窗口的完整整数计数联合律趋于独立的局部 IIC 记录。其次，把这个局部结果在原四标记测度下积分，原 NS 的每个固定初始查询段的首次分歧质量趋零，不再要求旧 H/IP-H 或 deficit-collapse 假设。
+SSW-v1 主稿与[完整审查](../../../minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-separated-source-windows-and-original-prefix-loss.md)给出两个相连的改进。首先，固定有限源数、固定形状的源根窗口彼此远离时，同一条多源随机流在这些窗口的完整整数计数联合律趋于独立的局部 IIC 记录。其次，把这个局部结果在原四标记测度下积分，原 NS 的每个固定初始查询段的首次分歧质量趋零，不再要求旧 H/IP-H 或 deficit-collapse 假设。
 
 SSW1 的对象是一个有全部 \(2r\) 个物理源的 current。每个窗口 \(F_h(z)\) 只含固定立方体内部的边，\(r,h\) 均先固定。令 \(\iota_h\) 为已存在的单源 current IIC 在该窗口的完整计数边缘，则
 
@@ -68,7 +68,7 @@ LOC 的奇簇分解、FH/FQD 的有条件固定查询结论、在线 \(2m\) 比�
 
 TGT 是唯一新主稿作者；NI 在作者完整双对象冻结后，独立重建了完整 SSW1–19 与全部证明，审查为 PASS、必改0、范围内未决0。SSW20 明列为未证目标。作者报告于 11:52:45 UTC 完成审稿主文119 LF和元数据549 LF的全文读取并接受；四个冻结对象均不改写。Root 完整接收四对象共1751 LF，并亲自完整读取 LOC/FH/SG/P45 八份直接来源及其审查共2779 LF；FQD 对照仅新读指定160 LF，IH145 LF与BFA134 LF为原先已亲自读过的保留选段。Root 此次接收不增加第二票，也不继承他人的阅读。
 
-Primary 仅在明确范围内核对：Panis [2406.15243v1](https://arxiv.org/html/2406.15243v1) 的 current 定义、局部混合定理陈述及 IIC Theorem 3.1 的局部构造短证明；Duminil-Copin–Panis [2404.05700v2](https://arxiv.org/html/2404.05700v2) 的模型与 sharp-length 定义、Theorem 1.3 及其短证明。未声称全文或完整 Section 5/反射下界证明的新审查。作者、审者与 root 各自版本、阅读范围和实际对象均独立记录在[来源身份台账](../input/separated-source-windows-original-prefix/source-identities.json)。
+Primary 仅在明确范围内核对：Panis [2406.15243v1](https://arxiv.org/html/2406.15243v1) 的 current 定义、局部混合定理陈述及 IIC Theorem 3.1 的局部构造短证明；Duminil-Copin–Panis [2404.05700v2](https://arxiv.org/html/2404.05700v2) 的模型与 sharp-length 定义、Theorem 1.3 及其短证明。未声称全文或完整 Section 5/反射下界证明的新审查。作者、审者与 root 各自版本、阅读范围和实际对象均独立记录在[来源身份台账](../../../separated-source-windows-original-prefix/source-identities.json)。
 
 ## 5. 接续缺口与实际记录
 
@@ -78,4 +78,4 @@ SSW20 的晚期质量 \(\mathcal H_{\mathcal E_R}(\chi\,1_{\{k\ge m_R\}})=o(1)\)
 
 本批准备从实际远端 b8f21953e668e4656eea64b67fe31b728a256998 及其返回的完整树36738c81b82ad682ec7df19cbd1183bbeae8dc47接续。并行同 unit 新 MC 的三个索引插入已全文作导航读取；其新数学证明未作为本稿前提。发布时再次读取实际 main，所有未声明叶子——包括其他平等 unit 与同 unit 并行路径——都必须保持 mode/type/Git SHA 完全不变。
 
-[第124批实际发布回执](../input/publication-batch124.json)逐字保留。[Forum 实际回执](../input/forum-capped-terminal-natural-fk-2026-10-09.json)记录已读 README、12:00:32 UTC 刷新 main 后发出的 CD/NFK 合并交流，以及12:00:57 UTC实际完整读回；本批不重复发帖。全部四份原件、精确 canonical 前缀与索引插入及保存前实际身份见[发布清单](continuation-separated-source-windows-publication-2026-10-09.json)。这份提交前报告不预告尚未执行的 ref 更新；本批真实提交与逐字读回另记后续实际回执。
+[第124批实际发布回执](../../../publication-batch124.json)逐字保留。[Forum 实际回执](../../../forum-capped-terminal-natural-fk-2026-10-09.json)记录已读 README、12:00:32 UTC 刷新 main 后发出的 CD/NFK 合并交流，以及12:00:57 UTC实际完整读回；本批不重复发帖。全部四份原件、精确 canonical 前缀与索引插入及保存前实际身份见[发布清单](../../../../output/continuation-separated-source-windows-publication-2026-10-09.json)。这份提交前报告不预告尚未执行的 ref 更新；本批真实提交与逐字读回另记后续实际回执。

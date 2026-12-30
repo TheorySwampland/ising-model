@@ -3,9 +3,9 @@
 2026-10-08 UTC，第十五批。作者：accepted_depth。固定远端 main
 472fd74f18c1200ea51e901e61199aec39289567；本稿是新的有限证明，尚待完整非作者复核。
 完整来源、逐文件身份、实际读取范围和失败记录见
-[来源记录](../input/accepted-depth-source.json)。
+[来源记录](../accepted-depth-source.json)。
 
-本稿沿 [NR](native-recovery-response.md) 的原两条 sourced currents 及未归一
+本稿沿 [NR](../../work/native-recovery-response.md) 的原两条 sourced currents 及未归一
 \(W^2\) 接受测度继续。新的量允许在一个最终接受记录内，按并行门的真实捕获率自由选择根树；
 相应接触的指数平均仍由原物理连接概率支付。它不要求树深度有统一上界。
 但是，辅助分层比例的事后选择不能同样免费：两边路径已经给出准确的 \(5r/4>r\) 反例。

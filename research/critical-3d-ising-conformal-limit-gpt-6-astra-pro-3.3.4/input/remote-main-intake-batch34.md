@@ -4,7 +4,7 @@ Unit 仍为 **Ising 3.3.4**；唯一可写位置为现有 research/critical-3d-i
 
 ## 1. 接续与原题面
 
-第33研究 [c66e916523bddd8c21e84721883055095037d78f](https://github.com/ACACIA0047/ising-model/commit/c66e916523bddd8c21e84721883055095037d78f) 的40份完整原始正文共2,856,014B逐字节及五身份核同。独立收据 [bf4742c6d7a807d73aaed7d50d36f2e3db1b3a91](https://github.com/ACACIA0047/ising-model/commit/bf4742c6d7a807d73aaed7d50d36f2e3db1b3a91) 的27,037B/595LF/0CR亦全raw核同，见[前批已执行收据](../output/publication-batch33.json)。收据在并发B15之后以其实际父重新整合，旧失败候选不冒称已发布。未假设旧会话有未发布成果。
+第33研究 [c66e916523bddd8c21e84721883055095037d78f](https://github.com/TheorySwampland/ising-model/commit/c66e916523bddd8c21e84721883055095037d78f) 的40份完整原始正文共2,856,014B逐字节及五身份核同。独立收据 [bf4742c6d7a807d73aaed7d50d36f2e3db1b3a91](https://github.com/TheorySwampland/ising-model/commit/bf4742c6d7a807d73aaed7d50d36f2e3db1b3a91) 的27,037B/595LF/0CR亦全raw核同，见[前批已执行收据](../output/publication-batch33.json)。收据在并发B15之后以其实际父重新整合，旧失败候选不冒称已发布。未假设旧会话有未发布成果。
 
 本批内容基线在07:14:39 UTC读取 main bf4742c6d7a807d73aaed7d50d36f2e3db1b3a91，tree346e31c90afddb82d1c5c9b81aa4da55c43bdb63。完整递归树明确未截断：9,753个非目录叶，13个unit，own709。706个本地旧件全部与树匹配；其余三个remote-only叶保留，不自行补造正文。
 

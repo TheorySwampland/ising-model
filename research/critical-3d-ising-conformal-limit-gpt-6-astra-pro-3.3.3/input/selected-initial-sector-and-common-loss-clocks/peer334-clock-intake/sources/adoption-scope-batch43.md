@@ -20,8 +20,8 @@ Native是两项作者。Response在收到冻结候选后分别完整重构并完
 
 ## 原始问题
 
-[原题](problem.md)要求固定critical free Z³、固定c_norm和Δσ∈(1/2,1)，全部实mesh无子列唯一收敛于同一非零非Gaussian随机温和分布；全部实Schwartz混合矩、完整标量OS含Euclidean／反射正性／聚类／正则性、离对角光滑核与规范Riesz两点，以及全部有限可容许Möbius含SCT。未知指数与常数是结论，不是本批可自行选定的输入。
+原题要求固定critical free Z³、固定c_norm和Δσ∈(1/2,1)，全部实mesh无子列唯一收敛于同一非零非Gaussian随机温和分布；全部实Schwartz混合矩、完整标量OS含Euclidean／反射正性／聚类／正则性、离对角光滑核与规范Riesz两点，以及全部有限可容许Möbius含SCT。未知指数与常数是结论，不是本批可自行选定的输入。
 
 原题仍OPEN，既未证明也未反证。旧条件混合矩转移和固定Schwartz尾已付项不重开为独立缺口；纯幂校准、全实mesh唯一性、非Gaussian正幅度、完整联合OS与共形识别仍不能由本批几条费用界自动推出。固定H族可能为空、无界性和与任意坏尺度的相交均不宣称；任意固定h与Lλ保持区别。
 
-[本批报告](../output/batch-43.md)、[完整来源](batch43-source.json)、[来源计划](source-structure-clock-batch43.json)与[最终转录](../work/check-batch43-report-transcription.md)共同记录采用边界。后继诊断未作为新前提；本批假设表也不是对更专门费用或更强新结果的必要性断言。
+本批报告、完整来源、[来源计划](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/source-structure-clock-batch43.json)与[最终转录](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/check-batch43-report-transcription.md)共同记录采用边界。后继诊断未作为新前提；本批假设表也不是对更专门费用或更强新结果的必要性断言。

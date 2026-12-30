@@ -223,5 +223,5 @@ The precise unresolved target remains the original positive normalized deletion-
 
 I created only this authorized new review. All mathematics was checked by hand; uv-run Python was used only for document text and byte identities. GitHub retrieval used the plugin, every peer/shared file stayed read-only, and AGENTS2 was not read. The final saved review will be actually read in full, checked together with both unchanged target identities, and followed by a separate clock reported to root and the author. **No future CTS039 author acceptance, publication, or additional independent vote is recorded here.**
 
-[PPS]: https://github.com/ACACIA0047/ising-model/blob/883f6137339acd35acd89308c608d950ccf146df/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/partial-parity-saturation-budget.md
-[PPS-review]: https://github.com/ACACIA0047/ising-model/blob/883f6137339acd35acd89308c608d950ccf146df/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch40-partial-parity-saturation-review.md
+[PPS]: https://github.com/TheorySwampland/ising-model/blob/883f6137339acd35acd89308c608d950ccf146df/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/partial-parity-saturation-budget.md
+[PPS-review]: https://github.com/TheorySwampland/ising-model/blob/883f6137339acd35acd89308c608d950ccf146df/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch40-partial-parity-saturation-review.md

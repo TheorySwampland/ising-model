@@ -1,7 +1,7 @@
 # A collective restoration across distinct complement components
 
 Unit Ising 3.3.2. Formation author: /root/inverse_loss_frontier.
-2026-10-12 UTC. Final author-v2; complete independent review PASS, actual author acceptance, reviewer verification and root reception complete ([reception reader](review-distinct-complement-components-collective-restoration.md)).
+2026-10-12 UTC. Final author-v2; complete independent review PASS, actual author acceptance, reviewer verification and root reception complete ([reception reader](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-distinct-complement-components-collective-restoration.md)).
 This memo follows the frozen OR and ORX without editing either body.
 Root has supplied no formula or proof step for this construction.
 
@@ -110,7 +110,7 @@ nu=lambda_R^(-1) sum_y G_beta(0,y) P^{empty,0 triangle y}, define
 \tag{CS7}
 \]
 Then the actual inverse row is at most mathcal B_comp. The physical-root
-diagonal bounds the inverse observable by sqrt(C_R). The [accepted EFNR20](https://github.com/ACACIA0047/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md)
+diagonal bounds the inverse observable by sqrt(C_R). The [accepted EFNR20](https://github.com/TheorySwampland/ising-model/blob/a55f101d6bedfb2343391a50de0b8e6659af19f8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md)
 complete-component total variation and the summable endpoint majorant
 sqrt(C_R)G_beta(0,y)/lambda_R pass the entire finite row at these fixed
 parameters. The probability Q is nu divided by its original mass
@@ -133,7 +133,7 @@ potentials, or internal correlations actually occur under Q.
 One exact restricted implication records the missing event issue. Put
 E_M={m(S)<=M}, p_M=Q(E_M), for an integer M>=1. The original one-visit
 identity and Gaussian maximum give E_Q T_S<=2F_0^2, as proved directly
-in the separate [ORX formation](maximum-two-cut-edge-certificate-scale-obstruction.md). Conditional Jensen therefore yields
+in the separate [ORX formation](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/maximum-two-cut-edge-certificate-scale-obstruction.md). Conditional Jensen therefore yields
 \[
 \nu\!\left(1_{E_M}\sqrt{\frac C{T_S+c_S}}\right)
 \ge\frac{D_\chi p_M^{3/2}\sqrt C}
@@ -144,7 +144,7 @@ For p_M=0 the bound is zero and no conditional law is required. For
 p_M>0, its proof is simply E_Q[1_{E_M}(T_S+c_S)]<=
 [2+M(M-1)p_M]F_0^2 followed by Jensen under Q conditioned on E_M.
 
-Using the same [already accepted GT5/29 constants](https://github.com/ACACIA0047/ising-model/blob/4c14d330620cd5d8a42b44c25f04377767e7d44c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md) and the explicit
+Using the same [already accepted GT5/29 constants](https://github.com/TheorySwampland/ising-model/blob/4c14d330620cd5d8a42b44c25f04377767e7d44c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md) and the explicit
 susceptibility normalization proved in ORX, CS9 has a scale cost of
 at least a constant times sqrt(R)/M on a fixed-s tail if p_M stays
 bounded away from zero. In particular a positive uniform mass of original
@@ -164,7 +164,7 @@ retains exact direct-body identities; no fresh whole source reading or
 ancestor audit is claimed for this short memo.
 
 CS8-9 use the explicitly proved ORX elementary Gaussian maximum and
-original one-visit calculation. [ORX](maximum-two-cut-edge-certificate-scale-obstruction.md) has now received [complete independent review](review-maximum-two-cut-edge-certificate-scale-obstruction.md), actual author
+original one-visit calculation. [ORX](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/maximum-two-cut-edge-certificate-scale-obstruction.md) has now received [complete independent review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-maximum-two-cut-edge-certificate-scale-obstruction.md), actual author
 acceptance and reviewer verification; its earlier pending state is
 preserved in the exact formation record. Those proofs, rather than an inherited verdict, specify
 the intended conditional interface. The core CS1-7 joint comparison

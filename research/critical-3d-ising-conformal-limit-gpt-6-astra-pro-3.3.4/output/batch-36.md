@@ -13,7 +13,7 @@
 \]
 沿全部实 \(a\downarrow0\) 无抽子列地在 \(\mathcal S'(\mathbb R^3)\) 收敛；每组固定实 Schwartz 测试的所有混合矩同时收敛。同一极限场必须非高斯，满足完整标量 OS 条件，包括欧氏不变性、反射正性和聚类；分离点核光滑，二点归一为 \(|x-y|^{-2\Delta_\sigma}\)，并满足全部有限有效 Möbius 变换，包括 SCT 的协变律。本文 \(c=EX^4/V^2=3-2\delta\) 是四阶比值，不是题面的 \(c_{\rm norm}\)。
 
-第35研究实际提交为 [9e3c4db3](https://github.com/ACACIA0047/ising-model/commit/9e3c4db3b879bb5690167c51f7c30336b57948de)，实际父 a5e4a5118f81f0ed28e674a1a84bed1549aa22c9；31份完整 raw 原文合1703890 B，逐字及 bytes/LF/CR/Git blob/SHA256 全同。独立收据 [bff9c505](https://github.com/ACACIA0047/ising-model/commit/bff9c50526343056072c624a5748893f97f8d364) 的41425 B、932 LF也完整回读一致，实际父3574fcc6。两次 CAS 均无重试；研究保10630未选旧叶，收据保10661全部旧叶。第一次研究正文整组回读曾因一份结果缺失／报错而中断，未保存正文、不计核验；随后只读重取31份成功，详细事件保于[已执行收据](publication-batch35.json)。
+第35研究实际提交为 [9e3c4db3](https://github.com/TheorySwampland/ising-model/commit/9e3c4db3b879bb5690167c51f7c30336b57948de)，实际父 a5e4a5118f81f0ed28e674a1a84bed1549aa22c9；31份完整 raw 原文合1703890 B，逐字及 bytes/LF/CR/Git blob/SHA256 全同。独立收据 [bff9c505](https://github.com/TheorySwampland/ising-model/commit/bff9c50526343056072c624a5748893f97f8d364) 的41425 B、932 LF也完整回读一致，实际父3574fcc6。两次 CAS 均无重试；研究保10630未选旧叶，收据保10661全部旧叶。第一次研究正文整组回读曾因一份结果缺失／报错而中断，未保存正文、不计核验；随后只读重取31份成功，详细事件保于[已执行收据](publication-batch35.json)。
 
 本批内容接续快照为2026-10-09 09:01:03 UTC的 main bff9c50526343056072c624a5748893f97f8d364，完整未截断 tree ed92f34f460362ad2f3f0f65df33856ae4ccdccc，10662非目录叶、13平等unit、own775。Own精确匹配第35实际研究／收据；769旧非导航中766本地核同，另3项只在原远端树保留。AGENTS.md保持 a25aef365903faa0f4faed1f8b6255385620b25d；未读 AGENTS2。真正发表另用新鲜父树与 CAS，不能用这里的内容快照覆盖后来改动。
 

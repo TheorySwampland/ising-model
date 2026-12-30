@@ -67,6 +67,6 @@ Root also actually read the entire **158 LF** of the [peer's first complete revi
 
 The published IT main remains **21,602 bytes / 290 LF**, blob `45a20db26c280f154ae5a694d0a7eafa8b69ae7d`; its sole review remains **25,809 bytes / 298 LF**, blob `21cd1312cfa04866cc505339f80a0f1bbfa26e52`. The earlier [temperature terminology correction](temperature-terminology.md) also remains separate: \(\beta\) decreases under the IT perturbation, meaning physical heating. No historical source-reading claim or mathematical freeze is rewritten by this addendum.
 
-[IT]: https://github.com/ACACIA0047/ising-model/blob/2fd24faa576655fa8f5a339dbb06c2e4ee870736/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-temperature-response.md
-[AM]: https://github.com/ACACIA0047/ising-model/blob/6b7e5da0cef605f91d518621e50f480cf9ab9e24/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md
-[AMR]: https://github.com/ACACIA0047/ising-model/blob/6b7e5da0cef605f91d518621e50f480cf9ab9e24/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity.md
+[IT]: https://github.com/TheorySwampland/ising-model/blob/2fd24faa576655fa8f5a339dbb06c2e4ee870736/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-temperature-response.md
+[AM]: https://github.com/TheorySwampland/ising-model/blob/6b7e5da0cef605f91d518621e50f480cf9ab9e24/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/all-order-coupling-monotonicity.md
+[AMR]: https://github.com/TheorySwampland/ising-model/blob/6b7e5da0cef605f91d518621e50f480cf9ab9e24/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/restart-2026-10-12-0118/review-all-order-coupling-monotonicity.md

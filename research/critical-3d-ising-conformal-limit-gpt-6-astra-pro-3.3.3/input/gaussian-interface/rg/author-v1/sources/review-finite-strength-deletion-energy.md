@@ -33,11 +33,11 @@ The following complete bodies were freshly read for this review. Each of their e
 
 | Input | Complete reading | Git blob |
 |---|---:|---|
-| [NW main](native-witness-response.md) | 21437 B /388 LF | 97a40fe3eafd90e7bdf95ca4692b9f19eacfc132 |
-| [NW review](native-witness-review.md) | 13614 B /273 LF | ae47ff5ea0ce2ed752f1e1f478031f26c3db62ed |
-| [DE main](deletion-energy-response.md) | 28592 B /371 LF | 17865c6a8961b1b8f948e45893af0626473bb3e1 |
-| [DE review](deletion-energy-review.md) | 19987 B /284 LF | c122309bbd558bd0f0f116463b769df2bbc09e92 |
-| [PE main](posterior-cubic-energy.md) | 18837 B /283 LF | 1839577089baefe3086f2005038ed7e530201b0d |
+| [NW main](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-response.md) | 21437 B /388 LF | 97a40fe3eafd90e7bdf95ca4692b9f19eacfc132 |
+| [NW review](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-review.md) | 13614 B /273 LF | ae47ff5ea0ce2ed752f1e1f478031f26c3db62ed |
+| [DE main](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/deletion-energy-response.md) | 28592 B /371 LF | 17865c6a8961b1b8f948e45893af0626473bb3e1 |
+| [DE review](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/deletion-energy-review.md) | 19987 B /284 LF | c122309bbd558bd0f0f116463b769df2bbc09e92 |
+| [PE main](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-cubic-energy.md) | 18837 B /283 LF | 1839577089baefe3086f2005038ed7e530201b0d |
 
 The corresponding SHA-256 values, in the same order, are:
 

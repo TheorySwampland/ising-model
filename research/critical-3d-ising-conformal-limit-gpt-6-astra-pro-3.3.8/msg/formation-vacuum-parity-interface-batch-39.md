@@ -244,7 +244,7 @@ ADCS/DSS/MMS primary proof or full primary-paper reading in B39.
 **Direct peer SP source check**
 
 The source is
-[SP at pin 63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md).
+[SP at pin 63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md).
 
 Its exact identified version is 677 LF / 29,306 bytes,
 SHA256 d5004e98884b0636e82c4b74363655d2a589ac15ab2bc67c73b6d8d047a91655,

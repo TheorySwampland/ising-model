@@ -8,7 +8,7 @@
 
 ## 1. 当前远端、已完成批次与采用层级
 
-第 27 批研究为 [c70b7574](https://github.com/ACACIA0047/ising-model/commit/c70b75741b7c07cd559acbfcfb434bf24c40c240)，实际父提交 54c00422ec49feb9ffc016ab7e60c7b707b82b2d；35 件改动共 1,269,758 字节全部逐字读回一致。独立[回执](publication-batch27.json)已在 [c7096116](https://github.com/ACACIA0047/ising-model/commit/c7096116896b587e2d19d4882a231cc704618627)发布并完整读回，33,005 字节、blob 8ac6f0f961ad4c92fba4933e1000246073f0e0b5。回执实际父提交是并发推进后的 ed22ecdeca7b5bc0ad36ad5cde4c2b12efe612e0，与其准备时父提交分开记载。
+第 27 批研究为 [c70b7574](https://github.com/TheorySwampland/ising-model/commit/c70b75741b7c07cd559acbfcfb434bf24c40c240)，实际父提交 54c00422ec49feb9ffc016ab7e60c7b707b82b2d；35 件改动共 1,269,758 字节全部逐字读回一致。独立[回执](publication-batch27.json)已在 [c7096116](https://github.com/TheorySwampland/ising-model/commit/c7096116896b587e2d19d4882a231cc704618627)发布并完整读回，33,005 字节、blob 8ac6f0f961ad4c92fba4933e1000246073f0e0b5。回执实际父提交是并发推进后的 ed22ecdeca7b5bc0ad36ad5cde4c2b12efe612e0，与其准备时父提交分开记载。
 
 本批只读 intake 固定在 c7096116896b587e2d19d4882a231cc704618627，完整非截断 tree c1c89942cf83c679827e43ea863d083e3d840b15，共 7,487 个非目录叶，本 unit 536 个。组装前，本地 533 件旧文件的原始 blob 全匹配，另三件只在远端，由最新 base tree 原样保留。发表还须重新取当时 main，不把 intake 当作未来不变的父提交。
 

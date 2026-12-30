@@ -115,7 +115,7 @@ H(t)=\int e^{-tE}\,dQ(E),
 \tag{12}
 \]
 
-This can also be obtained by applying the scalar bounded Hankel representation to every \(u^*H(t)u\) and polarizing; uniqueness of scalar Laplace transforms supplies a consistent positive matrix measure. The source's exact primary version is preserved as [HTML](../input/arxiv/1206.2039v2/paper.html), with its [retrieval record](../input/arxiv/1206.2039v2/metadata.json).
+This can also be obtained by applying the scalar bounded Hankel representation to every \(u^*H(t)u\) and polarizing; uniqueness of scalar Laplace transforms supplies a consistent positive matrix measure. The source's exact primary version is preserved as [HTML](../input/arxiv/1206.2039v2/README.md), with its [retrieval record](../input/arxiv/1206.2039v2/metadata.json).
 
 Equation (12) is holomorphic for \(\operatorname{Re}z>0\), and matrix-measure Cauchy–Schwarz gives
 

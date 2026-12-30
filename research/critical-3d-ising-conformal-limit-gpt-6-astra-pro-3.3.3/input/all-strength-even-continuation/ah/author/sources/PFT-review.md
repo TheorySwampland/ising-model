@@ -1,6 +1,6 @@
 # Independent review of complete posterior fourth tensors
 
-Adopted in Ising 3.3.3, batch 100, as the complete nonauthor review of [PFT-v1](complete-posterior-fourth-tensor-and-small-strength-budget.md). Only this navigation paragraph is added to the exact frozen review; the author and reviewer originals are preserved in the [raw archive](../input/posterior-tensor-intake/frozen-manuscripts.json).
+Adopted in Ising 3.3.3, batch 100, as the complete nonauthor review of [PFT-v1](../../../../../work/complete-posterior-fourth-tensor-and-small-strength-budget.md). Only this navigation paragraph is added to the exact frozen review; the author and reviewer originals are preserved in the [raw archive](../../../../posterior-tensor-intake/frozen-manuscripts.json).
 
 Ising 3.3.3. Reviewer: review_native_initial_cost. Reviewed authors: retained_profile_continuation and root. New review of PFT-v1, 2026-10-09 UTC.
 

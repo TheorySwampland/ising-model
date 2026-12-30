@@ -28,7 +28,7 @@ Here \(T\) is the complete first-current component of its marked source vertex; 
 
 This is a one-current refinement of the continuation question in
 [field-screening.md](field-screening.md). The stronger full two-current deletion identity already appears as GG8 in the fully read
-[Ising 3.3.4 note](https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md),
+[Ising 3.3.4 note](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md),
 Git blob 9e5ec48820dd6140f3dfc435b22e4e8b6488d24b. That identity and its finite proof are reconstructed in Section 4 below; they are attributed input, not a new non-Gaussian criterion.
 
 Two exact consequences explain the importance of retaining the raw-pair growth:

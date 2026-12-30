@@ -185,7 +185,7 @@ GM/HM 均为有限场导数论证。它们不依赖强度 \(t=0\) 的收敛 Tayl
 
 ## 6. 来源、实际发布基线与读取边界
 
-第32批已实际提交为 [632d3f605c360a20b414d7b67dc3151c57e766d4](https://github.com/ACACIA0047/ising-model/commit/632d3f605c360a20b414d7b67dc3151c57e766d4)，实际父提交为63307cc9e30dc2cd49854d19ecb8934f53028236。15个变更文件共1130110 bytes 已从该固定提交完整取回并逐字核对；实际本unit树为545 blobs、6 directories、551 entries。首次候选因 main 前进而在创建提交前放弃，随后一次提交和一次非强制 expected-parent 更新成功；完整实际收据将作为原文进入本批 source。
+第32批已实际提交为 [632d3f605c360a20b414d7b67dc3151c57e766d4](https://github.com/TheorySwampland/ising-model/commit/632d3f605c360a20b414d7b67dc3151c57e766d4)，实际父提交为63307cc9e30dc2cd49854d19ecb8934f53028236。15个变更文件共1130110 bytes 已从该固定提交完整取回并逐字核对；实际本unit树为545 blobs、6 directories、551 entries。首次候选因 main 前进而在创建提交前放弃，随后一次提交和一次非强制 expected-parent 更新成功；完整实际收据将作为原文进入本批 source。
 
 第33批初查于2026-10-09 08:08:14 UTC 观察到同一 main。13个unit的完整递归树均无截断取得，本unit全部551项与已发布32的清单一致。该 census 仅是目录与并发元数据；并非重新阅读全文证明。前面记录的完整跨unit证明调查仍按其原始范围保留，其他unit的地位平等且本批不修改它们。
 

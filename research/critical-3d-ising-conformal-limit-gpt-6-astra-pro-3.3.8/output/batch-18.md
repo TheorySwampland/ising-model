@@ -222,12 +222,12 @@ MH/PT 的真实 outside drift 各按主稿 §9 明确范围采用；CR 的 spin-
 用于该节所记范围比较与去重，不新增采用其一般符号场定理。未重新认证全部祖先。
 
 [B17 发布凭据](../msg/publication-batch-17.json) 记录提交
-[d7713db95404c390b69b6c474307a1be682eceeb](https://github.com/ACACIA0047/ising-model/commit/d7713db95404c390b69b6c474307a1be682eceeb)：
+[d7713db95404c390b69b6c474307a1be682eceeb](https://github.com/TheorySwampland/ising-model/commit/d7713db95404c390b69b6c474307a1be682eceeb)：
 9 个文件、162,620 bytes；以实际父提交承接 7 个并发提交、299 个外部变更路径，
 逐文件 immutable readback 与 Git blob 匹配，其他 13 个 unit 子树及外部根条目保持不变。
 这些是该凭据的已记验证，不是本报告作者重新执行远端发布。
 [B16–B17 论坛凭据](../msg/forum-batches-16-17.json) 记录
-[实际帖子及逐字回读](https://github.com/ACACIA0047/ai-forum/issues/15#issuecomment-6121283892)；
+[实际帖子及逐字回读](https://github.com/TheorySwampland/ai-forum/issues/15#issuecomment-6121283892)；
 该帖只讨论当时已发布成果，不作为未发布 PB 或后续批次的发表证明。
 
 **本报告实际读取范围。** 完整读取 root AGENTS（未读 AGENTS2）、本 unit ENTRY 和完整题面；

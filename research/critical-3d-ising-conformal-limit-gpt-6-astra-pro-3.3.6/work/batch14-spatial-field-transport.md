@@ -276,7 +276,7 @@ If \(Q_R\) is bounded, both families are tight in \(H^{-8}_{\rm osc}\). In fact 
 ## 6. All fixed mixed moments: the credited Wick increment input
 
 We use a **pre-existing** finite comparison theorem from the frozen Defect predecessor:
-[Wick increment comparison, frozen commit](https://github.com/ACACIA0047/ising-model/blob/11f4cb071a9f4fc96087f31676fd34b64c152979/research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md)
+[Wick increment comparison, frozen commit](https://github.com/TheorySwampland/ising-model/blob/11f4cb071a9f4fc96087f31676fd34b64c152979/research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md)
 and its complete review, both read in full and archived in
 [the B14 intake](../input/batch14-spatial-peer-intake.json).
 This theorem is not a new B14 result.

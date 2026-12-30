@@ -290,7 +290,7 @@ RPC14–15 的 p_ee^{n_D-1} 是大小费用。K 几乎处处有限不意味着 n
 
 本候选尚无独审。原 attachment 选择下的尺度一致联合正质量、原 allocation kappa、native comparison、Binder floor、固定纯幂指数、唯一 full-mesh 非高斯 tempered 场、全部 Schwartz 混合矩、OS/clustering 及完整 Möbius/SCT 协变仍未解决。原题 **OPEN**。全程数学程序、枚举、模拟、CAS、formal checker、received-helper 代码体读取/执行/import、Git CLI、远端写入与旧冻结/同行修改均为零；仅自写文本与元数据工具。
 
-[BCR]: sources/BCR-main.md
-[BCR-R]: sources/BCR-review.md
-[BCO]: sources/BCO-main.md
-[BCO-R]: sources/BCO-review.md
+[BCR]: ../sources/BCR-main.md
+[BCR-R]: ../sources/BCR-review.md
+[BCO]: ../sources/BCO-main.md
+[BCO-R]: ../sources/BCO-review.md

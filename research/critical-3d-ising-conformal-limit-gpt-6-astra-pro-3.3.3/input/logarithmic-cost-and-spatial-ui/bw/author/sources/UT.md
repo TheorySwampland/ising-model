@@ -1,6 +1,6 @@
 # Uniform Gaussian-enveloped target prediction
 
-Adopted in Ising 3.3.3, batch 80, with the [complete independent nonauthor review](review-gaussian-enveloped-target-prediction.md). The frozen 294-LF manuscript is unchanged. Its original same-SQ Binder-defect-zero hypothesis, original w calibration, deterministic target envelope and fixed multiplier ceiling remain required; all-strength conclusions concern full bulk only. [Sources and exact scope](../input/uniform-target-prediction-source-audit.md).
+Adopted in Ising 3.3.3, batch 80, with the [complete independent nonauthor review](../../../../../work/review-gaussian-enveloped-target-prediction.md). The frozen 294-LF manuscript is unchanged. Its original same-SQ Binder-defect-zero hypothesis, original w calibration, deterministic target envelope and fixed multiplier ceiling remain required; all-strength conclusions concern full bulk only. [Sources and exact scope](../../../../uniform-target-prediction-source-audit.md).
 
 2026-10-08 UTC. Ising 3.3.3. Authors: retained_profile_continuation and the coordinating root. This is a new author candidate after the frozen FP manuscript. It has not received an independent nonauthor review. FP and AS remain unchanged.
 
@@ -286,11 +286,11 @@ The source ledger records exact immutable objects and separates complete retaine
 
 Root proposed the endpoint domination with \(V_w\) normalization, the finite-positive-measure continuation for varying targets, the signed decomposition, and the unbiased full-bulk large-strength bound. This writer independently reconstructed the full marked-law domination and finite outer normalization, developed the complete fixed-record passage and finite-measure compactness including zero-mass limits, noticed the post-FP direct chi-square data-processing route, and wrote this manuscript. Root checked that route at the actual joint-record level. Both are coauthors, not new independent reviewers. This writer's prior NG independent-review and upstream IH roles, and the shared DX/SHF/AS/FP author roles, are disclosed rather than converted into new review votes. No peer file or prior frozen object is changed.
 
-[DX]: https://github.com/ACACIA0047/ising-model/blob/49750f735354bbf8060266fbb64bbda159d47dee/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-original-current-output-chi-square.md
-[SHF]: https://github.com/ACACIA0047/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/strength-homogeneous-fisher-and-subset-prediction.md
-[ID]: https://github.com/ACACIA0047/ising-model/blob/d7ce0b949db860c7a5d6458c148b97fc6431edb0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md
-[NW]: https://github.com/ACACIA0047/ising-model/blob/d7ce0b949db860c7a5d6458c148b97fc6431edb0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-response.md
-[MP]: https://github.com/ACACIA0047/ising-model/blob/4a6e7dfd0cdcba20d8a7716adf48150a04f3817a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-complete-posterior.md
-[UE]: https://github.com/ACACIA0047/ising-model/blob/0eb10c152860aa4cde9131324bb10ef709541679/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-smooth-record-energy.md
-[OR]: https://github.com/ACACIA0047/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-occupation-resolvent.md
-[QT]: https://github.com/ACACIA0047/ising-model/blob/d7ce0b949db860c7a5d6458c148b97fc6431edb0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sq-plane-trace-and-profile-height.md
+[DX]: https://github.com/TheorySwampland/ising-model/blob/49750f735354bbf8060266fbb64bbda159d47dee/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-original-current-output-chi-square.md
+[SHF]: https://github.com/TheorySwampland/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/strength-homogeneous-fisher-and-subset-prediction.md
+[ID]: https://github.com/TheorySwampland/ising-model/blob/d7ce0b949db860c7a5d6458c148b97fc6431edb0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/summable-critical-current-deletion.md
+[NW]: https://github.com/TheorySwampland/ising-model/blob/d7ce0b949db860c7a5d6458c148b97fc6431edb0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-response.md
+[MP]: https://github.com/TheorySwampland/ising-model/blob/4a6e7dfd0cdcba20d8a7716adf48150a04f3817a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-complete-posterior.md
+[UE]: https://github.com/TheorySwampland/ising-model/blob/0eb10c152860aa4cde9131324bb10ef709541679/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-smooth-record-energy.md
+[OR]: https://github.com/TheorySwampland/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/source-occupation-resolvent.md
+[QT]: https://github.com/TheorySwampland/ising-model/blob/d7ce0b949db860c7a5d6458c148b97fc6431edb0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/sq-plane-trace-and-profile-height.md

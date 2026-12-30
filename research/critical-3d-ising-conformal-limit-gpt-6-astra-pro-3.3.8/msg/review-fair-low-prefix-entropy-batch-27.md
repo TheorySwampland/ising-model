@@ -87,7 +87,7 @@ complete PB read or a fresh primary proof of that bound.
 I additionally made these read-only source inspections.
 
 - The complete **202-LF / 9,815-byte**
-  [susceptibility note](https://github.com/ACACIA0047/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md)
+  [susceptibility note](https://github.com/TheorySwampland/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md)
   at that exact pin, SHA256
   8d2b8321f90f1905d38bf985f73ece95c7eceff0cd23596d1ff2683139648ecf,
   returned and independently recomputed blob
@@ -102,7 +102,7 @@ I additionally made these read-only source inspections.
   I did not read the entire paper, the whole proof of Theorem 1.2,
   rendered PDF pages, or its archived TeX.
 - Ising 3.3.10
-  [HC at f448e5b75fcc51c72009b23e40c09a26c3532a05](https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-completion-response.md),
+  [HC at f448e5b75fcc51c72009b23e40c09a26c3532a05](https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-completion-response.md),
   complete continuous **55–240 and 241–425**, returned whole-file blob
   de235532c1b5d48235e7fd14d65fe9a983cb76ff on both reads.
   These cover HC3–HC19 and the actual completion argument, not the whole

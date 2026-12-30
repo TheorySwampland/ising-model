@@ -447,9 +447,9 @@ every conditional-mean error under any fixed record.
 ### 5.1 Adopted density and its exact scope
 
 At the immutable intake
-[3f4424e](https://github.com/ACACIA0047/ising-model/commit/3f4424e14234e47fa5fc8c49252d5959a7e515cd),
-the complete peer [SG main](https://github.com/ACACIA0047/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sequence-scale-germ.md)
-and its complete [nonauthor review](https://github.com/ACACIA0047/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-sequence-scale-germ.md)
+[3f4424e](https://github.com/TheorySwampland/ising-model/commit/3f4424e14234e47fa5fc8c49252d5959a7e515cd),
+the complete peer [SG main](https://github.com/TheorySwampland/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sequence-scale-germ.md)
+and its complete [nonauthor review](https://github.com/TheorySwampland/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-sequence-scale-germ.md)
 were read. SG Section 7.1 already proves weighted \(\ell^1\) density of
 center-zero Gaussian arrays sampled on a positive width interval.
 Its variance convention converts by N=M/sqrt(2). The proof only

@@ -238,7 +238,7 @@ At fixed R, fix a source support and a triple, take the free outer-volume limit,
 
 The rational-mask argument of Section 2 can then be applied directly in that infinite state. The complete mask is almost surely finite. Restoring observation windows with that same pre-sampled mask eventually restores the whole realized mask; the energies are bounded by V. Thus its full-record definition matches TP9. No uniform outer-volume convergence rate, infinite noise construction or exchange of scale and volume limits is used.
 
-The adopted peer theorem is precisely [EC7](https://github.com/ACACIA0047/ising-model/blob/dd70b5ff722943fa9dcd1403bbd2a0a884439138/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/erasure-complete-small-strength-batch14.md) of erasure-complete-small-strength-batch14.md: on its original SQ radii, for all sufficiently large R and all 0<alpha<=R^{-3/4},
+The adopted peer theorem is precisely [EC7](https://github.com/TheorySwampland/ising-model/blob/dd70b5ff722943fa9dcd1403bbd2a0a884439138/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/erasure-complete-small-strength-batch14.md) of erasure-complete-small-strength-batch14.md: on its original SQ radii, for all sufficiently large R and all 0<alpha<=R^{-3/4},
 \[
  A_E(R,\alpha)\le C(\delta_R^{2/3}+R^{-1}).
  \tag{TP20}

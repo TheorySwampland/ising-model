@@ -103,14 +103,14 @@ The lower bound is termwise positivity. The upper bound is the Gaussian
 form of Aizenman--Duminil-Copin, [arXiv:1912.07973v4](https://arxiv.org/html/1912.07973v4),
 Theorem 5.6. It is a \(d>2\) estimate and applies in \(d=3\); the paper's
 four-dimensional Gaussianity theorem is not used. The complete peer
-[sequence-scale-germ.md](https://github.com/ACACIA0047/ising-model/blob/96ba7624f113684ccb593facf70e3261f019304d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sequence-scale-germ.md),
+[sequence-scale-germ.md](https://github.com/TheorySwampland/ising-model/blob/96ba7624f113684ccb593facf70e3261f019304d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sequence-scale-germ.md),
 blob `dd9c09ba93a021e22f8db686d06c747068ec2876`, was read. Its SG3 already
 gives the zero-field overlap bound below. That bound is an adopted antecedent,
 not a novelty claim of this manuscript.
 
 The adopted Fourier scale conversion was checked directly, including the
 fixed-domain clarification in Section 3 of the complete peer
-[review-variance-density-envelope.md](https://github.com/ACACIA0047/ising-model/blob/96ba7624f113684ccb593facf70e3261f019304d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-variance-density-envelope.md),
+[review-variance-density-envelope.md](https://github.com/TheorySwampland/ising-model/blob/96ba7624f113684ccb593facf70e3261f019304d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-variance-density-envelope.md),
 blob `6b4be6a806115ad2a5baec4053527144ee73ea52`. Here is the needed argument,
 with the Gaussian width and the Fourier volume kept explicit.
 

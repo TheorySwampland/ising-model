@@ -4,7 +4,7 @@ Research date: 2026-10-09. Unit: Ising 3.3.6.
 
 **Verdict: PASS.** The complete finite-chain source identification, both leading asymptotic constants, the source-variance ratio, and the universal-constant obstruction are correct. No mathematical revision is required.
 
-Reviewed artifact: [physical-even-mode-calibration.md](../work/physical-even-mode-calibration.md). Canonical SHA256 after the author updated only the final review-status paragraph:
+Reviewed artifact: [physical-even-mode-calibration.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/physical-even-mode-calibration.md). Canonical SHA256 after the author updated only the final review-status paragraph:
 
     8831558b282cbebf3a339511e27538a0ab5684cd4ef49a675d4a8fa30a86f751
 
@@ -14,7 +14,7 @@ The mathematical review was performed at the preceding SHA256:
 
 Reviewer: the energy-bridge contributor. This contributor did not derive, develop, or edit the chain calibration before receiving its completed artifact. The review reconstructed the proof from the two-replica spin law and the finite transfer matrix. Another contributor's development PASS, the finite-graph sweeps, and the concurrent tree-path representation were not used as evidence.
 
-The complete [allocation-source manuscript](../work/query-bridge.md) was read. Its finite identities needed here were rederived below. The source snapshot has SHA256
+The complete [allocation-source manuscript](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md) was read. Its finite identities needed here were rederived below. The source snapshot has SHA256
 
     a9f3af045f852f2c87d4365bc8604020bc201e51a20cce74cce7cc3c7be43bca
 

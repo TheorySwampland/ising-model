@@ -664,8 +664,8 @@ with independent standard normal noises independent of the spin state.
 Let `P_G(r,t)` be `E(E[X_r|Y_r(t)])^2` and `P_lin(r,t)` the squared norm of
 the exact projection onto the closed linear span of this same record. Define
 `N(r,t)=P_G(r,t)-P_lin(r,t)>=0`.
-The separate [FD manuscript](finite-strength-deletion-energy.md), whose
-[complete nonauthor review](review-finite-strength-deletion-energy.md) was
+The separate FD manuscript, whose
+complete nonauthor review was
 read after its final freeze, proves for every real `r>=1`, `t>0`,
 
 \[

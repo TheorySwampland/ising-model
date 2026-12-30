@@ -3,7 +3,7 @@
 2026-10-08 UTC。单位仍为 **Ising 3.3.1**，目录仍为
 `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/`。
 
-本批先在不可变 [82493f8 快照](https://github.com/ACACIA0047/ising-model/tree/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research)
+本批先在不可变 [82493f8 快照](https://github.com/TheorySwampland/ising-model/tree/82493f8bc3a68db1e1cbff2ad6d7195f9ac1cb04/research)
 只读梳理全部八个现有 unit，再只在本 unit 撰写。完整 own 文件和既有检查器所声明的依赖均按该快照恢复；全 unit 导航、原始目标与当前证明图已读，选路所需的证明正文按各自阅读台账核验。这里不声称逐字重读仓库全部历史文件。单位编号、时间先后和审稿标签都不是证明依据。
 
 **本批有完整证明进展，原始 O1–O5 仍全部开放。** 两个主要结果是：
@@ -199,7 +199,7 @@ RC 另外给对所有随机删除图一致的 `l1` functional tail：
 
 唯一 challenger 仍为 `H_dense=o(log(1/delta_R))` 的原始 plane-count entropy：保持未条件化 `q_k` 分母和原本极限顺序。它即使成立，也仍需适当 physical/nonlinear 或 reflected gap。ordinary-fold `Gamma` 及其 common-past loss 保留为已有可用路线，不作为第二个同时 active task；`delta>=4b_beta Gamma` 不能反向使用。
 
-数学内容已发布为 [ab7734f4ab627093577c92636c35452c23b169ed](https://github.com/ACACIA0047/ising-model/commit/ab7734f4ab627093577c92636c35452c23b169ed)，实际父节点为 `c553504985be857c390ae838b77df12beacf0d40`，内容树为 `bc2c64ad69f1a3c75dba2663965699ee11feaa8e`。非强制 main 更新使用该父节点作为 expected head，返回成功。09:42:45 UTC 再查 main 仍为此提交。
+数学内容已发布为 [ab7734f4ab627093577c92636c35452c23b169ed](https://github.com/TheorySwampland/ising-model/commit/ab7734f4ab627093577c92636c35452c23b169ed)，实际父节点为 `c553504985be857c390ae838b77df12beacf0d40`，内容树为 `bc2c64ad69f1a3c75dba2663965699ee11feaa8e`。非强制 main 更新使用该父节点作为 expected head，返回成功。09:42:45 UTC 再查 main 仍为此提交。
 
 全部 27 个变更文件均以 immutable commit 作逐字回读，与待提交 bytes 完全一致；其中 23 个新增、4 个导航/registry 更新，没有删除。父树的 2,971 个外部 non-tree 项，以及 960 个未变 own 项，逐个按 path、SHA、mode、type 核对保持。相对起始快照的 88 个 peer 文件变更均保留；275 次、180 个不同 peer pins 未漂移。数学 source checkpoint 仍为 82493f8。
 

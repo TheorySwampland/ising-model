@@ -6,7 +6,7 @@ The tree-decomposition route controls a coarse bag trace. This continuation inst
 
 A four-vertex path shows why the extra incidence relation is necessary. Even the boundary connectivity partitions of ALL fifteen nonempty subset sums of the four currents, together with every boundary parity and the full edgewise total current, fail to determine augmented contact. The same example also separates a probability-level disentangling inequality from a false samplewise inclusion under the naive shared-current coupling. Four distinct source marks can be attached without changing either conclusion.
 
-[Signature checker](../checks/check_separator_contact_signature.py) | [Avoidance checker](../checks/check_separator_avoidance_kernel.py) | [Source record](../input/sources/separator-contact-signature.json) | [Self-review](review-separator-contact-signature.md)
+[Signature checker](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/check_separator_contact_signature.py) | [Avoidance checker](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/check_separator_avoidance_kernel.py) | [Source record](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/separator-contact-signature.json) | [Self-review](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-separator-contact-signature.md)
 
 ## 1. One original common-source probability space
 

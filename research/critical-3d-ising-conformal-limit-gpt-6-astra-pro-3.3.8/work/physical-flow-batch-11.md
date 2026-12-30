@@ -555,13 +555,13 @@ assumptions are not interchanged. In particular PF31 is not a matching
 upper bound or a proof of relaxation at time \(\chi_R\).
 
 The equal-status unit 3.3.10 already proved in
-[spin-drift-response.md](https://github.com/ACACIA0047/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/spin-drift-response.md)
+[spin-drift-response.md](https://github.com/TheorySwampland/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/spin-drift-response.md)
 that a specified reversible compensation is weakly invisible in the
 original law, that changed-law conditional information must be paid,
 and that its particular fixed-auxiliary-parameter positive flow has
 large microscopic path entropy relative to that compensation. The
 complete main and complete
-[nonauthor review](https://github.com/ACACIA0047/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-spin-drift-response.md)
+[nonauthor review](https://github.com/TheorySwampland/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/review-spin-drift-response.md)
 were read for overlap and scope. PF does not re-label that special
 process theorem as new or adopt its unexamined SS ancestry. Its
 increment is the universal path-law duality for PF5, the exact sinh

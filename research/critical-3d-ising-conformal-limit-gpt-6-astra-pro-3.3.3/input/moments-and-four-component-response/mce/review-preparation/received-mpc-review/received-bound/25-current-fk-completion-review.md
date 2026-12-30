@@ -1,6 +1,6 @@
 # Independent review of current–FK completion
 
-Unit: Ising 3.3.6. Reviewer: endpoint-bridge lane. Reviewed the complete [current–FK manuscript](../work/current-fk-completion.md), equations (F1)–(F23), including the separate fixed summable-source extension and the final priority/source paragraphs.
+Unit: Ising 3.3.6. Reviewer: endpoint-bridge lane. Reviewed the complete [current–FK manuscript](../../received-mpc/prior-selected/sources/peer336/work/current-fk-completion.md), equations (F1)–(F23), including the separate fixed summable-source extension and the final priority/source paragraphs.
 
 **Verdict: PASS.** No mathematical correction was requested. The review establishes the claims in their stated scope, without asserting that the information constants are optimal.
 
@@ -12,11 +12,11 @@ The reviewed versions are:
 
 The final canonical version adds priority/source and review-status text; the mathematical arguments reviewed at the two earlier freezes remain unchanged. The canonical text was read and its hash checked.
 
-The reviewer did not develop the hidden-mark density, its information bounds, the integer-current limit, the tail transfer, complete-component convergence, or the summable-source argument. Before this manuscript existed, the reviewer performed only [the external single-current-to-FK source audit](source-variance-literature-note.md), corresponding to the credited input (F4). That earlier source check is disclosed and is not counted as independent development of the new argument.
+The reviewer did not develop the hidden-mark density, its information bounds, the integer-current limit, the tail transfer, complete-component convergence, or the summable-source argument. Before this manuscript existed, the reviewer performed only [the external single-current-to-FK source audit](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/source-variance-literature-note.md), corresponding to the credited input (F4). That earlier source check is disclosed and is not counted as independent development of the new argument.
 
 ## 1. Binding and matching the frozen FK input
 
-The exact predecessor object is [colored-cluster-nonpercolation.md](https://github.com/ACACIA0047/ising-model/blob/11f4cb071a9f4fc96087f31676fd34b64c152979/research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md), at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, Git blob 8dfdf81a30e2053922c3c384df079fff39ef6fc7. The GitHub plugin returned that exact blob. The local copy in source-query was compared against its complete returned contents: it has one additional terminal newline and otherwise identical text.
+The exact predecessor object is [colored-cluster-nonpercolation.md](https://github.com/TheorySwampland/ising-model/blob/11f4cb071a9f4fc96087f31676fd34b64c152979/research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md), at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, Git blob 8dfdf81a30e2053922c3c384df079fff39ef6fc7. The GitHub plugin returned that exact blob. The local copy in source-query was compared against its complete returned contents: it has one additional terminal newline and otherwise identical text.
 
 The relevant integrated weight, local two-spin/coin construction, finite-energy map, nonpercolation proof, and typed root-cluster total-variation passage were read. The unrelated sparse-defect conclusions were not reused or re-reviewed.
 
@@ -197,7 +197,7 @@ In this extension, (F18) retains its own definition with fixed finite \(T\). One
 
 ## 8. Priority, adoption boundary, and final assessment
 
-The separately prepared [peer-completion scope record](current-completion-peer-scope.md) was read. Its SHA-256 is 6f91ebfccc17e2e50da25db9d560fb215fcc0510eaf09fe5248ce4d0233415a9. It binds the earlier Ising 3.3.3 FE and ID manuscripts to commit 9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d:
+The separately prepared [peer-completion scope record](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-completion-peer-scope.md) was read. Its SHA-256 is 6f91ebfccc17e2e50da25db9d560fb215fcc0510eaf09fe5248ce4d0233415a9. It binds the earlier Ising 3.3.3 FE and ID manuscripts to commit 9b54ee5e66bb39ae42ef9fd6a7637e66072ed62d:
 
 - FE, work/fixed-source-current-exhaustion.md: blob ad7106aa37f4f4c93936551281544bfd02c55d45.
 - ID, work/summable-critical-current-deletion.md: blob 51b5f5bd5bd6abdff94a53ffdcde40e1b77c54e3.

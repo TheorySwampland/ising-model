@@ -1,6 +1,6 @@
 # Independent review: fixed-source two-current component exhaustion
 
-Publication note: the entire frozen 137-line review is reproduced unchanged below, with only this note added. Frozen SHA256 757459b24ef0f3af6e9a264aa9951ac05eeb7b28dfa7890c7011116e048df8bd; Git blob c2c3c6e74fbdce1cf8ae8278b149cc21ae0e6365; 16,407 bytes. The adopted [author text](fixed-source-current-exhaustion.md) explicitly says the limiting conditioning probability is positive, as RFE5 already requires, and otherwise only changes publication/provenance text.
+Publication note: the entire frozen 137-line review is reproduced unchanged below, with only this note added. Frozen SHA256 757459b24ef0f3af6e9a264aa9951ac05eeb7b28dfa7890c7011116e048df8bd; Git blob c2c3c6e74fbdce1cf8ae8278b149cc21ae0e6365; 16,407 bytes. The adopted [author text](../../../../../../work/fixed-source-current-exhaustion.md) explicitly says the limiting conditioning probability is positive, as RFE5 already requires, and otherwise only changes publication/provenance text.
 
 2026-10-07. Ising 3.3.3; non-author review by audit_old_unit. The frozen author file is ../../audit-mixing/entropy-probe/fixed-source-current-exhaustion.md, 15,673 bytes / 208 lines, SHA256 618f19f20468e875162aef14c7c852471690b0d0d558ba8ee1ec864d1641b535, Git blob 088a8084785629df317602c52ef7d553634b21e4. All author lines and FE1–FE18 were read and independently reconstructed. The author file was not changed.
 

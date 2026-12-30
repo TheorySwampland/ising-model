@@ -177,7 +177,7 @@ SP 原规则与固定历史公式、MH outside density/临界完成、PT/RT 两�
 本报告由 root 据已全文独审的冻结稿形成，不增加数学审票。
 
 [第 20 批](batch-20.md)已发布于
-[5f203d38](https://github.com/ACACIA0047/ising-model/commit/5f203d389d004a3b26ee9062661041b128a9c924)，
+[5f203d38](https://github.com/TheorySwampland/ising-model/commit/5f203d389d004a3b26ee9062661041b128a9c924)，
 [发布回执](../msg/publication-batch-20.json)记录 10 个文件共 171,286 bytes
 的逐字及 Git blob 回读、其他十三 unit 子树不变，以及三个并发提交/34 个路径保留。
 B20 的 early-response 熵界与本批的正分母是不同结果；

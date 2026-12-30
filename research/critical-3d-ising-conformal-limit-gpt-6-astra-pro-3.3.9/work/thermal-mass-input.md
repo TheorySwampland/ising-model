@@ -4,7 +4,7 @@ Date: 2026-10-11 UTC. Ising 3.3.9, batch 13. The repository guide and this unit'
 
 The main result is an unconditional comparison between a **critical, truncated** susceptibility and the exponential mass of the **actual homogeneous subcritical** model. It is a deduction from the classical positive-transfer, MMS, Fourier-axis, GKS, and Lebowitz inequalities. It does not use a critical Gaussian limit, a critical spectral residue, a non-Gaussian hypothesis, or differentiability of a moving pole.
 
-This investigation was prompted by the new peer unit's [native spectral scaling](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-3/work/native-spectral-scaling.md) and [homogeneous thermal window](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-3/work/homogeneous-thermal-window.md). Their longer two-branch argument is not a premise below. The exact reading and adoption boundary is in the [handoff](../msg/thermal-mass-input.md).
+This investigation was prompted by the new peer unit's [native spectral scaling](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-3/work/native-spectral-scaling.md) and [homogeneous thermal window](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-3/work/homogeneous-thermal-window.md). Their longer two-branch argument is not a premise below. The exact reading and adoption boundary is in the [handoff](../msg/thermal-mass-input.md).
 
 ## 1. Original model and statement
 

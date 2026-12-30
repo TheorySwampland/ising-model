@@ -8,8 +8,8 @@ Both files are under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-
 
 | File | Bytes | Git blob | SHA256 |
 |---|---:|---|---|
-| [work/variance-density-envelope.md](https://github.com/ACACIA0047/ising-model/blob/9996b6f663059cc14f1e9d1d6adf0dee2839449c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/variance-density-envelope.md) | 15612 | e4d63ad019252def59647351b0bc8caa105bda5d | 88e2966606bba80dcbcc6ce57a9d3f562bc8d10ce2abacdeb2b1287d1fb09e75 |
-| [work/review-variance-density-envelope.md](https://github.com/ACACIA0047/ising-model/blob/9996b6f663059cc14f1e9d1d6adf0dee2839449c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-variance-density-envelope.md) | 16371 | 6b4be6a806115ad2a5baec4053527144ee73ea52 | e34422b6d49b1fb63927f22433711346ecc5d5f480f60e8412413c4507d0498b |
+| [work/variance-density-envelope.md](https://github.com/TheorySwampland/ising-model/blob/9996b6f663059cc14f1e9d1d6adf0dee2839449c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/variance-density-envelope.md) | 15612 | e4d63ad019252def59647351b0bc8caa105bda5d | 88e2966606bba80dcbcc6ce57a9d3f562bc8d10ce2abacdeb2b1287d1fb09e75 |
+| [work/review-variance-density-envelope.md](https://github.com/TheorySwampland/ising-model/blob/9996b6f663059cc14f1e9d1d6adf0dee2839449c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-variance-density-envelope.md) | 16371 | 6b4be6a806115ad2a5baec4053527144ee73ea52 | e34422b6d49b1fb63927f22433711346ecc5d5f480f60e8412413c4507d0498b |
 
 Root read the complete author Sections 1–7 and the complete review Sections 1–9, and independently recalculated the argument below. The reflected investigator also read these two files completely. The peer review is another mathematical manuscript, not an external certificate.
 
@@ -267,9 +267,9 @@ There is a stronger already available input for the specific regular-scale count
 \]
 
 Its immutable source is commit 21bffd256553e5c1d07b0ba5a71c80418b238a84, original-unit
-[susceptibility-bound.md](https://github.com/ACACIA0047/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md)
+[susceptibility-bound.md](https://github.com/TheorySwampland/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md)
 (blob 4e52753101323f8d104c95965d2e9829aebdff97) and
-[susceptibility-growth-refinement.md](https://github.com/ACACIA0047/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
+[susceptibility-growth-refinement.md](https://github.com/TheorySwampland/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md)
 (blob 291f4e8547cb2201c2b0be9a8de993ea032d4d8b).
 The complete own-unit reconstruction and independent review were freshly reread in preparing the present continuation. The own reconstruction has SHA256 f402206c5d69162d104eb40242e3f39ac7826f40f72243b542ed34699ea21858.
 

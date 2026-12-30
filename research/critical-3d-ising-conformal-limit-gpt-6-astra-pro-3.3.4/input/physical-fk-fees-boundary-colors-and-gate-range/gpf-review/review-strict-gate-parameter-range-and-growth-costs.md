@@ -199,9 +199,9 @@ DGT 的原误差至多
 
 **最终解析判断保持：精确冻结 GPF-v1 stated-scope PASS；全部 GPF1–15 与未编号论证通过；mandatory 0、optional 0、blockers 0、作者修订 0；新 GPF 完整非作者票 1、新祖先票 0；原题 OPEN。** 完整来源 / 形成 / 身份账和 freeze 与本报告共同交付，在实际全文自读与身份闭合后才记最终完成。本文不预记 root 作者接受、远端发布或接收者的阅读；阅读本审稿不会自动继承本人的底层来源读域。
 
-[DGT]: https://github.com/ACACIA0047/ising-model/blob/88413f83097045695d4604fdbc3aa7f959d2d713/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/fractional-attachment-density-moments-and-growing-response-gates.md
-[DGTR]: https://github.com/ACACIA0047/ising-model/blob/88413f83097045695d4604fdbc3aa7f959d2d713/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-fractional-attachment-density-moments-and-growing-response-gates.md
-[OPRM]: https://github.com/ACACIA0047/ising-model/blob/88413f83097045695d4604fdbc3aa7f959d2d713/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/original-p-two-source-gaussian-root-moments.md
-[OPRMR]: https://github.com/ACACIA0047/ising-model/blob/88413f83097045695d4604fdbc3aa7f959d2d713/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-original-p-two-source-gaussian-root-moments.md
-[GRC]: https://github.com/ACACIA0047/ising-model/blob/88413f83097045695d4604fdbc3aa7f959d2d713/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-growth-and-completed-clock-powers.md
-[GRCR]: https://github.com/ACACIA0047/ising-model/blob/88413f83097045695d4604fdbc3aa7f959d2d713/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-susceptibility-growth-and-completed-clock-powers.md
+[DGT]: https://github.com/TheorySwampland/ising-model/blob/88413f83097045695d4604fdbc3aa7f959d2d713/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/fractional-attachment-density-moments-and-growing-response-gates.md
+[DGTR]: https://github.com/TheorySwampland/ising-model/blob/88413f83097045695d4604fdbc3aa7f959d2d713/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-fractional-attachment-density-moments-and-growing-response-gates.md
+[OPRM]: https://github.com/TheorySwampland/ising-model/blob/88413f83097045695d4604fdbc3aa7f959d2d713/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/original-p-two-source-gaussian-root-moments.md
+[OPRMR]: https://github.com/TheorySwampland/ising-model/blob/88413f83097045695d4604fdbc3aa7f959d2d713/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-original-p-two-source-gaussian-root-moments.md
+[GRC]: https://github.com/TheorySwampland/ising-model/blob/88413f83097045695d4604fdbc3aa7f959d2d713/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-growth-and-completed-clock-powers.md
+[GRCR]: https://github.com/TheorySwampland/ising-model/blob/88413f83097045695d4604fdbc3aa7f959d2d713/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-susceptibility-growth-and-completed-clock-powers.md

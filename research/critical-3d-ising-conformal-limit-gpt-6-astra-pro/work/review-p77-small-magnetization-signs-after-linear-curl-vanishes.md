@@ -26,7 +26,7 @@ Unit **Ising 3.3.1**。审者 **/root/peer_audit_c**；唯一新数学作者 **/
 
 ## 2. NCD1–4：同一个有限原模型、两流和输出
 
-NCD 使用 [GCL1–6、18–21](https://github.com/ACACIA0047/ising-model/blob/ec9fb1b2b71308030761029bf08154f1f190d4fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/gram-covariance-linear-curl-actual-payment.md) 的有限自由零场 pair ferromagnet，完整非负源 \(w\)、\(F=Gw\)、固定适配 \(q_iF_i\le w_i\)，并明确保留整个观察空间 \(0<\rho=\|\sqrt QG\sqrt Q\|_{\rm op}\le1\)。主张的两个实例均有两正率、两正根权和有限正耦合；不存在零根或零分母约定的漏洞。
+NCD 使用 [GCL1–6、18–21](https://github.com/TheorySwampland/ising-model/blob/ec9fb1b2b71308030761029bf08154f1f190d4fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/gram-covariance-linear-curl-actual-payment.md) 的有限自由零场 pair ferromagnet，完整非负源 \(w\)、\(F=Gw\)、固定适配 \(q_iF_i\le w_i\)，并明确保留整个观察空间 \(0<\rho=\|\sqrt QG\sqrt Q\|_{\rm op}\le1\)。主张的两个实例均有两正率、两正根权和有限正耦合；不存在零根或零分母约定的漏洞。
 
 归一化自旋计数 \(Z_U=2^{-|U|}\sum_\sigma e^{\sum J_e\sigma_e}\) 正好对应完整 factorial current 权重。\(W_{xk}\) 的两源集为 \((\{x\}\triangle\{k\},\varnothing)\)；物理 \(x=k\) 标记在奇偶相消后仍保留。正偶数、所有更高整数占据、第二流和完整正支撑连通条件全在。补域 \(Z_{\Lambda\setminus C}^2/Z_\Lambda^2\) 与源正规化 \(F_k^{-1}\) 没有删去。当前未把它换成奇偶支持、单流或重新挑选的端点律。
 
@@ -47,7 +47,7 @@ p_tR_C^2R_D^2
 
 ## 3. NCD5–7：完整两自旋原律及真正零线性 curl
 
-单边零场归一化配分函数是 \(\cosh J\)。根 \(k\) 的 singleton 只能来自重复物理源 \(x=k\)，其原权为 \(1/[F\cosh^2J]=1-r\)。完整双点的重复源两流总权是 \(\cosh^2J-1=\sinh^2J\)，不同源的总权是 \(\sinh J\cosh J\)；二者相加后除以 \(F\cosh^2J\) 正好为 \(r\)。这里确实求和了全部允许的两个整数流。NCD5 与 [RNI25 的原校准](https://github.com/ACACIA0047/ising-model/blob/ec9fb1b2b71308030761029bf08154f1f190d4fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/root-covariance-inverse-moment-curl-reduction.md) 一致，旧归属保留。
+单边零场归一化配分函数是 \(\cosh J\)。根 \(k\) 的 singleton 只能来自重复物理源 \(x=k\)，其原权为 \(1/[F\cosh^2J]=1-r\)。完整双点的重复源两流总权是 \(\cosh^2J-1=\sinh^2J\)，不同源的总权是 \(\sinh J\cosh J\)；二者相加后除以 \(F\cosh^2J\) 正好为 \(r\)。这里确实求和了全部允许的两个整数流。NCD5 与 [RNI25 的原校准](https://github.com/TheorySwampland/ising-model/blob/ec9fb1b2b71308030761029bf08154f1f190d4fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/root-covariance-inverse-moment-curl-reduction.md) 一致，旧归属保留。
 
 两标记的唯一随机差是 \(q_je_{jj}\)，因此
 \[
@@ -69,7 +69,7 @@ K_k=q_j^2v_k\vartheta_je_{jj},\qquad K_k^0=q_j^2v_0e_{jj}.
 \]
 直接平均 \(\omega=M-\|d\|^2\) 得稿中的完整 \(\gamma_k\)。没有把标量 \(\gamma\) 的符号传给 \(K-K^0\)。
 
-对 [VMA19 的完整 row curl](https://github.com/ACACIA0047/ising-model/blob/ec9fb1b2b71308030761029bf08154f1f190d4fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/variable-mark-mixed-curl-absorption.md) 而言，\(\operatorname{Cov}_\pi(B,d_k)=0\)，另一个 \(q_j^{3/2}v_kT_je_{jj}\) covariance 只有在两个导数标签同为 \(j\) 时可能进入，并在反对称差中自行相消。剩下的恰为 \(jjk\) 和 \(jkj\) 两个相反条目，故范数平方的系数是 **2**。这核实了 NCD10 的全部 ordered entries；不是先丢 covariance 再做 curl。由于 \(\Xi=0\)，这里的非线性 \(N\) 就是全部 \(\mathcal A^E\)。
+对 [VMA19 的完整 row curl](https://github.com/TheorySwampland/ising-model/blob/ec9fb1b2b71308030761029bf08154f1f190d4fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/variable-mark-mixed-curl-absorption.md) 而言，\(\operatorname{Cov}_\pi(B,d_k)=0\)，另一个 \(q_j^{3/2}v_kT_je_{jj}\) covariance 只有在两个导数标签同为 \(j\) 时可能进入，并在反对称差中自行相消。剩下的恰为 \(jjk\) 和 \(jkj\) 两个相反条目，故范数平方的系数是 **2**。这核实了 NCD10 的全部 ordered entries；不是先丢 covariance 再做 curl。由于 \(\Xi=0\)，这里的非线性 \(N\) 就是全部 \(\mathcal A^E\)。
 
 把这些式子代入 NCD3，完整 damping 给 \(-q_j^2\delta^2\gamma\)，完整 covariance contraction 给 \(-q_j^3\delta(v\vartheta-v_0)\)，非线性平方给其余项。NCD11 的系数与两个负号均正确，不是只保留平方的充分上界。
 
@@ -148,13 +148,13 @@ h_i(t)=q_it\,\sigma_i+\sqrt{q_it}\,Z_i .
 
 ## 9. 旧结论、比较范围和未支付问题
 
-RNI 已有 inverse-response/constant-mark 子项和两自旋 PSD 校准；VMA 已付完整 mixed block 的累计 terminal absorption；[ZMC](https://github.com/ACACIA0047/ising-model/blob/ec9fb1b2b71308030761029bf08154f1f190d4fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/zero-field-matrix-covariance-actual-payment.md) 已付 \(K^0\) 子项；GCL 已付初始 full covariance 与原实际 linear curl。NCD 未重新声称这些结论，也没有把已付的 \(K^0\) 整项混回新“未付”内容。
+RNI 已有 inverse-response/constant-mark 子项和两自旋 PSD 校准；VMA 已付完整 mixed block 的累计 terminal absorption；[ZMC](https://github.com/TheorySwampland/ising-model/blob/ec9fb1b2b71308030761029bf08154f1f190d4fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/zero-field-matrix-covariance-actual-payment.md) 已付 \(K^0\) 子项；GCL 已付初始 full covariance 与原实际 linear curl。NCD 未重新声称这些结论，也没有把已付的 \(K^0\) 整项混回新“未付”内容。
 
 GCL24 要求的是原 \(\int_0^T\mathcal R_{N,\varepsilon}\) 对每个 terminal \(T\) 的共同累计上界，且继承的 swapped-score 适用区间仍为 \(T\rho<1/4\)。它不要求实际正部为零，也不要求正部仅由 \(\chi_\Xi\) 支付。NCD18 在这个有限例中给出相反的 signed 小时间方向，具体排除了把 NCD17 误读为 GCL24 反例的可能。
 
 所排除的有限快捷断言确实被反证：完整全根 bracket 点态总非正；其点态正部仅被有限倍的 \(\chi_\Xi\) 控制；或者其 actual positive-part expectation/time integral 仅被有限系数乘 \(\chi_\Xi\mathcal L\) 控制。这里 \(\chi_\Xi=0\)，而相应正量严格正。它不排除使用非零 \(\Gamma\)、\(K^0\)、其他初始张量预算，或通过真实 signed cancellation 完成的估计。
 
-两份叶图比较主稿是有限去重阅读，不是本票采用的新定理前提。[LME](https://github.com/ACACIA0047/ising-model/blob/ec9fb1b2b71308030761029bf08154f1f190d4fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/leaf-moving-entry-obstruction.md) 的 deleted-leaf zero-entry 泄漏与 [LSN](https://github.com/ACACIA0047/ising-model/blob/ec9fb1b2b71308030761029bf08154f1f190d4fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/leaf-star-actual-norm-payment.md) 的 pointwise norm 增长/actual single-component 支付均没有这份 centered-curl 消失后的完整全根 signed bracket 计算。它们的各自独审/接受链未在本票新读或采用。这里只支持有界已读范围的不同结论判断，不支持全球或全仓首创。
+两份叶图比较主稿是有限去重阅读，不是本票采用的新定理前提。[LME](https://github.com/TheorySwampland/ising-model/blob/ec9fb1b2b71308030761029bf08154f1f190d4fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/leaf-moving-entry-obstruction.md) 的 deleted-leaf zero-entry 泄漏与 [LSN](https://github.com/TheorySwampland/ising-model/blob/ec9fb1b2b71308030761029bf08154f1f190d4fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/leaf-star-actual-norm-payment.md) 的 pointwise norm 增长/actual single-component 支付均没有这份 centered-curl 消失后的完整全根 signed bracket 计算。它们的各自独审/接受链未在本票新读或采用。这里只支持有界已读范围的不同结论判断，不支持全球或全仓首创。
 
 JVO/CCS 的 main、完整审票和真实接受在我正式 NCD 接收前的 source-only preparation 已实际全读；当前核实为相同原字节。JVO 是实际全根 conditional matrix variance 的有限类障碍和模型依赖小时间延续，未证明 fixed-time 或 signed-curl 发散；CCS 支付其方向/operator score-covariance 与 multiplier，仍保留 matrix variance/energy 和 signed contractions。两者仅用来核 NCD 的比较与范围，没有成为 NCD5–18 的隐含前提。batch35 的其余 FLE/BCX 等结果仅属报告导航，未从标题采纳。
 

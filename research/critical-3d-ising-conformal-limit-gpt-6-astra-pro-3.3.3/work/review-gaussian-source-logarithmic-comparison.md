@@ -8,7 +8,7 @@
 
 本复核完整重建了正文 §3 的新论证：有限 signed-field 二阶导数、正锥 quartic 凸性、同规范 Gaussian 卷积包络、两 pin 的 Schur 补、Lee–Yang 有符号测试上界、尺度导数和比率积分。§4–5 的相对响应推论、历史 AP36 的更强直接推论和有符号预算逻辑也逐式重算。
 
-固定来源是同伴 Ising 3.3.2 的提交 [091f624db172fa13f313a83af0057b9e04fabb20](https://github.com/ACACIA0047/ising-model/commit/091f624db172fa13f313a83af0057b9e04fabb20)。正文 §1 的完整文件／blob 表以及作者对 RD、GS、H 文件的独立只读核查保留为来源记录。本复核不把作者已经完成的全部 peer 文件核查冒充为主会话对其每个历史依赖的重新证明。
+固定来源是同伴 Ising 3.3.2 的提交 [091f624db172fa13f313a83af0057b9e04fabb20](https://github.com/TheorySwampland/ising-model/commit/091f624db172fa13f313a83af0057b9e04fabb20)。正文 §1 的完整文件／blob 表以及作者对 RD、GS、H 文件的独立只读核查保留为来源记录。本复核不把作者已经完成的全部 peer 文件核查冒充为主会话对其每个历史依赖的重新证明。
 
 采用的精确外部身份为
 \[

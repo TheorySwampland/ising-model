@@ -360,7 +360,7 @@ CT26 is not a reversal of CT32. A retained observable need not have an Ising or 
 
 ## 7. A separate root-mass boundary object
 
-The full equal-status Ising 3.3.2 manuscript [fk-root-mass-boundary-remainder.md](https://github.com/ACACIA0047/ising-model/blob/608d4b0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-root-mass-boundary-remainder.md), blob b2aac4ce2837e5819dd7662f3d374d09bf049031, FBR1--FBR31, was read in this batch to identify its law and relevance. Its root is fixed at zero, and its confinement experiment uses
+The full equal-status Ising 3.3.2 manuscript [fk-root-mass-boundary-remainder.md](https://github.com/TheorySwampland/ising-model/blob/608d4b0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fk-root-mass-boundary-remainder.md), blob b2aac4ce2837e5819dd7662f3d374d09bf049031, FBR1--FBR31, was read in this batch to identify its law and relevance. Its root is fixed at zero, and its confinement experiment uses
 \[
  d\nu_R=\frac{|K(0)\cap B_R|}{\chi_R}\,d\phi.
 \]

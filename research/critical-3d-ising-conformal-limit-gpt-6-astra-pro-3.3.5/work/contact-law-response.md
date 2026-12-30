@@ -39,8 +39,8 @@ G(x)\le C(1+|x|)^{-1},\qquad
 \]
 全文读取两项 peer 进展，并分别重算其所用机制：
 
-- 3.3.3 的 [block-normalized-contact-noise.md](https://github.com/ACACIA0047/ising-model/blob/713d2ff2239603eeda2f7e7d6db992c04ad1352b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/block-normalized-contact-noise.md)，blob b763c0fb03a74d37efa377ed6abba899c8b4c798，已将联合独立性推广到 \(N^3\lambda_N^2\to0\) 的磁化规范，包含实际块方差规范。该推广不计为本稿新成果。
-- 3.3.4 的 [contact-law-control.md](https://github.com/ACACIA0047/ising-model/blob/713d2ff2239603eeda2f7e7d6db992c04ad1352b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-law-control.md)，blob ec5d3a76d16888a135f585f53540df350906e17b，及其 [独审](https://github.com/ACACIA0047/ising-model/blob/713d2ff2239603eeda2f7e7d6db992c04ad1352b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-contact-law-control.md)，blob 7501820d5ef98b3403c8013460d95665e2ae3671。其固定周期条件投影已给确定强度 \(\tau\) 的全尺度 Gaussian innovation、全部有限矩、对外部 sigma-field 的定量独立、精确 OS-null 和分离线性响应保持，以及残余 UI 等价。其 \(\kappa\ge2\tau>0\) 与第二区块家族也已有证明。本文不重新主张这些结论。
+- 3.3.3 的 [block-normalized-contact-noise.md](https://github.com/TheorySwampland/ising-model/blob/713d2ff2239603eeda2f7e7d6db992c04ad1352b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/block-normalized-contact-noise.md)，blob b763c0fb03a74d37efa377ed6abba899c8b4c798，已将联合独立性推广到 \(N^3\lambda_N^2\to0\) 的磁化规范，包含实际块方差规范。该推广不计为本稿新成果。
+- 3.3.4 的 [contact-law-control.md](https://github.com/TheorySwampland/ising-model/blob/713d2ff2239603eeda2f7e7d6db992c04ad1352b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-law-control.md)，blob ec5d3a76d16888a135f585f53540df350906e17b，及其 [独审](https://github.com/TheorySwampland/ising-model/blob/713d2ff2239603eeda2f7e7d6db992c04ad1352b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-contact-law-control.md)，blob 7501820d5ef98b3403c8013460d95665e2ae3671。其固定周期条件投影已给确定强度 \(\tau\) 的全尺度 Gaussian innovation、全部有限矩、对外部 sigma-field 的定量独立、精确 OS-null 和分离线性响应保持，以及残余 UI 等价。其 \(\kappa\ge2\tau>0\) 与第二区块家族也已有证明。本文不重新主张这些结论。
 
 本稿改用可重复任意有限时间的可逆局部刷新。令 \(P_t\) 为下面实际构造的 heat-bath 半群。结论为：
 

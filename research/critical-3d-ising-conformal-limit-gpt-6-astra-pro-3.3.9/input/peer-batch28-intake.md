@@ -22,7 +22,7 @@ WB、SQ、BCO 的上述正文与匹配完整审票均已全文读取。3.3.4 的
 
 本次采用 root 指定的 fresh main 切点，并通过 Git commit GET 核对其真实对象：
 
-- Commit：[`f448e5b75fcc51c72009b23e40c09a26c3532a05`](https://github.com/ACACIA0047/ising-model/commit/f448e5b75fcc51c72009b23e40c09a26c3532a05)。以下所有远端正文均指定这个完整 ref。
+- Commit：[`f448e5b75fcc51c72009b23e40c09a26c3532a05`](https://github.com/TheorySwampland/ising-model/commit/f448e5b75fcc51c72009b23e40c09a26c3532a05)。以下所有远端正文均指定这个完整 ref。
 - Commit 时间：2026-10-12 11:16:55 UTC；root tree：`2902411161bdd10e778561efcc1ef09dacb0e6e3`。
 - Research tree：`50cf26c60ef822bf8547bfeb9ce52e93173fe967`。
 - 3.3.6 tree：`316312b127261d7042c868410a9203288fa39c32`；3.3.4 tree：`7e98dc74dd9529169d58ce5e1d268184e3a8b990`。
@@ -262,16 +262,16 @@ RT 自身第一方差门之后的首阶保留式与第二停止相对成本已�
 
 执行范围仅为固定 ref 的 GitHub GET、文本阅读和本新 scratch 文件。Python 仅经 `uv run --no-project` 做嵌入文本身份、两个 CR 的逐字变换核对和最终文件身份/回读；没有数学程序、扫描、模拟、received helper、远端写入或 peer 修改。既有冻结 intake、SOR 对象及发布草稿均不改；未审 size/core 的内容仍未打开。
 
-[wb]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch28-ordinary-blue-open-pin-association.md
-[wbr]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch28-review-blue-association.md
-[sq]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch28-square-exterior-baseline.md
-[sqr]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch28-review-square-exterior.md
-[form]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch28-review-and-formation.json
-[r336]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-28.md
-[i336]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch28-intake.md
-[bco]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-fk-fees-boundary-colors-and-gate-range/bco/original-boundary-color-odds-and-cut-budget.md
-[bcor]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-fk-fees-boundary-colors-and-gate-range/bco-review/review-original-boundary-color-odds-and-cut-budget.md
-[bcoa]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-fk-fees-boundary-colors-and-gate-range/bco/author-reception/author-reception-original-boundary-color-odds-and-cut-budget.md
-[r334]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-selected-weight-and-response-measure-interfaces-2026-10-12.md
-[eivsf]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/selected-weight-and-response-measure-interfaces/eiv-sf/intake-eiv-and-blue-fkg-boundary.md
-[rt]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/selected-weight-and-response-measure-interfaces/rt/rt-first-moment-stops-and-original-p-interface-intake.md
+[wb]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch28-ordinary-blue-open-pin-association.md
+[wbr]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch28-review-blue-association.md
+[sq]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch28-square-exterior-baseline.md
+[sqr]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch28-review-square-exterior.md
+[form]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch28-review-and-formation.json
+[r336]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-28.md
+[i336]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch28-intake.md
+[bco]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-fk-fees-boundary-colors-and-gate-range/bco/original-boundary-color-odds-and-cut-budget.md
+[bcor]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-fk-fees-boundary-colors-and-gate-range/bco-review/review-original-boundary-color-odds-and-cut-budget.md
+[bcoa]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/physical-fk-fees-boundary-colors-and-gate-range/bco/author-reception/author-reception-original-boundary-color-odds-and-cut-budget.md
+[r334]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-selected-weight-and-response-measure-interfaces-2026-10-12.md
+[eivsf]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/selected-weight-and-response-measure-interfaces/eiv-sf/intake-eiv-and-blue-fkg-boundary.md
+[rt]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/selected-weight-and-response-measure-interfaces/rt/rt-first-moment-stops-and-original-p-interface-intake.md

@@ -1,6 +1,6 @@
 # PCC 第110批来源与角色审计
 
-本次采用范围为 PCC1–33 与全部未编号证明；四件精确原串见 [冻结包](common-prefix-core-response-intake/frozen-manuscripts.json)，完整字段见 [身份账本](common-prefix-core-response-intake/source-identities.json)。原始问题 OPEN。
+本次采用范围为 PCC1–33 与全部未编号证明；四件精确原串见 [冻结包](../../../common-prefix-core-response-intake/frozen-manuscripts.json)，完整字段见 [身份账本](../../../common-prefix-core-response-intake/source-identities.json)。原始问题 OPEN。
 
 新作者 native_query_intake；完整非作者审者 retained_profile_continuation；root 只提供任务、来源导航和采用核读，没有新 PCC 推导或独审票。作者旧 TPC/DPS 作者、TSD/PAT 审者，审者 XC 共著、CT 旧独审角色不可互换，也没有新增祖先票。
 

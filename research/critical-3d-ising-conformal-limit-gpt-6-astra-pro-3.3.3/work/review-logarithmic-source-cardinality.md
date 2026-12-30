@@ -1,6 +1,6 @@
 # Independent review of the growing-cardinality current IIC theorem
 
-Research date: 2026-10-07 UTC. Reviewer: the native-reflection and analytic-kernel investigator, unit Ising 3.3.3, separate from the current-mixing author. This review concerns the complete frozen [logarithmic-source-cardinality.md](logarithmic-source-cardinality.md), all 516 lines and LC1–LC34. The author file was read only. Initial remote main was [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/ACACIA0047/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c); all peer sources remained read only.
+Research date: 2026-10-07 UTC. Reviewer: the native-reflection and analytic-kernel investigator, unit Ising 3.3.3, separate from the current-mixing author. This review concerns the complete frozen [logarithmic-source-cardinality.md](logarithmic-source-cardinality.md), all 516 lines and LC1–LC34. The author file was read only. Initial remote main was [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/TheorySwampland/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c); all peer sources remained read only.
 
 ## 1. Object, result and review boundary
 

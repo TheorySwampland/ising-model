@@ -1,6 +1,6 @@
 # Nonparticipant review of low-dimensional allocation observation
 
-Unit: Ising 3.3.6. Reviewer: endpoint-bridge contributor. Developer: energy contributor. Verdict: **PASS** for the complete [low-dimensional-allocation-observation.md](../work/low-dimensional-allocation-observation.md), (LD1)–(LD22), the actual critical finite-pin construction, and its fixed-window and fixed summable-source scopes.
+Unit: Ising 3.3.6. Reviewer: endpoint-bridge contributor. Developer: energy contributor. Verdict: **PASS** for the complete [low-dimensional-allocation-observation.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/low-dimensional-allocation-observation.md), (LD1)–(LD22), the actual critical finite-pin construction, and its fixed-window and fixed summable-source scopes.
 
 Initially reviewed mathematical freeze SHA-256: 9f545af6fea16ad4ffdf6161dd0849374e619deff11dfe8662d0d58acd91a994. Clarified mathematical freeze SHA-256: 91523b7c465b4c055934470dee02c338ed86be72a258c5107b9921a676761809. The reviewer did not participate in this manuscript's development. The full manuscript and the relevant directional comparison were read and independently reconstructed. No numerical experiment is required. Three missing LaTeX backslashes before spacing commands were fixed, and the generic binary kernel's strict effects are now expressly required on the pinned face. None changes a displayed mathematical formula or the logistic/Poisson conclusions.
 
@@ -8,7 +8,7 @@ Final canonical manuscript SHA-256: dbf46ddfff7b5d4b496f5cc8bcca1b26245a5cd292d3
 
 ## 1. Source, normalization and the third-moment input
 
-The source definitions and monotonicities are the previously reviewed inputs from [query-bridge.md](../work/query-bridge.md), canonical SHA-256 a9f3af045f852f2c87d4365bc8604020bc201e51a20cce74cce7cc3c7be43bca. The original physical variance \(C\), the two independent original replicas, and their allocation \(q=\sigma\tau\) are unchanged. In particular \(f=m+d\), \(g=m-d\), \(E(fg)=1-\delta\); global second-replica flip makes \(m,fg\) even and \(d\) odd. Since \(f\) increases and \(g\) decreases, \(d=(f-g)/2\) increases. All are bounded for a fixed finite or summable source.
+The source definitions and monotonicities are the previously reviewed inputs from [query-bridge.md](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md), canonical SHA-256 a9f3af045f852f2c87d4365bc8604020bc201e51a20cce74cce7cc3c7be43bca. The original physical variance \(C\), the two independent original replicas, and their allocation \(q=\sigma\tau\) are unchanged. In particular \(f=m+d\), \(g=m-d\), \(E(fg)=1-\delta\); global second-replica flip makes \(m,fg\) even and \(d\) odd. Since \(f\) increases and \(g\) decreases, \(d=(f-g)/2\) increases. All are bounded for a fixed finite or summable source.
 
 The operator assumption makes \(M=D_u(G\circ G)D_u\) positive semidefinite with largest eigenvalue at most one. Its diagonal implies \(u_i\le1\). For \(A>0\), the specified \(v=us/\sqrt A\) has norm one, has nonnegative entries and gives
 \[
@@ -17,7 +17,7 @@ E(dT)=\sum_i u_iv_i E(dq_i)
 \]
 This proves the alignment identity with the original source normalization.
 
-The directional input [allocation-directional-laplace.md](../work/allocation-directional-laplace.md), canonical SHA-256 8e8690fa3dfc5496ce5eb97654b798e385b3c59b439d2e2f49170484f985ef36, has a separate complete independent review. Its actual coefficientwise comparison, DL10–DL17, was read here to check the narrower input used by LD4. No new full review of that earlier theorem is being counted.
+The directional input allocation-directional-laplace.md, canonical SHA-256 8e8690fa3dfc5496ce5eb97654b798e385b3c59b439d2e2f49170484f985ef36, has a separate complete independent review. Its actual coefficientwise comparison, DL10–DL17, was read here to check the narrower input used by LD4. No new full review of that earlier theorem is being counted.
 
 For the nonnegative aligned coefficients, the physical odd power coefficient is bounded by the Gaussian comparator
 \[

@@ -1,6 +1,6 @@
 # 第101批：TIP 截停信息与原 NS 的证书费用
 
-2026-10-09 UTC，**Ising 3.3.3**。接续第100批实际提交 [1234c931](https://github.com/ACACIA0047/ising-model/commit/1234c931550c853691e306f335d25ef4360f3d4b)。本批推进两条实际查询信息接口：把 crossing／协方差 guard 机制在 TIP 自己的法则上完整重建；在原 NS 上，将已付的匹配／端点互补 Hellinger 预算变为小系数查询的全部 KL 支付。**原始三维临界非高斯共形全标度极限仍 OPEN。**
+2026-10-09 UTC，**Ising 3.3.3**。接续第100批实际提交 [1234c931](https://github.com/TheorySwampland/ising-model/commit/1234c931550c853691e306f335d25ef4360f3d4b)。本批推进两条实际查询信息接口：把 crossing／协方差 guard 机制在 TIP 自己的法则上完整重建；在原 NS 上，将已付的匹配／端点互补 Hellinger 预算变为小系数查询的全部 KL 支付。**原始三维临界非高斯共形全标度极限仍 OPEN。**
 
 本报告绑定两份不同作者的完整冻结稿与各自完整非作者审查，作者阶段的历史文字保留原样。实际提交与逐文件回读属于独立的发布记录；本报告不预写其自身提交成功。
 
@@ -116,7 +116,7 @@ SL 的四源 Wick 估计、PR 的严格低于二阶反向矩、IM 的全部固�
 \]
 这两个条件本身没有给尾费用所需的小量率。AEC 排除的是小系数区内的两类证书；大系数的证书查询仍在完整尾里。TIP 的源对不变量与 separator 条件也没有提供所需的访问频率或累计上界。
 
-同期 peer331 [P32 报告](https://github.com/ACACIA0047/ising-model/blob/c3faf49c7d5bb97fff747c245015a236a4799f15/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-guarded-information-ceiling-2026-10-09.md)推进了**原 NS 保护阶段的完整可积性**：双向 GKS 给终点标记上界 \(R_{1,\nu}\le1/(\rho G_0(x,y)^2)\)，原完整 Gaussian 积分使实际 KL 及其非负分配在每个固定实尺度下有限；同一 H 家族上总费用有 \(O(\log(2+R^3/\lambda_R))\) 的上界。其真实尾分配付清唯一 crossing 的 common-answer 超越量，rare-answer 超越量也可积。仍未得到 \(o(\log(1/\delta_R))\)。
+同期 peer331 [P32 报告](https://github.com/TheorySwampland/ising-model/blob/c3faf49c7d5bb97fff747c245015a236a4799f15/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-guarded-information-ceiling-2026-10-09.md)推进了**原 NS 保护阶段的完整可积性**：双向 GKS 给终点标记上界 \(R_{1,\nu}\le1/(\rho G_0(x,y)^2)\)，原完整 Gaussian 积分使实际 KL 及其非负分配在每个固定实尺度下有限；同一 H 家族上总费用有 \(O(\log(2+R^3/\lambda_R))\) 的上界。其真实尾分配付清唯一 crossing 的 common-answer 超越量，rare-answer 超越量也可积。仍未得到 \(o(\log(1/\delta_R))\)。
 
 本批将这项后来的已发表结果记为来源背景，避免继续把“固定尺度可积性”列为原 NS 未完成目标。root 全读报告；native 全读 GI303／TP321／完整独审132 及研究／回执两版报告。它不是 AEC 或 TPC 冻结稿的隐藏前提。将该上界移植到 TIP 需要另行按 TIP 源质量重建；本批不宣称已经完成这个补充。KL 的上界也不能反向当作较大的 \(|W|/N^2\) allowance、累计 TV 或查询次数上界。
 

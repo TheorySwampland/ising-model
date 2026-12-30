@@ -4,20 +4,20 @@
 
 **本批得到两个精确接口。** HS 将已有尺度包络的适用半径扩大到同一个固定常数允许的最大集合，给出其有界尺度比稳定性，并明确已有亏损传播定理还缺的交会条件；必要条件校准即使改用这个最大集合，仍不能补出交会。JPA 在真实源、目标和完整合法前缀的联合概率中写出 affinity 成本，消去第一色的两个归一化分母，保留全部其他权重，并把局部差异写成辅助电流的源可行性偏差。总历史付款仍未证明。
 
-原始目标仍为 **OPEN，既未证明也未反驳**。题目的固定临界 free 最近邻单位耦合零场状态、一个固定纯幂与常数、全部实 mesh 的唯一随机温和分布极限及全部固定实 Schwartz 混合矩、同一最终场的非 Gaussian 性、完整标量 OS/欧氏对称/聚类、光滑分离点相关和规范二点函数，以及包括 SCT 的全部有限可容许 Möbius 协变，全部按[原题](../input/problem.md)保留。此批的子族接口、有限/临界前缀恒等式和非 Ising 校准均没有替换这个合取命题。
+原始目标仍为 **OPEN，既未证明也未反驳**。题目的固定临界 free 最近邻单位耦合零场状态、一个固定纯幂与常数、全部实 mesh 的唯一随机温和分布极限及全部固定实 Schwartz 混合矩、同一最终场的非 Gaussian 性、完整标量 OS/欧氏对称/聚类、光滑分离点相关和规范二点函数，以及包括 SCT 的全部有限可容许 Möbius 协变，全部按原题保留。此批的子族接口、有限/临界前缀恒等式和非 Ising 校准均没有替换这个合取命题。
 
 ## 1. 当前远端、已完成批次与采用层级
 
-第 27 批研究为 [c70b7574](https://github.com/ACACIA0047/ising-model/commit/c70b75741b7c07cd559acbfcfb434bf24c40c240)，实际父提交 54c00422ec49feb9ffc016ab7e60c7b707b82b2d；35 件改动共 1,269,758 字节全部逐字读回一致。独立[回执](publication-batch27.json)已在 [c7096116](https://github.com/ACACIA0047/ising-model/commit/c7096116896b587e2d19d4882a231cc704618627)发布并完整读回，33,005 字节、blob 8ac6f0f961ad4c92fba4933e1000246073f0e0b5。回执实际父提交是并发推进后的 ed22ecdeca7b5bc0ad36ad5cde4c2b12efe612e0，与其准备时父提交分开记载。
+第 27 批研究为 [c70b7574](https://github.com/TheorySwampland/ising-model/commit/c70b75741b7c07cd559acbfcfb434bf24c40c240)，实际父提交 54c00422ec49feb9ffc016ab7e60c7b707b82b2d；35 件改动共 1,269,758 字节全部逐字读回一致。独立回执已在 [c7096116](https://github.com/TheorySwampland/ising-model/commit/c7096116896b587e2d19d4882a231cc704618627)发布并完整读回，33,005 字节、blob 8ac6f0f961ad4c92fba4933e1000246073f0e0b5。回执实际父提交是并发推进后的 ed22ecdeca7b5bc0ad36ad5cde4c2b12efe612e0，与其准备时父提交分开记载。
 
 本批只读 intake 固定在 c7096116896b587e2d19d4882a231cc704618627，完整非截断 tree c1c89942cf83c679827e43ea863d083e3d840b15，共 7,487 个非目录叶，本 unit 536 个。组装前，本地 533 件旧文件的原始 blob 全匹配，另三件只在远端，由最新 base tree 原样保留。发表还须重新取当时 main，不把 intake 当作未来不变的父提交。
 
-较早的 cce9 固定前沿由 response 完整读取七个变化 unit 的报告或接续报告；native 另完整读取 3.3.1、3.3.3 两报告。root 完整读取[206 LF 前沿备忘](../input/frontier-cce9-batch28.md)，没有把这七份报告或其二十一件链接底稿都记为自己的新全文独审。cce9 到当前 c709 的后续差异又由 native 固定读取 3.3.1、3.3.3、3.3.7 三份最新报告，root 完整读取其[108 LF 补充备忘](../input/frontier-c709-batch28.md)和 56 LF 来源账。该前沿、当前 intake 与实际发表父提交是三个不同层次；详见[远端地图](../input/remote-main-intake-batch28.md)和[采用边界](../input/adoption-scope-batch28.md)。
+较早的 cce9 固定前沿由 response 完整读取七个变化 unit 的报告或接续报告；native 另完整读取 3.3.1、3.3.3 两报告。root 完整读取[206 LF 前沿备忘](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/frontier-cce9-batch28.md)，没有把这七份报告或其二十一件链接底稿都记为自己的新全文独审。cce9 到当前 c709 的后续差异又由 native 固定读取 3.3.1、3.3.3、3.3.7 三份最新报告，root 完整读取其[108 LF 补充备忘](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/frontier-c709-batch28.md)和 56 LF 来源账。该前沿、当前 intake 与实际发表父提交是三个不同层次；详见[远端地图](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/remote-main-intake-batch28.md)和[采用边界](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/adoption-scope-batch28.md)。
 
 | 对象 | 本批采用 | 不由它推出 |
 |---|---|---|
-| [HS v2](../work/h-family-scale-interface-batch28.md)及[完整独审](../work/review-h-family-scale-interface-batch28.md) | 固定包络族的显式增厚；旧 GW/RC/DS 的准确接口；最大包络族的必要条件校准 | 原模型处于有界分支；任意坏尺度必交 H；实际 Ising 反例 |
-| [JPA](../work/joint-prefix-affinity-amplitude-batch28.md)及[完整独审](../work/review-joint-prefix-affinity-amplitude-batch28.md) | 原联合前缀的精确 affinity 振幅、辅助源偏差与严格限序 | 原线性成本所有分母消失；参考律质量一；总成本为 \(O(\delta)\) |
+| [HS v2](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/h-family-scale-interface-batch28.md)及[完整独审](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-h-family-scale-interface-batch28.md) | 固定包络族的显式增厚；旧 GW/RC/DS 的准确接口；最大包络族的必要条件校准 | 原模型处于有界分支；任意坏尺度必交 H；实际 Ising 反例 |
+| [JPA](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/joint-prefix-affinity-amplitude-batch28.md)及[完整独审](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-joint-prefix-affinity-amplitude-batch28.md) | 原联合前缀的精确 affinity 振幅、辅助源偏差与严格限序 | 原线性成本所有分母消失；参考律质量一；总成本为 \(O(\delta)\) |
 | 七份新前沿报告 | 更新全局缺口措辞和下一步读源顺序 | 自动采用其新底稿、改动同行文件或增加独审票 |
 
 ## 2. 一个固定包络常数对应的最大 H 族
@@ -277,7 +277,7 @@ peer333 IF 的全初始负矩及 \(p<1\) 正矩已经完整复核；其 \(p=1\) 
 
 ## 9. 七个 unit 的新前沿如何改变缺口地图
 
-下表仅转述 cce9 下已完整读取的报告，并按其报告中的假设保留成果。新底稿尚未作为此批数学前提；精确路径、blob 和读取层级见[前沿来源账](../input/frontier-cce9-sources-batch28.json)。
+下表仅转述 cce9 下已完整读取的报告，并按其报告中的假设保留成果。新底稿尚未作为此批数学前提；精确路径、blob 和读取层级见[前沿来源账](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/frontier-cce9-sources-batch28.json)。
 
 | Unit | 应保留的报告成果 | 仍需的实际输入 |
 |---|---|---|
@@ -303,6 +303,6 @@ peer333 IF 的全初始负矩及 \(p<1\) 正矩已经完整复核；其 \(p=1\) 
 
 root 完整读取两个新主稿、两个完整独审及所列来源账/版本，IF 主稿与完整独审新全文读入；root 为 HS 选题和 JPA 范围检查提出问题，没有供给两稿的证明步骤。HS 独审由 response 完成，JPA 独审由 native 完成；native 的上游 N/AF/NC/NCS 作者身份另行披露，不增加这些旧结果的独立票数。
 
-本批新数学程序、图枚举、数值模拟和旧 checker 重跑均为零。复制、身份、完整树、来源/版本与后续逐字读回检查只属于材料核验。前沿枚举的一次纯元数据断言失败及其无写入范围保存在原 memo。正式送审前，汇总读者提示显式写出 \(\sigma\le T\) 的共同停时域，并修正主体源账四条 NC/NCS 对象误套的 HS 模板阅读描述；仅换成 root 在第 27 批的真实完整读取，原作者/独审/source 身份与数学未变，旧源账及四项精确改动记录保留。后续汇总转录复核和实际发布结果分别记入[转录检查](../work/check-batch28-report-transcription.md)、[清单](../check/batch28-manifest.json)和发表后的独立回执。
+本批新数学程序、图枚举、数值模拟和旧 checker 重跑均为零。复制、身份、完整树、来源/版本与后续逐字读回检查只属于材料核验。前沿枚举的一次纯元数据断言失败及其无写入范围保存在原 memo。正式送审前，汇总读者提示显式写出 \(\sigma\le T\) 的共同停时域，并修正主体源账四条 NC/NCS 对象误套的 HS 模板阅读描述；仅换成 root 在第 27 批的真实完整读取，原作者/独审/source 身份与数学未变，旧源账及四项精确改动记录保留。后续汇总转录复核和实际发布结果分别记入[转录检查](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/check-batch28-report-transcription.md)、[清单](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/batch28-manifest.json)和发表后的独立回执。
 
 下一步同时保留两条真正未付的任务：在同一个固定 \(\mathcal H_A\) 上支付原实际历史的总成本，以及给任意坏尺度一个适用接口或找到不依赖 H 的初始律替代。后续 DRC 双根簇几何及其命中集支付候选另批形成、审查和采用，不作为本批未写明的前提。固定纯幂、全序列唯一性、同一最终场非 Gaussian、完整 OS 与 Möbius/SCT 的其他义务仍逐项开放。

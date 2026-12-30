@@ -26,7 +26,7 @@
 
 晚到的 3.3.2 第67批 MS 已先在远端发表同一原质量 law 的 \(W_3\) 谱混合定理。SL 是本轮在发现 MS 前完成并独立审查的同结论重构；它不取代 MS 的先发表归属。NPG 使用的输入可以由 SL 或 MS 提供。本稿新增的是下面的原 hard native 整段过程与增长时间连接，而非重新申领质量谱律或既有固定小强度的 native 能量上界。
 
-补充来源核对还发现先发表的 3.3.3 第78批 [AS](https://github.com/ACACIA0047/ising-model/blob/9917587321b201b817b3a1730c841a8afab7d2fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-native-gain-and-mass-resolvent.md)：AS9/AS30 已有全时间的原 native 标量能量小量，AS31 已有 supremum 位于期望外的固定时刻 Lipschitz 增益，AS29 已有 \(\operatorname{mmse}(\widehat X_R\mid\mathcal G_T)\le(1+Tr_R)^{-1}\)。NPG4–5 是其原 Laplace/命中接口的显式 \(W_1\) 重构，第6节 \(K_0/T\) MMSE 是较弱的自含重证，不申领这些为首次结果。新增结论是期望内的全半轴过程、相应完整 posterior law 与无权 covariance 差全积分；它们在本轮全文读取的 AS、MS、ND、DX 及相应独审中未出现，不据此作全仓或全文献新颖性断言。
+补充来源核对还发现先发表的 3.3.3 第78批 [AS](https://github.com/TheorySwampland/ising-model/blob/9917587321b201b817b3a1730c841a8afab7d2fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/all-strength-native-gain-and-mass-resolvent.md)：AS9/AS30 已有全时间的原 native 标量能量小量，AS31 已有 supremum 位于期望外的固定时刻 Lipschitz 增益，AS29 已有 \(\operatorname{mmse}(\widehat X_R\mid\mathcal G_T)\le(1+Tr_R)^{-1}\)。NPG4–5 是其原 Laplace/命中接口的显式 \(W_1\) 重构，第6节 \(K_0/T\) MMSE 是较弱的自含重证，不申领这些为首次结果。新增结论是期望内的全半轴过程、相应完整 posterior law 与无权 covariance 差全积分；它们在本轮全文读取的 AS、MS、ND、DX 及相应独审中未出现，不据此作全仓或全文献新颖性断言。
 
 ## 2. 不需要全强度的未阻尼 likelihood 上界
 

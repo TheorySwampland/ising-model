@@ -259,7 +259,7 @@ Indeed \(A_R\ge1\) makes \(t_m\to0\), paying the separate \(5t_m\) term. The suf
 
 ## 6. A genuine scale-only improvement using the already proved Hardy bubble
 
-The older peer 3.3.3 manuscript [critical-bubble-hardy-growth.md](https://github.com/ACACIA0047/ising-model/blob/4b5dadc67212cada52bdc585c08c866f338aa2de/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md), H2, proves for this same critical free Ising state
+The older peer 3.3.3 manuscript [critical-bubble-hardy-growth.md](https://github.com/TheorySwampland/ising-model/blob/4b5dadc67212cada52bdc585c08c866f338aa2de/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md), H2, proves for this same critical free Ising state
 \[
  B_R^\square:=\sum_{|z|_\infty\le R}G(z)^2
              \ge c_H\log(2+R)\qquad(R\ge1).

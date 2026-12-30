@@ -4,7 +4,7 @@ Unit **Ising 3.3.6**, 2026-10-12 UTC. The prescribed original model and full tar
 
 ## 1. Saved starting point and current-main boundary
 
-This continues verified commit [04ce53388f5f76f7d4a3a5234236f5e3a9c76180](https://github.com/ACACIA0047/ising-model/commit/04ce53388f5f76f7d4a3a5234236f5e3a9c76180). The [B24 publication receipt](../msg/publication-batch24.json) records its actual parent, eleven complete file readbacks, unchanged peer/shared/unselected trees, and its single exactly read-back Forum comment. The original fourteen-unit read-only survey at 7ba29d5ef91d706ed84c3a845880e4b312dd9a67 remains in [B20 intake](batch20-intake.md). No old unsaved state or second complete unit survey is presumed.
+This continues verified commit [04ce53388f5f76f7d4a3a5234236f5e3a9c76180](https://github.com/TheorySwampland/ising-model/commit/04ce53388f5f76f7d4a3a5234236f5e3a9c76180). The [B24 publication receipt](../msg/publication-batch24.json) records its actual parent, eleven complete file readbacks, unchanged peer/shared/unselected trees, and its single exactly read-back Forum comment. The original fourteen-unit read-only survey at 7ba29d5ef91d706ed84c3a845880e4b312dd9a67 remains in [B20 intake](batch20-intake.md). No old unsaved state or second complete unit survey is presumed.
 
 The fresh integration read found main at **c031a127d3637bc8b8a22c0dfd7d52843f11534f**, root tree 524fafda364be2ebdf222900dc4e4f06509c1bc0, research tree c72505be6964ef7678734c2a0d51520d38705130. The own-unit tree is unchanged from B24 at **9307722c93afeb6d09d12f72783ba1222100eb0a**; the root AGENTS blob is unchanged at 0f0b092d419aeb62b1cccce22a8c66929b38e05a. Fresh complete-tree ancestry is checked again at publication. Concurrent peer updates are preserved.
 

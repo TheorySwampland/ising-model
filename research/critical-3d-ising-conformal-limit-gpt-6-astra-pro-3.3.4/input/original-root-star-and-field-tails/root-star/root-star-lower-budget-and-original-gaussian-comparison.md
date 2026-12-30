@@ -268,7 +268,7 @@ RS3 立即给每个实尺度的比较
 
 本文所有数学均手工。经典公平颜色、独立 coins、局部有限能量、Gaussian 平方配方、Cauchy 与非负极限方法不声称新发明。当前只是自检后的待检查探索；独立接收、后置检查和实际发布另据发生事实记录，冻结原稿不因后续意见暗改。
 
-[WPV]: https://github.com/ACACIA0047/ising-model/blob/69c71f2f5087ef28f44d57ad1076c1857f3cda98/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md
-[GM]: https://github.com/ACACIA0047/ising-model/blob/76ceb465a295f60f4cd03e9441ae3df6f8499cb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-root-mass-in-the-original-current-iic.md
-[ARE-TR]: https://github.com/ACACIA0047/ising-model/blob/956884fe917e476356b72a8c4ead293b2b6c3928/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/augmented-root-direct-excess/are/02-raw-component-tripod-upper-budget.md
-[DE]: https://github.com/ACACIA0047/ising-model/blob/956884fe917e476356b72a8c4ead293b2b6c3928/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/augmented-root-direct-excess/direct-excess-author-reception/author-acceptance-and-measure-clarification.md
+[WPV]: https://github.com/TheorySwampland/ising-model/blob/69c71f2f5087ef28f44d57ad1076c1857f3cda98/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md
+[GM]: https://github.com/TheorySwampland/ising-model/blob/76ceb465a295f60f4cd03e9441ae3df6f8499cb2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-root-mass-in-the-original-current-iic.md
+[ARE-TR]: https://github.com/TheorySwampland/ising-model/blob/956884fe917e476356b72a8c4ead293b2b6c3928/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/augmented-root-direct-excess/are/02-raw-component-tripod-upper-budget.md
+[DE]: https://github.com/TheorySwampland/ising-model/blob/956884fe917e476356b72a8c4ead293b2b6c3928/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/augmented-root-direct-excess/direct-excess-author-reception/author-acceptance-and-measure-clarification.md

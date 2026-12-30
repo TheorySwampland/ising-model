@@ -418,7 +418,7 @@ not ruled out. No positive OS Gram gap or signed three-dimensional shell
 response is constructed. The full field, unique power normalization and
 non-Gaussian conformal covariance remain open.
 
-The input [LP](https://github.com/ACACIA0047/ising-model/blob/59193a54b7b9fb042aa778fd6536368c4e1a6759/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-bond-response-bound.md) was authored/read in
+The input [LP](https://github.com/TheorySwampland/ising-model/blob/59193a54b7b9fb042aa778fd6536368c4e1a6759/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/plane-bond-response-bound.md) was authored/read in
 full and independently reviewed by `/root/survey_early`. Its accepted
 status-only final identity is Git blob
 `a0f2e7c08cca11b35589b43b4904a01f833418d0`, SHA-256

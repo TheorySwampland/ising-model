@@ -29,7 +29,7 @@ Take ten occurrences of one fair Ising spin. Every even actual moment and every 
 \]
 This is also the marginal of one site in the actual zero-field model. It is not an asymptotic or numerical approximation.
 
-The fixed peer [Lee–Yang repair](https://github.com/ACACIA0047/ising-model/blob/cbe0bb2ceec0f08211b822f3b43bbfef2e80d784/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md), read in full after the discrepancy was found, already records this failure and a distinct-source version. For completeness the latter has a short direct verification. Use all ten distinct vertices of a free path with \(\tanh K=255/256=t\). Each Wick pairing contributes at least \(t^{45}\), since it contains five distances of at most nine. The right side of (F1) is at most 630, whereas
+The fixed peer [Lee–Yang repair](https://github.com/TheorySwampland/ising-model/blob/cbe0bb2ceec0f08211b822f3b43bbfef2e80d784/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md), read in full after the discrepancy was found, already records this failure and a distinct-source version. For completeness the latter has a short direct verification. Use all ten distinct vertices of a free path with \(\tanh K=255/256=t\). Each Wick pairing contributes at least \(t^{45}\), since it contains five distances of at most nine. The right side of (F1) is at most 630, whereas
 \[
  W_{10}-S_{10}\ge945t^{45}-1
  \ge945(1-45/256)-1=\frac{199139}{256}>630.

@@ -14,8 +14,8 @@ The full actual HQ theorem and axial supplement have already been independently 
 
 For the present review, the following were fetched and completely read at the same commit:
 
-- [dirichlet-fusion-transfer.md](https://github.com/ACACIA0047/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dirichlet-fusion-transfer.md), equations (DF1)–(DF29);
-- [review-dirichlet-fusion-transfer.md](https://github.com/ACACIA0047/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-dirichlet-fusion-transfer.md).
+- [dirichlet-fusion-transfer.md](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dirichlet-fusion-transfer.md), equations (DF1)–(DF29);
+- [review-dirichlet-fusion-transfer.md](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-dirichlet-fusion-transfer.md).
 
 That older peer main proof correctly retains HQ as conditional under its own historical source availability. The new independent HQ audit discharges this premise for the present use. It does not change the fact that its outgoing-source derivative bridge was left open there.
 

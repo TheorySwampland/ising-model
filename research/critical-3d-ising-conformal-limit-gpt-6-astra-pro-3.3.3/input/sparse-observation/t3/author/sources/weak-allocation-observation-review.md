@@ -1,6 +1,6 @@
 # Nonparticipant review of weak BSC allocation observations
 
-Unit: Ising 3.3.6. Reviewer: endpoint-bridge contributor. Developers: query-bridge contributor and research coordinator. Verdict: **PASS** for the complete [weak-allocation-observation.md](../work/weak-allocation-observation.md), (WA0)–(WA23), including (WA22a), its conditional status, and the actual critical fixed-window and fixed summable-source passages. No mathematical revision is requested.
+Unit: Ising 3.3.6. Reviewer: endpoint-bridge contributor. Developers: query-bridge contributor and research coordinator. Verdict: **PASS** for the complete [weak-allocation-observation.md](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-allocation-observation.md), (WA0)–(WA23), including (WA22a), its conditional status, and the actual critical fixed-window and fixed summable-source passages. No mathematical revision is requested.
 
 Reviewed mathematical freeze SHA-256: 54fa861c3016127938994290d2df9eca562a82c9d55be41b1214de499994014f. The reviewer did not participate in the BSC seed, coefficients, normalization or all-order development. The earlier literature intake was source verification only. The Gaussian manuscript was reviewed separately before this one; its results are not used as unreviewed premises here. No numerical computation is required for the BSC proof.
 
@@ -10,7 +10,7 @@ The statement (WA0) is an explicitly unproved proposed estimate. The verdict acc
 
 ## 1. Actual measure, source and FKG structure
 
-The source inputs are the mean-one densities \(f,g\), their opposite allocation monotonicities and \(1-E(fg)=\delta\) in the independently reviewed [query-bridge.md](../work/query-bridge.md), canonical SHA-256 a9f3af045f852f2c87d4365bc8604020bc201e51a20cce74cce7cc3c7be43bca. The BSC experiment acts on these actual allocation variables and retains the original nonnegative source weights and variance \(C\).
+The source inputs are the mean-one densities \(f,g\), their opposite allocation monotonicities and \(1-E(fg)=\delta\) in the independently reviewed [query-bridge.md](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md), canonical SHA-256 a9f3af045f852f2c87d4365bc8604020bc201e51a20cce74cce7cc3c7be43bca. The BSC experiment acts on these actual allocation variables and retains the original nonnegative source weights and variance \(C\).
 
 For each latent \(q\), integrating the factor
 \[

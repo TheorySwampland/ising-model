@@ -19,7 +19,7 @@ Ising 3.3.1；只读摄入者 `/root/peer_audit_b`；2026-10-12 UTC。
 | FSP 完整独审 | `msg/batch24-folded-source-review.md` | 682 LF | `25078ae6501e252d0beb35b41b00fa2ade8284b2` |
 | FSP 批次报告 | `output/batch-24.md` | 208 LF | `04d18c0ef6650bbe4912487fe5e0202edcfdab68` |
 
-这些来源的完整固定 URL 和字节身份在个人来源账。可直接打开 [GT](https://github.com/ACACIA0047/ising-model/blob/eeae4e81405a754d0312424f293e7496583c1cb0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md) 与 [FSP](https://github.com/ACACIA0047/ising-model/blob/eeae4e81405a754d0312424f293e7496583c1cb0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/folded-source-next.md)。
+这些来源的完整固定 URL 和字节身份在个人来源账。可直接打开 [GT](https://github.com/TheorySwampland/ising-model/blob/eeae4e81405a754d0312424f293e7496583c1cb0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md) 与 [FSP](https://github.com/TheorySwampland/ising-model/blob/eeae4e81405a754d0312424f293e7496583c1cb0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/folded-source-next.md)。
 
 导航仅定向读 .3.3.2 ENTRY LF1–17、.3.3.10 ENTRY LF1–48 和 681–714、.3.3.9 README LF1–68、.3.3.7 README LF1–27。其余 WOV、FOC、IT、CDG、BIP、SCF、CWS、NCP 只按这些导航定位，未完整读取对应主审，不采用为本记录的新证明输入。.3.3.5 的比较路径主要为检查点、恢复与重启档案；未把档案标题算成新定理。没有打开第三份新输入。
 

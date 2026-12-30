@@ -2,7 +2,7 @@
 
 Date: 2026-10-09, Asia/Shanghai. Author: `/root/virial_source`. Short follow-up to [virial-transfer](../work/virial-transfer.md); no new source search or finite enumeration was performed.
 
-Read-only source: unit 3.3.5 [ward-bridge](https://github.com/ACACIA0047/ising-model/blob/b8490728fd7e6368fde0f9ba0a750b19ee18b92c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/ward-bridge.md), especially §1, Eqs. (3.1)–(3.9), and the accompanying normalization discussion. All estimates below are independently derived from the displayed normalizations.
+Read-only source: unit 3.3.5 [ward-bridge](https://github.com/TheorySwampland/ising-model/blob/b8490728fd7e6368fde0f9ba0a750b19ee18b92c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/ward-bridge.md), especially §1, Eqs. (3.1)–(3.9), and the accompanying normalization discussion. All estimates below are independently derived from the displayed normalizations.
 
 ## Conclusion
 

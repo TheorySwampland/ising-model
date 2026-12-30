@@ -6,15 +6,15 @@ A separate calculation gives an explicit budget for genuine increments of nested
 
 ## 1. Published inputs and finite conventions
 
-The starting snapshot is [8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61](https://github.com/ACACIA0047/ising-model/commit/8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61). The following files are read-only dependencies.
+The starting snapshot is [8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61](https://github.com/TheorySwampland/ising-model/commit/8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61). The following files are read-only dependencies.
 
 | Input | SHA256 | Git blob | Use |
 | --- | --- | --- | --- |
-| [odd-source-annular-deficit.md](odd-source-annular-deficit.md) | de51edc43e285131f0ef17a3171bae990b265d39d3459fee8855685f9b530aa1 | 562a9d97f36b97b6d8753088c266562f00927f38 | Finite annular normalization, corrected two-hit bound, regular-scale second moment |
-| [source-multiplicity-response.md](source-multiplicity-response.md) | 83cfc2665a842569385795222eadc4c953f85aefef10040ec3e039db519be5b3 | ed714c80d02efcaac1d3136261465a64e5869dd6 | Theorem 1 and (11)–(13): nonroot port counts and the window estimate |
-| [exact-singleton-product-transport.md](exact-singleton-product-transport.md) | 68d7a5360dfd3ad085ca25357e84b8ae8053f08420800307e96eb1b4ecdc1482 | d1e49d2446f7d18e567958f4dfdfcd2ccf9e0337 | Pair-target augmentation with the first current's sources retained |
+| [odd-source-annular-deficit.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/odd-source-annular-deficit.md) | de51edc43e285131f0ef17a3171bae990b265d39d3459fee8855685f9b530aa1 | 562a9d97f36b97b6d8753088c266562f00927f38 | Finite annular normalization, corrected two-hit bound, regular-scale second moment |
+| [source-multiplicity-response.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-multiplicity-response.md) | 83cfc2665a842569385795222eadc4c953f85aefef10040ec3e039db519be5b3 | ed714c80d02efcaac1d3136261465a64e5869dd6 | Theorem 1 and (11)–(13): nonroot port counts and the window estimate |
+| [exact-singleton-product-transport.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md) | 68d7a5360dfd3ad085ca25357e84b8ae8053f08420800307e96eb1b4ecdc1482 | d1e49d2446f7d18e567958f4dfdfcd2ccf9e0337 | Pair-target augmentation with the first current's sources retained |
 
-The compensated covariance identity was recorded in [status.md, OD7–OD12, at this same immutable snapshot](https://github.com/ACACIA0047/ising-model/blob/8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md), blob 97d669f2682513481d5f32e9c8a790a8be21fadd. Its source normalization and component comparison were checked independently before publication. The calculations below expose its remaining signed term. Ordinary switching and the nonroot estimate retain the primary-source attribution in these inputs; no literature priority is claimed for the underlying current identities.
+The compensated covariance identity was recorded in [status.md, OD7–OD12, at this same immutable snapshot](https://github.com/TheorySwampland/ising-model/blob/8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md), blob 97d669f2682513481d5f32e9c8a790a8be21fadd. Its source normalization and component comparison were checked independently before publication. The calculations below expose its remaining signed term. Ordinary switching and the nonroot estimate retain the primary-source attribution in these inputs; no literature priority is claimed for the underlying current identities.
 
 Let \(\Gamma=(V,E)\) be a finite connected graph, with \(0<J_e<\infty\), zero field, and complete current weights
 \[

@@ -291,9 +291,9 @@ Direct own-unit reading for this candidate covered all of KS; SE definitions and
 No numerical oracle, regression suite, simulation or approximation of \(\beta_c\) was used. The manipulations are analytical. A separate reviewer should check all assumptions, the spectral sign, the annulus constants, preservation of the full Gaussian and original law, and the initial-versus-late distinction before any adoption.
 
 [ADC]: https://arxiv.org/html/1912.07973v4
-[NB]: https://github.com/ACACIA0047/ising-model/blob/af963525edfaa99e6a50b92c84ebebe627a43117/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-mean-bubble-bridge.md
-[CIC]: https://github.com/ACACIA0047/ising-model/blob/af963525edfaa99e6a50b92c84ebebe627a43117/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sq-core-calibration-of-the-extinction-clock.md
-[RHC]: https://github.com/ACACIA0047/ising-model/blob/af963525edfaa99e6a50b92c84ebebe627a43117/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-response-height-and-cycle-obstruction.md
+[NB]: https://github.com/TheorySwampland/ising-model/blob/af963525edfaa99e6a50b92c84ebebe627a43117/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-mean-bubble-bridge.md
+[CIC]: https://github.com/TheorySwampland/ising-model/blob/af963525edfaa99e6a50b92c84ebebe627a43117/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sq-core-calibration-of-the-extinction-clock.md
+[RHC]: https://github.com/TheorySwampland/ising-model/blob/af963525edfaa99e6a50b92c84ebebe627a43117/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-response-height-and-cycle-obstruction.md
 
 Own-unit source names in the text denote the following immutable paths under the same `af963525edfaa99e6a50b92c84ebebe627a43117` tree:
 

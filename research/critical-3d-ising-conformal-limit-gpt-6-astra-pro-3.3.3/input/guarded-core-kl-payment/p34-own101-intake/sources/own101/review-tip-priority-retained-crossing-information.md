@@ -1,6 +1,6 @@
 # Complete independent review of TPC: TIP crossing and retained core information
 
-Publication navigation: [reviewed main](tip-priority-retained-crossing-information.md) · [batch report](../output/continuation-retained-query-information-2026-10-09.md) · [exact frozen originals](../input/retained-query-information-intake/frozen-manuscripts.json). The independent verdict below concerns the exact author freeze named in its text.
+Publication navigation: [reviewed main](tip-priority-retained-crossing-information.md) · [batch report](../../../../../output/continuation-retained-query-information-2026-10-09.md) · [exact frozen originals](../../../../retained-query-information-intake/frozen-manuscripts.json). The independent verdict below concerns the exact author freeze named in its text.
 
 Ising 3.3.3. Reviewer: /root/review_native_initial_cost (NI). Date: 2026-10-09 UTC. Author of the reviewed new manuscript: /root/native_query_intake.
 

@@ -1,6 +1,6 @@
 # Independent review of zero-crossing attachment and retained avoidance
 
-> 第90批采用的完整非作者审查；所审作者原稿逐字保存在[冻结归档](../input/single-current-mass-and-attachment-intake/frozen-manuscripts.json)。本注记之外逐字保留审稿冻结稿；[来源与实际阅读范围](../input/single-current-mass-and-attachment-source-audit.md)不增加任何祖先结果的审稿票。
+> 第90批采用的完整非作者审查；所审作者原稿逐字保存在[冻结归档](../../../single-current-mass-and-attachment-intake/frozen-manuscripts.json)。本注记之外逐字保留审稿冻结稿；[来源与实际阅读范围](../../../single-current-mass-and-attachment-source-audit.md)不增加任何祖先结果的审稿票。
 
 Ising 3.3.3. Reviewer: review_native_initial_cost. Reviewed authors: retained_profile_continuation and root. **PASS in the stated scope, with no mandatory mathematical correction.** This review reconstructs ZA1–ZA17, all unnumbered finite and limiting arguments, and the precise open status of ZA18?. It does not prove that the new clipped budget tends to zero.
 

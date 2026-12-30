@@ -246,7 +246,7 @@ The inherited local correction estimate, established in the same infinite state 
  \le C\chi_m(1+t/m^2)\|a_N\|_{\ell^2}^2,
  \qquad m\in\mathbb N,\ m\ge1.
 \]
-Its source is the equal-status [unit-2 dynamic-block-corrector](https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md), blob ac8e8df0931bf1ad1326946cf841ab0552e9ba9e, through equations (3)–(18). The fixed-source \(\ell^1\) passage is RS8 in this unit; no new finite-volume dynamics limit is taken.
+Its source is the equal-status [unit-2 dynamic-block-corrector](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md), blob ac8e8df0931bf1ad1326946cf841ab0552e9ba9e, through equations (3)–(18). The fixed-source \(\ell^1\) passage is RS8 in this unit; no new finite-volume dynamics limit is taken.
 
 Choose \(m=\lceil\sqrt{1+t}\rceil\). Combining SD2, SD11, SD14 and \(1+t/m^2\le2\) gives
 \[

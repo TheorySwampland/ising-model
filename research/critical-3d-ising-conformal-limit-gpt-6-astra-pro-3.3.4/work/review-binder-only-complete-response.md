@@ -21,7 +21,7 @@ The new combination uses the following exact local inputs; none is represented a
 
 The native main's PC labels are different from those in full-posterior-cubic-reduction.md. Here only the former's same-SQ floor is an additional premise. Root's complete native review and its independent finite checker belong to root's reading and verification record; reading that review does not make those source-paper reads or that checker execution my own. No second native review, if added later, is needed for the present limited certificate or silently counted in its evidence.
 
-The retained peer checkpoint for the upstream source package is commit [3e02da8521761cc4eb9cde1e75f6026c16565fb2](https://github.com/ACACIA0047/ising-model/commit/3e02da8521761cc4eb9cde1e75f6026c16565fb2), tree 45fb2888826361d9261de65d627c3f58cff23fbf. The earlier [PC/PT/SW review](review-full-posterior-cubic-reduction.md), 28215 bytes / 343 LF, SHA256 058d654aa48397adaf4ccfc34defd05fafd918326f4bccec12993e1eda9dac60, blob 88beb4be7d8b9c5f1abe3353592ec1540d60ae17, remains frozen.
+The retained peer checkpoint for the upstream source package is commit [3e02da8521761cc4eb9cde1e75f6026c16565fb2](https://github.com/TheorySwampland/ising-model/commit/3e02da8521761cc4eb9cde1e75f6026c16565fb2), tree 45fb2888826361d9261de65d627c3f58cff23fbf. The earlier [PC/PT/SW review](review-full-posterior-cubic-reduction.md), 28215 bytes / 343 LF, SHA256 058d654aa48397adaf4ccfc34defd05fafd918326f4bccec12993e1eda9dac60, blob 88beb4be7d8b9c5f1abe3353592ec1540d60ae17, remains frozen.
 
 ## RBF2. Source, state, observations and sequence match exactly
 

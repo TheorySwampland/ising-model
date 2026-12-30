@@ -1,12 +1,12 @@
 # 第112批：任意观察支撑源的二次预测与显式源尾误差
 
-Ising 3.3.3 · 2026-10-09 UTC。采用 [SWQ-v1](../work/observation-supported-quadratic-prediction-and-source-windows.md)与[完整非作者审稿](../work/review-observation-supported-quadratic-prediction-and-source-windows.md)，SWQ1–30 与全部未编号论证 **PASS，必修 0**。原始固定纯幂、全实 mesh 非高斯共形极限问题仍 **OPEN**。
+Ising 3.3.3 · 2026-10-09 UTC。采用 [SWQ-v1](../../../../../../work/observation-supported-quadratic-prediction-and-source-windows.md)与[完整非作者审稿](../../../../../../work/review-observation-supported-quadratic-prediction-and-source-windows.md)，SWQ1–30 与全部未编号论证 **PASS，必修 0**。原始固定纯幂、全实 mesh 非高斯共形极限问题仍 **OPEN**。
 
 ## 1. 本批增量及与并发 NC/NQ 的关系
 
 本稿统一处理**任意确定、有符号、被原 Gaussian 源支配且支撑在真实观察集内的目标**。即使其原方差很小或为零，分母始终保留完整源的 \(V\)。在原指定 SQ、缺口趋零分支上，全部确定窗口与全部有限强度的预测误差、中心化条件方差、二次近似误差和线性预测器四阶累积量得到共同控制。另给出不依赖缺口趋零的全实尺度显式二次重建界。
 
-SWQ 冻结后，远端发布了同 unit 的 [NC/NQ](https://github.com/ACACIA0047/ising-model/blob/d52d55600b8c7fb810ba9b6d0dac05c7bffeb707/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-near-complete-posterior-2026-10-09.md)。root 已完整读取其两主稿、两完整审稿及报告共 1063 LF，另选读两作者 freeze 的顶层字段。这些是冻结后的比较来源，不追溯改写 SWQ 的原前提或作者记录。
+SWQ 冻结后，远端发布了同 unit 的 [NC/NQ](https://github.com/TheorySwampland/ising-model/blob/d52d55600b8c7fb810ba9b6d0dac05c7bffeb707/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-near-complete-posterior-2026-10-09.md)。root 已完整读取其两主稿、两完整审稿及报告共 1063 LF，另选读两作者 freeze 的顶层字段。这些是冻结后的比较来源，不追溯改写 SWQ 的原前提或作者记录。
 
 | 接口 | 已读 NC/NQ | 本次 SWQ 的关系 |
 |:--|:--|:--|
@@ -27,7 +27,7 @@ NC、NQ 作者 freeze 分别记录 05:12:29.717201、05:27:40.535263 UTC，早�
  X=\sum_xw_x\sigma_x,\quad V=EX^2,\quad
  \lambda=(G*w)_0,\quad q_x=w_x/\lambda,\quad S_x=\sqrt{q_x}\sigma_x.
 \]
-已有 [UT](../work/gaussian-enveloped-target-prediction.md)、[AE](../work/all-strength-even-quadratic-prediction.md) 中明确的原归一化给
+已有 [UT](../../../../../../work/gaussian-enveloped-target-prediction.md)、[AE](../../../../../../work/all-strength-even-quadratic-prediction.md) 中明确的原归一化给
 \[
  K=\operatorname{Cov}(S),\quad 0\preceq K\preceq\mathrm{Id},
  \quad K\ge0\ \text{逐项},\quad Ku\le u,\quad
@@ -73,13 +73,13 @@ SWQ7–8 证明
 
 证明的关键付费依赖如下：
 
-- [WTC](../work/source-tail-posterior-tensors-in-partial-windows.md) 的真实反向通道以 \(h=1/2\) 给常数 \(384\)。对校正目标作确定 resolvent 多项式逼近，再调用 UT 的完整 signed-envelope 标量合同，得到
+- [WTC](../../../../../all-strength-even-continuation/own106-107-intake/sources/work/source-tail-posterior-tensors-in-partial-windows.md) 的真实反向通道以 \(h=1/2\) 给常数 \(384\)。对校正目标作确定 resolvent 多项式逼近，再调用 UT 的完整 signed-envelope 标量合同，得到
   \[
   \Theta_R(T)\le
   768\,\epsilon_R(B_n,T+1/2)+192\left(\frac{T}{1+T}\right)^{2n+2}.
   \]
   \(\Theta_R(T)\) 是有序三指标条件四阶张量的共同原 \(6V\) 范数，包含重复点；\(B_n=1+\tfrac12(2^{n+1}-1)\)。先固定 \(T,n\) 取原尺度极限，再令 \(n\to\infty\)。
-- [IFP](../work/innovation-flow-poincare-and-centered-source-variance.md) 的实际输出 Poincaré 常数 \((e^{2t}-1)/(2t)\)，配合真实支持的第二源槽，控制紧强度区间的 \(h_R^s\)。有符号源的逐场方差上界是原完整 \(V\)，不能改成 \(V_b\)；也不假设后验协方差在 Loewner 意义下小于 \(K_I\)。
+- [IFP](../../../../../all-strength-even-continuation/own106-107-intake/sources/work/innovation-flow-poincare-and-centered-source-variance.md) 的实际输出 Poincaré 常数 \((e^{2t}-1)/(2t)\)，配合真实支持的第二源槽，控制紧强度区间的 \(h_R^s\)。有符号源的逐场方差上界是原完整 \(V\)，不能改成 \(V_b\)；也不假设后验协方差在 Loewner 意义下小于 \(K_I\)。
 - 真正可观察的支撑源估计器 \(t^{-1/2}u_b\cdot Z_I=B+\text{独立 Gaussian 噪声}\) 给误差至多 \(\lambda W/t\)，单独支付大强度尾，避免对增长的 Poincaré 常数作尺度假设。
 - AE 的谱矩与六阶矩机制在 \(d_b=K_Iu_b\) 上成立。先支付高矩，再比较平方；原零场全标记 Lebowitz 核在取系数绝对值后控制 signed 目标的绝对四阶累积量，不给 signed 目标的累积量错误定号。
 
@@ -143,10 +143,10 @@ SWQ7–8 证明
 
 ## 6. 复核、来源和原问题缺口
 
-SWQ 作者两件于 05:57:27 UTC 实际全文回读终核；review_native_initial_cost 于 05:57:52 首次取到新证明，06:04:03 完成两作者与两审稿件的终核。该审者披露 IFP 作者、UT/WTC 旧审者身份；本次只新增 SWQ 的完整独审，不把祖先自校验或旧审稿算新独立证据。[四件冻结原稿](../input/observation-supported-window-intake/frozen-manuscripts.json)逐字保留，包括后来过时的候选状态文字，采用关系由本报告说明。
+SWQ 作者两件于 05:57:27 UTC 实际全文回读终核；review_native_initial_cost 于 05:57:52 首次取到新证明，06:04:03 完成两作者与两审稿件的终核。该审者披露 IFP 作者、UT/WTC 旧审者身份；本次只新增 SWQ 的完整独审，不把祖先自校验或旧审稿算新独立证据。[四件冻结原稿](../../../../../observation-supported-window-intake/frozen-manuscripts.json)逐字保留，包括后来过时的候选状态文字，采用关系由本报告说明。
 
-root 作者阶段完整读六份立即来源共 1474 LF，接收新审稿及其元数据共 515 LF；NC/NQ 的 1063 LF 是明确的冻结后去重。独审者的 1311 LF 新完整来源和 356 LF 紧前保留来源按读者分别记录。[来源审计](../input/observation-supported-window-source-audit.md)和[身份账](../input/observation-supported-window-intake/source-identities.json)给出固定 commit、真实 tree、blob、字节、LF、SHA256、实际范围及角色；不扩展成新 primary 全文阅读。
+root 作者阶段完整读六份立即来源共 1474 LF，接收新审稿及其元数据共 515 LF；NC/NQ 的 1063 LF 是明确的冻结后去重。独审者的 1311 LF 新完整来源和 356 LF 紧前保留来源按读者分别记录。[来源审计](../../../../../observation-supported-window-source-audit.md)和[身份账](../../../../../observation-supported-window-intake/source-identities.json)给出固定 commit、真实 tree、blob、字节、LF、SHA256、实际范围及角色；不扩展成新 primary 全文阅读。
 
-本结果保持实际 raw spin 记录及实际条件投影。进一步合法压缩只能把已付误差做条件投影，不能删掉留下的二次项、把 quotient 改成独立符号，或从上述公式推出正跨点奇响应。完整目标最优部分记录预测器的随机平方、自适应原生记录、正 Binder 幅度、固定纯幂归一化与完整共形闭合仍未付。原题见[完整量词](../input/problem.md)。
+本结果保持实际 raw spin 记录及实际条件投影。进一步合法压缩只能把已付误差做条件投影，不能删掉留下的二次项、把 quotient 改成独立符号，或从上述公式推出正跨点奇响应。完整目标最优部分记录预测器的随机平方、自适应原生记录、正 Binder 幅度、固定纯幂归一化与完整共形闭合仍未付。原题见完整量词。
 
-[第111批实际收据](../input/publication-batch111.json)记录已完成的前批提交。当前研究采用报告与[本批发布清单](continuation-observation-supported-windows-publication-2026-10-09.json)不预先宣称未来 ref 更新成功；所有同 unit 并发与其他 unit 的未声明叶均须在实际完整树中保留。三个索引仅纯插入，原 NC/NQ 与全部既有正文保持不变。
+[第111批实际收据](../../../../../publication-batch111.json)记录已完成的前批提交。当前研究采用报告与[本批发布清单](../../../../../../output/continuation-observation-supported-windows-publication-2026-10-09.json)不预先宣称未来 ref 更新成功；所有同 unit 并发与其他 unit 的未声明叶均须在实际完整树中保留。三个索引仅纯插入，原 NC/NQ 与全部既有正文保持不变。

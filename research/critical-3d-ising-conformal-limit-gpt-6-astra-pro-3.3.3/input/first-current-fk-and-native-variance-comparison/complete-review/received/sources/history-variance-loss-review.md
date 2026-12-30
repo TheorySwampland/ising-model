@@ -20,7 +20,7 @@ freeze is
 The reviewer read all 719 lines in continuous displays LF1--240,
 241--480 and 481--end, including every source, limit and failure
 paragraph. No display from this read was clipped. The complete
-[handoff](../msg/history-variance-loss.md), blob
+[handoff](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/history-variance-loss.md), blob
 **2e4165cdc93f305e439fe0322a46342fb6c4ede6**, 6,382 bytes /168 LF,
 was also read.
 

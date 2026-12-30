@@ -9,7 +9,7 @@ The original non-Gaussian conformal-limit problem remains **OPEN**.
 ## 1. Frozen target and complete author reading
 
 The sole mathematical target is
-[the QF45 main](../work/true-vacuum-parity-rank-batch-45.md).
+[the QF45 main](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-parity-rank-batch-45.md).
 
 | Object | LF | Bytes | SHA256 | Git blob |
 |---|---:|---:|---|---|
@@ -170,7 +170,7 @@ still requires complete nonauthor review and actual author receipt.
 ## 7. Complete independent review and actual author reception
 
 The separate
-[complete nonauthor review](review-true-vacuum-parity-rank-batch-45.md)
+[complete nonauthor review](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-true-vacuum-parity-rank-batch-45.md)
 by /root/matching_audit is frozen at 370 LF / 20,311 bytes,
 SHA256 0e5dc84706dc5f28d574a602b4f7ba8e047e49459bbb662dd7b0cf17b301d435,
 Git blob c5f036ae0b5849ebfdff41e3ac6cae88850a3a5a.

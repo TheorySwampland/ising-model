@@ -216,17 +216,17 @@ root 已实际完整接收审稿、证据及审者门，签署接受正文62LF�
 14件共430,333B在固定提交下原字节回读全等。本次重建root/research/own
 及own子目录树身份，实际基线与既有导航、直接来源一致。
 
-- [冻结证明](../work/low-degree-root-reduction-cubic-six.md)。
-- [冻结来源](../work/low-degree-root-reduction-cubic-six-source.json)。
-- [作者冻结](../work/low-degree-root-reduction-cubic-six-author-freeze.json)。
-- [完整独审](../work/review-low-degree-root-reduction-cubic-six.md)。
-- [审稿证据](../work/review-low-degree-root-reduction-cubic-six-evidence.json)。
-- [真实作者接受](../work/low-degree-root-reduction-cubic-six-author-acceptance.md)。
-- [作者接收证据](../work/low-degree-root-reduction-cubic-six-author-acceptance-evidence.json)。
+- [冻结证明](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/low-degree-root-reduction-cubic-six.md)。
+- [冻结来源](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/low-degree-root-reduction-cubic-six-source.json)。
+- [作者冻结](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/low-degree-root-reduction-cubic-six-author-freeze.json)。
+- [完整独审](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-low-degree-root-reduction-cubic-six.md)。
+- [审稿证据](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-low-degree-root-reduction-cubic-six-evidence.json)。
+- [真实作者接受](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/low-degree-root-reduction-cubic-six-author-acceptance.md)。
+- [作者接收证据](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/low-degree-root-reduction-cubic-six-author-acceptance-evidence.json)。
 
-[本批来源](../input/batch75-source.json)记录真实读深、三外门及准确来源映射；
-[0票发表采用](../work/review-batch-75.md)只做接收、范围与字节核对；
-[第74批实际回执](../input/batch74-publication-receipt.json)绑定上一批真实发布。
+[本批来源](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch75-source.json)记录真实读深、三外门及准确来源映射；
+[0票发表采用](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-batch-75.md)只做接收、范围与字节核对；
+[第74批实际回执](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch74-publication-receipt.json)绑定上一批真实发布。
 
 七件保留原字节。直接UTH七件与CDF正文、接受正文已有精确发布副本；
 UTH作者门已有parsed全文表示，CDF作者门既有身份与本source新增parsed原内容分开记录。

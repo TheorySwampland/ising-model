@@ -49,7 +49,7 @@ For distinct vertices, \(0<G_{xy}/g<1\), so \(w_{xy}>0\). Then
 \]
 The hypotheses are finite positive Gaussian precision, a ferromagnetic off-diagonal part, and the stationary first jet. This is not a statement about an Ising covariance at positive \(t\).
 
-The exact source for RV2–RV5 is the full [RC manuscript](https://github.com/ACACIA0047/ising-model/blob/96ba7624f113684ccb593facf70e3261f019304d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-curvature.md), RC1–RC17, with its complete [nonauthor review](https://github.com/ACACIA0047/ising-model/blob/96ba7624f113684ccb593facf70e3261f019304d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/radial-curvature-review.md). Both actual full texts were read. Their exact bytes and read scopes are archived in [the root intake](../input/batch15-root-peer-intake.json). No Gaussian covariance identity is imported from a summary alone.
+The exact source for RV2–RV5 is the full [RC manuscript](https://github.com/TheorySwampland/ising-model/blob/96ba7624f113684ccb593facf70e3261f019304d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-curvature.md), RC1–RC17, with its complete [nonauthor review](https://github.com/TheorySwampland/ising-model/blob/96ba7624f113684ccb593facf70e3261f019304d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/radial-curvature-review.md). Both actual full texts were read. Their exact bytes and read scopes are archived in [the root intake](../input/batch15-root-peer-intake.json). No Gaussian covariance identity is imported from a summary alone.
 
 ## 2. A strict finite susceptibility gap
 

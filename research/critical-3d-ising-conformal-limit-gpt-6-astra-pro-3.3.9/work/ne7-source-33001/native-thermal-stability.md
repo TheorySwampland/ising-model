@@ -1,8 +1,8 @@
 # Defect-dependent local thermal stability
 
-Date: 2026-10-06. Under the critical power and source assumptions below, a small original fourth defect enlarges the compact thermal window in which both the source variance and the complete native parity-component law remain close to their critical values. The [inherited ordered-coupling theorem](../../critical-3d-ising-conformal-limit/work/near-critical-normalization.md#a-coupling-controlled-by-a-variance-deficit) then transports the full smeared field law and its moments. That FK coupling is an input already proved in the predecessor unit, not a new construction here.
+Date: 2026-10-06. Under the critical power and source assumptions below, a small original fourth defect enlarges the compact thermal window in which both the source variance and the complete native parity-component law remain close to their critical values. The [inherited ordered-coupling theorem](../../../critical-3d-ising-conformal-limit/work/near-critical-normalization.md#a-coupling-controlled-by-a-variance-deficit) then transports the full smeared field law and its moments. That FK coupling is an input already proved in the predecessor unit, not a new construction here.
 
-The new quantitative condition is \(\varepsilon_N\chi_N d_N\to0\), where \(\chi_N=N^{3-p}\), \(d_N=\delta_N^{1/4}\) for \(1<p<3/2\), and \(d_N=[\delta_N\log(2+N)]^{1/4}\) at \(p=3/2\). Here \(\varepsilon_N\) is the largest fractional attenuation of a high-temperature edge parameter in a fixed macroscopic box, and \(\delta_N\) is the original critical source defect. Below the endpoint, a Gaussian branch permits \(\varepsilon_N\chi_N\to\infty\) while retaining this continuity. The dated [square-root corollary](#square-root-corollary-under-a-two-sided-power-bound) improves both fourth-root factors under the additional two-sided power hypothesis. No theorem identifying this window with the actual thermal crossover is asserted. The complete argument passes the [fresh independent review](native-thermal-stability-review.md).
+The new quantitative condition is \(\varepsilon_N\chi_N d_N\to0\), where \(\chi_N=N^{3-p}\), \(d_N=\delta_N^{1/4}\) for \(1<p<3/2\), and \(d_N=[\delta_N\log(2+N)]^{1/4}\) at \(p=3/2\). Here \(\varepsilon_N\) is the largest fractional attenuation of a high-temperature edge parameter in a fixed macroscopic box, and \(\delta_N\) is the original critical source defect. Below the endpoint, a Gaussian branch permits \(\varepsilon_N\chi_N\to\infty\) while retaining this continuity. The dated [square-root corollary](#square-root-corollary-under-a-two-sided-power-bound) improves both fourth-root factors under the additional two-sided power hypothesis. No theorem identifying this window with the actual thermal crossover is asserted. The complete argument passes the [fresh independent review](../../../critical-3d-ising-conformal-limit-2/msg/native-thermal-stability-review.md).
 
 ## Exact finite continuity
 
@@ -77,7 +77,7 @@ J_H R\ge m,
 \]
 This bound is uniform in the outer free box at the fixed \(N,F\).
 
-The adopted [complete-component localization theorem](native-localized-mass.md#localization-input) gives tightness and total-variation convergence of the critical native records. Equation (5) transfers that tightness to the perturbed native records. The spin correlations and the finite-support endpoint normalizers converge under free exhaustion. For every fixed finite record, the partition ratios in (2) converge as well: each is a finite-edge exponential spin reweighting, with the indicated induced free graph. Local current limits therefore identify the tight perturbed record limit with the complete native record of the actual perturbed free state. In particular, its marked native component is finite almost surely at this fixed source scale.
+The adopted [complete-component localization theorem](../../../critical-3d-ising-conformal-limit-2/msg/native-localized-mass.md#localization-input) gives tightness and total-variation convergence of the critical native records. Equation (5) transfers that tightness to the perturbed native records. The spin correlations and the finite-support endpoint normalizers converge under free exhaustion. For every fixed finite record, the partition ratios in (2) converge as well: each is a finite-edge exponential spin reweighting, with the indicated induced free graph. Local current limits therefore identify the tight perturbed record limit with the complete native record of the actual perturbed free state. In particular, its marked native component is finite almost surely at this fixed source scale.
 
 The right side of (4) involves finitely many bounded occupation indicators. Hence (4) passes to these two actual infinite free-state laws. No Gaussian assertion for a source-scale finite box is used. The order is fixed \(N,F\), then outer free volume, then \(N\to\infty\). The possibly small \(m\) in (5) needs no uniform lower bound in \(N\).
 
@@ -111,7 +111,7 @@ d_N(f)=
 \]
 Let \(D_N\subseteq\Lambda_{LN}\), with one fixed \(L<\infty\), and require \(F_N\subseteq E(D_N)\). All constants below may depend on \(f,L,p\) and the stated power constants, but not on \(N\) or the attenuation profile.
 
-The independently reviewed [native second-moment estimate](native-capacity.md#native-second-moment) implies
+The independently reviewed native second-moment estimate implies
 \[
 \left(E_{Q_N}|S\cap D_N|\right)^4
 \le
@@ -165,7 +165,7 @@ Retain the same critical normalization \(c_N\) in both spin fields, with \(c_N^2
 \Phi'_N(g)=c_N\sum_xg(x/N)\sigma'_x.
 \tag{12}
 \]
-For a fixed finite family of real smooth compactly supported tests dominated by \(f\), the [inherited FK source-envelope coupling](../../critical-3d-ising-conformal-limit/work/near-critical-normalization.md#a-coupling-controlled-by-a-variance-deficit), applied to the actual ordered inhomogeneous couplings, gives
+For a fixed finite family of real smooth compactly supported tests dominated by \(f\), the [inherited FK source-envelope coupling](../../../critical-3d-ising-conformal-limit/work/near-critical-normalization.md#a-coupling-controlled-by-a-variance-deficit), applied to the actual ordered inhomogeneous couplings, gives
 \[
 \boxed{\quad
 W_2\!\left(
@@ -199,7 +199,7 @@ Without the defect factor, the augmented one-visit upper bound \(Q_N(x\in S)\le 
 \varepsilon_N\chi_N\longrightarrow0.
 \tag{15}
 \]
-The earlier [global thermal modulus](../../critical-3d-ising-conformal-limit/work/near-critical-normalization.md#uniform-thermal-continuity-from-the-bubble-estimate) is another existing comparison. The gain in (11)–(14) is the additional original-defect factor for compact perturbations.
+The earlier [global thermal modulus](../../../critical-3d-ising-conformal-limit/work/near-critical-normalization.md#uniform-thermal-continuity-from-the-bubble-estimate) is another existing comparison. The gain in (11)–(14) is the additional original-defect factor for compact perturbations.
 
 Suppose \(1<p<3/2\) and the original critically normalized field has a Gaussian moment limit, so \(\delta_N(f)\to0\) for each relevant nonnegative envelope. Put \(A_N=\varepsilon_N\chi_N\). For a fixed envelope, the continuity criterion is
 \[
@@ -238,7 +238,7 @@ Retain the source, deterministic perturbation set, attenuation profile, and norm
 \end{cases}
 \tag{19}
 \]
-The [native–augmented collision theorem](native-augmented-collision.md#square-root-native-mass), equation (15), gives
+The [native–augmented collision theorem](../../../critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md#square-root-native-mass), equation (15), gives
 \[
 E_{Q_N}|S\cap\Lambda_{LN}|
 \le C_{f,L}\chi_N\widetilde d_N(f).
@@ -280,7 +280,7 @@ On a Gaussian moment branch, a single sufficiently slowly diverging \(A_N\) work
 A_N\sqrt{\delta_N(f)\log(2+N)}\longrightarrow0.
 \tag{24}
 \]
-Gaussian convergence alone still does not imply \(\delta_N(f)\log N\to0\), so it does not establish an expanding endpoint window. Additive compact penalties have the corresponding sufficient condition \(\lambda_N\chi_N\widetilde d_N(f)\to0\). This corollary was independently audited in the [dated review supplement](native-thermal-stability-review.md#square-root-supplement); it does not identify the actual thermal crossover.
+Gaussian convergence alone still does not imply \(\delta_N(f)\log N\to0\), so it does not establish an expanding endpoint window. Additive compact penalties have the corresponding sufficient condition \(\lambda_N\chi_N\widetilde d_N(f)\to0\). This corollary was independently audited in the [dated review supplement](../../../critical-3d-ising-conformal-limit-2/msg/native-thermal-stability-review.md#square-root-supplement); it does not identify the actual thermal crossover.
 
 ## Scope
 
@@ -288,4 +288,4 @@ The new finite comparison controls the original marked native parity record in t
 
 Stability for a diverging multiple of \(\chi_N^{-1}\) does not by itself contradict finite-range Gibbs structure. The existing offcritical susceptibility and slab-transmission bounds require larger attenuation before they certify macroscopic suppression, and the Gaussian hypothesis supplies no quantitative defect rate that closes that separation. Identifying the microscopic local energy with a limiting Wick-square mass insertion would be an additional theorem. No susceptibility-scale native growth, positive meeting probability, Gaussian exclusion, or conformal conclusion is established here.
 
-The subsequent [energy integrability theorem](native-energy-independence.md), with [independent review](native-energy-independence-review.md), combines the native estimate here with two-sided exponential control of bond energy. It strengthens the older CJN-free independence theorem by proving all mixed Schwartz energy/spin moment convergence and stability under small signed, spatially decaying thermal perturbations on the Gaussian branch. In that branch, the \(\chi_N\)-normalized bare-energy limit is independent of the spin field and cannot equal a nonconstant spin Wick square under bounded multiplicative renormalization. A diverging energy renormalization and a positive thermal response at a different scale remain outside that result. Its decaying-profile extension does not automatically extend the growing compact weakening window (17).
+The subsequent energy integrability theorem, with [independent review](../../../critical-3d-ising-conformal-limit-2/msg/native-energy-independence-review.md), combines the native estimate here with two-sided exponential control of bond energy. It strengthens the older CJN-free independence theorem by proving all mixed Schwartz energy/spin moment convergence and stability under small signed, spatially decaying thermal perturbations on the Gaussian branch. In that branch, the \(\chi_N\)-normalized bare-energy limit is independent of the spin field and cannot equal a nonconstant spin Wick square under bounded multiplicative renormalization. A diverging energy renormalization and a positive thermal response at a different scale remain outside that result. Its decaying-profile extension does not automatically extend the growing compact weakening window (17).

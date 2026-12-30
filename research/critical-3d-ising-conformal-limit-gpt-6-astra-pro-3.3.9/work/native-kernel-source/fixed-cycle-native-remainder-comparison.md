@@ -1,6 +1,6 @@
 # Fixed-cycle insertion and the native single-even remainder
 
-Research date: 2026-10-08. Unit Ising 3.3.2. New author manuscript by branch_energy_audit; the coordinating investigator root supplied author-side checks of the cycle weight ratio, the separate-vertex summation and the interior-observer limit order. This is a separate sequel to the frozen NT manuscript, not an amendment to it. Complete nonauthor review is pending. This paragraph retains the companion's author-freeze history. Its complete proof and the [NT manuscript](native-thermal-response-and-even-remainder.md) received a joint [non-author review](review-native-thermal-and-cycle-remainder.md) as two separately frozen inputs. No LC mathematical correction was requested.
+Research date: 2026-10-08. Unit Ising 3.3.2. New author manuscript by branch_energy_audit; the coordinating investigator root supplied author-side checks of the cycle weight ratio, the separate-vertex summation and the interior-observer limit order. This is a separate sequel to the frozen NT manuscript, not an amendment to it. Complete nonauthor review is pending. This paragraph retains the companion's author-freeze history. Its complete proof and the [NT manuscript](native-thermal-response-and-even-remainder.md) received a joint [non-author review](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-thermal-and-cycle-remainder.md) as two separately frozen inputs. No LC mathematical correction was requested.
 
 ## 1. Scope and original laws
 

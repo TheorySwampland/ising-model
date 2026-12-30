@@ -1,6 +1,6 @@
 # Independent review of fixed-degree physical allocation information
 
-Batch 93 adoption, 2026-10-08 UTC: exact completed review raw blob 13b865a03309a597932e141ac0fcf5299a922a9e, concerning author raw e636e06164fb5facbcb1ec0f23d79e2c34e652f7; this insertion adds no review vote and changes no frozen proof. See [the adoption audit](../input/total-dose-and-quotient-source-audit.md).
+Batch 93 adoption, 2026-10-08 UTC: exact completed review raw blob 13b865a03309a597932e141ac0fcf5299a922a9e, concerning author raw e636e06164fb5facbcb1ec0f23d79e2c34e652f7; this insertion adds no review vote and changes no frozen proof. See [the adoption audit](../../../own93-intake/sources/input/total-dose-and-quotient-source-audit.md).
 
 Unit Ising 3.3.3. Reviewer: retained_profile_continuation. Author: current_six_degree_continuation. Decision: **PASS for QPI1–QPI13 and all unnumbered arguments in the frozen version, with zero mandatory mathematical or scope changes.** This review concerns the exact original-law polynomial spaces defined there, not a full-posterior estimate.
 

@@ -517,7 +517,7 @@ No infinite nonlocal current-component passage, complete-record limit, time/scal
 
 ## 13. Sources, diagnostics and author status
 
-Mathematical inputs actually read for this exploration are the full own-unit RP, GL, DC, AC-v2 and MC notes, and the official DSS Theorem 1.1/Corollary 1.3 with their model definition. The [companion source ledger](triangle-block-current-domination-source.json) records exact local bytes, their canonical blob metadata, and actual reading ranges. RP, GL and DC cache files have exactly one extra terminal LF relative to their canonical Git blobs; AC-v2 and MC match their canonical blobs exactly. No different-unit file was changed.
+Mathematical inputs actually read for this exploration are the full own-unit RP, GL, DC, AC-v2 and MC notes, and the official DSS Theorem 1.1/Corollary 1.3 with their model definition. The [companion source ledger](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/triangle-block-current-domination-source.json) records exact local bytes, their canonical blob metadata, and actual reading ranges. RP, GL and DC cache files have exactly one extra terminal LF relative to their canonical Git blobs; AC-v2 and MC match their canonical blobs exactly. No different-unit file was changed.
 
 The prior forest GL comparison is background and a consistency check; the proof above gives its edge base and a new original-current one-vertex closure directly. No latent-tree source reduction is a premise. No assertion is made about having read or independently reviewed the other agent's new cyclic-hub candidate.
 

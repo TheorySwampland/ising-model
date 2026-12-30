@@ -152,7 +152,7 @@ states
 \lambda_R\longrightarrow\infty,\qquad
 \lambda_R\le L R^2\quad(R\ge1),                       \tag{SLW15}
 \]
-for one fixed L<infinity and all real R. Its exact source is [GT at its adopted batch121 commit](https://github.com/ACACIA0047/ising-model/blob/4c14d330620cd5d8a42b44c25f04377767e7d44c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md), Section 1, especially GT1 and GT5. These are two separate paid conclusions: divergence is not inferred from the upper bound. We import only this source contract here, not GT's later magnetic estimates or their optimization obstruction.
+for one fixed L<infinity and all real R. Its exact source is [GT at its adopted batch121 commit](https://github.com/TheorySwampland/ising-model/blob/4c14d330620cd5d8a42b44c25f04377767e7d44c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md), Section 1, especially GT1 and GT5. These are two separate paid conclusions: divergence is not inferred from the upper bound. We import only this source contract here, not GT's later magnetic estimates or their optimization obstruction.
 
 For every fixed s>0, beta_R(s) is eventually in [beta_0,beta_c) and lambda_R>=1. Use SLW12 with lambda=lambda_R. Then
 \[

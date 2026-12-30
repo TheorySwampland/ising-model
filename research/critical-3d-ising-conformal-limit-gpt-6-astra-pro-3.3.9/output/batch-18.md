@@ -21,7 +21,7 @@ Qb\ge \operatorname{diag}(\sin^2\theta)b\ge0
 
 的性质。这里 \(G\) 始终是当前完整有限自旋律的协方差。
 
-base unit 的 [cactus 稿 (19)–(25)](https://github.com/ACACIA0047/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit/work/cactus-zero-response.md) 已经证明任意单顶点拼接的**定量保持性**，其拼接定理并不限于环块。原有 pinned phase、逆矩阵拼接公式和正弦平方不等式均保留该来源的归属。原有 [tree／三源稿](https://github.com/ACACIA0047/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit/work/first-zero-covariance-cone.md) 也已经给出树的锥与三源四阶张量等价关系。
+base unit 的 [cactus 稿 (19)–(25)](https://github.com/TheorySwampland/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit/work/cactus-zero-response.md) 已经证明任意单顶点拼接的**定量保持性**，其拼接定理并不限于环块。原有 pinned phase、逆矩阵拼接公式和正弦平方不等式均保留该来源的归属。原有 [tree／三源稿](https://github.com/TheorySwampland/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit/work/first-zero-covariance-cone.md) 也已经给出树的锥与三源四阶张量等价关系。
 
 本 unit 的 [第十六批 CU 定理](../work/cube-all-source-cone.md) 新支付了自由八点 cube 的全部源与全部统一耦合 \(J>0\)。本批用这项块输入扩大既有拼接定理的可用家族，不把旧保持性或旧 star／tree 首零锥再计为新证明。
 

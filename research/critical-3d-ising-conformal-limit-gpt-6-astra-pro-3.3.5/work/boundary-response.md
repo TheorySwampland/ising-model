@@ -230,7 +230,7 @@ G(x)\le C_\alpha(1+|x|_\infty)^{-\alpha},
 
 ### 3.2 实际记录尺度上的严格预测残差
 
-本节由根研究进程补出，并交独立进展复核分支重算。它将 (3.7) 接到一个无须 (P)、Riesz 核或预先已有场 law 的严格残差。另一 unit 的 [block-correlation.md](https://github.com/ACACIA0047/ising-model/blob/d61b33ea525c15c8392e678a069a67374d2029d7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/block-correlation.md) 已有通过 ADC 共正则环带取得类似正块相关的路线，blob 为 `a59906e3f56502663c2157c22400f0e842b567c3`。下面不用其较长正则尺度链，直接给一个足够的记录点证明；不主张一般记录尺度技巧的文献首创性。
+本节由根研究进程补出，并交独立进展复核分支重算。它将 (3.7) 接到一个无须 (P)、Riesz 核或预先已有场 law 的严格残差。另一 unit 的 [block-correlation.md](https://github.com/TheorySwampland/ising-model/blob/d61b33ea525c15c8392e678a069a67374d2029d7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/block-correlation.md) 已有通过 ADC 共正则环带取得类似正块相关的路线，blob 为 `a59906e3f56502663c2157c22400f0e842b567c3`。下面不用其较长正则尺度链，直接给一个足够的记录点证明；不主张一般记录尺度技巧的文献首创性。
 
 记 \(g(r)=G(re_1)\)，\(r\in\mathbb Z_{\ge0}\)。固定任意 \(q\in(2,3)\)，例如 \(q=5/2\)。实际临界 Simon 下界（来源 L19，式 (1.7)）给
 \[

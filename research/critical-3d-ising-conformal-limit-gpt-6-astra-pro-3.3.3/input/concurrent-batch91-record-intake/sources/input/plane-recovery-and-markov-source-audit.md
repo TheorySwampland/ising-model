@@ -55,7 +55,7 @@ RLS 还对原 sourced-plus-vacuum 完整标记分量 \(C\) 证明相应结论。
 
 ## 4. 冻结后读到的 3.3.2 ICM/PFI：直接采用其更强范围
 
-PMF 作者及独审冻结以后，root 读取了已进入远端的 [3.3.2 batch75](https://github.com/ACACIA0047/ising-model/commit/d036df34984483636a05e297899c57192588687f)。本次固定读取提交为 434b58166cc80fcf01d4a73bd02287a5b7e1cc16。[PFI](https://github.com/ACACIA0047/ising-model/blob/434b58166cc80fcf01d4a73bd02287a5b7e1cc16/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/natural-plane-faithfulness-and-bulk-projection.md)与 [ICM](https://github.com/ACACIA0047/ising-model/blob/434b58166cc80fcf01d4a73bd02287a5b7e1cc16/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/occupation-laplace-dirichlet-factor.md)两篇主稿共586 LF已全文读；PFI 审稿读取1–104，ICM审稿读取1–65、160–203，共213 LF选定范围。四件全文字节／哈希均绑定同一完整 Git tree。Root 未宣称重读其全部祖先或完成新的同行独审。
+PMF 作者及独审冻结以后，root 读取了已进入远端的 [3.3.2 batch75](https://github.com/TheorySwampland/ising-model/commit/d036df34984483636a05e297899c57192588687f)。本次固定读取提交为 434b58166cc80fcf01d4a73bd02287a5b7e1cc16。[PFI](https://github.com/TheorySwampland/ising-model/blob/434b58166cc80fcf01d4a73bd02287a5b7e1cc16/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/natural-plane-faithfulness-and-bulk-projection.md)与 [ICM](https://github.com/TheorySwampland/ising-model/blob/434b58166cc80fcf01d4a73bd02287a5b7e1cc16/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/occupation-laplace-dirichlet-factor.md)两篇主稿共586 LF已全文读；PFI 审稿读取1–104，ICM审稿读取1–65、160–203，共213 LF选定范围。四件全文字节／哈希均绑定同一完整 Git tree。Root 未宣称重读其全部祖先或完成新的同行独审。
 
 PFI 核实实际 SQ 核满足 base unit 的弱假设谱密度定理，利用 Gaussian 权重的整函数唯一性，**不需要缺口趋零**即证明 \(\ker K=0\)。该谱密度定理及其明确镜面、远距和接触项假设仍是 PFI 的被采用前提；本批没有将同行对其原论文的读取变成 root 的新读取。PFI 还给原 Gaussian bulk 源的精确连续体投影分解。若 \(F(q,p)\) 是真实三维谱密度、\(m(p)=\int F(q,p)dq\)、\(\ell(p)=\int\widehat w(q,p)F(q,p)dq\)、\(e(p)=\int\widehat w(q,p)^2F(q,p)dq\)，则
 \[
@@ -69,7 +69,7 @@ ICM 在允许零空间、无需紧性的抽象算子设置下，从同一真实 
 
 ## 5. CAP 与 FK 信息：已证明的接口和失败范围
 
-随后刷新远端时，本 unit 已有独立 CAP 接续提交 [8f7f2fbe](https://github.com/ACACIA0047/ising-model/commit/8f7f2fbec4e4449dba2194ac0915bdc8f4578c5e)。其87项本 unit 改动含84个新文件及三个入口的纯插入；全数保留。Root 全文读了 [CAP报告](../output/continuation-capacity-2026-10-08.md)122 LF、[来源采用审计](positive-current-capacity-source-audit.md)117 LF、[TH主稿](../work/thermal-capacity-attempt.md)200 LF和[TH审稿](../work/review-thermal-capacity-attempt.md)156 LF，共595 LF，另读三个新增入口段共22 LF。没有把其余树族／forest稿件宣称为新全文核审，也没有重跑其程序；CAP 自有作者／审查者角色不并成本批的新审查票。
+随后刷新远端时，本 unit 已有独立 CAP 接续提交 [8f7f2fbe](https://github.com/TheorySwampland/ising-model/commit/8f7f2fbec4e4449dba2194ac0915bdc8f4578c5e)。其87项本 unit 改动含84个新文件及三个入口的纯插入；全数保留。Root 全文读了 [CAP报告](../../../../output/continuation-capacity-2026-10-08.md)122 LF、[来源采用审计](../../../positive-current-capacity-source-audit.md)117 LF、[TH主稿](../../../../work/thermal-capacity-attempt.md)200 LF和[TH审稿](../../../../work/review-thermal-capacity-attempt.md)156 LF，共595 LF，另读三个新增入口段共22 LF。没有把其余树族／forest稿件宣称为新全文核审，也没有重跑其程序；CAP 自有作者／审查者角色不并成本批的新审查票。
 
 TH 的结论是具体的旧代入失败。在中央键上 \(g_{\rm src}=F_uF_v/V\asymp\lambda_R/R^3\to0\)，两次绝对源 Harnack 给出的响应下界含 \(1-\delta_R/g_{\rm src}^2\)。旧单标记预算已有 \(\delta_R\gtrsim\lambda_R/R^3\)，所以误差比实际发散，最终只能由 GKS 保留零下界。这没有否定真正的局部热响应正性；它排除了这一条未保留两个小源势因子的代入方式。原单流两访能量与匹配的正下界仍值得继续研究。
 
@@ -85,7 +85,7 @@ Root 对 RLS 作者／审查者八件、PMF 作者／审查者八件均完整读
 
 所有原串均重新计算 UTF-8字节、LF和 SHA-256；Git blob身份通过实际不可变API请求及路径／tree绑定，root没有独立计算Git SHA-1。Root只执行自己写出并完整检查的元数据 SHA-256程序（SHA-256 2887bbbbfd77f3e0a7054d13f63012a827c33c145dee3e0727a2dc68f7964cf5），其原源保存在 PMF protocol，已校准标准向量。贡献者 protocol内的程序仅作原文保存，没有执行。未运行数学枚举、模拟、谱数值检查、shell或离线文件系统。
 
-旧批90的内存终端回执在恢复时不在场。本批[重新核验记录](publication-batch90.json)来自真实远端 commit、唯一父提交、两份未截断树与全部12项变更的完整文本；它明确是本次重建，不冒称旧回执原串已经保存。已发布的数学稿件本身可从真实远端核实。未发布内容只按实际取得的不可变对象采用。
+旧批90的内存终端回执在恢复时不在场。本批[重新核验记录](../../../publication-batch90.json)来自真实远端 commit、唯一父提交、两份未截断树与全部12项变更的完整文本；它明确是本次重建，不冒称旧回执原串已经保存。已发布的数学稿件本身可从真实远端核实。未发布内容只按实际取得的不可变对象采用。
 
 本文件描述采用与提交准备；真正的新 commit/ref 与最终全部文件回读将在发生后另记，不预写成功。根目录和其他 unit 不作改动，旧历史内容保留。
 

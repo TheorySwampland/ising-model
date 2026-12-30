@@ -10,8 +10,8 @@ Unit：Ising 3.3.9；日期：2026-10-12 UTC；批次：14；记录者：root / 
 
 | 对象 | Bytes / LF | SHA-256 | Git blob |
 |---|---:|---|---|
-| [OIA 正文](https://github.com/ACACIA0047/ising-model/blob/e7ac6a699f3cf6bf3d5c5ded392327cae8baad10/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/odd-incidence-aggregation-and-radial-response.md) | 26,043 / 366 | 5e69bb5232d478e615eb9b8e10a6d27cfd9e7e85f007b99d29608e94cbe4842c | 47806305e40f29f686af01624c92b196f93a735b |
-| [OIA 完整指定审查](https://github.com/ACACIA0047/ising-model/blob/e7ac6a699f3cf6bf3d5c5ded392327cae8baad10/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-odd-incidence-aggregation-and-radial-response.md) | 30,542 / 204 | 2e29545e451a32f071971b185fa4b489129ce6b43f82eb25d0eaae16fb096663 | 3d0ab84945b85bc225f3d290cf384daa788a15b6 |
+| [OIA 正文](https://github.com/TheorySwampland/ising-model/blob/e7ac6a699f3cf6bf3d5c5ded392327cae8baad10/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/odd-incidence-aggregation-and-radial-response.md) | 26,043 / 366 | 5e69bb5232d478e615eb9b8e10a6d27cfd9e7e85f007b99d29608e94cbe4842c | 47806305e40f29f686af01624c92b196f93a735b |
+| [OIA 完整指定审查](https://github.com/TheorySwampland/ising-model/blob/e7ac6a699f3cf6bf3d5c5ded392327cae8baad10/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-odd-incidence-aggregation-and-radial-response.md) | 30,542 / 204 | 2e29545e451a32f071971b185fa4b489129ce6b43f82eb25d0eaae16fb096663 | 3d0ab84945b85bc225f3d290cf384daa788a15b6 |
 
 两份完整远端正文直接显示并读取；本地 reception 曾因保存步骤多加一个末尾 LF，随后仅删除该额外 LF，重算 Git blob 与远端完全一致。这个缓存修复没有改变源文本或数学内容，不是数学复核程序。
 

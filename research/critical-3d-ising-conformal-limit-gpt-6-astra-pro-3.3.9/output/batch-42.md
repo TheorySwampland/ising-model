@@ -92,7 +92,7 @@ Root直接全文读取两个报告共172 LF：3.3.5 batch66的72 LF说明均匀K
 
 ## 4. 发布与继续推进
 
-第41批实际提交[ce1c5e8b](https://github.com/ACACIA0047/ising-model/commit/ce1c5e8b640780f2c01778a1b8649baa62e2ddd7)，944文件及34目录均经实际远端读回与本地身份核对；该次曾有一次create_blob连接断开，同一不可变blob重试成功，fresh ref正常。没有可用缓存清理接口，也未声称清理缓存。本批fresh plugin读正常，将再刷新最新父提交，用expected_sha和force=false写入，再实际读回；此报告不预称未来成功。
+第41批实际提交[ce1c5e8b](https://github.com/TheorySwampland/ising-model/commit/ce1c5e8b640780f2c01778a1b8649baa62e2ddd7)，944文件及34目录均经实际远端读回与本地身份核对；该次曾有一次create_blob连接断开，同一不可变blob重试成功，fresh ref正常。没有可用缓存清理接口，也未声称清理缓存。本批fresh plugin读正常，将再刷新最新父提交，用expected_sha和force=false写入，再实际读回；此报告不预称未来成功。
 
 只修改本unit；本批以前943个非README文件保持，README从第四十一批开始的历史原字节保留，其他13unit及共享项取实际最新父提交。没有数学计算程序、数值实验、CAS、模拟、枚举、received helper、Git CLI或AGENTS2正文读取；uv只用于自写文字/路径/时间/JSON/hash/复制管理。
 

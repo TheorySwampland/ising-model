@@ -8,7 +8,7 @@ Unit Ising 3.3.4；审者 /root/explore_activation；2026-10-12 UTC。解析检�
  =E_{P_R}[\mathsf D_Rj_w]
  \le C_{\rm rel}\,m_c(1/\lambda_{M,R})^{1/5}\longrightarrow0.
 \]
-原 \(w\)-费用的逆因子补集、真正的二次 allocation 成本 \(\kappa_w\)、无权查询原点逃逸、positive native response 和原非高斯共形极限都不由这个 PASS 支付。[AFN §1–7][AFN]
+原 \(w\)-费用的逆因子补集、真正的二次 allocation 成本 \(\kappa_w\)、无权查询原点逃逸、positive native response 和原非高斯共形极限都不由这个 PASS 支付。AFN §1–7
 
 ## 1. 精确主体、角色和首次接触
 
@@ -41,7 +41,7 @@ Unit Ising 3.3.4；审者 /root/explore_activation；2026-10-12 UTC。解析检�
 
 ## 2. AFN1–5：原概率、两个尺度和正确的辅助图
 
-AFN1–3 使用 RADM 的完整临界 Gaussian 及原双 ordered pair prior。固定 \(R\) 下 \(W_R<\infty\)、\(0<V_R\le W_R^2\)，四个物理槽保留重复，只有 current boundary 作 XOR。目标 \(x,y\) 仍是一份独立原 pair，其总概率为一；它不成为原 current source，也不被拆成两个独立坐标。[RADM RAD1–3][RADM]
+AFN1–3 使用 RADM 的完整临界 Gaussian 及原双 ordered pair prior。固定 \(R\) 下 \(W_R<\infty\)、\(0<V_R\le W_R^2\)，四个物理槽保留重复，只有 current boundary 作 XOR。目标 \(x,y\) 仍是一份独立原 pair，其总概率为一；它不成为原 current source，也不被拆成两个独立坐标。RADM RAD1–3
 
 \(\lambda_{B,R}=(G*w_R)(0)\) 和 \(\lambda_{M,R}=V_R/W_R\) 没有被当成相等。FM20 的 Gaussian envelope 确实给
 \[
@@ -49,9 +49,9 @@ AFN1–3 使用 RADM 的完整临界 Gaussian 及原双 ordered pair prior。固
  \qquad
  \vartheta_0=\inf_{R\ge1}W_{R/\sqrt2}/W_R>0.
 \]
-FM 的范围是原 nearest-neighbor cubic 临界模型、权重 \(0<w_R\le1\) 和每个实 \(R\ge1\)。其已审临界 passage 给两尺度发散、\(m_c(1/\lambda_M)\to0\)，不需要纯幂指数、Binder collapse 或新的尺度族交集。AFN1–2 采用的是这一合同。[FM19–23及其完整 review §4][FM]
+FM 的范围是原 nearest-neighbor cubic 临界模型、权重 \(0<w_R\le1\) 和每个实 \(R\ge1\)。其已审临界 passage 给两尺度发散、\(m_c(1/\lambda_M)\to0\)，不需要纯幂指数、Binder collapse 或新的尺度族交集。AFN1–2 采用的是这一合同。FM19–23及其完整 review §4
 
-原 \(A_R\) 是 \(n_1+n_2\) 完整正支撑的 \(K_a\cup K_b\) 质量，正偶数边和根单点都计入，共享分量不双计。AFN4 的 \(\Omega^{\rm phys}\) 则只对第一流支撑添加参数 \(1-e^{-\beta_c}\) 的独立边。FM16 的有限 parity 求和确实给 ordinary FK 的 \(1-e^{-2\beta_c}\) 图，并在给定生成 \(a,b\) 后条件于 \(a\leftrightarrow b\)。真 vacuum 第二流仍在 \(A_R\) 和原 fee 中，未进入这个 augmentation。没有把两流 colored agreement-FK 图、未增广的根或其他源概率偷换进来。[FM3–4、13–16及完整 review §1、3][FM-R]
+原 \(A_R\) 是 \(n_1+n_2\) 完整正支撑的 \(K_a\cup K_b\) 质量，正偶数边和根单点都计入，共享分量不双计。AFN4 的 \(\Omega^{\rm phys}\) 则只对第一流支撑添加参数 \(1-e^{-\beta_c}\) 的独立边。FM16 的有限 parity 求和确实给 ordinary FK 的 \(1-e^{-2\beta_c}\) 图，并在给定生成 \(a,b\) 后条件于 \(a\leftrightarrow b\)。真 vacuum 第二流仍在 \(A_R\) 和原 fee 中，未进入这个 augmentation。没有把两流 colored agreement-FK 图、未增广的根或其他源概率偷换进来。FM3–4、13–16及完整 review §1、3
 
 由相同原 source-pair 平均，FM14–15 给单根质量均值
 \[
@@ -85,9 +85,9 @@ FM9 和 AFN5 的 Markov 因而给 \(L\mathfrak m_R/\tanh L+K_0/(\varepsilon L)\)
 \[
  (2W_R)^{-1}\le\mathsf D_R\le A_R^{-1}<\infty.
 \]
-这些是逐原样本的不等式。先把 \(\zeta\) 积分掉之后，\(\mathsf D_R\) 没有包含后来抽取的 coloring/noise 变量，也没有给停止政策任何新观测。它可以与后来的物理输出统计相关；这不是所需的独立性条件。[AFN8–9；RADM RAD6][AFN]
+这些是逐原样本的不等式。先把 \(\zeta\) 积分掉之后，\(\mathsf D_R\) 没有包含后来抽取的 coloring/noise 变量，也没有给停止政策任何新观测。它可以与后来的物理输出统计相关；这不是所需的独立性条件。AFN8–9；RADM RAD6
 
-RAD10 的同一样本 genealogy 给每个被允许的查询原点 \(z_k\in K_a\cup K_b\)。故 \(w_R(z_k)\le A_R\)，\(F_k^{\rm rel}=w_R(z_k)\mathsf D_R\) 确实在 \([0,1]\) 内，未用节点定义为零。RADM6 允许原 completed-current score 依赖未读原流和未来 ordinary completion，并不要求 predictable；AFN10 的这个 score 正在其允许域内。不存在把 raw future-\(\zeta\) score 直接塞入 RADM6 的步骤。[RADM RAD6、10及完整 review §2–3][RADM-R]
+RAD10 的同一样本 genealogy 给每个被允许的查询原点 \(z_k\in K_a\cup K_b\)。故 \(w_R(z_k)\le A_R\)，\(F_k^{\rm rel}=w_R(z_k)\mathsf D_R\) 确实在 \([0,1]\) 内，未用节点定义为零。RADM6 允许原 completed-current score 依赖未读原流和未来 ordinary completion，并不要求 predictable；AFN10 的这个 score 正在其允许域内。不存在把 raw future-\(\zeta\) score 直接塞入 RADM6 的步骤。RADM RAD6、10及完整 review §2–3
 
 对有限 \(N\)，保持原 \(k<\nu\wedge N\)、actual heavy 节点、supported \(h_k^+\)、原 \(\varpi_k\)、\(\mathfrak t_k\) 及所有 retained masks。用 \(\mathfrak t_k\le1\) 只是对原 density 作上界：
 \[
@@ -95,7 +95,7 @@ RAD10 的同一样本 genealogy 给每个被允许的查询原点 \(z_k\in K_a\c
  \le \xi\sum_{k<\nu\wedge N}w_R(z_k)
  \le\Delta\xi A_R.
 \]
-第一 allocation 的抵消来自 \(h_k^+a_k\le L_k\le\xi\)，而每点至多六个 query origins 给 \(\Delta=6\)。没有假定 \(a_k\le1\)，没有使用未付的 \(L_k\le Z_0\) 或 cap 上界。实际 heavy 概率、第二答案与整数大小已在原 \(P_R\) 混合中，不再插入一份 \(p_\eta,m\) 或损失。[RAD4、7、10][RADM]
+第一 allocation 的抵消来自 \(h_k^+a_k\le L_k\le\xi\)，而每点至多六个 query origins 给 \(\Delta=6\)。没有假定 \(a_k\le1\)，没有使用未付的 \(L_k\le Z_0\) 或 cap 上界。实际 heavy 概率、第二答案与整数大小已在原 \(P_R\) 混合中，不再插入一份 \(p_\eta,m\) 或损失。RAD4、7、10
 
 原 \(j_w\) 是保留 hit fraction 的 completed density。因 \(\mathsf D_R\) 对所有 index 是同一个原完成函数，先在有限和中因式分解，再由非负单调收敛与 Tonelli，得到 AFN12 的准确还原
 \[
@@ -121,7 +121,7 @@ RADM19、23 的固定 strict family \(E_{5/4}\) 上，已经有原标记／原�
 \[
  C_{\rm rel}=\Delta C_\xi^{3/5}(5D_0/4)^{2/5}
 \]
-与 AFN14 完全一致。FM 全实尺度结论可以直接限制到这个已经固定的 family，不需要与另一个 family 求交。[RADM RAD19–24及完整 review §5][RADM-R]
+与 AFN14 完全一致。FM 全实尺度结论可以直接限制到这个已经固定的 family，不需要与另一个 family 求交。RADM RAD19–24及完整 review §5
 
 这个支付只需初始 \(5/3\) 矩，不需要新第六根矩；作者没有把第六根矩说成 AFN14 的必要新输入。常数对每个已允许的有限 cap 和原停止／mask／目标构造统一，因为 pathwise 比较只用同一 \(\xi\)、同一根与格点度六，未依赖 cap。它不扩大 RADM 的实验域，也不由记录族的正密度推出全实尺度或任意 collapse 子序列交集。
 
@@ -145,7 +145,7 @@ FM4 的 size bias 是对 nonnegative measurable \(g\) 的测度恒等式，故�
 \[
  P_R(E_{B,R})\le\min\{1,B/\lambda_M\}.
 \]
-这既不是 actual attachment-selected mass 的上界，也没有证明被支付 gate 承载原 fee 的正比例。文稿明确保留这个区别。[FM3–4；AFN16][FM]
+这既不是 actual attachment-selected mass 的上界，也没有证明被支付 gate 承载原 fee 的正比例。文稿明确保留这个区别。FM3–4；AFN16
 
 AFN17 是先按 \(E_{B,R}\) 和其补集精确分解，再只对第一项用 AFN15。第二项 \(\mathcal C(w1_{\{\mathsf D^{-1}>B\}})\) 没有新小量估计。由于 \(\mathsf D^{-1}\le2W_R\)，可以粗略还原 \(\mathcal C(w)\le2W_R\mathcal C(F^{\rm rel})\)，但 \(2W_R\) 是实际增长成本，不能删除。AFN 的 relative fee 趋零因此没有被冒充为完整原 weighted fee 已付，更没有被归一成零代价的原 selection 概率。
 
@@ -177,7 +177,7 @@ FM7 已使用的 ferromagnetic field/coupling comparison 同样允许将临界�
 
 ## 8. AFN20–21：真实 \(\kappa\) 分母及剩余空间范围
 
-AFN20 是 RADM30 的同一原 cost \(\mathcal C(a_kw_R(z_k))\)。费密度本来带一份 \(a_k\)，score 再带一份，故原 heavy completion 恢复中有 \(m_k^2\)，不能删去第二份。其 \(\theta_k\) 使用实际 pre-answer history、实际 heavy 第一答案后的原第一源与剩余 \(\varpi_k\)，不是 global hit probability。实际第二答案／magnitude 混合照原合同恢复，其总质量一不改变 source。[RADM RAD30及完整 review §7][RADM-R]
+AFN20 是 RADM30 的同一原 cost \(\mathcal C(a_kw_R(z_k))\)。费密度本来带一份 \(a_k\)，score 再带一份，故原 heavy completion 恢复中有 \(m_k^2\)，不能删去第二份。其 \(\theta_k\) 使用实际 pre-answer history、实际 heavy 第一答案后的原第一源与剩余 \(\varpi_k\)，不是 global hit probability。实际第二答案／magnitude 混合照原合同恢复，其总质量一不改变 source。RADM RAD30及完整 review §7
 
 AFN11 只对 \(h_k^+a_k\) 消去一份 allocation。它没有给 \(h_k^+a_k^2\) 同样上界，所以作者没有由 relative fee 支付推得新的 \(\kappa_w=o(\lambda_B)\)。对拟议的 \(\mathsf D\)-weighted \(\kappa\)，在真实 \(\mathcal G_k^{2,q1}\) 下，\(\mathsf D\) 是一个可依赖未读第一流的完成函数；没有可把它一律取出的粗可测合同。条件积分必须保留
 \[
@@ -186,7 +186,7 @@ AFN11 只对 \(h_k^+a_k\) 消去一份 allocation。它没有给 \(h_k^+a_k^2\) 
    E_{\alpha_k}[\mathfrak t_k\mathsf D_R],
  \qquad \alpha_k=P_{D_k}^{A_k}.
 \]
-这里的 \(A_k\) 是实际 post-heavy 第一源，完整实际第二流和已读整数固定。对 coarse nonnegative \(\phi_k\)，从原 \(\mathcal C(\mathsf D\phi)\) 直接分解确实给 \(E_P\sum h_k^+m_k\phi_k\mathscr U_k(\mathsf D_R)\)；用于该成本时 \(\phi_k=a_kw_R(z_k)\) 合法，必要时作非负截断。旧粗投影只支付 \(\mathscr U_k(1)\le1\)，并没有同样支付依赖 unread \(n_1\) 的 \(\mathsf D\) 项。[AFN21；RADM RAD8–9、31][AFN]
+这里的 \(A_k\) 是实际 post-heavy 第一源，完整实际第二流和已读整数固定。对 coarse nonnegative \(\phi_k\)，从原 \(\mathcal C(\mathsf D\phi)\) 直接分解确实给 \(E_P\sum h_k^+m_k\phi_k\mathscr U_k(\mathsf D_R)\)；用于该成本时 \(\phi_k=a_kw_R(z_k)\) 合法，必要时作非负截断。旧粗投影只支付 \(\mathscr U_k(1)\le1\)，并没有同样支付依赖 unread \(n_1\) 的 \(\mathsf D\) 项。AFN21；RADM RAD8–9、31
 
 这不是声称每一个退化历史上 \(\mathsf D\) 必然不粗可测；所需且已检查的界限是：原合同不提供在一般历史中将它取出的许可。AFN21 的保留积分对恰好退化或额外可测的历史同样适用。FM 的整体生成源平均不能替代任意 rare-history posterior，也不能支付逆 \(\mathsf D\) 补集。
 
@@ -227,8 +227,3 @@ RADM 更早的 alive ceiling／capped-loss 修正史也保留。AFN11 现在使�
 
 AFN 获得的是真实 \(\mathsf D\)-normalized attachment fee 及明示 restricted sectors 的支付。它没有支付 \(\mathcal C(w1_{\{\mathsf D^{-1}>B_R\}})\)、原 \(\kappa\) 的新小量或 entropy bound、无权 query-origin escape、positive native response、固定纯幂归一化、唯一 full-mesh 非高斯场或完整共形协变。上述仍未付项是稿件明示研究边界，未被当成当前局部定理的隐藏前提而省略；原题保持 **OPEN**。
 
-[AFN]: ../../occupation/post-radm-fk-mass-exploration/physical-fk-normalization-of-actual-attachment-fees.md
-[FM]: ../../occupation/post-radm-fk-mass-exploration/sources/FM-main.md
-[FM-R]: ../../occupation/post-radm-fk-mass-exploration/sources/FM-review.md
-[RADM]: ../../occupation/post-radm-fk-mass-exploration/sources/RADM-main.md
-[RADM-R]: ../../occupation/post-radm-fk-mass-exploration/sources/RADM-review.md

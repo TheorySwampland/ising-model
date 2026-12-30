@@ -730,7 +730,7 @@ this proof. Their hypotheses were screened separately; no theorem
 was adopted just from a filename or a summary.
 
 - Unit 3.3.2,
-  [dlr-score-smoothed-projection.md](https://github.com/ACACIA0047/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-smoothed-projection.md),
+  [dlr-score-smoothed-projection.md](https://github.com/TheorySwampland/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-smoothed-projection.md),
   blob 6b1f10341aab768dc1a23f2adf4c945b11691f6e. Sections 3–5
   already prove the weighted Cauchy method and the shifted Gaussian
   derivative estimate for strong DLR projection under externally
@@ -739,7 +739,7 @@ was adopted just from a filename or a summary.
   Its sharper N^−1 local covariance estimate is not imported.
 
 - Unit 3.3.2,
-  [gaussian-law-flow-entropy-and-score.md](https://github.com/ACACIA0047/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-entropy-and-score.md),
+  [gaussian-law-flow-entropy-and-score.md](https://github.com/TheorySwampland/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-entropy-and-score.md),
   blob 543f20d59f014c964fbc96ef9c2c4fbc8fdf90af. Its entire
   §§1–9 were read. Its Gaussian-noise score, fourth-defect detection,
   and signed conditional-covariance boundary are antecedents, not
@@ -748,7 +748,7 @@ was adopted just from a filename or a summary.
   to QS10 or QS41.
 
 - Unit 3.3.3,
-  [sparse-trial-score-stability.md](https://github.com/ACACIA0047/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-trial-score-stability.md),
+  [sparse-trial-score-stability.md](https://github.com/TheorySwampland/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-trial-score-stability.md),
   blob 63eddbf7ec08ed1451aa5e607aafa7ba8ad37973. Its complete
   text concerns a planar Bernoulli mask and a linear/cubic
   variational optimum, with a separate limiting residual premise.

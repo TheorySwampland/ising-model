@@ -21,7 +21,7 @@ The original problem remains **OPEN**. The present manuscript proves a scale-dep
 ## 2. Exact adopted inputs and actual reading
 
 The ten own-unit inputs were freshly fetched in full at immutable commit
-[0e618aac9bc9d9567b46f627d9ea60d309b55c55](https://github.com/ACACIA0047/ising-model/tree/0e618aac9bc9d9567b46f627d9ea60d309b55c55/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5).
+[0e618aac9bc9d9567b46f627d9ea60d309b55c55](https://github.com/TheorySwampland/ising-model/tree/0e618aac9bc9d9567b46f627d9ea60d309b55c55/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5).
 Every complete remote body equaled its corresponding complete local body. This exact-byte verification is distinct from the mathematical reading ranges below.
 
 | Input | Fresh mathematical reading in this SL review | Adopted scope |
@@ -38,7 +38,7 @@ Every complete remote body equaled its corresponding complete local body. This e
 | [SW](posterior-weighted-star-budget.md) | LF 130–195 | Overlap only: SW15's repeated entries and SW16's finite-star collision counting. No star budget is a premise. |
 
 The peer SR main was independently fetched at
-[48a729d15f7fff5f7a7746963349c7dfac334e9e](https://github.com/ACACIA0047/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/shared-root-source-splitting-batch17.md).
+[48a729d15f7fff5f7a7746963349c7dfac334e9e](https://github.com/TheorySwampland/ising-model/blob/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/shared-root-source-splitting-batch17.md).
 It equaled the 29883-B / 420-LF local cache, SHA256 db9a07e1f6e3d3ab315bde2100a121cdaacab01d67bc2aca8e9fd01481ab246d, blob 4ea05ef25c6de8851f465e191bbe4da0d314fa91. The reviewer freshly read LF 1–18 and 225–313, including complete Section 6. The exact adopted labels are **SR20** for the cosh comparison and **SR21** for the positive-radius Gaussian comparison. SR states these comparisons for every positive real radius. Its later mass windows and earlier current-law results are not premises, and its complete main or review has not been newly reviewed here.
 
 The separate CS input remains exactly its previously reviewed 22708-B / 376-LF frozen main, SHA256 af6be114f0b5f1fb2401c7fe914737f3223253f4d3378cf1e45062612b54424b, blob ff136a0a577de9481053fc67fe3b29cbef1c0608. For SL, the reviewer additionally reread CS LF 180–225 and 260–334, covering CS17 and the relevant source-minimum, effective-coordinate and norm arguments. Its main, source, freeze and prior complete review identities were rechecked unchanged. CS is not an input to SL1–SL26.

@@ -53,7 +53,7 @@ The underlying ADC primary reading is the actual earlier root read documented in
 
 ## New peer question, distinct premise boundary
 
-Root read the entire [unit 3 native-spectral-response note](https://github.com/ACACIA0047/ising-model/blob/e7ac6a699f3cf6bf3d5c5ded392327cae8baad10/research/critical-3d-ising-conformal-limit-3/work/native-spectral-response.md), blob `bad55ad1a0298e84e03c4f97164a04f7547506f5`, and the entire current unit 3 README, blob `cd7204b5698d1f2e65814872d38fbc4867805160`, at the fixed intake. This is the direct source of the question about whole spectral weight and actual endpoints, rather than only the mass edge.
+Root read the entire [unit 3 native-spectral-response note](https://github.com/TheorySwampland/ising-model/blob/e7ac6a699f3cf6bf3d5c5ded392327cae8baad10/research/critical-3d-ising-conformal-limit-3/work/native-spectral-response.md), blob `bad55ad1a0298e84e03c4f97164a04f7547506f5`, and the entire current unit 3 README, blob `cd7204b5698d1f2e65814872d38fbc4867805160`, at the fixed intake. This is the direct source of the question about whole spectral weight and actual endpoints, rather than only the mass edge.
 
 The peer's strict square-root-scale conclusion uses its actual plane-to-bulk estimate and its positive-residue homogeneous-window theorem through a two-branch argument. Root did not fully re-audit that long Coulomb/Gaussian-rigidity/thermal ancestry in this batch, and does not promote its unconditional combined conclusion as an inherited premise. The short deduction in the peer's new note was read, but its stronger premise package is not silently replaced by the already audited TMI package.
 

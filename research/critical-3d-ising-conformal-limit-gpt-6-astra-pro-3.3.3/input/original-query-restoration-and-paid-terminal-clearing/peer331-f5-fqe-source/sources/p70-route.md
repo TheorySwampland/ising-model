@@ -4,13 +4,13 @@ Ising 3.3.1. Date: 2026-10-12 UTC. This batch continues the original problem and
 
 ## 1. Original target and the frontier entering this batch
 
-The target remains the infinite-volume free zero-field nearest-neighbor critical Ising model on the fixed cubic lattice, with unit coupling. It asks for a fixed positive amplitude and a fixed exponent \(1/2<\Delta_\sigma<1\), convergence of the corresponding power-normalized field along every real mesh, all real Schwartz mixed moments, a non-Gaussian limit, the complete scalar OS/clustering conjunction, and a smooth separated-point correlation hierarchy covariant under every permitted Möbius transformation, including special conformal maps. The exact [original problem](../input/problem.md) and the [P62 read-only all-unit audit](continuation-audit-p62-2026-10-12.md) remain the baseline. Equal unit status never replaces checking hypotheses, proofs and fixed sources.
+The target remains the infinite-volume free zero-field nearest-neighbor critical Ising model on the fixed cubic lattice, with unit coupling. It asks for a fixed positive amplitude and a fixed exponent \(1/2<\Delta_\sigma<1\), convergence of the corresponding power-normalized field along every real mesh, all real Schwartz mixed moments, a non-Gaussian limit, the complete scalar OS/clustering conjunction, and a smooth separated-point correlation hierarchy covariant under every permitted Möbius transformation, including special conformal maps. The exact original problem and the [P62 read-only all-unit audit](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/continuation-audit-p62-2026-10-12.md) remain the baseline. Equal unit status never replaces checking hypotheses, proofs and fixed sources.
 
-[P69](p69-original-pool-moments-and-five-edge-contraction.md) supplied genuine original-current pool moments and actual L2 density estimates at linear observation strength. Its finite FEC theorem supplied a complete five-edge cumulant expectation budget, not a fifth occupation moment. The original plane challenger retained PS16's within-bin source-activity variation. This batch pays specific parts of those interfaces while retaining every remaining actual weight and denominator.
+[P69](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/p69-original-pool-moments-and-five-edge-contraction.md) supplied genuine original-current pool moments and actual L2 density estimates at linear observation strength. Its finite FEC theorem supplied a complete five-edge cumulant expectation budget, not a fifth occupation moment. The original plane challenger retained PS16's within-bin source-activity variation. This batch pays specific parts of those interfaces while retaining every remaining actual weight and denominator.
 
 ## 2. PLF: two actual local plane-source costs
 
-[PLF](original-plane-leaf-flux-and-bounded-source-cost.md) and its [complete review](review-p70-original-plane-leaf-flux-and-bounded-source-cost.md) retain the original selected integer radii, fixed \(L\ge8\), opposite bulk profiles vanishing on the plane, and the entire occupied-edge refinement \(\omega=(S,F)\) of the complete two-current component. The second current is the original vacuum current. Integer magnitudes are summed with their actual parity conditions; repeated endpoint marks and the physical singleton channel remain.
+[PLF](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-plane-leaf-flux-and-bounded-source-cost.md) and its [complete review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p70-original-plane-leaf-flux-and-bounded-source-cost.md) retain the original selected integer radii, fixed \(L\ge8\), opposite bulk profiles vanishing on the plane, and the entire occupied-edge refinement \(\omega=(S,F)\) of the complete two-current component. The second current is the original vacuum current. Integer magnitudes are summed with their actual parity conditions; repeated endpoint marks and the physical singleton channel remain.
 
 The actual bulk and plane probabilities have the common exterior factor
 \[
@@ -47,7 +47,7 @@ The prior PS spatial choice \(N_R\) of order \(R^4\) and the existing integer-ca
 
 ## 3. QEC: the actual L2 density at quadratic strength, with its exact fee
 
-[QEC](quadratic-pool-energy-with-logarithmic-density-cost.md) and its [complete review](review-p70-quadratic-pool-energy-with-logarithmic-density-cost.md) use the original two physical phases, full current/noise record and observer \(\mathcal O=(\beta,Y_E^1,Y_E^2)\). For the original hidden pre-color density \(j\ge0\), retain
+[QEC](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/quadratic-pool-energy-with-logarithmic-density-cost.md) and its [complete review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p70-quadratic-pool-energy-with-logarithmic-density-cost.md) use the original two physical phases, full current/noise record and observer \(\mathcal O=(\beta,Y_E^1,Y_E^2)\). For the original hidden pre-color density \(j\ge0\), retain
 \[
  \mathcal E_j=\int j\,[\mathbb E_j(U\mid\mathcal O)]^2\,d\mathbb P,
  \quad B_2=\|j\|_{L^2(\mathbb P)},\quad
@@ -78,7 +78,7 @@ For an actual finite-origin choice, the credited MPC source bound gives \(\kappa
 
 ## 4. FTD and F5: from the complete signed jet to an original fifth moment
 
-[FTD](fifth-deletion-trace-and-fourth-tensor-deficit.md) and its [complete review](review-p70-fifth-deletion-trace-and-fourth-tensor-deficit.md) retain a finite free zero-field ferromagnet, nonnegative \(w\), \(F=Gw\), rates satisfying \(q_iF_i\le w_i\), and the explicit contraction hypothesis \(\|A\|_{\rm op}\le1\) for \(A=\sqrt QG\sqrt Q\). The physical root requires \(F_k>0\) and may have \(q_k=0\). Its law remains the original sourced-plus-vacuum pair with endpoint weight \(w_xG_{xk}/F_k\).
+[FTD](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-deletion-trace-and-fourth-tensor-deficit.md) and its [complete review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p70-fifth-deletion-trace-and-fourth-tensor-deficit.md) retain a finite free zero-field ferromagnet, nonnegative \(w\), \(F=Gw\), rates satisfying \(q_iF_i\le w_i\), and the explicit contraction hypothesis \(\|A\|_{\rm op}\le1\) for \(A=\sqrt QG\sqrt Q\). The physical root requires \(F_k>0\) and may have \(q_k=0\). Its law remains the original sourced-plus-vacuum pair with endpoint weight \(w_xG_{xk}/F_k\).
 
 For its actual complete component, \(S=\sum_{i\in C}q_i\), \(B=A-\bar A\), \(\tau=\operatorname{tr}B^2\), and \(D=P-\bar P\) for \(P=-\kappa_4\). Entrywise comparison is distinguished from PSD order throughout. FTD's complete degree-eight expansion retains all fourteen monomials and gives
 \[
@@ -94,7 +94,7 @@ The previous FEC right budget is \(\mathbb E J\le73368\theta_4\le73368\). The ex
 FTD's frozen conclusion is conditional on its explicit original-law deficit
 \(\mathcal W_k=\mathbb E[S(\bar\Psi-\Psi)_+]\). Its historical proof, review and reception keep that scope.
 
-The separate [F5 application](fourth-tensor-order-and-original-fifth-moment.md) and [complete review](review-p70-fourth-tensor-order-and-original-fifth-moment.md) use the exact labelled comparison in [Defect equation (16)](https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md). Every surviving four-label tuple is covered, including repetitions. If a label is deleted, the actual barred observable is zero, which is separately distinguished from retaining an independent removed spin. Thus
+The separate [F5 application](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fourth-tensor-order-and-original-fifth-moment.md) and [complete review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p70-fourth-tensor-order-and-original-fifth-moment.md) use the exact labelled comparison in [Defect equation (16)](https://github.com/TheorySwampland/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md). Every surviving four-label tuple is covered, including repetitions. If a label is deleted, the actual barred observable is zero, which is separately distinguished from retaining an independent removed spin. Thus
 \[
  0\le\bar P\le P,\qquad 0\le\bar A\le A
  \quad\hbox{entrywise},\qquad
@@ -140,7 +140,7 @@ These are actual raw-law mixed-cost estimates. The different original Gram weigh
 
 ## 6. Read-only CP intake and source boundaries
 
-The [CP/Defect intake](p70-clock-comparison-and-scalar-deletion-source-intake.md) records a complete source reading by peer_audit_c, including the full scalar CP proof, its complete review/reception wrapper and the direct labelled Defect proof. It is an intake, not a new theorem or a new independent review of another unit. Root read all five intake objects and separately the complete Defect proof and both old reviews; root does not inherit the intake author's other upstream full readings.
+The [CP/Defect intake](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/p70-clock-comparison-and-scalar-deletion-source-intake.md) records a complete source reading by peer_audit_c, including the full scalar CP proof, its complete review/reception wrapper and the direct labelled Defect proof. It is an intake, not a new theorem or a new independent review of another unit. Root read all five intake objects and separately the complete Defect proof and both old reviews; root does not inherit the intake author's other upstream full readings.
 
 CP's scalar full-hole Gibbs-transform order is distinct from the labelwise fourth comparison that F5 actually needs. CP retains its original current row and quantitative upper-response/inverse-loss integral. Neither that cost nor its identification with the original NS observer is furnished by the scalar theorem. Its near-critical row normalization differs from this batch's centered Gaussian \(\lambda_R\), and no extra Gaussian endpoint factor may be inserted.
 

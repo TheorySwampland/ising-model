@@ -142,7 +142,7 @@
 \]
 半径始终属于既有同一 SQ 序列。空间输入保持 \(W\asymp R^3\)、\(cR^{3/2}\le\lambda\le CR^2\)、\(c\le r_R\le1\)、\(F_i\le\lambda\)、红外界及 SQ 包络。
 
-本批完整读取并按用途重建 unit 3.3.2 的 [TP](https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/infinitesimal-erasure-three-pin-energy.md) 与独审，以及 unit 3.3.3 的 [SB](https://github.com/ACACIA0047/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md) 与独审。TP 提供无穷小完整 erasure 的三针系数与完整三自旋投影恒等式；SB 提供所用空间包络和弱 L4 预算。它们不登记为本 unit 的新发现。
+本批完整读取并按用途重建 unit 3.3.2 的 [TP](https://github.com/TheorySwampland/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/infinitesimal-erasure-three-pin-energy.md) 与独审，以及 unit 3.3.3 的 [SB](https://github.com/TheorySwampland/ising-model/blob/472fd74f18c1200ea51e901e61199aec39289567/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md) 与独审。TP 提供无穷小完整 erasure 的三针系数与完整三自旋投影恒等式；SB 提供所用空间包络和弱 L4 预算。它们不登记为本 unit 的新发现。
 
 记 \(U(x,i,j,k)=-\kappa_4(\sigma_x,\sigma_i,\sigma_j,\sigma_k)\ge0\)，\(U_X=\sum_xw_xU(x,i,j,k)\)，并定义
 \[

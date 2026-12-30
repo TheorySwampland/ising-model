@@ -854,7 +854,7 @@ The mathematical input boundaries are as follows:
   observer/complete-record qualifications. VI47 rederives that
   rate from the new interface lower-tail bound; it is not presented
   as an improvement over LE3/LE35.
-- The direct [SP source at its immutable pin](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md)
+- The direct [SP source at its immutable pin](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md)
   records the exact odd-trail/query distinction, diagonal convention
   and adopted HC completion. The new direct reading was its full
   LF70--180 range, not a new full reading of all SP or HC.

@@ -110,7 +110,7 @@ the local wiring upper bound.
 ## 4. Direct peer source reused for the history buffer
 
 The peer source is
-[SP at immutable pin 63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
+[SP at immutable pin 63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
 whole-file Git blob eb56daf5ed8006712e83bbf71421c4c724e27535.
 The actual GitHub plugin response containing lines1--280 had been retrieved
 and completely read for GR42. For LP43 the cached immutable response's

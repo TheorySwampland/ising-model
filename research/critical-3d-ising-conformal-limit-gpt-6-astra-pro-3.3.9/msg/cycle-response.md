@@ -102,7 +102,7 @@ separate from the future review of CY1--CY33.
 ### Exact source and verdict
 
 The entire peer
-[signed-energy-product.md](https://github.com/ACACIA0047/ising-model/blob/c70b75741b7c07cd559acbfcfb434bf24c40c240/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md)
+[signed-energy-product.md](https://github.com/TheorySwampland/ising-model/blob/c70b75741b7c07cd559acbfcfb434bf24c40c240/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md)
 was read at the stated immutable repository checkpoint. The fetched
 Git blob is 4b31d0e121b4678328a042b8ca4518afc62bb4b0, 11,241 bytes.
 
@@ -211,7 +211,7 @@ finite review.
 ## 3. Peer cover intake and actual predecessor scope
 
 The complete Ising 3.3.6
-[batch12-linear-unicyclic-budget.md](https://github.com/ACACIA0047/ising-model/blob/c70b75741b7c07cd559acbfcfb434bf24c40c240/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-linear-unicyclic-budget.md),
+[batch12-linear-unicyclic-budget.md](https://github.com/TheorySwampland/ising-model/blob/c70b75741b7c07cd559acbfcfb434bf24c40c240/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-linear-unicyclic-budget.md),
 Git blob 0b4aa752c342d406f7fbbfcd3b9e545324a1389d, 18,189 bytes, was read.
 Its target is a positive linear observation budget, not
 \(Q_w^{\otimes2}\) complete-current intersection. The weighted antipodal

@@ -4,7 +4,7 @@ Ising 3.3.1，2026-10-08 UTC。本批仍在原有 `research/critical-3d-ising-co
 
 ## 1. 固定原题与尚未完成的五项义务
 
-[原题](../input/problem.md) 的原始字节保持不变：自由、零场、最近邻单位耦合的三维临界 Ising 模型；一个固定常数和一个固定幂指数；全部实网格尺度趋零，不选子列；在温和分布空间中的唯一场极限与全部实 Schwartz 混合矩；非高斯性；标量 OS 性质；互异点上的光滑相关层级、归一化二点函数与包含特殊共形变换的全部 Möbius 协变。
+原题 的原始字节保持不变：自由、零场、最近邻单位耦合的三维临界 Ising 模型；一个固定常数和一个固定幂指数；全部实网格尺度趋零，不选子列；在温和分布空间中的唯一场极限与全部实 Schwartz 混合矩；非高斯性；标量 OS 性质；互异点上的光滑相关层级、归一化二点函数与包含特殊共形变换的全部 Möbius 协变。
 
 | 义务 | 本批结束时的状态 | 本批没有替代的缺口 |
 | --- | --- | --- |
@@ -18,9 +18,9 @@ Ising 3.3.1，2026-10-08 UTC。本批仍在原有 `research/critical-3d-ising-co
 
 ## 2. 先只读检查同行增量
 
-原八个 unit 的初始完整地图仍由 [P17 调查](continuation-frontier-p17-2026-10-08.md) 承接。本批先冻结远端 `a90af0420fb0806ecde26ca486c8c398ee2bb63a`，实际 Git tree 为 `d34b9ef9faf5deda3f35a91dc6e01a2bbbef22fd`。相对 P20 回执 `7404060d9785cf63ea89bda20f6b87b621e46131`，有 207 个变化路径、零删除；本 unit 没有变化。
+原八个 unit 的初始完整地图仍由 [P17 调查](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/continuation-frontier-p17-2026-10-08.md) 承接。本批先冻结远端 `a90af0420fb0806ecde26ca486c8c398ee2bb63a`，实际 Git tree 为 `d34b9ef9faf5deda3f35a91dc6e01a2bbbef22fd`。相对 P20 回执 `7404060d9785cf63ea89bda20f6b87b621e46131`，有 207 个变化路径、零删除；本 unit 没有变化。
 
-有界增量核读的 [报告](../input/peer-audits/p21-peer-delta-review.md.txt) 和 [逐对象身份](../input/peer-audits/p21-peer-source-identity.json) 保留真实阅读范围：22 个完整 fetch 对象，805,916 字节；其中 10 个全文数学对象、2 个全文 ENTRY、3 个有界导航、3 个有界审稿、4 个仅身份对象。下载完整对象不等于读完其数学证明。协调者另读的 DE 对象保留其有界范围，没有升级成全文采用。
+有界增量核读的 [报告](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p21-peer-delta-review.md.txt) 和 [逐对象身份](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p21-peer-source-identity.json) 保留真实阅读范围：22 个完整 fetch 对象，805,916 字节；其中 10 个全文数学对象、2 个全文 ENTRY、3 个有界导航、3 个有界审稿、4 个仅身份对象。下载完整对象不等于读完其数学证明。协调者另读的 DE 对象保留其有界范围，没有升级成全文采用。
 
 本批选路实际使用的判断如下。
 
@@ -34,7 +34,7 @@ Ising 3.3.1，2026-10-08 UTC。本批仍在原有 `research/critical-3d-ising-co
 
 以上是来源/选路核查，不是对每个新增同行文件及其所有 primary 祖先的重新认证。本文的新数学只采用逐条列出的 NS、HP、current 与第四阶比较输入。
 
-一项旧来源定位变化也单独处理：defect 的 `boundary-step-response.md` 只增加导航段。本 unit 保存原 `047b2744f581ba861fe41424c559588792a20d72` 证明的 [精确历史字节](../input/peer-audits/p21-boundary-step-historical.md.txt)，仅重定位旧来源 JSON 的路径。原 URL、blob、SHA-256、证明和历史阅读范围保留，不因新导航而自动采用其后内容。
+一项旧来源定位变化也单独处理：defect 的 `boundary-step-response.md` 只增加导航段。本 unit 保存原 `047b2744f581ba861fe41424c559588792a20d72` 证明的 [精确历史字节](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p21-boundary-step-historical.md.txt)，仅重定位旧来源 JSON 的路径。原 URL、blob、SHA-256、证明和历史阅读范围保留，不因新导航而自动采用其后内容。
 
 ## 3. 本批最直接的新结论：单次停止的精确分解
 
@@ -48,7 +48,7 @@ V=\langle M_w^2\rangle_G,
 
 原单侧实验先按 $w_aw_bG(a,b)/V$ 抽有序源对，取一条该源 current 和一条独立 vacuum current，同时查询两色，直到两组剩余奇边界均平衡。记停止记录为 $\beta$，真实删边图为 $H_\beta=G\setminus F_\beta$，曝光核心为 $A_\beta$。重复源保持物理标记；其停止记录可以为空，但其完整 current 分量并不因此退化为单点。
 
-[SP 正文](single-stop-prediction-budget.md) 证明：给定 $\beta$ 和真实 queried-even padding $\xi$，完整 marked positive component 恰由 $H_\beta$ 中所有命中 padded set $T_{\beta,\xi}$ 的双 vacuum 分量补全，而且
+SP 正文 证明：给定 $\beta$ 和真实 queried-even padding $\xi$，完整 marked positive component 恰由 $H_\beta$ 中所有命中 padded set $T_{\beta,\xi}$ 的双 vacuum 分量补全，而且
 
 \[
 G\setminus K
@@ -108,7 +108,7 @@ SP18 还显式保留孤立观测点的非负直接贡献。因而对每个固定
 
 ## 4. 两项仍有独立用途的新工具
 
-[EJ 正文](exchangeable-source-shadow-bound.md) 使用完整 B2 分量既有的任意有限阶 accepted packing，用交换性与计数二阶矩，而非独立性，证明同一个单侧 score $0\le f\le1$ 的双侧下界。令 $m=E_{\mu}f$，则原双侧 NS law 满足
+[EJ 正文](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/exchangeable-source-shadow-bound.md) 使用完整 B2 分量既有的任意有限阶 accepted packing，用交换性与计数二阶矩，而非独立性，证明同一个单侧 score $0\le f\le1$ 的双侧下界。令 $m=E_{\mu}f$，则原双侧 NS law 满足
 
 \[
 E_Q[\mathbf1_{\mathrm{Far}}f(\beta_-)f(\beta_+)]
@@ -117,7 +117,7 @@ E_Q[\mathbf1_{\mathrm{Far}}f(\beta_-)f(\beta_+)]
 
 精确有限 $k$ 版本保留 $\operatorname{Var}(f)/(k-1)$ 与 $k^2m\delta$。两侧必须使用同一个函数；不自动覆盖两个不同宏观窗口事件。完整分量附带其真实内部两色 counts，在原 ambient 图上重放 shadow。Far 时两个查询轨迹可交错，活动池与原共同 NS 残图的池完全一致；完整 positive components 与这些 stopped cores 仍是不同对象。
 
-[SR 正文](ns-sequential-stopping-retention.md) 证明原 Far law 的精确逐次表示：先取原单侧停止，再在其真实 $H_1$ 中取第二次停止，并保留接受权 $V_{H_1}(w)/V$。两项中间分区函数及源方差恰相消。对在第一次记录之后、第二次查询之前选定的非负 $a,b$，
+[SR 正文](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sequential-stopping-retention.md) 证明原 Far law 的精确逐次表示：先取原单侧停止，再在其真实 $H_1$ 中取第二次停止，并保留接受权 $V_{H_1}(w)/V$。两项中间分区函数及源方差恰相消。对在第一次记录之后、第二次查询之前选定的非负 $a,b$，
 
 \[
 E_Q\left[\mathbf1_{\mathrm{Far}}
@@ -165,8 +165,8 @@ P18/P19 的双侧 $\mathcal B_L$ 与 $E_QR_\alpha$ 继续是有效充分接口�
 
 三篇正文均先在有限自由零场图上证明，再依原 NS/P17 的 fixed-source complete-record localization 通过真正自由外盒。在每个固定真实 Gaussian 尺度恢复 $\ell^1$ 源后才取尺度极限。没有先选成功的 remainder，没有把单删图、双删图和原图的 covariance 混为一体。
 
-EJ 的 packing/counting 由协调者与 energy 子任务共同提出和重构，shadow 交换由 energy 与 retention 交叉核查。SR 与 SP 由 retention 推导，协调者和 energy 复核。未参与这些证明推导的 peer-intake 子任务对三篇最终正文提供 [完整非作者审阅](review-p21-stopping-interfaces.md)，各人实际阅读范围及未重新全文审计的 primary 祖先均单独记录。协调者另重新打开 DSS Corollary 1.3 的准确有限模型/混合符号外场范围；其主定理全证明仍按已采用的来源记录继承。
+EJ 的 packing/counting 由协调者与 energy 子任务共同提出和重构，shadow 交换由 energy 与 retention 交叉核查。SR 与 SP 由 retention 推导，协调者和 energy 复核。未参与这些证明推导的 peer-intake 子任务对三篇最终正文提供 [完整非作者审阅](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p21-stopping-interfaces.md)，各人实际阅读范围及未重新全文审计的 primary 祖先均单独记录。协调者另重新打开 DSS Corollary 1.3 的准确有限模型/混合符号外场范围；其主定理全证明仍按已采用的来源记录继承。
 
-[精确有限诊断](../checks/check_single_stop_prediction_budget.py) 从全整数 current 的五类非负边权直接枚举，spin 预测与非负锥优化由有理数 Boltzmann 和及 KKT 条件独立计算。两幅有限图共 193 个原始单对 current records、43 个 parity records、61 个 padding records，涵盖重复源、零源系数、vacuum 环和正偶边；52 个 padding records 有非零的孤立观测贡献。它核对本次新增停止/补全接口，不能证明临界尺度正振幅或替代普遍解析证明。[结果](../checks/single-stop-prediction-budget-exact.json) 保留每项精确分数；非临界的 $J=\log 2$ 不冒充 $\beta_c$。
+[精确有限诊断](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/check_single_stop_prediction_budget.py) 从全整数 current 的五类非负边权直接枚举，spin 预测与非负锥优化由有理数 Boltzmann 和及 KKT 条件独立计算。两幅有限图共 193 个原始单对 current records、43 个 parity records、61 个 padding records，涵盖重复源、零源系数、vacuum 环和正偶边；52 个 padding records 有非零的孤立观测贡献。它核对本次新增停止/补全接口，不能证明临界尺度正振幅或替代普遍解析证明。[结果](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/single-stop-prediction-budget-exact.json) 保留每项精确分数；非临界的 $J=\log 2$ 不冒充 $\beta_c$。
 
-所有历史数学正文、原题、165 个旧 claims、73 个旧 current records、57 个基础来源及旧 supplement 的对象保持原样；本批登记新的有限/条件结论。结构校验只核文件、链接、来源字节、依赖与原题状态，不能代替数学审阅。实际内容 commit、真实父树、外部路径保全和不可变字节读回，只有在成功发布之后才写入 [本批回执](../output/ns-single-stop-continuation-2026-10-08.json)。
+所有历史数学正文、原题、165 个旧 claims、73 个旧 current records、57 个基础来源及旧 supplement 的对象保持原样；本批登记新的有限/条件结论。结构校验只核文件、链接、来源字节、依赖与原题状态，不能代替数学审阅。实际内容 commit、真实父树、外部路径保全和不可变字节读回，只有在成功发布之后才写入 [本批回执](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-single-stop-continuation-2026-10-08.json)。

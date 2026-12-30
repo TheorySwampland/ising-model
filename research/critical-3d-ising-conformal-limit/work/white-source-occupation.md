@@ -194,7 +194,7 @@ The exact one-visit identity and the endpoint marginal now give, for every conti
 
 These limits are uniform in \(H\). The first gives \(\mathbb ET_{H,N}\to1\).
 
-The full-component two-visit bound in [Aizenman–Duminil-Copin, Appendix A.2, Proposition A.3](https://arxiv.org/abs/1912.07973v4), also available in the [archived TeX source](../input/arxiv/1912.07973v4/source/4D_triviality_June_2021_final.tex), has a finite-volume proof and includes repeated labels. After averaging its two Green-chain terms over the positive source endpoints, it yields
+The full-component two-visit bound in [Aizenman–Duminil-Copin, Appendix A.2, Proposition A.3](https://arxiv.org/abs/1912.07973v4), also available in the [archived TeX source](../input/arxiv/1912.07973v4/README.md), has a finite-volume proof and includes repeated labels. After averaging its two Green-chain terms over the positive source endpoints, it yields
 
 \[
 \mathbb Q_{H,N}(u,v\in C)

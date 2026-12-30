@@ -1,6 +1,6 @@
 # P24: a susceptibility-scale raw query horizon
 
-2026-10-08 UTC (2026-10-09 Asia/Shanghai). Unit Ising 3.3.1. Authors: root and `p24_cut`. This is a new synthesis of the frozen P24 [component-clock interface](ns-extinction-component-clock.md) (HR), the published Ising 3.3.3 [complete-component containment](https://github.com/ACACIA0047/ising-model/blob/2f7d2bc576685074d4002ebfeace05434dacd59c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md) (CT), and the existing original component-visit identity. It is a candidate for independent whole-manuscript review. No original O1–O5 obligation is closed.
+2026-10-08 UTC (2026-10-09 Asia/Shanghai). Unit Ising 3.3.1. Authors: root and `p24_cut`. This is a new synthesis of the frozen P24 [component-clock interface](ns-extinction-component-clock.md) (HR), the published Ising 3.3.3 [complete-component containment](https://github.com/TheorySwampland/ising-model/blob/2f7d2bc576685074d4002ebfeace05434dacd59c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md) (CT), and the existing original component-visit identity. It is a candidate for independent whole-manuscript review. No original O1–O5 obligation is closed.
 
 The new bound is for the **number of raw queries**, on the susceptibility scale of the original full Gaussian source. It has two distinct laws. In the extinction-weighted selected-query law, it controls the original prefix through the distinguished query. Under the ordinary unweighted original law, a separate direct argument controls the entire ordinary stop. It does not control the completed ordinary stopping time under the extinction-weighted law, and it does not pay the remaining source-response comparison into terminal capture.
 
@@ -50,7 +50,7 @@ cL^3\Theta_L\le V_L\le CL^3\Theta_L,\quad
 Q^{\rm aug}_{w_L}(z\in C)=\frac{F_L(z)^2}{V_L}.
 \tag{QH5}
 \]
-The first two lines are CT3–CT9 at all real scales. The last identity is the existing same-law complete-component one-visit formula EP3, also recorded with its diagonal in CT14. CT15's separate SQ covariance-deletion estimate is not an input. The complete [CT review](https://github.com/ACACIA0047/ising-model/blob/2f7d2bc576685074d4002ebfeace05434dacd59c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-component-containment-and-reflected-hilbert-tails.md) retains the actual primary MMS/ADC scope behind QH4.
+The first two lines are CT3–CT9 at all real scales. The last identity is the existing same-law complete-component one-visit formula EP3, also recorded with its diagonal in CT14. CT15's separate SQ covariance-deletion estimate is not an input. The complete [CT review](https://github.com/TheorySwampland/ising-model/blob/2f7d2bc576685074d4002ebfeace05434dacd59c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-component-containment-and-reflected-hilbert-tails.md) retains the actual primary MMS/ADC scope behind QH4.
 
 ## 2. Gaussian potential decay and the local occupation account
 

@@ -14,7 +14,7 @@ review_native_initial_cost在该真实冻结后才首次得到这份新证明，
 
 [主稿](../work/quantitative-cross-plane-thin-sections.md)在原始标题之后仅插入一段两LF的采用导航；[审稿](../work/review-quantitative-cross-plane-thin-sections.md)同样仅插入一段两LF导航。其余每个原始字节不变，包括作者冻结时的 pending-review 和审稿冻结时的 orphan/preservation陈述；导航明确这些是历史状态。
 
-完整正向和反向字符串相等已经核对；主稿与审稿所有显示块逐字不变。主稿317→319 LF，审稿153→155 LF。完整原稿与完整审稿的原串保存在 [frozen-manuscripts.json](quantitative-cross-plane-intake/frozen-manuscripts.json)，完整原始metadata与两段精确插入映射保存在 [source-identities.json](quantitative-cross-plane-intake/source-identities.json)。只读hash／字节操作不当作数学证明。
+完整正向和反向字符串相等已经核对；主稿与审稿所有显示块逐字不变。主稿317→319 LF，审稿153→155 LF。完整原稿与完整审稿的原串保存在 [frozen-manuscripts.json](../../../../quantitative-cross-plane-intake/frozen-manuscripts.json)，完整原始metadata与两段精确插入映射保存在 [source-identities.json](../../../../quantitative-cross-plane-intake/source-identities.json)。只读hash／字节操作不当作数学证明。
 
 本批没有增加 QTS 定理的无条件范围：同一SQ kernel、原Gaussian缺陷趋零和非单质量谱仍是正概率结论的假设。COT已有的定性薄截面、NDT已有的定量续接引理和MPC已有的完整微观投影极限不重复申报为本批新 theorem。
 
@@ -45,7 +45,7 @@ NI metadata如实记录了以commit ref请求tree时返回commit-shaped sha的�
 
 ## 当前同步、执行及发布边界
 
-第94批实际提交 **cfadd1ee6f580f22b2f22d2111ae5d0b2a19f99d** 的十二件完整回读和成功非force引用更新已经独立记录。[第94批回执](publication-batch94.json)在本批原样附入其实际orphan **f2cd620047d556e0104cd2149a042d709f568593**，不能误称本批预先发布回执。
+第94批实际提交 **cfadd1ee6f580f22b2f22d2111ae5d0b2a19f99d** 的十二件完整回读和成功非force引用更新已经独立记录。[第94批回执](../../../../publication-batch94.json)在本批原样附入其实际orphan **f2cd620047d556e0104cd2149a042d709f568593**，不能误称本批预先发布回执。
 
 准备快照 **a8597ad04857ea135b394d574afd3aea50d1b4d9** 的真实tree为 **8c95fbc230301b2940266e7524d7fc68fde7cd07**，未截断6,513项。自第94批以来九次提交、115个变化叶子均在其他unit；本unit全部叶子与三个索引的实际blob不变。Root只使用已全量核验的原索引作精确插入，删除插入可恢复其完整原串。最终发布前继续检查最新main和完整树；任何进一步并发内容均保留。
 

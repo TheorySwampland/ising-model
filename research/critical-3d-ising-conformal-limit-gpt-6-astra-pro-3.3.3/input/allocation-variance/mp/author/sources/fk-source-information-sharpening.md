@@ -1,8 +1,8 @@
 # Sharper information bounds for the unforced FK source
 
-Unit: Ising 3.3.6. Author: endpoint-bridge contributor; the root contributor jointly developed the conditional edge-information statement in Section 7. This is new development after completion of the [nonparticipant review of the original current–FK manuscript](../msg/current-fk-completion-review.md). The additional projection argument below was not used as a premise in that review and is submitted separately for nonparticipant review.
+Unit: Ising 3.3.6. Author: endpoint-bridge contributor; the root contributor jointly developed the conditional edge-information statement in Section 7. This is new development after completion of the nonparticipant review of the original current–FK manuscript. The additional projection argument below was not used as a premise in that review and is submitted separately for nonparticipant review.
 
-The proved input is [current-fk-completion.md](current-fk-completion.md), canonical SHA-256 7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5. Its root-authored finite coupling, exact source normalization, actual critical component completion and fixed summable-source passage are retained. Its review SHA-256 is 8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64.
+The proved input is current-fk-completion.md, canonical SHA-256 7e80d21e1cb076158774b3f9e53ec958c41a4996ec57fb82668508a5b0c8eec5. Its root-authored finite coupling, exact source normalization, actual critical component completion and fixed summable-source passage are retained. Its review SHA-256 is 8db585f5980d558452b09cb87a3e4a6ac4044bb3dcd4ee67d4eae4a963b87f64.
 
 ## 1. The original source and the observed record
 
@@ -233,4 +233,4 @@ The input's qualitative current-component completion and summable-source conclus
 
 In particular \(\operatorname{Var}_{\mathcal B}\rho\le1-\delta\) is an absolute ceiling. It does not prove a bound proportional to \(\delta\) for the common allocation fluctuation, transfer geometric lower bounds backwards through the FK augmentation, or establish a positive macroscopic fourth-deficit amplitude. The non-Gaussian conformal-limit target remains open.
 
-The [separate nonparticipant review](../msg/fk-source-information-sharpening-review.md) passed (FI1)–(FI12), independently reconstructing the complete observed-record projection, information constants, critical and summable-source passages, and conditional edge-information chain. The query-bridge reviewer did not participate in the endpoint contributor's strengthening or the root contributor's Section 7 development. No numerical experiment or repeated enumeration was used.
+The [separate nonparticipant review](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/fk-source-information-sharpening-review.md) passed (FI1)–(FI12), independently reconstructing the complete observed-record projection, information constants, critical and summable-source passages, and conditional edge-information chain. The query-bridge reviewer did not participate in the endpoint contributor's strengthening or the root contributor's Section 7 development. No numerical experiment or repeated enumeration was used.

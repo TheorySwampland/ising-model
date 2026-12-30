@@ -4,7 +4,7 @@ Ising 3.3.4；BCO-v1 作者候选；2026-10-12 UTC。唯一新证明作者：/ro
 
 ## 1. 本稿解决的有界问题
 
-[BCR 全文][BCR] 及其[完整独审][BCR-R] 已在原双 prior、实际普通完成与完整物理核中，将根响应归约为触及根边界的两个互异同色外部 augmented 分量的质量；根自项和线性项有消失误差。BCR 明确保留给定未着色外部图后颜色不独立的事实。本稿进一步确定这个条件颜色律，并给同色概率一个可在原选择权重中使用的、带显式割边费用的下界。
+BCR 全文 及其完整独审 已在原双 prior、实际普通完成与完整物理核中，将根响应归约为触及根边界的两个互异同色外部 augmented 分量的质量；根自项和线性项有消失误差。BCR 明确保留给定未着色外部图后颜色不独立的事实。本稿进一步确定这个条件颜色律，并给同色概率一个可在原选择权重中使用的、带显式割边费用的下界。
 
 有限图上，条件颜色律是未着色 augmented 分量商图上的零场反铁磁 Ising 律；这是从既有 CFK 局部自旋／coin 构造作出的直接计算，不是新的 current-to-FK 耦合。翻转一个仅由该图决定的分量并集，给出同色概率的两侧界。临界无限图上只使用有限集的局部翻色恒等式，不写无限图的 Gibbs 归一化分母。随后保持实际 \(Z=jW_E/\lambda_B\)，得到原 pool 响应的一个充分条件及该割边下界证书自身的准确限制。
 
@@ -31,7 +31,7 @@ Ising 3.3.4；BCO-v1 作者候选；2026-10-12 UTC。唯一新证明作者：/ro
 \]
 有限图中的 \(\lambda_B>0\) 是固定比较单位；实际临界应用始终为 \(\lambda_{B,R}=(G*w_R)(0)\)，不与 \(V_R/\sum w_R\) 换名。\(Z,Z_\Lambda\) 在 \(\mathscr K\) 可测。恒等式层面可用 BCR4 已允许的非负、可积、完整根字段可测权重；进入原 pool 的 padding 下界时仍只用 BCR3 的指定 selector 范围。
 
-对固定 \(K\)，\(\mathcal B_H\) 是真实外部双 vacuum 后接原限制物理核的联合 \((q,\Omega)\) 律。其等价局部构造由 [CFK §1、F5–11][CFK] 给出：先取独立 \(\sigma,\tau\sim\mu_H\)，令 \(q=\sigma\tau\)；边在两份自旋都沿该边相同时，以 \(1-e^{-4J}\) 独立打开，否则关闭。区分
+对固定 \(K\)，\(\mathcal B_H\) 是真实外部双 vacuum 后接原限制物理核的联合 \((q,\Omega)\) 律。其等价局部构造由 CFK §1、F5–11 给出：先取独立 \(\sigma,\tau\sim\mu_H\)，令 \(q=\sigma\tau\)；边在两份自旋都沿该边相同时，以 \(1-e^{-4J}\) 独立打开，否则关闭。区分
 \[
  p_1=1-e^{-2J},\qquad
  p_2=1-e^{-4J},\qquad
@@ -192,7 +192,7 @@ Ising 3.3.4；BCO-v1 作者候选；2026-10-12 UTC。唯一新证明作者：/ro
 \]
 这里的 \(p_1=1-e^{-2\beta_c}\) 与 exterior cut 的 \(\ell_{\beta_c}\) 是两项不同的真实费用。
 
-只有对 BCR3 指定且已审可用的 selectors，才再用 [RPF 同 gate padding][RPF] 得
+只有对 BCR3 指定且已审可用的 selectors，才再用 RPF 同 gate padding 得
 \[
  \boxed{\quad
  \mathcal J_R^\Lambda
@@ -320,9 +320,3 @@ BCO5 只在外部有限自由图使用自旋配分函数；原 selected 根的�
 
 这份作者稿还没有独立 verdict。尺度一致的实际 \(\mathcal U_R^\Lambda(t_0)\) 正质量、该路线是否能支付真实 attachment 选择、native conversion、正第四亏损、固定纯幂指数、唯一 full-mesh 非高斯场及完整共形协变仍未解决。对 DGT 没有访问；BFV/WPV 只在已接收 BCR 的旧索引／scope 文字中见到名称，未读取其候选或推导。原题 **OPEN**。
 
-[BCR]: sources/BCR-main.md
-[BCR-R]: sources/BCR-review.md
-[CFK]: sources/CFK-main.md
-[CFK-R]: sources/CFK-review.md
-[RPF]: sources/RPF-main.md
-[RPF-R]: sources/RPF-review.md

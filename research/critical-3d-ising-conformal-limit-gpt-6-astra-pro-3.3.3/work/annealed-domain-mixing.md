@@ -562,7 +562,7 @@ Before taking the infinite-volume limit, both integrands depend on only finitely
 
 ### Fixed local even spin insertions and finite bond defects
 
-The bounded parity insertion needed to transfer (S1) to spin observables is already present in the read-only original unit's [local odd projection note, equations (5)–(6)](https://github.com/ACACIA0047/ising-model/blob/34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md). The pinned blob is \(40cf3fb0a2a7ea00f7eb6ac4f6a7415c2bc98bdd\). Only its elementary insertion identity is used here, with the new even-sector local comparison (S1).
+The bounded parity insertion needed to transfer (S1) to spin observables is already present in the read-only original unit's [local odd projection note, equations (5)–(6)](https://github.com/TheorySwampland/ising-model/blob/34b8d2798df2fc0e76a1961bcbd2bb21b590bdf3/research/critical-3d-ising-conformal-limit/work/local-odd-projection.md). The pinned blob is \(40cf3fb0a2a7ea00f7eb6ac4f6a7415c2bc98bdd\). Only its elementary insertion identity is used here, with the new even-sector local comparison (S1).
 
 For a fixed finite even vertex set \(A\), choose a finite edge set \(F\) with \(\partial F=A\). Such an \(F\) exists by taking symmetric differences of paths pairing the vertices of \(A\). Set \(t_e=\tanh J_e\), \(\eta_e=n_e\bmod2\), and
 

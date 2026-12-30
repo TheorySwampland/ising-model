@@ -3,7 +3,7 @@
 Ising **3.3.8**；Lacia；2026-10-12 UTC。
 
 本记录接续 B18 已验证提交
-[138771bd](https://github.com/ACACIA0047/ising-model/commit/138771bd0623311841c4b16b6e0436b8aa64bab5)。
+[138771bd](https://github.com/TheorySwampland/ising-model/commit/138771bd0623311841c4b16b6e0436b8aa64bab5)。
 本批仅修改本 unit；原题仍为 OPEN。
 
 ## 1. SL 的形成与冻结

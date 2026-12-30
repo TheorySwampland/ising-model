@@ -18,7 +18,7 @@ All three frozen files were read completely from untruncated local displays, and
 | `batch37-single-observation-spectral-budget.source.json` | 16129 | 321 | `86033a73a37e9752b2b9aa98e9994a470af4a1bd38f0e22f3c0561a048b53c7f` | `6c0fda4f64fb63cc99e2c9af04e19d7373af66b3` |
 | `batch37-single-observation-spectral-budget.freeze.json` | 2883 | 66 | `7ed8cfeb3aef97638f10db163607cdaa44668b9700a7de07584760342b4d10d2` | `9ba6d248644fb1c5b4b15592eaa947ad72b3d72f` |
 
-The [review source record](batch37-independent-review-source.json) gives complete identities, actual source ranges and the execution boundary. The mathematical review continuously covers the entire main:
+The review source record gives complete identities, actual source ranges and the execution boundary. The mathematical review continuously covers the entire main:
 
 | Main LF | Scope | Result |
 | --- | --- | --- |

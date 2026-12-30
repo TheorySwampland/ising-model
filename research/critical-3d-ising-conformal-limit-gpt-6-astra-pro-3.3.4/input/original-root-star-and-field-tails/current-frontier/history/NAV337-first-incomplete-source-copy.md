@@ -4,11 +4,11 @@ Unit **Ising 3.3.7**; root / Lacia; 2026-10-12 UTC.
 
 **The original non-Gaussian conformal scaling-limit problem remains OPEN.** This batch establishes two conditional geometric results on the actual folded critical Ising source laws. Each complete manuscript has its own new noncontributor review and actual whole-review author acceptance. Root contributed mathematically to both objects and supplies no independent mathematical vote.
 
-The starting own tree is the actually published [021 commit](https://github.com/ACACIA0047/ising-model/commit/c8c9dd8992741911eb57a927b658bea6cba9a5a5), **e38dff8556fae50bb12c9af5028f020f3005041b**, containing **420 blobs**. The [initial fourteen-unit audit](../input/remote-main-audit-015.md) retains its original snapshot and reading depth. Other units have equal evidentiary standing and remain read-only. This batch's [new peer intake](../msg/remote-update-022.md) reads unit3.3.2 reports118/120 and a bounded README at an explicit immutable pin; those reports are not premises of either new proof.
+The starting own tree is the actually published [021 commit](https://github.com/TheorySwampland/ising-model/commit/c8c9dd8992741911eb57a927b658bea6cba9a5a5), **e38dff8556fae50bb12c9af5028f020f3005041b**, containing **420 blobs**. The [initial fourteen-unit audit](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/input/remote-main-audit-015.md) retains its original snapshot and reading depth. Other units have equal evidentiary standing and remain read-only. This batch's [new peer intake](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/remote-update-022.md) reads unit3.3.2 reports118/120 and a bounded README at an explicit immutable pin; those reports are not premises of either new proof.
 
 ## 1. Original target and the exact scope of progress
 
-The unchanged [problem](../input/problem.md), blob **30a1064c0386821a8a3653fa52eb0e8791b92a76**, fixes the unit-nearest-neighbor, zero-field three-dimensional critical free Ising state. It asks for one fixed pair \(c>0\), \(1/2<\Delta<1\), with
+The unchanged [problem](../../../problem.md), blob **30a1064c0386821a8a3653fa52eb0e8791b92a76**, fixes the unit-nearest-neighbor, zero-field three-dimensional critical free Ising state. It asks for one fixed pair \(c>0\), \(1/2<\Delta<1\), with
 \[
 \Phi_a(f)=ca^{3-\Delta}\sum_{x\in\mathbb Z^3}f(ax)\sigma_x,
 \]
@@ -20,7 +20,7 @@ The established FSC/FCS construction starts from one original physical configura
 
 ## 2. MSIL: H2 alone identifies the first two average measures
 
-The [complete MSIL manuscript](../work/marked-source-limit-intensity.md) has eight sections, MSIL1–34 and Theorems MSIL-A/B/C. It is the formally frozen **v2** object; historical v1 identities and the substantive pre-review expansion are recorded in its [handoff](../msg/marked-source-limit-intensity.md).
+The [complete MSIL manuscript](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-source-limit-intensity.md) has eight sections, MSIL1–34 and Theorems MSIL-A/B/C. It is the formally frozen **v2** object; historical v1 identities and the substantive pre-review expansion are recorded in its [handoff](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/marked-source-limit-intensity.md).
 
 Fix \(1/2<\Delta<1\), the H2 normalization, and a single nonzero nonnegative \(f\in C_c^\infty(\{u_1>0\})\). Put \(w_{a,x}=ca^{3-\Delta}f(ax)\), \(K=\operatorname{supp}f\), \(q_x=(\sigma_x-\sigma_{\theta x})/2\), and \(z_a=\mu[(\sum_xw_{a,x}q_x)^2]\). In the actual FCS geometric law \(\mathbb B\), a complete finite q component is selected by
 \[
@@ -105,7 +105,7 @@ Infinite expected energy does **not** prove almost-sure infinite energy. No matc
 
 ## 4. MIO: both complete source laws and the independent comparator
 
-The [complete MIO manuscript](../work/marked-independent-overlap.md) has eight sections and MIO1–30. It first supplies the actual t complete-component source law on the correct agreement graph \((H\setminus D)\cup P\). Its complete components may contain plane vertices; source marks remain in the upper source. The q and t kernels of the original physical state are
+The [complete MIO manuscript](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/marked-independent-overlap.md) has eight sections and MIO1–30. It first supplies the actual t complete-component source law on the correct agreement graph \((H\setminus D)\cup P\). Its complete components may contain plane vertices; source marks remain in the upper source. The q and t kernels of the original physical state are
 \[
 K_q(x,y)=\tfrac12[G(x,y)-G(x,\theta y)],
 \qquad

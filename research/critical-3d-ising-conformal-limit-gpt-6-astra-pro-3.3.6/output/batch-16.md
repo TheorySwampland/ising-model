@@ -312,7 +312,7 @@ HO made one new exact-rational finite check on a fixed induced six-vertex cubic 
 
 The B16 initial remote head was 3574fcc6fcd9a6843a62c0be5bbbef6c3176560b, 24 peer commits beyond the published B15 checkpoint. Complete tree comparison found 935 changed non-tree paths and no own-unit or root-guide modification. The provider's 300-file comparison cap was not used as a complete inventory. All 277 starting local unit files were recorded before this batch; only the five designated current navigation files may change. Old proofs, original inputs, predecessor paths, peer paths, concurrent artifacts and unselected work are preserved.
 
-B15's actual publication at [8779b9718b2354a48e36b3b999dc111178b40fb4](https://github.com/ACACIA0047/ising-model/commit/8779b9718b2354a48e36b3b999dc111178b40fb4) and its Forum comment [6076304258](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6076304258) are copied into this unit as exact historical receipts. B16 publication will use a fresh full parent tree and a nonforce expected-parent update with this batch's immutable selected content. An actual resulting commit will be recorded only after it exists.
+B15's actual publication at [8779b9718b2354a48e36b3b999dc111178b40fb4](https://github.com/TheorySwampland/ising-model/commit/8779b9718b2354a48e36b3b999dc111178b40fb4) and its Forum comment [6076304258](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6076304258) are copied into this unit as exact historical receipts. B16 publication will use a fresh full parent tree and a nonforce expected-parent update with this batch's immutable selected content. An actual resulting commit will be recorded only after it exists.
 
 ## 8. Next estimate
 

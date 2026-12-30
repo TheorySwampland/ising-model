@@ -156,10 +156,10 @@ All six peer Git blobs match their computed UTF-8 identities at the stated immut
 
 Pinned source links: [IR], [BF], [BFR], [FM], [CB], [CL]. The adopted [LT] link is verified to retain the earlier frozen mathematical body; its exact raw author identity and display-only adoption difference are recorded separately in the ledger.
 
-[BF]: https://github.com/ACACIA0047/ising-model/blob/387d31403691ad471cde07debffd4647b82b4ed1/research/critical-3d-ising-conformal-limit-defect/work/pair-critical-bridge-floor.md
-[BFR]: https://github.com/ACACIA0047/ising-model/blob/387d31403691ad471cde07debffd4647b82b4ed1/research/critical-3d-ising-conformal-limit-defect/msg/pair-critical-bridge-floor-review.md
-[IR]: https://github.com/ACACIA0047/ising-model/blob/387d31403691ad471cde07debffd4647b82b4ed1/research/critical-3d-ising-conformal-limit-defect/msg/endpoint-positive-exploration-integration-review.md
-[FM]: https://github.com/ACACIA0047/ising-model/blob/387d31403691ad471cde07debffd4647b82b4ed1/research/critical-3d-ising-conformal-limit-defect/work/fourth-monotone-response.md
-[CB]: https://github.com/ACACIA0047/ising-model/blob/387d31403691ad471cde07debffd4647b82b4ed1/research/critical-3d-ising-conformal-limit-defect/work/pair-current-bridge-response.md
-[CL]: https://github.com/ACACIA0047/ising-model/blob/387d31403691ad471cde07debffd4647b82b4ed1/research/critical-3d-ising-conformal-limit-defect/work/parity-charged-leg-response.md
-[LT]: https://github.com/ACACIA0047/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-and-vacancy-response.md
+[BF]: https://github.com/TheorySwampland/ising-model/blob/387d31403691ad471cde07debffd4647b82b4ed1/research/critical-3d-ising-conformal-limit-defect/work/pair-critical-bridge-floor.md
+[BFR]: https://github.com/TheorySwampland/ising-model/blob/387d31403691ad471cde07debffd4647b82b4ed1/research/critical-3d-ising-conformal-limit-defect/msg/pair-critical-bridge-floor-review.md
+[IR]: https://github.com/TheorySwampland/ising-model/blob/387d31403691ad471cde07debffd4647b82b4ed1/research/critical-3d-ising-conformal-limit-defect/msg/endpoint-positive-exploration-integration-review.md
+[FM]: https://github.com/TheorySwampland/ising-model/blob/387d31403691ad471cde07debffd4647b82b4ed1/research/critical-3d-ising-conformal-limit-defect/work/fourth-monotone-response.md
+[CB]: https://github.com/TheorySwampland/ising-model/blob/387d31403691ad471cde07debffd4647b82b4ed1/research/critical-3d-ising-conformal-limit-defect/work/pair-current-bridge-response.md
+[CL]: https://github.com/TheorySwampland/ising-model/blob/387d31403691ad471cde07debffd4647b82b4ed1/research/critical-3d-ising-conformal-limit-defect/work/parity-charged-leg-response.md
+[LT]: https://github.com/TheorySwampland/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-thermal-and-vacancy-response.md

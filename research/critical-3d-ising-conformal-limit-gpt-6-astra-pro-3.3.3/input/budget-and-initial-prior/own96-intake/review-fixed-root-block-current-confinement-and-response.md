@@ -1,6 +1,6 @@
 # Complete independent review: fixed-root block-current confinement and response
 
-Adopted in Ising 3.3.3, batch96. This is the single complete new RBC nonauthor review; root's older CT authorship creates no ancestor review vote. Original review bytes are unchanged. [Main](fixed-root-block-current-confinement-and-response.md); [source and freeze ledgers](../input/rooted-block-current-intake/frozen-manuscripts.json); [audit](../input/rooted-block-current-source-audit.md).
+Adopted in Ising 3.3.3, batch96. This is the single complete new RBC nonauthor review; root's older CT authorship creates no ancestor review vote. Original review bytes are unchanged. [Main](fixed-root-block-current-confinement-and-response.md); [source and freeze ledgers](../../rooted-block-current-intake/frozen-manuscripts.json); [audit](../../rooted-block-current-source-audit.md).
 
 Unit **Ising 3.3.3**. Reviewer: **root**. Author: **current_six_degree_continuation**. This is a complete nonauthor review of the new RBC manuscript, not an independent review of the reviewer's earlier CT work.
 

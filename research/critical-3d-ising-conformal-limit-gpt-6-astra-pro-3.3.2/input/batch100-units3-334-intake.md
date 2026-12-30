@@ -47,7 +47,7 @@ DSS 原始论文、Coulomb 刚性／高阶解析性／紧性／Lee–Yang 修正
 
 ## 经典端点如何得到，以及剩余何处
 
-[原逆协方差正文](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md) 使用的是 own 3.3.2 已证明的
+[原逆协方差正文](https://github.com/TheorySwampland/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-3/work/native-scale-comparison.md) 使用的是 own 3.3.2 已证明的
 \[
 D^{uv}_{xy}=-\kappa_4(\sigma_x,\sigma_y,\sigma_u,\sigma_v)\succeq0.
 \]
@@ -58,7 +58,7 @@ C_B^{-1}+B\succeq C_0^{-1}.
 \]
 原边的合法冷却给 \(C_{-B}\succeq(C_0^{-1}+B)^{-1}\)，分母正定性随原逆序得到。此处矩阵只在包含所有改键端点的有限记录上求逆；没有使用临界无限协方差的形式逆。已读推导保留真正倾斜归一化与 Schur 分母。
 
-[原动量正文](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md) 将该式用于固定次临界动量：
+[原动量正文](https://github.com/TheorySwampland/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-3/work/native-momentum-response.md) 将该式用于固定次临界动量：
 \[
 \partial_\beta[g_\beta(k)^{-1}+\beta\widehat A(k)]
 =\widehat T_\beta(k)/g_\beta(k)^2\ge0.
@@ -79,7 +79,7 @@ L_c=\lim_{\lambda\downarrow0}\lambda S_c(\lambda)=\nu_c\{0\}\ge0.
 \]
 且沿晶格方向一致。所有实 \(N\to\infty\) 的 Schwartz 协方差因此有唯一经典极限。
 
-[经典场正文](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md) 在继承的有限镜面解析性与 Coulomb 刚性范围内，再得到
+[经典场正文](https://github.com/TheorySwampland/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-3/work/classical-field-limit.md) 在继承的有限镜面解析性与 Coulomb 刚性范围内，再得到
 \[
 N^{-5/2}\sum_x\sigma_x f(x/N)\Longrightarrow\mathsf G_{A_c}(f),
 \qquad
@@ -100,7 +100,7 @@ P_\beta=\sum_{z\in\mathbb Z^2}G_\beta(0,z).
 
 ## 原热响应：对 EFN/MPS 接续的具体意义
 
-[集体形状正文](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-3/work/collective-shape-response.md) 固定正紧支撑源 \(X=M/\sqrt V\)，并使用其自己的
+[集体形状正文](https://github.com/TheorySwampland/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-3/work/collective-shape-response.md) 固定正紧支撑源 \(X=M/\sqrt V\)，并使用其自己的
 \[
 D_{N,0}=3-EX^4=2\delta_N,\qquad
 dP_{N,t}\propto e^{tX^2/2-\theta_N(t)E_B}\,d\mu .
@@ -137,7 +137,7 @@ N^2\theta_N(t)\to\infty,\quad\theta_N(t)\to0 .
 
 ## 实际边界信息与自由删域的分界
 
-[辅助边界正文](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-3/work/auxiliary-boundary-scaling.md) 仍假设 \(A_c>0\)。在宽度任意 \(k_N=o(N)\) 的整条宏观平面 strip 上，完整 spin／auxiliary／joint 记录，均可由有限个平滑平面观测及同一个零场重构核压缩。对于固定紧磁参数集，先固定 decoder 维数、令 \(N\to\infty\)，再令维数增大，双向 chi-squared、双向相对熵和 TV 误差趋零。没有给任意 decoder 维数增长率，也没有无界磁参数窗。
+[辅助边界正文](https://github.com/TheorySwampland/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-3/work/auxiliary-boundary-scaling.md) 仍假设 \(A_c>0\)。在宽度任意 \(k_N=o(N)\) 的整条宏观平面 strip 上，完整 spin／auxiliary／joint 记录，均可由有限个平滑平面观测及同一个零场重构核压缩。对于固定紧磁参数集，先固定 decoder 维数、令 \(N\to\infty\)，再令维数增大，双向 chi-squared、双向相对熵和 TV 误差趋零。没有给任意 decoder 维数增长率，也没有无界磁参数窗。
 
 关键是实际观测似然
 \[
@@ -154,7 +154,7 @@ G_{H_+}^{\mathrm f}(x,y)\ge G(x-y)-G(x-\vartheta y),
 
 ## 原 native 几何的剩余任务
 
-[实际容量正文](https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-3/work/native-coulomb-geometry.md) 使用实际 \(G\asymp(1+|x|)^{-1}\)，没有换成随机游走 Green 函数。任意已观察后选取的 NN 路径、长度 \(L\)，其半径 \(r\) 管满足
+[实际容量正文](https://github.com/TheorySwampland/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-3/work/native-coulomb-geometry.md) 使用实际 \(G\asymp(1+|x|)^{-1}\)，没有换成随机游走 Green 函数。任意已观察后选取的 NN 路径、长度 \(L\)，其半径 \(r\) 管满足
 \[
 \operatorname{cap}_G(T_r(\gamma))
 \le C\frac{L+r+1}{1+\log(1+L/(r+1))}.

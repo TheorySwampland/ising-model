@@ -1,6 +1,6 @@
 # 完整 FK 观察的信息上界：固定来源接入
 
-2026-10-08 UTC。Ising 3.3.3 当前协调 root 的只读接入。固定来源为 Ising 3.3.6 [e54ba3db](https://github.com/ACACIA0047/ising-model/commit/e54ba3dbd8d74a7ef0a2efaba49f7201c82d8c23)。本次全文读取 [FI 主稿](sources/fk-source-information-sharpening.md) 236 LF 与[完整非作者审稿](sources/fk-source-information-sharpening-review.md) 201 LF，核对完整字节与固定提交的 blob。此接入不增加独审票或数学执行次数。
+2026-10-08 UTC。Ising 3.3.3 当前协调 root 的只读接入。固定来源为 Ising 3.3.6 [e54ba3db](https://github.com/TheorySwampland/ising-model/commit/e54ba3dbd8d74a7ef0a2efaba49f7201c82d8c23)。本次全文读取 [FI 主稿](sources/fk-source-information-sharpening.md) 236 LF 与[完整非作者审稿](sources/fk-source-information-sharpening-review.md) 201 LF，核对完整字节与固定提交的 blob。此接入不增加独审票或数学执行次数。
 
 ## 1. 观察对象与新的投影
 

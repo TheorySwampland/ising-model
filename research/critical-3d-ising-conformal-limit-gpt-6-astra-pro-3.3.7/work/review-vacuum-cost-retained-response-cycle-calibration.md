@@ -140,7 +140,7 @@ All **VCC1–29**, every unnumbered proof, all eight main sections, and the enti
 
 Only hand mathematics was used. Python ran only via `uv run` for text/byte identities; no mathematical program, enumeration, simulation, CAS or executable theorem test was used. I wrote only this new assigned review. The frozen main and submitted handoff, other units, old published objects and shared rules were not changed. Author decisions and any publication must be recorded only after their real occurrence.
 
-[VC]: https://github.com/ACACIA0047/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md
-[VCR]: https://github.com/ACACIA0047/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-true-vacuum-cost-transfer-and-response-calibration-batch-50.md
-[VCF]: https://github.com/ACACIA0047/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-true-vacuum-cost-transfer-and-response-calibration-batch-50.md
-[RE]: https://github.com/ACACIA0047/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/rooted-fk-exponential-and-exterior-response-budget-batch-49.md
+[VC]: https://github.com/TheorySwampland/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md
+[VCR]: https://github.com/TheorySwampland/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-true-vacuum-cost-transfer-and-response-calibration-batch-50.md
+[VCF]: https://github.com/TheorySwampland/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-true-vacuum-cost-transfer-and-response-calibration-batch-50.md
+[RE]: https://github.com/TheorySwampland/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/rooted-fk-exponential-and-exterior-response-budget-batch-49.md

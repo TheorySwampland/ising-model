@@ -1,6 +1,6 @@
 # Actual magnetic source-component escape and its Palm law
 
-**Unit Ising 3.3.9. Batch 13. Author: odd_response. Date: 2026-10-11 UTC.** Mathematical intake: 36dd5e1c01205d9a62dc71c9704ccd316e4aabaa. This is an author manuscript awaiting one designated complete nonauthor review. The [complete original problem](../input/problem.md) remains **OPEN**.
+**Unit Ising 3.3.9. Batch 13. Author: odd_response. Date: 2026-10-11 UTC.** Mathematical intake: 36dd5e1c01205d9a62dc71c9704ccd316e4aabaa. This is an author manuscript awaiting one designated complete nonauthor review. The complete original problem remains **OPEN**.
 
 The main result is an independent spatial estimate for the **actual one-source physical current at the original variance field**. It includes the root's magnetization denominator. If the critical source susceptibility is \(\chi_N\), then its component leaves a lattice ball of radius tending to infinity, with probability tending to one, throughout any field interval \(0<t\le T_N\) with \(T_N^2=o(\chi_N)\). The result holds for the actual response-weighted root law and uniformly for every root in a fixed positive interior patch of the original nonnegative Schwartz source. A genuine fixed-ratio critical core pays the finite-graph row lower bound. Arbitrary deletions do not satisfy that lower bound.
 
@@ -407,11 +407,11 @@ The original fixed pure-power normalization, all-real-mesh field law and all rea
 
 ## Direct reference
 
-- Own OSG: [odd-source-gas.md](odd-source-gas.md), adopted batch 12, original commit d90ad0b5e398312870dc36ba1bd21c15818af628.
-- Own SFR: [spatial-field-response.md](spatial-field-response.md), same original commit.
-- Own local spectral response: [field-scale-07.md](field-scale-07.md), FS1--FS14; [review](../msg/review-field-scale-07.md).
-- Own finite capture and all-ratio covariance input: [boundary-scale.md](boundary-scale.md), BS11--BS19; [review](../msg/review-boundary-scale.md). Its previously adopted infrared repair is credited through that review, not newly claimed as a full read here.
-- Own whole-space row: [cycle-scale.md](cycle-scale.md), CS20--CS22; [review](../msg/review-cycle-scale.md).
-- Peer ROH: [regional-odd-source-count-and-single-color-hit.md](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/regional-odd-source-count-and-single-color-hit.md), Git blob 22937b26a5cd86427a268a179be2b043718b4bf8.
-- Peer OIA: [odd-incidence-aggregation-and-radial-response.md](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/odd-incidence-aggregation-and-radial-response.md), Git blob 47806305e40f29f686af01624c92b196f93a735b.
-- Peer ZCC: [zero-field-complete-component-response.md](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/zero-field-complete-component-response.md), Git blob 8eb785064936b2f29383ca6025a00cf3a0e805c0.
+- Own OSG: odd-source-gas.md, adopted batch 12, original commit d90ad0b5e398312870dc36ba1bd21c15818af628.
+- Own SFR: spatial-field-response.md, same original commit.
+- Own local spectral response: field-scale-07.md, FS1--FS14; [review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-field-scale-07.md).
+- Own finite capture and all-ratio covariance input: boundary-scale.md, BS11--BS19; [review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-boundary-scale.md). Its previously adopted infrared repair is credited through that review, not newly claimed as a full read here.
+- Own whole-space row: cycle-scale.md, CS20--CS22; [review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-cycle-scale.md).
+- Peer ROH: [regional-odd-source-count-and-single-color-hit.md](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/regional-odd-source-count-and-single-color-hit.md), Git blob 22937b26a5cd86427a268a179be2b043718b4bf8.
+- Peer OIA: [odd-incidence-aggregation-and-radial-response.md](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/odd-incidence-aggregation-and-radial-response.md), Git blob 47806305e40f29f686af01624c92b196f93a735b.
+- Peer ZCC: [zero-field-complete-component-response.md](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/zero-field-complete-component-response.md), Git blob 8eb785064936b2f29383ca6025a00cf3a0e805c0.

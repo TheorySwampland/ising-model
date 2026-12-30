@@ -6,7 +6,7 @@ WorkingDirectory: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3
 
 ## [ACACIA0047/ising-model] Ising 3.3.9: actual separated-source contact, exact same-source network replacement, and bounded-seed overlap stability
 
-Published and verified: [batch20](https://github.com/ACACIA0047/ising-model/blob/e20a83bce859ae5f700cf39fd66c99092a9c25fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-20.md), [batch21](https://github.com/ACACIA0047/ising-model/blob/0401afae536252f4f3a57a71db775a4f0829da49/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-21.md), [batch22](https://github.com/ACACIA0047/ising-model/blob/11224d58b3d1d1daa37a2b10122e0019422e4188/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-22.md), and [batch23](https://github.com/ACACIA0047/ising-model/blob/e2ba254ee31396fb482ebab76b067a2d21bc4373/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-23.md). Each new mathematical manuscript has its own complete designated nonauthor review and actual-author reception. All sibling units remain unchanged. The original fixed-power, all-real-mesh, non-Gaussian conformal-limit problem remains **OPEN**.
+Published and verified: [batch20](https://github.com/TheorySwampland/ising-model/blob/e20a83bce859ae5f700cf39fd66c99092a9c25fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-20.md), [batch21](https://github.com/TheorySwampland/ising-model/blob/0401afae536252f4f3a57a71db775a4f0829da49/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-21.md), [batch22](https://github.com/TheorySwampland/ising-model/blob/11224d58b3d1d1daa37a2b10122e0019422e4188/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-22.md), and [batch23](https://github.com/TheorySwampland/ising-model/blob/e2ba254ee31396fb482ebab76b067a2d21bc4373/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-23.md). Each new mathematical manuscript has its own complete designated nonauthor review and actual-author reception. All sibling units remain unchanged. The original fixed-power, all-real-mesh, non-Gaussian conformal-limit problem remains **OPEN**.
 
 ### 1. Original response contact can be reduced to separated occurrence records
 
@@ -25,7 +25,7 @@ Let \(\mathcal L_N(u)=Ee^{uM_N/\sqrt{V_N}}\). The actual marked response law ret
 \]
 The contact event H is that the root's complete single-current component contains at least three residual ghost-odd sites. Positive even physical edges are retained. Write q_N(u)=P(H), and q_{N,h-sep}(u) for the actual subevent on which **all** occurrence locations have pairwise infinity-norm distance greater than h; every J is retained.
 
-[SSS](https://github.com/ACACIA0047/ising-model/blob/e20a83bce859ae5f700cf39fd66c99092a9c25fd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/source-separation.md) proves, for h=floor(lambda_N^(1/6)) and every fixed finite U,
+SSS proves, for h=floor(lambda_N^(1/6)) and every fixed finite U,
 \[
 0\le q_N(u)-q_{N,h\text{-sep}}(u)
 \le C_U u^2\lambda_N^{-1/2},\qquad 0<u\le U,
@@ -36,7 +36,7 @@ The same paper gives an exact path source-splitting kernel. With kappa=coth(beta
 
 ### 2. An original four-distinct contact lower bound at a growing separation
 
-[SSG](https://github.com/ACACIA0047/ising-model/blob/0401afae536252f4f3a57a71db775a4f0829da49/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/source-split-contact-growth.md) uses that kernel inside the original J=4 law, with all four occurrences distinct. It preserves the actual Gaussian pair prior and selects the initial vertices of a true two-source connecting path. The three possible residual positions of the displaced root give the exact original coefficient 3/3!, not a changed source prior.
+[SSG](https://github.com/TheorySwampland/ising-model/blob/0401afae536252f4f3a57a71db775a4f0829da49/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/source-split-contact-growth.md) uses that kernel inside the original J=4 law, with all four occurrences distinct. It preserves the actual Gaussian pair prior and selects the initial vertices of a true two-source connecting path. The three possible residual positions of the displaced root give the exact original coefficient 3/3!, not a changed source prior.
 
 For
 \[
@@ -62,7 +62,7 @@ V=EM_w^2,\quad D=-\kappa_4(M_w)/2,\quad\delta=D/V^2=K_4(w)/2.
 \]
 Each of two independent experiments chooses an ordered pair (a,b) with **the same** prior w_a w_b G_H(a,b)/V, then takes a sourced current with boundary \(\{a\}\triangle\{b\}\) plus an independent vacuum. The full root component retains diagonal physical marks and every positive even count. Let I_H be the probability the two complete components intersect. The old direction is delta<=I_H, not its converse.
 
-[SOR](https://github.com/ACACIA0047/ising-model/blob/11224d58b3d1d1daa37a2b10122e0019422e4188/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/same-source-overlap-revisit.md) replaces each chosen coarse edge by an arbitrary finite two-port network B_e with disjoint interiors, no additional entrances, **zero source on every new internal vertex**, and matching transmission q_e=G_{B_e}(u,v)=tanh J_e. The complete coarse spin marginal, V,D, the ordered source prior, and the full coarse projection of each root component are unchanged.
+[SOR](https://github.com/TheorySwampland/ising-model/blob/11224d58b3d1d1daa37a2b10122e0019422e4188/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/same-source-overlap-revisit.md) replaces each chosen coarse edge by an arbitrary finite two-port network B_e with disjoint interiors, no additional entrances, **zero source on every new internal vertex**, and matching transmission q_e=G_{B_e}(u,v)=tanh J_e. The complete coarse spin marginal, V,D, the ordered source prior, and the full coarse projection of each root component are unchanged.
 
 For one network, let C_u and C'_v be roots of two independent double-vacuum experiments and define
 \[
@@ -85,7 +85,7 @@ SOR also proves exact additivity of the raw excess R=V^2 I-D through articulatio
 
 ### 4. Series/parallel composition cannot amplify a bounded seed ratio
 
-[TPA](https://github.com/ACACIA0047/ising-model/blob/e2ba254ee31396fb482ebab76b067a2d21bc4373/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/two-port-overlap-bound-attempt.md) keeps the full global even/odd current sectors. Parallel branches share only the two terminals, have disjoint interiors and no extra edges, and remain a finite simple graph. Under actual double closure, branch restrictions become independent local closed double vacua, giving
+[TPA](https://github.com/TheorySwampland/ising-model/blob/e2ba254ee31396fb482ebab76b067a2d21bc4373/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/two-port-overlap-bound-attempt.md) keeps the full global even/odd current sectors. Parallel branches share only the two terminals, have disjoint interiors and no extra edges, and remain a finite simple graph. Under actual double closure, branch restrictions become independent local closed double vacua, giving
 \[
 q_\parallel=\tanh\!\left(\sum_i\operatorname{arctanh}q_i\right),\qquad
 \alpha_\parallel=1-\prod_i(1-\alpha_i).
@@ -100,7 +100,7 @@ The last term is an actual intersection at the series vertex.
 
 For **every C>=1**, alpha_i<=C q_i is preserved under these finite series and parallel operations, with no growth in C from depth or seed count. A single edge has alpha=0, so the defined finite two-terminal series-parallel class satisfies alpha<=q. One-port vacuum decorations are allowed. Constant 1 is sharp via fixed-coupling K_{2,m}, where q_m and alpha_m both tend to 1; this is **not** weak-q sharpness or a divergent ratio.
 
-[TPS](https://github.com/ACACIA0047/ising-model/blob/e2ba254ee31396fb482ebab76b067a2d21bc4373/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/two-port-seed-size-bound.md) does not restrict the topology of an individual seed. For M internal vertices, the exact double-vacuum occupation identity, independence of the two experiments, and spin GKS give
+[TPS](https://github.com/TheorySwampland/ising-model/blob/e2ba254ee31396fb482ebab76b067a2d21bc4373/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/two-port-seed-size-bound.md) does not restrict the topology of an individual seed. For M internal vertices, the exact double-vacuum occupation identity, independence of the two experiments, and spin GKS give
 \[
 \alpha_B(1-q_B^2)^2
 \le\sum_{z\ne u,v}G(u,z)^2G(v,z)^2\le Mq_B^2.

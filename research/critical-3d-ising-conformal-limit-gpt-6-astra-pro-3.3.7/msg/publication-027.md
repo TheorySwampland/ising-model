@@ -4,7 +4,7 @@
 
 ## 1. 实际提交与回读
 
-- Commit：[cdda740df212046617c96eff379bfea1b2a38a99](https://github.com/ACACIA0047/ising-model/commit/cdda740df212046617c96eff379bfea1b2a38a99)。
+- Commit：[cdda740df212046617c96eff379bfea1b2a38a99](https://github.com/TheorySwampland/ising-model/commit/cdda740df212046617c96eff379bfea1b2a38a99)。
 - 实际 committer date：2026-10-12T20:42:30Z；北京时间2026-10-13 04:42:30。
 - 唯一 parent：9a6b5c08e6a90e8144c29bc3f806f0af009c55d1；该 parent 的 .3.8 batch43 消息仅作 metadata，未在此宣称读其正文。
 - Root tree：c54e056dc28bb9e945ce4e77f927cd75dbb0f09b。

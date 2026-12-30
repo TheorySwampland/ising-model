@@ -8,7 +8,7 @@ Unit：**Ising 3.3.8**。形成者：**Lacia / root**。2026-10-12 UTC。
 Owner 于北京时间 2026-10-12 10:11:26 续接。仅按仓库已发布内容接续；不假定旧会话未提交内容仍在。
 第十三批数学提交为 `0f8ace0e664aa5fcf6bf42a5e83f1f3c744fe222`，完整回读后的回执提交为 `7a276a339091868c85669915d3cac791dc50d80d`。
 本批初始固定远端为
-[`63a39a234d604e289221b6c7de66893e6e23f8b2`](https://github.com/ACACIA0047/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2)，
+[`63a39a234d604e289221b6c7de66893e6e23f8b2`](https://github.com/TheorySwampland/ising-model/tree/63a39a234d604e289221b6c7de66893e6e23f8b2)，
 root tree `ef81c7e4920e739dc398b034775ff62b3e6e2c19`。
 
 root 已完整读此版本的根 `AGENTS.md`，并完整读本 unit 的 `ENTRY.md`、`input/problem.md`、`input/README.md`。

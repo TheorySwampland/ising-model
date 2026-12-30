@@ -2,7 +2,7 @@
 
 ## 题面
 
-[完整题面](problem.md)是本 unit 的研究对象与完成标准，逐字复制自前序 Defect unit 的 `research/critical-3d-ising-conformal-limit-defect/input/problem.md`，来源提交 [`11f4cb0`](https://github.com/ACACIA0047/ising-model/commit/11f4cb071a9f4fc96087f31676fd34b64c152979)。题面内保留原始 Atlas 地址和固定版本。初始方向由 [ENTRY.md](../ENTRY.md)规定，不改变题面的模型或量词。
+[完整题面](problem.md)是本 unit 的研究对象与完成标准，逐字复制自前序 Defect unit 的 `research/critical-3d-ising-conformal-limit-defect/input/problem.md`，来源提交 [`11f4cb0`](https://github.com/TheorySwampland/ising-model/commit/11f4cb071a9f4fc96087f31676fd34b64c152979)。题面内保留原始 Atlas 地址和固定版本。初始方向由 [ENTRY.md](../ENTRY.md)规定，不改变题面的模型或量词。
 
 ## 独立探索起点
 

@@ -40,7 +40,7 @@ Unit 2 的准确目录是 `research/critical-3d-ising-conformal-limit-2/`，区�
 
 ### 3.1 真实 posterior 的正比例控制已经成立
 
-来源：[Unit 2 的 8f erasure 正文](https://github.com/ACACIA0047/ising-model/blob/8f1c8991fef2bbb57c8de0a54c35ba5771723568/research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md)，blob `d1e40c252d13799ff195ee4cc7b4b3605e201708`；review blob `bfc3983b36f57c13284ab5d98d9182a5d635d7e5`。其旧 (1)–(16) 在 240 原样保留。
+来源：[Unit 2 的 8f erasure 正文](https://github.com/TheorySwampland/ising-model/blob/8f1c8991fef2bbb57c8de0a54c35ba5771723568/research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md)，blob `d1e40c252d13799ff195ee4cc7b4b3605e201708`；review blob `bfc3983b36f57c13284ab5d98d9182a5d635d7e5`。其旧 (1)–(16) 在 240 原样保留。
 
 对非负体源 \(U\)、有限平面集合 \(\Pi\) 和均匀独立概率 \(p\)，设 \(F_z=E(U\sigma_z)\)、\(A_U=\sum_\Pi F_z^2\)、\(\kappa_\Pi=\max_z\sum_{v\ne z}G(z,v)\)。真实预测解释方差、对应 clearing 和修正分别为 \(\overline P_U,\overline H_U,\overline S_U\)，有
 
@@ -63,7 +63,7 @@ Unit 2 的准确目录是 `research/critical-3d-ising-conformal-limit-2/`，区�
 
 ### 3.2 两种直接 original-source 传递仍被排除
 
-[8f clearing 正文](https://github.com/ACACIA0047/ising-model/blob/8f1c8991fef2bbb57c8de0a54c35ba5771723568/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md)，blob `73624e6caee7c389581f01465b7cc80b629e201b`，新增 (17)–(30) 经完整审核：
+[8f clearing 正文](https://github.com/TheorySwampland/ising-model/blob/8f1c8991fef2bbb57c8de0a54c35ba5771723568/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md)，blob `73624e6caee7c389581f01465b7cc80b629e201b`，新增 (17)–(30) 经完整审核：
 
 * 若每一步在给定完整历史和独立保留标记 seed 后，仍必须具有真实原源 \(Q_w\) 条件法则，则在 \(m_R\delta_R\to0\) 的确定查询预算内，覆盖固定比例标记的概率趋零。关键是补足为确定长度的完整查询序列后，它与保留的 seed 独立；这一点不是任意 coupling 都有的性质。
 * 对 cross-source 总组件，contact-size bias 或“命中独立稀疏标记”的条件化仍使原源损失平均至多 \(C\delta_R\)，后一界对所有正标记强度一致。证明用联合 loss/contact 上界及同一外盒尾上的固定接触分位数；没有交换仅点态成立的强度极限。
@@ -72,7 +72,7 @@ Unit 2 的准确目录是 `research/critical-3d-ising-conformal-limit-2/`，区�
 
 ### 3.3 retained-cover 逐项常数失败，全局补偿仍可能成立
 
-[8f retained-cover 正文](https://github.com/ACACIA0047/ising-model/blob/8f1c8991fef2bbb57c8de0a54c35ba5771723568/research/critical-3d-ising-conformal-limit-2/msg/retained-cover-growth.md)，blob `cd477d2c2d086f8e88d25ea2d458739b6aa86c3b`，给出固定正耦合、最大度三、连通、处处正源且原缺陷任意小的有限树族，排除所有普适逐项上界 \(\Lambda_U\le C B_{4,w}(U)\)。
+[8f retained-cover 正文](https://github.com/TheorySwampland/ising-model/blob/8f1c8991fef2bbb57c8de0a54c35ba5771723568/research/critical-3d-ising-conformal-limit-2/msg/retained-cover-growth.md)，blob `cd477d2c2d086f8e88d25ea2d458739b6aa86c3b`，给出固定正耦合、最大度三、连通、处处正源且原缺陷任意小的有限树族，排除所有普适逐项上界 \(\Lambda_U\le C B_{4,w}(U)\)。
 
 二叉树的 exact cover ratio 满足 \(r_h=(r_{h-1}/4+3/2)^2\)、\(r_h-r_{h-1}\ge2\)；单边接入完整图带来精确保留的因子 \(3/4\)。多个拷贝经长茎接到一条骨架后，根自旋趋于独立，原 \(\delta\to1/m\)；最后才对固定图加入小正源。
 
@@ -80,7 +80,7 @@ Unit 2 的准确目录是 `research/critical-3d-ising-conformal-limit-2/`，区�
 
 ## 4. 240 的三项真实新进展
 
-固定 [240 的 Unit 2 目录](https://github.com/ACACIA0047/ising-model/tree/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg)；正文与 review 的六个 blob、全部字节元数据见来源清单。
+固定 [240 的 Unit 2 目录](https://github.com/TheorySwampland/ising-model/tree/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg)；正文与 review 的六个 blob、全部字节元数据见来源清单。
 
 ### 4.1 清理过程的平方变差预算
 

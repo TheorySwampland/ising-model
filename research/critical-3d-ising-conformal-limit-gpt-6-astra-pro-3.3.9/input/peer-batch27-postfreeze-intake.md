@@ -16,7 +16,7 @@ Ising 3.3.9；读者 /root/overlap_subdivision_review；2026-10-12 UTC。严格�
 
 ## 2. 固定远端版本、14 个 unit 与 shared 身份
 
-本轮在 2026-10-12 14:47:56 UTC 实际钉住 main 为 [ec5fbe1dff6a21604f1692ddc777d31847ff8c7b](https://github.com/ACACIA0047/ising-model/commit/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b)，提交时间为 14:44:38Z。基准使用上一份已完成 intake 的精确 [daffe5c864d86f952614a616d006c610fd778533](https://github.com/ACACIA0047/ising-model/commit/daffe5c864d86f952614a616d006c610fd778533)，没有将“daffe5c/d7”合并成一个未固定基准。
+本轮在 2026-10-12 14:47:56 UTC 实际钉住 main 为 [ec5fbe1dff6a21604f1692ddc777d31847ff8c7b](https://github.com/TheorySwampland/ising-model/commit/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b)，提交时间为 14:44:38Z。基准使用上一份已完成 intake 的精确 [daffe5c864d86f952614a616d006c610fd778533](https://github.com/TheorySwampland/ising-model/commit/daffe5c864d86f952614a616d006c610fd778533)，没有将“daffe5c/d7”合并成一个未固定基准。
 
 compare 返回 ahead 11、behind 0、total commits 11，merge base 等于基准；返回的文件列表恰为 300 项，因此完整变更路径总数保持未知。初次大 compare 显示被截断，后以完整紧凑字段重显恢复元数据；300 项不被当作全树 path audit。以下身份依据 root/research 和 14 个 unit 的实际直接 tree GET，均 untruncated；旧树元数据在原 batch26 精确缓存上复用。
 
@@ -260,18 +260,18 @@ LM/MB 的全 Gaussian 标记先验可在 \(N=\sqrt2R\) 后与上述 Gaussian 模
 
 ## 不可变来源链接
 
-[LQP]: https://github.com/ACACIA0047/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-lq-selection-and-whole-pool-prediction.md
-[LQP-report]: https://github.com/ACACIA0047/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-original-lq-selection-and-whole-pool-prediction-2026-10-12.md
-[LQP-index]: https://github.com/ACACIA0047/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-lq-selection-and-whole-pool-prediction/index.md
-[LQP-review]: https://github.com/ACACIA0047/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-lq-selection-and-whole-pool-prediction.md
-[LQP-coverage]: https://github.com/ACACIA0047/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-lq-selection-and-whole-pool-prediction/review/formula-and-request-coverage.md
-[LQP-scope]: https://github.com/ACACIA0047/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-lq-selection-and-whole-pool-prediction/review/reviewer-source-scope.md
-[LQP-acceptance]: https://github.com/ACACIA0047/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-lq-selection-and-whole-pool-prediction/acceptance/author-response.md
-[LM]: https://github.com/ACACIA0047/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-insertion-leaf-contribution-batch-31.md
-[LM-report]: https://github.com/ACACIA0047/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-31.md
-[LM-review]: https://github.com/ACACIA0047/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-source-insertion-leaf-contribution-batch-31.md
-[LM-formation]: https://github.com/ACACIA0047/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-source-insertion-leaf-contribution-batch-31.md
-[MB]: https://github.com/ACACIA0047/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/mesoscopic-history-buffer-batch-32.md
-[MB-report]: https://github.com/ACACIA0047/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-32.md
-[MB-review]: https://github.com/ACACIA0047/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-mesoscopic-history-buffer-batch-32.md
-[MB-formation]: https://github.com/ACACIA0047/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-mesoscopic-history-buffer-batch-32.md
+[LQP]: https://github.com/TheorySwampland/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/original-lq-selection-and-whole-pool-prediction.md
+[LQP-report]: https://github.com/TheorySwampland/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-original-lq-selection-and-whole-pool-prediction-2026-10-12.md
+[LQP-index]: https://github.com/TheorySwampland/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-lq-selection-and-whole-pool-prediction/index.md
+[LQP-review]: https://github.com/TheorySwampland/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-original-lq-selection-and-whole-pool-prediction.md
+[LQP-coverage]: https://github.com/TheorySwampland/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-lq-selection-and-whole-pool-prediction/review/formula-and-request-coverage.md
+[LQP-scope]: https://github.com/TheorySwampland/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-lq-selection-and-whole-pool-prediction/review/reviewer-source-scope.md
+[LQP-acceptance]: https://github.com/TheorySwampland/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/original-lq-selection-and-whole-pool-prediction/acceptance/author-response.md
+[LM]: https://github.com/TheorySwampland/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/source-insertion-leaf-contribution-batch-31.md
+[LM-report]: https://github.com/TheorySwampland/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-31.md
+[LM-review]: https://github.com/TheorySwampland/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-source-insertion-leaf-contribution-batch-31.md
+[LM-formation]: https://github.com/TheorySwampland/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-source-insertion-leaf-contribution-batch-31.md
+[MB]: https://github.com/TheorySwampland/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/mesoscopic-history-buffer-batch-32.md
+[MB-report]: https://github.com/TheorySwampland/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-32.md
+[MB-review]: https://github.com/TheorySwampland/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-mesoscopic-history-buffer-batch-32.md
+[MB-formation]: https://github.com/TheorySwampland/ising-model/blob/ec5fbe1dff6a21604f1692ddc777d31847ff8c7b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-mesoscopic-history-buffer-batch-32.md

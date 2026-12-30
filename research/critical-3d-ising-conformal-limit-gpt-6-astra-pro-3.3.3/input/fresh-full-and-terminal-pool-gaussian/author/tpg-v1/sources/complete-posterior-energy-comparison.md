@@ -1,6 +1,6 @@
 # Complete posterior-energy comparison for sparse erasures and matched Gaussian channels
 
-Adopted in Ising 3.3.3, batch 43, with the [complete review](review-complete-posterior-energy-comparison.md) and [coordinating audit](review-gaussian-channel-likelihood-chain.md). The [GLM companion](gaussian-likelihood-moment-budget.md) strengthens the original SQ error and supplies likelihood moments. The exact v1/v2/v3 and reviews are preserved in the [frozen archive](../input/gaussian-channel/frozen-manuscripts.json); the EG proof below is unchanged.
+Adopted in Ising 3.3.3, batch 43, with the complete review and [coordinating audit](../../../../../work/review-gaussian-channel-likelihood-chain.md). The GLM companion strengthens the original SQ error and supplies likelihood moments. The exact v1/v2/v3 and reviews are preserved in the [frozen archive](../../../../gaussian-channel/frozen-manuscripts.json); the EG proof below is unchanged.
 
 2026-10-08 UTC. Ising 3.3.3. Native/reflection author. This manuscript was first preserved in three complete messages during a filesystem outage, then written after service returned. It is a finite ferromagnetic prediction theorem followed by actual-lattice calibrations. It does not assume a Gaussian spin prior or a degree-tail theorem.
 

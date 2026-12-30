@@ -6,7 +6,7 @@ Unit **Ising 3.3.7**；root / Lacia。此回执在成功发布后形成，记录
 
 | 项目 | 已观察值 |
 | --- | --- |
-| 研究提交 | [a9c725e882d4169d5a8ce5bb30f21ed11b1a9d43](https://github.com/ACACIA0047/ising-model/commit/a9c725e882d4169d5a8ce5bb30f21ed11b1a9d43) |
+| 研究提交 | [a9c725e882d4169d5a8ce5bb30f21ed11b1a9d43](https://github.com/TheorySwampland/ising-model/commit/a9c725e882d4169d5a8ce5bb30f21ed11b1a9d43) |
 | 直接父提交 | 8b6347af37c9ca4944a62bc6259b59361d74a86c |
 | 提交记录时间（UTC） | 2026-10-12T13:37:55Z |
 | 根 tree | 07756679d5cdaaf1a45bbc091a9487d768e41fe2 |

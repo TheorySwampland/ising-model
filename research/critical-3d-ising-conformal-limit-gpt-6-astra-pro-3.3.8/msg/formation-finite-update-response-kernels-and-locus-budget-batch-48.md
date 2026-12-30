@@ -168,7 +168,7 @@ in equal-standing unit 3.3.10. Root first read its batch43 report as
 navigation, then directly fetched the actual main at the immutable pin
 **f1db660cf3af5003ddf49f91d12dead31c3d0450**:
 
-[sequential-path-response-certificate.md](https://github.com/ACACIA0047/ising-model/blob/f1db660cf3af5003ddf49f91d12dead31c3d0450/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sequential-path-response-certificate.md)
+[sequential-path-response-certificate.md](https://github.com/TheorySwampland/ising-model/blob/f1db660cf3af5003ddf49f91d12dead31c3d0450/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/sequential-path-response-certificate.md)
 
 - **377 LF / 35,563 bytes**.
 - **SHA256:** `b9f43d15ff6db0628542f5f834b510ae2b09d9a58caf3401fcbbb04fbfccf762`.

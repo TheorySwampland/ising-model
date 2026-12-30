@@ -199,7 +199,7 @@ The same shell argument from the innermost shell onwards proves
 \]
 
 Multiplication by \(\rho^{-1}=(1+|u|^2)^2\) identifies \(\mathcal H_s\) with \(H^{-s}\); it maps continuously into the strong dual \(\mathcal S'\). Uniform Hilbert second moments are not by themselves tightness in the same Hilbert norm. If tightness is needed, use instead the compact inclusion into
-\(\{T:(1+|u|^2)^{-3}T\in H^{-s-1}\}\). In unweighted coordinates this is multiplication by \((1+|u|^2)^{-1}\) from \(H^{-s}\) to \(H^{-s-1}\); local Rellich compactness handles cutoffs, and decay of the multiplier and its derivatives handles the tails in operator norm. This is also the explicit compactness argument in [Ising 3.3.8, cell-gaussianization.md, Section 7](https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-gaussianization.md), whose full statement and proof were read. Its separate cell-replacement theorem is not an input to JB4.
+\(\{T:(1+|u|^2)^{-3}T\in H^{-s-1}\}\). In unweighted coordinates this is multiplication by \((1+|u|^2)^{-1}\) from \(H^{-s}\) to \(H^{-s-1}\); local Rellich compactness handles cutoffs, and decay of the multiplier and its derivatives handles the tails in operator norm. This is also the explicit compactness argument in [Ising 3.3.8, cell-gaussianization.md, Section 7](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-gaussianization.md), whose full statement and proof were read. Its separate cell-replacement theorem is not an input to JB4.
 
 ## 6. Signed Schwartz moments and entire magnetic functions
 

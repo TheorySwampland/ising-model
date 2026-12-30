@@ -1,6 +1,6 @@
 # Fixed-target localization for one current IIC with a vacuum
 
-Written 2026-10-07, unit **Ising 3.3.1**. Research checkpoint: [`fe57bfc53363cba0fb62087e1971d67d8dead930`](https://github.com/ACACIA0047/ising-model/commit/fe57bfc53363cba0fb62087e1971d67d8dead930). The original non-Gaussian conformal scaling-limit problem remains open.
+Written 2026-10-07, unit **Ising 3.3.1**. Research checkpoint: [`fe57bfc53363cba0fb62087e1971d67d8dead930`](https://github.com/TheorySwampland/ising-model/commit/fe57bfc53363cba0fb62087e1971d67d8dead930). The original non-Gaussian conformal scaling-limit problem remains open.
 
 For the prescribed three-dimensional critical free Ising state, a local switching comparison proves the global fixed-target identity for **one original current IIC plus an independent sourceless current**. The proof requires no assumed two-point power law. It also gives localization uniform in the finite remote partner, convergence of every fixed finite list of global membership indicators, and an optional inverse-radius return bound from this unit's existing reflected-current theorem. The finite one-visit identity and the reflection mechanism are inherited. No bibliographic priority claim is made.
 

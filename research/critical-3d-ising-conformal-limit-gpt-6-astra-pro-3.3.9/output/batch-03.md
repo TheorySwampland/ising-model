@@ -1,6 +1,6 @@
 # Ising 3.3.9 — 第三批：独立边界尺度与磁场净响应
 
-研究日期：2026-10-09，Asia/Shanghai。完整题面仍以 [ENTRY](../ENTRY.md)、[problem](../input/problem.md) 和 [输入说明](../input/README.md) 为准；本批再次完整阅读三者，没有修改输入。前一批实际提交为 [`ba59411d601c3120156ef91ee3411b3d60b1880c`](https://github.com/ACACIA0047/ising-model/commit/ba59411d601c3120156ef91ee3411b3d60b1880c)。
+研究日期：2026-10-09，Asia/Shanghai。完整题面仍以 [ENTRY](../ENTRY.md)、[problem](../input/problem.md) 和 [输入说明](../input/README.md) 为准；本批再次完整阅读三者，没有修改输入。前一批实际提交为 [`ba59411d601c3120156ef91ee3411b3d60b1880c`](https://github.com/TheorySwampland/ising-model/commit/ba59411d601c3120156ef91ee3411b3d60b1880c)。
 
 ## 1. 本批结论与原问题的距离
 
@@ -192,7 +192,7 @@ Y_{N,R}=\Gamma_N^{-1}\sum_{x\in\Lambda_R}\sigma_x^{\mathrm f}\delta_{x/N}.
 
 共同着色按固定正包络 \(a_x=\rho(x/N)1_{\Lambda_{\lfloor R/2\rfloor}}\) 的小簇质量选最大者，因此同时适用于所有满足 \(|b_x|\le a_x\) 的复源。取 \(b_x=a_xe^{-i\xi x/N}\)，同一耦合才能合法用于 Fourier 积分。远处 dyadic 壳的规范 \(L^2\) 大小至多为 \(C2^{-3j/2}\)，使两边边缘尾部都可独立控制。固定 \(N,R\) 后才取有限外图极限，得到指定原态的共同场耦合。
 
-这个加权 Hilbert 范数有统一二阶矩；紧性是在增加空间衰减与一个负 Sobolev 阶数后的较弱空间中得到。相关紧嵌入明确注明来自 Ising 3.3.8 的 [cell-gaussianization.md 第 7 节](https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-gaussianization.md)，并在本批独立重构。其其他条件 Gaussianization 结论没有作为 (B3.6) 的前提。
+这个加权 Hilbert 范数有统一二阶矩；紧性是在增加空间衰减与一个负 Sobolev 阶数后的较弱空间中得到。相关紧嵌入明确注明来自 Ising 3.3.8 的 [cell-gaussianization.md 第 7 节](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cell-gaussianization.md)，并在本批独立重构。其其他条件 Gaussianization 结论没有作为 (B3.6) 的前提。
 
 所有固定实 Schwartz 探针 \(f_1,\ldots,f_k\) 的混合矩差为 \(O_{f_1,\ldots,f_k}(\sqrt{N/R})\)。证明使用 GKS 的偶单项式非负性，将有符号源矩控制在绝对源矩之下，再用 Lee–Yang 系数界；没有对实生成函数的大小关系反复求导。联合复生成函数在每个固定紧多圆盘上也以相同速率逼近，Cauchy 公式继而控制每个固定阶导数。
 
@@ -237,7 +237,7 @@ V-\operatorname{Var}_hM=B_1(h)+A_{\mathrm{alt}}(h),
 =E_Q\left[\left(\frac{L_{H\setminus K}(h)}{L_H(h)}\right)^2\right]
 \]
 
-明确采用并独立重构了 Ising 3.3.4 [ghost-critical-geometry.md 的 GG8](https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md)。没有把这条已存在的公式重新标为本 unit 首创。规范场 \(h=t/\sqrt V\) 下的小场展开给出
+明确采用并独立重构了 Ising 3.3.4 [ghost-critical-geometry.md 的 GG8](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/ghost-critical-geometry.md)。没有把这条已存在的公式重新标为本 unit 首创。规范场 \(h=t/\sqrt V\) 下的小场展开给出
 
 \[
 E_Q\frac{V-V_{H\setminus K}}{V}=\frac{K_4}{2},

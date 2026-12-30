@@ -98,14 +98,14 @@ BFV 作者形成时 BCR/FNC pending、WPV 作者稿 zero-review 等历史文字�
 
 Root 后到提供 7ff512d8cf5a69fa91b8282a1420848d311578e8 及 peer 3.3.3 even-overlap／peer 3.3.6 batch26 文件名称，只作为后续导航。本记录冻结范围不采用该 cut 的正文、来源账或证明；如接续读取，另立严格后置摄取。本批新增独立票0，新证明0，原目标 **OPEN**。
 
-[CFK]: https://github.com/ACACIA0047/ising-model/blob/69c71f2f5087ef28f44d57ad1076c1857f3cda98/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md
-[CFK-R]: https://github.com/ACACIA0047/ising-model/blob/69c71f2f5087ef28f44d57ad1076c1857f3cda98/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-fk-completion-review.md
-[RPF]: https://github.com/ACACIA0047/ising-model/blob/69c71f2f5087ef28f44d57ad1076c1857f3cda98/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-fusion-and-parity-measurable-irm-pool-response.md
-[RPF-R]: https://github.com/ACACIA0047/ising-model/blob/69c71f2f5087ef28f44d57ad1076c1857f3cda98/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-root-fusion-and-parity-measurable-irm-pool-response.md
-[BCR]: https://github.com/ACACIA0047/ising-model/blob/69c71f2f5087ef28f44d57ad1076c1857f3cda98/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md
-[BCR-R]: https://github.com/ACACIA0047/ising-model/blob/69c71f2f5087ef28f44d57ad1076c1857f3cda98/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-boundary-cluster-pairs-in-the-actual-root-response.md
-[FNC]: https://github.com/ACACIA0047/ising-model/blob/69c71f2f5087ef28f44d57ad1076c1857f3cda98/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/first-current-fk-completion-and-native-variance-comparison.md
-[FNC-R]: https://github.com/ACACIA0047/ising-model/blob/69c71f2f5087ef28f44d57ad1076c1857f3cda98/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-first-current-fk-completion-and-native-variance-comparison.md
+[CFK]: https://github.com/TheorySwampland/ising-model/blob/69c71f2f5087ef28f44d57ad1076c1857f3cda98/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md
+[CFK-R]: https://github.com/TheorySwampland/ising-model/blob/69c71f2f5087ef28f44d57ad1076c1857f3cda98/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/current-fk-completion-review.md
+[RPF]: https://github.com/TheorySwampland/ising-model/blob/69c71f2f5087ef28f44d57ad1076c1857f3cda98/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-fusion-and-parity-measurable-irm-pool-response.md
+[RPF-R]: https://github.com/TheorySwampland/ising-model/blob/69c71f2f5087ef28f44d57ad1076c1857f3cda98/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-root-fusion-and-parity-measurable-irm-pool-response.md
+[BCR]: https://github.com/TheorySwampland/ising-model/blob/69c71f2f5087ef28f44d57ad1076c1857f3cda98/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md
+[BCR-R]: https://github.com/TheorySwampland/ising-model/blob/69c71f2f5087ef28f44d57ad1076c1857f3cda98/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-boundary-cluster-pairs-in-the-actual-root-response.md
+[FNC]: https://github.com/TheorySwampland/ising-model/blob/69c71f2f5087ef28f44d57ad1076c1857f3cda98/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/first-current-fk-completion-and-native-variance-comparison.md
+[FNC-R]: https://github.com/TheorySwampland/ising-model/blob/69c71f2f5087ef28f44d57ad1076c1857f3cda98/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-first-current-fk-completion-and-native-variance-comparison.md
 [BFV]: sources/boundary-fragments-and-the-original-colored-fk-variance-budget.md
 [BFV-R]: sources/review-boundary-fragments-and-the-original-colored-fk-variance-budget.md
 [WPV]: sources/whole-pool-response-and-colored-fk-variance.md

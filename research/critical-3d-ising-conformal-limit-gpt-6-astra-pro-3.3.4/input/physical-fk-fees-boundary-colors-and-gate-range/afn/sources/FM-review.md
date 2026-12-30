@@ -3,7 +3,7 @@
 Reviewer: **/root**, Ising 3.3.2, batch 104, 2026-10-12 UTC.
 
 **Accepted at the stated scope, with no remaining mandatory correction.**
-The full [canonical manuscript](physical-fk-source-mass-separation.md),
+The full [canonical manuscript](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/physical-fk-source-mass-separation.md),
 FM1–FM29, every passage to infinite volume and full Gaussian sources, and
 the source/limitation section were read. Its SHA256 is
 `282fae9d7fc898458afc7af975b749fb6f3075e5059483e76e4dfa5c17292a3a`,

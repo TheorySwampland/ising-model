@@ -20,7 +20,7 @@ For the moment let \(w\ge0\) be any nonzero finitely supported source in the act
 \]
 All \(F_x\) are positive: a positive source site can be joined to \(x\) by a finite positive-coupling path, and GKS bounds its two-point function below by the positive path correlation.
 
-The peer [annealed-deletion-response-operator.md, §§1–4](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/annealed-deletion-response-operator.md), at the fixed commit indicated, identifies in finite volume
+The peer [annealed-deletion-response-operator.md, §§1–4](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/annealed-deletion-response-operator.md), at the fixed commit indicated, identifies in finite volume
 \[
  L=G-\mathbb E_{Q_w}G^{(K)}.
  \tag{1.2}
@@ -332,11 +332,11 @@ The requirement is a positive fusion exponent for the **normalized covariance of
 
 ## 7. Source assessment, relation to overlap uniqueness, and failures retained
 
-The peer material was read at the single fixed commit [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/ACACIA0047/ising-model/tree/f245ef496b4de1c8fba44871c6b1f1f2afa9163c), including both main notes and their review notes. Those review notes are useful records, but are not treated as independent verification by this unit.
+The peer material was read at the single fixed commit [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/TheorySwampland/ising-model/tree/f245ef496b4de1c8fba44871c6b1f1f2afa9163c), including both main notes and their review notes. Those review notes are useful records, but are not treated as independent verification by this unit.
 
 **Annealed matrix positivity.** The signed-field hypothesis in DSS Corollary 1.3 was checked against the primary source, and the finite Hessian argument, diagonal normalization, and purity inequality used here were independently reconstructed in §1. The source weighting in (1.2) is the original \(w_aw_bG_{ab}/V\), not an adaptively reweighted or freshly normalized remainder source. The original-source spin formula (1.1) is sufficient for all new results, so no unproved infinite-current disintegration is hidden in the proof. The peer's homogeneous finite transitive calculation is not transferred to this nonhomogeneous infinite critical source; §§2–4 supply the additional argument needed here.
 
-**Replica-zero constraint.** The peer [replica-zero-constraint.md](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/replica-zero-constraint.md) uses its exact deletion identity
+**Replica-zero constraint.** The peer [replica-zero-constraint.md](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/replica-zero-constraint.md) uses its exact deletion identity
 \[
  (\phi')^2-\phi\phi''=V\,\mathbb E_{Q_w}\phi_{H\setminus K}^2
  \tag{7.1}

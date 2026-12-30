@@ -4,7 +4,7 @@ Unit: Ising 3.3.6. Date: 2026-10-09, Asia/Shanghai. This batch closes a targeted
 
 ## Exact tree source
 
-The [path manuscript](../work/query-even-mode.md) uses the original finite free-tree spin law, an independent replica, and a nonnegative source including every repeated source label. For two independent ordered source pairs with the original two-point weights, let \(P,Q\) be their tree paths. At homogeneous \(t=\tanh J\), with \(p=(1+t^2)/2\),
+The [path manuscript](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-even-mode.md) uses the original finite free-tree spin law, an independent replica, and a nonnegative source including every repeated source label. For two independent ordered source pairs with the original two-point weights, let \(P,Q\) be their tree paths. At homogeneous \(t=\tanh J\), with \(p=(1+t^2)/2\),
 \[
 \delta=\mathbb E_{\pi\otimes\pi}t^{2\,\mathrm{dist}(P,Q)},\qquad
 \operatorname{Var}(m)=
@@ -26,7 +26,7 @@ At the same fixed coupling, the long-tree ratio tends to \(108509/26973\approx4.
 
 ## Complete moment threshold
 
-The [threshold appendix](../work/tree-threshold-appendix.md) solves both binary phases and their meeting point. With \(s=t^2\), the moment threshold is \(s_c=1/(2\sqrt2)\). The fixed-coupling long-tree ratio increases strictly below \(s_c\), decreases strictly above it, and has maximum
+The [threshold appendix](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/tree-threshold-appendix.md) solves both binary phases and their meeting point. With \(s=t^2\), the moment threshold is \(s_c=1/(2\sqrt2)\). The fixed-coupling long-tree ratio increases strictly below \(s_c\), decreases strictly above it, and has maximum
 \[
 R_*=\frac{32\sqrt2-33}{3}=4.0849446653\ldots .
 \]
@@ -48,7 +48,7 @@ It decreases strictly with \(b\) and tends to one. Increasing regular branching 
 
 ## Verification and boundary
 
-The [path review](../msg/query-even-mode-review.md) and [threshold review](../msg/tree-threshold-appendix-review.md) were written by a member who did not develop either manuscript. The threshold's second developmental derivation is credited as development, with no double counting as an independent review.
+The [path review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/query-even-mode-review.md) and [threshold review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/tree-threshold-appendix-review.md) were written by a member who did not develop either manuscript. The threshold's second developmental derivation is credited as development, with no double counting as an independent review.
 
 The dedicated checks preserve exact integer and rational certificates, direct physical enumeration on small trees, the large finite depth-six certificate, closed auxiliary formulas, both internal geometric resonances, exact polynomial cancellations, a positive Bernstein derivative certificate, critical constants in \(\mathbb Q(\sqrt2)\), and the general-branching identity. Numerical depth traces are labeled exploratory. The reviewer reconstructed the relevant proofs and independently converted the positivity certificate; the development scans were not redundantly rerun.
 

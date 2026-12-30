@@ -392,5 +392,5 @@ The actual sources used are:
 
 Exact identities and actor-specific read ranges are in [the formation handoff](../msg/finite-rung-compensation.md), including the earlier bounded CWC intake. The external FK/Ising facts used here are the same ES, FKG/GKS and finite-volume comparison facts employed in those sources; the new proof is written out at its needed scope. No mathematical program, new remote publication, or change to another unit is part of this manuscript. The original all-real-mesh, fixed-amplitude, non-Gaussian full conformal scaling-limit goal, including its original covariance and full symmetry requirements, remains **OPEN**.
 
-[cwc]: https://github.com/ACACIA0047/ising-model/blob/9a4e2c1e9d89a3194ba2450f6162b97d5cd85e26/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-wiring-cavity-bound.md
-[gr]: https://github.com/ACACIA0047/ising-model/blob/9a6b5c08e6a90e8144c29bc3f806f0af009c55d1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md
+[cwc]: https://github.com/TheorySwampland/ising-model/blob/9a4e2c1e9d89a3194ba2450f6162b97d5cd85e26/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-wiring-cavity-bound.md
+[gr]: https://github.com/TheorySwampland/ising-model/blob/9a6b5c08e6a90e8144c29bc3f806f0af009c55d1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md

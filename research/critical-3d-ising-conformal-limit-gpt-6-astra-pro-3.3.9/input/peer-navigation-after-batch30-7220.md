@@ -39,11 +39,11 @@
 
 | Unit / 固定-ref README | Source Git blob | 全文 Bytes / LF / CR | 本人实际阅读范围 | 当前摘要的主要行 |
 |---|---|---|---|---|
-| [3.3.2 README](https://github.com/ACACIA0047/ising-model/blob/7220bf3cedfac6e52659bc33f41284e209591866/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/README.md) | `efeaa3886c01c5f950a50c7a31672e9e3168ae1c` | 356076 / 2928 / 0 | 1-80 | 5–15 |
-| [3.3.4 README](https://github.com/ACACIA0047/ising-model/blob/7220bf3cedfac6e52659bc33f41284e209591866/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/README.md) | `1673337917c76c5e496b3a1928ffd4274b32a8b2` | 106033 / 752 / 0 | 1-60 | 10–16 |
-| [3.3.5 README](https://github.com/ACACIA0047/ising-model/blob/7220bf3cedfac6e52659bc33f41284e209591866/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/README.md) | `45599439ad7ab29baec61ce33c00ee9e32817bef` | 82038 / 479 / 0 | 1-60 | 7–14 |
-| [3.3.6 README](https://github.com/ACACIA0047/ising-model/blob/7220bf3cedfac6e52659bc33f41284e209591866/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/README.md) | `879b6229eaa599a8dd57937b38dd7f36b8d3e76f` | 69149 / 320 / 0 | 1-60 | 9–19 |
-| [3.3.7 README](https://github.com/ACACIA0047/ising-model/blob/7220bf3cedfac6e52659bc33f41284e209591866/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/README.md) | `6a7fadb970131c0fdf52d07715db0a2d4fa1b4a8` | 107917 / 522 / 0 | 1-60 | 7–17 |
+| [3.3.2 README](https://github.com/TheorySwampland/ising-model/blob/7220bf3cedfac6e52659bc33f41284e209591866/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/README.md) | `efeaa3886c01c5f950a50c7a31672e9e3168ae1c` | 356076 / 2928 / 0 | 1-80 | 5–15 |
+| [3.3.4 README](https://github.com/TheorySwampland/ising-model/blob/7220bf3cedfac6e52659bc33f41284e209591866/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/README.md) | `1673337917c76c5e496b3a1928ffd4274b32a8b2` | 106033 / 752 / 0 | 1-60 | 10–16 |
+| [3.3.5 README](https://github.com/TheorySwampland/ising-model/blob/7220bf3cedfac6e52659bc33f41284e209591866/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/README.md) | `45599439ad7ab29baec61ce33c00ee9e32817bef` | 82038 / 479 / 0 | 1-60 | 7–14 |
+| [3.3.6 README](https://github.com/TheorySwampland/ising-model/blob/7220bf3cedfac6e52659bc33f41284e209591866/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/README.md) | `879b6229eaa599a8dd57937b38dd7f36b8d3e76f` | 69149 / 320 / 0 | 1-60 | 9–19 |
+| [3.3.7 README](https://github.com/TheorySwampland/ising-model/blob/7220bf3cedfac6e52659bc33f41284e209591866/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/README.md) | `6a7fadb970131c0fdf52d07715db0a2d4fa1b4a8` | 107917 / 522 / 0 | 1-60 | 7–17 |
 
 3.3.2 的首次组合返回在包装输出中截断，随后从保存的同一返回完整重呈1–80；3.3.7组合显示的第35行另从同一返回完整补呈。其余返回完整。五个有界前缀均与其精确完整blob对应前缀一致；未用计数或摘要冒充剩余历史的阅读。
 

@@ -4,7 +4,7 @@
 
 ## 1. 原始目标没有换题
 
-[原始问题](../input/problem.md)要求从实际三维临界、零外场、最近邻、无限自由 Ising 模型出发，找到一个固定 \(c>0\) 和一个纯幂指数 \(1/2<\Delta_\sigma<1\)，使完整随机 tempered field 沿所有实数 mesh 收敛，而非只取子列。还要求所有实 Schwartz 测试函数的混合矩收敛、非高斯性、规定的 OS 性质及 clustering、离对角光滑相关函数、归一化的两点函数，以及全部适用 Möbius 变换，包括特殊共形变换下的协变；或给出针对这一确切联合命题的严格否定。
+原始问题要求从实际三维临界、零外场、最近邻、无限自由 Ising 模型出发，找到一个固定 \(c>0\) 和一个纯幂指数 \(1/2<\Delta_\sigma<1\)，使完整随机 tempered field 沿所有实数 mesh 收敛，而非只取子列。还要求所有实 Schwartz 测试函数的混合矩收敛、非高斯性、规定的 OS 性质及 clustering、离对角光滑相关函数、归一化的两点函数，以及全部适用 Möbius 变换，包括特殊共形变换下的协变；或给出针对这一确切联合命题的严格否定。
 
 这个原始问题仍然 **OPEN**。本批没有证明固定正非高斯幅度、同一个纯幂归一化或全实 mesh 的唯一完整极限。
 
@@ -86,7 +86,7 @@ QTS 的有限参数比较是
 
 [完整来源采用核查](../input/fourth-clock-thermal-input/fourth-clock-thermal-source-premise-audit.md)由 review_native_initial_cost 完成。它完整读取十三份既有证明／审稿，另对两份旧 JSON 仅核身份；这些是准确区分的范围，不额外增加祖先独审票。
 
-既有 defect unit 的 [clock 证明](https://github.com/ACACIA0047/ising-model/blob/cfadd1ee6f580f22b2f22d2111ae5d0b2a19f99d/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md)式(16)，以及旧3.3.1 [FC1 的准确采用](https://github.com/ACACIA0047/ising-model/blob/cfadd1ee6f580f22b2f22d2111ae5d0b2a19f99d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fourth-clock-registry-scope-revised.md)，已对任意有限零场成对模型和所有重复标签证明
+既有 defect unit 的 [clock 证明](https://github.com/TheorySwampland/ising-model/blob/cfadd1ee6f580f22b2f22d2111ae5d0b2a19f99d/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md)式(16)，以及旧3.3.1 [FC1 的准确采用](https://github.com/TheorySwampland/ising-model/blob/cfadd1ee6f580f22b2f22d2111ae5d0b2a19f99d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fourth-clock-registry-scope-revised.md)，已对任意有限零场成对模型和所有重复标签证明
 \[
  0\le J\le J'\quad\Longrightarrow\quad U_{4,J'}\le U_{4,J}\le0.
 \]
@@ -114,7 +114,7 @@ QTS 的有限参数比较是
 
 最新3.3.6第11批报告仍以森林 M4 支付这些初始常数。本批对该报告仅阅读目录和第249–275行；并未新审其森林证明或其他新稿。这里指明更一般的既有 clock 来源，不改写其冻结历史，也不把其严格森林分类、桥公式或其他新结果算到本 unit 名下。
 
-发布前又完整核读3.3.1 [QL主稿](https://github.com/ACACIA0047/ising-model/blob/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-allocation-source-tensor.md)全部290 LF，并读其[独审](https://github.com/ACACIA0047/ising-model/blob/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p26-source-capacity-information.md)第1–85行的完整QL部分。QL早已由同一clock输入、TD及CH取得上述2304A／2496A；同期本unit的[MG报告](continuation-matching-and-growth-2026-10-08.md)亦明确保留这项归属。本批Clock–TD包是既有结果的来源接入与交叉复核，既不首报clock定理，也不首报这些初始常数。此前冻结核查包的原字节不回写；此为后冻结发现的来源补记。
+发布前又完整核读3.3.1 [QL主稿](https://github.com/TheorySwampland/ising-model/blob/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-allocation-source-tensor.md)全部290 LF，并读其[独审](https://github.com/TheorySwampland/ising-model/blob/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p26-source-capacity-information.md)第1–85行的完整QL部分。QL早已由同一clock输入、TD及CH取得上述2304A／2496A；同期本unit的[MG报告](../../../../../output/continuation-matching-and-growth-2026-10-08.md)亦明确保留这项归属。本批Clock–TD包是既有结果的来源接入与交叉复核，既不首报clock定理，也不首报这些初始常数。此前冻结核查包的原字节不回写；此为后冻结发现的来源补记。
 
 ## 5. 证明、来源和角色
 
@@ -127,7 +127,7 @@ QTS 的有限参数比较是
 | Clock–TD 输入核查 | 已有 theorem 的跨 unit premise adoption | 不新称 clock 定理；S6 与 CH14 依赖保持 |
 | 第94批真实回执 | 原 orphan 全文原样附入 | 已完成发布与回读的记录，不预测本批发布 |
 
-[完整冻结原串](../input/quantitative-cross-plane-intake/frozen-manuscripts.json)、[来源及精确采用映射](../input/quantitative-cross-plane-intake/source-identities.json)和[采用审计](../input/quantitative-cross-plane-source-audit.md)保存全部信息。主稿和审稿各只加入两行导航；原始字节、29个完整显示和全部证明不改。
+[完整冻结原串](../../../../quantitative-cross-plane-intake/frozen-manuscripts.json)、[来源及精确采用映射](../../../../quantitative-cross-plane-intake/source-identities.json)和[采用审计](../input/quantitative-cross-plane-source-audit.md)保存全部信息。主稿和审稿各只加入两行导航；原始字节、29个完整显示和全部证明不改。
 
 ## 6. 同期进展与本批边界
 
@@ -141,7 +141,7 @@ QTS 的有限参数比较是
 
 ## 7. 发布、验证与继续研究
 
-本批只写 Ising3.3.3 前缀下的新文件和三个索引的精确插入，其他文件保持不变。[第94批实际回执](../input/publication-batch94.json)原样保留；它记录第94批确已成功，不是本批的预先回执。[本批清单](../input/quantitative-cross-plane-manifest.json)固定候选全体内容和身份，实际 commit、唯一父、完整 tree 与实际变更全文回读在发布后单独记录。
+本批只写 Ising3.3.3 前缀下的新文件和三个索引的精确插入，其他文件保持不变。[第94批实际回执](../../../../publication-batch94.json)原样保留；它记录第94批确已成功，不是本批的预先回执。[本批清单](../../../../quantitative-cross-plane-manifest.json)固定候选全体内容和身份，实际 commit、唯一父、完整 tree 与实际变更全文回读在发布后单独记录。
 
 没有执行新的数学枚举、模拟、数值临界拟合或数学 checker。身份验证只用于确认审过的文本就是提交的文本，不作为定理证明。论坛 README、相关 main 和最新回复已经读取；本报告准备时没有新增论坛消息。任何后续交流都将重新同步 main，并只以实际发表的固定提交为依据。
 

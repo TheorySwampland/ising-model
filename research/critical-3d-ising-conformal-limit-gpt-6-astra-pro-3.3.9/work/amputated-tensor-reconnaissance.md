@@ -25,7 +25,7 @@ Shlosman's original mixed-cumulant sign theorem states
 \]
 Reference: S. B. Shlosman, *Signs of the Ising model Ursell functions*, Communications in Mathematical Physics 102(4), 679–686 (1986). This is the all-mixed sign statement recalled in equation (6) of [Camia–Jiang–Newman, arXiv:2207.12247v2](https://arxiv.org/html/2207.12247v2) and in [Borgnia–Chung–Shapiro, Appendix A](https://arxiv.org/html/2609.25348v1#A1). It is stronger than a single-probe Lee–Yang sign rule. The 1986 proof was not re-audited here.
 
-CJN additionally asserts coupling monotonicity of signed even Ursell functions in its Theorem 1. My first progress message described that published statement without the necessary source qualification. After root's correction I read the complete base [cumulant-monotonicity audit](https://github.com/ACACIA0047/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit/work/cumulant-monotonicity-audit.md), Git blob 91cb708419e5b4b7b8a2ce66a79022783cfa0ce6, and directly read the entire relevant primary Appendix A.
+CJN additionally asserts coupling monotonicity of signed even Ursell functions in its Theorem 1. My first progress message described that published statement without the necessary source qualification. After root's correction I read the complete base [cumulant-monotonicity audit](https://github.com/TheorySwampland/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit/work/cumulant-monotonicity-audit.md), Git blob 91cb708419e5b4b7b8a2ce66a79022783cfa0ce6, and directly read the entire relevant primary Appendix A.
 
 The CJN proof uses a constrained current-partition sign assertion that fails at \(k=2\): the constrained sum is \(+1\), although its predicted sign is nonpositive. The corresponding unconstrained sum is \(-2\). This invalidates that auxiliary assertion, without disproving the final monotonicity theorem. I therefore do not import coupling monotonicity as a verified tool. No new result in this note or the published cube certificate uses it.
 
@@ -82,7 +82,7 @@ This is not yet a general leaf-attachment induction for the distinct-source tens
 
 ## Existing degree-three diagnostic and targeted search
 
-I directly read the base [cactus manuscript, equations (19)–(28)](https://github.com/ACACIA0047/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit/work/cactus-zero-response.md), Git blob 5a281c84a2c07358a1143ad453c22246661dc464. The relevant diagnostic is already proved there.
+I directly read the base [cactus manuscript, equations (19)–(28)](https://github.com/TheorySwampland/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit/work/cactus-zero-response.md), Git blob 5a281c84a2c07358a1143ad453c22246661dc464. The relevant diagnostic is already proved there.
 
 If \(x\) has exactly three positively coupled neighbors \(n_1,n_2,n_3\), write
 \[

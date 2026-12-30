@@ -308,7 +308,7 @@ reviewer read:
   the positive four-point measure and full scale
   interpolation RF6--RF12, continuing through RF15.
 * The complete pinned 3.3.1
-  [Lee--Yang fourth-defect repair](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md).
+  [Lee--Yang fourth-defect repair](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/lee-yang-fourth-defect-repair.md).
   Its coefficientwise Gaussian lower-moment bound and
   ordinary Wick-gap contraction, including repetitions,
   support JI14.

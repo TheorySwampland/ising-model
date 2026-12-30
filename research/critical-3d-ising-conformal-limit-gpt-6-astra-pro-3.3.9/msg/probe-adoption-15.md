@@ -15,7 +15,7 @@
 \]
 \(N\) 取全部实数，结论对 \(N\ge N_f\) 成立；此时正平台保证 \(V_{f,N}>0\)。各探针使用自身实际方差，未假设其纯幂、正则变动或极限存在。固定 \(N\) 时源属于 \(\ell^1\)，所以磁化是有界变量。
 
-同行 3.3.2 [SD6–SD8](https://github.com/ACACIA0047/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-defect-tangent.md) 已证明，存在仅依赖 \(f\) 的正常数，使
+同行 3.3.2 [SD6–SD8](https://github.com/TheorySwampland/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/schwartz-defect-tangent.md) 已证明，存在仅依赖 \(f\) 的正常数，使
 \[
  V_{f,N}\asymp_f V_{g,N},\qquad
  -\kappa_4(M_{f,N})\asymp_f-\kappa_4(M_{g,N}),\qquad
@@ -24,7 +24,7 @@
 \]
 这里两次比较均在**同一原始实尺度 \(N\)**，最后两个常数 \(a_f,A_f>0\) 可重新选择；不混用原始和规范化累积量。
 
-该证明先以固定两个标记自旋的四阶亏损矩阵 PSD，得到非负源上的四次根 Minkowski。正向以间距 \(\lfloor N\rfloor\) 的 Gaussian 平移包络控制 Schwartz 尾；反向在 \(f\) 的正平台内取边长与 \(N\) 成正比的小格点立方体，再以其平移包络 Gaussian，从而建立双向源比较。主要来源是同行 [四阶矩阵与场比较，§§1–2、7](https://github.com/ACACIA0047/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)。其 PSD 输入来自 Ding–Song–Sun [arXiv:2107.09243v3，Corollary 1.3](https://arxiv.org/pdf/2107.09243v3)：任意有号实场的两自旋 covariance 被零场值控制，于是在零场沿任意有号方向的二阶导数非正。此处采用固定标记的矩阵，不采用以两对指标排列的另一种矩阵 PSD，也不需要有号场射线上的单调性。
+该证明先以固定两个标记自旋的四阶亏损矩阵 PSD，得到非负源上的四次根 Minkowski。正向以间距 \(\lfloor N\rfloor\) 的 Gaussian 平移包络控制 Schwartz 尾；反向在 \(f\) 的正平台内取边长与 \(N\) 成正比的小格点立方体，再以其平移包络 Gaussian，从而建立双向源比较。主要来源是同行 [四阶矩阵与场比较，§§1–2、7](https://github.com/TheorySwampland/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-matrix-and-field-comparison.md)。其 PSD 输入来自 Ding–Song–Sun [arXiv:2107.09243v3，Corollary 1.3](https://arxiv.org/pdf/2107.09243v3)：任意有号实场的两自旋 covariance 被零场值控制，于是在零场沿任意有号方向的二阶导数非正。此处采用固定标记的矩阵，不采用以两对指标排列的另一种矩阵 PSD，也不需要有号场射线上的单调性。
 
 因此，Gaussian 与任意固定非零非负紧支撑平滑探针之间，正四阶亏损下极限、正上极限及趋零已分别双向转换。本 unit 第十四批的“尚未做跨源扩展”是当时的采用范围，现由 PR2 补齐。它没有比较两种不同探针的实际随机流概率律，也没有把 signed 探针的规范化亏损纳入 PR2。
 
@@ -36,7 +36,7 @@
  \rho_{f,N}(v)=1-\frac{p_{f,N}'(v)}v,\quad v>0.
  \tag{PR3}
 \]
-这是原磁化的实际非线性响应损失。它不涉及额外后验律或替换场。正源 Lee–Yang 乘积及 Jensen 方法已用于本 unit [real-response，§3](https://github.com/ACACIA0047/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/real-response.md)，以及该文所引同行原始证书；下面重写系数便于接线，不主张新的极值原理。
+这是原磁化的实际非线性响应损失。它不涉及额外后验律或替换场。正源 Lee–Yang 乘积及 Jensen 方法已用于本 unit [real-response，§3](https://github.com/TheorySwampland/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/real-response.md)，以及该文所引同行原始证书；下面重写系数便于接线，不主张新的极值原理。
 
 省略 \(f,N\)，写正逆平方零点为 \(\lambda_j\)。有界正源磁化的对称 Lee–Yang 乘积给
 \[
@@ -68,7 +68,7 @@
 反向使用 PR5 时，如果原 MUI 接口真正证明了
 \(p_{f,N}'(v)\le(1-\epsilon)v\)，其中 \(0<\epsilon<1\)，则
 \(D_{f,N}\ge6\epsilon/[v^2(1-\epsilon)]\)。第十四批
-[MUI](https://github.com/ACACIA0047/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-upper-input.md)
+[MUI](https://github.com/TheorySwampland/ising-model/blob/29b5113e6cea30791a528bbb1d042bc81406edce/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-upper-input.md)
 尚未支付这样的实际正裕度；用零场线性易感率替换仍失败。
 
 ## 3. 把真实接触输入传给紧支撑磁响应

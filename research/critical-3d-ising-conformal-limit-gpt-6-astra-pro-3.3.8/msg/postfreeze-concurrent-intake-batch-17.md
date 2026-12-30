@@ -396,10 +396,10 @@ B106 的正确新选择是检查原 full-loss 小尾或同一 (r,N) 行的尺度
 Python 仅在内存输入上核 bytes、LF、SHA256 和 Git blob；
 没有数学程序、数值实验、旧 checker、形式证明器或外部定理检索。
 
-[pin1]: https://github.com/ACACIA0047/ising-model/commit/b8d8c151e590a1c3018ea217333c9f3cdd2aa398
-[pin2]: https://github.com/ACACIA0047/ising-model/commit/80e2969926265851f53d26d7af094d17e7e9d9b9
-[b105]: https://github.com/ACACIA0047/ising-model/blob/b8d8c151e590a1c3018ea217333c9f3cdd2aa398/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch105-report.md
-[wpv]: https://github.com/ACACIA0047/ising-model/blob/b8d8c151e590a1c3018ea217333c9f3cdd2aa398/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-whole-pool-response-and-original-colored-variance-2026-10-12.md
-[dgt]: https://github.com/ACACIA0047/ising-model/blob/b8d8c151e590a1c3018ea217333c9f3cdd2aa398/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-density-moments-and-growing-response-gates-2026-10-12.md
-[b41]: https://github.com/ACACIA0047/ising-model/blob/b8d8c151e590a1c3018ea217333c9f3cdd2aa398/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-41.md
-[b106]: https://github.com/ACACIA0047/ising-model/blob/80e2969926265851f53d26d7af094d17e7e9d9b9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch106-report.md
+[pin1]: https://github.com/TheorySwampland/ising-model/commit/b8d8c151e590a1c3018ea217333c9f3cdd2aa398
+[pin2]: https://github.com/TheorySwampland/ising-model/commit/80e2969926265851f53d26d7af094d17e7e9d9b9
+[b105]: https://github.com/TheorySwampland/ising-model/blob/b8d8c151e590a1c3018ea217333c9f3cdd2aa398/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch105-report.md
+[wpv]: https://github.com/TheorySwampland/ising-model/blob/b8d8c151e590a1c3018ea217333c9f3cdd2aa398/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-whole-pool-response-and-original-colored-variance-2026-10-12.md
+[dgt]: https://github.com/TheorySwampland/ising-model/blob/b8d8c151e590a1c3018ea217333c9f3cdd2aa398/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-density-moments-and-growing-response-gates-2026-10-12.md
+[b41]: https://github.com/TheorySwampland/ising-model/blob/b8d8c151e590a1c3018ea217333c9f3cdd2aa398/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-41.md
+[b106]: https://github.com/TheorySwampland/ising-model/blob/80e2969926265851f53d26d7af094d17e7e9d9b9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch106-report.md

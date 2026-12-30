@@ -1,6 +1,6 @@
 # Fixed-corridor original moments and the uncapped whole-pool coefficient
 
-Exact old main/review identities and paths are in [old-source-locators.json](old-source-locators.json); actual author reading and role boundaries are in [source-register.json](source-register.json) and [source-role-and-execution.md](source-role-and-execution.md).
+Exact old main/review identities and paths are in old-source-locators.json; actual author reading and role boundaries are in source-register.json and source-role-and-execution.md.
 
 Ising 3.3.3. **CMU-v1 author candidate.** Sole new-proof author: `/root/main_frontier_audit`. Root supplied the research question and coordination, not a new proof step. This whole manuscript requires a separate complete independent review. The original critical three-dimensional, fixed-power, full-mesh non-Gaussian conformal-limit problem remains **OPEN**.
 

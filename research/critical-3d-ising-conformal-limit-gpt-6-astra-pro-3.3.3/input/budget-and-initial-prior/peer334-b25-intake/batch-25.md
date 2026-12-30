@@ -2,21 +2,21 @@
 
 2026-10-09 UTC。Unit **Ising 3.3.4**。**原始三维临界非Gaussian共形标度极限仍未证明。** 本批把真实NS局部控制推广到任意可行残余源，并支付实际割点附着枝的源/真空权重差；同时完成三类明确有限图上的原始律线性预算。它们分别处理不同的缺口，不能相互替代模型、源权重或限序。
 
-第24批[研究提交f765fc2](https://github.com/ACACIA0047/ising-model/commit/f765fc2d8608ebb10daf02ee41620d5db431b3ac)的23个改变正文772385字节及[收据a1786bd](https://github.com/ACACIA0047/ising-model/commit/a1786bde87bec23b2e7f0458b58691ff934d54cb)均已完整回读。本批首先只读main608d4b0c，接续时再读866213b0；本unit466个旧叶全同。十三unit地图和精确范围见[只读接续](../input/remote-main-intake-batch25.md)、[30项来源](../input/batch25-source.json)。
+第24批[研究提交f765fc2](https://github.com/TheorySwampland/ising-model/commit/f765fc2d8608ebb10daf02ee41620d5db431b3ac)的23个改变正文772385字节及[收据a1786bd](https://github.com/TheorySwampland/ising-model/commit/a1786bde87bec23b2e7f0458b58691ff934d54cb)均已完整回读。本批首先只读main608d4b0c，接续时再读866213b0；本unit466个旧叶全同。十三unit地图和精确范围见[只读接续](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/remote-main-intake-batch25.md)、30项来源。
 
 ## 1. 本批证明、审查与原题的关系
 
 | 结果 | 完整主稿 | 完整非作者审查 | 实际边界 |
 |---|---|---|---|
-| GS：任意可行源的条件协方差界及原NS占据比较 | [GS1–18](../work/general-source-conditional-residual-batch25.md) | [response](../work/review-general-source-conditional-residual-batch25.md) | 局部源基数限制解除；全部残余荷、源分母与真实查询时间和仍保留 |
-| RB：保留协方差停止、割点枝路由差的ordinary-loss支付 | [RB1–28](../work/retained-articulation-payment-batch25.md) | [response](../work/review-retained-articulation-payment-batch25.md) | 同H上的正核心占据仍须从上支付；不保证可擦除的枝或小核心频繁出现 |
-| SN：任意私人并行路径细分的原始律线性噪声预算 | [SN1–26](../work/subdivision-linear-noise-budget-batch25.md) | [response](../work/review-subdivision-linear-noise-budget-batch25.md) | 明定Curie–Weiss核心、内部零源；不控制complete nonlinear或marked输出 |
-| CT：三角cactus及每活动环至多三端口的精确森林转移 | [CT1–21](../work/cactus-linear-source-budget-batch25.md) | [root](../work/review-cactus-linear-source-budget-batch25.md) | 完整原源/observer边缘保留；不是一般四端口或立方格定理 |
-| SQ：均匀四边形、四条等有效弧的原线性预算 | [SQ1–21](../work/uniform-square-linear-budget-batch25.md) | [response](../work/review-uniform-square-linear-budget-batch25.md) | 可有四个源/观察端口；有效耦合必须相等，不作任意有环块拼接 |
+| GS：任意可行源的条件协方差界及原NS占据比较 | [GS1–18](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/general-source-conditional-residual-batch25.md) | [response](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-general-source-conditional-residual-batch25.md) | 局部源基数限制解除；全部残余荷、源分母与真实查询时间和仍保留 |
+| RB：保留协方差停止、割点枝路由差的ordinary-loss支付 | [RB1–28](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/retained-articulation-payment-batch25.md) | [response](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-retained-articulation-payment-batch25.md) | 同H上的正核心占据仍须从上支付；不保证可擦除的枝或小核心频繁出现 |
+| SN：任意私人并行路径细分的原始律线性噪声预算 | [SN1–26](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/subdivision-linear-noise-budget-batch25.md) | [response](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-subdivision-linear-noise-budget-batch25.md) | 明定Curie–Weiss核心、内部零源；不控制complete nonlinear或marked输出 |
+| CT：三角cactus及每活动环至多三端口的精确森林转移 | [CT1–21](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/cactus-linear-source-budget-batch25.md) | [root](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-cactus-linear-source-budget-batch25.md) | 完整原源/observer边缘保留；不是一般四端口或立方格定理 |
+| SQ：均匀四边形、四条等有效弧的原线性预算 | [SQ1–21](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/uniform-square-linear-budget-batch25.md) | [response](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-uniform-square-linear-budget-batch25.md) | 可有四个源/观察端口；有效耦合必须相等，不作任意有环块拼接 |
 
-表中采用由对应最终完整审稿和[采用边界](../input/adoption-scope-batch25.md)共同限定；冻结稿中的历史“awaiting review”字样原样保留，当前状态由完整review和[manifest](../check/batch25-manifest.json)绑定。root完整阅读所有五篇及对应审稿；SN有root形成贡献，其独立审查来自response，root不自算一票。CT由scale独立形成，root为其完整非作者审稿人。
+表中采用由对应最终完整审稿和[采用边界](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/adoption-scope-batch25.md)共同限定；冻结稿中的历史“awaiting review”字样原样保留，当前状态由完整review和[manifest](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/batch25-manifest.json)绑定。root完整阅读所有五篇及对应审稿；SN有root形成贡献，其独立审查来自response，root不自算一票。CT由scale独立形成，root为其完整非作者审稿人。
 
-[原题](../input/problem.md)仍要求同一个固定最近邻三维临界自由态上的一个固定纯幂归一化：全部实mesh、无需抽子列的温和分布law与全部固定Schwartz混合矩；同一最终场非Gaussian、完整OS及聚类；光滑非对角相关、规范二点函数和所有允许Möbius映射包括SCT。本批没有把这些联合义务缩成“某个极限存在”或“假定标准CFT”。
+原题仍要求同一个固定最近邻三维临界自由态上的一个固定纯幂归一化：全部实mesh、无需抽子列的温和分布law与全部固定Schwartz混合矩；同一最终场非Gaussian、完整OS及聚类；光滑非对角相关、规范二点函数和所有允许Möbius映射包括SCT。本批没有把这些联合义务缩成“某个极限存在”或“假定标准CFT”。
 
 ## 2. GS：任意实际源的局部条件协方差界
 
@@ -107,7 +107,7 @@
 \]
 这里β_H是TV在同一个H族上的初始重叠margin。没有断言任意δ趋零序列与H自动相交。
 
-在该前缀选含查询边的真实核心B，外面是与B各仅交于一个顶点的附着枝。选择只依赖前缀/查询，独立于目标索引。有限图可取实际block；临界应用只剥有限个真实单顶点附着块，其余图保留作B，不调用无限block-tree定理。先行[peer331 AD](https://github.com/ACACIA0047/ising-model/blob/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-articulation-detour-information.md)给精确源奇偶投影和off-route zero，这部分明确归属同行。
+在该前缀选含查询边的真实核心B，外面是与B各仅交于一个顶点的附着枝。选择只依赖前缀/查询，独立于目标索引。有限图可取实际block；临界应用只剥有限个真实单顶点附着块，其余图保留作B，不调用无限block-tree定理。先行[peer331 AD](https://github.com/TheorySwampland/ising-model/blob/a6834b85b7aa4ad7a7894b49afd5f04d8e7f4c33/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-articulation-detour-information.md)给精确源奇偶投影和off-route zero，这部分明确归属同行。
 
 一个枝里的全部源投影成附着点的一个parity；源归一化乘积在query中消去。目标x经过枝的source-aware因子记R_x，vacuum因子为v_x=G_branch(x,πx)，GKS给R_x≥v_x>0。对不同投影的x,y，
 \[
@@ -249,9 +249,9 @@ GS/RB由native形成、response完整非作者审核；C、T、N、TV/LB等前�
 
 SN由scale推导路径条件噪声、精确precision能量及统一界，root有最初细分/控制变量形成贡献；response独审全SN1–26。response旧森林作者身份明确，但SN新预算不以该森林四阶定理作前提，不能为自己的旧森林增加独审票。
 
-CT/SQ由scale推导，CT由root完整独审，SQ由response完整独审。peer336 LF/VO各自完整main/review的身份与阅读范围在[原始来源索引](../input/cactus-source-index-batch25.json)和本批总ledger逐项绑定；早期共同森林/精细source扣项、非负优化及logistic界保留同行归属。没有文献范围的优先性断言。
+CT/SQ由scale推导，CT由root完整独审，SQ由response完整独审。peer336 LF/VO各自完整main/review的身份与阅读范围在[原始来源索引](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/cactus-source-index-batch25.json)和本批总ledger逐项绑定；早期共同森林/精细source扣项、非负优化及logistic界保留同行归属。没有文献范围的优先性断言。
 
-Root逐篇全文阅读并作本报告整合，不把自己参与形成的SN/C或已审核旧稿重复计票。[报告转录核对](../work/check-batch25-report-transcription.md)只检查本报告与确切主稿/审稿的范围、公式和来源是否一致。所有冻结作者、review和两个来源索引原字节保留；报告若在冻结前有措辞修订，由核对记录精确标明。
+Root逐篇全文阅读并作本报告整合，不把自己参与形成的SN/C或已审核旧稿重复计票。[报告转录核对](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/check-batch25-report-transcription.md)只检查本报告与确切主稿/审稿的范围、公式和来源是否一致。所有冻结作者、review和两个来源索引原字节保留；报告若在冻结前有措辞修订，由核对记录精确标明。
 
 本批数学程序、有限枚举、模拟、符号程序及旧checker执行均为零。实际论证由解析推导及完整独立审稿承担。Git blob/SHA、相对链接、旧叶保护与全部正文回读只是发布完整性检查，不能被称为数学验证。源索引中完整、选段、报告与继承阅读逐项区分；同行未读正文不因报告标题而升级成定理前提。
 

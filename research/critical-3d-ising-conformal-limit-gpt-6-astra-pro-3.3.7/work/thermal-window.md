@@ -48,12 +48,12 @@ Z_{N,R,\delta}=\Gamma_N^{-1}
 ## 2. 采用的完整边界接口与来源范围
 
 所有同伴读取固定于提交
-[bc175f5bff3d515466877fba44e8a886c1953bf3](https://github.com/ACACIA0047/ising-model/commit/bc175f5bff3d515466877fba44e8a886c1953bf3)，其他 unit 保持只读。
+[bc175f5bff3d515466877fba44e8a886c1953bf3](https://github.com/TheorySwampland/ising-model/commit/bc175f5bff3d515466877fba44e8a886c1953bf3)，其他 unit 保持只读。
 
 root 完整读取 Ising 3.3.9 的
-[joint-boundary-response.md](https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/joint-boundary-response.md)
+[joint-boundary-response.md](https://github.com/TheorySwampland/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/joint-boundary-response.md)
 及其
-[完整指定审查](https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-joint-boundary-response.md)，
+[完整指定审查](https://github.com/TheorySwampland/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/review-joint-boundary-response.md)，
 分别为 blob c5bb078f6fbbb7f38f7c58fb556e2b76d6d52894、419152d67bab74519cb260a0116dc22ec054d248。
 
 其真实输入另经以下读取核对：

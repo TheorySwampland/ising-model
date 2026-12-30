@@ -15,12 +15,12 @@
 
 | 新对象 | 当前采用文件 | 非作者审查 |
 |---|---|---|
-| N：原 stopped likelihood 与非桥信息支付，采用 v2 | [完整主稿](../work/stopped-nonbridge-information-batch22.md)；[v1 历史](../work/stopped-nonbridge-information-batch22-v1.md)；[实际修订记录](../input/stopped-nonbridge-revisions-batch22.md) | [root 完整独审](../work/review-stopped-nonbridge-information-batch22.md) |
+| N：原 stopped likelihood 与非桥信息支付，采用 v2 | [完整主稿](../work/stopped-nonbridge-information-batch22.md)；[v1 历史](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/stopped-nonbridge-information-batch22-v1.md)；[实际修订记录](../input/stopped-nonbridge-revisions-batch22.md) | [root 完整独审](../work/review-stopped-nonbridge-information-batch22.md) |
 | R：实际有限复制与完整恢复的有限 Jensen 下界 | [完整主稿](../work/physical-recovery-replication-batch22.md) | [response 完整独审](../work/review-physical-recovery-replication-batch22.md) |
 | G：Gaussian scalar 与 \(\Theta^{\rm all}\to1/2\) 的真实有限构造 | [完整主稿](../work/curie-weiss-giant-recovery-batch22.md)；必须附 [共享窗口归属补记](../input/curie-weiss-giant-attribution-batch22.md) | [response 对二者的一并完整独审](../work/review-curie-weiss-giant-recovery-batch22.md) |
 | A：ME／SL 来源纠正及同 H 的 \(3/2\) 近碰界 | [追加补记](../input/source-prior-attribution-supplement-batch21.md) | [root 完整独审](../work/review-source-prior-attribution-supplement-batch22.md) |
 
-这 11 个文件都是作者或 reviewer 已冻结 scratch 的精确字节复制。正文保留形成时“未审”“scratch”等历史状态，由后出的 review 和本报告给出采用状态；没有改写原字节来伪造较早已完成的审查。版本映射、原 hash 与作者角色由 [manifest](../check/batch22-manifest.json) 绑定。
+这 11 个文件都是作者或 reviewer 已冻结 scratch 的精确字节复制。正文保留形成时“未审”“scratch”等历史状态，由后出的 review 和本报告给出采用状态；没有改写原字节来伪造较早已完成的审查。版本映射、原 hash 与作者角色由 [manifest](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/batch22-manifest.json) 绑定。
 
 ## 2. N：首次分离边揭示前，确实得到一个概率似然
 
@@ -295,7 +295,7 @@ peer MC 的温度 gap 曾记作 \(\delta_n\)，这里的 \(\delta_N\) 是 fourth
 
 ## 9. 原目标还缺什么，下一研究投入何处
 
-原目标的 [固定题面](../input/problem.md) 保持不变。实际方差规范的非零子序列场、全矩、OS／聚类及分离点解析结构仍按已证范围采用。本批没有把这些已有成果撤回或降格。
+原目标的 固定题面 保持不变。实际方差规范的非零子序列场、全矩、OS／聚类及分离点解析结构仍按已证范围采用。本批没有把这些已有成果撤回或降格。
 
 尚未取得的主门槛仍是：
 

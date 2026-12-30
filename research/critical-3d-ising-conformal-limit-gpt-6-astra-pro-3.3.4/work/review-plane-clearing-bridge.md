@@ -19,13 +19,13 @@ All seven peer files below were read in full through the GitHub plugin at the si
 
 | Complete file | Blob |
 | --- | --- |
-| [plane-vacuum-clearing.md](https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md) | 95701e60d411ed64ac482d9213d94ff70e9ca154 |
-| [plane-vacuum-clearing-review.md](https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md) | 5f6f2580e8dde75f882b05ea65cf7d6cfb42ddd4 |
-| [annealed-defect-deletion.md](https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md) | be85bd3cfddb178eba4159f32a548f4b1445fdb7 |
-| [annealed-defect-deletion-review.md](https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion-review.md) | 4b1a7175b4631cc3519b14e82946784131df4d05 |
-| [visited-deletion-loss.md](https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md) | 5643076271f091a8193151ca2ae1a05f827703af |
-| [visited-deletion-loss-review.md](https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss-review.md) | 960e68a101120ee0bda96261af24d00cc0a3dbf6 |
-| [current-hit-prediction.md](https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md) | 3c3876178ed92e47961d7ee0aaa6c2ab057ca9da |
+| [plane-vacuum-clearing.md](https://github.com/TheorySwampland/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md) | 95701e60d411ed64ac482d9213d94ff70e9ca154 |
+| [plane-vacuum-clearing-review.md](https://github.com/TheorySwampland/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md) | 5f6f2580e8dde75f882b05ea65cf7d6cfb42ddd4 |
+| [annealed-defect-deletion.md](https://github.com/TheorySwampland/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion.md) | be85bd3cfddb178eba4159f32a548f4b1445fdb7 |
+| [annealed-defect-deletion-review.md](https://github.com/TheorySwampland/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/annealed-defect-deletion-review.md) | 4b1a7175b4631cc3519b14e82946784131df4d05 |
+| [visited-deletion-loss.md](https://github.com/TheorySwampland/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md) | 5643076271f091a8193151ca2ae1a05f827703af |
+| [visited-deletion-loss-review.md](https://github.com/TheorySwampland/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss-review.md) | 960e68a101120ee0bda96261af24d00cc0a3dbf6 |
+| [current-hit-prediction.md](https://github.com/TheorySwampland/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md) | 3c3876178ed92e47961d7ee0aaa6c2ab057ca9da |
 
 For current-hit-prediction, the complete main proof, including its verification and ordered-exhaustion sections, was read. No separately named review of that note is claimed as a new read here. Its singleton identity (18) and complete-component clearing representation (15b) were also checked directly in the new contractions below.
 

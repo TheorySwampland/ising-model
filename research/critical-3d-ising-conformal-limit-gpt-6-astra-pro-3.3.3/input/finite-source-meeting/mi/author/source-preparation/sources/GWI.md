@@ -41,7 +41,7 @@ Z_A(\Gamma)=\sum_{\partial n=A}w_\Gamma(n),
 
 The graph used for finite arguments is connected and contains all specified sources and observed edges. All displayed source partitions are positive. The infinite laws \(\mu_{xp}\), \(\mu_0\), and \(\mu_{x\infty}\) are the already constructed full-space free-current laws and IIC. Total variation means \(\sup_{0\le F\le1}|\mu(F)-\nu(F)|\).
 
-For every fixed \(0<\kappa<1/3\), [adaptive-spectral-regularity.md](adaptive-spectral-regularity.md), equations (10)–(11), proves in this exact model
+For every fixed \(0<\kappa<1/3\), [adaptive-spectral-regularity.md](../../../../../../work/adaptive-spectral-regularity.md), equations (10)–(11), proves in this exact model
 
 \[
 \left|\frac{G(v\pm e_i)}{G(v)}-1\right|
@@ -558,7 +558,7 @@ This rate controls the full single source-color distribution in a growing window
 
 ## 8. A one-port \(\chi^2\) consequence on logarithmic windows
 
-For this section fix the root \(x=0\). The proved polynomial density in [finite-cube-reflection-polynomial-density.md](finite-cube-reflection-polynomial-density.md), equations (26)–(29), gives
+For this section fix the root \(x=0\). The proved polynomial density in [finite-cube-reflection-polynomial-density.md](../../../../../../work/finite-cube-reflection-polynomial-density.md), equations (26)–(29), gives
 
 \[
 0\le

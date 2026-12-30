@@ -8,9 +8,9 @@ All three complete texts below were read by this author and compared with direct
 
 | Label | Complete canonical source | Commit | Git blob | Bytes / LF |
 |---|---|---|---|---|
-| CN | [Defect work/colored-cluster-nonpercolation.md](https://github.com/ACACIA0047/ising-model/blob/7b44c29b46a354d43618455c941938bae1c41501/research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md) | `7b44c29b46a354d43618455c941938bae1c41501` | `8dfdf81a30e2053922c3c384df079fff39ef6fc7` | 21,538 / 365 |
-| CNR | [Defect msg/colored-cluster-nonpercolation-review.md](https://github.com/ACACIA0047/ising-model/blob/7b44c29b46a354d43618455c941938bae1c41501/research/critical-3d-ising-conformal-limit-defect/msg/colored-cluster-nonpercolation-review.md) | `7b44c29b46a354d43618455c941938bae1c41501` | `a5b5cfe2dcd8c5deba50066b1b211aa9e52355dd` | 25,066 / 163 |
-| GS | [Own work/batch25-gaussian-domain-reveal.md](https://github.com/ACACIA0047/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-gaussian-domain-reveal.md) | `caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c` | `dc26c44fdff95b5c325edf3e6a3b2cbfaa74887a` | 23,923 / 366 |
+| CN | [Defect work/colored-cluster-nonpercolation.md](https://github.com/TheorySwampland/ising-model/blob/7b44c29b46a354d43618455c941938bae1c41501/research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md) | `7b44c29b46a354d43618455c941938bae1c41501` | `8dfdf81a30e2053922c3c384df079fff39ef6fc7` | 21,538 / 365 |
+| CNR | [Defect msg/colored-cluster-nonpercolation-review.md](https://github.com/TheorySwampland/ising-model/blob/7b44c29b46a354d43618455c941938bae1c41501/research/critical-3d-ising-conformal-limit-defect/msg/colored-cluster-nonpercolation-review.md) | `7b44c29b46a354d43618455c941938bae1c41501` | `a5b5cfe2dcd8c5deba50066b1b211aa9e52355dd` | 25,066 / 163 |
+| GS | [Own work/batch25-gaussian-domain-reveal.md](https://github.com/TheorySwampland/ising-model/blob/caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-gaussian-domain-reveal.md) | `caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c` | `dc26c44fdff95b5c325edf3e6a3b2cbfaa74887a` | 23,923 / 366 |
 
 | Label | SHA-256 | Local source copy |
 |---|---|---|

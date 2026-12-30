@@ -1,6 +1,6 @@
 # Independent review of completed NS geometry and the pinned response interface
 
-Publication navigation: [batch report](../output/continuation-completed-geometry-2026-10-09.md) · [reviewed v2 main](completed-geometry-and-pinned-response-interface.md) · [exact frozen v1/v2 and review originals](../input/completed-geometry-intake/frozen-manuscripts.json). Only this navigation was added; the frozen text and its historical status remain unchanged.
+Publication navigation: [batch report](../../../../output/continuation-completed-geometry-2026-10-09.md) · reviewed v2 main · [exact frozen v1/v2 and review originals](../../../completed-geometry-intake/frozen-manuscripts.json). Only this navigation was added; the frozen text and its historical status remain unchanged.
 
 Ising 3.3.3. Reviewer: /root/review_native_initial_cost. Date: 2026-10-09 UTC.
 

@@ -77,13 +77,13 @@ The useful continuation from these reports is precise: retain PGR's actual law a
 
 Only this intake directory was written. Report bodies and navigation responses are retained with exact identities. No numerical or symbolic mathematical program, enumeration, simulation, Action, received helper execution, external write, or reading of AGENTS2.md was performed. The final receipt binds the completed local packet; identity verification is separate from mathematical proof review.
 
-[S2]: https://github.com/ACACIA0047/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch114-report.md
-[S3P]: https://github.com/ACACIA0047/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-completed-path-growth-and-native-gaussian-response-2026-10-12.md
-[S3L]: https://github.com/ACACIA0047/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-original-lq-selection-and-whole-pool-prediction-2026-10-12.md
-[S4]: https://github.com/ACACIA0047/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-predictable-root-and-finite-cut-localization-2026-10-12.md
-[S5]: https://github.com/ACACIA0047/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-51-v2.md
-[S7]: https://github.com/ACACIA0047/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-018.md
-[S8]: https://github.com/ACACIA0047/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-33.md
-[S9]: https://github.com/ACACIA0047/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-26.md
-[S66]: https://github.com/ACACIA0047/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/continuation-p66-ungated-prediction-and-boundary-covariance-2026-10-12.md
-[S67]: https://github.com/ACACIA0047/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/continuation-p67-finite-density-prediction-and-collective-boundary-2026-10-12.md
+[S2]: https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch114-report.md
+[S3P]: https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-completed-path-growth-and-native-gaussian-response-2026-10-12.md
+[S3L]: https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-original-lq-selection-and-whole-pool-prediction-2026-10-12.md
+[S4]: https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-predictable-root-and-finite-cut-localization-2026-10-12.md
+[S5]: https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-51-v2.md
+[S7]: https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-018.md
+[S8]: https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-33.md
+[S9]: https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-26.md
+[S66]: https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/continuation-p66-ungated-prediction-and-boundary-covariance-2026-10-12.md
+[S67]: https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/continuation-p67-finite-density-prediction-and-collective-boundary-2026-10-12.md

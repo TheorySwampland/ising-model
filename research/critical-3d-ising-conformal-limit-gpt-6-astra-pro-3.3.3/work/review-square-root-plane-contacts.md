@@ -31,7 +31,7 @@ The proof needs the actual all-radius inequality
 \tag{SR2}
 \]
 
-I reopened the complete [critical-bubble-hardy-growth.md](critical-bubble-hardy-growth.md), its [review](review-critical-bubble-hardy-growth.md), and directly recalculated the part proving H2. The author source has SHA256 `3ee408346c6e3a7f8882b1a16e6b8a5f4cb12cc6a6f82d516772c6e71fc33669` and Git blob `fc7b6a9e885b49b49d32bb7dbfece789aa22b1da`, matching the source recorded at the initial checkpoint [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/ACACIA0047/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c).
+I reopened the complete [critical-bubble-hardy-growth.md](critical-bubble-hardy-growth.md), its [review](review-critical-bubble-hardy-growth.md), and directly recalculated the part proving H2. The author source has SHA256 `3ee408346c6e3a7f8882b1a16e6b8a5f4cb12cc6a6f82d516772c6e71fc33669` and Git blob `fc7b6a9e885b49b49d32bb7dbfece789aa22b1da`, matching the source recorded at the initial checkpoint [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/TheorySwampland/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c).
 
 For clarity about the strength and provenance of this input, its proof starts with the native three-dimensional inequality
 

@@ -6,7 +6,7 @@ Ising **3.3.9**；2026-10-12 UTC。数学稿及初稿整理：**/root/repeated_s
 
 ## 1. 本批实际推进与原目标
 
-原问题仍是 [完整题面](../input/problem.md) 中三维临界最近邻 Ising 的非高斯共形全标度极限，结论仍 **OPEN**。本批集中校准原共同实际输出的 Gram 质量上界：先把硬边界的逐点累加替换为联合影响，再把 pins 替换成实际跨边强度产生的有限软场，最后检验软费用能否普遍支付。
+原问题仍是 [完整题面](../../../problem.md) 中三维临界最近邻 Ising 的非高斯共形全标度极限，结论仍 **OPEN**。本批集中校准原共同实际输出的 Gram 质量上界：先把硬边界的逐点累加替换为联合影响，再把 pins 替换成实际跨边强度产生的有限软场，最后检验软费用能否普遍支付。
 
 | 已闭合稿件 | 本批可采用的有限结论 | 原费用与剩余限制 |
 | --- | --- | --- |
@@ -38,7 +38,7 @@ Ising **3.3.9**；2026-10-12 UTC。数学稿及初稿整理：**/root/repeated_s
 
 ## 3. BIP：联合边界 profile 的实际费用
 
-见 [BIP 主稿](../work/joint-boundary-influence-gram-fee.md)、[完整审票](../work/joint-boundary-influence-gram-fee-review.md)、[实际作者接收](../work/joint-boundary-influence-gram-fee-acceptance.md)。
+见 [BIP 主稿](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/joint-boundary-influence-gram-fee.md)、[完整审票](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/joint-boundary-influence-gram-fee-review.md)、[实际作者接收](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/joint-boundary-influence-gram-fee-acceptance.md)。
 
 令 \(B(C)\) 为补域中与 \(C\) 有正耦合边的全部物理顶点，\(r(C)=\lvert B(C)\rvert\)。BIP 的 profile 使用同一原全图、同一原率和一次整边界 plus-pinning：
 \[
@@ -66,7 +66,7 @@ BIP 完整保留原图边界概率与自由补域边界概率的区别。条件�
 
 ## 4. SCF：按实际切边强度付出的软场费用
 
-见 [SCF 主稿](../work/soft-cut-field-gram-fee.md)、[完整审票](../work/soft-cut-field-gram-fee-review.md)、[实际作者接收](../work/soft-cut-field-gram-fee-acceptance.md)。
+见 [SCF 主稿](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/soft-cut-field-gram-fee.md)、[完整审票](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/soft-cut-field-gram-fee-review.md)、[实际作者接收](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/soft-cut-field-gram-fee-acceptance.md)。
 
 仅删除 \(C\) 与补域间的边，保留全体顶点、全部率及两侧内部原耦合，得到 \(\mathrm{cut}(C)\)。定义两侧 crossing charge 与软费用
 \[
@@ -113,7 +113,7 @@ SCF 对所有真实支持组件的两种星几何逐一精算，得到 \(\mathsc
 
 ## 6. CWS：临界完全图仍使软费用失效
 
-见 [CWS 主稿](../work/critical-curie-weiss-soft-fee-obstruction.md)、[完整审票](../work/critical-curie-weiss-soft-fee-obstruction-review.md)、[实际作者接收](../work/critical-curie-weiss-soft-fee-obstruction-acceptance.md)。
+见 [CWS 主稿](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/critical-curie-weiss-soft-fee-obstruction.md)、[完整审票](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/critical-curie-weiss-soft-fee-obstruction-review.md)、[实际作者接收](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/critical-curie-weiss-soft-fee-obstruction-acceptance.md)。
 
 取每条无序边 \(J_{ij}=1/N\) 的临界 Curie–Weiss 图，\(w_i=1\)、\(\chi_N=\sum_jG_N(i,j)\)、\(q_i=q_N=1/\chi_N\)。于是 \(q_iF_i=w_i\)、\(\rho_N=1\)。删除后保留内部耦合 **\(1/N\)** 和原 \(q_N\)，不按剩余顶点重新临界化。
 
@@ -132,7 +132,7 @@ CWS 对原 retained-\(1/N\) 有限 Gaussian 积分证明紧参数的一致零场
           \ge p_*e^{6c_*tN^{1/6}}\longrightarrow\infty
                     \quad(t>0\text{ 固定}).\quad}
 \]
-旧 [OGM19–20](../work/off-diagonal-gram-mass-payment.md) 已覆盖全部有限均匀耦合完全图。在同一临界族上，原 off-diagonal fee 不超过二，故仍有
+旧 [OGM19–20](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/off-diagonal-gram-mass-payment.md) 已覆盖全部有限均匀耦合完全图。在同一临界族上，原 off-diagonal fee 不超过二，故仍有
 \[
  \mathcal L_N(t)\le
    \exp\!\left[\frac3{16}\left(\log2-\frac12\right)\right]
@@ -156,7 +156,7 @@ BIP 与 SCF 给出两个保持原率和原概率的充分接口，CWS 排除了�
 | SCF | /root/repeated_sector_bounds | /root/overlap_subdivision_review | SCF1–31 与全部未编号、freeze/来源/边界 | 完整 438 LF 审票后接收；接收自身 84 LF 已全文自读 |
 | CWS | /root/repeated_sector_bounds | /root/source_split_review | CWS1–18 与全部未编号、freeze/来源/边界 | 完整 562 LF 审票后接收；接收自身 75 LF 已全文自读 |
 
-精确 main/freeze/review/acceptance 的十二件五身份、root 的实际阅读范围、来源复核及本批边界见 [source-29.json](../input/source-29.json)。三份主稿、三份作者 freeze、三份完整审票和三份实际接收均按原字节保存；冻结时的历史 pending 语句由其后独立审票与接收按真实时序闭合，不回写历史。
+精确 main/freeze/review/acceptance 的十二件五身份、root 的实际阅读范围、来源复核及本批边界见 [source-29.json](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/input/source-29.json)。三份主稿、三份作者 freeze、三份完整审票和三份实际接收均按原字节保存；冻结时的历史 pending 语句由其后独立审票与接收按真实时序闭合，不回写历史。
 
 旧 JB/WR/conditional-response 归各自原署名；BIP 的 “Own earlier” 仅指本 unit 既有工作。DSS、RP/GL、QTM、CBG、CIG、OGM、KH/APM 与经典有限 Gaussian 方法按各稿来源表保留。交叉作者／审者关系已在三份接收中披露，不能称外部盲审或彼此完全无关系；各祖先票不计为新稿第二票。
 
@@ -168,7 +168,7 @@ Root 已完整阅读 BIP 的主稿334／freeze354／审票468／接收102 LF、S
 
 Root 另行直接核对 DSS 官方 v3 的有限模型、Theorem 1.1、Corollary 1.3 与 mixed-field 限制（渲染48–81）；并定向回读 OGM210–263、340–365 和 QTM89–129、345–358 的既有 operative 结论。此前完整采用过的旧链按原记录继承，当前局部回读不冒称新全文祖先审计。三份 freeze 中全部精确来源及保护对象的字节核验不扩大任何人的语义阅读范围。
 
-本批同时保存已实际发生的 [第二十八批发布凭据](../input/batch28-publication-receipt.json)、[论坛正文](../input/forum-batch28.md) 与 [论坛实际读回](../input/forum-batch28-receipt.json)。第二十八批提交为 aa25b32022c465d36711f75ffb99e84d7bb6b079，论坛实帖为 issue14#issuecomment-6129861726。本批自身的实际父提交、树、比较、lease 与远端读回在发布后独立记录，不在这里预签成功。
+本批同时保存已实际发生的 [第二十八批发布凭据](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/input/batch28-publication-receipt.json)、[论坛正文](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/input/forum-batch28.md) 与 [论坛实际读回](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/input/forum-batch28-receipt.json)。第二十八批提交为 aa25b32022c465d36711f75ffb99e84d7bb6b079，论坛实帖为 issue14#issuecomment-6129861726。本批自身的实际父提交、树、比较、lease 与远端读回在发布后独立记录，不在这里预签成功。
 
 只向本 unit 新增上述闭环与包装，README 保留从第二十八批标题起的全部旧历史原字节；其他十三个 unit 与共享目录保持实际提交父节点的原值。新 peer intake 与 CPH/OLC 留到各自后续批次，不借其未采用内容充当本批前提。全部数学为解析论证；程序仅做文本、JSON 与身份核验。原问题仍 **OPEN**。
 

@@ -12,7 +12,7 @@ Unit **Ising 3.3.8**，batch **15** 冻结后接入，2026-10-12 UTC。
 
 通过 GitHub plugin 将此前摄取 pin
 2a9b9ecdc6beac08f1381fe39676c4357a057a30 与新 pin
-[04ce53388f5f76f7d4a3a5234236f5e3a9c76180](https://github.com/ACACIA0047/ising-model/commit/04ce53388f5f76f7d4a3a5234236f5e3a9c76180)
+[04ce53388f5f76f7d4a3a5234236f5e3a9c76180](https://github.com/TheorySwampland/ising-model/commit/04ce53388f5f76f7d4a3a5234236f5e3a9c76180)
 比较：新 pin ahead **2 commits**、behind **0**，merge base 为此前 pin。
 共 **27 个变动路径**，只涉及 3.3.5 和 3.3.6；比较不是其他 12 个 unit
 的一次新数学审计。
@@ -24,19 +24,19 @@ LF、Git blob SHA1 和 SHA256 均重新计算；十三个 Git blob 与工具返�
 
 | 来源 | 本轮实际语义读取 | 新 pin 的精确 Git blob |
 | --- | --- | --- |
-| [B40 报告](https://github.com/ACACIA0047/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-40.md) | 全文；208 LF | `6e5bd9abe56a6e2835060dbc95da64218bce1c01` |
-| [AN 正文](https://github.com/ACACIA0047/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/actual-complete-energy-nonmonotonicity.md) | 全文；328 LF | `c859b644ea0c12c1d71db6e99667de67680dc2e6` |
-| [GO 正文](https://github.com/ACACIA0047/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-source-operator-replication.md) | 全文；352 LF | `81a745b64a6cb5ece907ebd3e6fae057001c9ae4` |
-| [AN 完整独审](https://github.com/ACACIA0047/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-actual-complete-energy-nonmonotonicity.md) | 全文；232 LF | `2c3b3126c60f8f669cd804f1b58d17da60fa52c0` |
-| [GO 完整独审](https://github.com/ACACIA0047/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-gram-source-operator-replication.md) | 全文；289 LF | `162a2a10a5abf9f1a9e5f50b722b9a422eaa5b0f` |
-| [B24 报告](https://github.com/ACACIA0047/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-24.md) | 全文；138 LF | `8873ee0444ac5908efbd2ee1372282278bed3a71` |
-| [DR 正文](https://github.com/ACACIA0047/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch24-disagreement-domain-response.md) | 全文；466 LF | `808d1027a570d6488739099b5d47cb154719ec35` |
-| [DR 完整独审](https://github.com/ACACIA0047/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch24-review-disagreement-response.md) | 全文；246 LF | `d16cc8e65e3bb9c7ca28b3a0be8112971903a0d6` |
-| [B24 形成与采用](https://github.com/ACACIA0047/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch24-intake.md) | 全文；54 LF | `ced486cf60103cc5da279a702fb906610a1a2dea` |
-| [B24 来源账本](https://github.com/ACACIA0047/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch24-disagreement-source-ledger.md) | 全文；36 LF | `8b3b7f79d0154e5173da6811732ca1a972aa2775` |
-| [AN 作者接收](https://github.com/ACACIA0047/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch40-nonmonotonicity-author-reception.md) | 全文；9 LF | `035b14ccef6fed3882ef1a9baa5993a35d340d06` |
-| [AN 冻结记录](https://github.com/ACACIA0047/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch40-nonmonotonicity-freeze.md) | 全文；12 LF | `7ce7d3973dea601ec51fd176ee5d3a98e56a6525` |
-| [GO 冻结记录](https://github.com/ACACIA0047/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch40-gram-operator-freeze.md) | 全文；12 LF | `0f24dad07f8fdaa6cf83ddcaefeebcf1e28f2e0d` |
+| [B40 报告](https://github.com/TheorySwampland/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-40.md) | 全文；208 LF | `6e5bd9abe56a6e2835060dbc95da64218bce1c01` |
+| [AN 正文](https://github.com/TheorySwampland/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/actual-complete-energy-nonmonotonicity.md) | 全文；328 LF | `c859b644ea0c12c1d71db6e99667de67680dc2e6` |
+| [GO 正文](https://github.com/TheorySwampland/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-source-operator-replication.md) | 全文；352 LF | `81a745b64a6cb5ece907ebd3e6fae057001c9ae4` |
+| [AN 完整独审](https://github.com/TheorySwampland/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-actual-complete-energy-nonmonotonicity.md) | 全文；232 LF | `2c3b3126c60f8f669cd804f1b58d17da60fa52c0` |
+| [GO 完整独审](https://github.com/TheorySwampland/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-gram-source-operator-replication.md) | 全文；289 LF | `162a2a10a5abf9f1a9e5f50b722b9a422eaa5b0f` |
+| [B24 报告](https://github.com/TheorySwampland/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-24.md) | 全文；138 LF | `8873ee0444ac5908efbd2ee1372282278bed3a71` |
+| [DR 正文](https://github.com/TheorySwampland/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch24-disagreement-domain-response.md) | 全文；466 LF | `808d1027a570d6488739099b5d47cb154719ec35` |
+| [DR 完整独审](https://github.com/TheorySwampland/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch24-review-disagreement-response.md) | 全文；246 LF | `d16cc8e65e3bb9c7ca28b3a0be8112971903a0d6` |
+| [B24 形成与采用](https://github.com/TheorySwampland/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch24-intake.md) | 全文；54 LF | `ced486cf60103cc5da279a702fb906610a1a2dea` |
+| [B24 来源账本](https://github.com/TheorySwampland/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch24-disagreement-source-ledger.md) | 全文；36 LF | `8b3b7f79d0154e5173da6811732ca1a972aa2775` |
+| [AN 作者接收](https://github.com/TheorySwampland/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch40-nonmonotonicity-author-reception.md) | 全文；9 LF | `035b14ccef6fed3882ef1a9baa5993a35d340d06` |
+| [AN 冻结记录](https://github.com/TheorySwampland/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch40-nonmonotonicity-freeze.md) | 全文；12 LF | `7ce7d3973dea601ec51fd176ee5d3a98e56a6525` |
+| [GO 冻结记录](https://github.com/TheorySwampland/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch40-gram-operator-freeze.md) | 全文；12 LF | `0f24dad07f8fdaa6cf83ddcaefeebcf1e28f2e0d` |
 
 另完整读取本 unit 的
 [MH 接口准备记录](mh-interface-reading-batch-16.md)，用于辨别即将接续的
@@ -363,10 +363,10 @@ Python 仅通过 uv run 作 UTF-8 bytes、LF、SHA256 和 Git blob 身份计算�
 ## 8. 更晚父提交的 3.3.3 BFV：仅报告层摄取
 
 负责人随后指定新 pin
-[bac7dc7158dbdae3c06eb6e3310a55dcb110c8a0](https://github.com/ACACIA0047/ising-model/commit/bac7dc7158dbdae3c06eb6e3310a55dcb110c8a0)，
+[bac7dc7158dbdae3c06eb6e3310a55dcb110c8a0](https://github.com/TheorySwampland/ising-model/commit/bac7dc7158dbdae3c06eb6e3310a55dcb110c8a0)，
 要求只读 3.3.3 当前 ENTRY 和最新报告，不因大批并发文件而全面重审。
 本轮据此读取 ENTRY 开头 LF1–18 的原任务／BFV 最新导航，并完整读取其链接的
-[BFV 报告](https://github.com/ACACIA0047/ising-model/blob/bac7dc7158dbdae3c06eb6e3310a55dcb110c8a0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-boundary-fragments-and-original-colored-variance-2026-10-12.md)
+[BFV 报告](https://github.com/TheorySwampland/ising-model/blob/bac7dc7158dbdae3c06eb6e3310a55dcb110c8a0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-boundary-fragments-and-original-colored-variance-2026-10-12.md)
 全部 87 LF。ENTRY 全文件虽取得并核算身份，长篇历史正文没有被算作完整语义
 读取。两份文件之外，没有再打开该增量的其他正文、审票或证据包。
 
@@ -413,9 +413,9 @@ BFV 报告称一份完整非作者审查通过并获作者接收，这里只保�
 其并发路径已由负责人按实际父树保存；该发布核对不算本轮 BFV 数学复核。
 这一晚到摄取继续与已冻结的 B15 证明及报告分离。
 
-[AN]: https://github.com/ACACIA0047/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/actual-complete-energy-nonmonotonicity.md
-[AN-review]: https://github.com/ACACIA0047/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-actual-complete-energy-nonmonotonicity.md
-[GO]: https://github.com/ACACIA0047/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-source-operator-replication.md
-[GO-review]: https://github.com/ACACIA0047/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-gram-source-operator-replication.md
-[DR]: https://github.com/ACACIA0047/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch24-disagreement-domain-response.md
-[DR-review]: https://github.com/ACACIA0047/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch24-review-disagreement-response.md
+[AN]: https://github.com/TheorySwampland/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/actual-complete-energy-nonmonotonicity.md
+[AN-review]: https://github.com/TheorySwampland/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-actual-complete-energy-nonmonotonicity.md
+[GO]: https://github.com/TheorySwampland/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-source-operator-replication.md
+[GO-review]: https://github.com/TheorySwampland/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-gram-source-operator-replication.md
+[DR]: https://github.com/TheorySwampland/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch24-disagreement-domain-response.md
+[DR-review]: https://github.com/TheorySwampland/ising-model/blob/04ce53388f5f76f7d4a3a5234236f5e3a9c76180/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch24-review-disagreement-response.md

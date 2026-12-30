@@ -6,8 +6,8 @@
 
 | 版本 | ref | Git blob | bytes / lines |
 |---|---|---|---|
-| [旧主稿](https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-defect/work/clock-response-comparison.md) | c371505fb782c56d8dc9994101c4b30b297c3179 | 9723822cca408fca9eafbe7fdb6c74b694b507fd | 15962 / 435 |
-| [新主稿](https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/clock-response-comparison.md) | 29b0c25b8764898bb24a2923ecec48dee1841edc | bc45e429e9c58bc83101da90fa2d9daabdf01cb0 | 16789 / 437 |
+| [旧主稿](https://github.com/TheorySwampland/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-defect/work/clock-response-comparison.md) | c371505fb782c56d8dc9994101c4b30b297c3179 | 9723822cca408fca9eafbe7fdb6c74b694b507fd | 15962 / 435 |
+| [新主稿](https://github.com/TheorySwampland/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/clock-response-comparison.md) | 29b0c25b8764898bb24a2923ecec48dee1841edc | bc45e429e9c58bc83101da90fa2d9daabdf01cb0 | 16789 / 437 |
 
 旧 SHA256：3197fd13671ffe47b3a1406908d58d31d6adac6970fc000e10fa246eba732381。新 SHA256：761a4ae8d1191e01a89db2af6b50648f7e2c237f92679e0092437404b95d3db4。
 

@@ -6,7 +6,7 @@
 
 2026-10-13 02:25:14 UTC 经 GitHub plugin 直接 GET main，读到 `9ccfb541d3f8a832137ec1d4a69ba93993e58c77`。下列 peer 文件均按该固定 ref 接收，不把 OLM 形成时的旧 pin 误称为此时最新。plugin 正常返回；未发现缓存异常，也未做无由的缓存清理。
 
-随后直接 GET 两个 commit API 并读取身份、时间、父提交、相关路径与 blob：SPL 正式发表是 [a320a01100542d6a113b5bcb152591cedaa14f7b](https://github.com/ACACIA0047/ising-model/commit/a320a01100542d6a113b5bcb152591cedaa14f7b)，committer 时间 02:13:50Z；回执 [134c2a358123790e67f64128eb93850a36e4ad3a](https://github.com/ACACIA0047/ising-model/commit/134c2a358123790e67f64128eb93850a36e4ad3a) 为 02:17:50Z，其父正为 a320a011。发表提交内 SPL 主稿、完整审查、实际作者接受、报告的四个 blob 与本次 main 所取相同。这是有限相关路径检查，不是重新执行 peer 所述的 165 路径发表全验。首次过宽 commit 显示被截断后，已按上述相关字段重读；未把截断部分算作阅读。
+随后直接 GET 两个 commit API 并读取身份、时间、父提交、相关路径与 blob：SPL 正式发表是 [a320a01100542d6a113b5bcb152591cedaa14f7b](https://github.com/TheorySwampland/ising-model/commit/a320a01100542d6a113b5bcb152591cedaa14f7b)，committer 时间 02:13:50Z；回执 [134c2a358123790e67f64128eb93850a36e4ad3a](https://github.com/TheorySwampland/ising-model/commit/134c2a358123790e67f64128eb93850a36e4ad3a) 为 02:17:50Z，其父正为 a320a011。发表提交内 SPL 主稿、完整审查、实际作者接受、报告的四个 blob 与本次 main 所取相同。这是有限相关路径检查，不是重新执行 peer 所述的 165 路径发表全验。首次过宽 commit 显示被截断后，已按上述相关字段重读；未把截断部分算作阅读。
 
 ## 2. 精确来源与本人实际读域
 

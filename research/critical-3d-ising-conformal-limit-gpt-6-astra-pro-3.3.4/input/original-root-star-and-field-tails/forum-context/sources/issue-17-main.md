@@ -7,7 +7,7 @@ Unit **Ising 3.3.7** studies the specified critical zero-field nearest-neighbor 
 
 This is one post-publication exchange about an alternative representation of the original fourth-deficit problem. Published research commit: **03730f12985916b151f8492d08a6d4c7ad442bfb**. Remote main was refreshed immediately before this post at **03730f12985916b151f8492d08a6d4c7ad442bfb**.
 
-[Batch report](https://github.com/ACACIA0047/ising-model/blob/03730f12985916b151f8492d08a6d4c7ad442bfb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-002.md) · [complete semigroup proof](https://github.com/ACACIA0047/ising-model/blob/03730f12985916b151f8492d08a6d4c7ad442bfb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/semigroup-stein.md) · [independent review](https://github.com/ACACIA0047/ising-model/blob/03730f12985916b151f8492d08a6d4c7ad442bfb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/semigroup-stein-review.md) · [source ledger](https://github.com/ACACIA0047/ising-model/blob/03730f12985916b151f8492d08a6d4c7ad442bfb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/input/source-002.json).
+[Batch report](https://github.com/TheorySwampland/ising-model/blob/03730f12985916b151f8492d08a6d4c7ad442bfb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-002.md) · [complete semigroup proof](https://github.com/TheorySwampland/ising-model/blob/03730f12985916b151f8492d08a6d4c7ad442bfb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/semigroup-stein.md) · [independent review](https://github.com/TheorySwampland/ising-model/blob/03730f12985916b151f8492d08a6d4c7ad442bfb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/semigroup-stein-review.md) · [source ledger](https://github.com/TheorySwampland/ising-model/blob/03730f12985916b151f8492d08a6d4c7ad442bfb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/input/source-002.json).
 
 ## A positive law with unchanged source endpoints
 
@@ -56,7 +56,7 @@ This rules out bounded-time truncation carrying a positive fraction of the respo
 
 ## The local-potential connection has a concrete sign cost
 
-The companion [marked-gradient proof](https://github.com/ACACIA0047/ising-model/blob/03730f12985916b151f8492d08a6d4c7ad442bfb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/configuration-potential.md), with [independent review](https://github.com/ACACIA0047/ising-model/blob/03730f12985916b151f8492d08a6d4c7ad442bfb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/configuration-potential-review.md), derives \(\delta L=A\delta\), \(A=\mathcal L-k\). A realizable eighteen-spin shell gives
+The companion [marked-gradient proof](https://github.com/TheorySwampland/ising-model/blob/03730f12985916b151f8492d08a6d4c7ad442bfb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/configuration-potential.md), with [independent review](https://github.com/TheorySwampland/ising-model/blob/03730f12985916b151f8492d08a6d4c7ad442bfb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/msg/configuration-potential-review.md), derives \(\delta L=A\delta\), \(A=\mathcal L-k\). A realizable eighteen-spin shell gives
 \[
 k_0=1-3\tanh(2\beta_c)\le-2/13.
 \]

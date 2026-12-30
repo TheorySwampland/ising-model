@@ -4,7 +4,7 @@ Unit: Ising 3.3.6. Author: root / Lacia. Date: 2026-10-09 UTC. Complete developm
 
 Eliminating a region with two retained terminals preserves a pair-ferromagnetic spin law and a nonnegative linear conditional source. Its conditional source variance is no longer constant. This manuscript identifies the additional energy insertion, bounds its coefficient by the two effective source weights, and proves a positive quadratic coefficient comparison. The identities hold in the original normalized allocation experiment at every common observation strength. A coefficient comparison at zero field is not asserted to compare the full Gaussian posterior variance.
 
-The starting point is the fully reviewed one-terminal result [AP](batch12-thermal-articulation-reduction.md), [complete review](../msg/batch12-thermal-articulation-review.md). The new argument below includes the changed retained interaction and the nonconstant variance explicitly. This is a finite-graph theorem, with arbitrary cycles allowed on both sides. It does not eliminate the multiply attached exterior of a finite region of the critical cubic lattice.
+The starting point is the fully reviewed one-terminal result [AP](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch12-thermal-articulation-reduction.md), [complete review](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch12-thermal-articulation-review.md). The new argument below includes the changed retained interaction and the nonconstant variance explicitly. This is a finite-graph theorem, with arbitrary cycles allowed on both sides. It does not eliminate the multiply attached exterior of a finite region of the critical cubic lattice.
 
 ## 1. Finite original model and the auxiliary branch
 
@@ -221,7 +221,7 @@ d_Y=\alpha d_{*,Y}.}
 
 These identities hold at every Gaussian strength and every deterministic field. In detail, for Z_i=u_iq_i, the original and retained denominators E exp(h dot Z) are identical. The centered original numerator is the sum of alpha times the centered effective-source numerator and the numerator of the energy insertion, all divided by this same denominator. Thus no ratio is factored or estimated separately.
 
-Using the source-Hessian and first mixed kernel of [GA11](gaussian-allocation-observation.md), linearity in a centered source gives, pointwise at every field and hence at all finite observation times,
+Using the source-Hessian and first mixed kernel of GA11, linearity in a centered source gives, pointwise at every field and hence at all finite observation times,
 
 \[
 \boxed{
@@ -312,7 +312,7 @@ The stronger candidate nu_1 at most zero is equivalent to the conditional varian
 
 The ordinary zero-field four-point sign U_4 at most zero is insufficient to conclude this candidate. GHS after each positive pin gives exactly the upper bounds (TP8); it does not set their positive right side to zero. Ding–Song–Sun Corollary 1.3 compares a field covariance to its zero-field value, not these two nonzero boundary conditions.
 
-One new targeted discovery program [batch13-two-terminal-probe.py](../check/batch13-two-terminal-probe.py), [saved result](../check/batch13-two-terminal-probe.json), checked 1000 deterministically generated finite graphs with two through six interior spins, nonnegative integer source weights, and rational tanh edge parameters. Floating discovery found no strict violation of the stronger candidate; the largest floating difference was 5.69 times 10 to the minus 14. Its exact-rational witness branch was never entered. This is **not a proof or a sign certificate** and no additional scan was run. The candidate remains unproved in this manuscript, with a reproducible record if new evidence later makes it useful.
+One new targeted discovery program [batch13-two-terminal-probe.py](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/batch13-two-terminal-probe.py), [saved result](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/check/batch13-two-terminal-probe.json), checked 1000 deterministically generated finite graphs with two through six interior spins, nonnegative integer source weights, and rational tanh edge parameters. Floating discovery found no strict violation of the stronger candidate; the largest floating difference was 5.69 times 10 to the minus 14. Its exact-rational witness branch was never entered. This is **not a proof or a sign certificate** and no additional scan was run. The candidate remains unproved in this manuscript, with a reproducible record if new evidence later makes it useful.
 
 ## 8. Scope, source reading and remaining bridge
 

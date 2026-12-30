@@ -1,6 +1,6 @@
 # The physical IIC and original-source deficit interface
 
-Written 2026-10-07, unit **Ising 3.3.1**. Research checkpoint: [030e67a8e1ca0061371c8052e3cebebd818759fa](https://github.com/ACACIA0047/ising-model/commit/030e67a8e1ca0061371c8052e3cebebd818759fa).
+Written 2026-10-07, unit **Ising 3.3.1**. Research checkpoint: [030e67a8e1ca0061371c8052e3cebebd818759fa](https://github.com/TheorySwampland/ising-model/commit/030e67a8e1ca0061371c8052e3cebebd818759fa).
 
 The normalized even-channel response has an exact finite interpretation: it is twice the nonconnection probability of two **original** sourced currents, with independently biased remote partners. It also equals twice an averaged source-potential ratio after deleting one complete sourced-plus-vacuum component. Averaging these identities over the original root weights recovers the physical fourth deficit without changing the source.
 

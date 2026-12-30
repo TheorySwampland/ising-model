@@ -1,6 +1,6 @@
 # Original NS active boundaries: exact padding reduction and the remaining record likelihood
 
-2026-10-08 UTC. Ising 3.3.1, P19 research manuscript. Author: `survey_334_335`. The [independent proof review](review-ns-active-boundary-padding-interface.md) records its exact author-payload binding, actual reading scope and reviewer role. This manuscript does not modify the frozen P17/P18 manuscripts. No finite enumeration is used.
+2026-10-08 UTC. Ising 3.3.1, P19 research manuscript. Author: `survey_334_335`. The [independent proof review](../../../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-ns-active-boundary-padding-interface.md) records its exact author-payload binding, actual reading scope and reviewer role. This manuscript does not modify the frozen P17/P18 manuscripts. No finite enumeration is used.
 
 The finite results below remove queried padding from one positive-correlation lower criterion. They do not prove that the resulting original parity-record average is positive. A one-neighborhood capacity comparison and an exact legal-record likelihood ratio identify what finite energy does and does not supply. The law throughout is the original two-sourced-current law, before physical collision conditioning.
 

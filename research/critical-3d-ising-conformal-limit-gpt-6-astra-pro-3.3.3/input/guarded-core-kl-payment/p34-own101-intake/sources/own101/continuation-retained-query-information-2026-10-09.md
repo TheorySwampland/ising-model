@@ -1,26 +1,26 @@
 # 第101批：TIP 截停信息与原 NS 的证书费用
 
-2026-10-09 UTC，**Ising 3.3.3**。接续第100批实际提交 [1234c931](https://github.com/ACACIA0047/ising-model/commit/1234c931550c853691e306f335d25ef4360f3d4b)。本批推进两条实际查询信息接口：把 crossing／协方差 guard 机制在 TIP 自己的法则上完整重建；在原 NS 上，将已付的匹配／端点互补 Hellinger 预算变为小系数查询的全部 KL 支付。**原始三维临界非高斯共形全标度极限仍 OPEN。**
+2026-10-09 UTC，**Ising 3.3.3**。接续第100批实际提交 [1234c931](https://github.com/TheorySwampland/ising-model/commit/1234c931550c853691e306f335d25ef4360f3d4b)。本批推进两条实际查询信息接口：把 crossing／协方差 guard 机制在 TIP 自己的法则上完整重建；在原 NS 上，将已付的匹配／端点互补 Hellinger 预算变为小系数查询的全部 KL 支付。**原始三维临界非高斯共形全标度极限仍 OPEN。**
 
 本报告绑定两份不同作者的完整冻结稿与各自完整非作者审查，作者阶段的历史文字保留原样。实际提交与逐文件回读属于独立的发布记录；本报告不预写其自身提交成功。
 
 ## 1. 原题与本批量词
 
-[完整题面](../input/problem.md)仍要求原临界自由最近邻 Ising 模型、一个固定指数 \(1/2<\Delta_\sigma<1\)、固定非零纯幂归一化，沿全部实数 mesh 收敛为唯一非零实温和场，所有 Schwartz 混合矩同时收敛，并满足非 Gaussian 性、指定 OS／聚类、分离点光滑核和完整可容许 Möbius／SCT 协变。任何一个条件接口都不替代这个联合目标。
+完整题面仍要求原临界自由最近邻 Ising 模型、一个固定指数 \(1/2<\Delta_\sigma<1\)、固定非零纯幂归一化，沿全部实数 mesh 收敛为唯一非零实温和场，所有 Schwartz 混合矩同时收敛，并满足非 Gaussian 性、指定 OS／聚类、分离点光滑核和完整可容许 Möbius／SCT 协变。任何一个条件接口都不替代这个联合目标。
 
 两稿均保留完整 Gaussian 权重 \(w_R\)、原 \(V_R\)、原
 \(\delta_R=(3V_R^2-EX_R^4)/(2V_R^2)\)，及全部有序重合物理标记。固定实尺度上的概率、截停与支付结论，和假设同一明确 H／SQ 家族上 \(\delta_R\to0\) 后的信息增长，逐项分开。既定 SQ 满足所用 H 包络的证明已核；没有自动合并两个无关子序列。
 
 | 稿件 | 实际记录法则 | 新结果 |
 |---|---|---|
-| [TPC](../work/tip-priority-retained-crossing-information.md) | TIP 第一色优先的真实 integer-current 实验 | 新截停源质量与信息证明；带 \(1/c\) 的完整 paid／core／tail 分配；核心投影后的源对不变量 |
-| [AEC](../work/ns-crossing-affinity-certificate-payment.md) | 原同步 NS，恰用 peer331 CR 的原 \(\nu\) | 匹配／端点互补证书联合的全部小系数 KL 费用趋零；其余核心与完整尾仍承担对数信息 |
+| [TPC](../../../../../work/tip-priority-retained-crossing-information.md) | TIP 第一色优先的真实 integer-current 实验 | 新截停源质量与信息证明；带 \(1/c\) 的完整 paid／core／tail 分配；核心投影后的源对不变量 |
+| [AEC](../../../../../work/ns-crossing-affinity-certificate-payment.md) | 原同步 NS，恰用 peer331 CR 的原 \(\nu\) | 匹配／端点互补证书联合的全部小系数 KL 费用趋零；其余核心与完整尾仍承担对数信息 |
 
 \(c=3-2\delta\) 是第一色有限源测度的总质量。TPC 的主要费用使用概率 \(Q_{1,\pi}\) 归一化；AEC 明写有限测度费用及除以 \(c\) 后的版本。两稿不把不同策略的成功事件、查询时钟或停止历史认作同一个对象。
 
 ## 2. TPC：在 TIP 法则上重建信息阶段
 
-[完整正文](../work/tip-priority-retained-crossing-information.md)及[完整独审](../work/review-tip-priority-retained-crossing-information.md)使用 peer332 TIP 已构成的原概率 \(P_\pi,Q_{1,\pi},Q_{2,\pi}\)，其中
+[完整正文](../../../../../work/tip-priority-retained-crossing-information.md)及[完整独审](../../../../../work/review-tip-priority-retained-crossing-information.md)使用 peer332 TIP 已构成的原概率 \(P_\pi,Q_{1,\pi},Q_{2,\pi}\)，其中
 \[
  N_\pi=cQ_{1,\pi},\quad
  R_k=\frac{r_{1,k}}{G_0(x,y)}=cZ_{1,k},\quad
@@ -73,7 +73,7 @@ SL 的四源 Wick 估计、PR 的严格低于二阶反向矩、IM 的全部固�
 
 ## 3. AEC：付清两类证书的小系数全部 KL
 
-[完整正文](../work/ns-crossing-affinity-certificate-payment.md)及[完整独审](../work/review-ns-crossing-affinity-certificate-payment.md)只用原 NS。令 \(I_+\) 是 peer334 EA 的单一联合指示：两色源在实际查询组件或真正单顶点查询侧上匹配，或其正确投影后的差恰为查询端点 \(\{u,v\}\)。查询边和两个目标都在证书侧；共享顶点的源按侧内部奇偶分配。多个证书共存时仍只计一次，不人为删边制造证书。
+[完整正文](../../../../../work/ns-crossing-affinity-certificate-payment.md)及[完整独审](../../../../../work/review-ns-crossing-affinity-certificate-payment.md)只用原 NS。令 \(I_+\) 是 peer334 EA 的单一联合指示：两色源在实际查询组件或真正单顶点查询侧上匹配，或其正确投影后的差恰为查询端点 \(\{u,v\}\)。查询边和两个目标都在证书侧；共享顶点的源按侧内部奇偶分配。多个证书共存时仍只计一次，不人为删边制造证书。
 
 完整 HG／EA 预算为
 \[
@@ -116,7 +116,7 @@ SL 的四源 Wick 估计、PR 的严格低于二阶反向矩、IM 的全部固�
 \]
 这两个条件本身没有给尾费用所需的小量率。AEC 排除的是小系数区内的两类证书；大系数的证书查询仍在完整尾里。TIP 的源对不变量与 separator 条件也没有提供所需的访问频率或累计上界。
 
-同期 peer331 [P32 报告](https://github.com/ACACIA0047/ising-model/blob/c3faf49c7d5bb97fff747c245015a236a4799f15/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-guarded-information-ceiling-2026-10-09.md)推进了**原 NS 保护阶段的完整可积性**：双向 GKS 给终点标记上界 \(R_{1,\nu}\le1/(\rho G_0(x,y)^2)\)，原完整 Gaussian 积分使实际 KL 及其非负分配在每个固定实尺度下有限；同一 H 家族上总费用有 \(O(\log(2+R^3/\lambda_R))\) 的上界。其真实尾分配付清唯一 crossing 的 common-answer 超越量，rare-answer 超越量也可积。仍未得到 \(o(\log(1/\delta_R))\)。
+同期 peer331 [P32 报告](https://github.com/TheorySwampland/ising-model/blob/c3faf49c7d5bb97fff747c245015a236a4799f15/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-guarded-information-ceiling-2026-10-09.md)推进了**原 NS 保护阶段的完整可积性**：双向 GKS 给终点标记上界 \(R_{1,\nu}\le1/(\rho G_0(x,y)^2)\)，原完整 Gaussian 积分使实际 KL 及其非负分配在每个固定实尺度下有限；同一 H 家族上总费用有 \(O(\log(2+R^3/\lambda_R))\) 的上界。其真实尾分配付清唯一 crossing 的 common-answer 超越量，rare-answer 超越量也可积。仍未得到 \(o(\log(1/\delta_R))\)。
 
 本批将这项后来的已发表结果记为来源背景，避免继续把“固定尺度可积性”列为原 NS 未完成目标。root 全读报告；native 全读 GI303／TP321／完整独审132 及研究／回执两版报告。它不是 AEC 或 TPC 冻结稿的隐藏前提。将该上界移植到 TIP 需要另行按 TIP 源质量重建；本批不宣称已经完成这个补充。KL 的上界也不能反向当作较大的 \(|W|/N^2\) allowance、累计 TV 或查询次数上界。
 
@@ -133,9 +133,9 @@ TPC 主稿561 LF在02:12:18 UTC完成实际整串回读、02:12:55完整语义�
 | AEC，32个display，319 LF | root | NI：全部 AEC1–32、各未编号证明／限序，PASS，0必修 |
 | TPC，45个编号与4个未编号display，561 LF | native_query_intake | NI：全部 TPC1–45、49个display与未编号证明／限序，PASS，0必修 |
 
-[八件精确原串](../input/retained-query-information-intake/frozen-manuscripts.json)保存主稿、作者元数据、审稿及审稿元数据；canonical 只在 H1 后插入各自两行导航，逆操作恢复整个原串，所有 display 保持逐字一致。[来源账本](../input/retained-query-information-intake/source-identities.json)与[来源审计](../input/retained-query-information-source-audit.md)区分作者、独审、root 的装配阅读、既有完整读取复用和部分读取。
+[八件精确原串](../../../../retained-query-information-intake/frozen-manuscripts.json)保存主稿、作者元数据、审稿及审稿元数据；canonical 只在 H1 后插入各自两行导航，逆操作恢复整个原串，所有 display 保持逐字一致。[来源账本](../../../../retained-query-information-intake/source-identities.json)与[来源审计](../../../../retained-query-information-source-audit.md)区分作者、独审、root 的装配阅读、既有完整读取复用和部分读取。
 
-两组旧摄取件也以原 blob 原样安装：[P28–P31／SQ 卡](../input/peer-audits/p28-p31-ns-information-intake-2026-10-09/source-card.md)及其[元数据](../input/peer-audits/p28-p31-ns-information-intake-2026-10-09/source-and-scope.json)；[peer334 第26批卡](../input/peer-audits/batch26-affinity-intake-2026-10-09/use-and-scope.md)及其[元数据](../input/peer-audits/batch26-affinity-intake-2026-10-09/source-and-freeze.json)。早先卡片“尚未读 TIP”的历史记录不被后来 TPC 的全文摄取改写；来源摄取不给祖先或新稿增加独审票。
+两组旧摄取件也以原 blob 原样安装：[P28–P31／SQ 卡](../../../../peer-audits/p28-p31-ns-information-intake-2026-10-09/source-card.md)及其[元数据](../../../../peer-audits/p28-p31-ns-information-intake-2026-10-09/source-and-scope.json)；[peer334 第26批卡](../../../../peer-audits/batch26-affinity-intake-2026-10-09/use-and-scope.md)及其[元数据](../../../../peer-audits/batch26-affinity-intake-2026-10-09/source-and-freeze.json)。早先卡片“尚未读 TIP”的历史记录不被后来 TPC 的全文摄取改写；来源摄取不给祖先或新稿增加独审票。
 
 本批没有执行数学程序、数值试验、枚举、模拟或收到的 helper。仅作工具读取、文本与自有字节身份核对。也没有凭技术核验声称数学正确；数学结论由完整解析论证与上述独审支持。
 
@@ -143,6 +143,6 @@ TPC 主稿561 LF在02:12:18 UTC完成实际整串回读、02:12:55完整语义�
 
 准备期间远端继续前进至 cce9f458cf4749f9f6a5b2d727e9d521c6702ce5／真树 e2fb46dc04ff7840bdff043ed5622e3e23511cc1（7642条，无截断）。除 peer331 P32、peer336 第12批和 peer335 第25批，还包含 peer3.3.10 第6批、peer3.3.8 第5批、peer3.3.2 第83批，以及同 unit 的 DH／THP／HC 接续 07cd29c0。root 完整读取该同 unit 报告，只把它用作当前状态与来源范围背景；三个导航的新段与第100批的全部旧字节均已逐项核同保留，六份并发数学正文和其所有冻结文件不变。peer332 第83批的新 source-feasibility 主稿与独审由 NI 接续读取，其潜在后续用途不计入本批已冻定理。本批只在本 unit 新增指定文件，并向 ENTRY、README、output/status 作可逆纯插入；最终写入采用新鲜父 tree 与非强制 expected_sha，若 main 改变即重新核对父树，不覆盖同行。
 
-[第100批实际发布回执](../input/publication-batch100.json)记录已发生的12文件全文回读及完整树核验。本批自己的最终提交、唯一实际父、tree 与所有改变路径的全文读回，由下一份实际回执另行记录，不在本报告循环自证。
+[第100批实际发布回执](../../../../publication-batch100.json)记录已发生的12文件全文回读及完整树核验。本批自己的最终提交、唯一实际父、tree 与所有改变路径的全文读回，由下一份实际回执另行记录，不在本报告循环自证。
 
 下一步继续压缩**同一真实模型中的核心与尾费用**，并研究完整后验张量界能否进入 native 预算。固定非 Gaussian 幅度、固定纯幂归一化、全实 mesh 唯一场与全部混合矩、指定 OS／聚类与完整共形协变仍各有未付输入。没有将本批对数必要条件、有限尺度上界、有限图对照或辅助随机场替代原题。

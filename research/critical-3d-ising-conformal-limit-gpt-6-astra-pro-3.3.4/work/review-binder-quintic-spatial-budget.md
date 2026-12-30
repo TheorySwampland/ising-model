@@ -300,7 +300,7 @@ All five repository records below have independently matched the fixed tree's by
 
 ### R1. Same-unit scalar repair
 
-Source: [work/gaussian-detection-repair.md in Ising 3.3.4](https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md).
+Source: [work/gaussian-detection-repair.md in Ising 3.3.4](https://github.com/TheorySwampland/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-detection-repair.md).
 
 - 12,247 bytes.
 - SHA256: d8119733217ec92d8f1391115229e0d54c41573e9e4f56e5b676f3b22fbb250d.
@@ -310,7 +310,7 @@ Source: [work/gaussian-detection-repair.md in Ising 3.3.4](https://github.com/AC
 
 ### R2. SB bulk geometry
 
-Source: [3.3.3 work/square-root-scale-binder-cubic.md](https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md); cache observation12_square-root-scale-binder-cubic.md.
+Source: [3.3.3 work/square-root-scale-binder-cubic.md](https://github.com/TheorySwampland/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/square-root-scale-binder-cubic.md); cache observation12_square-root-scale-binder-cubic.md.
 
 - 24,761 bytes.
 - SHA256: e23bb590476602c9f656b9aeaf8c5a309a06536a4839b2d01203e6120028b826.
@@ -321,7 +321,7 @@ Source: [3.3.3 work/square-root-scale-binder-cubic.md](https://github.com/ACACIA
 
 ### R3. Prior source-first contraction
 
-Source: [plain-pro work/fifth-residual-six-point-budget.md](https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md); cache observation12_fifth-residual-six-point-budget.md.
+Source: [plain-pro work/fifth-residual-six-point-budget.md](https://github.com/TheorySwampland/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fifth-residual-six-point-budget.md); cache observation12_fifth-residual-six-point-budget.md.
 
 - 20,617 bytes.
 - SHA256: 61e62357c2bef4891d7bd362a3dcf627abe66fd0b9e11c85540f4cb12c6450c0.
@@ -331,7 +331,7 @@ Source: [plain-pro work/fifth-residual-six-point-budget.md](https://github.com/A
 
 ### R4. QF finite matching proof
 
-Source: [3.3.3 work/full-mask-quintic-budget.md](https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-quintic-budget.md); cache observation12_full-mask-quintic-budget.md.
+Source: [3.3.3 work/full-mask-quintic-budget.md](https://github.com/TheorySwampland/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/full-mask-quintic-budget.md); cache observation12_full-mask-quintic-budget.md.
 
 - 28,840 bytes.
 - SHA256: e070c5cc12f0d69ef53183910ae53efaf72d813ee41da28812f84aa1df198e47.
@@ -341,7 +341,7 @@ Source: [3.3.3 work/full-mask-quintic-budget.md](https://github.com/ACACIA0047/i
 
 ### R5. Earlier Binder-sensitive quintic precedent
 
-Source: [plain-pro work/quintic-rooted-spatial-control.md](https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/quintic-rooted-spatial-control.md); cache observation12_quintic-rooted-spatial-control.md.
+Source: [plain-pro work/quintic-rooted-spatial-control.md](https://github.com/TheorySwampland/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/quintic-rooted-spatial-control.md); cache observation12_quintic-rooted-spatial-control.md.
 
 - 19,954 bytes.
 - SHA256: 1b1107983d4f8026343059eb4cfd2d8b12c365dcc776327c0591b0b5e7d1d55d.

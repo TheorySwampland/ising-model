@@ -1,6 +1,6 @@
 # Independent review of the hidden-mark query bridge
 
-Date: 2026-10-09. Reviewer: endpoint-bridge lane. Reviewed complete manuscript: [query bridge](../work/query-bridge.md). The reviewer did not participate in developing the finite theorem or the coordinator's finite-box extension. The development checks were not rerun; all identities, constants, and limit arguments below were reconstructed analytically.
+Date: 2026-10-09. Reviewer: endpoint-bridge lane. Reviewed complete manuscript: [query bridge](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/query-bridge.md). The reviewer did not participate in developing the finite theorem or the coordinator's finite-box extension. The development checks were not rerun; all identities, constants, and limit arguments below were reconstructed analytically.
 
 **Verdict: PASS for the finite theorem and the exact extension to the prescribed critical free state.** The reviewed main-file SHA-256 is `a9f3af045f852f2c87d4365bc8604020bc201e51a20cce74cce7cc3c7be43bca`. This includes equations (36)–(40), the explicit condition \(C_{12}>0\) in (11), and the corrected failure-record equation references. No positive macroscopic fourth-deficit estimate is obtained.
 

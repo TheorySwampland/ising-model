@@ -31,7 +31,7 @@ The inner event uses edges with both endpoints in \(\Lambda_n\); the outer event
 
 ## Primary input
 
-[Panis, arXiv:2406.15243v2](https://arxiv.org/html/2406.15243v2#S5), [archived TeX](../input/arxiv/2406.15243v2/source/SusceptibilityV1.tex):
+[Panis, arXiv:2406.15243v2](https://arxiv.org/html/2406.15243v2#S5), [archived TeX](../input/arxiv/2406.15243v2/README.md):
 
 * Theorem 2.5, lines 354–372: the three mixing and source-independence conclusions.
 * Section 5 regular-scale definition and abundance theorem, lines 938–953. With any fixed \(\gamma>2\), there are at least \(c\log_2(M/m)\) regular scales between \(m\) and \(M\) when \(m^\gamma\le M\). The constants are uniform at \(\beta_c\), where \(\xi=\infty\).
@@ -41,7 +41,7 @@ The inner event uses edges with both endpoints in \(\Lambda_n\); the outer event
 * Good-event switching and the mixture formula, lines 1002–1028 and 1103–1121.
 * Source comparison and closure, lines 1123–1165, especially P2 comparison of the normalized mixture weights, and the second application at the smaller outside scale.
 
-[Aizenman–Duminil-Copin, arXiv:1912.07973v4](https://arxiv.org/pdf/1912.07973v4), abbreviated ADC, [archived TeX](../input/arxiv/1912.07973v4/source/4D_triviality_June_2021_final.tex):
+[Aizenman–Duminil-Copin, arXiv:1912.07973v4](https://arxiv.org/pdf/1912.07973v4), abbreviated ADC, [archived TeX](../input/arxiv/1912.07973v4/README.md):
 
 * Lemma 6.7 (label `lem:G`), lines 1794–1825, splits a sourced crossing into a backbone crossing and a remaining sourceless crossing. Its equation `eq:aahaha` bounds the latter by the sum of squared two-point functions between the two annular boundaries. This is the mechanism to reuse with (H); do not use the numerical powers printed for dimension four.
 * The same sourceless estimate appears at lines 908–913, label `eq:bound sourceless`.

@@ -66,7 +66,7 @@ Indeed discard \(F\le1\), retain only the initial indicator in FSD3, and then us
 
 ## 3. The original lifetime, including the compact-radius extension
 
-[QH20](https://github.com/ACACIA0047/ising-model/blob/63e473c0de70dd01910a8a31c77e25139cd1fc46/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-extinction-query-horizon.md) gives a fixed model threshold \(R_0\ge2\) and
+[QH20](https://github.com/TheorySwampland/ising-model/blob/63e473c0de70dd01910a8a31c77e25139cd1fc46/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-extinction-query-horizon.md) gives a fixed model threshold \(R_0\ge2\) and
 \(P_R(\tau>t)\le\min(1,C_\tau\sqrt{\lambda_R/t})\) for \(R\ge R_0\), \(t>0\). It is a theorem in the ordinary unweighted law. It has a separate proof from the source's extinction-weighted statement. Adjoining the independent target pair leaves its probability unchanged.
 
 Here is an explicit extension to \(1\le R\le R_0\), rather than an assumed extension of QH's printed range. For the generating-pair/current marginal only,

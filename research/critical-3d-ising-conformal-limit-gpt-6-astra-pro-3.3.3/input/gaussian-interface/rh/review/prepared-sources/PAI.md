@@ -1,6 +1,6 @@
 # Physical natural-plane records and allocation-compatible information
 
-Batch 93 adoption, 2026-10-08 UTC: frozen raw blob 2c4dab90aaa9f4d809e6d78e52a909418804ee5e; its original pending-review text below is historical. The [complete review](review-physical-plane-allocation-coarsening.md) is frozen PASS with zero mandatory changes. Author: current_six_degree_continuation. Actual complete independent nonauthor reviewer: retained_profile_continuation; the older prospective root-reviewer label is preserved as historical metadata. Exact source objects and reversible adoption are recorded in [the adoption audit](../input/total-dose-and-quotient-source-audit.md).
+Batch 93 adoption, 2026-10-08 UTC: frozen raw blob 2c4dab90aaa9f4d809e6d78e52a909418804ee5e; its original pending-review text below is historical. The [complete review](../../../../matching-and-growth/own93-intake/sources/work/review-physical-plane-allocation-coarsening.md) is frozen PASS with zero mandatory changes. Author: current_six_degree_continuation. Actual complete independent nonauthor reviewer: retained_profile_continuation; the older prospective root-reviewer label is preserved as historical metadata. Exact source objects and reversible adoption are recorded in the adoption audit.
 
 Unit Ising 3.3.3. 2026-10-08 UTC. Author: current_six_degree_continuation. New research checkpoint PAI, version 1; independent review pending. Root assigned the direction and source locations but supplied no step of the new quotient/projection argument before this version. All older frozen manuscripts remain unchanged.
 
@@ -198,9 +198,9 @@ All statements were derived on actual fixed-radius laws. Finite observers are co
 
 ## Source links
 
-- [GA](https://github.com/ACACIA0047/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/gaussian-allocation-observation.md).
-- [DL](https://github.com/ACACIA0047/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/allocation-directional-laplace.md).
-- [WS](https://github.com/ACACIA0047/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-observation-gaussian-source.md).
-- [WA](https://github.com/ACACIA0047/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-allocation-observation.md).
-- [RLS](https://github.com/ACACIA0047/ising-model/blob/d9e22797bd21cd536d18bb0bf04b99bca742ecf4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/random-natural-plane-recovery-and-section-mass.md).
+- [GA](https://github.com/TheorySwampland/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/gaussian-allocation-observation.md).
+- [DL](https://github.com/TheorySwampland/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/allocation-directional-laplace.md).
+- [WS](https://github.com/TheorySwampland/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-observation-gaussian-source.md).
+- [WA](https://github.com/TheorySwampland/ising-model/blob/ef6a2f7b264e1d87250f3a842d6bcb09d12ab6f2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-allocation-observation.md).
+- [RLS](https://github.com/TheorySwampland/ising-model/blob/d9e22797bd21cd536d18bb0bf04b99bca742ecf4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/random-natural-plane-recovery-and-section-mass.md).
 

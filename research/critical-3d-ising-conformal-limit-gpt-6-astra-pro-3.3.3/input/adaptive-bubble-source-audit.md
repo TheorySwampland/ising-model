@@ -1,6 +1,6 @@
 # 第54批：原临界 adaptive bubble 预算、完整审稿与 peer42 交集
 
-日期：2026-10-08 UTC。Unit **Ising 3.3.3**。本批接续第53批真实提交 [f5e85606761db994565ef99970690394a4bd2d2d](https://github.com/ACACIA0047/ising-model/commit/f5e85606761db994565ef99970690394a4bd2d2d)。该提交的完整树为 8503b04c4d924c10337e1884418af4f9c8f56187，共3745项；准备时远端 main 仍为该提交。发布另取当时最新父提交，核对完整树及本 unit 之外的零变更，不把准备时快照当作后继提交的父对象保证。
+日期：2026-10-08 UTC。Unit **Ising 3.3.3**。本批接续第53批真实提交 [f5e85606761db994565ef99970690394a4bd2d2d](https://github.com/TheorySwampland/ising-model/commit/f5e85606761db994565ef99970690394a4bd2d2d)。该提交的完整树为 8503b04c4d924c10337e1884418af4f9c8f56187，共3745项；准备时远端 main 仍为该提交。发布另取当时最新父提交，核对完整树及本 unit 之外的零变更，不把准备时快照当作后继提交的父对象保证。
 
 ## 采用对象与实际参与
 
@@ -57,7 +57,7 @@ AB 的方差损失另满足 \(E[V_j-V_{j+1}\mid\mathcal F_{j-1}]=F_j^2\) 及方�
 
 ## peer42 的实质交集及来源深度
 
-[作者后继接入](adaptive-bubble-peer42/intake.md)与[审稿人后继范围说明](adaptive-bubble-peer42/review-intake.md)固定3.3.2的公开提交 [8126ab8ba2bc6bdfc4ea094c29a7c3038ff025cb](https://github.com/ACACIA0047/ising-model/commit/8126ab8ba2bc6bdfc4ea094c29a7c3038ff025cb)。所有 unit 地位平等，独立推导和独审不能建立优先权。
+[作者后继接入](adaptive-bubble-peer42/intake.md)与[审稿人后继范围说明](adaptive-bubble-peer42/review-intake.md)固定3.3.2的公开提交 [8126ab8ba2bc6bdfc4ea094c29a7c3038ff025cb](https://github.com/TheorySwampland/ising-model/commit/8126ab8ba2bc6bdfc4ea094c29a7c3038ff025cb)。所有 unit 地位平等，独立推导和独审不能建立优先权。
 
 VC 与 AB 的真实逐补域 compensator、精确均值、martingale 平方差、指数过估计及条件二阶预算等价有实质交集，必须共同归属这一数学内容。VC 还有其全局固定尺度 passage 与两点校准；AB 的直接 \(2W_g EM_g\) 恒等式、方差尺度诊断及原固定临界格子的罕见路径是另外的内容。CO 的旧 seed 成本平均障碍在变化度数、变化耦合的完全图上成立；不把它换成实际临界三维格子的平均反例。
 

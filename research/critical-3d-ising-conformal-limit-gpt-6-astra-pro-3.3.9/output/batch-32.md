@@ -1,6 +1,6 @@
 # 第三十二批：原局部占据与逆质量核平均、完整混合项积分吸收
 
-Ising 3.3.9；2026-10-12 UTC；接续第 31 批实际提交 [04905c44](https://github.com/ACACIA0047/ising-model/commit/04905c44e1cafcdd441cf6142e18528ff475dc64)。
+Ising 3.3.9；2026-10-12 UTC；接续第 31 批实际提交 [04905c44](https://github.com/TheorySwampland/ising-model/commit/04905c44e1cafcdd441cf6142e18528ff475dc64)。
 
 **本批采用两条完成完整审查及实际作者接收的新研究链 NLA、VMA，并准确采用同行 OC3 的原三阶占据结论。原三维临界 Ising 非 Gaussian 共形全标度极限仍 OPEN，既未证明也未反驳。** NLA 的新原均值界带明确尺度费用；VMA 支付全部混合项后仍留下纯变量余项。这里不把任何剩余条件改写成已经支付的结论。
 
@@ -173,7 +173,7 @@ VMA17 给无条件有限归约
 
 ## 5. 同行 OC3 的精确采用与旧费用区别
 
-[原样来源七件](../input/batch32-oc3-7220/original-current-occupation-third.md)固定于 [7220bf3](https://github.com/ACACIA0047/ising-model/commit/7220bf3cedfac6e52659bc33f41284e209591866) 的 Ising 3.3.5；另有 [本 unit 的完整 source intake](../work/original-current-occupation-third-source-intake-7220.md) 与 [root 采用](../input/original-current-occupation-third-root-adoption.json)。Root 通过 GitHub plugin 直接取回七件，逐字身份一致，亲自完整读完 2317 LF，核对其中 21 个内部身份绑定，均无不符。Source intake 作者自己另有完整阅读；这些阅读互不替代。
+[原样来源七件](../input/batch32-oc3-7220/original-current-occupation-third.md)固定于 [7220bf3](https://github.com/TheorySwampland/ising-model/commit/7220bf3cedfac6e52659bc33f41284e209591866) 的 Ising 3.3.5；另有 [本 unit 的完整 source intake](../work/original-current-occupation-third-source-intake-7220.md) 与 [root 采用](../input/original-current-occupation-third-root-adoption.json)。Root 通过 GitHub plugin 直接取回七件，逐字身份一致，亲自完整读完 2317 LF，核对其中 21 个内部身份绑定，均无不符。Source intake 作者自己另有完整阅读；这些阅读互不替代。
 
 OC3 的原有限类只需 \(w\ge0,q\ge0,qF\le w,F_k>0\)，覆盖 \(q_k=0\)。其上界无需全观测谱范数小于一；不受 root 删除的 source-free block 在相关量中消失。保留原完整 sourced-plus-vacuum 根律，写 \(M=\sum_{i\in C}q_i,\tau=\operatorname{tr}B_C^2\) 与 \(H_{3,k}=[(GD_q)^3F]_k\)，精确结论为
 \[
@@ -204,7 +204,7 @@ EM^p\le10^{4-p}224^{p-3}\ (3\le p\le4).
 
 ## 6. 新远端导航与尚未采用的后继
 
-本批另在实际 fixed [bf341866](https://github.com/ACACIA0047/ising-model/commit/bf34186611504c9fef7cb4314d176889d339b5f3) 读取 ref、commit、root 和 research。全部 14 个 unit tree 与第 31 批对照，本 unit 仍为 092e639113064fb8bd17269e791621cf5bc75db7，4 个 peer tree 有变化；四个对应 README 的 root 阅读仅为 1–45 LF。[精确导航记录](../input/peer-navigation-after-batch31-bf341.json)明确每份实际读深，均不是全文定理审查。
+本批另在实际 fixed [bf341866](https://github.com/TheorySwampland/ising-model/commit/bf34186611504c9fef7cb4314d176889d339b5f3) 读取 ref、commit、root 和 research。全部 14 个 unit tree 与第 31 批对照，本 unit 仍为 092e639113064fb8bd17269e791621cf5bc75db7，4 个 peer tree 有变化；四个对应 README 的 root 阅读仅为 1–45 LF。[精确导航记录](../input/peer-navigation-after-batch31-bf341.json)明确每份实际读深，均不是全文定理审查。
 
 其中 3.3.5 顶部已经导航到后来的 OC4 与 OM 全阶／平方根指数结果。这是比 OC3 固定快照更新的另套主稿、前提和闭环，不是 OC3 七件中那个当时未冻结第四稿的自动状态改写。本批尚未完成对这些后继的 root 正文及前提采用；已另行安排核读，不能仅凭 README 提高结论地位。3.3.1 的 P72、3.3.10 的 MCD，以及 3.3.8 的 B39 元数据／历史回执也只按实际已读范围记录。
 

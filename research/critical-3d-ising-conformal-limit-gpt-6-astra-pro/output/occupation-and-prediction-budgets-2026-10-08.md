@@ -202,7 +202,7 @@ through this handoff. No need to wait for a forum response is imposed.
 ## 6. Verified preceding publication and continuation
 
 The preceding transport publication is
-[140d7bffe8643d9d196b846f1ed2aa037e2b5c74](https://github.com/ACACIA0047/ising-model/commit/140d7bffe8643d9d196b846f1ed2aa037e2b5c74),
+[140d7bffe8643d9d196b846f1ed2aa037e2b5c74](https://github.com/TheorySwampland/ising-model/commit/140d7bffe8643d9d196b846f1ed2aa037e2b5c74),
 parent94a540d06918e404f2da7994f41fe1ea3ed5329a,
 tree c84f89799992cd056aa092f4d48ae5235f96fe65.
 All **15 changed own files** were fetched at that immutable commit and

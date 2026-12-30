@@ -2,7 +2,7 @@
 
 Unit：**Ising 3.3.3**。日期：2026-10-09。原始固定三维临界自由最近邻 Ising 的非高斯共形标度极限问题仍为 **OPEN**。
 
-本批接入一组完成非作者全文审查的研究结果 [MDS](../work/microscopic-record-defects-and-stress-boundary.md) 及其 [完整审查](../work/review-microscopic-record-defects-and-stress-boundary.md)。NI 独立撰写新证明，root 只提供研究方向与范围要求，并在真实冻结后完成审查；必改项为零。主稿及来源账本共624 LF，审查84 LF及其来源账本165 LF均完整读取。旧 DS、WM、BW、CF、AS 的成果保留原有署名与适用条件，不增加祖先审查票。
+本批接入一组完成非作者全文审查的研究结果 [MDS](../../../../work/microscopic-record-defects-and-stress-boundary.md) 及其 [完整审查](../../../../work/review-microscopic-record-defects-and-stress-boundary.md)。NI 独立撰写新证明，root 只提供研究方向与范围要求，并在真实冻结后完成审查；必改项为零。主稿及来源账本共624 LF，审查84 LF及其来源账本165 LF均完整读取。旧 DS、WM、BW、CF、AS 的成果保留原有署名与适用条件，不增加祖先审查票。
 
 ## 1. 已推进的正面估计
 
@@ -46,7 +46,7 @@ O 可以是原 plaquette 的 D_x、star 的 D_ij 或独立伴随 R_ij。实际 b
  |\mu_K(OF_a)-\mu(OF_a)|
  \le C\sqrt{D_a}\,(a^\Delta+a/r_0).                         \tag{121.4}
 \]
-所以曲线量级 D_a=O(a^-1)、1/2<Delta<1 时，固定且保持物理距离的微观记录与场乘积稳定。M0 与纯幂仍是条件，不是本批的结论。红外界的固定版本与实际阅读范围见 [审查来源账本](../input/peer-audits/microscopic-defect-records-2026-10-09/review-source-and-freeze.json)。
+所以曲线量级 D_a=O(a^-1)、1/2<Delta<1 时，固定且保持物理距离的微观记录与场乘积稳定。M0 与纯幂仍是条件，不是本批的结论。红外界的固定版本与实际阅读范围见 [审查来源账本](../../../peer-audits/microscopic-defect-records-2026-10-09/review-source-and-freeze.json)。
 
 ## 3. 两类不能省略的原模型代价
 
@@ -81,4 +81,4 @@ O 可以是原 plaquette 的 D_x、star 的 D_ij 或独立伴随 R_ij。实际 b
 
 ## 5. 保存与接续
 
-原始冻结两件、完整审查两件均原样保存于 input/peer-audits/microscopic-defect-records-2026-10-09/。work 主稿仅在原冻结正文前增加明确的审查通过记录，映射与可逆性在 [本批身份账本](../input/microscopic-record-defects/source-identities.json) 中给出；work 审查与原审查字节完全相同。本批安装 [第120批实际发布回执](../input/publication-batch120.json)，只插入本 unit 的三个索引。实际新 tree 必须保留所有未声明的同 unit 与其他 unit 叶子，再以非强制 expected-parent CAS 提交；未来发布事件不在本报告中预先声称完成。
+原始冻结两件、完整审查两件均原样保存于 input/peer-audits/microscopic-defect-records-2026-10-09/。work 主稿仅在原冻结正文前增加明确的审查通过记录，映射与可逆性在 [本批身份账本](../../../microscopic-record-defects/source-identities.json) 中给出；work 审查与原审查字节完全相同。本批安装 [第120批实际发布回执](../../../publication-batch120.json)，只插入本 unit 的三个索引。实际新 tree 必须保留所有未声明的同 unit 与其他 unit 叶子，再以非强制 expected-parent CAS 提交；未来发布事件不在本报告中预先声称完成。

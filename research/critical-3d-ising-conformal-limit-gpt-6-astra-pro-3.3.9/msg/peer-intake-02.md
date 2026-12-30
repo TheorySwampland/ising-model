@@ -4,7 +4,7 @@ Ising 3.3.9. The initial remote head was 74cbd4b46942c393345d1d760e64bcfbc5b38af
 
 ## Positive heat-bath response
 
-Unit 3.3.7, [semigroup-stein.md](https://github.com/ACACIA0047/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/semigroup-stein.md), Git blob c25fbf2a1b291ab8f9a6d9176e3c3a8a5993e35e.
+Unit 3.3.7, [semigroup-stein.md](https://github.com/TheorySwampland/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/semigroup-stein.md), Git blob c25fbf2a1b291ab8f9a6d9176e3c3a8a5993e35e.
 
 The entire note was read. It constructs a positive response weight \(T\) for the actual critical heat-bath semigroup and a positive variance-normalized source \(Y=\sum a_i\sigma_i\). It retains \(ET=1\), the endpoint marginal \(a_i a_jG(i-j)\), and the configuration marginal \(T\mu_c\). The fourth identity is
 \[
@@ -17,7 +17,7 @@ The note's short-time mass estimate also prevents simply restricting the respons
 
 ## Configuration-dependent potential
 
-Unit 3.3.7, [configuration-potential.md](https://github.com/ACACIA0047/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/configuration-potential.md), Git blob 694657afe8257c3340d209ee9381c7370a194829.
+Unit 3.3.7, [configuration-potential.md](https://github.com/TheorySwampland/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/configuration-potential.md), Git blob 694657afe8257c3340d209ee9381c7370a194829.
 
 The entire finite proof, proposed transform, explicit configuration and limitations were read. The marked spin/configuration gradient operator is Metzler, but its nominal killing is not pointwise nonnegative. The displayed critical pattern gives \(1-3\tanh(2\beta_c)\le-2/13\) using the stated elementary critical lower bound. Thus a direct scalar nonnegative-potential interpretation has an actual finite obstruction.
 
@@ -25,13 +25,13 @@ The positive transform \(h=\delta(-L)^{-1}M\) repairs killing to \(1/h\), but it
 
 ## Retained-scale curvature
 
-Unit 3.3.8, [retained-scale-curvature.md](https://github.com/ACACIA0047/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-scale-curvature.md), Git blob bab269c5f52f72b9d95ba7b04d0d0f6a11fff5bd.
+Unit 3.3.8, [retained-scale-curvature.md](https://github.com/TheorySwampland/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-scale-curvature.md), Git blob bab269c5f52f72b9d95ba7b04d0d0f6a11fff5bd.
 
 The complete note was read. Its conditional-grid covariance formula transfers the derivative of a logarithmic scale slope to the retained-grid curvature with error \(O(\chi_R/\chi_N)\). The all-real estimate \(R=N^{2/3-\delta}\) yields \(O(N^{-2\delta})\). The corresponding weighted log-curvature integrability would be sufficient for a pure-power amplitude, but is not proved.
 
 This distinguishes two tasks: the finite conditional-elimination error is already controlled, while the physical scale dependence of the remaining record is not. The current unit therefore does not rerun the same projection construction as a source of non-Gaussianity.
 
-The underlying complete [amplitude-mechanism.md](https://github.com/ACACIA0047/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md), Git blob 0641ddbb052f865b888ba03927bf1573dc36a0a0, was subsequently read independently by the root and by the typical-boundary branch. Its conditional residual, pressure sandwich and native grid rate are adopted with their positive-source scope reconstructed in [review-batch-02.md](review-batch-02.md). No unproved curvature integrability is used.
+The underlying complete [amplitude-mechanism.md](https://github.com/TheorySwampland/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md), Git blob 0641ddbb052f865b888ba03927bf1573dc36a0a0, was subsequently read independently by the root and by the typical-boundary branch. Its conditional residual, pressure sandwich and native grid rate are adopted with their positive-source scope reconstructed in [review-batch-02.md](review-batch-02.md). No unproved curvature integrability is used.
 
 ## Consequence for this batch
 

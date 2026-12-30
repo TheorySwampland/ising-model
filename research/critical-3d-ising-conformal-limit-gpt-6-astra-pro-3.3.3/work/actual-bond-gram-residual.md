@@ -8,7 +8,7 @@ No positive lower bound on the Schur residual is known here. Thus the necessary 
 
 ## 1. Fixed sources and the one native Hilbert space
 
-The following complete published source objects were fetched at the single fixed commit [c3f887a7934a827d2c85c051f08d11357a605a7a](https://github.com/ACACIA0047/ising-model/tree/c3f887a7934a827d2c85c051f08d11357a605a7a), with their complete bytes and Git blob hashes checked. Their exact metadata are retained in the [companion review](review-actual-bond-gram-residual.md#fixed-dependency-metadata).
+The following complete published source objects were fetched at the single fixed commit [c3f887a7934a827d2c85c051f08d11357a605a7a](https://github.com/TheorySwampland/ising-model/tree/c3f887a7934a827d2c85c051f08d11357a605a7a), with their complete bytes and Git blob hashes checked. Their exact metadata are retained in the [companion review](review-actual-bond-gram-residual.md#fixed-dependency-metadata).
 
 | Own work file | Git blob | Used content |
 |---|---|---|

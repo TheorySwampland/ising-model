@@ -20,7 +20,7 @@ not manufacture an additional independent review of CT or its ancestors.
 
 The old FM-binding discrepancy described in the preserved review was
 resolved before the actual batch104 publication
-[80f8b2a6](https://github.com/ACACIA0047/ising-model/commit/80f8b2a6910cee83768b037f71f87714a4e875ee).
+[80f8b2a6](https://github.com/TheorySwampland/ising-model/commit/80f8b2a6910cee83768b037f71f87714a4e875ee).
 The published FM body is Git blob `a567f491a43e178a5c53923f9dcf73ee7111d78e`
 and its corrected review is `d20bf748c255ca7b277a5248cda6b1550077860f`;
 both were fetched in full at that actual commit and matched. The historical

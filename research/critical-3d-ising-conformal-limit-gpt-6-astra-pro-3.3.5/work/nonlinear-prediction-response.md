@@ -134,7 +134,7 @@ NPR6 是逐尺度真实方差规范，不是原题所要求的固定纯幂规范
 
 按原有序端点律 \(w_{N,a}w_{N,b}G_{ab}/V_N\)（包括 \(a=b\)）抽取一个 sourced current，并保留其完整带物理 marks 的 odd component。其顶点集记 S_N，完整记录记 C_N。这个是 NP 的原 native law Q；它不是两个 sourced-plus-vacuum 分量的交集律。
 
-这里的 native 分量取自第一 current 的 odd-edge 图；当 \(a=b\) 时，保留同一物理根上的两重 marks，并取该根的完整连通分量。根允许孤立，不要求图中存在奇度顶点；marks 的 parity 抵消后，空 parity／真空源通道仍保留。该约定与 [NA 的原定义和 physical avoidance 段](https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md) 一致，不把 odd-edge 分量换成正支撑或 augmented 分量。
+这里的 native 分量取自第一 current 的 odd-edge 图；当 \(a=b\) 时，保留同一物理根上的两重 marks，并取该根的完整连通分量。根允许孤立，不要求图中存在奇度顶点；marks 的 parity 抵消后，空 parity／真空源通道仍保留。该约定与 [NA 的原定义和 physical avoidance 段](https://github.com/TheorySwampland/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md) 一致，不把 odd-edge 分量换成正支撑或 augmented 分量。
 
 在一个独立的原自旋样本上观察
 
@@ -563,10 +563,10 @@ NPR1–NPR5 先在有限图证明。对固定有限观察集及固定可和源�
 
 尚缺的物理输入仍是原 native 记录中的一个实际一致正非线性预测／决策收益，或一个有严格正差的完整边界恢复估计。少量微观 pins、单个目标的无损线性 score、原 sourced-plus-vacuum 占据分支及完整独立 mask 的另一个 posterior，均不能直接替代该输入。原固定纯幂全场极限、严格非 Gaussian 幅度、同一 law 的完整共形性仍未解决。
 
-[NP]: https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md
-[NPR]: https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-prediction-hit-kernel.md
-[CP]: https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/conditional-boundary-projection-continuity.md
-[CPR]: https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-conditional-boundary-projection-continuity.md
-[BL]: https://github.com/ACACIA0047/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-lipschitz-posterior-pruning.md
+[NP]: https://github.com/TheorySwampland/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/native-prediction-hit-kernel.md
+[NPR]: https://github.com/TheorySwampland/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-native-prediction-hit-kernel.md
+[CP]: https://github.com/TheorySwampland/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/conditional-boundary-projection-continuity.md
+[CPR]: https://github.com/TheorySwampland/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-conditional-boundary-projection-continuity.md
+[BL]: https://github.com/TheorySwampland/ising-model/blob/c371505fb782c56d8dc9994101c4b30b297c3179/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/bounded-lipschitz-posterior-pruning.md
 [A22]: https://arxiv.org/pdf/2112.04248v3
 [DCP]: https://arxiv.org/html/2404.05700v2

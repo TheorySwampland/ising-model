@@ -15,7 +15,7 @@ w_L(x)=e^{-|x|_2^2/(2L^2)},\quad F_L=G w_L,\quad
 \]
 The original ordered physical pair has mass `w_L(a)w_L(b)G(a,b)/V_L`. Its first current is sourced at `a triangle b`; the second is vacuum. Both parities are queried under the fixed NS rule until both residual charge sets vanish. Repeated marks retain their original empty trace. Write `mu_L` for this original law, `F_beta` for the queried edge set, `tau=|F_beta|`, `H_beta=Z^3 minus F_beta` for the actual remaining graph, and `D_beta` for SP's finite possible active pool. All source coefficients and normalizers stay those in FL1.
 
-The established [QH proof](ns-extinction-query-horizon.md), QH5 and QH20, supplies constants independent of all sufficiently large real `L` such that
+The established [QH proof](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-extinction-query-horizon.md), QH5 and QH20, supplies constants independent of all sufficiently large real `L` such that
 \[
 F_L(x)\le\Theta_L,\qquad V_L\ge c_0L^3\Theta_L,
 \qquad
@@ -93,7 +93,7 @@ v_C=V_{H_\beta}(w_C),\qquad
 \nu_C=\sum_{x\in C}w_L(x)F_L(x)=V_L\rho_L(C).
 \tag{FL9}
 \]
-Entrywise GKS deletion monotonicity gives `0<=v_C<=nu_C`, exactly as in [FB2–FB4](ns-terminal-fragment-budget.md). Different component spin fields are independent in the residual zero-field free state. Their means vanish, including the unique infinite component: critical uniqueness and domination by the full critical state, inherited in SP/FI, are retained here.
+Entrywise GKS deletion monotonicity gives `0<=v_C<=nu_C`, exactly as in [FB2–FB4](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-terminal-fragment-budget.md). Different component spin fields are independent in the residual zero-field free state. Their means vanish, including the unique infinite component: critical uniqueness and domination by the full critical state, inherited in SP/FI, are retained here.
 
 Define the componentwise positive-cone contribution
 \[

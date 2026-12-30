@@ -1,6 +1,6 @@
 # A squared-source budget for the complete odd allocation posterior
 
-Publication navigation: [batch report](../output/continuation-squared-source-odd-allocation-2026-10-09.md) · [complete nonauthor review](review-squared-source-complete-odd-allocation-budget.md) · [exact frozen originals](../input/squared-source-odd-allocation-intake/frozen-manuscripts.json). Only this navigation was added; the reviewed body and historical author-freeze status remain unchanged.
+Publication navigation: [batch report](../output/continuation-squared-source-odd-allocation-2026-10-09.md) · [complete nonauthor review](review-squared-source-complete-odd-allocation-budget.md) · [exact frozen originals](../../../../squared-source-odd-allocation-intake/frozen-manuscripts.json). Only this navigation was added; the reviewed body and historical author-freeze status remain unchanged.
 
 Unit Ising 3.3.3. Author: retained_profile_continuation. SOA-v1, 2026-10-09 UTC. This is a new author manuscript awaiting complete nonauthor review. Root selected the question of extending the SOC linear ceiling to actual nonlinear odd prediction, but supplied no proof step below. All previous author, reviewer and peer objects remain unchanged.
 

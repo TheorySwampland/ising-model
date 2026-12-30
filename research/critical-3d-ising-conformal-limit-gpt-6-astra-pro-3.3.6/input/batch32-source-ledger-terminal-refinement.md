@@ -30,12 +30,12 @@ The B31 sources use the immutable commit **6e8d611d948f763d39df4cc336813ea020f6e
 
 The exact canonical locators are:
 
-- [TT complete main](https://github.com/ACACIA0047/ising-model/blob/6e8d611d948f763d39df4cc336813ea020f6e668/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch31-two-terminal-posterior-refinement.md).
-- [TTR complete paired review](https://github.com/ACACIA0047/ising-model/blob/6e8d611d948f763d39df4cc336813ea020f6e668/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch31-review-two-terminal.md).
-- [CM complete main](https://github.com/ACACIA0047/ising-model/blob/9d1170af23bfab7dde9eedc45d29d91cbf337d49/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch30-complete-cycle-coefficient.md).
-- [CMR complete paired review](https://github.com/ACACIA0047/ising-model/blob/9d1170af23bfab7dde9eedc45d29d91cbf337d49/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch30-review-complete-cycle.md).
-- [NQ complete main](https://github.com/ACACIA0047/ising-model/blob/6e8d611d948f763d39df4cc336813ea020f6e668/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch31-native-kernel-covariance.md).
-- [NQR complete paired review](https://github.com/ACACIA0047/ising-model/blob/6e8d611d948f763d39df4cc336813ea020f6e668/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch31-review-native-covariance.md).
+- [TT complete main](https://github.com/TheorySwampland/ising-model/blob/6e8d611d948f763d39df4cc336813ea020f6e668/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch31-two-terminal-posterior-refinement.md).
+- [TTR complete paired review](https://github.com/TheorySwampland/ising-model/blob/6e8d611d948f763d39df4cc336813ea020f6e668/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch31-review-two-terminal.md).
+- [CM complete main](https://github.com/TheorySwampland/ising-model/blob/9d1170af23bfab7dde9eedc45d29d91cbf337d49/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch30-complete-cycle-coefficient.md).
+- [CMR complete paired review](https://github.com/TheorySwampland/ising-model/blob/9d1170af23bfab7dde9eedc45d29d91cbf337d49/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch30-review-complete-cycle.md).
+- [NQ complete main](https://github.com/TheorySwampland/ising-model/blob/6e8d611d948f763d39df4cc336813ea020f6e668/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch31-native-kernel-covariance.md).
+- [NQR complete paired review](https://github.com/TheorySwampland/ising-model/blob/6e8d611d948f763d39df4cc336813ea020f6e668/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch31-review-native-covariance.md).
 
 Each retained source in sources/ uses the corresponding basename from this table. Its entire returned structured content was copied with exact LF preservation. For every source, the recomputed local Git blob equals the plugin's returned blob, and the retained body is byte-for-byte equal to the read-only local canonical origin at ising-model/ followed by the full repository path. The six exact equalities, every byte/LF/CR/SHA256/blob identity and all canonical URLs are recorded in canonical-source-identities.json. canonical-fetch-index.json records the precise repository, path, immutable ref, returned blob and retained path. These are body-identity checks, not proof checks.
 

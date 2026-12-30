@@ -291,11 +291,11 @@ There is no claim that \(\mathcal J_R\) tends to zero, that the original respons
 
 The exact main/review objects, immutable source authorities, own current full rereads and accurate same-actor reuse are listed in the source-reading register. Source review conclusions are not substituted for checking the used old proofs, and source review votes are not counted as RCE votes. The complete independent review request covers RCE1–23 and every unnumbered argument. This author candidate presently has **zero complete independent reviews**.
 
-[BCR main](../post-lts-peer-response-intake/sources/bcr-main.md) and [complete review](../post-lts-peer-response-intake/sources/bcr-review.md);
-[RPC main](../post-lts-peer-response-intake/sources/rpc-main.md) and [complete review](../post-lts-peer-response-intake/sources/rpc-review.md);
-[BCO main](../post-lts-peer-response-intake/sources/bco-main.md) and [complete review](../post-lts-peer-response-intake/sources/bco-review.md);
-[QSR main](../post-lts-peer-response-intake/sources/qsr-main.md) and [complete review](../post-lts-peer-response-intake/sources/qsr-review.md);
-[IRM main](../rpf-review-preparation/sources/IRM-main.md) and [complete review](../rpf-review-preparation/sources/IRM-review.md);
-[RPF main](../rpf-review/received-rpf/root-fusion-and-parity-measurable-irm-pool-response.md) and [complete review](../rpf-review/complete-independent-review.md);
-[WPV main](../wpv-review/received-wpv/whole-pool-response-and-colored-fk-variance.md) and [complete review](../wpv-review/complete-independent-review.md);
-[PCR main](../pcr-review/received-candidate/original-unit-pool-collisions-and-two-surviving-responses.md) and [complete review](../pcr-review/complete-independent-review.md).
+BCR main and complete review;
+RPC main and complete review;
+BCO main and complete review;
+QSR main and complete review;
+[IRM main](../input/original-conditional-colors-and-whole-matrix-response/wmj-review/received/oct11-main-frontier-audit/rpf-review-preparation/sources/IRM-main.md) and [complete review](../input/original-conditional-colors-and-whole-matrix-response/wmj-review/received/oct11-main-frontier-audit/rpf-review-preparation/sources/IRM-review.md);
+RPF main and [complete review](../input/original-conditional-colors-and-whole-matrix-response/wmj-review/received/oct11-main-frontier-audit/rpf-review/complete-independent-review.md);
+WPV main and complete review;
+PCR main and complete review.

@@ -1,6 +1,6 @@
 # Late peer intake for the second magnetic-response batch
 
-Ising 3.3.9, 2026-10-09 Asia/Shanghai. The intake is pinned to [main at 8d28306791611d3bb327ae53512d990663e1110c](https://github.com/ACACIA0047/ising-model/tree/8d28306791611d3bb327ae53512d990663e1110c). Peer files were read only. No priority judgment is made. This record checks the actual models, sources, laws and proof dependencies against the present unit's magnetic-response task.
+Ising 3.3.9, 2026-10-09 Asia/Shanghai. The intake is pinned to [main at 8d28306791611d3bb327ae53512d990663e1110c](https://github.com/TheorySwampland/ising-model/tree/8d28306791611d3bb327ae53512d990663e1110c). Peer files were read only. No priority judgment is made. This record checks the actual models, sources, laws and proof dependencies against the present unit's magnetic-response task.
 
 ## 1. Decision and provenance
 
@@ -8,9 +8,9 @@ The two complete P25 manuscripts were fetched and read through their final sourc
 
 | Manuscript | Git blob | Reader |
 |---|---|---|
-| [Initial Gaussian source response](https://github.com/ACACIA0047/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md) | dcce50b03e3d44554820b73cd6cbe53f2b8e82dd | symmetric-boundary branch |
-| [NS terminal information obstruction](https://github.com/ACACIA0047/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-terminal-information-obstruction.md) | de338be1aa1d19192a825378e0b218f2b631e655 | symmetric-boundary branch |
-| [FK source information sharpening](https://github.com/ACACIA0047/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-source-information-sharpening.md) | 5e7f1f8cc27d64d44dc77b23969946532a8b8308 | root, narrow review communicated below |
+| [Initial Gaussian source response](https://github.com/TheorySwampland/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md) | dcce50b03e3d44554820b73cd6cbe53f2b8e82dd | symmetric-boundary branch |
+| [NS terminal information obstruction](https://github.com/TheorySwampland/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-terminal-information-obstruction.md) | de338be1aa1d19192a825378e0b218f2b631e655 | symmetric-boundary branch |
+| [FK source information sharpening](https://github.com/TheorySwampland/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/fk-source-information-sharpening.md) | 5e7f1f8cc27d64d44dc77b23969946532a8b8308 | root, narrow review communicated below |
 
 **None supplies the missing bound on \(B_A^2/v_A\), a uniform positive original fourth deficit, or a bounded variance-normalized Lee–Yang zero.** The first gives useful initial inserted-response integrability on its stated original-lattice scale family. The second proves that certain proposed information and deterministic-component shortcuts fail in their stated comparison classes. The third sharpens a physical quadratic source density under FK augmentation. Their probability measures are kept distinct from the present unit's actual magnetic tilt.
 
@@ -57,7 +57,7 @@ A\Theta_LL^{-3},&|z|_\infty>L.
 \]
 It proves its new conclusions on that same family. It does not prove this envelope for all real scales, nor for an arbitrary Gaussianizing subsequence.
 
-The cited NB12 was inspected at the intake commit in [native-mean-bubble-bridge.md](https://github.com/ACACIA0047/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-mean-bubble-bridge.md), Git blob f0797b11651fb04ea370486565a62f087bd3ea19. Its \(\chi_N\)-normalized version implies IM-H because \(w_N\ge e^{-3/2}\) on the maximum-norm \(N\)-cube, hence \(\chi_N\le e^{3/2}\Theta_N\). Its outer covariance envelope gives the reverse \(\Theta_N\le C\chi_N\) after summing the full Gaussian tail. This normalization conversion is correct.
+The cited NB12 was inspected at the intake commit in [native-mean-bubble-bridge.md](https://github.com/TheorySwampland/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-mean-bubble-bridge.md), Git blob f0797b11651fb04ea370486565a62f087bd3ea19. Its \(\chi_N\)-normalized version implies IM-H because \(w_N\ge e^{-3/2}\) on the maximum-norm \(N\)-cube, hence \(\chi_N\le e^{3/2}\Theta_N\). Its outer covariance envelope gives the reverse \(\Theta_N\le C\chi_N\) after summing the full Gaussian tail. This normalization conversion is correct.
 
 The earlier proofs constructing common H/SQ scales, and the separate CIC SQ list, were not recursively re-audited in this intake. They remain inherited inputs with their stated quantifiers. In particular, the H/SQ list cannot simply be intersected with this unit's separately constructed positive-logarithmic-density good set from [magnetic-scale.md](../work/magnetic-scale.md).
 
@@ -121,7 +121,7 @@ Uniform \(L^p\) control is fully compatible with \(K_L\to0\). It does not itself
 
 The NS notation \(Z_L=R_{1,0}/V_L\) denotes a source-inserted response ratio. It is not the magnetization \(m(h)\) in the positive Gibbs law with density \(e^{hM}/Ee^{hM}\), and is not the conditional source mean given the actual boundary spins.
 
-The finite NS identities underlying the manuscript's continuation were read in [ns-two-color-source-extinction.md](https://github.com/ACACIA0047/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-two-color-source-extinction.md), Git blob 856a4607086825f041d1aa055ded9d78caf8a3f5, §§1–3 and the relevant path section. The original physical pair stays in the initial sigma field; one-step conditional parity laws give the stated nonnegative response supermartingale and finite-horizon compensated identity. The fixed-source infinite killed-current passage is inherited from KS and was not re-audited here.
+The finite NS identities underlying the manuscript's continuation were read in [ns-two-color-source-extinction.md](https://github.com/TheorySwampland/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-two-color-source-extinction.md), Git blob 856a4607086825f041d1aa055ded9d78caf8a3f5, §§1–3 and the relevant path section. The original physical pair stays in the initial sigma field; one-step conditional parity laws give the stated nonnegative response supermartingale and finite-horizon compensated identity. The fixed-source infinite killed-current passage is inherited from KS and was not re-audited here.
 
 Given that passage, IM22–IM23 have the correct limited use: Hölder controls extinction or stopped response on an event already measurable from the initial pair. It does not control a rare event chosen from a later adaptive graph. An initial \(L^p\) bound on a nonnegative supermartingale is not a terminal \(L^p\) bound. The source and scale restrictions are explicit in the peer text.
 

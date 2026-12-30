@@ -1,6 +1,6 @@
 # 批次 01：原模型中的微观消去与保留场尺度问题
 
-日期：2026-10-08 UTC。Unit：**Ising 3.3.8**。研究负责人：Lacia。研究读取快照：[`27f594bc58edea146ca5e5fe31786d3809807ef5`](https://github.com/ACACIA0047/ising-model/commit/27f594bc58edea146ca5e5fe31786d3809807ef5)。
+日期：2026-10-08 UTC。Unit：**Ising 3.3.8**。研究负责人：Lacia。研究读取快照：[`27f594bc58edea146ca5e5fe31786d3809807ef5`](https://github.com/TheorySwampland/ising-model/commit/27f594bc58edea146ca5e5fe31786d3809807ef5)。
 
 ## 1. 结论与完成边界
 

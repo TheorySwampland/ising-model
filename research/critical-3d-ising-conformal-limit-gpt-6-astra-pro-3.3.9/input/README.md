@@ -2,15 +2,15 @@
 
 ## 题面
 
-[完整题面](problem.md)是本 unit 的研究对象与完成标准，逐字复制自前序 Defect unit 的 `research/critical-3d-ising-conformal-limit-defect/input/problem.md`，来源提交 [`11f4cb0`](https://github.com/ACACIA0047/ising-model/commit/11f4cb071a9f4fc96087f31676fd34b64c152979)。题面内保留原始 Atlas 地址和固定版本。初始方向由 [ENTRY.md](../ENTRY.md)规定，不改变题面的模型或量词。
+[完整题面](problem.md)是本 unit 的研究对象与完成标准，逐字复制自前序 Defect unit 的 `research/critical-3d-ising-conformal-limit-defect/input/problem.md`，来源提交 [`11f4cb0`](https://github.com/TheorySwampland/ising-model/commit/11f4cb071a9f4fc96087f31676fd34b64c152979)。题面内保留原始 Atlas 地址和固定版本。初始方向由 [ENTRY.md](../ENTRY.md)规定，不改变题面的模型或量词。
 
 ## 可选起点
 
-准备快照为 [`3adb982`](https://github.com/ACACIA0047/ising-model/commit/3adb982ecb10570ee97f56512b92574e885ef91e)。按研究需要参考：
+准备快照为 [`3adb982`](https://github.com/TheorySwampland/ising-model/commit/3adb982ecb10570ee97f56512b92574e885ef91e)。按研究需要参考：
 
-* [Lee–Yang 路线](https://github.com/ACACIA0047/ising-model/blob/3adb982ecb10570ee97f56512b92574e885ef91e/research/critical-3d-ising-conformal-limit/work/lee-yang-route.md)与[局部零点响应](https://github.com/ACACIA0047/ising-model/blob/3adb982ecb10570ee97f56512b92574e885ef91e/research/critical-3d-ising-conformal-limit/work/local-lee-yang-response.md)。
-* [非高斯 Lee–Yang 证书](https://github.com/ACACIA0047/ising-model/blob/3adb982ecb10570ee97f56512b92574e885ef91e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/lee-yang-certificate.md)。
-* [Lee–Yang 坐标](https://github.com/ACACIA0047/ising-model/blob/3adb982ecb10570ee97f56512b92574e885ef91e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lee-yang-coordinates.md)与[先前来源检查点](https://github.com/ACACIA0047/ising-model/blob/3adb982ecb10570ee97f56512b92574e885ef91e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lee-yang-ghs-literature-checkpoint-batch9.md)。
+* [Lee–Yang 路线](https://github.com/TheorySwampland/ising-model/blob/3adb982ecb10570ee97f56512b92574e885ef91e/research/critical-3d-ising-conformal-limit/work/lee-yang-route.md)与[局部零点响应](https://github.com/TheorySwampland/ising-model/blob/3adb982ecb10570ee97f56512b92574e885ef91e/research/critical-3d-ising-conformal-limit/work/local-lee-yang-response.md)。
+* [非高斯 Lee–Yang 证书](https://github.com/TheorySwampland/ising-model/blob/3adb982ecb10570ee97f56512b92574e885ef91e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/lee-yang-certificate.md)。
+* [Lee–Yang 坐标](https://github.com/TheorySwampland/ising-model/blob/3adb982ecb10570ee97f56512b92574e885ef91e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lee-yang-coordinates.md)与[先前来源检查点](https://github.com/TheorySwampland/ising-model/blob/3adb982ecb10570ee97f56512b92574e885ef91e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/lee-yang-ghs-literature-checkpoint-batch9.md)。
 
 检查点中仅定位或未完成核读的文献不视为已采用定理。可以重开未完成的来源工作，也可沿新的磁场或零点机制推进。实际正下界应有独立依据，避免把未知正 Binder 幅度作为隐含前提。
 

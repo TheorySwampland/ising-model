@@ -508,7 +508,7 @@ reads are documented in the GR42 formation record. The lattice theorem here
 uses GR42 as a prior result; its review is not a review of LP1--LP18.
 
 For the history geometry, the actual query and visited-set definitions were
-read directly in [SP at immutable pin 63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
+read directly in [SP at immutable pin 63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
 whole-file blob eb56daf5ed8006712e83bbf71421c4c724e27535.
 The prior actual returned range was 1--280; for this note the stored immutable
 response's lines 1--140 were displayed separately and read again, including

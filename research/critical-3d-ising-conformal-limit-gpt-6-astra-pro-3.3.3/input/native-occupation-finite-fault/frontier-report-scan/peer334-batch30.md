@@ -1,18 +1,18 @@
 # 第 30 批：完整根振幅的精确支路压缩与双命中源预算
 
-2026-10-09 UTC。Unit 为 **Ising 3.3.4**。本批采用的 [BAC 原稿](../work/branch-root-amplitude-compression-batch30.md)由 audit_scale 形成，经过未参与形成的 audit_native [完整数学审查](../work/review-branch-root-amplitude-compression-batch30.md)，PASS，数学正文零修订。原固定三维临界 Ising 的非高斯共形标度极限问题仍 **OPEN，未证明也未反驳**。
+2026-10-09 UTC。Unit 为 **Ising 3.3.4**。本批采用的 [BAC 原稿](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/branch-root-amplitude-compression-batch30.md)由 audit_scale 形成，经过未参与形成的 audit_native [完整数学审查](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-branch-root-amplitude-compression-batch30.md)，PASS，数学正文零修订。原固定三维临界 Ising 的非高斯共形标度极限问题仍 **OPEN，未证明也未反驳**。
 
 新结论是：在实际查询前分量的真实单根支路分解下，DRC/HSA 的**非负完整根振幅测度**可精确推到核心；核心命中源相关平方于是也由原删除损失支付。原命中源与核心命中源的两个强相关类只需支付两项常数的最大值。余项成为二者同时很弱的原历史加权振幅，但其所需上界仍未证明。这里既没有更换原探索，也没有把辅助根事件当成原探索的预测事件。
 
 ## 1. 原题、远端接续与实际采用
 
-原始题面及 Precision A 见 [problem](../input/problem.md)。处方始终是零外场、自由临界态、最近邻单位耦合的三维立方格；要求一个固定 \(c_{\mathrm{norm}}>0\)、固定 \(\Delta\in(1/2,1)\) 的纯幂归一化，全部实 mesh 上的唯一 \(\mathcal S'\) 场及所有固定实 Schwartz 混合矩、同一最终场的非 Gaussian 性、完整标量 OS／欧氏／聚类结构、分离点光滑核与规范二点 \(S_2(x,y)=|x-y|^{-2\Delta}\)，以及全部有限可容许 Möbius 变换，包括特殊共形变换。局部预算、同一 \(H\) 家族上的反证分支和有条件场结构均不替代这个联合目标。
+原始题面及 Precision A 见 problem。处方始终是零外场、自由临界态、最近邻单位耦合的三维立方格；要求一个固定 \(c_{\mathrm{norm}}>0\)、固定 \(\Delta\in(1/2,1)\) 的纯幂归一化，全部实 mesh 上的唯一 \(\mathcal S'\) 场及所有固定实 Schwartz 混合矩、同一最终场的非 Gaussian 性、完整标量 OS／欧氏／聚类结构、分离点光滑核与规范二点 \(S_2(x,y)=|x-y|^{-2\Delta}\)，以及全部有限可容许 Möbius 变换，包括特殊共形变换。局部预算、同一 \(H\) 家族上的反证分支和有条件场结构均不替代这个联合目标。
 
-第 29 批研究提交 b8abd67da3006d8a22d0ebd08d01b1a8e1378c81 的 33 个改变正文、1,256,371 bytes 已完整 raw 读回；独立回执 55e2fb6a2596d20b074687b479f93416bb4322b5 的 31,663 bytes 也完整一致。两次分别保留全部未选旧叶，实际父和全部五项身份见 [B29 回执](publication-batch29.json)及 [本批远端地图](../input/remote-main-intake-batch30.md)。
+第 29 批研究提交 b8abd67da3006d8a22d0ebd08d01b1a8e1378c81 的 33 个改变正文、1,256,371 bytes 已完整 raw 读回；独立回执 55e2fb6a2596d20b074687b479f93416bb4322b5 的 31,663 bytes 也完整一致。两次分别保留全部未选旧叶，实际父和全部五项身份见 B29 回执及 [本批远端地图](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/remote-main-intake-batch30.md)。
 
 本批固定内容 intake 为 55e2fb6a2596d20b074687b479f93416bb4322b5，完整 tree d9a1062e11cfbd7f5e6841b952116a2ae526d000，8,239 非目录叶，本 unit 592。写前 589 物化旧文件全部匹配，另外三叶由远端基树保留。随后只读观察 main 70993c428be48e80e86199aefd18637b9533bfe5／tree 99753b7bdd9122a03fb3e18b40163f42057fff52，8,259 叶；本 unit 592 叶仍全同。后来新增的两份 3.3.3 报告留待后续 intake，不倒写当前冻结的十报告来源范围。
 
-[来源索引](../input/batch30-source.json)有 27 个直接来源正文身份，作者 10 行、作者与审者共 37 行，在固定 intake 匹配 93 条已发表路径。十份新增同行报告另有 10 个身份，总计 37 个不同正文身份。它们是报告级前沿核读，不是 BAC 的新证明前提。十三 unit 地位平等，只有本 unit 可写。
+来源索引有 27 个直接来源正文身份，作者 10 行、作者与审者共 37 行，在固定 intake 匹配 93 条已发表路径。十份新增同行报告另有 10 个身份，总计 37 个不同正文身份。它们是报告级前沿核读，不是 BAC 的新证明前提。十三 unit 地位平等，只有本 unit 可写。
 
 ## 2. 实际单根分解与投影源
 
@@ -239,7 +239,7 @@ l=E_\mu[V-V_{H_\tau}(w)]/V\le\delta .
 
 ## 8. 十份同行报告：保留已付接口
 
-新前沿的精确读取见 [四 unit 备忘](../input/frontier-four-units-batch30.md)、[五报告备忘](../input/frontier-1339-five-batch30.md)及 [后到 UG／DG 备忘](../input/frontier-55e2-sixth-batch30.md)。Root 全文读前四报告 85,143 bytes／1,591 LF；response 全文读后六报告 61,396 bytes／783 LF。十报告总计 146,539 bytes／2,374 LF。Root 完整读取 response 的 206 LF 和 108 LF 备忘；不把这写成 root 亲自全文读十报告或链接底稿。
+新前沿的精确读取见 [四 unit 备忘](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/frontier-four-units-batch30.md)、[五报告备忘](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/frontier-1339-five-batch30.md)及 [后到 UG／DG 备忘](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/frontier-55e2-sixth-batch30.md)。Root 全文读前四报告 85,143 bytes／1,591 LF；response 全文读后六报告 61,396 bytes／783 LF。十报告总计 146,539 bytes／2,374 LF。Root 完整读取 response 的 206 LF 和 108 LF 备忘；不把这写成 root 亲自全文读十报告或链接底稿。
 
 | Unit／报告层结果 | 已有具体进展 | 仍不能转为本批无权重余项上界的原因 |
 |---|---|---|
@@ -268,11 +268,11 @@ d_{G\setminus F}(x,y)\le |x-y|_1+2|F|
 
 作者 ledger 的唯一更正涉及两处 RB 审查角色文字：RB 作者为 native，先行完整审者为 response；scale 为本续稿重新全文读 RB 主稿，RB review 只读 1–25 行角色头。原 v1 保留，正确 v2 被采用，BAC 数学正文未变。RCF 此时作者读域扩大到 §§0–5、LF1–509及下一标题行；不能追溯扩大 HSA 当时 LF1–463 的账。Root 全文读 BAC350LF、完整独审251LF、更正作者账172LF、修订63LF、freeze53LF；审者497LF ledger 按结构、全部读取字段及身份核验，不冒充 root 重新逐行全文读497LF。
 
-整合来源索引还经 native 指出一句保存位置表述过窄：错误旧 RB 角色不仅存在于 archived v1 ledger，也作为明确历史引文留在 review／source 字段中。只修正当前索引的 /source_credit 一句，原始 92,265 bytes [索引 v1](../input/batch30-history/source-submitted-v1.json)和 [可逆记录](../input/batch30-history/source-v1-to-v2-revisions.json)另存；所有数学与原作者／审者源账不变。更正索引为 92,336 bytes／1,550 LF。
+整合来源索引还经 native 指出一句保存位置表述过窄：错误旧 RB 角色不仅存在于 archived v1 ledger，也作为明确历史引文留在 review／source 字段中。只修正当前索引的 /source_credit 一句，原始 92,265 bytes [索引 v1](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/batch30-history/source-submitted-v1.json)和 [可逆记录](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/batch30-history/source-v1-to-v2-revisions.json)另存；所有数学与原作者／审者源账不变。更正索引为 92,336 bytes／1,550 LF。
 
 Root 负责采用、整合与转录，没有提供 BAC 证明步骤，也不增加第二张完整数学审查票。Native 既有 RB 作者及 DRC/HSA 审者身份公开，不重复算上游审票。旧主要文献读取范围继承 B29 的准确记录；本批未新增整篇 ADS 原文审查。出处不依 unit 编号、作者身份或文件大小排序。
 
-[采用范围](../input/adoption-scope-batch30.md)、[完整转录核对](../work/check-batch30-report-transcription.md)及 [manifest](../check/batch30-manifest.json)分别记录数学采用、整合复核和发布身份。只对六个旧导航可逆增补，其余本 unit 586 个旧叶和全部外部叶保持。数学程序、模拟、枚举、符号程序与旧 checker 重跑均为零；字节／hash／树／版本逆回及 raw 发布回读是材料核验。本文不预先宣称 B30 已发布，实际提交与回读另记独立回执。
+[采用范围](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/adoption-scope-batch30.md)、[完整转录核对](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/check-batch30-report-transcription.md)及 [manifest](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/batch30-manifest.json)分别记录数学采用、整合复核和发布身份。只对六个旧导航可逆增补，其余本 unit 586 个旧叶和全部外部叶保持。数学程序、模拟、枚举、符号程序与旧 checker 重跑均为零；字节／hash／树／版本逆回及 raw 发布回读是材料核验。本文不预先宣称 B30 已发布，实际提交与回读另记独立回执。
 
 ## 10. 下一项仍需证明的原模型输入
 

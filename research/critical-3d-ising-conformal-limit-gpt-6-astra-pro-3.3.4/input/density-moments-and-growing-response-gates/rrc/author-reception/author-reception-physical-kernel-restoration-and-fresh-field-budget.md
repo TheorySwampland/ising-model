@@ -6,9 +6,9 @@ Ising 3.3.4；原作者 /root/explore_activation；2026-10-12 UTC。此记录严
 
 ## 1. 精确接收对象与角色
 
-作者主文仍为 [physical-kernel-restoration-and-fresh-field-budget.md](../physical-kernel-restoration-and-fresh-field-budget.md)：27051 B / 331 LF / CR 0，blob `f11a7ad4931e520c22fb971b713eccc8f3181834`，SHA256 `525265335bf8cf2f9603549d7c1e76f79f8dee4772cc4a6f5e7ed24ca44f41ab`。其原作者 freeze 为 07:16:55.021766 UTC；该 freeze 的“待完整非贡献者独审、0 预记票”保留为当时真实历史，没有回填本次接收。
+作者主文仍为 [physical-kernel-restoration-and-fresh-field-budget.md](../../../../work/physical-kernel-restoration-and-fresh-field-budget.md)：27051 B / 331 LF / CR 0，blob `f11a7ad4931e520c22fb971b713eccc8f3181834`，SHA256 `525265335bf8cf2f9603549d7c1e76f79f8dee4772cc4a6f5e7ed24ca44f41ab`。其原作者 freeze 为 07:16:55.021766 UTC；该 freeze 的“待完整非贡献者独审、0 预记票”保留为当时真实历史，没有回填本次接收。
 
-此次新接收三件是 [最终完整审稿](../../occupation/review-rrc/review-physical-kernel-restoration-and-fresh-field-budget.md)、[最终完整审查来源账](../../occupation/review-rrc/review-source-ledger.json) 与 [最终审查 freeze](../../occupation/review-rrc/freeze.json)。三件 blob 分别为 `3fc27dade32b1a34e0f599fea06101558c9e407f`、`28100309ecbc643b6e2fa32f5e254f57ee7c68f5`、`d1a7d39e8f6a82d16e8827286e5b9c11750f437a`。本目录 [接收来源与身份账](author-reception-source-ledger.json) 逐件列出原作者五件、审者三件的路径、bytes、LF、CR、Git blob、SHA256 与实际读域，并记录内部绑定检查。
+此次新接收三件是 最终完整审稿、最终完整审查来源账 与 最终审查 freeze。三件 blob 分别为 `3fc27dade32b1a34e0f599fea06101558c9e407f`、`28100309ecbc643b6e2fa32f5e254f57ee7c68f5`、`d1a7d39e8f6a82d16e8827286e5b9c11750f437a`。本目录 [接收来源与身份账](author-reception-source-ledger.json) 逐件列出原作者五件、审者三件的路径、bytes、LF、CR、Git blob、SHA256 与实际读域，并记录内部绑定检查。
 
 我是 RRC 新证明的唯一作者；root 在原形成账中的角色仍是提出研究问题与来源导航，没有因此改列为 RRC 共作。occupation 是本对象非形成、非修补审者，其此前 AGO／AD2 作者、OPRM 共作、RADM 作者和 RGT 审者角色已在完整审稿中披露。其 source-only 阶段完成 07:31:25、首次候选接触 07:33:48、最终审查冻结 07:54:18.485469 以及交付所述 07:58:21 前完成三件自读与最终 guard，均按审者记录接收；我没有亲眼执行或见证其旧工具动作，不把这些时间换成自己的阅读时间。
 

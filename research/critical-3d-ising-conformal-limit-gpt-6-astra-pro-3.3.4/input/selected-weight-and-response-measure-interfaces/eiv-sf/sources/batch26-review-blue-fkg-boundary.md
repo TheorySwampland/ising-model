@@ -189,6 +189,6 @@ No continuum construction, positive macroscopic response, Binder floor, or concl
 
 All checks pass on the frozen bytes in SFR1. Mandatory corrections: zero. The final receipt binds this report, the source-only preparation, the exact author inputs and canonical source identities. It documents this one complete independent review.
 
-[CN]: https://github.com/ACACIA0047/ising-model/blob/7b44c29b46a354d43618455c941938bae1c41501/research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md
-[CNR]: https://github.com/ACACIA0047/ising-model/blob/7b44c29b46a354d43618455c941938bae1c41501/research/critical-3d-ising-conformal-limit-defect/msg/colored-cluster-nonpercolation-review.md
+[CN]: https://github.com/TheorySwampland/ising-model/blob/7b44c29b46a354d43618455c941938bae1c41501/research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md
+[CNR]: https://github.com/TheorySwampland/ising-model/blob/7b44c29b46a354d43618455c941938bae1c41501/research/critical-3d-ising-conformal-limit-defect/msg/colored-cluster-nonpercolation-review.md
 [DIV]: https://www.ihes.fr/~duminil/publi/quantitative%20BK.pdf

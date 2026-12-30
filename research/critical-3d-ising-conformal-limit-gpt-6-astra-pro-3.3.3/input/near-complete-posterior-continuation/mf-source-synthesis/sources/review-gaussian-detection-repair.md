@@ -219,6 +219,6 @@ Newman–Wu [arXiv:1708.08820v3 / 出版版 §1](https://link.springer.com/artic
 
 主修稿已经固定链接并归功于 peer 的先行 Lee–Yang 修复。本复核独立检查现在采用的 occupation 证明，不将这一路线作为本单元首创。
 
-因此，旧的实际 spectator 式 (F) 及其测度版本必须继续保持撤销；新正源标量上界、混合包络预算与 (R0) 可采用。此前 [rotation-audit.md](rotation-audit.md) 的原生谱锥、分离解析、插入和连续旋转证明只需普通 Wick 支配与 pair-contact 递归，不受 (F) 的撤销影响；其 Gaussian 检测副结论以及 [compact-detector.md](compact-detector.md) 的等价现在应明确转接本修复。
+因此，旧的实际 spectator 式 (F) 及其测度版本必须继续保持撤销；新正源标量上界、混合包络预算与 (R0) 可采用。此前 [rotation-audit.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/rotation-audit.md) 的原生谱锥、分离解析、插入和连续旋转证明只需普通 Wick 支配与 pair-contact 递归，不受 (F) 的撤销影响；其 Gaussian 检测副结论以及 [compact-detector.md](compact-detector.md) 的等价现在应明确转接本修复。
 
 本次仍未证明 \(q_P(h)>0\) 对任何实际临界极限成立。修复的是“第四亏损为零会迫使 Gaussian”的充分性及全阶误差控制，不是临界非 Gaussian 性。

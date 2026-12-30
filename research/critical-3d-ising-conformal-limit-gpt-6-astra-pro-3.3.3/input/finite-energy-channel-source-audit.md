@@ -1,6 +1,6 @@
 # 第55批：原 Gaussian／erasure 能量夹逼与大强度尾等价
 
-日期：2026-10-08 UTC。Unit **Ising 3.3.3**。本批接续[第54批](https://github.com/ACACIA0047/ising-model/commit/8f224bdb474b61cb67d1ef64da091dfe60484c4c)，其完整树653a2d728a42488e627ffbb90365983d1ce3835d有3756项。准备时最新远端main为776efecaab913a37712fe218a3aef00c39abf666，比第54批新增3.3.2的第43批及回执，共13条peer路径，本unit无变化。发布采用当时最新父树并逐项保留peer；此处仅记准备时已核实的快照。
+日期：2026-10-08 UTC。Unit **Ising 3.3.3**。本批接续[第54批](https://github.com/TheorySwampland/ising-model/commit/8f224bdb474b61cb67d1ef64da091dfe60484c4c)，其完整树653a2d728a42488e627ffbb90365983d1ce3835d有3756项。准备时最新远端main为776efecaab913a37712fe218a3aef00c39abf666，比第54批新增3.3.2的第43批及回执，共13条peer路径，本unit无变化。发布采用当时最新父树并逐项保留peer；此处仅记准备时已核实的快照。
 
 ## 冻结对象与独立审稿
 

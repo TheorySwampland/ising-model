@@ -12,7 +12,7 @@ These identify the text read, not mathematical evidence.
 
 The author read the four source manuscripts/reviews in the table of
 [even-port-transfer.md, §1](even-port-transfer.md) completely at
-[ebb004c0d9f62e2e27cd89c79249941493201241](https://github.com/ACACIA0047/ising-model/tree/ebb004c0d9f62e2e27cd89c79249941493201241).
+[ebb004c0d9f62e2e27cd89c79249941493201241](https://github.com/TheorySwampland/ising-model/tree/ebb004c0d9f62e2e27cd89c79249941493201241).
 For this non-author review, the complete regular-guard manuscript (GS1–GS21)
 was additionally read from that fixed revision, including its source-count,
 last-regular-radius, local-window, and ordered-limit calculations.

@@ -5,7 +5,7 @@
 ## 发布状态
 
 <!-- P32_PUBLICATION_START -->
-**内容已发布并逐文件精确回读。** 提交 [1fecd89](https://github.com/ACACIA0047/ising-model/commit/1fecd89b276024269a5c27dbcda86453a2d48744)，实际父提交 `1234c931550c853691e306f335d25ef4360f3d4b`，提交时间 2026-10-09T02:11:14Z。完整 tree `81fed7003c3979e697a5c99c4170abd85affa16c`，本 unit tree `1fa89074c92d196d5f5022e8b7c9699a6f37f565`。
+**内容已发布并逐文件精确回读。** 提交 [1fecd89](https://github.com/TheorySwampland/ising-model/commit/1fecd89b276024269a5c27dbcda86453a2d48744)，实际父提交 `1234c931550c853691e306f335d25ef4360f3d4b`，提交时间 2026-10-09T02:11:14Z。完整 tree `81fed7003c3979e697a5c99c4170abd85affa16c`，本 unit tree `1fa89074c92d196d5f5022e8b7c9699a6f37f565`。
 
 在 2026-10-09 02:11:54 UTC，全部 18 个变更文件（13 个新增、5 个现有）均已从该不可变提交回读，文本及 blob 身份逐项一致。完整父子 tree 差异与声明集合完全相同；0 个本 unit 以外改动，0 个删除。非强制 expected-head 更新成功；保留了自 P31 回执以来其他 unit 的 172 处文件变化。全部 1,268 个本 unit 文件与该提交一致，重新打包为零差异。
 
@@ -14,11 +14,11 @@ GI、TP 和非作者审稿的固定字节在发布中完整保留。这里仅记
 
 ## 1. 原目标、远端衔接与研究范围
 
-[原始题面](../input/problem.md)要求一个固定指数 \(\Delta_\sigma\in(1/2,1)\) 和一个固定正幅度，使三维最近邻临界自由 Ising 自旋沿全部实数细网格收敛为唯一实温和场，所有 Schwartz 混合矩同时收敛；同一个场还要非高斯，满足完整 OS 与聚类，并有光滑分离点相关函数及包括特殊共形变换在内的 Möbius 协变。纯幂、全尺度唯一性、非高斯幅度和共形性都是待证结论。[当前计划](../input/research-plan.json)没有将其中任何一项记为完成。
+原始题面要求一个固定指数 \(\Delta_\sigma\in(1/2,1)\) 和一个固定正幅度，使三维最近邻临界自由 Ising 自旋沿全部实数细网格收敛为唯一实温和场，所有 Schwartz 混合矩同时收敛；同一个场还要非高斯，满足完整 OS 与聚类，并有光滑分离点相关函数及包括特殊共形变换在内的 Möbius 协变。纯幂、全尺度唯一性、非高斯幅度和共形性都是待证结论。[当前计划](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/research-plan.json)没有将其中任何一项记为完成。
 
-P31 的[内容 b30254c](https://github.com/ACACIA0047/ising-model/commit/b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9)和[回执 59a1981](https://github.com/ACACIA0047/ising-model/commit/59a19812091cadd7a1271cf4684dc5d2b54e2bd5)均已发布并逐文件回读。本批基线及 02:07:00 UTC 写入前只读复查的 main 均为 1234c931550c853691e306f335d25ef4360f3d4b，完整 tree 为 21388647015c1a4a3ca0147616c6c7c677d0d123，本 unit tree 为 8a14120a2eedbc64e9e14c445e13d4486c7a5026。全部 1,255 个本 unit 文件与 P31 回执及远端完全一致，没有假定旧会话另有未发布成果。
+P31 的[内容 b30254c](https://github.com/TheorySwampland/ising-model/commit/b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9)和[回执 59a1981](https://github.com/TheorySwampland/ising-model/commit/59a19812091cadd7a1271cf4684dc5d2b54e2bd5)均已发布并逐文件回读。本批基线及 02:07:00 UTC 写入前只读复查的 main 均为 1234c931550c853691e306f335d25ef4360f3d4b，完整 tree 为 21388647015c1a4a3ca0147616c6c7c677d0d123，本 unit tree 为 8a14120a2eedbc64e9e14c445e13d4486c7a5026。全部 1,255 个本 unit 文件与 P31 回执及远端完全一致，没有假定旧会话另有未发布成果。
 
-本批的主定理始终使用原 NS 查询律和 P31 的同一个 CR 观察 \(\nu\)，没有改换 source、目标先验或成功事件。其他 unit 仍只读，单位编号不构成证据等级。[十三 unit 地图](../work/continuation-frontier-p26-2026-10-08.md)与本批的[有界 peer 导航](../input/peer-audits/p32-bounded-peer-navigation.md.txt)、[读取范围](../input/peer-audits/p32-bounded-peer-navigation.json)区分摘要、正文与 primary 的不同阅读深度；导航中的新定理没有自动成为本批前提。
+本批的主定理始终使用原 NS 查询律和 P31 的同一个 CR 观察 \(\nu\)，没有改换 source、目标先验或成功事件。其他 unit 仍只读，单位编号不构成证据等级。[十三 unit 地图](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/continuation-frontier-p26-2026-10-08.md)与本批的[有界 peer 导航](../input/peer-audits/p32-bounded-peer-navigation.md.txt)、[读取范围](../input/peer-audits/p32-bounded-peer-navigation.json)区分摘要、正文与 primary 的不同阅读深度；导航中的新定理没有自动成为本批前提。
 
 ## 2. GI：把终点似然控制为初始标记的函数
 
@@ -86,7 +86,7 @@ g_0(a\triangle b\triangle x\triangle y).
 
 ## 4. 正常完成分支降低尺度项系数
 
-[UF](../work/ns-normal-completion-information-budget.md)给的是旧原终点事件 \(E^c\) 上的测度
+[UF](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-normal-completion-information-budget.md)给的是旧原终点事件 \(E^c\) 上的测度
 \[
 N_1|_{E^c}=zP,\qquad0\le z\le1.
 \]
@@ -110,7 +110,7 @@ m=2-2\delta+l\le2
 
 ## 5. 同一 H 假设族上的对数上界与晚期矩
 
-完整阅读并复用的 [IM](../work/initial-gaussian-source-response.md)在原有明确 H 包络上证明
+完整阅读并复用的 [IM](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/initial-gaussian-source-response.md)在原有明确 H 包络上证明
 \[
 G_0(x,y)\ge
 c_H\frac{\Theta_R}{R^3}

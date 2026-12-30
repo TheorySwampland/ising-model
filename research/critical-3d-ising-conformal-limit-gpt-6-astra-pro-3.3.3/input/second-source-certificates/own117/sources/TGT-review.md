@@ -1,6 +1,6 @@
 # Complete independent review: integer-translation Gaussian tails and endpoint cube windows
 
-Publication navigation: [TGT batch report](../output/continuation-source-tails-and-endpoint-query-payment-2026-10-09.md) · [reviewed main](integer-translation-gaussian-tails-and-cube-windows.md) · [eight exact frozen originals](../input/source-tail-endpoint-intake/frozen-manuscripts.json). Only this navigation was added; frozen reviewer text remain unchanged.
+Publication navigation: [TGT batch report](../../../../output/continuation-source-tails-and-endpoint-query-payment-2026-10-09.md) · [reviewed main](../../../../work/integer-translation-gaussian-tails-and-cube-windows.md) · [eight exact frozen originals](../../../source-tail-endpoint-intake/frozen-manuscripts.json). Only this navigation was added; frozen reviewer text remain unchanged.
 
 Ising 3.3.3. TGT-v1. Reviewer: /root/tgt_independent_review. Date: 2026-10-09 UTC. **Mathematical verdict: PASS. Mandatory corrections: 0.** This is a complete first-postfreeze-contact nonauthor review of the two exact TGT author objects. It supplies one new TGT review vote and zero ancestor votes. The original conformal-limit goal remains OPEN.
 

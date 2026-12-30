@@ -469,11 +469,11 @@ Python仅经uv run核正文身份与JSON自绑定，没有数学程序、模拟�
 收到的helper运行或形式证明器测试。正文推导的上述说明来自完整阅读，
 其证据地位是准确来源摄取，零新增独审票。
 
-[pin]: https://github.com/ACACIA0047/ising-model/commit/f448e5b75fcc51c72009b23e40c09a26c3532a05
-[main]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/prediction-at-weak-observation-strength.md
-[review]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p64-prediction-at-weak-observation-strength.md
-[source]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/prediction-at-weak-observation-strength.json
-[adoption]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/prediction-at-weak-observation-strength-adoption.json
-[p62pin]: https://github.com/ACACIA0047/ising-model/commit/a8c380a54e1517f16fcecca474034cf72039540e
-[p62]: https://github.com/ACACIA0047/ising-model/blob/a8c380a54e1517f16fcecca474034cf72039540e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-pool-optimal-prediction.md
+[pin]: https://github.com/TheorySwampland/ising-model/commit/f448e5b75fcc51c72009b23e40c09a26c3532a05
+[main]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/prediction-at-weak-observation-strength.md
+[review]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p64-prediction-at-weak-observation-strength.md
+[source]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/prediction-at-weak-observation-strength.json
+[adoption]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/prediction-at-weak-observation-strength-adoption.json
+[p62pin]: https://github.com/TheorySwampland/ising-model/commit/a8c380a54e1517f16fcecca474034cf72039540e
+[p62]: https://github.com/TheorySwampland/ising-model/blob/a8c380a54e1517f16fcecca474034cf72039540e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/original-pool-optimal-prediction.md
 

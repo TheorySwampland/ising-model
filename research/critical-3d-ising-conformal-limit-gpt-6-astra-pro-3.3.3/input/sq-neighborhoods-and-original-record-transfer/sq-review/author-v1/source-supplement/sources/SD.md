@@ -11,7 +11,7 @@ The new connection is the selection of hyperbolic times in nonuniform dynamics. 
 
 The running-maximum counting principle is classical Pliss selection. After forming the argument below, the complete relevant statement and proof of Alves–Bonatti–Viana, Lemma 3.1, were checked in the [author-hosted primary paper](https://cmup.fc.up.pt/cmup/jfalves/artigos/abv.pdf), printed pages 15–16. That paper credits Pliss. No SRB-measure or hyperbolicity theorem is used. Our contribution is the Gaussian smoothing that supplies bounded increments in the exact Ising state, the positive-density real-scale application, and its joint response localization.
 
-Retain the definitions of [response-scales.md](response-scales.md):
+Retain the definitions of [response-scales.md](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/response-scales.md):
 \[
  G(z)=E_\mu[\sigma_0\sigma_z],\qquad
  w_N(x)=e^{-|x|^2/(2N^2)},\qquad
@@ -29,7 +29,7 @@ Every real scale is included in these definitions. Let \(\mathbb Q_N\) be the or
  \mathbb Q_N(\mathcal T>t)=\langle Y_N,P_tY_N\rangle.
  \tag{SD2}
 \]
-The marked law is the one in [semigroup-stein.md](semigroup-stein.md); ordinary FK has the same mark marginal but a different configuration marginal.
+The marked law is the one in [semigroup-stein.md](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/semigroup-stein.md); ordinary FK has the same mark marginal but a different configuration marginal.
 
 ### Theorem SD
 
@@ -246,7 +246,7 @@ The inherited local correction estimate, established in the same infinite state 
  \le C\chi_m(1+t/m^2)\|a_N\|_{\ell^2}^2,
  \qquad m\in\mathbb N,\ m\ge1.
 \]
-Its source is the equal-status [unit-2 dynamic-block-corrector](https://github.com/ACACIA0047/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md), blob ac8e8df0931bf1ad1326946cf841ab0552e9ba9e, through equations (3)–(18). The fixed-source \(\ell^1\) passage is RS8 in this unit; no new finite-volume dynamics limit is taken.
+Its source is the equal-status [unit-2 dynamic-block-corrector](https://github.com/TheorySwampland/ising-model/blob/dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef/research/critical-3d-ising-conformal-limit-2/msg/dynamic-block-corrector.md), blob ac8e8df0931bf1ad1326946cf841ab0552e9ba9e, through equations (3)–(18). The fixed-source \(\ell^1\) passage is RS8 in this unit; no new finite-volume dynamics limit is taken.
 
 Choose \(m=\lceil\sqrt{1+t}\rceil\). Combining SD2, SD11, SD14 and \(1+t/m^2\le2\) gives
 \[

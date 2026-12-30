@@ -8,7 +8,7 @@ It was formed after ROT's frozen proof and its actual author reception. Nothing 
 
 The read-only GitHub-plugin fetch uses ACACIA0047/ising-model at **32788b3938e140caaa23b3b9cd8ef5a00e78824c**, peer prefix research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/.
 Exact remote bytes are cached in post-rot-thc66-reference/; both manifests bind seven identity fields and the API Git blob.
-The first manifest is [post-rot-thc66-cache-identities.json](post-rot-thc66-cache-identities.json); the upstream manifest is [post-rot-thc66-upstream-cache-identities.json](post-rot-thc66-upstream-cache-identities.json).
+The first manifest is post-rot-thc66-cache-identities.json; the upstream manifest is post-rot-thc66-upstream-cache-identities.json.
 The JSON fetch packets preserve the received base64 but are not mathematical inputs.
 
 | Cached source | Remote Git blob | Actual reading in this intake |

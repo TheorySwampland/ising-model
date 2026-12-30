@@ -1,8 +1,8 @@
 # Augmented current intersection stays bounded along a cooled block hierarchy
 
-Date: 2026-10-06. Author: Lacia, four-current lane, with the fiber-probe branch. Status: complete proof; [fresh independent full-proof review](critical-block-augmentation-review.md) passed.
+Date: 2026-10-06. Author: Lacia, four-current lane, with the fiber-probe branch. Status: complete proof; [fresh independent full-proof review](../../../../../../../critical-3d-ising-conformal-limit-2/msg/critical-block-augmentation-review.md) passed.
 
-For each sufficiently large stage of the [cooled critical block construction](critical-block-hierarchy.md), the actual augmented-current intersection probability has an upper bound determined by the same probability in the base block. A quartic moment inequality makes the ratio to the physical fourth defect stay below six along finite hierarchies built from one spin, with block counts chosen sufficiently large at each stage. The source is uniform and unchanged between the two current experiments, and repeated endpoint labels are retained throughout.
+For each sufficiently large stage of the [cooled critical block construction](../../../../../../../critical-3d-ising-conformal-limit-2/msg/critical-block-hierarchy.md), the actual augmented-current intersection probability has an upper bound determined by the same probability in the base block. A quartic moment inequality makes the ratio to the physical fourth defect stay below six along finite hierarchies built from one spin, with block counts chosen sufficiently large at each stage. The source is uniform and unchanged between the two current experiments, and repeated endpoint labels are retained throughout.
 
 The same finite hierarchies can simultaneously make the nonlinear replica-prediction ratio \(\mathbb E m(\zeta)^2/\kappa\) arbitrarily large while keeping the augmentation ratio below six, as proved in (28). Thus failure of that stronger overlap criterion does not force failure of augmented-current transfer on these models.
 
@@ -72,7 +72,7 @@ Moreover, for every finite \(A\ge0\),
 
 Consequently if \(r(H)\le6\), then \(r(T_{n,A}(H))<6\) for every sufficiently large finite \(n\). Starting from one spin, where \(r=1\), any prescribed finite number of stages, with finite cooling parameters, can be carried out with sufficiently large finite block counts while keeping \(r<6\).
 
-The limit for \(d_n\), and all spin-moment inputs below, are proved in the companion [block hierarchy note](critical-block-hierarchy.md), equations (5) and (7)–(12). In particular, for each fixed base and cooling parameter,
+The limit for \(d_n\), and all spin-moment inputs below, are proved in the companion [block hierarchy note](../../../../../../../critical-3d-ising-conformal-limit-2/msg/critical-block-hierarchy.md), equations (5) and (7)–(12). In particular, for each fixed base and cooling parameter,
 
 \[
 V_n:=\mathbb E M^2\sim\frac{q_AV^2}{\sqrt\kappa}n^{3/2},
@@ -125,7 +125,7 @@ It follows that, conditional on the record, each visited block in \(I\) contribu
 \tag{9}
 \]
 
-where \(N_{\mathrm{exc}}\) is the total number of exceptional blocks. The mean local size is the exact first-visit identity \(\mathbb E_{Q_{H_n}}|C|=V'_n/m\). The same identity on the full vertex-transitive graph gives \(\mathbb E|C|=V_n/(nm)\). These finite current identities retain repeated marks; see [the inherited first-visit formula](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/collective-loop-compensation.md), equation (5), with its primary locator in Aizenman–Duminil-Copin, Proposition A.3.
+where \(N_{\mathrm{exc}}\) is the total number of exceptional blocks. The mean local size is the exact first-visit identity \(\mathbb E_{Q_{H_n}}|C|=V'_n/m\). The same identity on the full vertex-transitive graph gives \(\mathbb E|C|=V_n/(nm)\). These finite current identities retain repeated marks; see [the inherited first-visit formula](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/collective-loop-compensation.md), equation (5), with its primary locator in Aizenman–Duminil-Copin, Proposition A.3.
 
 ## Exceptional block estimate
 
@@ -268,7 +268,7 @@ L(q)=\frac1q-\frac89q-\frac19q e^{-6q^2}.
 \tag{21}
 \]
 
-First the inequality is strict for small positive \(q\). The controlled Gaussian expansions in the [block hierarchy note](critical-block-hierarchy.md), equations (17)–(19), with \(\epsilon=A^{-2}\), give
+First the inequality is strict for small positive \(q\). The controlled Gaussian expansions in the [block hierarchy note](../../../../../../../critical-3d-ising-conformal-limit-2/msg/critical-block-hierarchy.md), equations (17)–(19), with \(\epsilon=A^{-2}\), give
 
 \[
 q_A^2=\epsilon-2\epsilon^2+\frac{19}{3}\epsilon^3+O(\epsilon^4),
@@ -339,7 +339,7 @@ Thus a smaller positive constant cannot be invariant under this particular Jense
 
 ## Simultaneous overlap separation
 
-The same finite graphs can have unbounded nonlinear overlap prediction while keeping the augmentation ratio below six. For independent spin replicas, write \(\zeta_i=\sigma_i\tau_i\), \(m(\zeta)=\mathbb E[M_\sigma M_\tau\mid\zeta]\), and \(\rho=\mathbb E m(\zeta)^2/\kappa\). The [overlap hierarchy obstruction](overlap-hierarchy-obstruction.md), equations (21)–(27), passed its [independent full-proof review](overlap-hierarchy-review.md) and proves a finite-level growth estimate for \(\rho\) under exactly the tilt (3).
+The same finite graphs can have unbounded nonlinear overlap prediction while keeping the augmentation ratio below six. For independent spin replicas, write \(\zeta_i=\sigma_i\tau_i\), \(m(\zeta)=\mathbb E[M_\sigma M_\tau\mid\zeta]\), and \(\rho=\mathbb E m(\zeta)^2/\kappa\). The [overlap hierarchy obstruction](overlap-hierarchy-obstruction.md), equations (21)–(27), passed its [independent full-proof review](../../../../../../../critical-3d-ising-conformal-limit-2/msg/overlap-hierarchy-review.md) and proves a finite-level growth estimate for \(\rho\) under exactly the tilt (3).
 
 Fix any finite \(R>1\). Choose the finite \(A=A(R)\) and \(\epsilon=A^{-2}\) from equation (25) of that note. Starting from one spin, suppose an already chosen finite base has \(1\le\rho\le R\) and augmentation ratio \(r<6\). The overlap estimate holds for every sufficiently large finite copy number and gives \(\rho_{\mathrm{new}}\ge\rho+\epsilon/2\). The strict buffer following (26) of the present note also holds for every sufficiently large finite copy number and gives \(r_{\mathrm{new}}<6\). Choose one finite copy number above both thresholds. Positive output fourth defect can be imposed at the same time.
 

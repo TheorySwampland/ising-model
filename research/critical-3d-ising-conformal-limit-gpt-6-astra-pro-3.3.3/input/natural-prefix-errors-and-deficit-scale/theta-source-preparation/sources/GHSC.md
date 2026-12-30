@@ -1,6 +1,6 @@
 # The original Gaussian source: defect geometry, heat mass and the scale budget
 
-Date: 2026-10-07. Unit: Ising 3.3.3. The complete non-author [review](review-gaussian-heat-scale-bridge.md) independently checks GHSC1–GHSC33, including GHSC10a–c, the fixed observation window and the source/limit scope.
+Date: 2026-10-07. Unit: Ising 3.3.3. The complete non-author [review](../../../../work/review-gaussian-heat-scale-bridge.md) independently checks GHSC1–GHSC33, including GHSC10a–c, the fixed observation window and the source/limit scope.
 
 The new conclusions are actual-model estimates for every real source scale N≥1: a global two-sided Gaussian envelope for the normalized endpoint vector; a uniform exponential moment and a definite symmetric-core mass for the probability measure defined by the positive four-point defect; and a reverse comparison of the exact localized spatial heat gap with the original Binder defect. They also give an exact radial-moment expression for the logarithmic scale budget, with explicit bounded endpoint corrections for the previously defined real-tilt budget.
 
@@ -8,12 +8,12 @@ The magnetic source and the spatial observation cutoff in the heat comparison ar
 
 ## 1. Fixed sources and the unchanged model
 
-The complete primary manuscript and review of 3.3.4's Gaussian heat extension were read at main [52d694c8b02206c991d8d7483f129b8eeddcbb41](https://github.com/ACACIA0047/ising-model/commit/52d694c8b02206c991d8d7483f129b8eeddcbb41). The complete own-unit logarithmic comparison was also read. Their exact main-source records are:
+The complete primary manuscript and review of 3.3.4's Gaussian heat extension were read at main [52d694c8b02206c991d8d7483f129b8eeddcbb41](https://github.com/TheorySwampland/ising-model/commit/52d694c8b02206c991d8d7483f129b8eeddcbb41). The complete own-unit logarithmic comparison was also read. Their exact main-source records are:
 
 | Source | Fixed Git blob | SHA256 of the bytes read | Adopted scope |
 |---|---|---|---|
 | `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-linear-heat.md` | `69d3fdd2268db928b815f1b003e0f630e01c5d3d` | `3f6adc9db66a65813450f8dc2a3c0da4ddf9fb7b8e7c0bb7bf90b833a9e260b3` | §§2–6: complete original-source matrix, its positivity and exact contraction, finite observation heat, energy bound and linear certificate |
-| `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-source-logarithmic-comparison.md`, published in [89dfea4590614f873591fe4e6b86fdb3be9fc2f5](https://github.com/ACACIA0047/ising-model/commit/89dfea4590614f873591fe4e6b86fdb3be9fc2f5) | `643e6f11dca64694caf0532582f3bb62423025d3` | `cd1a3cc7b8859749f0166a2e688d4fadfa734918270b2f6f7314474ee7380656` | A3a–d: positive quartic source comparison at the original normalization; A5 and A12: real-tilt comparison and signed logarithmic balance |
+| `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-source-logarithmic-comparison.md`, published in [89dfea4590614f873591fe4e6b86fdb3be9fc2f5](https://github.com/TheorySwampland/ising-model/commit/89dfea4590614f873591fe4e6b86fdb3be9fc2f5) | `643e6f11dca64694caf0532582f3bb62423025d3` | `cd1a3cc7b8859749f0166a2e688d4fadfa734918270b2f6f7314474ee7380656` | A3a–d: positive quartic source comparison at the original normalization; A5 and A12: real-tilt comparison and signed logarithmic balance |
 
 The matrix and the original Gaussian extension retain their peer attribution. The signed lattice balance retains its 3.3.2 attribution recorded in the own-unit source. Neither lifetime bounds nor historical defect supermartingale inputs are used here. [Ding–Song–Sun, arXiv:2107.09243v3, Corollary 1.3, (1.4)](https://arxiv.org/html/2107.09243v3) was reopened: its finite-graph, arbitrary signed-field covariance maximum is the input to the finite fourth-Hessian deduction below.
 

@@ -1,6 +1,6 @@
 # 52d694c8：新热核证书、边界剩余量与实际键源的定向只读核查
 
-日期：2026-10-07。读取固定在 main 提交 [52d694c8b02206c991d8d7483f129b8eeddcbb41](https://github.com/ACACIA0047/ising-model/commit/52d694c8b02206c991d8d7483f129b8eeddcbb41)，tree 为 26904c06ece3cefc0dfe868f48223c363ff3e292。新增数学批次为 3.3.4 的 [7fee7cce76e27214e326c8f4589b62c7c5a0d832](https://github.com/ACACIA0047/ising-model/commit/7fee7cce76e27214e326c8f4589b62c7c5a0d832)；其后续记录提交是本次固定头。相对本 unit 最后数学提交 3cbe7cc46e65b8c0efa3aa0413e632a5ba999472，完整树有 32 个变化文件，均在 3.3.4；没有本 unit、根规则或删除变化。
+日期：2026-10-07。读取固定在 main 提交 [52d694c8b02206c991d8d7483f129b8eeddcbb41](https://github.com/TheorySwampland/ising-model/commit/52d694c8b02206c991d8d7483f129b8eeddcbb41)，tree 为 26904c06ece3cefc0dfe868f48223c363ff3e292。新增数学批次为 3.3.4 的 [7fee7cce76e27214e326c8f4589b62c7c5a0d832](https://github.com/TheorySwampland/ising-model/commit/7fee7cce76e27214e326c8f4589b62c7c5a0d832)；其后续记录提交是本次固定头。相对本 unit 最后数学提交 3cbe7cc46e65b8c0efa3aa0413e632a5ba999472，完整树有 32 个变化文件，均在 3.3.4；没有本 unit、根规则或删除变化。
 
 本次针对可能影响已有 LP／LCF、Gaussian 源预算和 AJ 的内容分工阅读全文。其他 unit 仍只读，结论按实际推导和前提判断。本记录不整体认证这 32 个文件，也不将新状态中的全部引文自动视为已经审查。
 
@@ -25,9 +25,9 @@
 | work/review-hq-audit.md | bd1847844f1d4ac5b59374c0ec1dfb45111e2fab | audit_native_reflection 全文；该 review 自身仅独审 H21–H26 |
 | work/review-bond-source-limit.md | f43388556f15b5828309d4459555a691eb23d8bb | audit_native_reflection 全文 |
 
-旧 bond-reflection 固定于 ebb004c0d9f62e2e27cd89c79249941493201241，blob 为 73ad69adb4c941fdcd623bc95f6d8df875e08a27。完整比较只有标题后的 620 bytes 后继说明，行数由 460 增至 462；GFF Hessian 构造、反射正性及旧切片障碍正文完全相同。因此本 unit 已发布 [AJ](../work/axial-jet-obstruction.md) 的固定来源没有被一个未审数学改稿替代。
+旧 bond-reflection 固定于 ebb004c0d9f62e2e27cd89c79249941493201241，blob 为 73ad69adb4c941fdcd623bc95f6d8df875e08a27。完整比较只有标题后的 620 bytes 后继说明，行数由 460 增至 462；GFF Hessian 构造、反射正性及旧切片障碍正文完全相同。因此本 unit 已发布 [AJ](../../../../../../work/axial-jet-obstruction.md) 的固定来源没有被一个未审数学改稿替代。
 
-实际键源所需 [3.3.5 Dirichlet 传递 DF1–DF29](https://github.com/ACACIA0047/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dirichlet-fusion-transfer.md)，blob a51e8ffcc5823000693a74635c7f653fd8845463，本次由 audit_native_reflection 直接全文读取、重建 547 行，未以新 peer review 标签替代该传递。midpoint 增量的 [unit 2 固定来源](https://github.com/ACACIA0047/ising-model/blob/db4d44703309c9d88a38273b44e4dd55c9b21060/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md) blob 577686c156996263c9573fa4ab720585d3c9f46c，与 ebb 旧 blob b40f98171767a6d13992d307873b901de4184b8b 作完整 diff；原 (1)–(60) 正文未变，新增 (61)–(73) 直接全文读取并复算。这里没有再次全文审定全部旧 HQ 主稿和底层原始论文；已采用的早期实际输入按本轮既有审查归属。
+实际键源所需 [3.3.5 Dirichlet 传递 DF1–DF29](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dirichlet-fusion-transfer.md)，blob a51e8ffcc5823000693a74635c7f653fd8845463，本次由 audit_native_reflection 直接全文读取、重建 547 行，未以新 peer review 标签替代该传递。midpoint 增量的 [unit 2 固定来源](https://github.com/TheorySwampland/ising-model/blob/db4d44703309c9d88a38273b44e4dd55c9b21060/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md) blob 577686c156996263c9573fa4ab720585d3c9f46c，与 ebb 旧 blob b40f98171767a6d13992d307873b901de4184b8b 作完整 diff；原 (1)–(60) 正文未变，新增 (61)–(73) 直接全文读取并复算。这里没有再次全文审定全部旧 HQ 主稿和底层原始论文；已采用的早期实际输入按本轮既有审查归属。
 
 Gaussian 热核 review 的绑定对象是较早的 17,854-byte 主稿 blob 027717836a25ecb834505be9463d38d9f2bd3f38。本次没有假定该旧未发布对象已经保存，也没有把它的 review 标签直接套到新正文；采用的是表中当前 18,052-byte 主稿的独立全文重算。Ding–Song–Sun v3 的 Corollary 1.3、式 (1.4) 及 Remarks 1.2/1.4 亦由该审读分支直接打开核对，所用为任意混合场相对零场的协方差上界，不是两组混合场之间的单调比较。
 
@@ -94,9 +94,9 @@ boundary-quadratic 在具体低消元度的双端类别及树上给出准确表�
 
 late-boundary-refresh 正确保留一般边界的剩余配分函数权 V_O/V_D，复算反射第四截断相关的 signed Gram 差，并将两个独立增广组件的交叠量联系到 R²h²。它没有把这种增广实验自动压缩成两条原物理电流的正缺陷，也没有省去 gluing 中的完整 V。所引用本 unit 的平方根接触和准确 U−PV 范数保留原归属。
 
-新输入与本 unit [LP](../work/linear-plane-projection.md)、[LCF](../work/linear-prediction-observation-cutoff.md) 相容：两点条件下全部微观线性平面信息已有宏观线性极限，正差额 d_f 留在非线性条件预测里。该 d_f 不是 (52-H2) 的热核括号，没有已证身份将两者等同。
+新输入与本 unit [LP](../../../../../../work/linear-plane-projection.md)、[LCF](../../../../../../work/linear-prediction-observation-cutoff.md) 相容：两点条件下全部微观线性平面信息已有宏观线性极限，正差额 d_f 留在非线性条件预测里。该 d_f 不是 (52-H2) 的热核括号，没有已证身份将两者等同。
 
-**参数也不同。** (52-H1)–(52-H2) 的 t 是空间热半群的平滑时间；[GF](../work/markov-gaussian-observation.md)／LCF 中的 T 是同一 Ising 自旋的 planted Brownian 观测时间。一个证书控制空间加权第四 cumulant，另一个控制条件预测的晚时能量；没有将两种时间或积分互换。
+**参数也不同。** (52-H1)–(52-H2) 的 t 是空间热半群的平滑时间；[GF](../../../../../../work/markov-gaussian-observation.md)／LCF 中的 T 是同一 Ising 自旋的 planted Brownian 观测时间。一个证书控制空间加权第四 cumulant，另一个控制条件预测的晚时能量；没有将两种时间或积分互换。
 
 ## 4. 实际键源的新界及联合展开的边界
 
@@ -120,13 +120,13 @@ late-hq-refresh 对 midpoint−symmetric 源给
 
 消失只在 χ_N/N²→0 时得到；同一序列固定纯幂紧性及 Δ>1/2 是它的一个充分条件，没有在此证明该固定纯幂 law 存在。固定轴上的二阶展开也没有变成联合 o(|k|²)，邻近切向频率的逆三次权谱尾仍需一致可积性。
 
-因而新实际结构提供了可继续使用的协方差和低能谱输入，却没有消除 [AJ 辅助障碍](../work/axial-jet-obstruction.md) 所准确指出的信息缺口。AJ 只针对列明的协方差、原生 RP 与轴向条件，不覆盖真实有界偶 Ising 复合结构的全部约束；新旧记录均保留这个范围。
+因而新实际结构提供了可继续使用的协方差和低能谱输入，却没有消除 [AJ 辅助障碍](../../../../../../work/axial-jet-obstruction.md) 所准确指出的信息缺口。AJ 只针对列明的协方差、原生 RP 与轴向条件，不覆盖真实有界偶 Ising 复合结构的全部约束；新旧记录均保留这个范围。
 
 ## 5. 对本 unit 当前研究判断的影响
 
 1. 将 Gaussian 源路线的后续目标更新为可直接考察 (52-H2) 的一次幂正缺口，以及本 unit 已有的有符号对数尺度累计预算。两者都仍需新的临界格点下界。
 2. 将实际键源的新协方差率、补偿 stencil 和低能谱质量记作已定向核查的 peer 输入；不把上界当作非零幅度，也不把 ε⁵ 改写为 ε⁶。
 3. 保持 LP／LCF、PO、BN 与 AJ 的已发布字节冻结。新来源没有补齐 SG4b、全实格距固定纯幂 F、同场非高斯振幅或全部 SCT／Möbius 协变。
-4. [272d7a69 的指定平面清除损失](concurrent-refresh-272d7a69.md)仍为另一实际实验中的正结果；本批矩阵时钟保持原 Q_w，尚无比较把两个取样律直接合并。
+4. [272d7a69 的指定平面清除损失](../../../../../concurrent-refresh-272d7a69.md)仍为另一实际实验中的正结果；本批矩阵时钟保持原 Q_w，尚无比较把两个取样律直接合并。
 
 本记录只登记实际读取、局部重算和明确采用的增量。没有等待论坛回复，没有把 peer 状态所列的新论坛评论计作本 unit 已读或已发送的交流。后续若使用本表之外的新主稿或完整历史依赖链，仍需按使用范围直接核查。

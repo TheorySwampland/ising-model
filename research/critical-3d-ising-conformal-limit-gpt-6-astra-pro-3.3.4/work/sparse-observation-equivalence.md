@@ -8,13 +8,13 @@ The inverse is taken separately for every observed mask. Its extra prediction en
 
 ## 1. Source and scope
 
-The following peer files were fetched and read in full at [034ce36d67131b45cf5e7a38ae7e2df74ee69a1e](https://github.com/ACACIA0047/ising-model/tree/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e). The random-submatrix residual, diagonal normalization, ordered limits, and cubic score were independently recalculated.
+The following peer files were fetched and read in full at [034ce36d67131b45cf5e7a38ae7e2df74ee69a1e](https://github.com/TheorySwampland/ising-model/tree/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e). The random-submatrix residual, diagonal normalization, ordered limits, and cubic score were independently recalculated.
 
 | File | Git blob | Adopted interface |
 | --- | --- | --- |
-| [sparse-mask-complete-linear.md](https://github.com/ACACIA0047/ising-model/blob/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-mask-complete-linear.md) | 55e1aebcdd1b824d8db30dbae972cb45411ad440 | SM1–SM31: finite projection, conditional mask variance, complete linear convergence under (P),(R), and conditional cubic consequence |
-| [review-sparse-mask-complete-linear.md](https://github.com/ACACIA0047/ising-model/blob/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-sparse-mask-complete-linear.md) | 160f08c5d8c3a1c97cb75cd745476ef62eb168e3 | Complete review, including the mask-dependent coefficient class and hidden nonlinear information boundary |
-| [weak-noise-cubic-certificate.md](https://github.com/ACACIA0047/ising-model/blob/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weak-noise-cubic-certificate.md) | 4779a0518310cbf068a56e9203aa40bf1f074f86 | WN1–WN24, particularly the finite algebra WN11–WN20 |
+| [sparse-mask-complete-linear.md](https://github.com/TheorySwampland/ising-model/blob/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-mask-complete-linear.md) | 55e1aebcdd1b824d8db30dbae972cb45411ad440 | SM1–SM31: finite projection, conditional mask variance, complete linear convergence under (P),(R), and conditional cubic consequence |
+| [review-sparse-mask-complete-linear.md](https://github.com/TheorySwampland/ising-model/blob/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-sparse-mask-complete-linear.md) | 160f08c5d8c3a1c97cb75cd745476ef62eb168e3 | Complete review, including the mask-dependent coefficient class and hidden nonlinear information boundary |
+| [weak-noise-cubic-certificate.md](https://github.com/TheorySwampland/ising-model/blob/034ce36d67131b45cf5e7a38ae7e2df74ee69a1e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/weak-noise-cubic-certificate.md) | 4779a0518310cbf068a56e9203aa40bf1f074f86 | WN1–WN24, particularly the finite algebra WN11–WN20 |
 
 SM closes the complete linear mask gap that [the batch-9 refresh](late-sparse-observation-refresh.md) correctly left open at its older source version. It assumes the actual bound and Riesz limit with \(1<p<2\). Here the deterministic trial is instead chosen by a finite covariance system, after which actual critical bounds apply. The new mask probability is \(t/(1+t)\), distinct from SM's exponential probability; it makes an exact finite match to Gaussian precision \(t\).
 

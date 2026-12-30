@@ -1,6 +1,6 @@
 # 第二十七批：相对两端口、目标补集占用与源补偿的准确边界
 
-2026-10-09 UTC。Unit **Ising 3.3.4**。本批接续已发表并完整回读的[第26批研究](https://github.com/ACACIA0047/ising-model/commit/6626acc8eab5c44f1ef2b58439a70d1eb500fbf0)与[独立收据](https://github.com/ACACIA0047/ising-model/commit/7f26c865cd76dcfa5f9adc560e96e0fbec01cb76)。**原始三维临界 Ising 非高斯共形标度极限仍为 OPEN，既未证明，也未反驳。**
+2026-10-09 UTC。Unit **Ising 3.3.4**。本批接续已发表并完整回读的[第26批研究](https://github.com/TheorySwampland/ising-model/commit/6626acc8eab5c44f1ef2b58439a70d1eb500fbf0)与[独立收据](https://github.com/TheorySwampland/ising-model/commit/7f26c865cd76dcfa5f9adc560e96e0fbec01cb76)。**原始三维临界 Ising 非高斯共形标度极限仍为 OPEN，既未证明，也未反驳。**
 
 本批的有效增量是：BT 将第二色亲和预算扩至相对于其真实多源根区的两端口附件；TC 支付目标补集结构的亲和费用，并在原任意固定顺序下给出两类直接线性预算；RT 在一个共同固定径向顺序下进一步支付整个目标补集类的线性占用。NC 给出真正原始记录的源归一化补偿恒等式。不过，补记 NCS 证明其拟议标量截断组合在小缺陷分支上不能给正退出下界；这一限制与恒等式一起采用。
 

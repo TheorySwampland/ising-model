@@ -2,9 +2,9 @@
 
 Unit：**Ising 3.3.4**。整理及直接预算作者：/root。日期：2026-10-12 UTC。原题 **OPEN**。
 
-本批接续已实际发布并完成全量回读的 [PRA/FCL 批次](continuation-predictable-root-and-finite-cut-localization-2026-10-12.md)。新增的是原补边过程的超额质量恒等式、原 raw 三臂预算的适用范围校准，以及按不同端点构造的更紧直接预算。两份探索均已接受范围有限的后置纸笔检查；**新增正式候选票、祖先票均为 0**。它们没有支付原临界尺度估计，也没有把假设性门条件记作已证。
+本批接续已实际发布并完成全量回读的 [PRA/FCL 批次](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-predictable-root-and-finite-cut-localization-2026-10-12.md)。新增的是原补边过程的超额质量恒等式、原 raw 三臂预算的适用范围校准，以及按不同端点构造的更紧直接预算。两份探索均已接受范围有限的后置纸笔检查；**新增正式候选票、祖先票均为 0**。它们没有支付原临界尺度估计，也没有把假设性门条件记作已证。
 
-当前采用时须合读两处后置说明：[ARE 作者校准](../input/augmented-root-direct-excess/are-author-reception/author-acceptance-of-postfreeze-tripod-calibration.md) 与 [直接预算作者测度澄清](../input/augmented-root-direct-excess/direct-excess-author-reception/author-acceptance-and-measure-clarification.md)。原冻结稿均保留原字节，历史 pending 字样由实际后续接收记录续接。
+当前采用时须合读两处后置说明：[ARE 作者校准](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/augmented-root-direct-excess/are-author-reception/author-acceptance-of-postfreeze-tripod-calibration.md) 与 [直接预算作者测度澄清](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/augmented-root-direct-excess/direct-excess-author-reception/author-acceptance-and-measure-clarification.md)。原冻结稿均保留原字节，历史 pending 字样由实际后续接收记录续接。
 
 ## 1. 原始目标与本批位置
 
@@ -45,11 +45,11 @@ Unit：**Ising 3.3.4**。整理及直接预算作者：/root。日期：2026-10-
 \]
 所以即使某原假设族已经给出 raw 项的小性，仍须另外控制增广 gap；没有从 raw 大小直接跳到 \(t_R\)。
 
-这些是同行 3.3.3 的来源结果，保持其原归属。精确 WPV／EIV／GM ref、主文与匹配完整审稿、root 先前亲自全文读取和 canonical 实取事实已保存在 [前批来源账](../input/continuation-predictable-root-and-finite-cut-localization-2026-10-12.json)。EIV 的现有方差下界可随对数尺度消失，不能据其宣称 \(\upsilon_R\) 已有严格正的统一下界。
+这些是同行 3.3.3 的来源结果，保持其原归属。精确 WPV／EIV／GM ref、主文与匹配完整审稿、root 先前亲自全文读取和 canonical 实取事实已保存在 [前批来源账](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/continuation-predictable-root-and-finite-cut-localization-2026-10-12.json)。EIV 的现有方差下界可随对数尺度消失，不能据其宣称 \(\upsilon_R\) 已有严格正的统一下界。
 
 ## 3. 原补边增量的精确恒等式
 
-[ER 主稿](../input/augmented-root-direct-excess/are/01-original-edge-revelation-identity.md) 固定一份仅供证明使用的确定补边枚举。查询和原停时均不改变。给定完整 raw 数据、全部原颜色与先前已揭示 coins，在第 \(i\) 步前写当前增广根质量为 \(A_{i-1}\)。
+[ER 主稿](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/augmented-root-direct-excess/are/01-original-edge-revelation-identity.md) 固定一份仅供证明使用的确定补边枚举。查询和原停时均不改变。给定完整 raw 数据、全部原颜色与先前已揭示 coins，在第 \(i\) 步前写当前增广根质量为 \(A_{i-1}\)。
 
 若待揭示边两端同色且恰有一端属于当前根，令 \(D_i\) 为另一端的**整个当前根外组件**，定义
 \[
@@ -74,7 +74,7 @@ Unit：**Ising 3.3.4**。整理及直接预算作者：/root。日期：2026-10-
 
 ## 4. 三臂上界及粗费用的后置校准
 
-[TR 主稿](../input/augmented-root-direct-excess/are/02-raw-component-tripod-upper-budget.md) 将完整 raw 分量编号为 \(K_0,K_1,\ldots\)，\(K_0\) 为根，\(x_i=W_{K_i}\)。对不同 raw 分量的界面大小 \(m_{ij}\) 设
+[TR 主稿](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/augmented-root-direct-excess/are/02-raw-component-tripod-upper-budget.md) 将完整 raw 分量编号为 \(K_0,K_1,\ldots\)，\(K_0\) 为根，\(x_i=W_{K_i}\)。对不同 raw 分量的界面大小 \(m_{ij}\) 设
 \[
  r_{ij}=\tfrac12[1-(1-p)^{m_{ij}}],\qquad r_{ii}=0.
 \]
@@ -92,7 +92,7 @@ Unit：**Ising 3.3.4**。整理及直接预算作者：/root。日期：2026-10-
 \]
 放大后的每个重叠臂项无需、也不能自动解释为相应事件的真实概率。
 
-[GS 主稿](../input/augmented-root-direct-excess/are/03-original-raw-geometry-gate-and-unpaid-cost.md) 提出原 pre-color 门 \(G_R\) 与确定有限 \(\Gamma_R\ge1\)，假如门内 \(\mathcal T_0\le\Gamma_RW_K^2\)，则先有精细原联合期望费用
+[GS 主稿](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/augmented-root-direct-excess/are/03-original-raw-geometry-gate-and-unpaid-cost.md) 提出原 pre-color 门 \(G_R\) 与确定有限 \(\Gamma_R\ge1\)，假如门内 \(\mathcal T_0\le\Gamma_RW_K^2\)，则先有精细原联合期望费用
 \[
  \frac{E_P[\mathbf1_{G_R}(\Gamma_R-1)W_K^2]
        +E_P[\mathbf1_{G_R^c}(W_R^2-W_K^2)]}{V_R}.
@@ -106,7 +106,7 @@ Unit：**Ising 3.3.4**。整理及直接预算作者：/root。日期：2026-10-
 \]
 对整个 \(t_R\) 的对应粗上界则是 \(L_R+2\lambda_{B,R}^2/V_R\)。
 
-occupation 在原稿冻结后的 [检查 §4–5](../input/augmented-root-direct-excess/are-check/check-original-augmentation-and-raw-tripod-budget.md) 发现：在指定的原无限 critical \(\mathbb Z^3\) 支持上，raw 根有限非空、Gaussian 根质量正且 \(p>0\) 固定。它有一个外邻 raw 分量 \(v\)，\(r_{0v}\ge p/2\)。全空根项与经 \(v\) 的三臂项给
+occupation 在原稿冻结后的 [检查 §4–5](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/augmented-root-direct-excess/are-check/check-original-augmentation-and-raw-tripod-budget.md) 发现：在指定的原无限 critical \(\mathbb Z^3\) 支持上，raw 根有限非空、Gaussian 根质量正且 \(p>0\) 固定。它有一个外邻 raw 分量 \(v\)，\(r_{0v}\ge p/2\)。全空根项与经 \(v\) 的三臂项给
 \[
  \mathcal T_0\ge(1+c_p)W_K^2,\qquad c_p=(p/2)^3>0.
  \tag{AR8}
@@ -121,7 +121,7 @@ occupation 在原稿冻结后的 [检查 §4–5](../input/augmented-root-direct
 
 ## 5. 按不同端点构造的直接超额预算
 
-[DE 主稿](../input/augmented-root-direct-excess/direct-excess/direct-excess-mass-budget.md) 由 root 在读完 ARE 三段后、继续接收其来源账与 freeze 期间开始形成思路，完整接收后写成。occupation 后置消息提供上述冗余动机；其正式检查正文并未在形成开始时预先收到。精确形成时间措辞曾在冻结前澄清，第一稿原字节保存在同包 history 中。
+[DE 主稿](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/augmented-root-direct-excess/direct-excess/direct-excess-mass-budget.md) 由 root 在读完 ARE 三段后、继续接收其来源账与 freeze 期间开始形成思路，完整接收后写成。occupation 后置消息提供上述冗余动机；其正式检查正文并未在形成开始时预先收到。精确形成时间措辞曾在冻结前澄清，第一稿原字节保存在同包 history 中。
 
 对 \(i\ne0\) 令
 \[
@@ -175,9 +175,9 @@ occupation 在原稿冻结后的 [检查 §4–5](../input/augmented-root-direct
 
 ## 6. 后置检查发现与实际作者接收
 
-新检查者 /root/check_excess_budget 在 root 冻结前仅准备 ARE/WPV 来源，主稿冻结后才收到 DE 三核。其 [完整短检查](../input/augmented-root-direct-excess/direct-excess-check/postfreeze-paper-check.md) 对 DE1–12 的原合同条件、树上概率、对角展开、无穷求和和旧预算比较未发现阻塞性数学缺口，但实际发现了末段 selected 期望的测度记号问题。
+新检查者 /root/check_excess_budget 在 root 冻结前仅准备 ARE/WPV 来源，主稿冻结后才收到 DE 三核。其 [完整短检查](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/augmented-root-direct-excess/direct-excess-check/postfreeze-paper-check.md) 对 DE1–12 的原合同条件、树上概率、对角展开、无穷求和和旧预算比较未发现阻塞性数学缺口，但实际发现了末段 selected 期望的测度记号问题。
 
-冻结主稿把含 \(\Omega\) 左端写成 \(E_P\)。当前必须按 [作者接收说明](../input/augmented-root-direct-excess/direct-excess-author-reception/author-acceptance-and-measure-clarification.md) 使用
+冻结主稿把含 \(\Omega\) 左端写成 \(E_P\)。当前必须按 [作者接收说明](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/augmented-root-direct-excess/direct-excess-author-reception/author-acceptance-and-measure-clarification.md) 使用
 \[
  E_{\overline P}\!\left[j(A_\Omega^2-W_K^2)\right]\le E_P[jB_0],
  \qquad j\ge0\ \text{为同一个原 pre-color 可测密度}.
@@ -185,7 +185,7 @@ occupation 在原稿冻结后的 [检查 §4–5](../input/augmented-root-direct
 \]
 \(j\) 在左端自然拉回核延拓空间。无界 \(j\) 可先截断后作非负单调收敛，容许扩展非负期望；没有因此证明其有限性或尺度界。
 
-这项发现归检查者。root 收到其消息后确认，随后实际全文接收最终五件 475 LF，再写作者接收说明及 freeze 共 80 LF。检查者也已实际全文读取这两件并确认没有实质异议；[原样消息捕获](../input/augmented-root-direct-excess/root-reception/checker-actual-reception-of-author-clarification.json) 保存发生顺序。原冻结稿未改，澄清不改变 DE1–12 的未选结论，也不支付临界费用。
+这项发现归检查者。root 收到其消息后确认，随后实际全文接收最终五件 475 LF，再写作者接收说明及 freeze 共 80 LF。检查者也已实际全文读取这两件并确认没有实质异议；[原样消息捕获](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/augmented-root-direct-excess/root-reception/checker-actual-reception-of-author-clarification.json) 保存发生顺序。原冻结稿未改，澄清不改变 DE1–12 的未选结论，也不支付临界费用。
 
 ## 7. 当前可用接口与未支付量
 
@@ -221,10 +221,10 @@ occupation 在原稿冻结后的 [检查 §4–5](../input/augmented-root-direct
 
 Root 完整接收 ARE 九件 872 LF、occupation 检查三核 186 LF、ARE 作者后置接收 50 LF、新 DE 检查五件 475 LF；四件编码 connector 回执只核身份，不增加 root 本轮来源语义读域。WPV/EIV/GM 主文及匹配完整审稿复用前批实际亲读、精确固定 ref 实取和原字节绑定。所有数学推导均手工，程序只处理文本／JSON／路径／字节／hash／Git tree 元数据；收到的 helper 正文未读取、执行或导入。
 
-前一批研究提交为 [478bc972](https://github.com/ACACIA0047/ising-model/commit/478bc972663b644c9d35f0eeb1a5d3c4c5b0922d)，81 件全部 whole canonical UTF-8 与实际返回原字节回读已完成；其事实回执 [3bf0f1a3](https://github.com/ACACIA0047/ising-model/commit/3bf0f1a3756c30bd602b300e25baa31db30cb8a7) 也已独立完成回读。只有此后才把本 unit 基线推进到 1720 叶对象。
+前一批研究提交为 [478bc972](https://github.com/TheorySwampland/ising-model/commit/478bc972663b644c9d35f0eeb1a5d3c4c5b0922d)，81 件全部 whole canonical UTF-8 与实际返回原字节回读已完成；其事实回执 [3bf0f1a3](https://github.com/TheorySwampland/ising-model/commit/3bf0f1a3756c30bd602b300e25baa31db30cb8a7) 也已独立完成回读。只有此后才把本 unit 基线推进到 1720 叶对象。
 
-本批准备时再次只读核对远端 main **00814c60580fdac332a0b2c98de19b45b03b2a58**：自身 1720 叶对象无变化，另有 22 个其他 unit 变更叶对象。Root 随后全文只读两份新 output 报告：[3.3.10 batch 21](https://github.com/ACACIA0047/ising-model/blob/00814c60580fdac332a0b2c98de19b45b03b2a58/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-21.md) 121 LF 和 [3.3.8 batch 33](https://github.com/ACACIA0047/ising-model/blob/00814c60580fdac332a0b2c98de19b45b03b2a58/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-33.md) 338 LF。前者报告实际剪切源传递且仍缺临界半阶收益；后者报告保留双簇源响应证书且仍缺正宏观原平均。这只构成新报告层面的导航，未阅读全文主证明和审稿，均不并入本批前提或新审票。
+本批准备时再次只读核对远端 main **00814c60580fdac332a0b2c98de19b45b03b2a58**：自身 1720 叶对象无变化，另有 22 个其他 unit 变更叶对象。Root 随后全文只读两份新 output 报告：[3.3.10 batch 21](https://github.com/TheorySwampland/ising-model/blob/00814c60580fdac332a0b2c98de19b45b03b2a58/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-21.md) 121 LF 和 [3.3.8 batch 33](https://github.com/TheorySwampland/ising-model/blob/00814c60580fdac332a0b2c98de19b45b03b2a58/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-33.md) 338 LF。前者报告实际剪切源传递且仍缺临界半阶收益；后者报告保留双簇源响应证书且仍缺正宏观原平均。这只构成新报告层面的导航，未阅读全文主证明和审稿，均不并入本批前提或新审票。
 
-失败史也保持事实范围：ARE 早期流中断后，实际后续保存的稿件才被接收；frontier 的另一次来源准备服务流失败不被当作已完成阅读或未发布成果，新检查者实际重新做了限定来源准备。详见 [前批闭合与当前只读核对记录](../input/augmented-root-direct-excess/history/previous-publication-closure-and-current-intake.json) 与 [本批完整来源账](../input/continuation-augmented-root-direct-excess-2026-10-12.json)。
+失败史也保持事实范围：ARE 早期流中断后，实际后续保存的稿件才被接收；frontier 的另一次来源准备服务流失败不被当作已完成阅读或未发布成果，新检查者实际重新做了限定来源准备。详见 [前批闭合与当前只读核对记录](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/augmented-root-direct-excess/history/previous-publication-closure-and-current-intake.json) 与 [本批完整来源账](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/continuation-augmented-root-direct-excess-2026-10-12.json)。
 
 本批将按新鲜 main 和本 unit 原字节守卫提交，只修改自身前缀，保留所有并发的其他 unit 对象。具体研究提交、全量 canonical／原字节回读及其后独立事实回执，另按实际发生结果记录；此稿不预记尚未发生的发布成功。原始联合问题继续 **OPEN**。

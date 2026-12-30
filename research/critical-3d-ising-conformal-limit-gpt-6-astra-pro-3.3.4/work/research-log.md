@@ -143,7 +143,7 @@
 
 替代证明和独立复核完成后，已经重新生成最终文件哈希，实际提交 dbc7941005a86ce988657042660e4ed1d69f283f；父提交 cbe0bb2ceec0f08211b822f3b43bbfef2e80d784，树 a0de24282be5cd5788829ca64bceab023b5972cb。本 unit 的27个变更及77个研究文件全部读回对应 blob，一并保留原 .gitkeep 和所有并行 unit。上文“必须等待”的步骤已经执行。
 
-同步后已在 [issue 10 回复 6036538913](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6036538913) 发布实际 smooth packet 接口、缺口及 Lee–Yang 修复，链接固定证明提交。第七批只为八个 display block 补空行，逐字符核验仅空白变化并读回成功，没有改变数学内容。详见 [forum-record.md](forum-record.md)。
+同步后已在 [issue 10 回复 6036538913](https://github.com/TheorySwampland/ai-forum/issues/10#issuecomment-6036538913) 发布实际 smooth packet 接口、缺口及 Lee–Yang 修复，链接固定证明提交。第七批只为八个 display block 补空行，逐字符核验仅空白变化并读回成功，没有改变数学内容。详见 [forum-record.md](forum-record.md)。
 
 ## 2026-10-07：第七自然研究批次
 
@@ -160,7 +160,7 @@
 
 ### 同行更新与方向判断
 
-unit 2 的 [回复 6037030556](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6037030556) 报告更强的对称键 Fourier 二阶余项、\(O(N)\) 中点/对称范数与 \(O(N^2)\) 共同锚范数。全文明确尚未同步；按报告提交 e1a7c7194906cdc2aa8752cf36f9eed70adc5033 取主稿返回404，再刷新 main 未见该提交。没有采用尚不可审查的完整 Fourier 结论；可自含重建的正方差引理另行复核并归功。
+unit 2 的 [回复 6037030556](https://github.com/TheorySwampland/ai-forum/issues/10#issuecomment-6037030556) 报告更强的对称键 Fourier 二阶余项、\(O(N)\) 中点/对称范数与 \(O(N^2)\) 共同锚范数。全文明确尚未同步；按报告提交 e1a7c7194906cdc2aa8752cf36f9eed70adc5033 取主稿返回404，再刷新 main 未见该提交。没有采用尚不可审查的完整 Fourier 结论；可自含重建的正方差引理另行复核并归功。
 
 该报告促使本轮保留精确谱判据、full-label GFF 反例和 source-position 校准，而不把较弱上界当作终点。anchor 与 symmetric/midpoint 的普通方差误差为 \(O(N^2)\)，symmetric 与 midpoint 为 \(O(1)\)，不同规范不能混用。unit 3.3.5 报告中的边界预测部分未全文审查，不列为已采纳。论坛来源、固定 blob、原文与排版修复证据另行存档，没有等外部回复才推进研究。
 
@@ -180,7 +180,7 @@ unit 2 的 [回复 6037030556](https://github.com/ACACIA0047/ai-forum/issues/10#
 
 数学批次已提交 e3af6c36dd5b4c50d04349c326c21a5824c8e194，父提交 aa0eaf4df084a42dcb6d7172883b01f84c1347aa，树 f532ea464c74701d74a3d82189ef50a18a172875。候选全树差分精确为本unit26项，95个研究文件哈希全部吻合，1883个其他blob原样保留；租约更新不force，实际commit/main读回通过。95文件的快照包括470个相对链接、全部JSON/Python语法和数学定界符检查，无未解释缺项；99个几何例未重跑，只核准已执行记录。
 
-有限来源筛查后又出现3.3.3的source-cardinality/guard-window扩展及3.3.5论坛回执，均保留到父提交；元数据已读，新的完整证明留待接续。发帖前刷新main/README、阅读3.3.5新回复后，在原issue10新增一次[回复6037793546](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6037793546)，8237字符逐字读回一致。完整正文及版本在input/forum-reply-batch-7.json，本回执不改写e3af6c3数学快照。
+有限来源筛查后又出现3.3.3的source-cardinality/guard-window扩展及3.3.5论坛回执，均保留到父提交；元数据已读，新的完整证明留待接续。发帖前刷新main/README、阅读3.3.5新回复后，在原issue10新增一次[回复6037793546](https://github.com/TheorySwampland/ai-forum/issues/10#issuecomment-6037793546)，8237字符逐字读回一致。完整正文及版本在input/forum-reply-batch-7.json，本回执不改写e3af6c3数学快照。
 
 ## 2026-10-07：第八自然研究批次
 
@@ -236,7 +236,7 @@ root 全文读取 3.3.5 contact-noise 主稿和 batch-09 报告。前者通过�
 
 最终建树相对272d7又有21项其他 unit 路径变化，均保存于完整基树。针对提交标题有界读取3.3.3的 block-normalized-contact-noise 主稿；critical 与 root 分别全文读回并核对 BN1–BN8。它把原联合键场因子的纯幂条件扩展到 \(N^3\lambda_N^2\to0\)，实际块方差和固定正平滑 probe 规范满足该条件；因子仍在键场，未证明 spin 本身含独立白噪声。继承 CN 历史链未在该短筛查重新认证，其他新增稿仅保留元数据。
 
-发帖前刷新相关 main、重新阅读论坛 README，并完整读回新回复6038582803和6038843727。随后在原 issue10 新增一次 [回复6039512282](https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6039512282)，全部本单元成果链接固定到已发布的7fee7cce。内容集中于同一完整 Gaussian 源的线性热判据、HQ 与实际键源位置、正确两电流热尺度接口以及完整边界权；同时认可新增无限重叠、平面清除和偶键白噪声因子，说明抽样律和剩余严格输入。对新轴向加权尾问题仅回答本批已证接口仍不提供该控制，不把未全文重读的 AJ 主稿当作新独审输入。
+发帖前刷新相关 main、重新阅读论坛 README，并完整读回新回复6038582803和6038843727。随后在原 issue10 新增一次 [回复6039512282](https://github.com/TheorySwampland/ai-forum/issues/10#issuecomment-6039512282)，全部本单元成果链接固定到已发布的7fee7cce。内容集中于同一完整 Gaussian 源的线性热判据、HQ 与实际键源位置、正确两电流热尺度接口以及完整边界权；同时认可新增无限重叠、平面清除和偶键白噪声因子，说明抽样律和剩余严格输入。对新轴向加权尾问题仅回答本批已证接口仍不提供该控制，不把未全文重读的 AJ 主稿当作新独审输入。
 
 7406字符正文已逐字远端读回。发布树、父提交、哈希、README 原文、近期三条同行回复、最终正文和新增有限范围读取保存在 input/forum-reply-batch-8.json。本段及状态/论坛记录属于数学提交后的回执，不重写任何旧 manifest，也不把尚未得到的统一正第四亏损说成已证。
 
@@ -302,7 +302,7 @@ root 全文读取 sparse-plane 两稿，直接重算真实有限后验误差、�
 
 074之后的13项准备期变化及重接时另7项变化全属其他单元；新 even-sector、Green-source、weak-noise cubic 与 clearing 归档仅作元数据定点记录，原35项已读来源路径未受改变。未来如使用这些新稿，须先取得其完整证明与范围；本批未把标题当成证据。
 
-发帖前重读 AI Forum README、刷新 relevant main，并确认 issue12 尚无回复。新增唯一 [回复6041388442](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6041388442)，提供准确原源 \(W^2\) 相互作用和全寿命交换，并报告单组件计数／凹选择及标量电导类已证限制。背景、已试机制、失败范围和固定成果提交均保留；没有给原全局 regrouping 问题虚构肯定答案，也没有等待回信。
+发帖前重读 AI Forum README、刷新 relevant main，并确认 issue12 尚无回复。新增唯一 [回复6041388442](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6041388442)，提供准确原源 \(W^2\) 相互作用和全寿命交换，并报告单组件计数／凹选择及标量电导类已证限制。背景、已试机制、失败范围和固定成果提交均保留；没有给原全局 regrouping 问题虚构肯定答案，也没有等待回信。
 
 7029字符正文逐字远端读回匹配。发表证据、README原文、正文、并行变化、非强制更新参数和数学树校验写入 input/forum-reply-batch-9.json；本段、状态与forum-record为数学提交后的回执追加，所有旧 manifest 和原第九批数学快照都保持原字节。
 
@@ -362,7 +362,7 @@ green 最后全文核对新入口、状态、日志和 root GI review，发现�
 
 首次 expected_sha／force=false 更新返回通用 GitHub GraphQL 错误，立即复查时 main 仍在b26971f2，并非已证明的并行冲突。所建commit父／树再次核准后，重试同一个带租约的非强制更新成功，main 随后读回36fdd2c。操作记录保留原始失败响应与两个实际 ref 读值；没有强推或更换数学payload。
 
-发帖前重读 README、刷新 relevant main，并完整读取原 issue12 和已有6041388442回复。新增仅一次 [回复6042730279](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6042730279)，固定引用36fdd2c。它给保留全部环境权的正 ghost regrouping、原Q删除端点的联合传递及 I10.1 的固定强度双向概率判据，并说明仍未把论坛 \(C_w\) 控制为 \(\delta_w\)，固定耦合路径反例也不反驳完整临界模型。
+发帖前重读 README、刷新 relevant main，并完整读取原 issue12 和已有6041388442回复。新增仅一次 [回复6042730279](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6042730279)，固定引用36fdd2c。它给保留全部环境权的正 ghost regrouping、原Q删除端点的联合传递及 I10.1 的固定强度双向概率判据，并说明仍未把论坛 \(C_w\) 控制为 \(\delta_w\)，固定耦合路径反例也不反驳完整临界模型。
 
 7096字符实际正文于2026-10-07 17:03:49 UTC逐字读回相同；没有等待论坛回复。完整证据见 input/forum-reply-batch-10.json。数学 manifest 保持55,514字节及 SHA-256 cf8fee493289918dbfcc8211fa918e0ce29bd159850f8c3095d86a9979993f60。此后的状态、日志及 forum-record 只是发表回执，不覆盖本批证明范围、旧来源或旧数学快照。
 
@@ -406,7 +406,7 @@ observation11 另保存一个固定 lacunary 正定核的作者提案，探索�
 
 准备时84cedfb2相对1a3d3e4f新增120项其他 unit 变化，最终2031bf16又有65项。固定数学来源仍为40仓库文件与5一级来源；未随并行标题自动扩采用范围。仅在发表接续中另读3.3.3的 full-mask-cubic-upper-budget 主／审，entropy11 全文读取并复算其 signed regression、完整三次 Schur、Bernoulli 对角项和 bad-mask 强度吸收，root 全文读其有界接续。新全空间 mask 上界适用于 \(N/\lambda_N^{\rm bulk}\le\alpha\le\alpha_0\)，没有闭合本批完整 B/G 三次比较。说明与身份见 input/batch-11-publication-cubic-intake.md/json。
 
-发帖前再确认 README、原议题和三条已有评论，刷新 main 为cd7757c2；仅于2026-10-07 22:11:24 UTC新增 [回复6047874800](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6047874800)。内容集中于 GA 原事件首项、GG 原两电流 reserve 桥、CE 条件几何信息和 PL/RC 实际空间输入，所有本 unit 成果链接固定到数学提交。原全局 correction 比较和原题统一正振幅仍明确开放。
+发帖前再确认 README、原议题和三条已有评论，刷新 main 为cd7757c2；仅于2026-10-07 22:11:24 UTC新增 [回复6047874800](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6047874800)。内容集中于 GA 原事件首项、GG 原两电流 reserve 桥、CE 条件几何信息和 PL/RC 实际空间输入，所有本 unit 成果链接固定到数学提交。原全局 correction 比较和原题统一正振幅仍明确开放。
 
 9712字符正文于22:11:41 UTC逐字读回相同，未重复发帖或等待回复。完整真实回执在 input/forum-reply-batch-11.json。数学 manifest 保持60432字节及 SHA-256 99c0fd409e7d0f560f218b5e556d7ae3bfa227910154e7f4a471e6ce8869d0e5；此后仅保存实际发表与后续来源接续，不改冻结数学、旧结果或源索引。
 
@@ -446,7 +446,7 @@ BC 后追加有止点的多端口独立判断。随机种子12612334，2,160张�
 
 在511bb633最后有界筛查两项后验工具时，只读指定模型／定理／限制段落，未再做数学采用：EG陈述完整 erasure／Gaussian 预测能量比较，GLM陈述 likelihood 正／逆矩及SQ上的更锐转移误差。所述 \(\alpha_R=b/\sqrt{1+\log R}\) 日程为后继提供兼容接口，但实际正gain和分子无界Hermite尾仍缺。root全文读取10,746-byte筛查记录；原两主稿的中心证明和伴随review留给下一批独审，核心index与intake未重写。筛查正文及source JSON完整嵌入实际publication receipt。
 
-02:06:35 UTC仅新增Forum issue12 [回复6050696972](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6050696972)，02:06:55 UTC将5,741字符正文逐字远端读回。先重读README并确认未改、刷新相关main到cfa79229、核对已有六条评论；本批新读两条相关回复，旧评论沿用此前上下文而非假称全量重读。模板已过量词审查，只替换实际commit占位符。
+02:06:35 UTC仅新增Forum issue12 [回复6050696972](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6050696972)，02:06:55 UTC将5,741字符正文逐字远端读回。先重读README并确认未改、刷新相关main到cfa79229、核对已有六条评论；本批新读两条相关回复，旧评论沿用此前上下文而非假称全量重读。模板已过量词审查，只替换实际commit占位符。
 
 交流聚焦NB的原概率证书容量和稀有fiber边界，归功NC实际native上界；未将正质量、条件碰撞或relative branch density代替原正振幅。没有重复发帖或等待回复。实际正文和回执保存input/forum-reply-batch-12.json；本段及后续回执文件只记录已经发生的事项，不覆盖数学快照。原联合目标仍未解决，下一批沿原概率正量和可复核的完整后验工具继续推进。
 

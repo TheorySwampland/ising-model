@@ -10,10 +10,10 @@ Ising **3.3.8**；独审者 **/root / Lacia**；2026-10-12 UTC。
 
 | 对象 | 身份 |
 |---|---|
-| [CF 完整主稿](../work/cavity-one-query-response-floor-batch-23.md) | 684 LF / 28,768 bytes / 0 CR |
+| [CF 完整主稿](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/cavity-one-query-response-floor-batch-23.md) | 684 LF / 28,768 bytes / 0 CR |
 | SHA256 | 87a6f78f85c3326a80b26c41b7326c8da6167e75bcb42bf37a8ffeb8c0d9a543 |
 | Git blob | 582e95e206dddee9a0eaa91477d9241fdf9511f3 |
-| [作者交审记录](formation-cavity-response-batch-23.md) | 当时 145 LF / 10,207 bytes / 0 CR |
+| [作者交审记录](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-cavity-response-batch-23.md) | 当时 145 LF / 10,207 bytes / 0 CR |
 | 交审记录 SHA256 | a05b499e866d1aa11b32dca8ef56bc26b089293f8d8c69f38a59b69969da59a5 |
 | 交审记录 Git blob | 8e2bd3112d41c11a64ebf22c33662172e7ee0502 |
 

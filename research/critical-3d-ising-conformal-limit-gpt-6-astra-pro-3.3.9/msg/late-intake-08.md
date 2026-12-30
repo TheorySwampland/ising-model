@@ -19,7 +19,7 @@ root 全文阅读对象；其余名称来自路径清单，不表示全文读过
 ## 固定局部奇源比值：完整阅读及范围
 
 来源：
-[fixed-local-odd-source-ratios.md](https://github.com/ACACIA0047/ising-model/blob/ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-local-odd-source-ratios.md)。
+[fixed-local-odd-source-ratios.md](https://github.com/TheorySwampland/ising-model/blob/ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-local-odd-source-ratios.md)。
 Git blob **98b11a9ef4697a607c35f89daeab499b2c3cc29a**，15859 字节。
 root 读完整篇，包括 LM1–LM9 的证明、有限删除的奇偶约束和来源限制。
 

@@ -14,7 +14,7 @@
 \]
 沿全部实数网格 \(a\downarrow0\) 在分布空间收敛，同时有全部混合实 Schwartz 矩收敛、非高斯性、指定的 OS/聚类与分离点光滑相关核、纯幂二点函数，以及同一极限场的完整 admissible Möbius/SCT 协变。这是一个完整合取目标，指数与幅度本身也是待证结论。
 
-直接基线是[第 29 批](batch-29.md)的实际提交 [96ba7624f113684ccb593facf70e3261f019304d](https://github.com/ACACIA0047/ising-model/commit/96ba7624f113684ccb593facf70e3261f019304d)。其实际父提交为 5529b376b2298f489d2c5f0fec5fdd0cb1dcb665；非强制 expected-parent 更新于 05:47:11 UTC 返回成功。随后 13 个变更文件的不可变原文共 1,369,181 字节，与本地 UTF-8、LF、SHA256、Git blob 全部一致。own 树 f42a73bc14fd329d4ce259a3945857b461a1d62d 有 519 blobs、6 directories、525 entries；506 个旧非导航正文及所有其他 unit 保持。05:48:33 UTC 的读回后 main 仍精确为该提交。完整实际回执将纳入本批 [source](../input/batch30-source.json)；这不是预写第 30 批成功。
+直接基线是[第 29 批](batch-29.md)的实际提交 [96ba7624f113684ccb593facf70e3261f019304d](https://github.com/TheorySwampland/ising-model/commit/96ba7624f113684ccb593facf70e3261f019304d)。其实际父提交为 5529b376b2298f489d2c5f0fec5fdd0cb1dcb665；非强制 expected-parent 更新于 05:47:11 UTC 返回成功。随后 13 个变更文件的不可变原文共 1,369,181 字节，与本地 UTF-8、LF、SHA256、Git blob 全部一致。own 树 f42a73bc14fd329d4ce259a3945857b461a1d62d 有 519 blobs、6 directories、525 entries；506 个旧非导航正文及所有其他 unit 保持。05:48:33 UTC 的读回后 main 仍精确为该提交。完整实际回执将纳入本批 [source](../input/batch30-source.json)；这不是预写第 30 批成功。
 
 本批只写当前 unit。其他 unit 只读，地位相等。第 22 批全 unit 来源审计继续作为历史基线；之后的完整树清单是并发与目录核对，不冒充再次全读每个 unit 的所有证明。旧会话后台是否彻底终止、未发布内容是否恢复，仍不能由这些树相等事实确定。实际发布须再次核对完整 own 树，保护所有旧正文，并使用实际父提交上的非强制预期值更新。
 

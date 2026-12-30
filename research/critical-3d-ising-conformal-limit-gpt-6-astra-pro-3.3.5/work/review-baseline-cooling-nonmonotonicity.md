@@ -164,9 +164,9 @@ uv run --offline --no-project --no-cache python check/baseline-cooling-nonmonoto
 
 | 来源 | Git blob | 本稿依赖和审查范围 |
 | --- | --- | --- |
-| [charge-stopping-core.md](https://github.com/ACACIA0047/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-defect/work/charge-stopping-core.md) | `8b71b9ceb5d37a15e10f24cffd0184dbdef0508d` | 全文读取；重建 (1)–(3) 在本图的可适应停止、queried zero、原 source normalizer 与 vacuum cylinder。 |
-| [four-charge-flow.md](https://github.com/ACACIA0047/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-defect/work/four-charge-flow.md) | `834b71184b10f4939527836fadd46a1ef4a2b2df` | 全文读取；核对 canonical residue law、source parity 与 double-current law 区别。一般 orientation-count 的更早 companion proof 未在本次重新全审；本反例的全部有限 residue 被独立解出和枚举。 |
-| [cavity-retained-compensation.md](https://github.com/ACACIA0047/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-defect/work/cavity-retained-compensation.md) | `f6b69c2adc6b446cf7df4c6d94f95019a2d1cffb` | 全文读取；特别核对 CV21–CV27 的 pair-loss、fixed \(\zeta_0\)、\(V(W)\) 位置和临界 staircase 限定。没有将已有 envelope 误当作被反驳定理。 |
+| [charge-stopping-core.md](https://github.com/TheorySwampland/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-defect/work/charge-stopping-core.md) | `8b71b9ceb5d37a15e10f24cffd0184dbdef0508d` | 全文读取；重建 (1)–(3) 在本图的可适应停止、queried zero、原 source normalizer 与 vacuum cylinder。 |
+| [four-charge-flow.md](https://github.com/TheorySwampland/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-defect/work/four-charge-flow.md) | `834b71184b10f4939527836fadd46a1ef4a2b2df` | 全文读取；核对 canonical residue law、source parity 与 double-current law 区别。一般 orientation-count 的更早 companion proof 未在本次重新全审；本反例的全部有限 residue 被独立解出和枚举。 |
+| [cavity-retained-compensation.md](https://github.com/TheorySwampland/ising-model/blob/859a3c951396457ab5c9139b4f4fe0d29161fcdc/research/critical-3d-ising-conformal-limit-defect/work/cavity-retained-compensation.md) | `f6b69c2adc6b446cf7df4c6d94f95019a2d1cffb` | 全文读取；特别核对 CV21–CV27 的 pair-loss、fixed \(\zeta_0\)、\(V(W)\) 位置和临界 staircase 限定。没有将已有 envelope 误当作被反驳定理。 |
 
 作者经询问说明其本次直接完整读取的输入是 charge-stopping-core 和 cavity-retained-compensation，four-charge-flow 为祖先链接；审查者本次另行全文读取后者。此记录区分作者与审查者的实际阅读，不把一次 cache 或祖先链接自动登记为作者全读。
 

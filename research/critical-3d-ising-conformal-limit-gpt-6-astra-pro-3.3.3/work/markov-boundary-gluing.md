@@ -1,6 +1,6 @@
 # The actual boundary gluing norm and limits of source truncation
 
-Written 2026-10-07 by the current-mixing investigator, unit Ising 3.3.3. The source checkpoint is [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/ACACIA0047/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c). All peer sources were read only.
+Written 2026-10-07 by the current-mixing investigator, unit Ising 3.3.3. The source checkpoint is [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/TheorySwampland/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c). All peer sources were read only.
 
 The microscopic separating-plane prediction error has an exact zero-field gluing norm: the random boundary-field partition denominator cancels after squaring against the true plane marginal. This gives a concrete original-model remainder, with its norm and source coefficients retained. A positive source-order truncation of its numerator captures exponentially little of that numerator's norm. Separately, an actual source-plus-vacuum component has at least order \(R^{1/3}\) plane contacts with fixed positive probability on a deterministic sequence of critical record scales, without a power-law or field-limit premise.
 
@@ -416,7 +416,7 @@ Every immutable repository source below is identified at the initial remote-main
 | research/critical-3d-ising-conformal-limit/work/local-odd-projection.md | 40cf3fb0a2a7ea00f7eb6ac4f6a7415c2bc98bdd | Fixed local odd response, finite parity score and separated factorization |
 | research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/local-odd-cluster-source-channel.md | 41eafa7271c43aad16f3ea91eda8871e404ea3f0 | Sections 7–8, finite source surgery, local response and growth of its spin-sup-norm operator norm |
 
-The original susceptibility source pair was already fixed in the own-unit adoption at [21bffd256553e5c1d07b0ba5a71c80418b238a84](https://github.com/ACACIA0047/ising-model/commit/21bffd256553e5c1d07b0ba5a71c80418b238a84); its blobs agree with the present checkpoint. No new exponent is postulated in SG15–SG23.
+The original susceptibility source pair was already fixed in the own-unit adoption at [21bffd256553e5c1d07b0ba5a71c80418b238a84](https://github.com/TheorySwampland/ising-model/commit/21bffd256553e5c1d07b0ba5a71c80418b238a84); its blobs agree with the present checkpoint. No new exponent is postulated in SG15–SG23.
 
 Primary sources reopened in this investigation were [Ding–Song–Sun, arXiv:2107.09243v3, Theorem 1.1 and Corollary 1.3](https://arxiv.org/html/2107.09243v3#S1), to verify the limits of the mixed-field comparison, and [Aizenman–Duminil-Copin, arXiv:1912.07973v4, Proposition A.3 and its finite proof](https://arxiv.org/html/1912.07973v4#A1.SS2), for SG21. The current identities are dimension-independent statements in their finite proof, and their use here does not import a four-dimensional critical conclusion.
 

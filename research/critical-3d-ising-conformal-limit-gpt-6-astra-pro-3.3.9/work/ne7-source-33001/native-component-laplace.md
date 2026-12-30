@@ -1,6 +1,6 @@
 # Native component mass under edge attenuation
 
-Date: 2026-10-06. Author: Lacia, native-geometry route, with an independent derivation from the pairing route. This note proves a finite Laplace-transform bound for the original single sourced parity component. A deterministic source-variance drop under a specified edge attenuation then gives a lower quantile of that component's mass. The result strengthens the mean response calculation in [native-capacity.md](native-capacity.md), but no critical variance drop at the required growing scale is established here.
+Date: 2026-10-06. Author: Lacia, native-geometry route, with an independent derivation from the pairing route. This note proves a finite Laplace-transform bound for the original single sourced parity component. A deterministic source-variance drop under a specified edge attenuation then gives a lower quantile of that component's mass. The result strengthens the mean response calculation in native-capacity.md, but no critical variance drop at the required growing scale is established here.
 
 ## Original law and perturbation
 
@@ -41,7 +41,7 @@ Under the original law at \(s=1\), choose ordered endpoints \(a,b\) with probabi
 \frac{w_aw_bG_H(a,b)}{V_H(1)},
 \]
 
-and then draw a parity graph \(\eta\) with boundary \(a\triangle b\) and weight \(\prod_{e\in\eta}t_e\). Let \(C\) be its occupied component containing the marked \(a\), and write \(Q_w^{\mathrm{odd}}\) for this law, as in [the native parity definition](native-capacity.md#original-parity-experiment). If \(a=b\), its marked component is retained even though the parity boundary is empty.
+and then draw a parity graph \(\eta\) with boundary \(a\triangle b\) and weight \(\prod_{e\in\eta}t_e\). Let \(C\) be its occupied component containing the marked \(a\), and write \(Q_w^{\mathrm{odd}}\) for this law, as in the native parity definition. If \(a=b\), its marked component is retained even though the parity boundary is empty.
 
 Keep both the vertex set and the occupied edges of \(C\), and define
 
@@ -235,7 +235,7 @@ For the internal edges of \(D\) with uniform coupling \(\beta\), divide (14) by 
 \operatorname{Cov}_H(M_w^2,\sigma_u\sigma_v)
 \]
 
-from [the native mean response calculation](native-capacity.md#local-response-lower-bound). Equations (9) and (12) are its additional distributional content: they retain a finite deterministic variance ratio and force a nonvanishing occupation quantile.
+from the native mean response calculation. Equations (9) and (12) are its additional distributional content: they retain a finite deterministic variance ratio and force a nonvanishing occupation quantile.
 
 ## Critical limitation and review
 
@@ -243,12 +243,12 @@ Apply the finite result in genuine outer free boxes at the original critical cou
 
 If the endpoint law has a fixed positive probability of separation of order \(N\), source connectivity alone already forces order-\(N\) native mass on that event. Thus a new superlinear consequence of (12) requires a fixed fractional variance drop at an attenuation \(\epsilon_N=o(N^{-1})\). The finite Laplace argument alone does not prove that drop. Applying critical two-point scaling directly to the weakened model would be unjustified; a separate response estimate is needed.
 
-To feed the coarse native second-moment criterion in [native-capacity.md](native-capacity.md#what-the-critical-estimate-would-require), a much stronger drop near inverse susceptibility would suffice in its strict power range. It is neither asserted nor expected from the Laplace identity alone. At the power endpoint, that second-moment criterion also retains its stated bubble logarithm. No translation-invariant susceptibility differential inequality has been localized to this finite-source problem in this note.
+To feed the coarse native second-moment criterion in native-capacity.md, a much stronger drop near inverse susceptibility would suffice in its strict power range. It is neither asserted nor expected from the Laplace identity alone. At the power endpoint, that second-moment criterion also retains its stated bubble logarithm. No translation-invariant susceptibility differential inequality has been localized to this finite-source problem in this note.
 
-The subsequent [offcritical susceptibility theorem](native-offcritical-mass.md), with [independent review](native-offcritical-mass-review.md), now supplies such a response estimate for global attenuation. Under the stated critical power envelope and unchanged-source variance lower bound, it proves a fixed fractional variance drop at \(\epsilon_N=A N^{-p}\) for \(1<p<3/2\), or \(A N^{-3/2}\log N\) at the endpoint. Applying this note gives a probability at least one-half of total native edge mass of order \(N^p\), or \(N^{3/2}/\log N\), respectively. This is a conditional global quantile; the mass is not localized, and it does not meet the stronger local susceptibility-scale requirement above.
+The subsequent [offcritical susceptibility theorem](../../../critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass.md), with [independent review](../../../critical-3d-ising-conformal-limit-2/msg/native-offcritical-mass-review.md), now supplies such a response estimate for global attenuation. Under the stated critical power envelope and unchanged-source variance lower bound, it proves a fixed fractional variance drop at \(\epsilon_N=A N^{-p}\) for \(1<p<3/2\), or \(A N^{-3/2}\log N\) at the endpoint. Applying this note gives a probability at least one-half of total native edge mass of order \(N^p\), or \(N^{3/2}/\log N\), respectively. This is a conditional global quantile; the mass is not localized, and it does not meet the stronger local susceptibility-scale requirement above.
 
-The [complete independent audit](native-component-laplace-review.md) passed the finite identity, sourceless domain comparison, repeated-mark and zero-strength conventions, derivative sign, both quantile formulas, cubic vertex conversion, and the original critical-scope discussion. The follow-up has its separate review. No positive physical fourth-defect constant, augmentation transfer modulus, or Gaussian exclusion is established.
+The [complete independent audit](../../../critical-3d-ising-conformal-limit-2/msg/native-component-laplace-review.md) passed the finite identity, sourceless domain comparison, repeated-mark and zero-strength conventions, derivative sign, both quantile formulas, cubic vertex conversion, and the original critical-scope discussion. The follow-up has its separate review. No positive physical fourth-defect constant, augmentation transfer modulus, or Gaussian exclusion is established.
 
-The later [localized mass corollary](native-localized-mass.md) now combines the global quantile with uniform critical free-box localization. It also proves the corresponding variance drop when every edge of that finite free box is attenuated. This does not supply a drop at the inverse-susceptibility scale, nor a comparison with only the box attenuated inside the infinite critical system. Those stronger local-response questions remain distinct.
+The later [localized mass corollary](../../../critical-3d-ising-conformal-limit-2/msg/native-localized-mass.md) now combines the global quantile with uniform critical free-box localization. It also proves the corresponding variance drop when every edge of that finite free box is attenuated. This does not supply a drop at the inverse-susceptibility scale, nor a comparison with only the box attenuated inside the infinite critical system. Those stronger local-response questions remain distinct.
 
-The later [local thermal stability theorem](native-thermal-stability.md), with [independent review](native-thermal-stability-review.md), supplies a nonuniform complete-record density and a quantitative continuity statement for compact attenuation in the actual infinite free state. Its defect-dependent window controls both variance and native-record total variation, then transfers full spin-field laws through the inherited FK coupling. It does not supply the stronger local variance drop discussed above.
+The later [local thermal stability theorem](native-thermal-stability.md), with [independent review](../../../critical-3d-ising-conformal-limit-2/msg/native-thermal-stability-review.md), supplies a nonuniform complete-record density and a quantitative continuity statement for compact attenuation in the actual infinite free state. Its defect-dependent window controls both variance and native-record total variation, then transfers full spin-field laws through the inherited FK coupling. It does not supply the stronger local variance drop discussed above.

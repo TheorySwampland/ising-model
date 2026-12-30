@@ -10,8 +10,8 @@
 
 | 对象 | 实际读取 | 固定提交中的精确字节身份 |
 | --- | --- | --- |
-| [主稿：uniform-two-hub-clearing-positivity.md](https://github.com/ACACIA0047/ising-model/blob/324884dcd41e0c99312cc2a5fd0d880ad4154af3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/uniform-two-hub-clearing-positivity.md) | 全部 288 LF，KH1–KH13、两张完整系数表、来源和范围段 | 24,079 bytes；SHA256 `e6367b93237a88cc396332dbc4eca2e0b558e7a440c3c5af1d8bcc99b3edb531`；Git blob `0032e0b003038ab7f4663f51edb3d5c7c3184870` |
-| [完整非作者审查](https://github.com/ACACIA0047/ising-model/blob/324884dcd41e0c99312cc2a5fd0d880ad4154af3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-uniform-two-hub-clearing-positivity.md) | 全部 283 LF，包含审查者实际运行范围、端点核对和来源角色 | 20,869 bytes；SHA256 `ffccf72a117407a1380483352769f07ee61854bc0c0955bbef75dcbccc6348d7`；Git blob `12de95f94f263182d332c9c094c59e4e7f6b4ff5` |
+| [主稿：uniform-two-hub-clearing-positivity.md](https://github.com/TheorySwampland/ising-model/blob/324884dcd41e0c99312cc2a5fd0d880ad4154af3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/uniform-two-hub-clearing-positivity.md) | 全部 288 LF，KH1–KH13、两张完整系数表、来源和范围段 | 24,079 bytes；SHA256 `e6367b93237a88cc396332dbc4eca2e0b558e7a440c3c5af1d8bcc99b3edb531`；Git blob `0032e0b003038ab7f4663f51edb3d5c7c3184870` |
+| [完整非作者审查](https://github.com/TheorySwampland/ising-model/blob/324884dcd41e0c99312cc2a5fd0d880ad4154af3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-uniform-two-hub-clearing-positivity.md) | 全部 283 LF，包含审查者实际运行范围、端点核对和来源角色 | 20,869 bytes；SHA256 `ffccf72a117407a1380483352769f07ee61854bc0c0955bbef75dcbccc6348d7`；Git blob `12de95f94f263182d332c9c094c59e4e7f6b4ff5` |
 
 两份文件均通过 GitHub plugin 的 `fetch_blob` 按已见 blob 获取；返回文本直接匹配完整固定树，**本次没有删改 transport LF**。实际读取输出无截断。
 

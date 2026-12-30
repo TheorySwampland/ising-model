@@ -3,7 +3,7 @@
 ## Snapshot and method
 
 The read-only starting snapshot is remote `main` commit
-[`93a401730c0d8262bf7eeeee05d8dd5cc145657a`](https://github.com/ACACIA0047/ising-model/commit/93a401730c0d8262bf7eeeee05d8dd5cc145657a), dated 2026-10-12 12:15:19 UTC.
+[`93a401730c0d8262bf7eeeee05d8dd5cc145657a`](https://github.com/TheorySwampland/ising-model/commit/93a401730c0d8262bf7eeeee05d8dd5cc145657a), dated 2026-10-12 12:15:19 UTC.
 The root tree is `65e3a6ea8c8bebf554b9744fc1df816fa746a847`;
 the research tree is `3ba62a4e3f738583b9be4f1e675652433c616701`.
 The existing Ising 3.3.7 subtree is

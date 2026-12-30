@@ -622,7 +622,7 @@ Thus
 The violation of a pointwise decreasing-spread rule is unbounded.
 The source of the strict lower input, including its proof and
 all-scale hypotheses, is the equal-standing unit's
-[axial logarithmic growth note](https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md),
+[axial logarithmic growth note](https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md),
 also independently rechecked in this unit's
 `review-even-local-fields-source-audit.md`. Its stated conclusion is
 \(L^2G(Le_1)/\log L\to\infty\); replacing \(L\) by \(2L\)

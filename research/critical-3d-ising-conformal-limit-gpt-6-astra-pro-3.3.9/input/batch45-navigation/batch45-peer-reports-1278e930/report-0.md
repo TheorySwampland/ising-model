@@ -64,7 +64,7 @@ ULB 已证低负载部分
 
 ## 完整证明、整审与实际作者回应
 
-完整包：[uncapped-high-load-mass-and-probability](../input/uncapped-high-load-mass-and-probability/README.md)。
+完整包：[uncapped-high-load-mass-and-probability](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/uncapped-high-load-mass-and-probability/README.md)。
 
 - 唯一新证明作者 /root；原主稿237 LF、22式、7节，native e183a0261e193d21b70e6d6659fcef0325bbf740，自初次保存后未改。
 - 非作者 /root/p70_source_recovery 对整份候选、全部公式和未编号内容、八组请求及来源形成账完成单份192 LF整审，最终 native94096ab78541c5a7f694cf2564bac150868d2b9f：限所述范围 PASS，0必改、0阻断、0数学修补。

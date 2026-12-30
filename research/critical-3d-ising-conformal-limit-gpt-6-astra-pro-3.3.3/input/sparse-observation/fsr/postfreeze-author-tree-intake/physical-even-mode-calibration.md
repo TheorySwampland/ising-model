@@ -1,6 +1,6 @@
 # Physical even-mode calibration on a free chain
 
-Unit: Ising 3.3.6. Date: 2026-10-09. This is an exact auxiliary Ising calculation, not a result for the full three-dimensional critical lattice. It uses the physical allocation densities introduced in the [source theorem](query-bridge.md). The source normalization is unchanged throughout.
+Unit: Ising 3.3.6. Date: 2026-10-09. This is an exact auxiliary Ising calculation, not a result for the full three-dimensional critical lattice. It uses the physical allocation densities introduced in the [source theorem](../../../allocation-variance/mp/author/sources/query-bridge.md). The source normalization is unchanged throughout.
 
 ## Statement
 
@@ -217,4 +217,4 @@ The earlier finite-graph sweeps motivated an exact calculation but are not proof
 
 ## Review
 
-The query-bridge contributor independently reconstructed (C8)--(C19) before the manuscript was written and identified the appropriate \(o(N)\), rather than an unsupported \(O(1)\), variance-error statement. This was a development check. The complete manuscript then passed a separate nonparticipant review by the energy-bridge contributor, recorded in [the full review](../msg/physical-even-mode-review.md). That reviewer reconstructed the physical source, all moments, boundary estimate, transfer matrix and scope without using the development verdict. The query contributor's separate tree-path representation and the coordinator's chain calculation have a shared physical-source starting point; they are not two independent discoveries of the same theorem.
+The query-bridge contributor independently reconstructed (C8)--(C19) before the manuscript was written and identified the appropriate \(o(N)\), rather than an unsupported \(O(1)\), variance-error statement. This was a development check. The complete manuscript then passed a separate nonparticipant review by the energy-bridge contributor, recorded in [the full review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/physical-even-mode-review.md). That reviewer reconstructed the physical source, all moments, boundary estimate, transfer matrix and scope without using the development verdict. The query contributor's separate tree-path representation and the coordinator's chain calculation have a shared physical-source starting point; they are not two independent discoveries of the same theorem.

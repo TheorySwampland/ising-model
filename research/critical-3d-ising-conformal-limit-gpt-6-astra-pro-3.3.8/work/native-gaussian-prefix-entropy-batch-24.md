@@ -708,7 +708,7 @@ report label is used as a substitute for a proof.
 The primary source is
 [Duminil-Copin–Panis, arXiv:2404.05700v2](https://arxiv.org/html/2404.05700v2).
 The immutable complete susceptibility note is
-[susceptibility-bound.md at 27f594bc58edea146ca5e5fe31786d3809807ef5](https://github.com/ACACIA0047/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md).
+[susceptibility-bound.md at 27f594bc58edea146ca5e5fe31786d3809807ef5](https://github.com/TheorySwampland/ising-model/blob/27f594bc58edea146ca5e5fe31786d3809807ef5/research/critical-3d-ising-conformal-limit/work/susceptibility-bound.md).
 HC's use of zero critical magnetization for the specified
 nearest-neighbor three-dimensional model is adopted through
 its explicitly read construction. This author has not

@@ -24,4 +24,4 @@ Root 实际完整接收 138 LF 独审及 466 LF handoff 于 23:36:41 UTC 前完�
 
 本批未证明正的宏观真实保留响应、正的 \(L^\infty\) 或总响应塌陷；\(\mathfrak W\) 仍未支付。原始 native capacity、Binder 余量、标度场、非高斯性、纯幂全实尺度归一化、OS、Möbius/SCT 与原题仍 **OPEN**。所有物理截断先在固定源/强度下完成，不能宣称共同 \(N(R)\) 或新的截断速率。没有修改任何其他 unit，没有使用数值实验或数学程序作为证据。
 
-参见 [完整报告](../output/batch-41.md)、[数学主稿](../work/infinite-component-response-localization.md)、[唯一完整独审](batch41-infinite-component-response-localization-review.md)、[来源账](../input/batch41-source.json) 和 [实际 B40 回执](../output/publication-batch-40.json)。
+参见 [完整报告](../output/batch-41.md)、[数学主稿](../work/infinite-component-response-localization.md)、[唯一完整独审](batch41-infinite-component-response-localization-review.md)、[来源账](../input/batch41-source.json) 和 [实际 B40 回执](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/publication-batch-40.json)。

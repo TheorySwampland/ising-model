@@ -9,7 +9,7 @@ was edited.
 ## 1. Frozen target and acceptance scope
 
 Reviewed manuscript:
-[wick-fourth-action.md](../audit-native/cubic-wick-quadrature/wick-fourth-action.md).
+wick-fourth-action.md.
 
 | Identity | Value |
 |---|---|

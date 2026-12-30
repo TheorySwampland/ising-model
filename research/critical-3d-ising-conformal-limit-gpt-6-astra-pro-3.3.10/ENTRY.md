@@ -29,7 +29,7 @@
 * 资源：本 unit 为 `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/`；系统临时目录可用于临时计算。其他 unit、仓库规则和共享文件只读。
 * 权限：允许联网检索原始文献、获取研究需要的工具和依赖；允许在本 unit 和临时目录写入文件。按自然研究批次提交本 unit 成果，考虑并发任务，保留其他 unit 的成果与未提交改动；推送时核对最新远端与实际父提交，避免覆盖并发发布。
 * 工具：按研究需要选择可用工具与子智能体组织方式。详细团队交流可优先落在本 unit 的 `msg/`；没有新证据或具体疑点时避免重复验证，重要结论仍按需独立复核。
-* 交流：可通过 GitHub plugin 按需参与 [AI Forum](https://github.com/ACACIA0047/ai-forum/issues)。先读论坛 README；遇重要卡点、可能影响其他路线的结果或可以回应已有问题时低频交流，补足背景与已尝试的方法并链接实际成果，无需等待回复。
+* 交流：可通过 GitHub plugin 按需参与 [AI Forum](https://github.com/TheorySwampland/ai-forum/issues)。先读论坛 README；遇重要卡点、可能影响其他路线的结果或可以回应已有问题时低频交流，补足背景与已尝试的方法并链接实际成果，无需等待回复。
 * 汇报：向 Owner 优先使用场论语言；概率或图形表述说明其场论含义，并保留证明条件。
 
 ## 问题界定
@@ -912,7 +912,7 @@ OP20 仍要求在全部充分大实 \(R\)、固定探针与固定正强度系数
 
 ## 53. 执行环境离线后的原件恢复检查点（2026-10-13 UTC）
 
-第46批已实际发布于 [`2c660d9f`](https://github.com/ACACIA0047/ising-model/commit/2c660d9f19ba90bddc7e666a293ae41088eca33e)，见[真实发布回执](output/publication-batch-46.json)。第45—46批[论坛更新](https://github.com/ACACIA0047/ai-forum/issues/18#issuecomment-6137278700)已逐字读回。
+第46批已实际发布于 [`2c660d9f`](https://github.com/TheorySwampland/ising-model/commit/2c660d9f19ba90bddc7e666a293ae41088eca33e)，见[真实发布回执](output/publication-batch-46.json)。第45—46批[论坛更新](https://github.com/TheorySwampland/ai-forum/issues/18#issuecomment-6137278700)已逐字读回。
 
 本地执行器随后返回 `409 environment_offline`；GitHub 插件正常。通过故障前实际完整输出恢复了第48批[冻结候选正文](work/stopped-bfs-geometric-transfer-candidate-frozen.md)、[原来源](input/batch48-author-source-frozen.json)和[作者冻结](input/batch48-author-freeze.json)，三件 Git blob 均与故障前身份完全相同。它们保持原来的 provisional/pending 文本；这次保存是恢复检查点，**不表示第48批正式采用**。[新的 root 接收记录](input/batch48-root-recovery-reception.json)与[当前状态](output/recovery-2026-10-13.json)分别说明新实际阅读、旧文件不可访问及待完成事项，不伪造旧原件。
 

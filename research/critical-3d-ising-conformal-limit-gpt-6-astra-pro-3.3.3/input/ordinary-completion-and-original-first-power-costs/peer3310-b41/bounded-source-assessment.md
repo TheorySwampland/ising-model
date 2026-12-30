@@ -4,7 +4,7 @@
 
 ## 1. 接收到什么，现有采用是否真实
 
-五个指定核心对象均通过 GitHub plugin GET 从固定 commit [628ae898d88fd77af3101188008e7e8d9410ae0b](https://github.com/ACACIA0047/ising-model/commit/628ae898d88fd77af3101188008e7e8d9410ae0b) 获取，未改远端或旧目录。该固定 git-commit GET 的真实作者/提交时间字段均为 **2026-10-12T23:58:08Z**，父 commit 为 `53dca0cea04c4c947bc957cc039c348af6d06cb3`。这说明对应对象已经存在于这个固定提交；它不提供本接收之后 main 状态的断言。主文、来源与报告保留的 publication-pending 是较早形成状态，没有据此误判未发表。[实际 commit 接收](commit-get-observation.json)保存 GET 内容。
+五个指定核心对象均通过 GitHub plugin GET 从固定 commit [628ae898d88fd77af3101188008e7e8d9410ae0b](https://github.com/TheorySwampland/ising-model/commit/628ae898d88fd77af3101188008e7e8d9410ae0b) 获取，未改远端或旧目录。该固定 git-commit GET 的真实作者/提交时间字段均为 **2026-10-12T23:58:08Z**，父 commit 为 `53dca0cea04c4c947bc957cc039c348af6d06cb3`。这说明对应对象已经存在于这个固定提交；它不提供本接收之后 main 状态的断言。主文、来源与报告保留的 publication-pending 是较早形成状态，没有据此误判未发表。[实际 commit 接收](commit-get-observation.json)保存 GET 内容。
 
 | 对象 | 当前精确身份 | 本接收的事实 |
 | --- | --- | --- |

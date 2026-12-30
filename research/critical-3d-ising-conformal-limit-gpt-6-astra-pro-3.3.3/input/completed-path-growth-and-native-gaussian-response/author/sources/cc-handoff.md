@@ -4,7 +4,7 @@ Unit：Ising 3.3.9；批次：14；作者：component_contact；日期：2026-10
 
 ## 1. 冻结对象与研究结果
 
-唯一新数学主稿：[work/component-contact.md](../work/component-contact.md)，36,005 Bytes / 489 LF。
+唯一新数学主稿：[work/component-contact.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/component-contact.md)，36,005 Bytes / 489 LF。
 
 - SHA-256：`fb3ab65f9f1097b81bcaa119c3855dd97d26b8256edffd2f1c1fe983e7fc2338`。
 - Git blob：`346c3ea2404ebf954a6e28aac260766700c41dd2`。
@@ -164,7 +164,7 @@ Michael Aizenman, Hugo Duminil-Copin and Vladas Sidoravicius, *Random currents a
 
 ## 7. 额外用途：根已核采用的真实接触到 Binder 合同
 
-在 CC 数学初稿完成后，作者完整读取了 root 本批冻结的 [msg/aggregation-adoption-14.md](aggregation-adoption-14.md)，8,837 Bytes / 156 LF，SHA-256 `4d555865f293a3c4bfccc1768b363f7bddf5e7be692070ade73cb649301c536c`，blob `6770cd6d8ad8c1907568f396652b14d051ab50ea`。这是 root 对已发表 peer OIA main 和完整 review 的实际全读与逐项有限源重建记录；CC 作者没有把 root 的原始读取算作自己的全文原始读取，也没有给该采用记录另签独立完整审票。
+在 CC 数学初稿完成后，作者完整读取了 root 本批冻结的 [msg/aggregation-adoption-14.md](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/msg/aggregation-adoption-14.md)，8,837 Bytes / 156 LF，SHA-256 `4d555865f293a3c4bfccc1768b363f7bddf5e7be692070ade73cb649301c536c`，blob `6770cd6d8ad8c1907568f396652b14d051ab50ea`。这是 root 对已发表 peer OIA main 和完整 review 的实际全读与逐项有限源重建记录；CC 作者没有把 root 的原始读取算作自己的全文原始读取，也没有给该采用记录另签独立完整审票。
 
 该后续合同限于原 **完整 Gaussian Schwartz 源**，按真实 response 根
 \[

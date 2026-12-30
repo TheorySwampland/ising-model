@@ -216,7 +216,7 @@ Python 仅经 `uv run` 使用。
 ## 6. 已有发布与尚欠问题
 
 前一自然批 MC40 已在
-[42716259](https://github.com/ACACIA0047/ising-model/commit/4271625947f2e8aca103bbbc38ebed1f80bface7)
+[42716259](https://github.com/TheorySwampland/ising-model/commit/4271625947f2e8aca103bbbc38ebed1f80bface7)
 实际发布。[actual receipt40](../msg/publication-batch-40.json)
 记录实际父 39dfc663、7 文件 189,903 字节、全部不可变正文与 blob 回读、
 精确父差、根与 research 外部条目和十三个其他 unit 子树保持。

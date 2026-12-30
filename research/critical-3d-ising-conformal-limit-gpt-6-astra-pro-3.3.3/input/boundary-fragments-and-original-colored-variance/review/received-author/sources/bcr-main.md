@@ -1,6 +1,6 @@
 # Boundary-cluster pairs in the actual original root response
 
-Ising 3.3.3, BCR-v1 author manuscript, 2026-10-12 UTC. Sole new-proof author: **/root/selected_spin_route**. There is **no independent verdict on this manuscript**. [RPF-v1](sources/rpf-main.md) and [FNC-v1](sources/fnc-main.md) are immutable author sources whose complete independent reviews have not been received by this author. Their pending status is not replaced by this manuscript's self-checks. Root supplied direction and post-disclosure scope questions, but no new formula or proof step below. MGC was formally offered after this directory opened; its body, review and MCE premises have not been read or used. RG has not been adopted.
+Ising 3.3.3, BCR-v1 author manuscript, 2026-10-12 UTC. Sole new-proof author: **/root/selected_spin_route**. There is **no independent verdict on this manuscript**. [RPF-v1](rpf-main.md) and [FNC-v1](fnc-main.md) are immutable author sources whose complete independent reviews have not been received by this author. Their pending status is not replaced by this manuscript's self-checks. Root supplied direction and post-disclosure scope questions, but no new formula or proof step below. MGC was formally offered after this directory opened; its body, review and MCE premises have not been read or used. RG has not been adopted.
 
 The original complete-root response has an exact nonnegative expansion after its **actual double-vacuum exterior** is integrated. Two terms of this expansion can be paid: the raw root's mass square and its linear interaction with exterior attached mass tend to zero under the original critical Gaussian source and every fixed bounded completion considered here. The remaining term is a weighted pair of **distinct exterior colored-FK clusters of the same color that attach to the original root**. The complete original internal counts, both original source priors and the real IRM selection remain inside its weight.
 
@@ -17,7 +17,7 @@ First work in a finite connected loopless free zero-field graph \(G\), with comm
 \]
 The probability \(P\) draws the ordered generating pair \((a,b)\) with this original prior, currents \(n_1\sim P_G^{a\triangle b}\) and \(n_2\sim P_G^\varnothing\) independently conditional on that pair, and an independent ordered target pair \((x,y)\) with the same original \(\pi_w\). Repeated physical marks are retained. Only current source sets use symmetric difference; zero-prior sectors contribute zero. Put \(N=n_1+n_2\), and let \(K\) be the complete positive-\(N\) component containing \(a\), with the marked singleton convention. It also contains \(b\).
 
-Run the original nominal synchronous two-parity NS trajectory to its genuine ordinary completion. Its coarse record is \(\bar\beta=(a,b,F,\eta_1,\eta_2)\), and \(\mathscr H_{\rm par}=\sigma(\bar\beta,x,y)\). The actual common observer record \(\beta\) also retains all queried integer counts and the stipulated proper history. The old [SP2–5](sources/sp-main.md) geometry is
+Run the original nominal synchronous two-parity NS trajectory to its genuine ordinary completion. Its coarse record is \(\bar\beta=(a,b,F,\eta_1,\eta_2)\), and \(\mathscr H_{\rm par}=\sigma(\bar\beta,x,y)\). The actual common observer record \(\beta\) also retains all queried integer counts and the stipulated proper history. The old [SP2–5](sp-main.md) geometry is
 \[
  H_\beta=G\setminus F,\qquad E=E_\beta=A_{\bar\beta}\cup V(F),\qquad
  A_{\bar\beta}\subseteq T_\beta\subseteq E,\quad T_\beta\subseteq K .
@@ -25,7 +25,7 @@ Run the original nominal synchronous two-parity NS trajectory to its genuine ord
 \]
 Here \(T_\beta\) is the positive queried marked block. Every queried edge touches the charged positive core \(A_{\bar\beta}\). The proper prospective target-separating answer remains excluded; ordinary completion subsequently follows the same original nominal policy. In particular the two actual residual source sets at a live prefix can both be nonempty. Nothing below changes those residual laws to vacuum at a live prefix.
 
-For the actual application use precisely the two selectors already specified in [RPF2](sources/rpf-main.md) from [LH](sources/lh-main.md) and [IRM12–17](sources/irm-main.md):
+For the actual application use precisely the two selectors already specified in [RPF2](rpf-main.md) from [LH](lh-main.md) and [IRM12–17](irm-main.md):
 \[
  \begin{split}
  d_k&=1_{\{k<\nu\}}(L_k-L_{k+1}),\qquad
@@ -80,14 +80,14 @@ With \(E_N\) denoting exactly this kernel, put
  r_K(N)=E_N[Uq_K].
  \tag{BCR7}
 \]
-The credited [SSG19](sources/ssg-main.md)/[CMS4–6](sources/cms-main.md) root flip, restated as [RPF13](sources/rpf-main.md), says
+The credited SSG19/CMS4–6 root flip, restated as [RPF13](rpf-main.md), says
 \[
  Vr_K(N)=\mathsf A_N-\mathsf A^{G\setminus K}_{N\setminus K}\ge0 .
  \tag{BCR8}
 \]
 Here the second kernel is the restriction of the original construction to the surviving graph, with the source zero on deleted vertices. For a direct check, fix all exterior raw colors and original coins. If the masses of distinct plus clusters attached to \(K\) are \(c_i\), and those of minus clusters are \(d_j\), put \(a_K=W_K\). Changing the root from absent to plus increases the cluster-square sum by \((a_K+\sum_i c_i)^2-\sum_i c_i^2\); the analogous minus increment uses \(d_j\). Their half-sum is also the root \(q_K\) coefficient of \(\sum_Dq_DW_D^2\). Averaging gives BCR8. This proof is included for the conditional normalization; it is an old contribution, not a new root-flip theorem.
 
-Let \(H_K=G\setminus K\), deleting vertices and all incident edges. Under BCR5, the exterior vacuum currents followed by their restricted actual kernel give the joint exterior colored-graph law \(\mathcal B_{H_K}\). This definition keeps its full joint \((q,\Omega)\), not only its spin marginal. [CFK's vacuum identity](sources/cfk-main.md) identifies its two physical spin marginals with \(\mu_{H_K}^{\otimes2}\); equivalently its graph conditional on the overlap uses coupling \(2J\) on equal-overlap edges, with parameter \(1-e^{-4J}\). That equivalent description is not the cross-boundary parameter in BCR6.
+Let \(H_K=G\setminus K\), deleting vertices and all incident edges. Under BCR5, the exterior vacuum currents followed by their restricted actual kernel give the joint exterior colored-graph law \(\mathcal B_{H_K}\). This definition keeps its full joint \((q,\Omega)\), not only its spin marginal. [CFK's vacuum identity](cfk-main.md) identifies its two physical spin marginals with \(\mu_{H_K}^{\otimes2}\); equivalently its graph conditional on the overlap uses coupling \(2J\) on equal-overlap edges, with parameter \(1-e^{-4J}\). That equivalent description is not the cross-boundary parameter in BCR6.
 
 Internal currents inside \(K\) are already connected in their union. Thus the original kernel treats \(K\) as a single raw block, regardless of its retained internal positive magnitudes. The exterior distribution, the root color and the cross-boundary coins therefore determine \(r_K\) after the conditional averaging in BCR5. In particular, with
 \[
@@ -182,7 +182,7 @@ All laws and full sources are constructed at fixed \(R\) before the scale limit.
  X_N=\frac1{V_R}\sum_{C\in\mathcal C(N)}W_C^2 .
  \tag{BCR16}
 \]
-The pool moment is [PPD19](sources/ppd-main.md)'s original parity-padding consequence, not a bound for a new selected pool. The physical variance moment is [FCC10](sources/fcc-main.md)/PPD10: conditional Jensen gives \(E Y_N^2\le E_{\rm nat}(M_w^1)^4/V^2\); the original natural density has \(L^2(\mu_G^{\otimes2})\) norm at most \(\sqrt3\), and \(\mu_GM_w^8\le105V^4\). This gives \(\sqrt{315}\) by Cauchy. [GM6](sources/gm-main.md), averaged with the **original generating prior**, gives the third bound via PPD17; the independent target prior sums to one. The fourth is exactly [MPC32](sources/mpc-main.md), using \(X_N^4\le E_NU^4\) and the same original density. No MCE moment is assumed.
+The pool moment is [PPD19](ppd-main.md)'s original parity-padding consequence, not a bound for a new selected pool. The physical variance moment is FCC10/PPD10: conditional Jensen gives \(E Y_N^2\le E_{\rm nat}(M_w^1)^4/V^2\); the original natural density has \(L^2(\mu_G^{\otimes2})\) norm at most \(\sqrt3\), and \(\mu_GM_w^8\le105V^4\). This gives \(\sqrt{315}\) by Cauchy. [GM6](gm-main.md), averaged with the **original generating prior**, gives the third bound via PPD17; the independent target prior sums to one. The fourth is exactly MPC32, using \(X_N^4\le E_NU^4\) and the same original density. No MCE moment is assumed.
 
 Let \(x_K=a_K^2/V_R\), \(q_R=\lambda_R^2/V_R\), and
 \[
@@ -233,7 +233,7 @@ This proves the paid comparison
  \quad}
  \tag{BCR20}
 \]
-The old [MPC31/36](sources/mpc-main.md) gives \(q_R\to0\) through every real \(R\), and the optional bound \(q_R\le C/R\). Thus the self term is \(O(BR^{-1/3})\), the linear term is \(O(BR^{-1/6})\), and the displayed total error is \(O(BR^{-1/6})\) at the fixed critical \(p_{\rm D}\). Those original Gaussian estimates are not asserted on arbitrary finite graphs. The calculation requires neither Binder collapse nor a positive completion mass. It applies in particular to the actual IRM retained selectors; it is not an assertion that their mass or \(\mathcal B_R^\partial\) has a positive limit.
+The old MPC31/36 gives \(q_R\to0\) through every real \(R\), and the optional bound \(q_R\le C/R\). Thus the self term is \(O(BR^{-1/3})\), the linear term is \(O(BR^{-1/6})\), and the displayed total error is \(O(BR^{-1/6})\) at the fixed critical \(p_{\rm D}\). Those original Gaussian estimates are not asserted on arbitrary finite graphs. The calculation requires neither Binder collapse nor a positive completion mass. It applies in particular to the actual IRM retained selectors; it is not an assertion that their mass or \(\mathcal B_R^\partial\) has a positive limit.
 
 The entire calculation holds with \(Z_L\) replacing \(Z\) in every term, for any stated deterministic \(L>0\): it is still \(\mathscr K\)-measurable and bounded above by \(Z\). It does not prove that any one fixed gate retains positive response. No dependence on the Gaussian strength \(\alpha_R\) enters BCR20.
 

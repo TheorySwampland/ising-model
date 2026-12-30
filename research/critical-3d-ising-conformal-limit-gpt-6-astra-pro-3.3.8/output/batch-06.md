@@ -2,7 +2,7 @@
 
 日期：2026-10-09 UTC。研究范围为本 unit 的完整题面。
 本批来源固定于远端提交
-[ba331f4](https://github.com/ACACIA0047/ising-model/commit/ba331f4cfc94aa2237281fbc65d2e5bcce6d911d)。
+[ba331f4](https://github.com/TheorySwampland/ising-model/commit/ba331f4cfc94aa2237281fbc65d2e5bcce6d911d)。
 论文主体、来源与失败机制均保存在本 unit；其他 unit 只读。
 
 ## 1. 当前结论与完整目标

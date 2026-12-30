@@ -1,8 +1,8 @@
 # 只读并行刷新：9f008996
 
-日期：2026-10-07。Unit：Ising 3.3.3。上一已核验本 unit 提交为 [c8122636e77087a92b4aa7dbf967804f406776ad](https://github.com/ACACIA0047/ising-model/commit/c8122636e77087a92b4aa7dbf967804f406776ad)，树 48893073b11787a49a3aa40c17a0162062c276ff。
+日期：2026-10-07。Unit：Ising 3.3.3。上一已核验本 unit 提交为 [c8122636e77087a92b4aa7dbf967804f406776ad](https://github.com/TheorySwampland/ising-model/commit/c8122636e77087a92b4aa7dbf967804f406776ad)，树 48893073b11787a49a3aa40c17a0162062c276ff。
 
-2026-10-07 13:07 UTC 提交准备阶段，实际远端 main 已为 [9f0089967dab0e1733ec51a17cf1e34c670af859](https://github.com/ACACIA0047/ising-model/commit/9f0089967dab0e1733ec51a17cf1e34c670af859)，真实 commit tree 为 4bde4b5b9013a63f86cdc8eb5edcf907d5de2ad8。完整递归树有 2164 项且未截断。
+2026-10-07 13:07 UTC 提交准备阶段，实际远端 main 已为 [9f0089967dab0e1733ec51a17cf1e34c670af859](https://github.com/TheorySwampland/ising-model/commit/9f0089967dab0e1733ec51a17cf1e34c670af859)，真实 commit tree 为 4bde4b5b9013a63f86cdc8eb5edcf907d5de2ad8。完整递归树有 2164 项且未截断。
 
 与 c8122636 比较，其他 unit 共有 62 个新增或改变的 blob，没有删除；本 unit 及仓库根规则均未改变。分布为 unit 2 六项、3.3.2 十八项、3.3.5 二十五项、3.3.1 十三项。后续提交必须以这个实际远端父提交为底保留它们，不把本地只读旧副本覆盖回去。
 

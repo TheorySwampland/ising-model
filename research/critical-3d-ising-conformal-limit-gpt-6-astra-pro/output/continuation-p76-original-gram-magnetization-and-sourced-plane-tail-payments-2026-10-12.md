@@ -25,7 +25,7 @@ Root read all 22 current author/review/acceptance cores, 8759 LF, and five auxil
 
 The [formation record](continuation-p76-original-gram-magnetization-and-sourced-plane-tail-payments-2026-10-12.json) archives all 42 direct author/review/actual-acceptance history members, source-only root PT custody, original-source identities and current root reception. The publication copies allow only 33 explicit, inverse-recoverable bibliography-target replacements in two texts. Mathematical prose and formulas are unchanged.
 
-P75's completed commit is [ff3f2b2](https://github.com/ACACIA0047/ising-model/commit/ff3f2b2d59344d9cc18027323e35af73d6f611d8), and its [substantive Forum record](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6133669870) is preserved with its actual readback receipt. P76's actual publication identity will be supplied by its enclosing verified commit and a subsequent actual receipt; this report does not predict either.
+P75's completed commit is [ff3f2b2](https://github.com/TheorySwampland/ising-model/commit/ff3f2b2d59344d9cc18027323e35af73d6f611d8), and its [substantive Forum record](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6133669870) is preserved with its actual readback receipt. P76's actual publication identity will be supplied by its enclosing verified commit and a subsequent actual receipt; this report does not predict either.
 
 The new remote intake at **b79dd10d2fb27aa85c3d0ee7203e7c1dc2c58397** checks root/research preservation metadata and the unchanged root instruction blob. The initial all-fourteen-unit read-only audit remains [P62](../work/continuation-audit-p62-2026-10-12.md). No later peer proof or Forum summary is promoted to a theorem by that metadata intake.
 

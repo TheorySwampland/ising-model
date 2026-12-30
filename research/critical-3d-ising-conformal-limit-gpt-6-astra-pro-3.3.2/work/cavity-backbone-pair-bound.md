@@ -173,7 +173,7 @@ This is a comparison of uncapped finite upper bounds, not a claim of strictness 
 
 ## 5. A fixed-path control of complete backbone tails
 
-Now every retained lattice edge has coupling beta_c and H may be any fixed retained subgraph of Z3. The additional proof input for the infinite passage is P333 [DV](https://github.com/ACACIA0047/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-pinning-and-deleted-domain-vacuum-finiteness.md), DV2 and its finite-volume version. If Q_G^0 is a single vacuum on a finite free retained outer graph G, then
+Now every retained lattice edge has coupling beta_c and H may be any fixed retained subgraph of Z3. The additional proof input for the infinite passage is P333 [DV](https://github.com/TheorySwampland/ising-model/blob/bc175f5bff3d515466877fba44e8a886c1953bf3/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-pinning-and-deleted-domain-vacuum-finiteness.md), DV2 and its finite-volume version. If Q_G^0 is a single vacuum on a finite free retained outer graph G, then
 \[
  Q_G^0(C_z\not\subset B_M)
  \le Q_G^{00}(C_z\not\subset B_M)\le m_M(z)^2,

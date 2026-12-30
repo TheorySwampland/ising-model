@@ -344,8 +344,8 @@ The first checkpoint also recorded an optional nonempty-query route. That branch
 
 This complete manuscript, all APR1–30 and unnumbered proofs, actual-law assertions, source credits and scope restrictions require its own complete nonauthor review.
 
-[CFK]: https://github.com/ACACIA0047/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md
-[SSG]: https://github.com/ACACIA0047/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-physical-spins-and-gaussian-observations.md
-[WPV]: https://github.com/ACACIA0047/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md
-[QPF]: https://github.com/ACACIA0047/ising-model/blob/130413dc1ac54ffe59042c6835ab98e9beb8eb7a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-q-prefix-feedback-and-whole-pool-localization.md
-[PN]: https://github.com/ACACIA0047/ising-model/blob/db36a56e508f6d96656ccec4fa663adfa3f03024/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch29-selected-pool-noise-gap.md
+[CFK]: https://github.com/TheorySwampland/ising-model/blob/10ca00b79a25321da9d5e850f9a72963e11e7dde/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/current-fk-completion.md
+[SSG]: https://github.com/TheorySwampland/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-physical-spins-and-gaussian-observations.md
+[WPV]: https://github.com/TheorySwampland/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/whole-pool-response-and-colored-fk-variance.md
+[QPF]: https://github.com/TheorySwampland/ising-model/blob/130413dc1ac54ffe59042c6835ab98e9beb8eb7a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/actual-q-prefix-feedback-and-whole-pool-localization.md
+[PN]: https://github.com/TheorySwampland/ising-model/blob/db36a56e508f6d96656ccec4fa663adfa3f03024/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch29-selected-pool-noise-gap.md

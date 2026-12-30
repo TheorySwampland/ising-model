@@ -12,13 +12,13 @@ Ising 3.3.4；审查人 `/root/frontier_review`；2026-10-12 UTC。PRT 唯一新
 
 | 本次候选原件 | Bytes / LF / CR | Git blob | SHA256 |
 | --- | --- | --- | --- |
-| [完整主文](received/prt-v1/main.md) | 11680 / 182 / 0 | 1ea542ddd411fecefa076d3d544e643a68766047 | 1919e98460d93db4ae8de2ae95ae165bbc1578634ed6c027d675bef031734ee4 |
-| [完整作者来源／形成账](received/prt-v1/source-ledger.md) | 23752 / 119 / 0 | 2dd8f25c0c1a00e42ee1220b0d1b77b91c052374 | f3578f0b2ea731df2354e8ffd683ea668f6b585f85a212dd0b1f15237c33f626 |
-| [作者 freeze](received/prt-v1/freeze.json) | 22671 / 468 / 0 | 9d9f0bc9ecb1719f407895e09d971cab18f7a55b | 58d34b377fb017b220954d2ef5003e6317491c66cfe4587ec94826ccb9444f6f |
+| 完整主文 | 11680 / 182 / 0 | 1ea542ddd411fecefa076d3d544e643a68766047 | 1919e98460d93db4ae8de2ae95ae165bbc1578634ed6c027d675bef031734ee4 |
+| 完整作者来源／形成账 | 23752 / 119 / 0 | 2dd8f25c0c1a00e42ee1220b0d1b77b91c052374 | f3578f0b2ea731df2354e8ffd683ea668f6b585f85a212dd0b1f15237c33f626 |
+| 作者 freeze | 22671 / 468 / 0 | 9d9f0bc9ecb1719f407895e09d971cab18f7a55b | 58d34b377fb017b220954d2ef5003e6317491c66cfe4587ec94826ccb9444f6f |
 
 三件逐字完整读完的后续时钟为 **06:36:43 UTC**。后来正式交付的 RGT report187、ledger1277、freeze204 LF 共1668 LF 均亲自全文读完，至 **06:39:19 UTC** 完成；没有截断其长账。其 exact conditional PASS 属于 occupation，全部源高阶矩 HYP 历史保持原样。该审稿自身早于本人的 source-only 准备冻结，并不意味着当时已向本人交付；本人在前阶段未收到它的接触史不回填。
 
-本轮又全文读 OPRM main372 与 RGT main280，针对复读 GRC 的原 selector／envelope／初始矩段及 ICT 的原 P／实际 norm／cost 段；其他既有个人完整读域按相同字节准确沿用。完整逐件路径、范围、身份、旧读域锚和本轮操作在 [source-ledger.json](source-ledger.json)。解析判断于 **06:41:29 UTC** 完成；随后 ICT 两个 canonical 叶子绑定于 **06:43:07 UTC** 前闭合。后续写作、自读和冻结时钟另记，未预填作者接收或发布。
+本轮又全文读 OPRM main372 与 RGT main280，针对复读 GRC 的原 selector／envelope／初始矩段及 ICT 的原 P／实际 norm／cost 段；其他既有个人完整读域按相同字节准确沿用。完整逐件路径、范围、身份、旧读域锚和本轮操作在 source-ledger.json。解析判断于 **06:41:29 UTC** 完成；随后 ICT 两个 canonical 叶子绑定于 **06:43:07 UTC** 前闭合。后续写作、自读和冻结时钟另记，未预填作者接收或发布。
 
 ## 2. 原概率、完整根和同一尺度集：PRT1–4
 

@@ -1,6 +1,6 @@
 # Mesoscopic magnetic saturation and a boundary-amplitude certificate
 
-Ising 3.3.9. Research date: 2026-10-09, Asia/Shanghai. Read-only baseline: `27f594bc58edea146ca5e5fe31786d3809807ef5`. The model and limit quantifiers are those in [the complete problem](../input/problem.md). This note concerns non-Gaussianity; it proves neither the pure-power normalization nor the full scaling limit.
+Ising 3.3.9. Research date: 2026-10-09, Asia/Shanghai. Read-only baseline: `27f594bc58edea146ca5e5fe31786d3809807ef5`. The model and limit quantifiers are those in the complete problem. This note concerns non-Gaussianity; it proves neither the pure-power normalization nor the full scaling limit.
 
 ## Result and relation to the existing work
 
@@ -34,7 +34,7 @@ c_f\frac{\chi_N}{N^3 b_{R_N}^2},\qquad N\ge N_f.
 
 Critical continuity gives \(b_{R_N}\to0\). Thus (2) amplifies the microscopic saturation certificate by a factor tending to infinity. This is an unconditional bound expressed in terms of an original-model boundary response. It is not a positive uniform lower bound: there is no proved upper bound here on \(N^3b_{R_N}^2/\chi_N\).
 
-The earlier unit's [Lee–Yang route](../../critical-3d-ising-conformal-limit/work/lee-yang-route.md) already used the basic upper bound \(m_c(h)\le b_R+h\chi_R\). Unit 3.3.1 proved the all-zero lower response and the microscopic saturation estimate in [magnetic saturation](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-saturation-mesoscopic-defect.md), and improved its prefactor by pinned GHS in [magnetic resolvent persistence](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-resolvent-defect-persistence.md). The present combination retains the mesoscopic boundary amplitude for the actual compact source. It does not claim to dominate every native-current lower bound in the repository or to be a new literature theorem.
+The earlier unit's [Lee–Yang route](../../../component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit/work/lee-yang-route.md) already used the basic upper bound \(m_c(h)\le b_R+h\chi_R\). Unit 3.3.1 proved the all-zero lower response and the microscopic saturation estimate in [magnetic saturation](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-saturation-mesoscopic-defect.md), and improved its prefactor by pinned GHS in [magnetic resolvent persistence](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/magnetic-resolvent-defect-persistence.md). The present combination retains the mesoscopic boundary amplitude for the actual compact source. It does not claim to dominate every native-current lower bound in the repository or to be a new literature theorem.
 
 ## 1. Source, field convention, and local quantity
 
@@ -132,7 +132,7 @@ L_w(z)=\prod_j(1+q_jz^2),\quad q_j>0,\quad
 \tag{10}
 \]
 
-The possible Gaussian factor vanishes for a bounded nonconstant variable. The positive weighted ray, factorization, and fixed-source free-volume passage are recorded with primary references in unit 3.3.5's [Lee–Yang certificate](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/lee-yang-certificate.md). In particular, this passage does not replace the infinite-state marginal by an isolated free-box marginal. The bounded variable has a nonempty zero set, so \(D>0\).
+The possible Gaussian factor vanishes for a bounded nonconstant variable. The positive weighted ray, factorization, and fixed-source free-volume passage are recorded with primary references in unit 3.3.5's [Lee–Yang certificate](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/lee-yang-certificate.md). In particular, this passage does not replace the infinite-state marginal by an isolated free-box marginal. The bounded variable has a nonempty zero set, so \(D>0\).
 
 For clarity, the response bound is derived again. With probability weights \(2q_j/V\), Jensen for the convex function \(q\mapsto(1+h^2q)^{-1}\) gives
 
@@ -254,7 +254,7 @@ Equations (2) and (19) imply the unconditional consequence
 
 Other repository methods may already imply this consequence; the boundary-response expression (2) is the retained mechanism. No comparison with a stronger native-capacity lower bound is asserted without evaluating its actual boundary-amplitude dependence.
 
-A peer strict susceptibility estimate \(\chi_N/N^{4/3}\to\infty\), proved and independently adopted in the read-only [susceptibility refinement](../../critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md) and [adoption review](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md), would additionally give \(R_N/N^{2/3}\to\infty\). That refinement is not needed for Theorem 2 or (2), and is not a claim of a new exponent here.
+A peer strict susceptibility estimate \(\chi_N/N^{4/3}\to\infty\), proved and independently adopted in the read-only [susceptibility refinement](../../../../../critical-3d-ising-conformal-limit/work/susceptibility-growth-refinement.md) and [adoption review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-susceptibility-growth-adoption.md), would additionally give \(R_N/N^{2/3}\to\infty\). That refinement is not needed for Theorem 2 or (2), and is not a claim of a new exponent here.
 
 ## 5. Separation of the fourth defect
 
@@ -349,7 +349,7 @@ b_{R_N}^2\le C_f\chi_N/N^3.
 
 Qualitative \(b_R\to0\) does not imply (28). Even a separate pure power for \(b_R\) would require its exponent and radius to be matched to the actual susceptibility. This is the remaining scale control in the real-response route.
 
-The subsequent [magnetic-scale note](magnetic-scale.md) sharpens this choice of next target. Under hypothetical matching powers with \(\Delta>1/2\), condition (28) at \(R_N\asymp\sqrt{\chi_N}\) is stronger than those powers would allow. The useful unconditional amplification above remains valid. For a scale-matched amplitude test, the later note instead proves \(r_{\lfloor\lambda N\rfloor}\le1/2\) at a fixed \(\lambda>0\) on a set of real scales of positive lower logarithmic density; its open boundary estimate is made at that fixed physical fraction.
+The subsequent [magnetic-scale note](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/magnetic-scale.md) sharpens this choice of next target. Under hypothetical matching powers with \(\Delta>1/2\), condition (28) at \(R_N\asymp\sqrt{\chi_N}\) is stronger than those powers would allow. The useful unconditional amplification above remains valid. For a scale-matched amplitude test, the later note instead proves \(r_{\lfloor\lambda N\rfloor}\le1/2\) at a fixed \(\lambda>0\) on a set of real scales of positive lower logarithmic density; its open boundary estimate is made at that fixed physical fraction.
 
 ## 7. Verification and source scope
 

@@ -17,7 +17,7 @@ The sums are absolutely convergent at each fixed \(n\).
 
 Only continuity of fixed test evaluations is used from distribution-space convergence in the proof. The first assertion is a standard tightness-to-moment consequence of Ising pairing bounds, restated here with general scalar normalizers and explicit Schwartz majorants. The third assertion uses the actual critical lower two-point bound, not a scaling exponent.
 
-The peer [axial-cone-tangent-rotation.md](https://github.com/ACACIA0047/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md), §3, already states the switching recursion with repeated labels and upgrades its susceptibility-normalized tangents to all mixed moments and exponential moments. That section was reread at verified blob `b370be55b0198bf6c3e97caa23de5a71c0ee1732`. Those mechanisms are reused here; neither Wick domination nor law-to-moment upgrading is claimed as a new Ising theorem. The purpose is to expose which hypotheses are automatic for the arbitrary normalizers appearing in this unit's contact and bounded-source Ward statements.
+The peer [axial-cone-tangent-rotation.md](https://github.com/TheorySwampland/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/axial-cone-tangent-rotation.md), §3, already states the switching recursion with repeated labels and upgrades its susceptibility-normalized tangents to all mixed moments and exponential moments. That section was reread at verified blob `b370be55b0198bf6c3e97caa23de5a71c0ee1732`. Those mechanisms are reused here; neither Wick domination nor law-to-moment upgrading is claimed as a new Ising theorem. The purpose is to expose which hypotheses are automatic for the arbitrary normalizers appearing in this unit's contact and bounded-source Ward statements.
 
 ## 1. Ordinary Wick domination, including repeated labels
 
@@ -87,7 +87,7 @@ V_H:=\sup_n\mathbb E X_n(H)^2<\infty.
 \]
 The case \(V_n=0\) causes no exception.
 
-This elementary step is already explicitly used and called standard in the peer [endpoint-tightness-gaussian-alternative.md](https://github.com/ACACIA0047/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/endpoint-tightness-gaussian-alternative.md), §1, verified blob `22bb380e2a8fdfb0ec1fcd5533ce9530972b5555`. That file's later arbitrary-normalizer Gaussian theorem assumes an all-scale endpoint envelope. No such envelope or Gaussianity conclusion is used here: (8) uses the tightness of each fixed positive probe on the selected tangent subsequence.
+This elementary step is already explicitly used and called standard in the peer [endpoint-tightness-gaussian-alternative.md](https://github.com/TheorySwampland/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/endpoint-tightness-gaussian-alternative.md), §1, verified blob `22bb380e2a8fdfb0ec1fcd5533ce9530972b5555`. That file's later arbitrary-normalizer Gaussian theorem assumes an all-scale endpoint envelope. No such envelope or Gaussianity conclusion is used here: (8) uses the tightness of each fixed positive probe on the selected tangent subsequence.
 
 ## 3. Fixed Schwartz majorants and moment convergence
 
@@ -128,7 +128,7 @@ For this exact critical model the established lower bound is
 G(z)\ge c(1+\|z\|_\infty)^{-2}.
 \tag{12}
 \]
-It follows from ADC Corollary 5.8, Eq. (5.39), at infinite critical correlation length; its Simon–Lieb/MMS proof and the nearest-neighbor \(d=3\) hypotheses were reread. The same input is recorded in [adaptive-spectral-regularity.md](adaptive-spectral-regularity.md), §1. The value at zero is handled by \(G(0)=1\).
+It follows from ADC Corollary 5.8, Eq. (5.39), at infinite critical correlation length; its Simon–Lieb/MMS proof and the nearest-neighbor \(d=3\) hypotheses were reread. The same input is recorded in [adaptive-spectral-regularity.md](../../../../work/adaptive-spectral-regularity.md), §1. The value at zero is handled by \(G(0)=1\).
 
 Choose a fixed nonnegative compact smooth \(H\) which is at least \(h_0>0\) on a physical ball of positive radius. On every sufficiently fine real mesh that ball contains at least \(c_Ha_n^{-3}\) lattice sites, and the distance between any two is at most \(C_H/a_n\). Positivity of all terms and (12) therefore give
 \[
@@ -146,7 +146,7 @@ d_na_n^{-3/2}=O(a_n^{1/2})\to0.
 \]
 All bounds in (14) concern the assumed convergent subsequence. An arbitrarily chosen nonconvergent normalizer family need not satisfy them.
 
-Consequently the small-singleton condition in [vector-contact-white-noise.md](vector-contact-white-noise.md) is automatic along every spin tangent of the form (1); its mixed-moment independence statement also needs no separate moment hypothesis on that subsequence. If an exact bounded-source Ward estimate has remainder
+Consequently the small-singleton condition in [vector-contact-white-noise.md](../../../../work/vector-contact-white-noise.md) is automatic along every spin tangent of the form (1); its mixed-moment independence statement also needs no separate moment hypothesis on that subsequence. If an exact bounded-source Ward estimate has remainder
 \[
 O(d_n/a_n+d_n^2/a_n^3+d_n^3/a_n^3),
 \]

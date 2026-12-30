@@ -1,6 +1,6 @@
 # BFV-v1：本人实际来源与完整对象范围
 
-Actor：/root/source_response_route。本文件只声明本人真正完成的阅读、复用和身份验证，不把作者、root 或其他审者的行为移到本人名下。数学结论见 [完整报告](complete-independent-review.md)；所有对象的位置和六项身份见 [逐对象范围](final-source-object-coverage.json) 与最终 freeze。
+Actor：/root/source_response_route。本文件只声明本人真正完成的阅读、复用和身份验证，不把作者、root 或其他审者的行为移到本人名下。数学结论见 [完整报告](complete-independent-review.md)；所有对象的位置和六项身份见 逐对象范围 与最终 freeze。
 
 ## 1. 候选前准备与角色
 

@@ -494,7 +494,7 @@ All these conclusions have the order
 \]
 No uniform positive-parameter Taylor remainder, critical intermediate Gibbs law, or exchange with hard pinning has been proved.
 
-**Complete proof and review:** [MC1–MC36](../work/massive-curvature.md), [complete nonauthor MC review](../msg/review-massive-curvature.md). The checked equal-status peer is [RV at the intake commit](https://github.com/ACACIA0047/ising-model/blob/2b63a3ed6ada2947a7ee7d42574695effad34a52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-radial-matched-source.md), with its [complete review](https://github.com/ACACIA0047/ising-model/blob/2b63a3ed6ada2947a7ee7d42574695effad34a52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch15-radial-matched-source-review.md).
+**Complete proof and review:** [MC1–MC36](../work/massive-curvature.md), [complete nonauthor MC review](../msg/review-massive-curvature.md). The checked equal-status peer is [RV at the intake commit](https://github.com/TheorySwampland/ising-model/blob/2b63a3ed6ada2947a7ee7d42574695effad34a52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch15-radial-matched-source.md), with its [complete review](https://github.com/TheorySwampland/ising-model/blob/2b63a3ed6ada2947a7ee7d42574695effad34a52/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch15-radial-matched-source-review.md).
 
 ## 7. What was tested, repaired, stopped, or not adopted
 

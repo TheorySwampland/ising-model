@@ -5,7 +5,7 @@ Date: 2026-10-12. Unit: **Ising 3.3.2**. Original proposition: **OPEN**.
 This batch contains two completed deductions. They use actual original-model
 laws, keep their normalizers, and retain distinct assumptions and reviewers.
 The preceding fixed-strength result was published and read back at
-[4af10b00](https://github.com/ACACIA0047/ising-model/commit/4af10b00ac22092d1e9f75960ca2123916ded156).
+[4af10b00](https://github.com/TheorySwampland/ising-model/commit/4af10b00ac22092d1e9f75960ca2123916ded156).
 No other research unit is modified.
 
 ## 1. A growing local heating window

@@ -4,7 +4,7 @@ Written 2026-10-06 by the reflected-multipoint investigator. I read the complete
 
 ## 1. Reviewed object, source pins, and review scope
 
-The reviewed author file is [annular-deficit-deleted-domain-recursion.md](annular-deficit-deleted-domain-recursion.md), with the following exact fingerprint:
+The reviewed author file is [annular-deficit-deleted-domain-recursion.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annular-deficit-deleted-domain-recursion.md), with the following exact fingerprint:
 
 | Property | Value |
 | --- | --- |
@@ -15,16 +15,16 @@ The reviewed author file is [annular-deficit-deleted-domain-recursion.md](annula
 
 The complete text was read without truncation, and its bytes and both hashes were computed directly from the file. The Git blob identifier was computed from the standard blob header and contents; no Git command was run.
 
-I also fetched the following four dependencies through the read-only GitHub connector at the author's fixed snapshot, [8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61](https://github.com/ACACIA0047/ising-model/commit/8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61). Each returned blob agrees with the author's pin.
+I also fetched the following four dependencies through the read-only GitHub connector at the author's fixed snapshot, [8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61](https://github.com/TheorySwampland/ising-model/commit/8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61). Each returned blob agrees with the author's pin.
 
 | Published input | Verified Git blob | Scope checked for this review |
 | --- | --- | --- |
-| [odd-source-annular-deficit.md](odd-source-annular-deficit.md) | 562a9d97f36b97b6d8753088c266562f00927f38 | Annular normalization, actual geometry and coefficient bounds, and the same-annulus second-moment majorant (40)–(41) |
-| [source-multiplicity-response.md](source-multiplicity-response.md) | ed714c80d02efcaac1d3136261465a64e5869dd6 | Complete finite root-excluding argument and boundary version in §§1–2, including (7)–(13) |
-| [exact-singleton-product-transport.md](exact-singleton-product-transport.md) | d1e49d2446f7d18e567958f4dfdfcd2ccf9e0337 | The component comparison in §2, the augmentation decomposition in §3, and the source normalization in (13) |
-| [status.md, OD7–OD12](https://github.com/ACACIA0047/ising-model/blob/8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md) | 97d669f2682513481d5f32e9c8a790a8be21fadd | The previously published compensated covariance, its nonroot-window replacement, and its finite-box limsup convention |
+| [odd-source-annular-deficit.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/odd-source-annular-deficit.md) | 562a9d97f36b97b6d8753088c266562f00927f38 | Annular normalization, actual geometry and coefficient bounds, and the same-annulus second-moment majorant (40)–(41) |
+| [source-multiplicity-response.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/source-multiplicity-response.md) | ed714c80d02efcaac1d3136261465a64e5869dd6 | Complete finite root-excluding argument and boundary version in §§1–2, including (7)–(13) |
+| [exact-singleton-product-transport.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/exact-singleton-product-transport.md) | d1e49d2446f7d18e567958f4dfdfcd2ccf9e0337 | The component comparison in §2, the augmentation decomposition in §3, and the source normalization in (13) |
+| [status.md, OD7–OD12](https://github.com/TheorySwampland/ising-model/blob/8c2ad838256aa53e6493bc50ae1f5b3cc6b1fe61/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/status.md) | 97d669f2682513481d5f32e9c8a790a8be21fadd | The previously published compensated covariance, its nonroot-window replacement, and its finite-box limsup convention |
 
-The required two-point power input remains the previously accepted [adaptive-spectral-regularity.md](adaptive-spectral-regularity.md), in particular its relative-step estimate (10), logarithmic transport (11), and bridge estimate. I reread its hypotheses and the gradient argument. This review does not assign those results, the older susceptibility lower bound, or the annular second moment to the new recursion.
+The required two-point power input remains the previously accepted [adaptive-spectral-regularity.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/adaptive-spectral-regularity.md), in particular its relative-step estimate (10), logarithmic transport (11), and bridge estimate. I reread its hypotheses and the gradient argument. This review does not assign those results, the older susceptibility lower bound, or the annular second moment to the new recursion.
 
 For primary-source normalization I reopened [Panis, arXiv:2406.15243v1, §2.1, Lemma 2.3, (2.1)–(2.7)](https://arxiv.org/html/2406.15243v1#S2.SS1). The switching statement there retains a function of the total current and the source-feasibility indicator. The finite calculations below also reconstruct the needed use directly. This targeted primary reading does not supply a mixing theorem uniform over deleted domains.
 

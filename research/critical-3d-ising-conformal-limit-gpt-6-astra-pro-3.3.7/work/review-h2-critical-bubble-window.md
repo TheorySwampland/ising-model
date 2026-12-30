@@ -24,7 +24,7 @@ Unit：**Ising 3.3.7**，batch **031**。审查者：**audit_response**。日期
 | 来源 | 本审者实际阅读范围与身份 |
 |---|---|
 | [BS 主稿](boundary-screening.md) | 实际读取 LF1–170，完整涵盖原模型、H2、全部 MMS 移动、位移正测度、BS7–8 三步证明和 BS16；另读 LF348–359 来源尾。当地文件 **28,267 B / 359 LF**，blob 3add37a3caf73287c6cd0a1f293e3382412204d6，SHA256 2b75d5d9168e4a0e15c7cfbe31fa00be44566e3c9f2ba0de9699c2fdc3b849e2，与旧 review 所绑定对象一致。本次不称为新读全部 359 LF。 |
-| BS 原完整 review | 通过 GitHub plugin 在固定 commit fb22c4ebe822a3ba4c148fbdf56de3b2516a333e 取得 [完整原审稿](https://github.com/ACACIA0047/ising-model/blob/fb22c4ebe822a3ba4c148fbdf56de3b2516a333e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-boundary-screening.md)，实际全文读取 **9,796 B / 107 LF**，blob ab372cbba364da1d1064ab5fc91ca874175e9196。原 root 票为 batch010 的完整 PASS，明确排除后来最优微观线性投影；它不是本 HBW 的票。本次未核旧作者实际 ACCEPT，不追认其发生。 |
+| BS 原完整 review | 通过 GitHub plugin 在固定 commit fb22c4ebe822a3ba4c148fbdf56de3b2516a333e 取得 [完整原审稿](https://github.com/TheorySwampland/ising-model/blob/fb22c4ebe822a3ba4c148fbdf56de3b2516a333e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/review-boundary-screening.md)，实际全文读取 **9,796 B / 107 LF**，blob ab372cbba364da1d1064ab5fc91ca874175e9196。原 root 票为 batch010 的完整 PASS，明确排除后来最优微观线性投影；它不是本 HBW 的票。本次未核旧作者实际 ACCEPT，不追认其发生。 |
 | [DP 官方 v2 HTML](https://arxiv.org/html/2404.05700v2) | 直接读模型、sharp length、Theorem 1.2–1.3 与完整 1.3 推导（web LF37–141）；完整 bubble 定义、Theorem 1.8 证明和 Remark 1.9（215–254）；完整 Ising §2.1–2.2（255–423，含 reflected-current switching 和其应用），另读 424–429 remark。不是剩余 GS 扩张或整篇原证的新全读声明。 |
 | [ADC 官方 v4 HTML](https://arxiv.org/html/1912.07973v4#S5.SS1) | 实际读前置语境与完整 §5.1（web LF624–679），包括 (5.2)、坐标/对角反射类别和 Proposition 5.1 的维数范围。BS 采用的是保持格点的合法映射。历史 MMS 原证明及其全部祖先未在本轮重审。 |
 

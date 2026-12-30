@@ -558,14 +558,14 @@ SV39 给第一对等价，QS47 给第二对等价；两处的方差归一化没�
 
 本批明确归功的内容包括：
 
-- 3.3.2 的 [sequence-scale-germ.md](https://github.com/ACACIA0047/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sequence-scale-germ.md)
+- 3.3.2 的 [sequence-scale-germ.md](https://github.com/TheorySwampland/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sequence-scale-germ.md)
   已有半次幂 Gaussian 尺度重叠，AR 没有重新标为新指数。
   作者及审查者读到了完整相关证明和对应 review 的实际片段；未声称
   新读了整个文件及其全部祖先。
-- 3.3.2 的 [dlr-score-smoothed-projection.md](https://github.com/ACACIA0047/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-smoothed-projection.md)
+- 3.3.2 的 [dlr-score-smoothed-projection.md](https://github.com/TheorySwampland/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/dlr-score-smoothed-projection.md)
   已有外加 Gaussian 的全局加权 score 方法。QS 的增量是原二项核、
   端点支付与固定次数实际记录，方法归属保留。
-- 其 [gaussian-law-flow-entropy-and-score.md](https://github.com/ACACIA0047/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-entropy-and-score.md)
+- 其 [gaussian-law-flow-entropy-and-score.md](https://github.com/TheorySwampland/ising-model/blob/1b13e762a9e22e6ad3301324844fcd07a5fa73c1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-law-flow-entropy-and-score.md)
   已指出条件 dilation covariance 的累计贡献。强 score 识别仍不能
   把这个有符号物理项删除。
 - 原 DLR 残差的严格接触系数及白噪声结果沿 LE09 保留对 3.3.2 的归功。

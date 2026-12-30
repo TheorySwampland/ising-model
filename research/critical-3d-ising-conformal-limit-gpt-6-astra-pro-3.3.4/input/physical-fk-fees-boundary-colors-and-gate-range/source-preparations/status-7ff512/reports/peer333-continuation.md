@@ -6,7 +6,7 @@
 
 本批建立一个原模型内部的偶重叠观测：它与共同二次密度的协方差可以精确计算，其二阶成本恰是两对原标记先验下的完整四标记似然平方矩。进一步将这一成本与原空间 bubble 比率对应，得到在同一 H 尺度族上的定量方差下界，并明确一致成本所缺的空间估计。
 
-证明全文见[主文](../work/even-overlap-variance-and-the-original-four-mark-cost.md)，完整审查见[review](../work/review-even-overlap-variance-and-the-original-four-mark-cost.md)；[完整研究包](../input/even-overlap-variance-and-original-four-mark-cost/index.md)保存原作者、候选前来源准备、审查、作者接受和 root 接收的全部原文件。
+证明全文见[主文](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/even-overlap-variance-and-the-original-four-mark-cost.md)，完整审查见[review](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-even-overlap-variance-and-the-original-four-mark-cost.md)；[完整研究包](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/even-overlap-variance-and-original-four-mark-cost/index.md)保存原作者、候选前来源准备、审查、作者接受和 root 接收的全部原文件。
 
 | 角色 | 实际工作与结论 |
 | --- | --- |

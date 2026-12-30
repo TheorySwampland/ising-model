@@ -23,7 +23,7 @@ The direct filled-set argument improves the author's v1 coefficient4 to2. Both v
 
 ## Consequence under the unchanged original current probability
 
-The separate [original-Q companion](../work/component-forest-original-current-moment-ceiling.md) uses the already adopted PH19 two-visit inequality for the complete positive-count union component S rooted at the physical origin:
+The separate [original-Q companion](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/component-forest-original-current-moment-ceiling.md) uses the already adopted PH19 two-visit inequality for the complete positive-count union component S rooted at the physical origin:
 \[
  Q(u,v\in S)\le[g_\beta(u)+g_\beta(v)]g_\beta(u-v).
 \]
@@ -49,10 +49,10 @@ It is an upper bound on the **touch-plus-forest lower certificate**, never on th
 
 ## Proof, provenance and remaining gap
 
-The [complete pointwise manuscript](../work/component-forest-cavity-mass-ceiling.md) gives FCM1--17, all source and temperature conventions, the projection proof and the finite example. The [review and actual author reception](../work/review-component-forest-cavity-mass-ceiling.md) identifies two distinct review objects: the complete FCM v2 main, and the original-Q v2 consequence conditional on the displayed FCM14. The latter is not a second vote on the FCM proof. See the [source index](../input/batch140-source-index.json) for exact immutable bodies and actual reading scopes.
+The [complete pointwise manuscript](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/component-forest-cavity-mass-ceiling.md) gives FCM1--17, all source and temperature conventions, the projection proof and the finite example. The [review and actual author reception](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-component-forest-cavity-mass-ceiling.md) identifies two distinct review objects: the complete FCM v2 main, and the original-Q v2 consequence conditional on the displayed FCM14. The latter is not a second vote on the FCM proof. See the [source index](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch140-source-index.json) for exact immutable bodies and actual reading scopes.
 
 CFR137 supplies unchanged component marginals and the cross-component expansion. BG1--4 supplies the critical Gaussian potential comparison; root freshly read complete lines1--96, not the whole 484-LF manuscript. The Q companion uses PH13--14/19 at the declared selected lines and the same original two-visit interface in complete DPB133 section7. During assembly root also freshly read OC main lines1--240 to confirm the pre-existing stronger OC11 moments and assign that credit. Root then read the remainder of the OC main to plan the next response route and matched the two-range reading to its whole native body. This later complete-main reading is not an additional premise, a fresh OC-review reading or an ancestor audit. Historical paid reception is retained. Both forming actors have zero independent votes.
 
-The later actual CFR137 posterior identity/scope receipt is [preserved separately](../input/cfr137-posterior-reception-20261013.md), without rewriting its historically pending publication state. Earlier unavailable local batches134--136 are not reconstructed or adopted here.
+The later actual CFR137 posterior identity/scope receipt is [preserved separately](../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/cfr137-posterior-reception-20261013.md), without rewriting its historically pending publication state. Earlier unavailable local batches134--136 are not reconstructed or adopted here.
 
 The original full-response lower tail and compatible magnetic schedule remain unpaid, as do a positive Binder floor, the fixed pure-power normalizer, unique non-Gaussian limit along all real meshes, and the requested OS/Mobius hierarchy. The previously paid conditional field-law-to-Schwartz-moment transfer is unchanged. Other units retain equal standing and remain read-only. No mathematical program, numerical work, simulation, graph/current enumeration, CAS or formal checker was used.

@@ -196,17 +196,17 @@ Schwinger/OS/clustering 与完整共形结论仍 **OPEN**。
 
 ## 7. 可复核文件与发表范围
 
-- [冻结证明](../work/unbalanced-two-hub-root-transfer-cubic-six.md)。
-- [冻结来源](../work/unbalanced-two-hub-root-transfer-cubic-six-source.json)。
-- [作者冻结](../work/unbalanced-two-hub-root-transfer-cubic-six-author-freeze.json)。
-- [完整独审](../work/review-unbalanced-two-hub-root-transfer-cubic-six.md)。
-- [审稿证据](../work/review-unbalanced-two-hub-root-transfer-cubic-six-evidence.json)。
-- [真实作者接受](../work/unbalanced-two-hub-root-transfer-cubic-six-author-acceptance.md)。
-- [作者接收证据](../work/unbalanced-two-hub-root-transfer-cubic-six-author-acceptance-evidence.json)。
+- [冻结证明](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/unbalanced-two-hub-root-transfer-cubic-six.md)。
+- [冻结来源](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/unbalanced-two-hub-root-transfer-cubic-six-source.json)。
+- [作者冻结](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/unbalanced-two-hub-root-transfer-cubic-six-author-freeze.json)。
+- [完整独审](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-unbalanced-two-hub-root-transfer-cubic-six.md)。
+- [审稿证据](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-unbalanced-two-hub-root-transfer-cubic-six-evidence.json)。
+- [真实作者接受](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/unbalanced-two-hub-root-transfer-cubic-six-author-acceptance.md)。
+- [作者接收证据](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/unbalanced-two-hub-root-transfer-cubic-six-author-acceptance-evidence.json)。
 
-[本批来源](../input/batch71-source.json)记录实际读深、外门及准确来源映射；
-[0票发表采用](../work/review-batch-71.md)只做接收、范围与字节核对；
-[第70批实际回执](../input/batch70-publication-receipt.json)绑定上一批真实发布。
+[本批来源](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch71-source.json)记录实际读深、外门及准确来源映射；
+[0票发表采用](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-batch-71.md)只做接收、范围与字节核对；
+[第70批实际回执](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/input/batch70-publication-receipt.json)绑定上一批真实发布。
 
 本批11新文件加3导航共14路径。本 unit 由1126 blobs/19目录/1145项变为
 1137/19/1156，1123个旧非导航文件保持原身份。最新 main 与外层树由 root

@@ -26,7 +26,7 @@ The positivity used is entrywise \(W_{xy}(C)\ge0\) and hence \(W_Z(C)\ge0\). Nei
 
 ## RCL2. The signed-field input has the correct factor and interpretation
 
-I read the complete immutable [HP source](https://github.com/ACACIA0047/ising-model/blob/7375f3d992300d152cd9d1520b876c5309cb0c78/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md), including its definitions, signed-field proof and all limiting qualifications. The actual input is
+I read the complete immutable [HP source](https://github.com/TheorySwampland/ising-model/blob/7375f3d992300d152cd9d1520b876c5309cb0c78/research/critical-3d-ising-conformal-limit/work/current-hit-prediction.md), including its definitions, signed-field proof and all limiting qualifications. The actual input is
 \[
  Z_U(h)^2\operatorname{Cov}_{U,h}(\sigma_x,\sigma_y)
  =\sum_{C\subset U:\,x,y\in C}W_{xy}(C)Z_{U\setminus C}(h)^2.
@@ -215,7 +215,7 @@ For target approximation, contraction of conditional expectation gives uniformly
 \]
 This pays a fixed-scale \(L^2\) truncation, with the associated positive envelope and its variance normalization still tracked. It supplies no bound on the limiting current budget by itself. Infinite component laws have not been introduced merely from local spin convergence.
 
-Finally, the [CS canonical source](https://github.com/ACACIA0047/ising-model/blob/7375f3d992300d152cd9d1520b876c5309cb0c78/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-channel-sandwich.md) is used only for its already stated channel-tail interface. I read all 220 LF and the complete 344-LF frozen independent CS review. Its hypotheses include one uniform positive local variance floor, the same original \(q_{R,i}\), \(q_{R,*}\to0\), uniformly bounded target variances, and the same final hard record within each scale. Under them CS11 gives, for each fixed strength on sufficiently large \(R\),
+Finally, the [CS canonical source](https://github.com/TheorySwampland/ising-model/blob/7375f3d992300d152cd9d1520b876c5309cb0c78/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-energy-channel-sandwich.md) is used only for its already stated channel-tail interface. I read all 220 LF and the complete 344-LF frozen independent CS review. Its hypotheses include one uniform positive local variance floor, the same original \(q_{R,i}\), \(q_{R,*}\to0\), uniformly bounded target variances, and the same final hard record within each scale. Under them CS11 gives, for each fixed strength on sufficiently large \(R\),
 \[
  \Delta_E(2\alpha)\le\Delta_G(\alpha)\le\Delta_E(\nu\alpha).
 \]

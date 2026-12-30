@@ -8,7 +8,7 @@ The preceding two batches tested the sensitivity of an arbitrary-coupling transp
 
 The screening mechanism is an elementary finite-graph consequence of existing current and GKS identities; no literature-wide priority is claimed. The new application preserves the original critical normalization, arbitrary pre-existing finite edge deletions and the finite-volume/far-source limit order. There is no positive limiting fourth defect, no comparable-scale contraction and no claim of full field convergence.
 
-[Source record](../input/sources/screened-deletion-response.json) | [Exact checker](../checks/check_screened_deletion_response.py) | [Self-review](review-screened-deletion-response.md)
+[Source record](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/screened-deletion-response.json) | [Exact checker](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/check_screened_deletion_response.py) | [Self-review](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-screened-deletion-response.md)
 
 ## 1. Finite exterior screening with both source labels outside
 

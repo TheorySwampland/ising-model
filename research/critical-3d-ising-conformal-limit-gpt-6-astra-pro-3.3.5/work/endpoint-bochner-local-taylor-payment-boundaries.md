@@ -21,8 +21,8 @@ particular this paper does not pay H_d(t)<=C Ubar(t) on a uniform positive-time 
 ## 1. Original finite model and exact endpoint weight
 
 Use the accepted finite setup of
-[BSR76](../bridge_score_followup/original-gram-bridge-score-reduction.md) and
-[DTH78](../deletion_tensor_hierarchy_followup/original-gram-deletion-tensor-hs-hierarchy.md).
+BSR76 and
+DTH78.
 The graph is finite, loopless, ferromagnetic, zero-field, and has finite couplings. The
 complete original source X=sum_i w_i sigma_i has w>=0; G_ij=E_0 sigma_i sigma_j, F=Gw, and
 the original observation rates obey q>=0 and qF<=w. On I_*={i:q_i>0,F_i>0}, put
@@ -240,8 +240,8 @@ R_C(z)^2/Xi_ell(z) when Xi_ell(z)>0. Entrywise positivity of B_C makes these mea
 nonnegative. A label with Xi_ell(0)=0 is an identically zero channel and is never divided
 by. For a positive label the finite sum is positive at every real z. Expanding the single
 original Gram in the displayed Pi0 formula gives the conditional algebraic law pi tensor
-pi for C,D at that label and endpoint. This is the finite marked-mixture identity of [MM77
-v2](../marked_mixture_followup_v2/original-gram-marked-mixture-cap-entropy.md), W2--7; the
+pi for C,D at that label and endpoint. This is the finite marked-mixture identity of MM77
+v2, W2--7; the
 argument here uses no unresolved fixed-mark comparison.
 
 Let V_ell=E_pi ||Delta_C-E_pi Delta_C||_HS^2. Then the entire variance part of the
@@ -698,10 +698,10 @@ There is no new payment of the exit tail, full H, or original 3D goal.
 
 ## 14. Formation provenance and direct-premise boundary
 
-The writer's original unfrozen [static endpoint
-note](../positive_time_hs_followup/slp-static-endpoint-bochner-and-fixed-mark-tests.md)
-and [Taylor/Wick
-audit](../positive_time_hs_followup/slp-initial-tensor-taylor-wick-radius-audit.md) remain
+The writer's original unfrozen static endpoint
+note
+and Taylor/Wick
+audit remain
 unchanged historical working objects. Their fixed-mark tests and the separate theta-graph
 diagnostic are not theorems of this paper. Root supplied the positive-time target, the
 static integration-by-parts route, and the request to audit resummation. Both root and the

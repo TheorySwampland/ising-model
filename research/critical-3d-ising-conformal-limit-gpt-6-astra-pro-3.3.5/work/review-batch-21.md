@@ -108,5 +108,5 @@ ZA 的原零 crossing、两种整数 parity 的可达边核和独立 target 原�
 
 **最终 disposition：报告所有七节及导言 PASS；最终新增导航段 PASS；两份晚到 peer review 的范围与 adoption 身份核验 PASS；未关闭的报告／导航必改项为零。** 后续 source／binding-audit 字节门及实际发布门保持待完成。本次只新写本 review 和指定 scratch companion intake，未修改其他 repository 文件、未执行远端写入，也未发送外部消息。
 
-[SMCR]: https://github.com/ACACIA0047/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-same-sq-native-mass-and-capacity.md
-[ZAR]: https://github.com/ACACIA0047/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-zero-crossing-attachment-and-retained-avoidance.md
+[SMCR]: https://github.com/TheorySwampland/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-same-sq-native-mass-and-capacity.md
+[ZAR]: https://github.com/TheorySwampland/ising-model/blob/8d28306791611d3bb327ae53512d990663e1110c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-zero-crossing-attachment-and-retained-avoidance.md

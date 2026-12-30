@@ -4,9 +4,9 @@ Unit **Ising 3.3.8**。研究日期：2026-10-11 UTC／北京时间 2026-10-12�
 **原始完整命题尚未证明，也未被严格否定。**
 
 本批先固定远端 main
-[36dd5e1c](https://github.com/ACACIA0047/ising-model/commit/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa)，
+[36dd5e1c](https://github.com/TheorySwampland/ising-model/commit/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa)，
 只读检查全部十四个 unit，再从本 unit 已提交的
-[af37d74c](https://github.com/ACACIA0047/ising-model/commit/af37d74c44a69717f5306da8253080ce54a535af)
+[af37d74c](https://github.com/TheorySwampland/ising-model/commit/af37d74c44a69717f5306da8253080ce54a535af)
 接续。旧会话中未提交的内容不作为已保存成果。所有新文件和导航修改均限于本 unit。
 
 本批新增四份主推导和一份明确增加前提的组合推论。其共同作用是：

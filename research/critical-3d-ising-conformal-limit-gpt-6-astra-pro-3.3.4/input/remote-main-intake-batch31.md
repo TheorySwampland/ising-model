@@ -6,9 +6,9 @@
 
 ## 1. 先核对同一 unit 的最新已发表状态
 
-第30批研究提交为 [c99219c653ec59e334c35ac9db049fac6d330264](https://github.com/ACACIA0047/ising-model/commit/c99219c653ec59e334c35ac9db049fac6d330264)，实际父提交 e7df5b313cedea40b88b5ac5bb30072cbbf20b1d，tree 585c33fa613ef580762d68367bb138d96a1affdc。其27个改动文件含21个新增、6个声明导航；8,516个未选叶子的 mode/type/blob 全保留。27份原完整返回正文共1,116,035B，已在2026-10-09T05:02:31.416560Z按逐字、bytes、LF/CR、Git blob、SHA256全部验证。
+第30批研究提交为 [c99219c653ec59e334c35ac9db049fac6d330264](https://github.com/TheorySwampland/ising-model/commit/c99219c653ec59e334c35ac9db049fac6d330264)，实际父提交 e7df5b313cedea40b88b5ac5bb30072cbbf20b1d，tree 585c33fa613ef580762d68367bb138d96a1affdc。其27个改动文件含21个新增、6个声明导航；8,516个未选叶子的 mode/type/blob 全保留。27份原完整返回正文共1,116,035B，已在2026-10-09T05:02:31.416560Z按逐字、bytes、LF/CR、Git blob、SHA256全部验证。
 
-独立回执提交为 [7e6c69c879c6cf048e31eec68dd1c499d5bdc9c4](https://github.com/ACACIA0047/ising-model/commit/7e6c69c879c6cf048e31eec68dd1c499d5bdc9c4)，其29,130B/582LF原正文也已完整读回，最终验证时间2026-10-09T05:04:01.077604Z。回执只新增一个文件，全部8,543个旧叶子保留。详见[第30批回执](../output/publication-batch30.json)。
+独立回执提交为 [7e6c69c879c6cf048e31eec68dd1c499d5bdc9c4](https://github.com/TheorySwampland/ising-model/commit/7e6c69c879c6cf048e31eec68dd1c499d5bdc9c4)，其29,130B/582LF原正文也已完整读回，最终验证时间2026-10-09T05:04:01.077604Z。回执只新增一个文件，全部8,543个旧叶子保留。详见[第30批回执](../output/publication-batch30.json)。
 
 新接入的614个本unit叶子与该回执后公布内容逐路径、mode/type/blob完全相同。611个现有本地原件逐字身份匹配；三件未物化的旧文件为本unit的 .gitkeep、input/batch-16-sources.json、input/batch-17-sources.json，由完整base tree保留。没有从旧会话完成状态猜测隐藏成果，没有覆盖任何无法识别的同unit改动。
 

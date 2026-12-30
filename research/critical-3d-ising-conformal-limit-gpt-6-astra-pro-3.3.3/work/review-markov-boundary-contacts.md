@@ -32,7 +32,7 @@ g(\|z\|_1)\le G(z)\le g(\|z\|_\infty),
 \tag{RC2}
 \]
 
-The original-unit susceptibility proof and its strict refinement were already audited in this continuation. I reopened the portions used here and the own-unit adoption in [susceptibility-tangent-budget.md](susceptibility-tangent-budget.md), Section 1, and [regular-annuli-susceptibility-upgrade.md](regular-annuli-susceptibility-upgrade.md), Section 2. Their original sources at the immutable checkpoint [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/ACACIA0047/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c) are:
+The original-unit susceptibility proof and its strict refinement were already audited in this continuation. I reopened the portions used here and the own-unit adoption in [susceptibility-tangent-budget.md](susceptibility-tangent-budget.md), Section 1, and [regular-annuli-susceptibility-upgrade.md](regular-annuli-susceptibility-upgrade.md), Section 2. Their original sources at the immutable checkpoint [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/TheorySwampland/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c) are:
 
 | Original-unit source, relative to the repository root | Git blob | Use in this review |
 |---|---|---|

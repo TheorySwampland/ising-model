@@ -12,7 +12,7 @@ This reading occurred after the FP independent review was frozen and delivered. 
 
 ## Source parity: the actual lift and what is proved
 
-For a finite real edge field d and the physical path J_u=J_0+ud with every coupling in [β_c/2,β_c], the [source manuscript](https://github.com/ACACIA0047/ising-model/blob/49750f735354bbf8060266fbb64bbda159d47dee/research/critical-3d-ising-conformal-limit-defect/work/parity-source-information-transfer.md) keeps the original four profiles, independent endpoint sums, clock insertion X_R, and A_R fixed. Its laws are
+For a finite real edge field d and the physical path J_u=J_0+ud with every coupling in [β_c/2,β_c], the [source manuscript](https://github.com/TheorySwampland/ising-model/blob/49750f735354bbf8060266fbb64bbda159d47dee/research/critical-3d-ising-conformal-limit-defect/work/parity-source-information-transfer.md) keeps the original four profiles, independent endpoint sums, clock insertion X_R, and A_R fixed. Its laws are
 
 \[
 \mathbb V_u=\mu_{J_u}^{\otimes4},\qquad p_x=\prod_{j=1}^4\sigma_x^{(j)},\qquad \pi_u=\mathbb V_u|_p,
@@ -45,7 +45,7 @@ These are absolute information-loss and reconstruction bounds from the complete 
 
 ## Cavity compensation: the paid term and the remaining budget
 
-The [cavity manuscript](https://github.com/ACACIA0047/ising-model/blob/49750f735354bbf8060266fbb64bbda159d47dee/research/critical-3d-ising-conformal-limit-defect/work/cavity-retained-compensation.md) keeps the original complete adaptive charge-stopping record law ζ_0, its independent seed when present, its four source profiles and normalization, and its original finite thermal window W. F includes queried zero residues. Edges are deleted while all vertices remain. The cooled/deleted vacuum means are established fixed-window local-spin quantities, not a newly asserted infinite vacuum-flow law.
+The [cavity manuscript](https://github.com/TheorySwampland/ising-model/blob/49750f735354bbf8060266fbb64bbda159d47dee/research/critical-3d-ising-conformal-limit-defect/work/cavity-retained-compensation.md) keeps the original complete adaptive charge-stopping record law ζ_0, its independent seed when present, its four source profiles and normalization, and its original finite thermal window W. F includes queried zero residues. Edges are deleted while all vertices remain. The cooled/deleted vacuum means are established fixed-window local-spin quantities, not a newly asserted infinite vacuum-flow law.
 
 Let N=|F∩W|, 0≤T≤2N, ℓ_e(F)=v_c−ν_e^F(0), and M_0=Σ_Wℓ_e. The exact original-law identity is δ_0=E T−E M_0≥0. Here, as the directly read RC definition specifies,
 

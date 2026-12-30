@@ -15,7 +15,7 @@ The complete short main and its complete freeze were displayed without truncatio
 
 The direct mathematical input is the explicit SB9 measure, SB10--SB11 and the original-law definitions SB1--SB6 in `batch37-single-observation-spectral-budget.md`, 14335 bytes / 197 LF, SHA256 `4b5f8ad9a24f70a47e7863adefd884053bbdeaf1e77c266ae5c256034bc56e2d`, Git blob `64db419d6a53b14454d1c6a2347e0e5f8c21e4f6`. I freshly read its LF 17--146 without truncation for this short review. The entire dev37 main/source/freeze and my earlier dev37 review/source had already been completely read in this same thread; their five exact identities were rechecked against the new corollary freeze. This is reused input and prior review history, with no additional dev37 vote.
 
-The [source record](batch32-new-corollaries-review-source.json) binds those five objects and distinguishes the new and prior reading ranges. No old-source ancestry, new peer theorem or external mathematical paper was read for this task. The previously read repository guide remains in force, and `AGENTS2.md` was not read.
+The source record binds those five objects and distinguishes the new and prior reading ranges. No old-source ancestry, new peer theorem or external mathematical paper was read for this task. The previously read repository guide remains in force, and `AGENTS2.md` was not read.
 
 ## 2. Input, source normalization and B32.1--B32.2
 

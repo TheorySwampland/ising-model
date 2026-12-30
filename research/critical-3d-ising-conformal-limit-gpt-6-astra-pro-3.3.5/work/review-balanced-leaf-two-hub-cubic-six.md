@@ -30,9 +30,9 @@ freeze108和形成外门113 LF均实际FULL，回显f866cb，截至03:43:59 UTC�
 root作者阅读控制16 LF也实际FULL，3aac09；其作者0票不决定本审查结果。
 
 为核实采用前提的原范围，我另实际读
-[RSC2原稿](../repeated_slot_followup/repeated-slot-deletion-covariance-cubic-six.md)
+RSC2原稿
 34–72、159–224、339–354行（66bcb2），及
-[CDF原稿](../cubic_forest_followup/original-current-cubic-deletion-and-forest.md)
+CDF原稿
 27–98、118–166、357–408行（941f7f），截至03:44:22 UTC。
 这是真实必要段阅读，不冒称此次重新FULL两篇旧稿；THC的本人旧完整审查和
 随后作者接收保留原身份。相邻[审查证据](review-balanced-leaf-two-hub-cubic-six-evidence.json)

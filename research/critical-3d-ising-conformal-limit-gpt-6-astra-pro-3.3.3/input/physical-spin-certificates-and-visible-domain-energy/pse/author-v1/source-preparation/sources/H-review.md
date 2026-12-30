@@ -1,6 +1,6 @@
 # Independent review of the critical bubble Hardy bound
 
-Reviewed 2026-10-06 by the capacity investigator. The complete reviewed manuscript is [critical-bubble-hardy-growth.md](critical-bubble-hardy-growth.md), Sections 1–5 and equations (H1)–(H21).
+Reviewed 2026-10-06 by the capacity investigator. The complete reviewed manuscript is [critical-bubble-hardy-growth.md](../../../../../../work/critical-bubble-hardy-growth.md), Sections 1–5 and equations (H1)–(H21).
 
 | Final author object | Value |
 |---|---|
@@ -81,7 +81,7 @@ q(\|x\|_1)\le G(x)\le q(\|x\|_\infty).
 
 The two directions will be used on different shell families. They must not be interchanged. The Ising onsite value is \(q(0)=1\).
 
-The positive-quadratic spectral justification already recorded in [susceptibility-tangent-budget.md](susceptibility-tangent-budget.md) and [adaptive-spectral-regularity.md](adaptive-spectral-regularity.md) remains the adopted repair of the primary proof's off-axis spectral shorthand. In the relevant normal direction, the positive measure applies to \(w_j=q(j)+v_j\), where \(v_j=G((j,z_\perp))\). Coordinate monotonicity gives
+The positive-quadratic spectral justification already recorded in [susceptibility-tangent-budget.md](../../../../../../work/susceptibility-tangent-budget.md) and [adaptive-spectral-regularity.md](../../../../../../work/adaptive-spectral-regularity.md) remains the adopted repair of the primary proof's off-axis spectral shorthand. In the relevant normal direction, the positive measure applies to \(w_j=q(j)+v_j\), where \(v_j=G((j,z_\perp))\). Coordinate monotonicity gives
 
 \[
 0\le v_j-v_{j+1}
@@ -324,7 +324,7 @@ Writing \(L=\log(M/r)\), the relation \(M\ge r^\gamma\) gives \(\log r\le L/(\ga
 
 The coefficient is positive precisely in the stated range. Since \(L\ge(\gamma-1)\log r\), increasing \(r_\gamma\) absorbs the remaining additive constant into the leading term. This proves (H3) for every sufficiently large allowed pair \(r,M\), not merely a subsequence.
 
-The \(\gamma>2\) in this calculation is unrelated to the \(\gamma>3/2\) of [regular-annuli-susceptibility-upgrade.md](regular-annuli-susceptibility-upgrade.md). Here the threshold comes from the history budget \(A(r)^2=O(r^2)\). The conclusion is a lower bound on total annular bubble mass. It does not count regular dyadic annuli or impose a per-annulus lower bound at every fixed ratio.
+The \(\gamma>2\) in this calculation is unrelated to the \(\gamma>3/2\) of [regular-annuli-susceptibility-upgrade.md](../../../../../../work/regular-annuli-susceptibility-upgrade.md). Here the threshold comes from the history budget \(A(r)^2=O(r^2)\). The conclusion is a lower bound on total annular bubble mass. It does not count regular dyadic annuli or impose a per-annulus lower bound at every fixed ratio.
 
 ## 6. Direct reconstruction of the finite observation matrix
 

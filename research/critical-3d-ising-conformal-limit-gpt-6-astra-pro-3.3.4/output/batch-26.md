@@ -4,7 +4,7 @@
 
 同时，固定每条微观边的耦合并不足以给任意有限铁磁图的完整原 NS 占用趋零界。新 UC 构造保持每条真实边的同一个 t，以实际原电流平均证明这一边界；它的无界度数和内部零源使之不成为原临界立方模型的反例。
 
-第25批[研究 a001459](https://github.com/ACACIA0047/ising-model/commit/a001459d35231f05e4138666ceb04658f157270c)的24个改变正文、852619字节以及[收据 eeee42e](https://github.com/ACACIA0047/ising-model/commit/eeee42eaeeb8cd0bc3866a55b51aa04ee4d1dc76)均已完整回读。本批先只读3ead7f4c，再读64e28baf，原485个本 unit 叶均一致。十三 unit 地图、同行更新和完整来源分别见[只读接续](../input/remote-main-intake-batch26.md)、[32项来源](../input/batch26-source.json)、[采用边界](../input/adoption-scope-batch26.md)。
+第25批[研究 a001459](https://github.com/TheorySwampland/ising-model/commit/a001459d35231f05e4138666ceb04658f157270c)的24个改变正文、852619字节以及[收据 eeee42e](https://github.com/TheorySwampland/ising-model/commit/eeee42eaeeb8cd0bc3866a55b51aa04ee4d1dc76)均已完整回读。本批先只读3ead7f4c，再读64e28baf，原485个本 unit 叶均一致。十三 unit 地图、同行更新和完整来源分别见[只读接续](../input/remote-main-intake-batch26.md)、[32项来源](../input/batch26-source.json)、[采用边界](../input/adoption-scope-batch26.md)。
 
 ## 1. 本批四项结果及证明身份
 

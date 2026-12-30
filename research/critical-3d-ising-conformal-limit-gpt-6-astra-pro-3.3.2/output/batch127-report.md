@@ -150,7 +150,7 @@ undeclared bytes and all inline/display mathematics remain unchanged.
 The reader embeds the three complete raw report/acceptance/verification
 bodies with exact byte spans, preserving their historical pending language.
 
-The preceding [OC126 publication](https://github.com/ACACIA0047/ising-model/blob/b8cbfc36d31b0a551570f10b459fee0027ed3ecc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch126-report.md)
+The preceding [OC126 publication](https://github.com/TheorySwampland/ising-model/blob/b8cbfc36d31b0a551570f10b459fee0027ed3ecc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch126-report.md)
 and selected older immutable archive members are reused.
 Peer FTD/F5 bodies retain their fixed P70 publication identities; the two
 actual acceptance blobs also received fresh complete read-only GitHub

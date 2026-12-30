@@ -71,7 +71,7 @@ The proof has three ingredients: a source-relative spatial tail obtained from th
 
 ## 2. A credited sliding-scale input, with its needed normalization reconstructed
 
-The retained [Gaussian-source proof](weak-observation-gaussian-source.md), WS4–WS6, gives
+The retained Gaussian-source proof, WS4–WS6, gives
 
 \[
 F_R(i)\le\lambda_R\quad(i\in\mathbb Z^3),\qquad
@@ -80,7 +80,7 @@ s_i\asymp\lambda_R/R^3\quad(|i|\le R).
 \tag{GO6}
 \]
 
-The retained [positive-definite mass proof](batch10-spatial-response-bridge.md), SP4–SP6, gives
+The retained [positive-definite mass proof](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-spatial-response-bridge.md), SP4–SP6, gives
 
 \[
 \lambda_R\asymp\chi_E(R),\qquad
@@ -319,7 +319,7 @@ A(I,u)\le C\sqrt{r_2/R},
 \tag{GO23}
 \]
 
-This strengthens the previous [trace compatibility result](batch10-trace-spatial-compatibility.md), TC6–TC7, from the original ball to every finite observer set throughout the lattice. In particular, making the set have order \(R^4\), or still larger cardinality, cannot evade the bounded-trace loss in this diagonal channel.
+This strengthens the previous [trace compatibility result](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-trace-spatial-compatibility.md), TC6–TC7, from the original ball to every finite observer set throughout the lattice. In particular, making the set have order \(R^4\), or still larger cardinality, cannot evade the bounded-trace loss in this diagonal channel.
 
 For the matching construction, define
 
@@ -381,6 +381,6 @@ The new ingredients relative to Batch 10 are the source-relative tail (GO18), it
 
 The original source comparison, positive-definite spatial mass lemma, boundary-row lemma, and Gram implication remain credited to their frozen earlier manuscripts. Real-space MMS and the Fourier spectral inequalities are applied from Aizenman–Duminil-Copin v4 at the exact scopes identified above. The previous author-hosted June 2020 PDF was initially consulted, but its proposition numbering differs. The adopted source here is the fixed v4: real-space MMS is Proposition 5.1, the Fourier monotonicity is Proposition 5.4 and Corollary 5.5, and the sliding-scale theorem is Theorem 5.6. The source inspection and normalization reconstruction are not a claim to have newly discovered the published sliding-scale theorem.
 
-No numerical experiment is required by these proofs. No other unit's new spatial theorem is used. In particular, a selection of some regular scales does not supply the uniform source-mass lower growth needed for a nonvanishing coefficient. That separate issue is characterized in the companion [growth-criterion manuscript](batch11-spatial-growth-criterion.md).
+No numerical experiment is required by these proofs. No other unit's new spatial theorem is used. In particular, a selection of some regular scales does not supply the uniform source-mass lower growth needed for a nonvanishing coefficient. That separate issue is characterized in the companion growth-criterion manuscript.
 
 The results leave the physical fourth-deficit lower bridge and the actual spatial anti-concentration estimate open. They show that, within the specified diagonal normalization, changing finite observation geometry or using many more sites cannot improve their spatial coefficient or evade the trace cost quantified above. They prove no exact critical exponent, full-mesh scaling limit, non-Gaussian continuum law, or Möbius covariance.

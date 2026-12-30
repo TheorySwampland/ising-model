@@ -11,9 +11,9 @@ The original non-Gaussian conformal-limit problem remains **OPEN**.
 ## 1. Frozen target, complete reading and independence
 
 The target is
-[QF45 main](../work/true-vacuum-parity-rank-batch-45.md),
+[QF45 main](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-parity-rank-batch-45.md),
 with its separate
-[submitted formation](formation-true-vacuum-parity-rank-batch-45.md).
+[submitted formation](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-true-vacuum-parity-rank-batch-45.md).
 
 | Target | LF | Bytes | SHA256 | Git blob |
 |---|---:|---:|---|---|
@@ -316,13 +316,13 @@ does not enlarge the stated mathematical read coverage.
 
 | Source | LF / bytes | SHA256 | Git blob | Actual reviewer scope |
 |---|---:|---|---|---|
-| [LP43 main](../work/local-plaquette-parity-repair-batch-43.md) | 534 / 23554 | 57d8402a0365b3931d3228e3d036da92f77ce8b47768f659b052e51cf0eafb90 | e7786c692b8806e2cce86e69c9af38eea5cc8b20 | Prior complete 1--270 and 271--534 in this reviewer's full LP audit |
-| [LP43 complete review](review-local-plaquette-parity-repair-batch-43.md) | 380 / 20168 | d24d71f1bc8b6a9a5e49b461ce322531d7f3f22d8ccfa7932bc8d4375e58f2ad | 1bc5fb5b66f66ee7846964c4240447dea2b0ad34 | This reviewer's own complete review, finally read back all380 in one unclipped display before freeze |
-| [GR42 main](../work/geometric-parity-repair-response-batch-42.md) | 593 / 23438 | 8a2b4d3abc8e43bf47cd60cebdf9423ed1b258987e9baffb0a76602485462442 | 594467da3c0b98bba33d73ddf1b7764ea56a239a | Prior complete 1--230, 231--445 and 446--593 in this reviewer's full GR audit |
-| [GR42 complete review](review-geometric-parity-repair-response-batch-42.md) | 476 / 24434 | fca90cfbf80cdeb58eff4b1d54da4881844d3d31fce8778eef9c37a62ccc923b | 2e7d2a2e38226c62620bfa7634108cfe4a2a7d14 | This reviewer's own complete review, actually read back 1--240 and 241--476 before freeze |
+| [LP43 main](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-plaquette-parity-repair-batch-43.md) | 534 / 23554 | 57d8402a0365b3931d3228e3d036da92f77ce8b47768f659b052e51cf0eafb90 | e7786c692b8806e2cce86e69c9af38eea5cc8b20 | Prior complete 1--270 and 271--534 in this reviewer's full LP audit |
+| [LP43 complete review](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-local-plaquette-parity-repair-batch-43.md) | 380 / 20168 | d24d71f1bc8b6a9a5e49b461ce322531d7f3f22d8ccfa7932bc8d4375e58f2ad | 1bc5fb5b66f66ee7846964c4240447dea2b0ad34 | This reviewer's own complete review, finally read back all380 in one unclipped display before freeze |
+| [GR42 main](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md) | 593 / 23438 | 8a2b4d3abc8e43bf47cd60cebdf9423ed1b258987e9baffb0a76602485462442 | 594467da3c0b98bba33d73ddf1b7764ea56a239a | Prior complete 1--230, 231--445 and 446--593 in this reviewer's full GR audit |
+| [GR42 complete review](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-geometric-parity-repair-response-batch-42.md) | 476 / 24434 | fca90cfbf80cdeb58eff4b1d54da4881844d3d31fce8778eef9c37a62ccc923b | 2e7d2a2e38226c62620bfa7634108cfe4a2a7d14 | This reviewer's own complete review, actually read back 1--240 and 241--476 before freeze |
 
 The operative original query definition is SP3 at
-[immutable pin 63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
+[immutable pin 63a39a234d604e289221b6c7de66893e6e23f8b2](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md),
 whole-file blob **eb56daf5ed8006712e83bbf71421c4c724e27535**.
 This reviewer actually read the full677 during its VB44 audit:
 newly retrieved 281--474 and separately displayed exact cached

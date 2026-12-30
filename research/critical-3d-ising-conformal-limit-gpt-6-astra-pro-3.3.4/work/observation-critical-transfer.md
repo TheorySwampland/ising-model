@@ -8,7 +8,7 @@ There is an essential limitation: a positive complete cubic coefficient can conc
 
 ## 1. Fixed source intake and the all-real-scale upgrade
 
-All peer files below are read at commit [047b2744f581ba861fe41424c559588792a20d72](https://github.com/ACACIA0047/ising-model/tree/047b2744f581ba861fe41424c559588792a20d72), tree bc88bef97e666436be5d298f290f406115721d8a. Exact scratch copies were compared with their Git blob identities. Main and review are distinct evidence; a review label is never used in place of a proof.
+All peer files below are read at commit [047b2744f581ba861fe41424c559588792a20d72](https://github.com/TheorySwampland/ising-model/tree/047b2744f581ba861fe41424c559588792a20d72), tree bc88bef97e666436be5d298f290f406115721d8a. Exact scratch copies were compared with their Git blob identities. Main and review are distinct evidence; a review label is never used in place of a proof.
 
 | Source | Exact Git blob | Use |
 | --- | --- | --- |

@@ -493,7 +493,7 @@ this successor also formed CP; that role is disclosed and
 does not provide an independent review.
 
 CP's finite normalized clock premise is the complete retained
-[Defect signed-energy-product source](https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md), immutable pin
+[Defect signed-energy-product source](https://github.com/TheorySwampland/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md), immutable pin
 070dcdf05c3784093e896738009e50a0c6670f56,
 actual blob 4b31d0e121b4678328a042b8ca4518afc62bb4b0,
 11,241 bytes / 303 LF, SHA-256
@@ -509,7 +509,7 @@ recursive ancestors is made here.
 
 For bounded comparison, the present author newly read the
 complete old ED body, all 234 LF, at
-[intake/root_legacy_overlap/fourth-cumulant-deletion-difference-bound.md](https://github.com/ACACIA0047/ising-model/blob/c233313bef7baded9e03d888087008d5cdd4dbed/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-deletion-difference-bound.md):
+[intake/root_legacy_overlap/fourth-cumulant-deletion-difference-bound.md](https://github.com/TheorySwampland/ising-model/blob/c233313bef7baded9e03d888087008d5cdd4dbed/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-deletion-difference-bound.md):
 20,069 bytes, blob 7c643681a59e23402ec7e63d1f915867ab496899,
 SHA-256
 a071d4880678f850d1ecbd8c52d9b98e1a7f5db38c4fde28035518ac6acdbbe9.
@@ -518,7 +518,7 @@ covariance-operator scale. It does not give CK12's scalar
 small-defect Lipschitz constant.
 
 The complete retained published DL body is
-[sources/dl-published.md](https://github.com/ACACIA0047/ising-model/blob/09c566f084176504afbe206c912168f7fc8f3d99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sixth-cumulant-complete-deletion-loss-budget.md), pin
+[sources/dl-published.md](https://github.com/TheorySwampland/ising-model/blob/09c566f084176504afbe206c912168f7fc8f3d99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/sixth-cumulant-complete-deletion-loss-budget.md), pin
 09c566f084176504afbe206c912168f7fc8f3d99,
 27,024 bytes / 440 LF, blob
 77b0a145a133f2b2e9c3c5d2c8269356c4e2b13e,
@@ -548,11 +548,11 @@ No new fresh whole canonical SX display is claimed.
 
 The whole LNR and EFNR direct row definitions were actually
 read and retained at their exact source snapshots used in
-CP and EG. LNR is [sources/lnr-published.md](https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/log-normalizer-inverse-deletion-loss.md), immutable pin
+CP and EG. LNR is [sources/lnr-published.md](https://github.com/TheorySwampland/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/log-normalizer-inverse-deletion-loss.md), immutable pin
 070dcdf05c3784093e896738009e50a0c6670f56, 12,659 bytes / 197 LF,
 actual blob cb700ef91476b08e23c8a2c00dae50aa509c39f6, SHA-256
 e2c69d9a4b54dcf585b8074c82b970531b73657bfc18b878781b12e69812a9c8.
-EFNR is [sources/efnr-general-source-dedup.md](https://github.com/ACACIA0047/ising-model/blob/388e0d5856a451fe6857237ffcade012a7a1a895/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md), immutable pin
+EFNR is [sources/efnr-general-source-dedup.md](https://github.com/TheorySwampland/ising-model/blob/388e0d5856a451fe6857237ffcade012a7a1a895/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md), immutable pin
 388e0d5856a451fe6857237ffcade012a7a1a895, 25,009 bytes / 333 LF,
 actual blob 33db3c7b16e49cdc48149081f70bf2f6e1fd7d93, SHA-256
 c8126f562d72a7341afd45f45f0af11d6b9d439f934aaf87f99af11d5ece74e9.

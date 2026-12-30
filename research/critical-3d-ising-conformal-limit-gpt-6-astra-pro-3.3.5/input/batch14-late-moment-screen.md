@@ -17,8 +17,8 @@ PT 的显式有限误差界则仍有独立价值，不能把新参考的改进�
 
 | 对象 | 实际当前身份 | 本次直接读取 |
 |---|---|---|
-| [matched-reference-moment-budget.md](https://github.com/ACACIA0047/ising-model/blob/26ebc3e8e93ce3faa28c11520a2e28e4aba868c7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-moment-budget.md) | 18016 bytes，358 行，blob 669969ee848daa645285c6cedcfd8b4a15bc8824 | 1–210、211–480，合起来全文 |
-| [review-matched-reference-moment-budget.md](https://github.com/ACACIA0047/ising-model/blob/26ebc3e8e93ce3faa28c11520a2e28e4aba868c7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-matched-reference-moment-budget.md) | 18632 bytes，246 行，blob 998f2904d20fb1b23116507e0bdf6587854d4fda | 1–190、191–360，合起来全文 |
+| [matched-reference-moment-budget.md](https://github.com/TheorySwampland/ising-model/blob/26ebc3e8e93ce3faa28c11520a2e28e4aba868c7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-moment-budget.md) | 18016 bytes，358 行，blob 669969ee848daa645285c6cedcfd8b4a15bc8824 | 1–210、211–480，合起来全文 |
+| [review-matched-reference-moment-budget.md](https://github.com/TheorySwampland/ising-model/blob/26ebc3e8e93ce3faa28c11520a2e28e4aba868c7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-matched-reference-moment-budget.md) | 18632 bytes，246 行，blob 998f2904d20fb1b23116507e0bdf6587854d4fda | 1–190、191–360，合起来全文 |
 
 当前 MG 有后加采用导航，原独审批注绑定 356 行旧正文。
 独立在内存删除当前 MG 第 3–4 行的采用段及其空行，恰好重现

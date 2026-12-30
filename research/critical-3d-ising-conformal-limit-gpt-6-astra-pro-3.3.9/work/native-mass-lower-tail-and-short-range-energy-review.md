@@ -11,7 +11,7 @@
 | 对象 | Bytes / LF / CR | SHA-256 | Git blob |
 |---|---:|---|---|
 | [NMT 主稿](native-mass-lower-tail-and-short-range-energy.md) | 33,108 / 596 / 0 | bee4989b22bf99ce9a2e8d70d8e58438cd4ca3292246ade50f71adaf2029765a | 5ad7e458f64370f09736db1a2f332cbbea56b368 |
-| [作者 freeze](native-mass-lower-tail-and-short-range-energy-author-freeze.json) | 34,763 / 624 / 0 | 40a590997907e98a30e030a24d8c9852713bc0b753f9f017ac2b9e030e8d79c9 | 980aa4c9e9bf49132ab6d9caf9d53b36f62de467 |
+| [作者 freeze](../input/native-mass-lower-tail-and-short-range-energy-author-freeze.json) | 34,763 / 624 / 0 | 40a590997907e98a30e030a24d8c9852713bc0b753f9f017ac2b9e030e8d79c9 | 980aa4c9e9bf49132ab6d9caf9d53b36f62de467 |
 
 我是这一次 NMT 的指定非作者、非盲完整审者，未参与其新稿形成，没有在冻结前提供公式、证明步骤或修补。Parent 提供任务、exact identity 和需要核查的范围；作者 freeze 记载其 sole-new-proof 形成。本人同时是本 unit QTM/QFM 的数学作者，须明确披露这一既有角色；NMT 没有调用 QTM/QFM 作为数学前提。因此此票是对 NMT 新组合的非贡献者审查，不声称本人和整个仓库研究历史无关联。
 
@@ -28,14 +28,14 @@
 | ID / 缓存 | 精确 Git blob | 本人的阅读与采用范围 |
 |---|---|---|
 | [NSR 主稿](native-short-source-93a401/native-spatial-response.md) | 9c8cc1e49bb6b2d27d25e730c8225e567921865b | 本次完整 499 LF，按 1–180、181–350、351–499。采用 NSR6–7 的原容量上界，20–22 的 Gaussian/包含，29–30 的实际能量，以及 §6 的原 native pushforward passage。其他部分亦读完但不是 NMT 新前提。 |
-| [NSR 最终审票](native-short-source-93a401/batch20-native-spatial-review.md) | 613a684cac8687883b5c3f3e448aa4c054345a80 | 本次完整 420 LF，1–200、201–420。核对 R1/R2 历史、最终 499-LF 绑定及全部证明；不是新增 NSR 审票。 |
-| [NSR scope / 实际接收](native-short-source-93a401/review-batch20-scope.md) | ac070ae69b7efc55fb8e892d0681343621e1b0fc | 本次完整 100 LF。确认 native_route 作者、native_review 非贡献者审者、两项修订后实际全文接收与仅顶部状态变化的已有记录。 |
-| [CT](native-short-source-93a401/component-containment-and-reflected-hilbert-tails.md) | 2b6493be12992cd915ec327625fee959b443fab1 | 在本会话此前已完整 243 LF；本次再读 1–150，覆盖 CT1–9 全部证明、原 two-current 法及有限未归一化质量。只采用 CT3/4/9。没有新读 CT 独审、接收或全部 MMS/滑动 IR 祖先。 |
-| [NO](ne7-source-33001/native-offcritical-mass.md) | d8858772a223bf7af54f63be08e167327b2c9697 | 本次完整 267 LF。手工重建同温度式 (6)、有限源到均匀收缩、可求和导数与两个 supremum。其附加临界幂律部分只作先行范围核对。 |
-| [NO 旧审票](ne7-source-33001/native-offcritical-mass-review.md) | fd1ccc8d175ef38251d1a72f7e66e73c0ca21ba8 | 本次完整 153 LF。正文与旧票显示名均为 Lacia；不据此冒认本团队一次指定非作者角色，也没有声称发现或读取其另件作者接收。使用其明文计算并自行复核，不靠标签代证。 |
-| [有限 response scope](nmt-review-source-native-response-scope-review.md) | 10cb494297a353f959492e22c11b132fc10c4330 | 本次新增直接来源阅读，完整 124 LF；从 ref 33001d7c06465afb1673ad18b630f437c10499d0 的 unit-2/msg/native-response-scope-review.md 取得。核对 normalized current 表达、两桥方向、repeated marks 和有限源收缩；其三篇 space-time primary 祖先没有本次全文重审。 |
+| NSR 最终审票 | 613a684cac8687883b5c3f3e448aa4c054345a80 | 本次完整 420 LF，1–200、201–420。核对 R1/R2 历史、最终 499-LF 绑定及全部证明；不是新增 NSR 审票。 |
+| NSR scope / 实际接收 | ac070ae69b7efc55fb8e892d0681343621e1b0fc | 本次完整 100 LF。确认 native_route 作者、native_review 非贡献者审者、两项修订后实际全文接收与仅顶部状态变化的已有记录。 |
+| CT | 2b6493be12992cd915ec327625fee959b443fab1 | 在本会话此前已完整 243 LF；本次再读 1–150，覆盖 CT1–9 全部证明、原 two-current 法及有限未归一化质量。只采用 CT3/4/9。没有新读 CT 独审、接收或全部 MMS/滑动 IR 祖先。 |
+| NO | d8858772a223bf7af54f63be08e167327b2c9697 | 本次完整 267 LF。手工重建同温度式 (6)、有限源到均匀收缩、可求和导数与两个 supremum。其附加临界幂律部分只作先行范围核对。 |
+| NO 旧审票 | fd1ccc8d175ef38251d1a72f7e66e73c0ca21ba8 | 本次完整 153 LF。正文与旧票显示名均为 Lacia；不据此冒认本团队一次指定非作者角色，也没有声称发现或读取其另件作者接收。使用其明文计算并自行复核，不靠标签代证。 |
+| 有限 response scope | 10cb494297a353f959492e22c11b132fc10c4330 | 本次新增直接来源阅读，完整 124 LF；从 ref 33001d7c06465afb1673ad18b630f437c10499d0 的 unit-2/msg/native-response-scope-review.md 取得。核对 normalized current 表达、两桥方向、repeated marks 和有限源收缩；其三篇 space-time primary 祖先没有本次全文重审。 |
 | [NL](ne7-source-33001/native-component-laplace.md) | 5a655cef5f95786339d43bf84fb954cc78f46f44 | 本次完整 254 LF。完整重建 (3)/(5)/(8) 及其所有端点、零边、外域因子。未直接读 NL 独审/接收，不给它新增票。 |
-| [旧 NE 候选](peer-native-short-range-candidate-93a401.md) | 75d39f5daf4901c0fd90d7eeca48bb3f86bc4605 | 本次完整 245 LF。仅核精确 NE1、NE4、NE7 目标及已明示尺度差额；旧稿仍是未审候选，本票不闭合旧 NE 或将其猜测当已证输入。 |
+| [旧 NE 候选](../input/peer-native-short-range-candidate-93a401.md) | 75d39f5daf4901c0fd90d7eeca48bb3f86bc4605 | 本次完整 245 LF。仅核精确 NE1、NE4、NE7 目标及已明示尺度差额；旧稿仍是未审候选，本票不闭合旧 NE 或将其猜测当已证输入。 |
 
 NSR/CT 缓存来源 ref 为 93a401730c0d8262bf7eeeee05d8dd5cc145657a，其正文原数学 checkpoint 为 19160e9dede421565ba20ad4490b228bbfda5ea0。NO/NO-review 取固定 33001d7c06465afb1673ad18b630f437c10499d0；NL 为作者 ledger 明示的 19160e9d... exact blob。上述正文、审票、scope 和 NE 的本地身份本次均实际重算。
 

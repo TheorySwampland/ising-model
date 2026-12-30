@@ -123,7 +123,7 @@ Pre-handoff Section 5's peer 3.3.3 CQA/WMJ overlap reading is an explicitly boun
 
 **Final decision: PASS for the exact complete frozen v1 and pre-handoff in Section 1, with zero mathematical revision requests.** Only this new review was written. No future author acceptance, handoff append, root reception, commit or publication is asserted. The saved review's actual whole readback, identity and independent subsequent clock will be reported only after those actions have occurred.
 
-[cwc]: https://github.com/ACACIA0047/ising-model/blob/9a4e2c1e9d89a3194ba2450f6162b97d5cd85e26/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-wiring-cavity-bound.md
-[gr]: https://github.com/ACACIA0047/ising-model/blob/9a6b5c08e6a90e8144c29bc3f806f0af009c55d1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md
+[cwc]: https://github.com/TheorySwampland/ising-model/blob/9a4e2c1e9d89a3194ba2450f6162b97d5cd85e26/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-wiring-cavity-bound.md
+[gr]: https://github.com/TheorySwampland/ising-model/blob/9a6b5c08e6a90e8144c29bc3f806f0af009c55d1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md
 [leb]: https://sites.math.rutgers.edu/~lebowitz/PUBLIST/jll.pub_101.pdf
 [ads]: https://arxiv.org/html/1311.1937v3

@@ -11,7 +11,7 @@ The original non-Gaussian conformal scaling-limit problem remains OPEN.
 ## 1. Exact target, actual reading and independence
 
 The target is the frozen
-[PM main](../work/parity-cluster-matching-response-batch-36.md).
+[PM main](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md).
 
 | Target | LF | Bytes | SHA256 | Git blob |
 |---|---:|---:|---|---|
@@ -19,7 +19,7 @@ The target is the frozen
 | Author handoff formation | 245 | 14,220 | 558b394ce3d10aa0a411547c22056e0fd90362d31f583a1ba7eaa4085f4074e4 | 579a5bde7ea80a98f0ee24d9d197ec5d6a5afcb9 |
 
 Root actually read the entire main524 in one unclipped display,
-then the entire [formation245](formation-parity-cluster-matching-batch-36.md)
+then the entire [formation245](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-parity-cluster-matching-batch-36.md)
 in one unclipped display. Root reconstructed the full proof, including
 the finite transport, all zero-mass odd clusters, limiting vacuum
 marginal, genuine deleted-graph sampling and far-source statement.

@@ -21,7 +21,7 @@ A recursive unit 3.3.3 tree attempt did not yield a usable parsed result. A subs
 
 ## 2. Unit 3.3.3: a fixed original corridor pays moment hypotheses
 
-The [CMU report at this pin](https://github.com/ACACIA0047/ising-model/blob/b5563638a48766eb24c75e49b4c4d7318aa44381/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-fixed-corridor-moments-and-whole-pool-coefficient-2026-10-12.md), also retained [verbatim](sources/peer3-cmu-report.md), reports complete acceptance of a 280-LF, 27-formula candidate with one complete nonauthor review and actual author reception. These are that report's attributed historical facts, not a new root review vote.
+The [CMU report at this pin](https://github.com/TheorySwampland/ising-model/blob/b5563638a48766eb24c75e49b4c4d7318aa44381/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-fixed-corridor-moments-and-whole-pool-coefficient-2026-10-12.md), also retained [verbatim](sources/peer3-cmu-report.md), reports complete acceptance of a 280-LF, 27-formula candidate with one complete nonauthor review and actual author reception. These are that report's attributed historical facts, not a new root review vote.
 
 Its mathematical scope preserves the same fixed IRM corridor, both original ordered priors, complete integers, physical coloring kernel, completed pool, and original likelihood ξ with Eξ=3−2δ≤3. It reports all separately fixed finite moments of the scaled root/pool mass, and likelihood moments of orders strictly between one and two, on that one corridor. D is fixed; the report does not intersect unrelated scale families or take the likelihood second-moment endpoint.
 
@@ -33,7 +33,7 @@ Research consequence: before developing further whole-pool arguments, read the c
 
 ## 3. Unit 3.3.7: conditional source intensities and an independent comparator
 
-The [batch 022 report](https://github.com/ACACIA0047/ising-model/blob/b5563638a48766eb24c75e49b4c4d7318aa44381/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-022.md), retained [verbatim](sources/peer7-batch022-report.md), reports two separate whole reviewed and accepted manuscripts. It keeps their development and review roles distinct and gives root zero independent votes.
+The [batch 022 report](https://github.com/TheorySwampland/ising-model/blob/b5563638a48766eb24c75e49b4c4d7318aa44381/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-022.md), retained [verbatim](sources/peer7-batch022-report.md), reports two separate whole reviewed and accepted manuscripts. It keeps their development and review roles distinct and gives root zero independent votes.
 
 MSIL assumes the still-unproved H2 fixed-normalization original bulk Riesz covariance limit. Under that hypothesis it identifies the first two limiting Borel intensity measures of a singly q-source-marked probability measure. It reports non-determinism of that marked measure, absence of atoms, finite expected s-energy for s<3−2Δ, divergent expected energy at and above that threshold, and the corresponding lower support-dimension bound. It does not turn divergent expectation into almost-sure divergence, identify a unique marked law, or deduce non-Gaussianity of the spin field.
 
@@ -43,7 +43,7 @@ These are useful conditional geometry results and law-identification boundaries.
 
 ## 4. Unit 3.3.8: a necessary window for a matching certificate
 
-The [batch 38 report](https://github.com/ACACIA0047/ising-model/blob/b5563638a48766eb24c75e49b4c4d7318aa44381/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-38.md), retained [verbatim](sources/peer8-batch38-report.md), reports PW1–22 with one complete independent review and actual author acceptance. The underlying law keeps the original proper history and its actual vacuum parity-label marginal, followed by the explicitly fresh deleted-graph FK law. It does not use a wired quotient with uncharged degree/coupling constants.
+The [batch 38 report](https://github.com/TheorySwampland/ising-model/blob/b5563638a48766eb24c75e49b4c4d7318aa44381/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/output/batch-38.md), retained [verbatim](sources/peer8-batch38-report.md), reports PW1–22 with one complete independent review and actual author acceptance. The underlying law keeps the original proper history and its actual vacuum parity-label marginal, followed by the explicitly fresh deleted-graph FK law. It does not use a wired quotient with uncharged degree/coupling constants.
 
 For the fresh mean of the complete odd-cluster matching cost, the report combines an existing linear-in-mark-count bound with a reciprocal-count bound from actual closed-star conditional probabilities. Zero-mass odd clusters remain in the matching. The resulting bound applies to the fresh conditional **mean**, not uniformly to each FK configuration.
 

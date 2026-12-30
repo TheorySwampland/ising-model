@@ -23,10 +23,10 @@
 
 | 核心文件 | Bytes / LF | Git blob |
 |---|---:|---|
-| [US](https://github.com/ACACIA0047/ising-model/blob/eaa097c55dd58a7e816dc00b03f20746e1cd0bad/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/uniform-strength-binder-characterization.md) | 7101 / 119 | 279fcbcc2cec65ca7370cda9f2b8e26e1876ffbd |
-| [US review](https://github.com/ACACIA0047/ising-model/blob/eaa097c55dd58a7e816dc00b03f20746e1cd0bad/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-uniform-strength-binder-characterization.md) | 13434 / 140 | aeecdb68003131abeae13bdbb63064bfd8b67b61 |
-| [Native PC](https://github.com/ACACIA0047/ising-model/blob/eaa097c55dd58a7e816dc00b03f20746e1cd0bad/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-capacity-progress.md) | 29024 / 472 | 84a716901fed75343f73772d5a6297ea49f769b0 |
-| [Native PC review](https://github.com/ACACIA0047/ising-model/blob/eaa097c55dd58a7e816dc00b03f20746e1cd0bad/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-native-capacity-progress.md) | 14552 / 143 | 604dddbf90598adc924a10432563b40395985c37 |
+| [US](https://github.com/TheorySwampland/ising-model/blob/eaa097c55dd58a7e816dc00b03f20746e1cd0bad/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/uniform-strength-binder-characterization.md) | 7101 / 119 | 279fcbcc2cec65ca7370cda9f2b8e26e1876ffbd |
+| [US review](https://github.com/TheorySwampland/ising-model/blob/eaa097c55dd58a7e816dc00b03f20746e1cd0bad/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-uniform-strength-binder-characterization.md) | 13434 / 140 | aeecdb68003131abeae13bdbb63064bfd8b67b61 |
+| [Native PC](https://github.com/TheorySwampland/ising-model/blob/eaa097c55dd58a7e816dc00b03f20746e1cd0bad/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/native-capacity-progress.md) | 29024 / 472 | 84a716901fed75343f73772d5a6297ea49f769b0 |
+| [Native PC review](https://github.com/TheorySwampland/ising-model/blob/eaa097c55dd58a7e816dc00b03f20746e1cd0bad/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-native-capacity-progress.md) | 14552 / 143 | 604dddbf90598adc924a10432563b40395985c37 |
 
 作者头部“pending review”是被原样保存的历史字节；本次同时全文读取已发表的专门审稿和整合记录，不据一个旧头部忽略后续真实审查。
 
@@ -52,7 +52,7 @@ A_E=\frac{P_E-Q_{1,E}}{\alpha^3V}.
 
 ## 3. MF：变量增强精度确实控制了完整高次尾
 
-[MF](https://github.com/ACACIA0047/ising-model/blob/eaa097c55dd58a7e816dc00b03f20746e1cd0bad/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/matched-cubic-complete-response.md) 与其 256 LF 专门审稿已完整读取。我的独立重建未发现新的必修步骤；所需 MG / MP、SB、DSS 等旧输入仍保持其来源地位。
+[MF](https://github.com/TheorySwampland/ising-model/blob/eaa097c55dd58a7e816dc00b03f20746e1cd0bad/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/matched-cubic-complete-response.md) 与其 256 LF 专门审稿已完整读取。我的独立重建未发现新的必修步骤；所需 MG / MP、SB、DSS 等旧输入仍保持其来源地位。
 
 其有限 matched 记号为
 \[
@@ -121,7 +121,7 @@ T_{ijk}=\kappa_4(X-b\cdot u,(C^{-1/2}u)_i,
 
 ## 4. GB：完整线性减除后的同源下界
 
-[GB](https://github.com/ACACIA0047/ising-model/blob/eaa097c55dd58a7e816dc00b03f20746e1cd0bad/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-binder-gain-sandwich.md) 311 LF、专门审稿 142 LF 已完整读取和重建。有限 positive source / 完整观察支撑下，令
+[GB](https://github.com/TheorySwampland/ising-model/blob/eaa097c55dd58a7e816dc00b03f20746e1cd0bad/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/gaussian-binder-gain-sandwich.md) 311 LF、专门审稿 142 LF 已完整读取和重建。有限 positive source / 完整观察支撑下，令
 \[
 v=(I+SG)^{-1}w,\qquad b=\sqrt S\,Gv.
 \]

@@ -4,7 +4,7 @@ Ising **3.3.8**, batch **15**, 2026-10-12. Author: **/root/audit_response**. Thi
 
 ## 1. The actual target and the prior overlap
 
-At pinned remote main `e2b23524f92a8807ac1993f75d6ca8f174e81fa8`, the complete text of 3.3.5's [CI v3](https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/complete-record-initial-curvature-v3.md) was read. Its target is the original complete observation
+At pinned remote main `e2b23524f92a8807ac1993f75d6ca8f174e81fa8`, the complete text of 3.3.5's [CI v3](https://github.com/TheorySwampland/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/complete-record-initial-curvature-v3.md) was read. Its target is the original complete observation
 
 \[
 h_i(t)=tq_i\sigma_i+\sqrt{q_i}B_i(t),\quad
@@ -20,16 +20,16 @@ With \(T_0=E_R(0)=6V_RJ_3(R)\), CI identifies the classical initial derivatives 
 W_R=\sum_iw_R(i),\quad S_R=\sum_iq_i.
 \]
 
-The factor has not been paid uniformly relative to \(T_0(R)\). The complete [zero-field sixth/curvature proof](https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/zero-field-sixth-and-energy-curvature.md) was also read. Its finite zero-field input is genuinely about ferromagnetic **pair** interactions, not only the scalar law of the source. The model, alternating sign, and Theorem 1 of [Camia–Jiang–Newman v2](https://arxiv.org/html/2207.12247v2), equations (4), (6), and (7), were checked directly; the complete paper proof was not newly audited.
+The factor has not been paid uniformly relative to \(T_0(R)\). The complete [zero-field sixth/curvature proof](https://github.com/TheorySwampland/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/zero-field-sixth-and-energy-curvature.md) was also read. Its finite zero-field input is genuinely about ferromagnetic **pair** interactions, not only the scalar law of the source. The model, alternating sign, and Theorem 1 of [Camia–Jiang–Newman v2](https://arxiv.org/html/2207.12247v2), equations (4), (6), and (7), were checked directly; the complete paper proof was not newly audited.
 
-Two apparently promising shortcuts are already treated by the peer unit. The complete [CV proof](https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cubic-variance-cancellation.md) was read: its covariance-normal-ordered cubic and exact best linear projection already give
+Two apparently promising shortcuts are already treated by the peer unit. The complete [CV proof](https://github.com/TheorySwampland/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cubic-variance-cancellation.md) was read: its covariance-normal-ordered cubic and exact best linear projection already give
 
 \[
 \frac{P_G(R,t)-P_{\rm lin}(R,t)}{t^3V_R}
 \ge\frac{(1-t)^2}{(1+t)^3+2t^3}J_3(R),\qquad 0<t<1.
 \]
 
-The missing direction is an upper bound for the entire posterior residual. The complete [SB proof](https://github.com/ACACIA0047/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-observation-spectral-budget.md) was read: SB13 already disproves a homogeneous pointwise generator inequality at a zero of the one-spin fourth cumulant, while its averaged energy decreases. Neither fact is a new result of this note.
+The missing direction is an upper bound for the entire posterior residual. The complete [SB proof](https://github.com/TheorySwampland/ising-model/blob/e2b23524f92a8807ac1993f75d6ca8f174e81fa8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/single-observation-spectral-budget.md) was read: SB13 already disproves a homogeneous pointwise generator inequality at a zero of the one-spin fourth cumulant, while its averaged energy decreases. Neither fact is a new result of this note.
 
 ## 2. An exact eight-spin auxiliary law
 
@@ -68,7 +68,8 @@ T_0=\|\kappa_{4,0}(X,s,s,s)\|_{\rm HS}^2=0,
 Summing RC1 over \(\sigma_0\) shows that the seven observed spins are exactly independent fair spins. Their actual Gaussian observations may be written
 
 \[
-h_i(t)=t\sigma_i+\sqrt t\,Z_i,\qquad Z_i\ {m iid}\ N(0,1),
+h_i(t)=t\sigma_i+\sqrt t\,Z_i,\qquad Z_i\ {
+m iid}\ N(0,1),
 \]
 
 so the seven marginal fields are independent and identically distributed. Conditional on the seven spins, \(E[X\mid\sigma_1,\ldots,\sigma_7]=r\prod_{i=1}^7\sigma_i\). The observed spins' posterior stays a product, giving the exact, correctly normalized source posterior mean

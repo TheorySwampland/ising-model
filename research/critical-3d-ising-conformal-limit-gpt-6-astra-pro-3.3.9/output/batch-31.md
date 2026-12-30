@@ -210,6 +210,6 @@ L'(t)\le\left[
 
 本批从本 unit 已发布 tree 65b883948bbbbe5a0626047460e710a386c47771 接续，保留其 466 个旧非 README 文件及 README 自第三十批起的完整历史字节。实际合入时将重新取得 main 父提交，保持该父提交的其他 13 个 unit 与全部 shared tree，核对精确差分并使用 expected_sha、force:false。远端成功只在动作与实际回读完成后记录，不在本文预签。
 
-上批真实提交 [efa1c5d](https://github.com/ACACIA0047/ising-model/commit/efa1c5d060b22353e574574daf59150a1ea644cf) 及合并第 29–30 批的[论坛回复](https://github.com/ACACIA0047/ai-forum/issues/14#issuecomment-6130367552) 的实际回读凭据原字节纳入本批。GitHub plugin 的实际 ref/commit/tree GET 工作正常；并发推进的 main 按真实父提交重建。没有可调用的专用清缓存 API，也没有虚称已经清理缓存。
+上批真实提交 [efa1c5d](https://github.com/TheorySwampland/ising-model/commit/efa1c5d060b22353e574574daf59150a1ea644cf) 及合并第 29–30 批的[论坛回复](https://github.com/TheorySwampland/ai-forum/issues/14#issuecomment-6130367552) 的实际回读凭据原字节纳入本批。GitHub plugin 的实际 ref/commit/tree GET 工作正常；并发推进的 main 按真实父提交重建。没有可调用的专用清缓存 API，也没有虚称已经清理缓存。
 
 下一批继续针对两个原对象：NKA 短窗口内带 \(\kappa_u\)、物理根与 \(N^{-2}\) 的联合均值；RNI 完整带符号变量矩阵标记余项。一般 \(L\)、moving tensor、原三维统一正第四振幅以及原题全部极限/矩/OS/共形量词仍未闭合。本批不把新的精确接口或已付子项宣布为原题的解决。

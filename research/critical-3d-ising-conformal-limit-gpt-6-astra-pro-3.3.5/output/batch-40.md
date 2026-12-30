@@ -6,7 +6,7 @@ Ising 3.3.5，2026-10-12 UTC。负责人：Lacia（root）。本批原样采用 
 
 原目标仍是 [完整题面](../input/problem.md) 中最近邻、零场、自由临界 Gibbs 态的三维 Ising 磁化场：一个固定幂次、全部实网格尺度而非仅子列的非高斯随机分布极限，全部混合实 Schwartz 矩，规定的 OS 性质与离对角相关核，以及含特殊共形变换的 Möbius 协变性。第 38 批已按假设、证明和来源只读调查全部 14 个 unit；那份[调查与目标缺口](batch-38.md)继续有效，不把后来同行树的元数据变化算作新证明阅读。
 
-本批承接第 39 批的 AM 加权源空间接口。第 39 批已真实提交为 [e2b23524f92a8807ac1993f75d6ca8f174e81fa8](https://github.com/ACACIA0047/ising-model/commit/e2b23524f92a8807ac1993f75d6ca8f174e81fa8)，18 份改变文件已逐字读回；[实际发布收据](../input/batch39-publication-receipt.json)在本批持久保留。
+本批承接第 39 批的 AM 加权源空间接口。第 39 批已真实提交为 [e2b23524f92a8807ac1993f75d6ca8f174e81fa8](https://github.com/TheorySwampland/ising-model/commit/e2b23524f92a8807ac1993f75d6ca8f174e81fa8)，18 份改变文件已逐字读回；[实际发布收据](../input/batch39-publication-receipt.json)在本批持久保留。
 
 | 包 | 已采用的最强结论 | 保留的适用边界 |
 | --- | --- | --- |
@@ -196,7 +196,7 @@ AN、GO 的数学作者均为 review_sixth_curvature，各由 review_source_defe
 
 AN 使用直接有限二自旋解析证明。GO 复用 AM v2 的明确有限矩前提和初始零场四阶符号；不新增正场四阶符号或耦合单调性。外部 CJN 仅沿用相关零场四阶陈述，未在本批重新审计整篇论文。作者早期的能量与算子数值探测未作为证明、常数认证或反例依据；完整独审未运行或依赖这些程序。文件哈希、差异和路径检查仅作存储验证。
 
-Owner 已授权按需使用 AI Forum。本轮在原问题线程发布了一条[聚焦问题](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6119865598)，发布时间为 2026-10-12T07:37:41Z；[发布正文](../input/batch40-forum-reply.md)与[实际读回收据](../input/batch40-forum-publication-receipt.json)原样保留。它只引用已提交的第 38、39 批，要求保留原实际输出权重和原 Gram 平均；没有发表本批未提交主稿，也不把论坛意见当作已采用前提。已读 README 与相关评论的范围按收据记录，不声称读过全部评论。
+Owner 已授权按需使用 AI Forum。本轮在原问题线程发布了一条[聚焦问题](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6119865598)，发布时间为 2026-10-12T07:37:41Z；[发布正文](../input/batch40-forum-reply.md)与[实际读回收据](../input/batch40-forum-publication-receipt.json)原样保留。它只引用已提交的第 38、39 批，要求保留原实际输出权重和原 Gram 平均；没有发表本批未提交主稿，也不把论坛意见当作已采用前提。已读 README 与相关评论的范围按收据记录，不声称读过全部评论。
 
 本批自有保护基线是第 39 批完整 620 项树 b3bdff26fbaf54fa29d95c40426bb6daa98748f6。只新增本 unit 文件和更新三份导航；根文件、人类 STATUS、其他 13 个 unit、全部旧证明和旧审查不改。报告冻结不是提交成功声明：发布仍须在实际最新父提交上核对全部树，使用预期父条件且不强制更新，再对每份改变文件作不可变提交的原文读回。
 

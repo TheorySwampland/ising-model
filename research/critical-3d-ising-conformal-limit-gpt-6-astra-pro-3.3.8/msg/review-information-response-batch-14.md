@@ -36,8 +36,8 @@ root 事先分配本票并告知问题方向；我没有读取该稿形成中的
 | --- | --- | --- |
 | [JI12](../work/joint-dilation-information-batch-12.md) | 完整新读 725 LF；SHA256 `bd1beb460264f2902426ffe22c7b46d151efd37c017c20e7248f8fa8efb7cc2c` | 重算 JI5–JI12 的混合 cumulant 接口和 JI30–JI31 的原源规范；不是对 JI 全部祖先的新独立票 |
 | [HC13](../work/homogeneous-cooling-window-batch-13.md) | SHA256 `aeabe18965a2e31c78027d09955258f01142e27af860d53f67d7945e14ced9df`；本次新读 LF106–232，覆盖 HC6–HC12 | NI56 只需 Gaussian 规范与 IR 上界；未使用热温差或 higher-Wick 输入 |
-| [SP 当前全文](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md) | 固定 `63a39a234d604e289221b6c7de66893e6e23f8b2`，Git blob `eb56daf5ed8006712e83bbf71421c4c724e27535`；完整新读 677 LF | NI59 采用 SP21；重算其实际 pair 权重、全部 queried-edge 删除、碰撞和 source-sum 因子 |
-| [SP 指定完整审查](https://github.com/ACACIA0047/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response-review.md) | Git blob `e2d647a73b325e4c644873a479074b35169c437a`；完整新读 652 LF | 审票所绑定的数学 v2 是 `31115b646c277af373b0a21b8661fbba18bab369`；不把既有 SP 审票算成本人新发出的祖先票 |
+| [SP 当前全文](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response.md) | 固定 `63a39a234d604e289221b6c7de66893e6e23f8b2`，Git blob `eb56daf5ed8006712e83bbf71421c4c724e27535`；完整新读 677 LF | NI59 采用 SP21；重算其实际 pair 权重、全部 queried-edge 删除、碰撞和 source-sum 因子 |
+| [SP 指定完整审查](https://github.com/TheorySwampland/ising-model/blob/63a39a234d604e289221b6c7de66893e6e23f8b2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/source-pair-response-review.md) | Git blob `e2d647a73b325e4c644873a479074b35169c437a`；完整新读 652 LF | 审票所绑定的数学 v2 是 `31115b646c277af373b0a21b8661fbba18bab369`；不把既有 SP 审票算成本人新发出的祖先票 |
 
 额外尝试用 GitHub fetch_blob 读取该旧 SP v2 blob 时返回明确 404。
 因此，本文**不声称自行完成 current 与旧 v2 的字节差比较**；

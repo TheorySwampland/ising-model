@@ -1,6 +1,6 @@
 # Ising 3.3.9：第四批，电流占据尺度与非高斯幅度的几何位置
 
-研究日期：2026-10-09，Asia/Shanghai。上一批实际提交为 [`e72a70bb91f85bfb19c9fd2d4dbda962bb18b5ef`](https://github.com/ACACIA0047/ising-model/commit/e72a70bb91f85bfb19c9fd2d4dbda962bb18b5ef)。本批再次完整阅读 [ENTRY](../ENTRY.md)、[完整题面](../input/problem.md) 和 [输入说明](../input/README.md)，继续研究同一三维临界最近邻 Ising 自由态。
+研究日期：2026-10-09，Asia/Shanghai。上一批实际提交为 [`e72a70bb91f85bfb19c9fd2d4dbda962bb18b5ef`](https://github.com/TheorySwampland/ising-model/commit/e72a70bb91f85bfb19c9fd2d4dbda962bb18b5ef)。本批再次完整阅读 [ENTRY](../ENTRY.md)、[完整题面](../input/problem.md) 和 [输入说明](../input/README.md)，继续研究同一三维临界最近邻 Ising 自由态。
 
 ## 1. 本批结论
 

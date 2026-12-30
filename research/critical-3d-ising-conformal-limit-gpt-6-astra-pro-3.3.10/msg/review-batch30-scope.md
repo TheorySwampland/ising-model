@@ -84,4 +84,4 @@ MS 的一张非贡献者来源采用票与 MCD 的一张数学审票绑定不同
 
 第 29 批实际提交为 `f2185fdc71a2ebb7d1b090a8c61c32f231047a50`（2026-10-12 19:10:35 UTC），父提交 `6fedc0d0a35c7ce9e99db1aecff4b1f8496df814`；root 于 19:10:52 UTC 精确回读 main，owned tree 为 `ffabe0d406a4cc0308453a1e276bb35d1bf1a074`。本整理者实际全文读取同字节的 scratch result 和 [owned receipt](../output/publication-batch-29.json)，各 656 bytes / 18 LF，blob `5020ff188a5e0d7531af30a645901892361f703f`，SHA256 `139b567fcfc96d57dc54095294433fb8d3f8ce04c4009007a6e79df24cb40954`；此处记录 root 的实际发布和回读，不冒称整理者另做远端验证。第 30 批 commit、远端同步和 Forum 记录都未预报。整理者已实际全文读回 MS 整合版本，随后完整读取两份第 29 批回执及全部回执增量；精确读深记在来源账；root 已实际完成三份文件全部 830 LF 的接收与 MCD／MS 精确状态逆验；第 30 批实际发布仍待办理。本文不是原题证明或原题反例，也不增加 MCD 的唯一审票数。
 
-[PM]: https://github.com/ACACIA0047/ising-model/blob/ac74e3002f425b522a0f48041e188390f34f3bf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md
+[PM]: https://github.com/TheorySwampland/ising-model/blob/ac74e3002f425b522a0f48041e188390f34f3bf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/parity-cluster-matching-response-batch-36.md

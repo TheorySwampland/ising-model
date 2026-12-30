@@ -4,7 +4,7 @@
 
 ## 1. 已发表基线与本轮两次核对
 
-第25批[研究提交 a001459](https://github.com/ACACIA0047/ising-model/commit/a001459d35231f05e4138666ceb04658f157270c)的24个改变正文、共852619字节已完整回读，与本地原串、Git blob 和 SHA-256 全同。[收据 eeee42e](https://github.com/ACACIA0047/ising-model/commit/eeee42eaeeb8cd0bc3866a55b51aa04ee4d1dc76)的58356字节也已完整回读；其实际父提交是并发后的9f82b1f85c40bbdb83d7dada9b50c45f6144fde2，所有旧6727叶保留。收据 tree 为c9c2825dbce72858586f901858cd5b2c6588a252，共6728叶，本 unit 485叶。[原收据](../output/publication-batch25.json)中的准备父 a001459 是历史准备状态，不与上述实际父混同。
+第25批[研究提交 a001459](https://github.com/TheorySwampland/ising-model/commit/a001459d35231f05e4138666ceb04658f157270c)的24个改变正文、共852619字节已完整回读，与本地原串、Git blob 和 SHA-256 全同。[收据 eeee42e](https://github.com/TheorySwampland/ising-model/commit/eeee42eaeeb8cd0bc3866a55b51aa04ee4d1dc76)的58356字节也已完整回读；其实际父提交是并发后的9f82b1f85c40bbdb83d7dada9b50c45f6144fde2，所有旧6727叶保留。收据 tree 为c9c2825dbce72858586f901858cd5b2c6588a252，共6728叶，本 unit 485叶。[原收据](../output/publication-batch25.json)中的准备父 a001459 是历史准备状态，不与上述实际父混同。
 
 本批起始只读 main 为 `3ead7f4c655e240d01ef94aed1f01f8525aef24a`，tree `fa02dda9fdd16960c3e7cb38fdae1b005dc29635`，6729个非目录叶、非截断。本 unit 全485叶的 mode/type/blob 与第25批收据完全一致；唯一新增路径是 peer337 的发表记录。
 

@@ -6,7 +6,7 @@ This note proves the previously missing uniform growing-source capture estimate 
 
 The current-to-FK sprinkling lemma is standard, not a new representation claimed here. Its version with sources appears explicitly before the proof of Lemma 21 in Duminil-Copin–Garban–Tassion, *Long-Range Order for Critical Book-Ising and Book-Percolation*, and the sourceless construction is due to Lupu–Werner. It is proved below to fix every normalization. The combination with replica overlap and original-source averaging is also derived rather than inferred from an analogy. No literature-wide priority claim is made.
 
-[Source record](../input/sources/current-colored-variance-capture.json) | [Proof self-review](review-current-colored-capture.md) | [Exact finite checker](../checks/check_current_colored_capture.py) | [Report](../output/current-colored-capture-checks.json)
+[Source record](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/current-colored-variance-capture.json) | [Proof self-review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-current-colored-capture.md) | [Exact finite checker](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/check_current_colored_capture.py) | [Report](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/current-colored-capture-checks.json)
 
 ## 1. Finite model, geometry, and the actual capture budget
 
@@ -189,7 +189,7 @@ For an independent random query graph, one may condition on the graph and averag
 
 Use the prescribed zero-field infinite-volume free critical Ising state on Z^3. Draw two independent spin replicas in that state and conditional independent bonds by (2) on every lattice edge. This directly defines its actual infinite colored geometry without an assertion about all Gibbs states on random doubled domains.
 
-Let Lambda_N={x:|x|_infinity<=N}, D_R={x:|x|_infinity<R}, with integers R>=2N>=2. Let w>=0 be nonzero with support in Lambda_N, and let v=E_mu M_w^2. Define Q_R from the actual bonds with both endpoints in D_R. The [native localization theorem](native-component-finite-volume-localization.md), equations (17)–(21), proves
+Let Lambda_N={x:|x|_infinity<=N}, D_R={x:|x|_infinity<R}, with integers R>=2N>=2. Let w>=0 be nonzero with support in Lambda_N, and let v=E_mu M_w^2. Define Q_R from the actual bonds with both endpoints in D_R. The native localization theorem, equations (17)–(21), proves
 
 \[
  e_{N,R}(w):=Q_w(C_{\eta_1}(a)\not\subset D_R)
@@ -261,7 +261,7 @@ For clarity, this inherited bound is a finite coloring calculation: conditional 
 
 uniformly in N and w. These endpoints are exact expectations, not confidence intervals from one sample. A fixed positive lower bound on U larger than the displayed error would prove a positive fourth defect. No such independent lower bound is established here.
 
-The [fragment transport theorem](fragment-field-transport.md), reconstructed there from source-biased inheritance, now applies without an unproved capture hypothesis. Give the observed fragments independent new fair sigma signs and put tauhat=q sigmahat on each fragment. For each h with |h_x|<=w_x, one common coupling satisfies
+The [fragment transport theorem](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fragment-field-transport.md), reconstructed there from source-biased inheritance, now applies without an unproved capture hypothesis. Give the observed fragments independent new fair sigma signs and put tauhat=q sigmahat on each fragment. For each h with |h_x|<=w_x, one common coupling satisfies
 
 \[
  E\left|\frac{M_h(\sigma)-M_h(\widehat\sigma)}{\sqrt v}\right|^2

@@ -85,7 +85,7 @@ The VPR natural-plane manuscript was already frozen before this root's new OP re
 
 OP's cubic identity suggests checking the actual naturally scaled third-response tensor and its repeated-label diagonal terms directly. That is a subsequent research direction at this intake, not an adopted new natural-plane theorem. The fixed original full non-Gaussian conformal scaling-limit problem remains open.
 
-[OP]: https://github.com/ACACIA0047/ising-model/blob/300c4364e98e4692ca8b12dc3c5463bdd2980fa1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bounded-precision-occupation-spectral-mixtures.md
-[OPR]: https://github.com/ACACIA0047/ising-model/blob/300c4364e98e4692ca8b12dc3c5463bdd2980fa1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-bounded-precision-occupation-spectral-mixtures.md
-[RES]: https://github.com/ACACIA0047/ising-model/blob/300c4364e98e4692ca8b12dc3c5463bdd2980fa1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch68-resumption.md
-[FPI]: https://github.com/ACACIA0047/ising-model/blob/300c4364e98e4692ca8b12dc3c5463bdd2980fa1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch68-late-peer-fp-intake.json
+[OP]: https://github.com/TheorySwampland/ising-model/blob/300c4364e98e4692ca8b12dc3c5463bdd2980fa1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/bounded-precision-occupation-spectral-mixtures.md
+[OPR]: https://github.com/TheorySwampland/ising-model/blob/300c4364e98e4692ca8b12dc3c5463bdd2980fa1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-bounded-precision-occupation-spectral-mixtures.md
+[RES]: https://github.com/TheorySwampland/ising-model/blob/300c4364e98e4692ca8b12dc3c5463bdd2980fa1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch68-resumption.md
+[FPI]: https://github.com/TheorySwampland/ising-model/blob/300c4364e98e4692ca8b12dc3c5463bdd2980fa1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch68-late-peer-fp-intake.json

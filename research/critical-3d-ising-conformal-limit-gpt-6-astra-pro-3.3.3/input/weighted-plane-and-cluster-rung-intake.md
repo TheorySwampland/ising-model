@@ -12,7 +12,7 @@ For the comparison target, only the retained exact LT author source at LF 7–96
 
 ## Whole-plane transport: law, cost, and limits
 
-The [weighted transport manuscript](https://github.com/ACACIA0047/ising-model/blob/710d79ed85f41d0b3c3fd706532c90ae9441b417/research/critical-3d-ising-conformal-limit-defect/work/weighted-whole-plane-transport.md) uses the actual canonical **signed straight-twist** Gibbs states. Folding through y=1/2 gives two open layers with within-layer coupling β_c and boundary rungs +β_c for x≤0 and −β_c for x≥1. Only the selected row changes:
+The [weighted transport manuscript](https://github.com/TheorySwampland/ising-model/blob/710d79ed85f41d0b3c3fd706532c90ae9441b417/research/critical-3d-ising-conformal-limit-defect/work/weighted-whole-plane-transport.md) uses the actual canonical **signed straight-twist** Gibbs states. Folding through y=1/2 gives two open layers with within-layer coupling β_c and boundary rungs +β_c for x≤0 and −β_c for x≥1. Only the selected row changes:
 \[
 h^{\mathbf t}_{0,1,z}=-\beta_c+2\beta_c t_z,\qquad 0\le t_z\le1.
 \]
@@ -57,7 +57,7 @@ The bound supplies neither finite unweighted total disagreement nor absolute con
 
 ## Rung compensation: exact normalization and original source averaging
 
-The [cluster-rung manuscript](https://github.com/ACACIA0047/ising-model/blob/710d79ed85f41d0b3c3fd706532c90ae9441b417/research/critical-3d-ising-conformal-limit-defect/work/cluster-rung-compensation.md) begins on any finite free zero-field ferromagnetic graph D. For two independent original replicas put \(\eta_v=1_{\{\sigma_v=\tau_v\}}\), \(W_B=e^{-2\sum_vB_v\eta_v}\), and \(\Xi_B=\mathbb E_DW_B\), with arbitrary finite nonnegative rungs B. Tilting by the exact \(W_B/\Xi_B\) and flipping the second replica gives the ferromagnetic duplex. Its same-layer plus cross-layer two-point sum is H_B.
+The [cluster-rung manuscript](https://github.com/TheorySwampland/ising-model/blob/710d79ed85f41d0b3c3fd706532c90ae9441b417/research/critical-3d-ising-conformal-limit-defect/work/cluster-rung-compensation.md) begins on any finite free zero-field ferromagnetic graph D. For two independent original replicas put \(\eta_v=1_{\{\sigma_v=\tau_v\}}\), \(W_B=e^{-2\sum_vB_v\eta_v}\), and \(\Xi_B=\mathbb E_DW_B\), with arbitrary finite nonnegative rungs B. Tilting by the exact \(W_B/\Xi_B\) and flipping the second replica gives the ferromagnetic duplex. Its same-layer plus cross-layer two-point sum is H_B.
 
 The original minus-connection representation is
 \[

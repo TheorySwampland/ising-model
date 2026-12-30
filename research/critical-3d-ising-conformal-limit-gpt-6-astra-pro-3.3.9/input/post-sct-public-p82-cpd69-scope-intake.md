@@ -8,18 +8,18 @@ This intake follows the formal SCT-author-v1 freeze and the parent's subsequent 
 
 P82 is read at fixed main 790b6c51228d58ef9d1abff30ed1e57a6a2981d3, under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/.
 CPD69 is read at fixed main 83d72523f030282aef0a28b5f305d9c0c2c0bcaf, under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/.
-All seven exact remote paths, local cache paths, Git blob identities, SHA256 values, and byte/control-character identities are recorded in [the cache manifest](post-sct-p82-c69-cache-identities.json).
+All seven exact remote paths, local cache paths, Git blob identities, SHA256 values, and byte/control-character identities are recorded in the cache manifest.
 Remote base64 contents were fetched read-only through the GitHub connector, decoded by text-only administrative Python, and checked against their remote Git blob identifiers. No peer or repository object was modified.
 
 | Cached file | Actual semantic reading in this task | Role |
 |---|---|---|
-| [P82 README](post-sct-p82-c69-reference/p82-unit-readme.md) | Navigation matches only, not all 44 LF | Locator |
-| [P82 report](post-sct-p82-c69-reference/p82-report.md) | All 25 LF | Publication report |
-| [AEL main](post-sct-p82-c69-reference/full-space-actual-allocation-logarithmic-cost.md) | All 204 LF | Logarithmic allocation and actual-density statement/proof scope |
-| [AFC main](post-sct-p82-c69-reference/full-space-fractional-allocation-and-density-cost.md) | All 208 LF; 125–208 additionally reread | Strict fractional allocation/density statement/proof scope |
-| [P82 route](post-sct-p82-c69-reference/p82-full-space-actual-allocation-and-density-budgets.md) | All 71 LF | Route integration and retained gaps |
-| [Peer 3.3.5 batch69 report](post-sct-p82-c69-reference/peer335-batch69-report.md) | All 181 LF | Publication report |
-| [CPD main](post-sct-p82-c69-reference/peer335-cpd-main.md) | All 377 LF; 295–377 additionally reread | Original-Gram predictable-damping statement/proof scope |
+| P82 README | Navigation matches only, not all 44 LF | Locator |
+| P82 report | All 25 LF | Publication report |
+| AEL main | All 204 LF | Logarithmic allocation and actual-density statement/proof scope |
+| AFC main | All 208 LF; 125–208 additionally reread | Strict fractional allocation/density statement/proof scope |
+| P82 route | All 71 LF | Route integration and retained gaps |
+| Peer 3.3.5 batch69 report | All 181 LF | Publication report |
+| CPD main | All 377 LF; 295–377 additionally reread | Original-Gram predictable-damping statement/proof scope |
 
 The six fully read report/main bodies total 1066 LF. All these full readings returned without truncation. The initial read chunks were 1f1cb1, 59fd8d, 3c2774, 1c1c3f, 02dd89 and df35ba; the two targeted rereads were fa7d47 and cc40bd.
 The report statements that their respective manuscripts received complete reviews and actual author reception are reported publication history, not personally established complete-chain adoption by this reader.

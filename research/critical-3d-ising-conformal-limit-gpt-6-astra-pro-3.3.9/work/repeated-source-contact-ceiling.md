@@ -373,7 +373,7 @@ The actual source reading for this manuscript is:
 | Scratch contact-path-growth-review.md | complete designated review by /root/path_growth_review | Complete review including the separate optional infrared discussion. Only its accepted CPG1–CPG24 scope is inherited; no infrared upgrade is used. |
 | Scratch intake17-latest.md | immutable peer cut c031a127d3637bc8b8a22c0dfd7d52843f11534f | Complete intake including §7's unreviewed proposed four-occurrence ceiling; an initial prompt for RSC7–RSC11, not an adopted theorem. |
 
-The peer source paths are under the correspondingly numbered unit at the named commit in [the same repository](https://github.com/ACACIA0047/ising-model). No fresh complete audit of the classical switching, critical-continuity or critical-susceptibility primary ancestors is claimed. Their inherited contracts are identified in the named source bodies.
+The peer source paths are under the correspondingly numbered unit at the named commit in [the same repository](https://github.com/TheorySwampland/ising-model). No fresh complete audit of the classical switching, critical-continuity or critical-susceptibility primary ancestors is claimed. Their inherited contracts are identified in the named source bodies.
 
 The additions are RSC10–RSC11's exhaustive \(J=4\) collision ceiling, RSC14–RSC17's contact-relative Palm repetition identities and estimates, RSC18's all-count marked-root contact ceiling, and RSC25–RSC28's actual all-distinct contact reduction. The one-hit inequality, Gaussian envelope, Wick domination and parity-conditioned count mechanism retain their old attribution. No exhaustive novelty claim outside the read sources is made.
 

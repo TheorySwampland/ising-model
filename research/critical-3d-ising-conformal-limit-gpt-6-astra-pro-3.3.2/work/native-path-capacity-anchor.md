@@ -28,7 +28,7 @@ Independently, repeat the source-pair sampling and add an independent sourceless
 \tag{1.2}
 \]
 
-The reviewed finite theorem [native-augmented collision](https://github.com/ACACIA0047/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md) gives
+The reviewed finite theorem [native-augmented collision](https://github.com/TheorySwampland/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md) gives
 
 \[
 0\le\delta\le\theta\le2\delta-\delta^2\le2\delta.
@@ -308,7 +308,7 @@ Write \(q(n)=G(ne_1)\). MMS gives \(q(|z|_1)\le G(z)\le q(|z|_\infty)\). On the 
 \tag{5.3}
 \]
 
-The already audited theorem [strict axial logarithmic growth](https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md) proves, in this exact critical free state,
+The already audited theorem [strict axial logarithmic growth](https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md) proves, in this exact critical free state,
 
 \[
 \frac{n^2q(n)}{\log n}\longrightarrow\infty
@@ -470,8 +470,8 @@ Fixed-window IIC convergence can describe the native component near a fixed sour
 | MMS axis/direction comparison | [The same primary paper, Proposition 5.1, (5.3)](https://arxiv.org/html/1912.07973v4#S5.SS1) | The original translation-invariant nearest-neighbor infinite state; it gives \(q(|z|_1)\le G(z)\le q(|z|_\infty)\), hence \(\Gamma(j)=q(j)\). |
 | Sliding infrared comparison | [The same primary paper, Theorem 5.6, (5.24)](https://arxiv.org/html/1912.07973v4#S5.Thmtheorem6) | All radius ratios in dimension three at the fixed critical coupling. The constant \(\beta_c^{-1}\) is absorbed. MMS and the radius-one case give the spatial upper bound. The paper's main four-dimensional Gaussian theorem is not used. |
 | Critical reflected lower inequality | [Duminil-Copin--Panis, arXiv:2404.05700v2, Theorem 1.3, (1.13)](https://arxiv.org/html/2404.05700v2#S1.Thmtheorem3) | Used in the separate radial-growth and strict axial proofs. At criticality its sharp length is infinite; no exponent is assumed. |
-| Native/independently augmented comparison | [Second unit, native-augmented collision, pinned published head](https://github.com/ACACIA0047/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md) and this unit's `review-native-collision-and-occupation.md` | Only its genuine finite-graph inequality \(\delta\le\theta\le2\delta-\delta^2\). No limiting nonlocal current event is needed for (4.7). |
-| Strict axial logarithmic growth | [Second unit, complete proof at the originally audited source commit](https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md) | All integer scales in the exact critical free state, including the spectral cutoff and source assumptions; used only for (5.5). |
+| Native/independently augmented comparison | [Second unit, native-augmented collision, pinned published head](https://github.com/TheorySwampland/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md) and this unit's `review-native-collision-and-occupation.md` | Only its genuine finite-graph inequality \(\delta\le\theta\le2\delta-\delta^2\). No limiting nonlocal current event is needed for (4.7). |
+| Strict axial logarithmic growth | [Second unit, complete proof at the originally audited source commit](https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md) | All integer scales in the exact critical free state, including the spectral cutoff and source assumptions; used only for (5.5). |
 | Schwartz variance envelope | `gaussian-dilation-sign-diagnostics.md`, §2, and `source-audit.md` in this unit | Derived from the native sliding estimate, covariance positivity and a Schwartz convolution bound, for all sufficiently large real meshes. |
 | Strict third radial moment | [Companion complete proof](weighted-radial-moment-growth.md) and `review-weighted-radial-moment-full-sequence.md` | The \(r=3\) case of a new extension explicitly crediting the first unit's earlier \(r=2\) susceptibility-growth argument; used in (5.9)--(5.11). |
 | Actual positive-source canonical zeros | `lee-yang-coordinates.md` in this unit and its retained Newman primary source | The actual MGF and its fourth cumulant; \(g+\sum p=1\) and nonnegative ordered masses. It supplies no uniform first-zero bound or source-response rate. |

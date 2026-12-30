@@ -62,7 +62,7 @@ G(z)\le C_G(1+|z|_\infty)^{-2\Delta}.
 \]
 正负取向均可使用。坐标法向的全柱函数正收缩已经在
 [normal-regularity.md](normal-regularity.md) §2 证明。这里独立补上对角法向；其有限几何也见已提交邻 unit 的
-[tangent-constraint.md §2](https://github.com/ACACIA0047/ising-model/blob/d61b33ea525c15c8392e678a069a67374d2029d7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/tangent-constraint.md)，blob 为 \(895db6a7534b8cf2d905f2a48ba454969a0796b2\)。
+[tangent-constraint.md §2](https://github.com/TheorySwampland/ising-model/blob/d61b33ea525c15c8392e678a069a67374d2029d7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/tangent-constraint.md)，blob 为 \(895db6a7534b8cf2d905f2a48ba454969a0796b2\)。
 
 令 \(v=e_i+\varepsilon e_j\)，\(\varepsilon=\pm1\)。对每个整数 \(h\)，
 \[

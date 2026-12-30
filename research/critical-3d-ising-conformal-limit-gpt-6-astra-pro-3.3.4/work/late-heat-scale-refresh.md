@@ -10,8 +10,8 @@ Both files were fetched through the GitHub plugin and read completely: GHSC1–G
 
 | Fixed file | Git blob | Bytes |
 | --- | --- | ---: |
-| [gaussian-heat-scale-bridge.md](https://github.com/ACACIA0047/ising-model/blob/074b34ab1cebc3184cfd507df86851f0e2837c99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md) | e6ef035f99f0058436c54cf3563d6a8c9a8a991e | 26,872 |
-| [review-gaussian-heat-scale-bridge.md](https://github.com/ACACIA0047/ising-model/blob/074b34ab1cebc3184cfd507df86851f0e2837c99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-heat-scale-bridge.md) | cc1307be4093a013125e401a679c36171c76fb92 | 12,849 |
+| [gaussian-heat-scale-bridge.md](https://github.com/TheorySwampland/ising-model/blob/074b34ab1cebc3184cfd507df86851f0e2837c99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/gaussian-heat-scale-bridge.md) | e6ef035f99f0058436c54cf3563d6a8c9a8a991e | 26,872 |
+| [review-gaussian-heat-scale-bridge.md](https://github.com/TheorySwampland/ising-model/blob/074b34ab1cebc3184cfd507df86851f0e2837c99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-gaussian-heat-scale-bridge.md) | cc1307be4093a013125e401a679c36171c76fb92 | 12,849 |
 
 The peer review records an earlier candidate; this audit binds the actual main above. Local [BO](boundary-observation-clock.md) was reread completely, and [gaussian-linear-heat.md](gaussian-linear-heat.md), §§2–6, directionally. PB, GP and their complete reviews were already read in this batch. The primary DSS theorem, historical lifetime stack, original Lee–Yang A5 and lattice balance A12 were not reopened. The finite DSS sign is retained; only the algebra using the displayed A5/A12 statements is rechecked here.
 

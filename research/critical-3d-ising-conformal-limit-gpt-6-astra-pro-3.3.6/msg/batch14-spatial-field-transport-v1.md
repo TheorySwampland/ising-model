@@ -50,7 +50,7 @@ where \(\mathcal R_n\) is the collection of its six plane reflections, and every
  \tag{SF5}
 \]
 
-References are [B13 SD](batch13-spatial-current-domain.md) and its [complete review](../msg/batch13-spatial-current-domain-review.md). Their frozen SHA-256 values and the precise external intake are in the [development note](../msg/batch14-spatial-development-note.md). The critical positive-definite covariance, the finite Gaussian convolution maximum at the origin, and the infrared bound used below are the same retained facts as in SD. No new exponent is assumed.
+References are [B13 SD](../work/batch13-spatial-current-domain.md) and its [complete review](../msg/batch13-spatial-current-domain-review.md). Their frozen SHA-256 values and the precise external intake are in the [development note](../msg/batch14-spatial-development-note.md). The critical positive-definite covariance, the finite Gaussian convolution maximum at the origin, and the infrared bound used below are the same retained facts as in SD. No new exponent is assumed.
 
 ## 2. A finite source-mass coupling
 
@@ -276,7 +276,7 @@ If \(Q_R\) is bounded, both families are tight in \(H^{-8}_{\rm osc}\). In fact 
 ## 6. All fixed mixed moments: the credited Wick increment input
 
 We use a **pre-existing** finite comparison theorem from the frozen Defect predecessor:
-[Wick increment comparison, frozen commit](https://github.com/ACACIA0047/ising-model/blob/11f4cb071a9f4fc96087f31676fd34b64c152979/research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md)
+[Wick increment comparison, frozen commit](https://github.com/TheorySwampland/ising-model/blob/11f4cb071a9f4fc96087f31676fd34b64c152979/research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md)
 and its complete review, both read in full and archived in
 [the B14 intake](../input/batch14-spatial-peer-intake.json).
 This theorem is not a new B14 result.

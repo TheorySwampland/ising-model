@@ -187,7 +187,7 @@ ancestry remain adopted at their declared scopes. The comparison with
 The author/reviewer source table distinguishes full readings from
 operative-passage checks; no entire upstream chain is recertified.
 
-[Batch106](https://github.com/ACACIA0047/ising-model/commit/80e2969926265851f53d26d7af094d17e7e9d9b9)
+[Batch106](https://github.com/TheorySwampland/ising-model/commit/80e2969926265851f53d26d7af094d17e7e9d9b9)
 was actually published by a nonforce update from parent
 88413f83097045695d4604fdbc3aa7f959d2d713. Its verified root tree is
 1e9db5392fa10afd72daaef76bb89706f843e7a6 and own tree is

@@ -15,7 +15,7 @@ The complete original Gaussian observation is controlled by the lower limit of f
 
 ## 1. Exact accepted body and independence
 
-The complete accepted [posterior-fourth-budget.md](posterior-fourth-budget.md) has:
+The complete accepted [posterior-fourth-budget.md](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-fourth-budget.md) has:
 
 | Identity | Value |
 |---|---|
@@ -40,12 +40,12 @@ The following local identities and reading boundaries were checked:
 
 | Local source | Bytes / LF | Git blob | Actual reading relevant to this review |
 |---|---:|---|---|
-| [FD main](finite-strength-deletion-energy.md) | 16779 / 273 | 8f3f6ab6b46b35a64af11e5e6fbd081345caed0f | Complete earlier in this batch for my CV review; LF 216–241 freshly reread for PF |
-| [FD review](review-finite-strength-deletion-energy.md) | 17647 / 197 | 834f036b6f95953ffa7b67fc8861ce03a9e1498e | Complete earlier in this batch for my CV review; unchanged identity checked |
-| [CV main](cubic-variance-cancellation.md) | 34170 / 494 | 261f1dcec6eb14f25b8306609990bd82698aecc1 | Complete immediately preceding independent review, including its final two-sentence endpoint revision; unchanged identity checked |
-| [CV review](review-cubic-variance-cancellation.md) | 23590 / 262 | e7381f72304b6e5d50e168ce2591691eb861e26b | My own complete review and readback earlier in this batch; frozen unchanged |
-| [PT main](posterior-tail-response.md) | 29685 / 520 | 2e1183c3e71c8c1f4d233978b6fcc0dfc5bf0f16 | Fresh LF 163–205 and bounded keyword hits only |
-| [PE main](posterior-cubic-energy.md) | 18837 / 283 | 1839577089baefe3086f2005038ed7e530201b0d | Fresh LF 145–283; LF 145–180 additionally read separately |
+| FD main | 16779 / 273 | 8f3f6ab6b46b35a64af11e5e6fbd081345caed0f | Complete earlier in this batch for my CV review; LF 216–241 freshly reread for PF |
+| FD review | 17647 / 197 | 834f036b6f95953ffa7b67fc8861ce03a9e1498e | Complete earlier in this batch for my CV review; unchanged identity checked |
+| [CV main](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/cubic-variance-cancellation.md) | 34170 / 494 | 261f1dcec6eb14f25b8306609990bd82698aecc1 | Complete immediately preceding independent review, including its final two-sentence endpoint revision; unchanged identity checked |
+| [CV review](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-cubic-variance-cancellation.md) | 23590 / 262 | e7381f72304b6e5d50e168ce2591691eb861e26b | My own complete review and readback earlier in this batch; frozen unchanged |
+| [PT main](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-tail-response.md) | 29685 / 520 | 2e1183c3e71c8c1f4d233978b6fcc0dfc5bf0f16 | Fresh LF 163–205 and bounded keyword hits only |
+| [PE main](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/posterior-cubic-energy.md) | 18837 / 283 | 1839577089baefe3086f2005038ed7e530201b0d | Fresh LF 145–283; LF 145–180 additionally read separately |
 
 Their SHA-256 values in this order are:
 

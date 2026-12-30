@@ -8,13 +8,13 @@
 
 ## 1. 对象、原题与准确的采用图
 
-原题仍是 [input/problem.md](../input/problem.md) 中同一个最近邻、单位铁磁耦合、零场、临界自由态：寻找一个固定正归一化和一个固定 \(1/2<\Delta_\sigma<1\)，使全部实 mesh 的磁化场有唯一、非零、非 Gaussian 的温和分布极限及全部固定 Schwartz 混合矩，并在同一最终场上满足全部指定 OS、聚类、分离点光滑相关、精确二点归一化与 Möbius／SCT 协变。以下条件分支或必要条件检验没有替代这个联合目标。
+原题仍是 input/problem.md 中同一个最近邻、单位铁磁耦合、零场、临界自由态：寻找一个固定正归一化和一个固定 \(1/2<\Delta_\sigma<1\)，使全部实 mesh 的磁化场有唯一、非零、非 Gaussian 的温和分布极限及全部固定 Schwartz 混合矩，并在同一最终场上满足全部指定 OS、聚类、分离点光滑相关、精确二点归一化与 Möbius／SCT 协变。以下条件分支或必要条件检验没有替代这个联合目标。
 
 | 对象 | 当前采用身份 | 范围 |
 |---|---|---|
-| [DS 主稿](../work/bounded-axial-amplitude-branch.md) / [独审](../work/review-bounded-axial-amplitude-branch.md) | DS1–24；原 Ising law | 轴向历史不等式无条件；全部实尺度双边幂律及其后续结果依赖 BH |
-| [DC 主稿](../work/spectral-dcp-scale-obstruction.md) / [独审](../work/review-spectral-dcp-scale-obstruction.md) | DC1–32；一个固定协方差及独立标量缺陷 | 只检验明列必要条件，未构造 Ising DLR／current／近临界族 |
-| [来源中的旧 SF 全文](../input/batch24-source.json) | 历史依赖；没有整篇 PASS | 解码字段 spectral_base_archive.content 恢复原888 LF；只采用白名单引理和旧失败 profile |
+| [DS 主稿](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/bounded-axial-amplitude-branch.md) / [独审](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-bounded-axial-amplitude-branch.md) | DS1–24；原 Ising law | 轴向历史不等式无条件；全部实尺度双边幂律及其后续结果依赖 BH |
+| [DC 主稿](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/spectral-dcp-scale-obstruction.md) / [独审](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-spectral-dcp-scale-obstruction.md) | DC1–32；一个固定协方差及独立标量缺陷 | 只检验明列必要条件，未构造 Ising DLR／current／近临界族 |
+| 来源中的旧 SF 全文 | 历史依赖；没有整篇 PASS | 解码字段 spectral_base_archive.content 恢复原888 LF；只采用白名单引理和旧失败 profile |
 | 旧 SF 的两处穷尽性结论 | 拒绝／被新 scope 取代 | LF77–79与LF841–847不能被用来声称其余所有纯二点障碍已排除 |
 
 DS 原缓存名 batch23-dcp-scale-branch.md、新 DC 原缓存名 batch23-scale-frontier-dcp-supplement.md，均因在第23批期间起草而带旧批次前缀。本批精确复制已审字节，保留其中当时的 scratch／adoption pending 字样；当前采用时间及状态由本报告、完整 reviews 和来源绑定说明。DC 内引用的 batch23-scale-frontier.md 映射到上述 JSON 归档中的完整原文，不另发布成当前 main。
@@ -144,7 +144,7 @@ P\{|C\cap\Pi_R|\ge c\sqrt R\}\ge p>0
 
 ## 5. 端点场：紧性与非零子极限，仍依赖 BH
 
-原 [power-tightness](../work/power-tightness.md) 的全族等价关系，配合(B24.2)，说明 BH 等价于固定正 \(c_{\rm norm}\) 下
+原 [power-tightness](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/power-tightness.md) 的全族等价关系，配合(B24.2)，说明 BH 等价于固定正 \(c_{\rm norm}\) 下
 \[
 \Phi_a(f)=c_{\rm norm}a^{9/4}\sum_x\sigma_x f(ax)
 \]

@@ -70,7 +70,7 @@ ARV 对原 proper-Q 与实际 affinity 补偿权之间的密度关系作精确�
 
 ## 已完成的低频 Forum 交流
 
-本轮只归档已经实际发布并逐字核同的[Forum #12 评论](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6077480912)，不重复发帖。[实际评论收据](../input/forum-p12-qvl-sep-2026-10-09.json)记录 08:39:18 UTC 的发布、08:39:36 UTC 的完整正文核同、此前 README 阅读和对应研究提交。交流集中在 QVL/SEP、原法则及 lambda 损失，没有把本批未独审卡报成已证成果。研究不等待回复。
+本轮只归档已经实际发布并逐字核同的[Forum #12 评论](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6077480912)，不重复发帖。[实际评论收据](../input/forum-p12-qvl-sep-2026-10-09.json)记录 08:39:18 UTC 的发布、08:39:36 UTC 的完整正文核同、此前 README 阅读和对应研究提交。交流集中在 QVL/SEP、原法则及 lambda 损失，没有把本批未独审卡报成已证成果。研究不等待回复。
 
 ## 接续方向与记录约束
 

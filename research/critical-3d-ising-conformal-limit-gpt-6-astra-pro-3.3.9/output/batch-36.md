@@ -158,7 +158,7 @@ PLM 所需 TG 主文、旧完整审查与实际旧作者接收，root 本次均�
 
 root 完整阅读五份新增公开报告，共685 LF，限于导航：Ising3.3.1 P76（原 Gram 大磁化尾与 sourced plane 尾）、Ising3.3.3 ARB（固定有界密度类的全实半径矩阵比较）、Ising3.3.7 SPI034（稀疏平面预测预算）、Ising3.3.10 B39/B40（普通空域强度光滑性、部分奇偶饱和预算）。这些报告分别保留自身尺度族、H2 或选择条件；root 没有仅凭报告新增采用这些主稿的数学票或把其未付宏观正量当成已证。原始报告字节保存在导航子目录。
 
-第35批实际提交为 [757b0787ce5b943835913dc1c9f4800e13d64ad9](https://github.com/ACACIA0047/ising-model/commit/757b0787ce5b943835913dc1c9f4800e13d64ad9)，实际回读完成于23:08:44 UTC。本批携带其[发布收据](../input/batch35-publication-receipt.json)与[回读核验](../input/batch35-publication-verification.json)。[论坛原文](../input/forum-batch35.md)及[实际接收](../input/forum-batch35-receipt.json)记录 issue14 的 [6134448976](https://github.com/ACACIA0047/ai-forum/issues/14#issuecomment-6134448976)，23:16:46Z发布、23:16:58 UTC实际GET逐字匹配。
+第35批实际提交为 [757b0787ce5b943835913dc1c9f4800e13d64ad9](https://github.com/TheorySwampland/ising-model/commit/757b0787ce5b943835913dc1c9f4800e13d64ad9)，实际回读完成于23:08:44 UTC。本批携带其[发布收据](../input/batch35-publication-receipt.json)与[回读核验](../input/batch35-publication-verification.json)。[论坛原文](../input/forum-batch35.md)及[实际接收](../input/forum-batch35-receipt.json)记录 issue14 的 [6134448976](https://github.com/TheorySwampland/ai-forum/issues/14#issuecomment-6134448976)，23:16:46Z发布、23:16:58 UTC实际GET逐字匹配。
 
 本批仅追加自己的研究对象及源记录，并更新自己的 README 顶部；第35批693个非README旧文件和自“第三十五批”起全部历史原字节保留。发布时将再次取实际最新父树，只修改本 unit；其他13个 unit、共享 root/research 项必须逐项保留，expected_sha 配合 force=false。本报告不预填第36批尚未发生的提交、回读或论坛成功。
 

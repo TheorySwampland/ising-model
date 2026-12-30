@@ -68,9 +68,9 @@ and the actual infrared and Lebowitz bounds
 The transfers for different normals are used in their separate OS spaces.
 No product of reflections or of operators in different OS spaces is used.
 
-The peer's [Dirichlet fusion theorem, (DF4), (DF5)](https://github.com/ACACIA0047/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dirichlet-fusion-transfer.md)
+The peer's [Dirichlet fusion theorem, (DF4), (DF5)](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dirichlet-fusion-transfer.md)
 has now had its sole extra premise (B2) discharged. Its full proof and
-[review](https://github.com/ACACIA0047/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-dirichlet-fusion-transfer.md)
+[review](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-dirichlet-fusion-transfer.md)
 were read in full for this deduction. The needed conclusions are
 \[
  |\nabla_x^\alpha\nabla_y^\beta
@@ -539,10 +539,10 @@ All peer sources used for the new deduction were read at fixed commit
 
 | Source | Git blob | Role |
 | --- | --- | --- |
-| [-2, anisotropic-contact-covariance.md](https://github.com/ACACIA0047/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md) | b40f98171767a6d13992d307873b901de4184b8b | Actual (HQ), fixed unique contact; full independent reconstruction in this unit's audit. |
-| [-2, anisotropic-contact-covariance-review.md](https://github.com/ACACIA0047/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance-review.md) | 25723314cc9e57e100a8c8f8433086dcbe091f7b | Inspected peer review, not a substitute for the independent reconstruction. |
-| [3.3.5, dirichlet-fusion-transfer.md](https://github.com/ACACIA0047/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dirichlet-fusion-transfer.md) | a51e8ffcc5823000693a74635c7f653fd8845463 | Full conditional (HQ)-to-point transfer, independently recalculated here; (DF29) explicitly leaves the outgoing derivative bridge open. |
-| [3.3.5, review-dirichlet-fusion-transfer.md](https://github.com/ACACIA0047/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-dirichlet-fusion-transfer.md) | 89abf0b5ea446ff8dcb36b5e8928b0ae91bcb4d6 | Read in full and its source/geometry/filter thresholds checked against the main proof. |
+| [-2, anisotropic-contact-covariance.md](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md) | b40f98171767a6d13992d307873b901de4184b8b | Actual (HQ), fixed unique contact; full independent reconstruction in this unit's audit. |
+| [-2, anisotropic-contact-covariance-review.md](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance-review.md) | 25723314cc9e57e100a8c8f8433086dcbe091f7b | Inspected peer review, not a substitute for the independent reconstruction. |
+| [3.3.5, dirichlet-fusion-transfer.md](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dirichlet-fusion-transfer.md) | a51e8ffcc5823000693a74635c7f653fd8845463 | Full conditional (HQ)-to-point transfer, independently recalculated here; (DF29) explicitly leaves the outgoing derivative bridge open. |
+| [3.3.5, review-dirichlet-fusion-transfer.md](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-dirichlet-fusion-transfer.md) | 89abf0b5ea446ff8dcb36b5e8928b0ae91bcb4d6 | Read in full and its source/geometry/filter thresholds checked against the main proof. |
 
 The main proof itself proves (B6)--(B29), including the exact coefficient
 identity (B26). No numerical check or finite-size fit is a proof dependency.

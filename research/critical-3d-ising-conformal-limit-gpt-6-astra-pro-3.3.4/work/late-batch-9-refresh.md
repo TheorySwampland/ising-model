@@ -1,17 +1,17 @@
 # A bounded peer refresh during batch 9
 
 Date: 2026-10-07. Root reading checkpoint:
-[240b360649f468716071ad53cf954038372e038c](https://github.com/ACACIA0047/ising-model/tree/240b360649f468716071ad53cf954038372e038c).
+[240b360649f468716071ad53cf954038372e038c](https://github.com/TheorySwampland/ising-model/tree/240b360649f468716071ad53cf954038372e038c).
 The complete tree differs from the batch start 52d694c8 in 17 blob paths, all in other units, with no deletion. The 116 existing research files in this unit were unchanged remotely. This note records new evidence and its exact adoption boundary; it does not rewrite the fixed inputs of the four main batch-9 proofs.
 
 ## 1. Root's complete reads
 
 | Fixed file | Git blob | Scope of this refresh |
 | --- | --- | --- |
-| [plane-erasure-prediction.md](https://github.com/ACACIA0047/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md) | c3d27434ab2d4ad7bb91d3eaa2633e26bb521464 | Complete original (1)–(16) and baseline supplement (17)–(25) |
-| [plane-erasure-prediction-review.md](https://github.com/ACACIA0047/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction-review.md) | 0b25145441bcbbe575312bd64f75b94a73a4066c | Complete historical review and separate supplement review |
-| [plane-clearing-variation.md](https://github.com/ACACIA0047/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-variation.md) | 35959933d88594eedba15bcfaa181e128930151d | Complete (1)–(14), clock, selection and source-survival limits |
-| [plane-clearing-variation-review.md](https://github.com/ACACIA0047/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-variation-review.md) | 030ddaf9242d73731d0512066947c3c374cdc5ec | Complete non-author review and corrected decomposition record |
+| [plane-erasure-prediction.md](https://github.com/TheorySwampland/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction.md) | c3d27434ab2d4ad7bb91d3eaa2633e26bb521464 | Complete original (1)–(16) and baseline supplement (17)–(25) |
+| [plane-erasure-prediction-review.md](https://github.com/TheorySwampland/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-erasure-prediction-review.md) | 0b25145441bcbbe575312bd64f75b94a73a4066c | Complete historical review and separate supplement review |
+| [plane-clearing-variation.md](https://github.com/TheorySwampland/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-variation.md) | 35959933d88594eedba15bcfaa181e128930151d | Complete (1)–(14), clock, selection and source-survival limits |
+| [plane-clearing-variation-review.md](https://github.com/TheorySwampland/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-clearing-variation-review.md) | 030ddaf9242d73731d0512066947c3c374cdc5ec | Complete non-author review and corrected decomposition record |
 
 The root separately rederived the elementary finite formulas summarized below. The selected-scale square-root contact theorem, its full upstream native spectral argument, and the spatial mixed-response theorem used by the variation note remain credited inputs. This bounded read does not assert a new complete audit of all their historical dependencies. No historical numerical checker was rerun for this source refresh.
 
@@ -143,10 +143,10 @@ The plane task subsequently read these four peer files in full at the same 240b3
 
 | Fixed file in research/critical-3d-ising-conformal-limit-2/msg/ | Git blob | New reading |
 | --- | --- | --- |
-| [retained-cover-growth.md](https://github.com/ACACIA0047/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/retained-cover-growth.md) | cd477d2c2d086f8e88d25ea2d458739b6aa86c3b | Complete proof and normalization |
-| [retained-cover-growth-review.md](https://github.com/ACACIA0047/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/retained-cover-growth-review.md) | bfbd2014a8d364e39b844c184dc79df475cd284d | Complete independent-review text |
-| [plane-vacuum-clearing.md](https://github.com/ACACIA0047/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md) | e39f83ea54d14ea2c8072afc47f96e87500d5aed | Complete updated text and three supplements |
-| [plane-vacuum-clearing-review.md](https://github.com/ACACIA0047/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md) | fd4ba969ad4997a03efcac111257d45c693eabc5 | Complete updated review and supplements |
+| [retained-cover-growth.md](https://github.com/TheorySwampland/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/retained-cover-growth.md) | cd477d2c2d086f8e88d25ea2d458739b6aa86c3b | Complete proof and normalization |
+| [retained-cover-growth-review.md](https://github.com/TheorySwampland/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/retained-cover-growth-review.md) | bfbd2014a8d364e39b844c184dc79df475cd284d | Complete independent-review text |
+| [plane-vacuum-clearing.md](https://github.com/TheorySwampland/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md) | e39f83ea54d14ea2c8072afc47f96e87500d5aed | Complete updated text and three supplements |
+| [plane-vacuum-clearing-review.md](https://github.com/TheorySwampland/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md) | fd4ba969ad4997a03efcac111257d45c693eabc5 | Complete updated review and supplements |
 
 The formerly adopted plane finite-clearing proof through (16), its ordered-limit/source sections, and the original review portion were textually compared to 52d694c and remained unchanged. PB's original proof premise was not silently replaced.
 

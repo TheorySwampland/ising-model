@@ -64,7 +64,7 @@ X_\infty\text{ is non-Gaussian}
 
 Indeed, a Lee–Yang law with zero fourth cumulant has no zeros in its product and is Gaussian; a non-Gaussian limit has a strictly negative fourth cumulant. Equation (3) then proves both directions. Likewise \(R_N\to\infty\) is equivalent to convergence to the standard Gaussian, even without presupposing a weak limit: tightness, (4), and the uniqueness of every subsequential limit suffice.
 
-One non-Gaussian positive-test marginal proves that a field limit is non-Gaussian. The converse reduction from field non-Gaussianity to a compact nonnegative test is explained in [the current route](non-gaussian-route.md). Equation (5) concerns the same scalar obstruction as that note's integrated current-connection probability, rather than a separate established lower bound.
+One non-Gaussian positive-test marginal proves that a field limit is non-Gaussian. The converse reduction from field non-Gaussianity to a compact nonnegative test is explained in [the current route](../../../../../../../../../../critical-3d-ising-conformal-limit/work/non-gaussian-route.md). Equation (5) concerns the same scalar obstruction as that note's integrated current-connection probability, rather than a separate established lower bound.
 
 There is a useful real-field version. For \(t>0\), set
 
@@ -126,7 +126,7 @@ W_N\asymp N^3,\qquad V_N\asymp N^3\chi_N,
 \quad\chi_N=\sum_{|x|_\infty\leq N}G(x).
 \]
 
-The variance comparison and the unconditional \(\chi_N\geq cN^{4/3}\) are proved in [the susceptibility note](susceptibility-bound.md). Thus (8)–(9) give, for this precise infinite-state observable,
+The variance comparison and the unconditional \(\chi_N\geq cN^{4/3}\) are proved in [the susceptibility note](../../../../../../../../mixed-source-pool-current-decay/review/preparation-same-pool/source-copies/susceptibility-bound.md). Thus (8)–(9) give, for this precise infinite-state observable,
 
 \[
 \rho_N\leq C\chi_N^{-1}\leq CN^{-4/3},
@@ -279,7 +279,7 @@ GHS alone does not provide (19). The planar proof [Camia–Garban–Newman, Sect
 
 The covariance-to-boundary inequality available in general dimensions points the other way: \(G(2Re_1)\leq b(R)^2\), up to the harmless boundary convention. See [Tasaki, Appendix A](https://math.bme.hu/~balint/oktatas/perkolacio/percolation_papers/tasaki.pdf). Thus a covariance lower power bound gives \(b(R)\geq cR^{-\Delta}\), not (19).
 
-The later [conditional boundary bound](boundary-magnetization-bound.md) extracts weaker upper response and boundary estimates from the assumed critical power upper bound when \(\Delta>9/14\). It derives an off-critical bubble estimate and then applies the Aizenman–Fernández response inequality. These estimates improve the quantitative zero bound but still allow its variance-normalized distance to diverge, including logarithmically at \(\Delta=3/4\). They do not establish the matching input (19) or (20).
+The later [conditional boundary bound](../../../../../../../../../../critical-3d-ising-conformal-limit/work/boundary-magnetization-bound.md) extracts weaker upper response and boundary estimates from the assumed critical power upper bound when \(\Delta>9/14\). It derives an off-critical bubble estimate and then applies the Aizenman–Fernández response inequality. These estimates improve the quantitative zero bound but still allow its variance-normalized distance to diverge, including logarithmically at \(\Delta=3/4\). They do not establish the matching input (19) or (20).
 
 ## Recent source boundary
 

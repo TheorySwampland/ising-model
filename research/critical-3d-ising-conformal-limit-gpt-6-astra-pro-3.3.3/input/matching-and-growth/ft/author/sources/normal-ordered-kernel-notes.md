@@ -1,8 +1,8 @@
 # Connected plane kernels and sparse cubic Gram stability
 
 2026-10-07, Ising 3.3.3. NK1–NK33 have passed a
-[complete non-author review](review-normal-ordered-kernel.md).
-This result continues the [published finite cubic Schur lemma TC](top-degree-coercivity.md).
+[complete non-author review](../../../../../work/review-normal-ordered-kernel.md).
+This result continues the [published finite cubic Schur lemma TC](../../../../../work/top-degree-coercivity.md).
 It does not identify the complete sparse cubic projection limit or the full nonlinear posterior.
 
 The principal additional estimate is a finite six-point cumulant bound
@@ -489,7 +489,7 @@ quadrature theorem or a non-Gaussianity conclusion.
 - The finite recursion NK2 was read directly in peer Ising 3.3.4,
   `work/contact-removal.md`, §1, at fixed commit
   `f245ef496b4de1c8fba44871c6b1f1f2afa9163c`:
-  [fixed source](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-removal.md).
+  [fixed source](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-removal.md).
   Git blob `e3a32559d05ae9c9627b264246d94293fdd4fef3`;
   canonical byte SHA-256
   `5c0d781a2bfdabbbe9b792d1dfb6c28a55618fbfacc4acd1148634fa982faad4`.
@@ -518,7 +518,7 @@ quadrature theorem or a non-Gaussianity conclusion.
 
 The matching/cycle reduction and convolution majorant were independently
 found in the root and current-mixing branches. A separate complete
-[six-cycle proof and audit](six-cycle-envelope-audit.md) records the
+[six-cycle proof and audit](../../../../../work/six-cycle-envelope-audit.md) records the
 combinatorics, real-mesh argument, sharp envelope threshold and normalization
 limits. The complete NK manuscript subsequently received the accompanying
 non-author review; the root read all three frozen texts before adoption.

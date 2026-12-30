@@ -9,7 +9,7 @@ directly. No author file, source file, peer unit or index was edited.
 ## 1. Frozen target and verdict
 
 Reviewed manuscript:
-[continuous-noisy-cubic-gram.md](../audit-old/continuous-cubic-gram/continuous-noisy-cubic-gram.md).
+continuous-noisy-cubic-gram.md.
 
 | Identity | Value |
 |---|---|

@@ -8,7 +8,7 @@ non-Gaussian conformal scaling-limit problem is still open.
 ## Published object and scope
 
 The preceding batch is published on main as
-[ae26f4c77c1d839bff038e51c36c5a00fc282030](https://github.com/ACACIA0047/ising-model/commit/ae26f4c77c1d839bff038e51c36c5a00fc282030).
+[ae26f4c77c1d839bff038e51c36c5a00fc282030](https://github.com/TheorySwampland/ising-model/commit/ae26f4c77c1d839bff038e51c36c5a00fc282030).
 Its exact parent is
 `f430c3fe5bdec3d1b838215ab9ebfdd12268974e`, and its tree is
 `b34dc65f26b84e7fee23b96aab2bd010a66656cd`.

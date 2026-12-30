@@ -97,10 +97,10 @@ Root plans a new complete noncontributor review by audit033 after this exact can
 
 No part of that review has been recorded as completed here. A real verdict, exact reviewed versions, any required changes, and actual author reception must be recorded only after they occur. This handoff will be frozen only after its own complete saved-body readback and metadata, followed by a separate clock and delivery.
 
-[VC]: https://github.com/ACACIA0047/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md
-[VCR]: https://github.com/ACACIA0047/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-true-vacuum-cost-transfer-and-response-calibration-batch-50.md
-[VCF]: https://github.com/ACACIA0047/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-true-vacuum-cost-transfer-and-response-calibration-batch-50.md
-[RE]: https://github.com/ACACIA0047/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/rooted-fk-exponential-and-exterior-response-budget-batch-49.md
+[VC]: https://github.com/TheorySwampland/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-cost-transfer-and-response-calibration-batch-50.md
+[VCR]: https://github.com/TheorySwampland/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-true-vacuum-cost-transfer-and-response-calibration-batch-50.md
+[VCF]: https://github.com/TheorySwampland/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-true-vacuum-cost-transfer-and-response-calibration-batch-50.md
+[RE]: https://github.com/TheorySwampland/ising-model/blob/24b1dfb849f18061dc42b27f3585a0a11f5701a4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/rooted-fk-exponential-and-exterior-response-budget-batch-49.md
 
 ## 7. Actual complete-review reception and author acceptance
 

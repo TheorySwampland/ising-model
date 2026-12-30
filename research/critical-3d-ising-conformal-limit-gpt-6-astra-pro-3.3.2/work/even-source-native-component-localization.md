@@ -761,7 +761,7 @@ normalization, uniqueness of the scaling law, or full conformal covariance.
 ## 7. Direct sources, formation, and review scope
 
 1. **P331**, [Uniform free-box localization of the native marked
-   component](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md),
+   component](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md),
    Git blob `7884d5518d30a644b4882b25fff05251cf61dc5a`. The complete body was
    read. The precise reused inputs are its arbitrary-set insertion proof
    (3)--(5), the finite reflected screen and its reconstructed proof
@@ -777,7 +777,7 @@ normalization, uniqueness of the scaling law, or full conformal covariance.
    `e383fed68fd7dd82564370d089f5f2c00423b8844bc668663547e3196dbdd95d`.
    Its current construction, complete likelihood, source normalization
    ES4--12 and deterministic-source limitations are retained. The
-   [published canonical text](https://github.com/ACACIA0047/ising-model/blob/b8d8c151e590a1c3018ea217333c9f3cdd2aa398/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/finite-even-source-current-transport.md),
+   [published canonical text](https://github.com/TheorySwampland/ising-model/blob/b8d8c151e590a1c3018ea217333c9f3cdd2aa398/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/finite-even-source-current-transport.md),
    Git blob `992f81502feba8c91c9e642022a59df8ee69cdd4`, was also read in
    full at that actual commit, including its one-direction rare-event
    conditioning clarification. The finite reflection proof EN6--11 does
@@ -791,16 +791,16 @@ normalization, uniqueness of the scaling law, or full conformal covariance.
    direct uses here are its full Schwartz source estimates HF13--16,
    local-to-genuine-free-box strategy, and the synchronized schedule
    HF21--23. That existing review does not certify this new ghost proof.
-   The [published canonical text](https://github.com/ACACIA0047/ising-model/blob/389f475becfdae45a11832189797d917a81ed517/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-upper-coupling-free-box-window.md),
+   The [published canonical text](https://github.com/TheorySwampland/ising-model/blob/389f475becfdae45a11832189797d917a81ed517/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-upper-coupling-free-box-window.md),
    Git blob `4b5d8b43f4bfac1e6010df8b04f6fe68e7f70ddf`, was read in full;
    it updates the adoption header and review link while retaining HF1--28.
 
 4. **CT**, [Complete current transport under local energy
-   perturbations](https://github.com/ACACIA0047/ising-model/blob/b8d8c151e590a1c3018ea217333c9f3cdd2aa398/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-energy-full-current-transport.md),
+   perturbations](https://github.com/TheorySwampland/ising-model/blob/b8d8c151e590a1c3018ea217333c9f3cdd2aa398/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-energy-full-current-transport.md),
    Git blob `c252a8239deac0b5e09db56168f59de612138ab6`; **LHC**,
-   [Local energy heating continuation](https://github.com/ACACIA0047/ising-model/blob/4af10b00ac22092d1e9f75960ca2123916ded156/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-energy-heating-continuation.md);
+   [Local energy heating continuation](https://github.com/TheorySwampland/ising-model/blob/4af10b00ac22092d1e9f75960ca2123916ded156/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-energy-heating-continuation.md);
    and **GLH**, [Growing local energy heating
-   window](https://github.com/ACACIA0047/ising-model/blob/80f8b2a6910cee83768b037f71f87714a4e875ee/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-local-energy-heating-window.md).
+   window](https://github.com/TheorySwampland/ising-model/blob/80f8b2a6910cee83768b037f71f87714a4e875ee/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-local-energy-heating-window.md).
    Their complete direct mathematical bodies were read during HF
    formation. Their substantial critical energy-collapse ancestry is
    adopted at its stated boundary, not independently recertified by the

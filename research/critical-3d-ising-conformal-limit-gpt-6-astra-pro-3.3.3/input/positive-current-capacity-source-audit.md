@@ -55,7 +55,7 @@ PF v1 在 PF13 后把 \(\chi^3x^L\) 称作 “diagonal/source” 项。v2 的唯
 
 ## 4. 第90批带来的实际模型后继
 
-准备时最初基底为 0ca839d1。后续 fresh-main 检查捕获同 unit [第90批 74cbd4b4](https://github.com/ACACIA0047/ising-model/commit/74cbd4b46942c393345d1d760e64bcfbc5b38af8)，随后读到的 main 为 78f6b73a。Root 完整读 SMC、ZA、两份完整审稿和来源采用审计；[本轮接入](concurrent-batch90-capacity-intake.md)记录具体公式、原法则与阅读边界，新增独审票为零。
+准备时最初基底为 0ca839d1。后续 fresh-main 检查捕获同 unit [第90批 74cbd4b4](https://github.com/TheorySwampland/ising-model/commit/74cbd4b46942c393345d1d760e64bcfbc5b38af8)，随后读到的 main 为 78f6b73a。Root 完整读 SMC、ZA、两份完整审稿和来源采用审计；[本轮接入](concurrent-batch90-capacity-intake.md)记录具体公式、原法则与阅读边界，新增独审票为零。
 
 SMC 已在既有同一 SQ 上给原 S 本身正概率的质量与实际容量下界，并结合旧 IB 得
 \[

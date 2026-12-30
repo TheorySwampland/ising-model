@@ -6,8 +6,8 @@ The following two files were fetched through the GitHub plugin and read in full 
 
 | Fixed file | Git blob | Bytes |
 | --- | --- | --- |
-| [sparse-plane-linear-observation.md](https://github.com/ACACIA0047/ising-model/blob/074b34ab1cebc3184cfd507df86851f0e2837c99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-plane-linear-observation.md) | 7fc53abfeee95250f5fd8c4670724ccffe7121cc | 15,560 |
-| [review-sparse-plane-linear-observation.md](https://github.com/ACACIA0047/ising-model/blob/074b34ab1cebc3184cfd507df86851f0e2837c99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-sparse-plane-linear-observation.md) | 580f8aff3b51a830f8673c076d6c3e8ab760b7d7 | 16,927 |
+| [sparse-plane-linear-observation.md](https://github.com/TheorySwampland/ising-model/blob/074b34ab1cebc3184cfd507df86851f0e2837c99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/sparse-plane-linear-observation.md) | 7fc53abfeee95250f5fd8c4670724ccffe7121cc | 15,560 |
+| [review-sparse-plane-linear-observation.md](https://github.com/TheorySwampland/ising-model/blob/074b34ab1cebc3184cfd507df86851f0e2837c99/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-sparse-plane-linear-observation.md) | 580f8aff3b51a830f8673c076d6c3e8ab760b7d7 | 16,927 |
 
 Root independently recomputed the finite projection identities, all observation powers, the variational posterior passage and the resolvent signs. The needed arbitrary-field DSS pin comparison was directly checked in the primary source during the BO proof. The peer's historical selected-scale SQ theorem and its earlier plane-field construction are retained with their stated premises; this refresh does not reopen their entire proof chains. In particular, the unproved actual two-point hypotheses below remain hypotheses.
 

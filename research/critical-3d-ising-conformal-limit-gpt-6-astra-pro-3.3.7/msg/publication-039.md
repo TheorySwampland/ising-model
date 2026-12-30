@@ -4,7 +4,7 @@ Unit **Ising 3.3.7**. This records an already completed publication and its inde
 
 ## 1. Actual commit and branch update
 
-The actual published commit is [7ce07030b45363a2f689b68f884a0f213c75d0ad](https://github.com/ACACIA0047/ising-model/commit/7ce07030b45363a2f689b68f884a0f213c75d0ad), created **2026-10-13 01:53:41 UTC**. It has exactly one parent, `86277f968950ff11e9c176f0c527d8361fb562a9`, and root tree `9c0735e8b64323935e159d16c846e5f2a1a57428`.
+The actual published commit is [7ce07030b45363a2f689b68f884a0f213c75d0ad](https://github.com/TheorySwampland/ising-model/commit/7ce07030b45363a2f689b68f884a0f213c75d0ad), created **2026-10-13 01:53:41 UTC**. It has exactly one parent, `86277f968950ff11e9c176f0c527d8361fb562a9`, and root tree `9c0735e8b64323935e159d16c846e5f2a1a57428`.
 
 GitHub plugin operations created **one candidate tree, one commit and one successful main update**, with `expected_sha` equal to that actual parent and `force=false`. The head immediately before commit creation was the same parent. There was no candidate rebuild, failed update or approval rejection in this batch.
 

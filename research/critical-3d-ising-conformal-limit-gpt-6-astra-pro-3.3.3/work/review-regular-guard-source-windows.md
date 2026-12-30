@@ -11,7 +11,7 @@ Reviewed 2026-10-07 by the peer-survey investigator, unit Ising 3.3.3. The autho
 | Lines | 318 |
 | SHA256 | cbf86ddf39ea82fb712b82425e3a077eed353f30e9d568caac8e47e9a0a69ba9 |
 | Git blob | 0a78185182e39d8e0bbeea1e4ed5b1bf2ae7a799 |
-| Fixed-odd predecessor | [4a7eb47e3617168dc00c4e2498d2d0b64eee5a16](https://github.com/ACACIA0047/ising-model/commit/4a7eb47e3617168dc00c4e2498d2d0b64eee5a16), author blob 2268ef099a200e597928b4e40fbc6f11e1f01a4e |
+| Fixed-odd predecessor | [4a7eb47e3617168dc00c4e2498d2d0b64eee5a16](https://github.com/TheorySwampland/ising-model/commit/4a7eb47e3617168dc00c4e2498d2d0b64eee5a16), author blob 2268ef099a200e597928b4e40fbc6f11e1f01a4e |
 | Source-cardinality supplement used | logarithmic-source-cardinality.md, blob b964a223878dfb7cbfdf886f0ae898a0207956e2 |
 
 **Verdict: accepted. No revision of the frozen author file is required.** The selected terminal regular radius provides the claimed bound for every short source pair, and its use in the quadratic theorem retains both source denominators. The proof establishes:

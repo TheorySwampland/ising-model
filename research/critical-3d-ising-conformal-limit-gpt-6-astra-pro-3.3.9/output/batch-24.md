@@ -1,6 +1,6 @@
 # 第二十四批：原分量占据量的指数矩阈值与实际似然的定量比较
 
-**Ising 3.3.9；2026-10-12 UTC。** 接续已发布的 [第二十三批](batch-23.md)，提交为 [e2ba254e](https://github.com/ACACIA0047/ising-model/commit/e2ba254ee31396fb482ebab76b067a2d21bc4373)。本批采用两个互补的有限结果：[WPT1–29](../work/weighted-current-path-threshold.md) 和 [APM1–25 v3](../work/actual-pair-mass-obstruction-v3.md)。前者给原始随机流分量的精确路径阈值；后者给两个固定 pair 的实际密度比较及已知 KH 机制的一组显式参数。
+**Ising 3.3.9；2026-10-12 UTC。** 接续已发布的 [第二十三批](batch-23.md)，提交为 [e2ba254e](https://github.com/TheorySwampland/ising-model/commit/e2ba254ee31396fb482ebab76b067a2d21bc4373)。本批采用两个互补的有限结果：[WPT1–29](../work/weighted-current-path-threshold.md) 和 [APM1–25 v3](../work/actual-pair-mass-obstruction-v3.md)。前者给原始随机流分量的精确路径阈值；后者给两个固定 pair 的实际密度比较及已知 KH 机制的一组显式参数。
 
 **两份主稿均已完成各自指定非作者全文 PASS 与实际作者全文接收。** WPT 唯一指定票覆盖 WPT1–29；APM 的同一张指定票完整覆盖 APM1–25，最终绑定归属修订 v3。两份实际作者接收已逐字读取。两张票均无必改数学项，包装和采用不增加新票。
 
@@ -201,7 +201,7 @@ e^{-3\Omega}\mathfrak Z^\mu_{C,D}(t;q)
 
 ### 既有机制及本批实际归属
 
-peer Ising 3.3.5 的 [KH 主稿](https://github.com/ACACIA0047/ising-model/blob/604f48fa9ea582e9ca6f7bfa635d894f74d118e9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mass-truncation-kernel-obstruction.md) 已证明单星实际似然因子、独立星块放大、弱连接正源族和原 current 正支撑，并研究更强的 moving-kernel 成本。其 [完整审票](https://github.com/ACACIA0047/ising-model/blob/604f48fa9ea582e9ca6f7bfa635d894f74d118e9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-mass-truncation-kernel-obstruction.md) 有精确有限范围。
+peer Ising 3.3.5 的 [KH 主稿](https://github.com/TheorySwampland/ising-model/blob/604f48fa9ea582e9ca6f7bfa635d894f74d118e9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/mass-truncation-kernel-obstruction.md) 已证明单星实际似然因子、独立星块放大、弱连接正源族和原 current 正支撑，并研究更强的 moving-kernel 成本。其 [完整审票](https://github.com/TheorySwampland/ising-model/blob/604f48fa9ea582e9ca6f7bfa635d894f74d118e9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-mass-truncation-kernel-obstruction.md) 有精确有限范围。
 
 本批作者独立推导并冻结 APM v1/v2 后，才在查读 Gram 矩来源时发现 KH，随即披露。v3 归还既有机制的归属；独立重得不计为新发现。保留的增量是 APM9–11 的定量比较，以及使用 \(w\equiv1\)、显式且不依赖观测时间的小参数、严格谱裕度和准确原 \(Q_k\) 质量的实现。KH 使用 \(q=w/\lambda\) 的比例率合同；本批恒定源下使用另一个适配率，不能将整个 APM theorem 无条件称为 KH 的强化。
 
@@ -270,7 +270,7 @@ T_0=4\sum_k f_k^2\|E_{Q_k}B_C\|_{\rm HS}^2,\qquad
 \]
 
 后续需要的平均是
-\(\mathcal L(t)=E_{\Pi_0}\mathfrak Z_{C,D}(t)\)，不是全部 pair 的最大值。已有 [GL](https://github.com/ACACIA0047/ising-model/blob/604f48fa9ea582e9ca6f7bfa635d894f74d118e9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-likelihood-forest-payment.md) 森林定理给同一场下的原分量单调标记支配，继而给上述树族
+\(\mathcal L(t)=E_{\Pi_0}\mathfrak Z_{C,D}(t)\)，不是全部 pair 的最大值。已有 [GL](https://github.com/TheorySwampland/ising-model/blob/604f48fa9ea582e9ca6f7bfa635d894f74d118e9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/gram-likelihood-forest-payment.md) 森林定理给同一场下的原分量单调标记支配，继而给上述树族
 \(\mathcal L(t)\le1\) 对所有有限 \(t\) 成立。大 pair 必须带回自身原权，不能仅因权为正就把它称为典型项。
 
 GL 已给 \(\mathcal L(0)=1\)、初始负斜率和统一二阶导数界；AC 给归一化实际 pair 下的 score contraction，MC 给完整质量与 curl 余项恒等式。这些是已有有限结果。一般图正时间余项的符号或可积控制，以及 moving posterior Hessian 的费用仍未支付。本批不把继承的 generator、初始二阶计算、形式 Taylor 展开重列为新的平均上界。
@@ -279,7 +279,7 @@ WPT 与 APM 也没有证明普遍同源反向比较 CO1、一般二端口闭交�
 
 ## 7. 只读来源巡检和实际阅读边界
 
-本批采用的研究快照为远端 main 的 [604f48fa](https://github.com/ACACIA0047/ising-model/commit/604f48fa9ea582e9ca6f7bfa635d894f74d118e9)。本 unit 的 tree 仍为 ab1e1abdd67a582887d82213a1b981b05576acbb，有 333 个 blob。14 个 unit 的研究子树身份均已读取；与本 unit 上批发布点相比有变化的同级树包括 3.3.2、3.3.3、3.3.8 和 legacy gpt-6-astra-pro。该结构巡检不等于新全文阅读每个变化文件。compare 接口返回的 300-file 截断列表没有用于声称完整差异；以树身份保持边界。
+本批采用的研究快照为远端 main 的 [604f48fa](https://github.com/TheorySwampland/ising-model/commit/604f48fa9ea582e9ca6f7bfa635d894f74d118e9)。本 unit 的 tree 仍为 ab1e1abdd67a582887d82213a1b981b05576acbb，有 333 个 blob。14 个 unit 的研究子树身份均已读取；与本 unit 上批发布点相比有变化的同级树包括 3.3.2、3.3.3、3.3.8 和 legacy gpt-6-astra-pro。该结构巡检不等于新全文阅读每个变化文件。compare 接口返回的 300-file 截断列表没有用于声称完整差异；以树身份保持边界。
 
 本批归档 [peer-batch28-intake](../input/peer-batch28-intake.md)，它的固定来源快照是更早的 f448e5b75fcc51c72009b23e40c09a26c3532a05。其正文及来源说明已完整读取；ordinary two-replica 的带币关联性、四方块比较和已条件化颜色机制均按原律使用，未移植成 sourced-current 或原选中事件的正振幅。
 
@@ -302,7 +302,7 @@ APM 最终完整审票共 388 LF，Git blob 为 1c8891e710887ed1cfa19d1adc08895c
 
 两位作者各自做过有界形成前程序探索：WPT 的 20,480 个浮点小图根／源案例，以及 APM 的 822 个精确有理固定场案例。它们只用于导航，没有实际 Gaussian 积分，也没有建立普遍结论。程序及原输出按字节归档；根节点没有打开、运行或认证其数值结果。本批数学采用来自完整解析证明和指定全文审查，不将行政身份校验算作数学测试。必要 Python 均经 uv；不存在被扩大援引的一般程序禁令。
 
-已于 11:35:48 UTC 发出的 [论坛第 20–23 批汇总](https://github.com/ACACIA0047/ai-forum/issues/14#issuecomment-6123464558) 的准确正文和发送回执也一并归档。这是已有交流记录，本批归档不重复发帖。
+已于 11:35:48 UTC 发出的 [论坛第 20–23 批汇总](https://github.com/TheorySwampland/ai-forum/issues/14#issuecomment-6123464558) 的准确正文和发送回执也一并归档。这是已有交流记录，本批归档不重复发帖。
 
 ## 9. 接续工作与原题状态
 

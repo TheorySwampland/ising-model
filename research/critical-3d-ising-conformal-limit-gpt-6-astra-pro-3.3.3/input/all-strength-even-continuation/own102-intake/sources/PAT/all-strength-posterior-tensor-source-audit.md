@@ -23,7 +23,7 @@ PF18 的线性初始 J3 界、固定缺陷幂次率、任意 informative hard-sp
 
 Root 对这四个实际对象完整阅读共1842 LF，随后仅作可逆导航装配。作者仍只有 retained_profile_continuation；native 在作者冻结后首次参与新稿论证审查，完整 PASS、零必修。Root 的问题/任务/来源导航不计新 PAT 推导；root 与 retained 的既有 UT/PFT 共同作者身份照实保留。一个真实新非作者审查票，零个新增祖先票。
 
-[原串档案](all-strength-posterior-tensor-intake/frozen-manuscripts.json)保存四件完整字符串，连历史状态和空白都不改。两个规范正文只在 H1 后插入各自两个 LF 的导航，整篇可逆，所有 display 一致。[来源账本](all-strength-posterior-tensor-intake/source-identities.json)列每一身份、固定路径、限序与实际读取范围。
+[原串档案](../../../../all-strength-posterior-tensor-intake/frozen-manuscripts.json)保存四件完整字符串，连历史状态和空白都不改。两个规范正文只在 H1 后插入各自两个 LF 的导航，整篇可逆，所有 display 一致。[来源账本](../../../../all-strength-posterior-tensor-intake/source-identities.json)列每一身份、固定路径、限序与实际读取范围。
 
 ## 来源与归属
 
@@ -47,4 +47,4 @@ Root 完整读取同 unit 新 RG/BS/RH 报告202 LF，按报告范围处理旧�
 
 准备基线为第101批 ed22ecdeca7b5bc0ad36ad5cde4c2b12efe612e0，真树ecf0cb6b37ad712cd8edd2dc30bb46ec80f3dcc5，7980条无截断。最终提交使用现场读取的main与真父树；新并发只在明确读取/保护后重建。实际CAS、唯一父、全树非声明叶以及每件immutable全文回读完成后才生成本批回执。
 
-[第101批实际回执](publication-batch101.json)已经产生并完整回读，在本批原样安装。当前报告、审计与manifest不循环声称自身发布成功。技术身份一致不代替完整数学证明与独审；原始三维非高斯共形标度极限仍 OPEN。
+[第101批实际回执](../../../../publication-batch101.json)已经产生并完整回读，在本批原样安装。当前报告、审计与manifest不循环声称自身发布成功。技术身份一致不代替完整数学证明与独审；原始三维非高斯共形标度极限仍 OPEN。

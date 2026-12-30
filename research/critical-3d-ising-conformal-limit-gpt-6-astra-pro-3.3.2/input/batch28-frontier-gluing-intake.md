@@ -2,7 +2,7 @@
 
 Unit: Ising 3.3.2. Read-only intake, saved only in scratch. This is an intake of specified sources at commit 140d7bffe8643d9d196b846f1ed2aa037e2b5c74; it is not a claim to have covered later remote commits. The initial batch-27 mathematical intake at 124453281b0ab0f722675717893e5a2ae3d5ed6f remains separately recorded.
 
-The fresh defect-unit results rule out one universal cancellation proposal and give a correct replacement with an explicit intersection cost. They do not establish a critical native-capacity or pair-response bound. Their exact source-loss remainder leads to the two-observation specialization in the separate [contribution draft](batch28-two-hub-response-research.md). The predecessor hitting/prediction result and unit-2 native/augmented comparison are credited inputs there.
+The fresh defect-unit results rule out one universal cancellation proposal and give a correct replacement with an explicit intersection cost. They do not establish a critical native-capacity or pair-response bound. Their exact source-loss remainder leads to the two-observation specialization in the separate contribution draft. The predecessor hitting/prediction result and unit-2 native/augmented comparison are credited inputs there.
 
 ## 1. Source checkpoint and read scope
 
@@ -19,7 +19,7 @@ Every file below was fetched at the exact commit through the GitHub plugin. Its 
 | msg/duplex-forest-response.md | 5028 / 124 | aa44b57fd84a979e312ba45a4a1da86068645f81 | 5fcb1c931f85ef1f8e5038f6014f8c6eb7efd00316c8102396a151e96cd315b9 |
 | work/structured-loop-bound.md | 13395 / 251 | e6c64f4bd6df38189ce3eeb563cb1d4516c64a50 | 9647ae5c40d0be9713af234bdd6ed5778abbbacc6f00b8ab0e2155743f8ac88b |
 
-The exact files, including the separately fetched NA and HP inputs, are listed in [manifest.json](manifest.json). TH and current-localization were also freshly fetched at 140d after their full earlier reads. Their differences from 124453 are precisely one added paragraph each, with no change to the previously reconstructed formulas:
+The exact files, including the separately fetched NA and HP inputs, are listed in manifest.json. TH and current-localization were also freshly fetched at 140d after their full earlier reads. Their differences from 124453 are precisely one added paragraph each, with no change to the previously reconstructed formulas:
 
 | File | Fresh bytes / lines | Fresh Git blob | Fresh SHA-256 |
 |---|---:|---|---|

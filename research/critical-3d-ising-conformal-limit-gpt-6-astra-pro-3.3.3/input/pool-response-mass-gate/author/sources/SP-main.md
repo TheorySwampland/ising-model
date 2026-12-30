@@ -96,7 +96,7 @@ HP (15b) proves the vacuum-clearing identity
 
 For completeness, reveal the entire collection of vacuum components meeting $T$, including all internal current records and zero currents on its boundary. Its untouched complement has a squared vacuum partition. Multiplication by the zero-extended $G_{\mathrm{rem}}(x,y)$ replaces this by a sourced-plus-vacuum partition whenever both physical labels survive. Summing the records is precisely the sourced component avoidance mass. Subtracting that avoidance mass from $G_H(x,y)$ proves SP7 coefficientwise, including the diagonal.
 
-The complete original sourced-plus-vacuum component obeys the exact mixed-deletion identity from [two-source deletion stability](two-source-deletion-stability.md), (7)–(8), with both envelopes equal to $w$:
+The complete original sourced-plus-vacuum component obeys the exact mixed-deletion identity from [two-source deletion stability](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/two-source-deletion-stability.md), (7)–(8), with both envelopes equal to $w$:
 
 \[
  E\left[1-\frac{V_{G\setminus K}(w)}V\right]=\delta.

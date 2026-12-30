@@ -257,7 +257,7 @@ necessary scale requirement.
 
 ## 8. Source roles, exact scope and the remaining route
 
-The direct paid proofs used here are [GT](https://github.com/ACACIA0047/ising-model/blob/4c14d330620cd5d8a42b44c25f04377767e7d44c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md) and [EFNR](../input/batch128-source-index.json), whose complete main
+The direct paid proofs used here are [GT](https://github.com/TheorySwampland/ising-model/blob/4c14d330620cd5d8a42b44c25f04377767e7d44c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/growing-component-small-loss-and-finite-amplitude-hybrid.md) and [EFNR](../input/batch128-source-index.json), whose complete main
 bodies and actual author acceptances were personally read in the
 immediately preceding OR formation work. The present work reread GT
 1-109 and 548-578, and EFNR183-224, at their same byte identities.

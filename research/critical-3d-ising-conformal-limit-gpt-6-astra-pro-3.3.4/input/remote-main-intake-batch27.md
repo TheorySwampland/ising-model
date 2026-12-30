@@ -4,9 +4,9 @@
 
 ## 1. 已完成基线和本批写前核对
 
-第26批[研究6626acc8](https://github.com/ACACIA0047/ising-model/commit/6626acc8eab5c44f1ef2b58439a70d1eb500fbf0)实际父为375e19dd9031500eeb6a04f8664e849e6321e24d。26个改变正文、897994字节均在不可变提交全文读回，与本地原串、SHA256和Git blob一致。
+第26批[研究6626acc8](https://github.com/TheorySwampland/ising-model/commit/6626acc8eab5c44f1ef2b58439a70d1eb500fbf0)实际父为375e19dd9031500eeb6a04f8664e849e6321e24d。26个改变正文、897994字节均在不可变提交全文读回，与本地原串、SHA256和Git blob一致。
 
-第26批[收据7f26c865](https://github.com/ACACIA0047/ising-model/commit/7f26c865cd76dcfa5f9adc560e96e0fbec01cb76)实际父为并发后的e2c394801d58df79670d49906fce31910e08e8f9。它只新增一个24111字节的[原收据](../output/publication-batch26.json)，全部6951旧叶保留，最终tree a5e44068f41b67e1f93009a86840e5e68999ba7c共6952叶、本unit506叶。收据正文及blob a2ed2a0e01488f2a4295e4fef3de45f1a5d6d37a已于01:44:07.471343Z全文回读核准。收据准备父6626与实际父e2c分别保留，不互相代换。
+第26批[收据7f26c865](https://github.com/TheorySwampland/ising-model/commit/7f26c865cd76dcfa5f9adc560e96e0fbec01cb76)实际父为并发后的e2c394801d58df79670d49906fce31910e08e8f9。它只新增一个24111字节的[原收据](../output/publication-batch26.json)，全部6951旧叶保留，最终tree a5e44068f41b67e1f93009a86840e5e68999ba7c共6952叶、本unit506叶。收据正文及blob a2ed2a0e01488f2a4295e4fef3de45f1a5d6d37a已于01:44:07.471343Z全文回读核准。收据准备父6626与实际父e2c分别保留，不互相代换。
 
 本批首先只读上述7f26的完整非截断远端tree。相对第26批此前语义前沿64e28baf，191条其他unit路径变化分布于331的18条、332的13条、333的139条、335的21条。这不是“相对上一收据的191条变化”；两个基线不同。本unit从485到506的增量是第26批已完成的受保护提交，未推断任何隐藏成果。
 

@@ -4,7 +4,7 @@
 
 本批的新增结论是：把 CMT 的分离偶环方法推进到较弱的两点函数包络，并在 SUI 已有的同一组原尺度上，同时使用初始似然矩和 proper-Q 根矩，从而把 NWA 的完成损失近似推进到**平方 Gaussian 时钟权重**。并未更换原概率律、原完成规则或尺度集。
 
-完整数学正文见 [CET](../work/separated-cycle-moments-and-completed-clock-transfer.md)，完整非作者审查见 [NI 审稿](../work/review-separated-cycle-moments-and-completed-clock-transfer.md)，逐来源与真实形成历史见 [来源账](../input/separated-cycle-completed-clock/source-identities.json)。
+完整数学正文见 [CET](../../../../work/separated-cycle-moments-and-completed-clock-transfer.md)，完整非作者审查见 [NI 审稿](../../../../work/review-separated-cycle-moments-and-completed-clock-transfer.md)，逐来源与真实形成历史见 [来源账](../../../separated-cycle-completed-clock/source-identities.json)。
 
 ## 1. 较弱包络下能支付多少根矩
 
@@ -92,4 +92,4 @@ CET 主稿由本会话 root 独立形成。原主稿 375 LF 与来源账 793 LF 
 
 新鲜接续快照为实际 main 1fb99908b04c69c68ff083776abdfa4c26db736d、tree 3f27cfa40fcdfc1e285e91328f964ab8b4983c03，完整 16193 项。28 个所用既有路径保持原 blob。后到的 own SRP 报告与三导航插入已全文阅读作接续背景；其完整证明和旧审者身份没有计作本会话的新阅读或新票。peer334 HC 与 peer P53 在此仅为导航，未成为 CET 数学前提。最终写入前仍刷新实际父树，以完整叶比较保护所有未声明内容。
 
-本批保留四件冻结原稿、两件 canonical、来源账与 [第131批实际发布回执](../input/publication-batch131.json)。所有操作限于 GitHub 与 root 自写的文字、身份及树管理；未运行数学程序、模拟、枚举、符号工具、received helper、shell 或文件系统操作。其他 unit 只读。原目标 **OPEN**。
+本批保留四件冻结原稿、两件 canonical、来源账与 [第131批实际发布回执](../../../publication-batch131.json)。所有操作限于 GitHub 与 root 自写的文字、身份及树管理；未运行数学程序、模拟、枚举、符号工具、received helper、shell 或文件系统操作。其他 unit 只读。原目标 **OPEN**。

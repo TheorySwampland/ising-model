@@ -369,11 +369,11 @@ macroscopic normalized thresholds.
 ## 6. Direct sources, bounded comparison and the remaining gap
 
 The exact CP input is the complete 21,296-byte / 522-LF main
-[clock-positive-integral-scalar-deletion-bound.md](clock-positive-integral-scalar-deletion-bound.md),
+[clock-positive-integral-scalar-deletion-bound.md](../../work/clock-positive-integral-scalar-deletion-bound.md),
 Git blob d672225695cf09bb814de8f6e96ecfd10dbc0a0b,
 SHA-256 348d1db2ce2f2d7b89e2bc8a03998af8d8b78c45cc0f703500d27983943c6d62.
 Its full independent report and actual author reception are bound in
-[the CP acceptance](author-acceptance-clock-positive-integral-scalar-deletion-bound.md).
+the CP acceptance.
 The present author formed CP; its independent vote comes from the
 separate reviewer. This successor is not another CP review.
 

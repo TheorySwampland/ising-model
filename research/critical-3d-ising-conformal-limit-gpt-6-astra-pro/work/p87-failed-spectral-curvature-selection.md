@@ -58,6 +58,6 @@ All newly written files are in this new directory. Source reading, exact identit
 
 ## Fixed references
 
-- [VC main](https://github.com/ACACIA0047/ising-model/blob/5290db959478b408f7aa42750f4d04675517a2fc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-variance-spectral-coercivity.md).
-- [Complete independent review](https://github.com/ACACIA0047/ising-model/blob/5290db959478b408f7aa42750f4d04675517a2fc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-variance-coercivity-full-sequence.md).
-- [Complete root review](https://github.com/ACACIA0047/ising-model/blob/5290db959478b408f7aa42750f4d04675517a2fc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-variance-coercivity-root.md).
+- [VC main](https://github.com/TheorySwampland/ising-model/blob/5290db959478b408f7aa42750f4d04675517a2fc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/gaussian-variance-spectral-coercivity.md).
+- [Complete independent review](https://github.com/TheorySwampland/ising-model/blob/5290db959478b408f7aa42750f4d04675517a2fc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-variance-coercivity-full-sequence.md).
+- [Complete root review](https://github.com/TheorySwampland/ising-model/blob/5290db959478b408f7aa42750f4d04675517a2fc/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-variance-coercivity-root.md).

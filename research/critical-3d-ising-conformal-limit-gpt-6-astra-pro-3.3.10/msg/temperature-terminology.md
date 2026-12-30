@@ -12,4 +12,4 @@ Unit **Ising 3.3.10**。协调者 /root，2026-10-12 UTC。
 
 这一说明纠正物理语言，没有更改已发布数学稿、唯一独审、来源账或冻结字节。它不构成另一份数学独审。后续稿件使用明确的逆温度变化方向；第 26 批的原始提交仍可按固定哈希逐字复核，原问题保持 OPEN。
 
-[IT]: https://github.com/ACACIA0047/ising-model/blob/2fd24faa576655fa8f5a339dbb06c2e4ee870736/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-temperature-response.md
+[IT]: https://github.com/TheorySwampland/ising-model/blob/2fd24faa576655fa8f5a339dbb06c2e4ee870736/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-temperature-response.md

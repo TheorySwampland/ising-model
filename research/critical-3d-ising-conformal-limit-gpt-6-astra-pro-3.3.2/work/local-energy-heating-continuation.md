@@ -50,9 +50,9 @@ The substantial inherited input is
 \]
 where \(F_{B_R}\) contains every nearest-neighbor edge touching a fixed
 macroscopic cube, including its boundary edges. Its source is legacy unit
-3, [crossover-energy-response.md](https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md),
+3, [crossover-energy-response.md](https://github.com/TheorySwampland/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-3/work/crossover-energy-response.md),
 equation (25) at zero cooling. The sharper positive-amplitude critical bound
-is in that unit's [native-energy-curvature.md](https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-3/work/native-energy-curvature.md),
+is in that unit's [native-energy-curvature.md](https://github.com/TheorySwampland/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-3/work/native-energy-curvature.md),
 (1), (15)–(16).
 
 For clarity, the dependency is not hidden by a review label. On the branch
@@ -136,7 +136,7 @@ In particular \(\operatorname{Var}_{\mu_s}H\le T_s/2\), by expansion at zero.
 This does not differentiate a Laplace upper bound at a positive parameter.
 
 This finite comparison, with a full switching proof and constants, is already
-in equal-status unit 3.3.7, [thermal-geometry.md](https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-geometry.md),
+in equal-status unit 3.3.7, [thermal-geometry.md](https://github.com/TheorySwampland/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-geometry.md),
 TG6–TG11. It is credited as an input, not claimed as a new theorem here.
 
 ## 4. Two replicas control the change of the trace budget

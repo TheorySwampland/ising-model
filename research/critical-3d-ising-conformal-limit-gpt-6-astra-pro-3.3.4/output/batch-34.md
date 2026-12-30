@@ -6,7 +6,7 @@
 
 原[题面](../input/problem.md)仍要求固定零场、最近邻单位耦合的临界三维 Ising 自由态，在一个固定纯幂指数及固定归一化下，得到全部实网格的唯一非高斯共形场。本批没有改变模型、归一化、收敛方式或目标对称群。
 
-前批研究提交为 [c66e916523bddd8c21e84721883055095037d78f](https://github.com/ACACIA0047/ising-model/commit/c66e916523bddd8c21e84721883055095037d78f)，独立收据为 [bf4742c6d7a807d73aaed7d50d36f2e3db1b3a91](https://github.com/ACACIA0047/ising-model/commit/bf4742c6d7a807d73aaed7d50d36f2e3db1b3a91)。40 份研究正文共 2,856,014 B 全部以无行区间的原始完整 UTF8 回读并逐字节、五身份核同；收据 27,037 B / 595 LF / 0 CR 亦完整核同。前批的实际收据并发重整另见 §12，不把未成功更新 ref 的候选提交当成已发布结果。
+前批研究提交为 [c66e916523bddd8c21e84721883055095037d78f](https://github.com/TheorySwampland/ising-model/commit/c66e916523bddd8c21e84721883055095037d78f)，独立收据为 [bf4742c6d7a807d73aaed7d50d36f2e3db1b3a91](https://github.com/TheorySwampland/ising-model/commit/bf4742c6d7a807d73aaed7d50d36f2e3db1b3a91)。40 份研究正文共 2,856,014 B 全部以无行区间的原始完整 UTF8 回读并逐字节、五身份核同；收据 27,037 B / 595 LF / 0 CR 亦完整核同。前批的实际收据并发重整另见 §12，不把未成功更新 ref 的候选提交当成已发布结果。
 
 本批采用两项经过完整非作者审查的结果，同时保存完整的来源归属修订：
 

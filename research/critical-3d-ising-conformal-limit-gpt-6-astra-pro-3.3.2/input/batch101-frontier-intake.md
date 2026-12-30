@@ -27,7 +27,7 @@ This does not pay a one-sided bridge or a query whose target connection occurs i
 
 ## P334 first low-response entrance
 
-The actual PLR [report](https://github.com/ACACIA0047/ising-model/blob/8e916b8b1513238a9345c6706d15fd8a8243c99e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-physical-attachment-low-response-tail-2026-10-11.md) is145LF and was fully read by root. The report-level conclusion has a first-entrance stopping event, not merely the event that the current response is small. It pays all subsequent steps, including any later increase in the response. Its entrance-creating step is handled separately by the source convention.
+The actual PLR [report](https://github.com/TheorySwampland/ising-model/blob/8e916b8b1513238a9345c6706d15fd8a8243c99e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-physical-attachment-low-response-tail-2026-10-11.md) is145LF and was fully read by root. The report-level conclusion has a first-entrance stopping event, not merely the event that the current response is small. It pays all subsequent steps, including any later increase in the response. Its entrance-creating step is handled separately by the source convention.
 
 The C,K,E attachment scores each have their own bound by the same retained far mass. The statement \(X^{\ge\sigma_\eta}\le c_R\eta+\ell_R\) applies to each fee separately; summing three such fees does not keep the same constant for free. The original target law, future, second source and actual edge-count factors remain. The remaining middle indices satisfy both the clock cutoff and \(k<\sigma_\eta\). An estimate for the current event \(\chi_k>\eta\) does not by itself express this first-entrance history restriction.
 

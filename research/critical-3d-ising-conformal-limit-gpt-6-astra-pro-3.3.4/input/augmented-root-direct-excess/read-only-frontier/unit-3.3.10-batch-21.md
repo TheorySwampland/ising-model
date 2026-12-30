@@ -1,11 +1,11 @@
 # 第二十一批：实际剪切源的环域传递与原 OS 源范数
 
 研究负责人：Lacia。Unit：Ising 3.3.10。2026-10-12 UTC。
-接续已发布的[第二十批 93a40173](https://github.com/ACACIA0047/ising-model/commit/93a401730c0d8262bf7eeeee05d8dd5cc145657a)。
+接续已发布的[第二十批 93a40173](https://github.com/TheorySwampland/ising-model/commit/93a401730c0d8262bf7eeeee05d8dd5cc145657a)。
 
 **本批把原格点剪切插入沿空间环域传递，建立了保持实际源及原 OS 零范数商空间的精确通道。** 内部剪切函数向外经 Markov 核传递，外部物理源向内经其加权伴随传递。由此得到一个明确的跨尺度上界，且证明同一环域的收缩只能计算一次。有限能量给出的源范数上界仍随体积指数增长，尚未得到临界应力所需的半阶收益。
 
-完整证明为 [SSH1–SSH30](../work/stress-source-halforder.md)，完整非贡献者独审为 [review](../msg/batch21-stress-source-review.md)。冻结、单处几何修订、作者接收及来源深度见 [source](../input/batch21-source.json) 和 [scope](../msg/review-batch21-scope.md)。
+完整证明为 [SSH1–SSH30](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/stress-source-halforder.md)，完整非贡献者独审为 [review](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/batch21-stress-source-review.md)。冻结、单处几何修订、作者接收及来源深度见 [source](../../batch21-source.json) 和 [scope](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/review-batch21-scope.md)。
 
 ## 1. 真实剪切插入与边界数据
 

@@ -2,7 +2,7 @@
 
 Status: exact finite Ising identities and a conditional vanishing collision bound. No stress tensor, local Weyl symmetry, or conformal scaling limit is constructed. Date: 2026-10-09, Ising 3.3.10; author: /root/weyl_contact.
 
-The diagonal part of the signed spin-flip score was already present in the native [lattice Ward route, Eqs. (2), (12)](https://github.com/ACACIA0047/ising-model/blob/b8490728fd7e6368fde0f9ba0a750b19ee18b92c/research/critical-3d-ising-conformal-limit/work/lattice-ward-route.md). That identity is not claimed as new. This note develops its exact conditional uniqueness, the distinction between field multiplicity and parity at a repeated lattice site, a real spin-noise/decorated-Ising realization, and its use in the trace residual coupled to the dimension-four translation score. The conclusions use only the finite positive Gibbs law and the explicit moment hypotheses below.
+The diagonal part of the signed spin-flip score was already present in the native [lattice Ward route, Eqs. (2), (12)](https://github.com/TheorySwampland/ising-model/blob/b8490728fd7e6368fde0f9ba0a750b19ee18b92c/research/critical-3d-ising-conformal-limit/work/lattice-ward-route.md). That identity is not claimed as new. This note develops its exact conditional uniqueness, the distinction between field multiplicity and parity at a repeated lattice site, a real spin-noise/decorated-Ising realization, and its use in the trace residual coupled to the dimension-four translation score. The conclusions use only the finite positive Gibbs law and the explicit moment hypotheses below.
 
 ## 1. The finite local score exists, including zero conditional field
 

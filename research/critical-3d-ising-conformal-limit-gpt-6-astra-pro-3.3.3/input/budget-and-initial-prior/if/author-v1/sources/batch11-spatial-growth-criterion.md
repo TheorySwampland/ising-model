@@ -200,7 +200,7 @@ H_n\le
 \tag{HG13}
 \]
 
-By (HG6), \(B_n\le Ch_n\). For \(2^n\le R<2^{n+1}\), the retained positive-definite mass comparison, [SP4](batch10-spatial-response-bridge.md), applied to \(G^2\) gives \(B(R)\le B(2^{n+1})\le C B_n\). Hence
+By (HG6), \(B_n\le Ch_n\). For \(2^n\le R<2^{n+1}\), the retained positive-definite mass comparison, [SP4](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-spatial-response-bridge.md), applied to \(G^2\) gives \(B(R)\le B(2^{n+1})\le C B_n\). Hence
 
 \[
 B(R)\le C\frac{\chi_n^2}{2^{3n}}

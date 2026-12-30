@@ -43,7 +43,7 @@ The additional input is [Aizenman–Duminil-Copin, Theorem 5.6, equation (5.24)]
 \tag{4}
 \]
 
-The theorem applies to nearest-neighbor ferromagnets in every dimension above two, including the specified Ising state at \(\beta_c\); its factor \(\beta_c^{-1}\) is included in \(C_{\mathrm{IR}}\). The [archived primary TeX](../input/arxiv/1912.07973v4/source/4D_triviality_June_2021_final.tex) labels it `prop_mon_chi` and the inequality `eq:multi chi`.
+The theorem applies to nearest-neighbor ferromagnets in every dimension above two, including the specified Ising state at \(\beta_c\); its factor \(\beta_c^{-1}\) is included in \(C_{\mathrm{IR}}\). The [archived primary TeX](../input/arxiv/1912.07973v4/README.md) labels it `prop_mon_chi` and the inequality `eq:multi chi`.
 
 ## Refined interpolation
 

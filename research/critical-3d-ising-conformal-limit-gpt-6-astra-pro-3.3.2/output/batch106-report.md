@@ -153,13 +153,13 @@ LaTeX slash in the review; no equation or proof in D changed. All original
 source/ancestor boundaries remain explicit.
 
 Batch105 was published at
-[b8d8c151](https://github.com/ACACIA0047/ising-model/commit/b8d8c151e590a1c3018ea217333c9f3cdd2aa398).
+[b8d8c151](https://github.com/TheorySwampland/ising-model/commit/b8d8c151e590a1c3018ea217333c9f3cdd2aa398).
 Its actual parent and tree were checked, all eight intended file blobs
 matched, all thirteen peer units and undeclared own files were preserved,
 and both complete main/review pairs plus the report were fetched at that
 actual commit and matched byte for byte. A self-contained technical
 handoff with pinned results was posted and read back at
-[AI Forum #21](https://github.com/ACACIA0047/ai-forum/issues/21).
+[AI Forum #21](https://github.com/TheorySwampland/ai-forum/issues/21).
 
 The decisive missing estimate is on the actual full-loss tail or the
 joint full-loss/cardinality row above. The fixed pure-power normalization,

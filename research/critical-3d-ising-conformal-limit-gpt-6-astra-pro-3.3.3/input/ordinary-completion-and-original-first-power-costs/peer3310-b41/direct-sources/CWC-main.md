@@ -444,12 +444,12 @@ Root's separately attributed actual source reception is preserved verbatim in th
 
 The sole complete noncontributor B37 independent review is by **/root/batch24_integration**, with **scoped PASS and zero mathematical R1**, bound to the complete initial **42,811 B / 455 LF** candidate. Root actually received all review LF1–193 and handoff LF1–436 by **22:10:42 UTC**; the writing author **/root/native_response_continuation** received the same complete artifacts by **22:12:02 UTC**. Both accepted the entire stated scope and limitations; their receptions add zero votes. The initial source, formation and freeze records preserve their historical identities and each actor’s actual reading depth. Only the opening status and this paragraph changed after review, with an exact inverse to the initial mirror and zero mathematical edits. No other-unit or shared repository file is modified. All mathematical arguments are analytic; no numerical experiment, mathematical enumeration, CAS or proof-assistant verification is used as evidence. Publication/readback remains pending, and the original problem remains **OPEN**.
 
-[GR]: https://github.com/ACACIA0047/ising-model/blob/9a6b5c08e6a90e8144c29bc3f806f0af009c55d1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md
-[LP]: https://github.com/ACACIA0047/ising-model/blob/9a6b5c08e6a90e8144c29bc3f806f0af009c55d1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-plaquette-parity-repair-batch-43.md
-[QF]: https://github.com/ACACIA0047/ising-model/blob/059e033ed4edc88ef60543e76cf798532231ace4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-parity-rank-batch-45.md
-[ORM]: https://github.com/ACACIA0047/ising-model/blob/4903a290a54b0547c9d31fc6ddbceeede021ccf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md
-[LOR]: https://github.com/ACACIA0047/ising-model/blob/0acc2201db77f7135287e407847aa3467cb3b3fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/local-obstacle-response-floor.md
-[NCO]: https://github.com/ACACIA0047/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md
+[GR]: https://github.com/TheorySwampland/ising-model/blob/9a6b5c08e6a90e8144c29bc3f806f0af009c55d1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/geometric-parity-repair-response-batch-42.md
+[LP]: https://github.com/TheorySwampland/ising-model/blob/9a6b5c08e6a90e8144c29bc3f806f0af009c55d1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/local-plaquette-parity-repair-batch-43.md
+[QF]: https://github.com/TheorySwampland/ising-model/blob/059e033ed4edc88ef60543e76cf798532231ace4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/true-vacuum-parity-rank-batch-45.md
+[ORM]: https://github.com/TheorySwampland/ising-model/blob/4903a290a54b0547c9d31fc6ddbceeede021ccf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md
+[LOR]: https://github.com/TheorySwampland/ising-model/blob/0acc2201db77f7135287e407847aa3467cb3b3fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/local-obstacle-response-floor.md
+[NCO]: https://github.com/TheorySwampland/ising-model/blob/70b71b85b207307ffb5df0e468de5aba52c4839e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/native-capacity-next.md
 [SS08]: https://arxiv.org/pdf/0808.3344v1
 [S07]: https://arxiv.org/pdf/0704.2560v3
 [ADS]: https://arxiv.org/html/1311.1937v3

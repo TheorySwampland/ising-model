@@ -2,7 +2,7 @@
 
 Unit：Ising 3.3.4。日期：2026-10-09 UTC。原题仍 **OPEN，既未证明也未否定**。本批采用两份完整非作者审查通过的有限实验／原临界两流接口，不把固定尺度精确转换障碍或极小源上界当作非高斯共形场的完成。
 
-本批接续 [第34批报告](batch-34.md)。第34研究 [b164e266d392246fd218569641383471a3b31665](https://github.com/ACACIA0047/ising-model/commit/b164e266d392246fd218569641383471a3b31665) 的45份完整原始正文共2543563 B均精确核同；独立收据 [0f69e1252499d10e4ca9a07afd793b5ed85b4745](https://github.com/ACACIA0047/ising-model/commit/0f69e1252499d10e4ca9a07afd793b5ed85b4745) 的24852 B／562 LF也全raw核同。两次CAS均在实际父提交上成功，无重试；所有未选非目录mode/type/blob保持。详情见 [已执行收据](publication-batch34.json)。
+本批接续 [第34批报告](batch-34.md)。第34研究 [b164e266d392246fd218569641383471a3b31665](https://github.com/TheorySwampland/ising-model/commit/b164e266d392246fd218569641383471a3b31665) 的45份完整原始正文共2543563 B均精确核同；独立收据 [0f69e1252499d10e4ca9a07afd793b5ed85b4745](https://github.com/TheorySwampland/ising-model/commit/0f69e1252499d10e4ca9a07afd793b5ed85b4745) 的24852 B／562 LF也全raw核同。两次CAS均在实际父提交上成功，无重试；所有未选非目录mode/type/blob保持。详情见 [已执行收据](publication-batch34.json)。
 
 ## 1. 原始目标与当前远端
 

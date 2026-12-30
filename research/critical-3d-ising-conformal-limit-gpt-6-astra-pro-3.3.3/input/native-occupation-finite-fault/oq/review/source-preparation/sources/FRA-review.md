@@ -1,6 +1,6 @@
 # Independent review: rooted FK mass and current attachment
 
-Canonical adoption, batch 94: this complete frozen complete nonauthor review is preserved below with only this two-line navigation insertion. Raw Git blob 401de1cee38cf54e2f717417cdc7933702465ae6; exact original bytes and freeze are in [the intake](../input/fk-root-attachment-intake/frozen-manuscripts.json). See [the paired document](root-mass-fk-moments-and-current-attachment.md) and [source/role audit](../input/fk-root-attachment-source-audit.md).
+Canonical adoption, batch 94: this complete frozen complete nonauthor review is preserved below with only this two-line navigation insertion. Raw Git blob 401de1cee38cf54e2f717417cdc7933702465ae6; exact original bytes and freeze are in the intake. See the paired document and source/role audit.
 
 Unit Ising 3.3.3. Reviewer: review_native_initial_cost. Author: current_six_degree_continuation. Verdict: **PASS, with no mandatory mathematical revision**, for every FRA1–FRA18 formula and the unnumbered arguments in the exact frozen manuscript identified below.
 

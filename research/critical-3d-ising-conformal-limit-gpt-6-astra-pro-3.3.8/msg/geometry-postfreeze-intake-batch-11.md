@@ -409,5 +409,5 @@ payment survives the concurrent source comparison.
 It does not settle normalization drift, uniqueness,
 non-Gaussianity, OS, or conformal covariance.
 
-[MI]: https://github.com/ACACIA0047/ising-model/blob/5a056161436b238ea1ed3c6f3983a4d1a839e4fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-source-meeting-and-iic-window-boundaries.md
-[MI review]: https://github.com/ACACIA0047/ising-model/blob/5a056161436b238ea1ed3c6f3983a4d1a839e4fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-finite-source-meeting-and-iic-window-boundaries.md
+[MI]: https://github.com/TheorySwampland/ising-model/blob/5a056161436b238ea1ed3c6f3983a4d1a839e4fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/finite-source-meeting-and-iic-window-boundaries.md
+[MI review]: https://github.com/TheorySwampland/ising-model/blob/5a056161436b238ea1ed3c6f3983a4d1a839e4fb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-finite-source-meeting-and-iic-window-boundaries.md

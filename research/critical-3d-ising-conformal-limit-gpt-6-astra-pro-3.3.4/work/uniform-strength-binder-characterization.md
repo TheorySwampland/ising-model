@@ -61,7 +61,7 @@ A_G(R,\alpha)\le C_0\delta_R^{2/3}+C_1\alpha^2.
 \tag{US5}
 \]
 
-The independently reconstructed peer [MP2](https://github.com/ACACIA0047/ising-model/blob/26ebc3e8e93ce3faa28c11520a2e28e4aba868c7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-complete-posterior.md), at fixed m, gives on the very same original experiment
+The independently reconstructed peer [MP2](https://github.com/TheorySwampland/ising-model/blob/26ebc3e8e93ce3faa28c11520a2e28e4aba868c7/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/matched-reference-complete-posterior.md), at fixed m, gives on the very same original experiment
 
 \[
 A_G(R,\alpha)\le K_m\delta_R^{1/(m+1)}

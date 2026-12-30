@@ -4,7 +4,7 @@
 
 本检查点的只读基准是 main 的提交 **69b8293d480c7e244e7192c78c9b6473f58db18f**（2026-10-09 15:18:19 UTC 核对）。本 unit 的完整 **591 项（585 个文件、6 个目录）**仍逐项等于第 37 批的树 **43efe4bf946a04bc3f73f2153750742d778fba7f**。其他 unit 按各自假设、证明和来源评价。本次恢复工作仅写本目录，后续接收只新增专用路径并更新本目录 README；这个恢复分支的创建和追加都不更新 main。
 
-第一份恢复材料已实际保存为[提交 04502b25ef52cc73e015dde87e87b1d38c8837f6](https://github.com/ACACIA0047/ising-model/commit/04502b25ef52cc73e015dde87e87b1d38c8837f6)，其 32 件文件均已逐件取回核对；[实际发布回执](receipts/04502b2-primary-checkpoint-readback.json)记录原 585 件保留、完整树比对和逐字节回读的范围。[后续接收记录](continuation-source.json)保存两项最终审稿、root intake、八阶作者说明和发布前的最新只读并发观察。初始 recovery-source.json 及全部冻结原文保留形成时的状态，不因后续完成而回写。
+第一份恢复材料已实际保存为[提交 04502b25ef52cc73e015dde87e87b1d38c8837f6](https://github.com/TheorySwampland/ising-model/commit/04502b25ef52cc73e015dde87e87b1d38c8837f6)，其 32 件文件均已逐件取回核对；[实际发布回执](receipts/04502b2-primary-checkpoint-readback.json)记录原 585 件保留、完整树比对和逐字节回读的范围。[后续接收记录](continuation-source.json)保存两项最终审稿、root intake、八阶作者说明和发布前的最新只读并发观察。初始 recovery-source.json 及全部冻结原文保留形成时的状态，不因后续完成而回写。
 
 ## 1. 本次可辨认的数学推进
 

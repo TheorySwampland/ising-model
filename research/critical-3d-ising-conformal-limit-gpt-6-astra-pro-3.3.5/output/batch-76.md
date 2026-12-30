@@ -94,7 +94,7 @@ N=0是原未衰减过程与已衰减过程的差；右端未被统一支付。
 及其实际接受原字节绑定。DSS只调用有限任意实场协方差定理。
 
 WDM只读参考定位为固定提交
-[9ccfb541中的3.3.9原稿](https://github.com/ACACIA0047/ising-model/blob/9ccfb541d3f8a832137ec1d4a69ba93993e58c77/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-dobrushin-actual-gram-mass-damping.md)，
+[9ccfb541中的3.3.9原稿](https://github.com/TheorySwampland/ising-model/blob/9ccfb541d3f8a832137ec1d4a69ba93993e58c77/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/work/weighted-dobrushin-actual-gram-mass-damping.md)，
 Git blob为13cb564b8b9eac8c31a7a87bb105d0d61d38d56b。仅使用已明示的endpoint
 曲率/Poincaré和原漂移，不采用额外weighted-Dobrushin结论或给peer新增审票，
 不复制修改peer unit。作者旧551稿+完整diff仅证明其实际阅读身份，不列为新数学前提。

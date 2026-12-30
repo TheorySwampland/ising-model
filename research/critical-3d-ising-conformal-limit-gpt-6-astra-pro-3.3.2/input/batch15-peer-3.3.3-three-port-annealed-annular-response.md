@@ -2,22 +2,22 @@
 
 Written 2026-10-06 by the capacity investigator. For three remote ports, the good-record term in the deleted-domain recursion can be averaged before dividing by a deleted two-point function. The result is an exact source-weighted combination of avoidance probabilities. It gives a bound by the exterior total variation of a single pair current, with the original full-graph source weights retained.
 
-The averaging mechanism and its exterior measurability were already proved in [annealed-domain-mixing.md](annealed-domain-mixing.md), §§1–3. The addition here is its application to the three-port annular term, including its port-count factor, ordinary fixed-source critical limit, and buffer-dependent cost in the annular deficit. The exterior comparison still contains an uncontrolled growing-source escape term. No new decay rate for the odd-source deficit or conformal response is asserted.
+The averaging mechanism and its exterior measurability were already proved in [annealed-domain-mixing.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-domain-mixing.md), §§1–3. The addition here is its application to the three-port annular term, including its port-count factor, ordinary fixed-source critical limit, and buffer-dependent cost in the annular deficit. The exterior comparison still contains an uncontrolled growing-source escape term. No new decay rate for the odd-source deficit or conformal response is asserted.
 
 ## 1. Read-only inputs and finite conventions
 
-The starting snapshot is [dd9339ece1da808d4b62cc8e0d4a739f8e8a7ed3](https://github.com/ACACIA0047/ising-model/commit/dd9339ece1da808d4b62cc8e0d4a739f8e8a7ed3). The dependency fingerprints were read directly from the following frozen files.
+The starting snapshot is [dd9339ece1da808d4b62cc8e0d4a739f8e8a7ed3](https://github.com/TheorySwampland/ising-model/commit/dd9339ece1da808d4b62cc8e0d4a739f8e8a7ed3). The dependency fingerprints were read directly from the following frozen files.
 
 | Input | SHA256 | Git blob | Adopted part |
 |---|---|---|---|
-| [annular-deficit-deleted-domain-recursion.md](annular-deficit-deleted-domain-recursion.md) | a119847567137d07ef839624e003b8b2d12a7f3416c520aceed2f8e4175fdf7e | e8350191c91225589b4b6cc5fc0ec433eafed158 | Complete records, compensation, buffers, (7)–(30) |
-| [annealed-domain-mixing.md](annealed-domain-mixing.md) | 9a9a260ac7c2169e9af645adbf7c0683de1dc9c8e52e3dae04d3542bfda9222e | 4cefe26a41baa4b5a3ba434c6cd6aa2c6892b7f8 | §§1–3: common hole law, exterior avoidance event, fixed-source passage |
-| [odd-source-annular-deficit.md](odd-source-annular-deficit.md) | de51edc43e285131f0ef17a3171bae990b265d39d3459fee8855685f9b530aa1 | 562a9d97f36b97b6d8753088c266562f00927f38 | Annular normalization and the deficit |
-| [odd-source-total-current-mixing.md](odd-source-total-current-mixing.md) | 5a104281b49128123dadf5cd230ae96f5a27a9b92dfcad7b31d4bae1fc9765b1 | d70cd8ba867c3f3d3dfe48806d13d7bb811eb8d4 | §§4–5: single-pair exterior input and its fixed-near-box scope |
-| [quadratic-annular-source-comparison.md](quadratic-annular-source-comparison.md) | 1d583e82a901b530d883d7ed09029d4cf89e26f8415f766051d39569541a6f0c | 69250e88477e475c0659aa22615b92fb5910a8e0 | Exterior comparison (6), with the full source-tail coefficient |
-| [critical-bubble-hardy-growth.md](critical-bubble-hardy-growth.md) | 3ee408346c6e3a7f8882b1a16e6b8a5f4cb12cc6a6f82d516772c6e71fc33669 | fc7b6a9e885b49b49d32bb7dbfece789aa22b1da | Global and annular bubble lower bounds |
-| [three-dimensional-flux-input-budget.md](three-dimensional-flux-input-budget.md) | 8f00c9fefd4a12eb659f5bd42bf782ca7ea85d23b4e868913739be11daa9d651 | 08d00f899783503b3b47649dd83276124418fe71 | Squared susceptibility and bubble upper budgets for the source tail |
-| [source-normalized-return-flux.md](source-normalized-return-flux.md) | b0ee67e80a59355e88e45967faa373f678f315f2b318b93e3bfacb62227fc93c | 9b34dd1fa00137e1210e3dd0ef1dc438a76767c7 | Pair-source denominator and cylinder escape passage |
+| [annular-deficit-deleted-domain-recursion.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annular-deficit-deleted-domain-recursion.md) | a119847567137d07ef839624e003b8b2d12a7f3416c520aceed2f8e4175fdf7e | e8350191c91225589b4b6cc5fc0ec433eafed158 | Complete records, compensation, buffers, (7)–(30) |
+| [annealed-domain-mixing.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-domain-mixing.md) | 9a9a260ac7c2169e9af645adbf7c0683de1dc9c8e52e3dae04d3542bfda9222e | 4cefe26a41baa4b5a3ba434c6cd6aa2c6892b7f8 | §§1–3: common hole law, exterior avoidance event, fixed-source passage |
+| [odd-source-annular-deficit.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/odd-source-annular-deficit.md) | de51edc43e285131f0ef17a3171bae990b265d39d3459fee8855685f9b530aa1 | 562a9d97f36b97b6d8753088c266562f00927f38 | Annular normalization and the deficit |
+| odd-source-total-current-mixing.md | 5a104281b49128123dadf5cd230ae96f5a27a9b92dfcad7b31d4bae1fc9765b1 | d70cd8ba867c3f3d3dfe48806d13d7bb811eb8d4 | §§4–5: single-pair exterior input and its fixed-near-box scope |
+| [quadratic-annular-source-comparison.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-annular-source-comparison.md) | 1d583e82a901b530d883d7ed09029d4cf89e26f8415f766051d39569541a6f0c | 69250e88477e475c0659aa22615b92fb5910a8e0 | Exterior comparison (6), with the full source-tail coefficient |
+| [critical-bubble-hardy-growth.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/critical-bubble-hardy-growth.md) | 3ee408346c6e3a7f8882b1a16e6b8a5f4cb12cc6a6f82d516772c6e71fc33669 | fc7b6a9e885b49b49d32bb7dbfece789aa22b1da | Global and annular bubble lower bounds |
+| [three-dimensional-flux-input-budget.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/three-dimensional-flux-input-budget.md) | 8f00c9fefd4a12eb659f5bd42bf782ca7ea85d23b4e868913739be11daa9d651 | 08d00f899783503b3b47649dd83276124418fe71 | Squared susceptibility and bubble upper budgets for the source tail |
+| source-normalized-return-flux.md | b0ee67e80a59355e88e45967faa373f678f315f2b318b93e3bfacb62227fc93c | 9b34dd1fa00137e1210e3dd0ef1dc438a76767c7 | Pair-source denominator and cylinder escape passage |
 
 Start on a finite connected graph \(\Gamma=(\mathcal V,E)\), with positive finite ferromagnetic couplings, zero field, and complete integer-current partitions
 
@@ -243,7 +243,7 @@ Splitting each summand in (13) as
 
 No extra reference-cluster hit term occurs, because \(\tau_{\mathcal A}(B)\) already restricts to good records. The separate bad-record cost enters when this bound is used in the deficit recursion.
 
-Equations (8), (9), and (14) are the older annealing and first-entry mechanism of [annealed-domain-mixing.md](annealed-domain-mixing.md), (5)–(7), with relabeled sources. Equations (11)–(15) apply that mechanism to the new port-count term.
+Equations (8), (9), and (14) are the older annealing and first-entry mechanism of [annealed-domain-mixing.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/annealed-domain-mixing.md), (5)–(7), with relabeled sources. Equations (11)–(15) apply that mechanism to the new port-count term.
 
 ## 4. Ordinary critical convergence at fixed sources and fixed buffers
 
@@ -329,7 +329,7 @@ Both roots \(u,z\), for \(z\in\mathcal A_j\), lie in \(\Lambda_{2R_j}\). Define 
 \tag{20}
 \]
 
-The primary exterior result adopted in [odd-source-total-current-mixing.md](odd-source-total-current-mixing.md), §5, gives \(\mathfrak m_h(s)\to0\) for every fixed \(h\). It permits any two roots in that fixed box, not only adjacent roots. It gives no stated rate for a growing \(h\).
+The primary exterior result adopted in odd-source-total-current-mixing.md, §5, gives \(\mathfrak m_h(s)\to0\) for every fixed \(h\). It permits any two roots in that fixed box, not only adjacent roots. It gives no stated rate for a growing \(h\).
 
 Put
 
@@ -498,7 +498,7 @@ The available exterior theorem is stronger than the fixed-near-box qualitative s
 m_j\ge12R_j,\qquad H_j\ge2m_j,\qquad s_j\ge6H_j,
 \]
 
-and \(\ell_j\ge1\) separated regular scales in \([m_j,H_j/2]\), with the common admissible marker sets required by [quadratic-annular-source-comparison.md](quadratic-annular-source-comparison.md), (1)–(4). Its proved three-dimensional theorem gives
+and \(\ell_j\ge1\) separated regular scales in \([m_j,H_j/2]\), with the common admissible marker sets required by [quadratic-annular-source-comparison.md](../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/quadratic-annular-source-comparison.md), (1)–(4). Its proved three-dimensional theorem gives
 
 \[
 \mathfrak m_{2R_j}(s_j)

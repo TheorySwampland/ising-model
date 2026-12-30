@@ -4,7 +4,7 @@ Research date: 2026-10-06. The exact endpoint-tightness checker exposed a failur
 
 The scope of the correction is important: this is a countercheck to using the displayed expression as an arbitrary-finite-graph, repeated-label inequality. It is not a counterexample to ADC's four-dimensional Gaussian limit theorem. No conclusion is drawn about an uninspected version or erratum. The ordinary Lee--Yang theorem and Gaussian/Wick domination are distinct valid inputs, reconstructed in the forms needed below.
 
-[Source record](../input/sources/endpoint-tightness-gaussian-alternative.json) | [Exact checks](../checks/check_endpoint_tightness_gaussian.py)
+[Source record](../../../../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/endpoint-tightness-gaussian-alternative.json) | [Exact checks](../../../../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/checks/check_endpoint_tightness_gaussian.py)
 
 ## 1. A literal formula that cannot be the required all-order bound
 

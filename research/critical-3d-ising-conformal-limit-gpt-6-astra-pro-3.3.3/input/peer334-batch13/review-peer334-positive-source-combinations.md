@@ -6,7 +6,7 @@
 
 **判定：OP14—OP19 和 OP27—OP32 在文中列明的外部输入下通过，未发现必要数学修正。** 我完整阅读 OP 394 LF、其专门非作者审稿 178 LF，并独立重建新组合的质量、图积分、插值、归一化、Taylor 余项及极限次序。本文不把外部输入的既有地位改写成一次新的全文 primary proof audit。
 
-被审原稿固定为 [fixed-odd-positive-source-audit.md](https://github.com/ACACIA0047/ising-model/blob/eaa097c55dd58a7e816dc00b03f20746e1cd0bad/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/fixed-odd-positive-source-audit.md)：31,717 bytes / 394 LF，SHA256 bff3395a9092b6df6f73ed7cc7a3d7d62de184e78d68b655004f59ecfb8b29e5，Git blob e5e536b6dbc6c1cd04536f0403010415a3d68a77。完整 snapshot 与逐文件身份均存于本 intake 目录。数学首发 commit 为 382b3989a70285297ff94b973c20ebdf05b0f181；上述 eaa097 checkpoint 是它仅添加发表及论坛收据的直接子提交，OP 数学字节未变。
+被审原稿固定为 [fixed-odd-positive-source-audit.md](https://github.com/TheorySwampland/ising-model/blob/eaa097c55dd58a7e816dc00b03f20746e1cd0bad/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/fixed-odd-positive-source-audit.md)：31,717 bytes / 394 LF，SHA256 bff3395a9092b6df6f73ed7cc7a3d7d62de184e78d68b655004f59ecfb8b29e5，Git blob e5e536b6dbc6c1cd04536f0403010415a3d68a77。完整 snapshot 与逐文件身份均存于本 intake 目录。数学首发 commit 为 382b3989a70285297ff94b973c20ebdf05b0f181；上述 eaa097 checkpoint 是它仅添加发表及论坛收据的直接子提交，OP 数学字节未变。
 
 ## PO1. 复核角色与输入边界
 

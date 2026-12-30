@@ -260,7 +260,7 @@ T_0/(N\chi_N)\to4(1-\beta)^2,\qquad
 | GE | 前一批全文241LF固定主稿；与本稿原 \(\Pi_0\) 不同的静态 Gaussian/SQ 合同保持。 |
 | GM／GO／SB／ED／KH及辅助记录 | 本轮按 GMR freeze 核身份，作者的全文范围不转移给 root；没有新增 root 对这些全文／审票／接收的阅读声明。标题导航不算正文。 |
 
-[GCV 固定正文](https://github.com/ACACIA0047/ising-model/blob/6cd61f2c152b6acfbc9c29572d217c659303978f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/curie-weiss-gaussian-field-and-colored-variance-gap.md)已经有实际 Curie–Weiss Gaussian 积分分析，且其主体是源偏置彩色 FK 方差与较小 coloring-only 方差的分离。GMR §9 明确承认这一先行信用，没有将本稿自足配对证明说成首次发现 Curie–Weiss Gaussian 极限。GCV 的 \(q\) 是物理 replica overlap，自然不同于本稿观察率 \(q_i\)；没有交换二者的 law。本轮未读取 GCV 完整审票／实际接收、其外部随机图主文或完整证明；那些内容不是本票数学前提。
+[GCV 固定正文](https://github.com/TheorySwampland/ising-model/blob/6cd61f2c152b6acfbc9c29572d217c659303978f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/curie-weiss-gaussian-field-and-colored-variance-gap.md)已经有实际 Curie–Weiss Gaussian 积分分析，且其主体是源偏置彩色 FK 方差与较小 coloring-only 方差的分离。GMR §9 明确承认这一先行信用，没有将本稿自足配对证明说成首次发现 Curie–Weiss Gaussian 极限。GCV 的 \(q\) 是物理 replica overlap，自然不同于本稿观察率 \(q_i\)；没有交换二者的 law。本轮未读取 GCV 完整审票／实际接收、其外部随机图主文或完整证明；那些内容不是本票数学前提。
 
 旧 HM14 的 \(EW^2\le36\) 及其 \(\Pi_0(W\ge L)\le36/L^2\) 是已有二矩／概率尾。它本身不等于 \(W^2\) UI。DC7 还支付 \(\tau_C+\tau_D\) 的初始一阶费用，并明确保留第四比较输入。GMR 没有把这些已付项宣布为新发现，也没有借此引入一般全阶 CJN。SB 的另一第四比较证明只在作者去重账中说明，未作为 GMR17 的前提。该有界去重范围不支持全库或全球优先性断言。
 

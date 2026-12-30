@@ -30,10 +30,10 @@ spin convergence, or conformal covariance.
 
 The following complete texts were read at the checkpoint:
 
-- Unit 2 [native-augmented-collision.md](https://github.com/ACACIA0047/ising-model/blob/f5ca57e40fb8ed7e8ebd6bdffea1b5a4cb0bacd0/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md), blob 2054dd3117b45bc616415c53e01df5fb7f92c416.
-- Its [independent review](https://github.com/ACACIA0047/ising-model/blob/f5ca57e40fb8ed7e8ebd6bdffea1b5a4cb0bacd0/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision-review.md), blob a9eca392f58a6ee406c7b53e5e84b0dc76cb2ebf.
-- Pro [survival-weighted-occupation-transport.md](https://github.com/ACACIA0047/ising-model/blob/f5ca57e40fb8ed7e8ebd6bdffea1b5a4cb0bacd0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/survival-weighted-occupation-transport.md), blob cfb14dd558325f09907670d5dd13cc4e92413cae.
-- Its [self-review](https://github.com/ACACIA0047/ising-model/blob/f5ca57e40fb8ed7e8ebd6bdffea1b5a4cb0bacd0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-survival-weighted-occupation-transport.md), blob c2c55452fdf14dd351f68f4502abd68a9a016b35.
+- Unit 2 [native-augmented-collision.md](https://github.com/TheorySwampland/ising-model/blob/f5ca57e40fb8ed7e8ebd6bdffea1b5a4cb0bacd0/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision.md), blob 2054dd3117b45bc616415c53e01df5fb7f92c416.
+- Its [independent review](https://github.com/TheorySwampland/ising-model/blob/f5ca57e40fb8ed7e8ebd6bdffea1b5a4cb0bacd0/research/critical-3d-ising-conformal-limit-2/msg/native-augmented-collision-review.md), blob a9eca392f58a6ee406c7b53e5e84b0dc76cb2ebf.
+- Pro [survival-weighted-occupation-transport.md](https://github.com/TheorySwampland/ising-model/blob/f5ca57e40fb8ed7e8ebd6bdffea1b5a4cb0bacd0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/survival-weighted-occupation-transport.md), blob cfb14dd558325f09907670d5dd13cc4e92413cae.
+- Its [self-review](https://github.com/TheorySwampland/ising-model/blob/f5ca57e40fb8ed7e8ebd6bdffea1b5a4cb0bacd0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-survival-weighted-occupation-transport.md), blob c2c55452fdf14dd351f68f4502abd68a9a016b35.
 
 The reviews have different provenance: the first is an independent-agent
 audit; the second explicitly identifies itself as proof self-review with
@@ -42,9 +42,9 @@ checking the new finite identities.
 
 The relevant source-transfer, complete-record, and critical-passage
 sections of
-[defect-controlled-native-hole-neutrality.md](https://github.com/ACACIA0047/ising-model/blob/f5ca57e40fb8ed7e8ebd6bdffea1b5a4cb0bacd0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-controlled-native-hole-neutrality.md)
+[defect-controlled-native-hole-neutrality.md](https://github.com/TheorySwampland/ising-model/blob/f5ca57e40fb8ed7e8ebd6bdffea1b5a4cb0bacd0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/defect-controlled-native-hole-neutrality.md)
 and
-[native-boundary-interaction.md](https://github.com/ACACIA0047/ising-model/blob/f5ca57e40fb8ed7e8ebd6bdffea1b5a4cb0bacd0/research/critical-3d-ising-conformal-limit-2/msg/native-boundary-interaction.md)
+[native-boundary-interaction.md](https://github.com/TheorySwampland/ising-model/blob/f5ca57e40fb8ed7e8ebd6bdffea1b5a4cb0bacd0/research/critical-3d-ising-conformal-limit-2/msg/native-boundary-interaction.md)
 were also inspected. Scratch copies of these six files have been checked
 against their Git blob hashes. The accompanying input manifest retains
 the exact URLs, byte counts, blob hashes, and SHA256 values.
@@ -268,7 +268,7 @@ critical extension uses a full-component localization package; it is
 not derived from Panis local IIC convergence.
 
 The exact cited localization source is Pro
-[native-component-finite-volume-localization.md](https://github.com/ACACIA0047/ising-model/blob/b9f89a746ec93a45897366370e86a1d2cbf63a2c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md),
+[native-component-finite-volume-localization.md](https://github.com/TheorySwampland/ising-model/blob/b9f89a746ec93a45897366370e86a1d2cbf63a2c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md),
 commit b9f89a746ec93a45897366370e86a1d2cbf63a2c, blob
 7884d5518d30a644b4882b25fff05251cf61dc5a. I reread its Sections 1–4
 at this checkpoint, including the reconstructed finite reflected

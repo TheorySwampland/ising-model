@@ -164,8 +164,8 @@ I completely read both frozen objects at commit `485766aeae9e747ea9a197efdbd9cb5
 
 | Object | Exact blob | Verified body |
 |---|---|---:|
-| [RRT143 main manuscript](https://github.com/ACACIA0047/ising-model/blob/485766aeae9e747ea9a197efdbd9cb5ca80c4a0f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/reroot143-source-row-formation-20261013.md) | `15e179be6ac101d4e091834f3d8e7509f8ec8c1a` | 9,674 ASCII bytes; 122 LF |
-| [ARM143 conditional companion](https://github.com/ACACIA0047/ising-model/blob/485766aeae9e747ea9a197efdbd9cb5ca80c4a0f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/reroot143-pendant-arms-formation-20261013.md) | `bd082a204ea61de083ae4fd45fb7990cb7270a4f` | 7,214 ASCII bytes; 90 LF |
+| [RRT143 main manuscript](https://github.com/TheorySwampland/ising-model/blob/485766aeae9e747ea9a197efdbd9cb5ca80c4a0f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/reroot143-source-row-formation-20261013.md) | `15e179be6ac101d4e091834f3d8e7509f8ec8c1a` | 9,674 ASCII bytes; 122 LF |
+| [ARM143 conditional companion](https://github.com/TheorySwampland/ising-model/blob/485766aeae9e747ea9a197efdbd9cb5ca80c4a0f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/reroot143-pendant-arms-formation-20261013.md) | `bd082a204ea61de083ae4fd45fb7990cb7270a4f` | 7,214 ASCII bytes; 90 LF |
 
 I freshly read `AGENTS.md`, not `AGENTS2.md`. I reused my actual readings of **OC lines 88–229**, blob `c4cbc0c1d3b02cab35718207508a6427d76f2d9a`, and **GT lines 1–120**, blob `265ace9dfa1c28dd54d889b71c3f3019e238007a`. I did not expand into their ancestors, the cited overlap-navigation files, peer units or PAT144.
 

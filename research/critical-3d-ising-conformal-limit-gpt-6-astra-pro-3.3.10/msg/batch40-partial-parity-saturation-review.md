@@ -153,6 +153,6 @@ The source remains the full original Gaussian, with the full original variance. 
 
 The final review and scratch batch40-pps-review-handoff.json will carry exact identities and actual complete readback records after writing. Their byte checks are integrity checks, not mathematical experiments. The candidate, mirror, source and initial-freeze records remain unchanged. Subsequent author/root reception, main status adoption, navigation integration and publication are separate actions and are not additional reviews. The original problem remains **OPEN**.
 
-[CWC]: https://github.com/ACACIA0047/ising-model/blob/9a4e2c1e9d89a3194ba2450f6162b97d5cd85e26/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-wiring-cavity-bound.md
-[ORM]: https://github.com/ACACIA0047/ising-model/blob/4903a290a54b0547c9d31fc6ddbceeede021ccf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md
+[CWC]: https://github.com/TheorySwampland/ising-model/blob/9a4e2c1e9d89a3194ba2450f6162b97d5cd85e26/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/conditional-wiring-cavity-bound.md
+[ORM]: https://github.com/TheorySwampland/ising-model/blob/4903a290a54b0547c9d31fc6ddbceeede021ccf0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/obstacle-response-measure.md
 [ADS]: https://arxiv.org/html/1311.1937v3

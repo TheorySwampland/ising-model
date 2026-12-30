@@ -1,6 +1,6 @@
 # 52d694c8：新热核证书、边界剩余量与实际键源的定向只读核查
 
-日期：2026-10-07。读取固定在 main 提交 [52d694c8b02206c991d8d7483f129b8eeddcbb41](https://github.com/ACACIA0047/ising-model/commit/52d694c8b02206c991d8d7483f129b8eeddcbb41)，tree 为 26904c06ece3cefc0dfe868f48223c363ff3e292。新增数学批次为 3.3.4 的 [7fee7cce76e27214e326c8f4589b62c7c5a0d832](https://github.com/ACACIA0047/ising-model/commit/7fee7cce76e27214e326c8f4589b62c7c5a0d832)；其后续记录提交是本次固定头。相对本 unit 最后数学提交 3cbe7cc46e65b8c0efa3aa0413e632a5ba999472，完整树有 32 个变化文件，均在 3.3.4；没有本 unit、根规则或删除变化。
+日期：2026-10-07。读取固定在 main 提交 [52d694c8b02206c991d8d7483f129b8eeddcbb41](https://github.com/TheorySwampland/ising-model/commit/52d694c8b02206c991d8d7483f129b8eeddcbb41)，tree 为 26904c06ece3cefc0dfe868f48223c363ff3e292。新增数学批次为 3.3.4 的 [7fee7cce76e27214e326c8f4589b62c7c5a0d832](https://github.com/TheorySwampland/ising-model/commit/7fee7cce76e27214e326c8f4589b62c7c5a0d832)；其后续记录提交是本次固定头。相对本 unit 最后数学提交 3cbe7cc46e65b8c0efa3aa0413e632a5ba999472，完整树有 32 个变化文件，均在 3.3.4；没有本 unit、根规则或删除变化。
 
 本次针对可能影响已有 LP／LCF、Gaussian 源预算和 AJ 的内容分工阅读全文。其他 unit 仍只读，结论按实际推导和前提判断。本记录不整体认证这 32 个文件，也不将新状态中的全部引文自动视为已经审查。
 
@@ -27,7 +27,7 @@
 
 旧 bond-reflection 固定于 ebb004c0d9f62e2e27cd89c79249941493201241，blob 为 73ad69adb4c941fdcd623bc95f6d8df875e08a27。完整比较只有标题后的 620 bytes 后继说明，行数由 460 增至 462；GFF Hessian 构造、反射正性及旧切片障碍正文完全相同。因此本 unit 已发布 [AJ](../work/axial-jet-obstruction.md) 的固定来源没有被一个未审数学改稿替代。
 
-实际键源所需 [3.3.5 Dirichlet 传递 DF1–DF29](https://github.com/ACACIA0047/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dirichlet-fusion-transfer.md)，blob a51e8ffcc5823000693a74635c7f653fd8845463，本次由 audit_native_reflection 直接全文读取、重建 547 行，未以新 peer review 标签替代该传递。midpoint 增量的 [unit 2 固定来源](https://github.com/ACACIA0047/ising-model/blob/db4d44703309c9d88a38273b44e4dd55c9b21060/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md) blob 577686c156996263c9573fa4ab720585d3c9f46c，与 ebb 旧 blob b40f98171767a6d13992d307873b901de4184b8b 作完整 diff；原 (1)–(60) 正文未变，新增 (61)–(73) 直接全文读取并复算。这里没有再次全文审定全部旧 HQ 主稿和底层原始论文；已采用的早期实际输入按本轮既有审查归属。
+实际键源所需 [3.3.5 Dirichlet 传递 DF1–DF29](https://github.com/TheorySwampland/ising-model/blob/ebb004c0d9f62e2e27cd89c79249941493201241/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/dirichlet-fusion-transfer.md)，blob a51e8ffcc5823000693a74635c7f653fd8845463，本次由 audit_native_reflection 直接全文读取、重建 547 行，未以新 peer review 标签替代该传递。midpoint 增量的 [unit 2 固定来源](https://github.com/TheorySwampland/ising-model/blob/db4d44703309c9d88a38273b44e4dd55c9b21060/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-contact-covariance.md) blob 577686c156996263c9573fa4ab720585d3c9f46c，与 ebb 旧 blob b40f98171767a6d13992d307873b901de4184b8b 作完整 diff；原 (1)–(60) 正文未变，新增 (61)–(73) 直接全文读取并复算。这里没有再次全文审定全部旧 HQ 主稿和底层原始论文；已采用的早期实际输入按本轮既有审查归属。
 
 Gaussian 热核 review 的绑定对象是较早的 17,854-byte 主稿 blob 027717836a25ecb834505be9463d38d9f2bd3f38。本次没有假定该旧未发布对象已经保存，也没有把它的 review 标签直接套到新正文；采用的是表中当前 18,052-byte 主稿的独立全文重算。Ding–Song–Sun v3 的 Corollary 1.3、式 (1.4) 及 Remarks 1.2/1.4 亦由该审读分支直接打开核对，所用为任意混合场相对零场的协方差上界，不是两组混合场之间的单调比较。
 

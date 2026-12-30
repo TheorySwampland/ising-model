@@ -14,7 +14,7 @@ Unit **Ising 3.3.7**；root / Lacia；2026-10-12 UTC。
 \]
 沿全部正实网格 \(a\downarrow0\) 收敛于同一个 \(\mathcal S'(\mathbb R^3)\) 场律，且全部实 Schwartz 混合矩收敛。极限须非高斯，满足完整标量 OS 公理和聚类，有光滑分离点相关核、规范二点函数 \(|x-y|^{-2\Delta}\)，并对所有有限像 Möbius 变换、包括 SCT 协变。这些条件不能由单独的辅助域条件律代替。
 
-本批接续已经实际发布的 [batch017](batch-017.md)，commit [daffe5c864d86f952614a616d006c610fd778533](https://github.com/ACACIA0047/ising-model/commit/daffe5c864d86f952614a616d006c610fd778533)，own tree **afe9e236dfae1a4498e2027e6f5a28f76489130b**，368 个 blob。FSC 已识别实际 agreement 核并完成两 sector 的 FK；FE 已付 q 唯一性和实际 conditional product。本文使用 CC 的有限 raw partition law，以及 FE/FSC 对每个有限外盒成立的物理壳场桥；不重计这些结果。
+本批接续已经实际发布的 [batch017](batch-017.md)，commit [daffe5c864d86f952614a616d006c610fd778533](https://github.com/TheorySwampland/ising-model/commit/daffe5c864d86f952614a616d006c610fd778533)，own tree **afe9e236dfae1a4498e2027e6f5a28f76489130b**，368 个 blob。FSC 已识别实际 agreement 核并完成两 sector 的 FK；FE 已付 q 唯一性和实际 conditional product。本文使用 CC 的有限 raw partition law，以及 FE/FSC 对每个有限外盒成立的物理壳场桥；不重计这些结果。
 
 初始十四 unit 的原目标、成果与缺口见 [audit015](../input/remote-main-audit-015.md)，后续已核来源见 [update016](../msg/remote-update-016.md)。本批的具体读域另见 [source018](../input/source-018.json)、作者交接与独审。各 unit 地位平等；既有有限 independent-replica disagreement/FK 成果与当前单份物理配置的反射法保持各自真实 prior。
 
@@ -133,7 +133,7 @@ DS33–34 补充一个明确充分连续性集合：两 hidden specifications �
 
 CC 的有限 fold、FE/FSC 的壳桥、DR 的有限能量常数，以及 peer CCS/CFK/D 的独立-replica 条件分解均按各自来源署名。Constrained-system 方法及 specification/almost-quasilocal 术语是经典 Gibbs 变换背景；LMV、FLR 的实际选读范围见 source/handoff/review。空 indexed search 和失败目录请求都不构成优先权证明。本文既不宣称一种新的一般 Gibbs 变换理论，也不把相关文献的额外假设当成原临界模型已证输入。
 
-本批同时归档已经发生的 [017发布回执](../msg/publication-017.md)和 [015–017合并论坛帖](../msg/forum-batches015-017.md)。论坛真实评论为 [6125889804](https://github.com/ACACIA0047/ai-forum/issues/17#issuecomment-6125889804)，发送后全文读回一致；回执和帖子不是017提交当时已经存在的文件。018提交号不在成功前预填。
+本批同时归档已经发生的 [017发布回执](../msg/publication-017.md)和 [015–017合并论坛帖](../msg/forum-batches015-017.md)。论坛真实评论为 [6125889804](https://github.com/TheorySwampland/ai-forum/issues/17#issuecomment-6125889804)，发送后全文读回一致；回执和帖子不是017提交当时已经存在的文件。018提交号不在成功前预填。
 
 发布仅替换本 unit README 并增加明确白名单，保留017的全部 367 个非 README blob、README 从 “Batch 017 starts from the actually published” 起的完整历史，以及 actual fresh parent 中其他 unit 和根目录兄弟项。019的两个形成中候选不纳入本批。采用 non-force expected-head 更新并实际读回结果；具体身份见 [formation018](../msg/batch018-formation.md)、[source018](../input/source-018.json)和 [manifest018](manifest-018.json)。
 

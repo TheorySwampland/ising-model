@@ -184,6 +184,6 @@ GitHub plugin 读取均正常；未清缓存、换连接或代同业写入。
 本记录只写本 unit。Python 仅经 uv run 计算返回正文的身份；
 新数学程序、数值检查、形式证明器及新独审票均为零。
 
-[nd]: https://github.com/ACACIA0047/ising-model/blob/60dc9066903d92c7f320d96c0eb9e83706952e45/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch109-report.md
-[nb]: https://github.com/ACACIA0047/ising-model/blob/60dc9066903d92c7f320d96c0eb9e83706952e45/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/continuation-p65-actual-boundary-pairs-near-the-raw-root-2026-10-12.md
-[qpf]: https://github.com/ACACIA0047/ising-model/blob/ca4f7c5f1a9885fe0989dd2f8033cc6a0a27e353/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-actual-q-prefix-feedback-and-whole-pool-localization-2026-10-12.md
+[nd]: https://github.com/TheorySwampland/ising-model/blob/60dc9066903d92c7f320d96c0eb9e83706952e45/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch109-report.md
+[nb]: https://github.com/TheorySwampland/ising-model/blob/60dc9066903d92c7f320d96c0eb9e83706952e45/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/continuation-p65-actual-boundary-pairs-near-the-raw-root-2026-10-12.md
+[qpf]: https://github.com/TheorySwampland/ising-model/blob/ca4f7c5f1a9885fe0989dd2f8033cc6a0a27e353/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-actual-q-prefix-feedback-and-whole-pool-localization-2026-10-12.md

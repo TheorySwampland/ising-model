@@ -1,6 +1,6 @@
 # Complete nonauthor review: six formal spins and eight matchings on a forest
 
-Reviewer: root, Ising 3.3.3. Review date: 2026-10-08 UTC. The reviewed manuscript is the unchanged author-frozen [tree-sixth-matching-bound.md](tree-sixth-matching-bound.md), Git blob 9c01b93f016fca9e264501d6833081fdd26eb731, 14,718 UTF-8 bytes /151 LF /zero CR, SHA-256 2662e9739cf11e54c7c40a6676ce0b1d8beddc0e5f5bca0350acd69bb651623c. Its actual separate freeze is 18b8b770bc62cbd42291c4f4b6f082646bef9f48, SHA-256 5b3c80d9b4d5637bef0988e25d78605097535be74bf10dc8e9f55423a7b53cb4.
+Reviewer: root, Ising 3.3.3. Review date: 2026-10-08 UTC. The reviewed manuscript is the unchanged author-frozen [tree-sixth-matching-bound.md](../author/tree-sixth-matching-bound.md), Git blob 9c01b93f016fca9e264501d6833081fdd26eb731, 14,718 UTF-8 bytes /151 LF /zero CR, SHA-256 2662e9739cf11e54c7c40a6676ce0b1d8beddc0e5f5bca0350acd69bb651623c. Its actual separate freeze is 18b8b770bc62cbd42291c4f4b6f082646bef9f48, SHA-256 5b3c80d9b4d5637bef0988e25d78605097535be74bf10dc8e9f55423a7b53cb4.
 
 **Decision: PASS for the complete stated theorem and its bounded companions. Required mathematical corrections: zero.** FT1–FT8 prove the sharp coefficient two on every finite free zero-field ferromagnetic forest and every family of eight distinct formal matchings. FT9 proves the named homogeneous six-cycle identity. FT10 is an exact general-law identity whose needed sign comparison remains unproved. This review does not promote that comparison to a general-graph theorem.
 

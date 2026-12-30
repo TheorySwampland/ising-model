@@ -1,5 +1,5 @@
 # Independent nonauthor review of the spin-operator certificate ceiling
-Publication navigation: [batch report](../output/continuation-spin-operator-and-pin-response-2026-10-09.md) · [reviewed main](spin-operator-ceiling-for-direct-allocation-certificates.md) · [exact frozen originals](../input/spin-operator-ceiling-intake/frozen-manuscripts.json). The nonauthor review discloses prefreeze synopsis exposure without proof contribution; historical freeze statements below retain their original scope. The reviewed mathematical body is unchanged.
+Publication navigation: [batch report](../../../../../all-strength-even-continuation/own106-107-intake/sources/output/continuation-spin-operator-and-pin-response-2026-10-09.md) · [reviewed main](spin-operator-ceiling-for-direct-allocation-certificates.md) · exact frozen originals. The nonauthor review discloses prefreeze synopsis exposure without proof contribution; historical freeze statements below retain their original scope. The reviewed mathematical body is unchanged.
 
 
 Unit: Ising 3.3.3. Reviewer: retained_profile_continuation. Author under review: review_native_initial_cost (NI). Decision: **PASS, no required mathematical or scope revision** of the exact frozen SOC1–14 manuscript and its unnumbered arguments. The original problem remains open.

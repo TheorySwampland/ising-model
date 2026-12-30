@@ -19,13 +19,13 @@ The transferred theorem is precisely
 \]
 in the prescribed three-dimensional nearest-neighbor critical free state. Its proof and primary inputs were independently reconstructed for adoption here; no novelty claim is made for (1).
 
-Write \(q(n)=G(ne_1)\), \(H_N=\sum_{k=0}^N(k+2)q(k)\), and \(a_N=\chi_N/N^2\). The [archived Duminil-Copin–Panis theorem](../../critical-3d-ising-conformal-limit/input/arxiv/2404.05700v2/source/mainv3.tex) gives \(q(N)[\chi_{4N}+NH_{4N}]\ge c\) for every sufficiently large critical \(N\). Its stated restriction \(N\le L(\beta)\) imposes no critical upper cutoff, because the sharp-length definition explicitly gives \(L(\beta_c)=\infty\). MMS shell counting gives \(\chi_{4N}\le CNH_{4N}\), hence
+Write \(q(n)=G(ne_1)\), \(H_N=\sum_{k=0}^N(k+2)q(k)\), and \(a_N=\chi_N/N^2\). The [archived Duminil-Copin–Panis theorem](../../critical-3d-ising-conformal-limit/input/arxiv/2404.05700v2/README.md) gives \(q(N)[\chi_{4N}+NH_{4N}]\ge c\) for every sufficiently large critical \(N\). Its stated restriction \(N\le L(\beta)\) imposes no critical upper cutoff, because the sharp-length definition explicitly gives \(L(\beta_c)=\infty\). MMS shell counting gives \(\chi_{4N}\le CNH_{4N}\), hence
 \[
 q(N)NH_{4N}\ge c'>0.
 \tag{2}
 \]
 
-The [archived Aizenman–Duminil-Copin theorem](../../critical-3d-ising-conformal-limit/input/arxiv/1912.07973v4/source/4D_triviality_June_2021_final.tex), Theorem 5.6, explicitly applies to \(d>2\), \(\beta\le\beta_c\), and all pairs of radii. It gives \(a_L\le C a_K\) for \(L\ge K\). Thus either \(a_N\to0\), or \(\liminf a_N>0\). In the latter case a fixed sufficiently wide annulus has susceptibility mass of order \(N^2\), and MMS gives \(q(N)\ge c/N\), proving (1).
+The [archived Aizenman–Duminil-Copin theorem](../../critical-3d-ising-conformal-limit/input/arxiv/1912.07973v4/README.md), Theorem 5.6, explicitly applies to \(d>2\), \(\beta\le\beta_c\), and all pairs of radii. It gives \(a_L\le C a_K\) for \(L\ge K\). Thus either \(a_N\to0\), or \(\liminf a_N>0\). In the latter case a fixed sufficiently wide annulus has susceptibility mass of order \(N^2\), and MMS gives \(q(N)\ge c/N\), proving (1).
 
 The axial positive spectrum deserves a scope clarification. The printed Proposition 5.3 is stated below criticality. For the axial test its measure, transported to \([0,1]\), has total mass \(q(0)=1\). The critical free correlations are the limits as \(\beta\uparrow\beta_c\): GKS lets the two increasing suprema over \(\beta<\beta_c\) and finite free boxes commute, and finite-box correlations are continuous in \(\beta\). Compactness of probability measures on \([0,1]\) therefore passes their moments to the critical state. Equivalently, the finite-free-transverse positive transfer construction gives the same representation. Neither route assumes critical off-axis scalar spectral positivity or identifies matrix-entry positivity with positive spectrum.
 

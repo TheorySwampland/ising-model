@@ -6,7 +6,7 @@ Unit: **Ising 3.3.5**. Audit author: internal subagent `/root/remote_units_oct11
 
 This record preserves a read-only peer audit and its later authorized transcription. The reviewed remote snapshot is:
 
-- Repository: [ACACIA0047/ising-model](https://github.com/ACACIA0047/ising-model).
+- Repository: [ACACIA0047/ising-model](https://github.com/TheorySwampland/ising-model).
 - Main commit: **36dd5e1c01205d9a62dc71c9704ccd316e4aabaa**.
 - Research tree: **0eadcec742c39fa4fa9f9f0fbe09bf5c3950fa58**.
 - Comparison baseline: **c25e2dd9b59b8a53287fd802adf69c496131ef8d**.

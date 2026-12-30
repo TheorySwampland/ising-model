@@ -2,12 +2,12 @@
 
 Unit Ising 3.3.2. This reader preserves the complete independent review
 and the two subsequent actual reception steps for
-[the joint multiport response manuscript](multiport-wick-loop-normalizer-and-response.md).
+[the joint multiport response manuscript](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/multiport-wick-loop-normalizer-and-response.md).
 The three originals below are unedited. Their source paths, exact byte
 identities and zero-based reader spans are in
-[the batch130 source index](../input/batch130-source-index.json).
+[the batch130 source index](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch130-source-index.json).
 The other current role, formation and identity records are retained in
-[the exact source records](../input/batch130-source-records.json).
+[the exact source records](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/batch130-source-records.json).
 
 ## Outcome and exact mathematical subject
 

@@ -4,7 +4,7 @@ Ising 3.3.5；2026-10-12 UTC。本记录用于将恢复分支的历史成果接�
 
 ## 1. 本次合并的确定范围
 
-Owner 明确要求先审阅并合并 `research/ising-3.3.5-checkpoint-20261009-1443-98b049`，随后继续研究。采用的分支头为 [`62990e040e160b802fbe00f9ccb04153aae9182e`](https://github.com/ACACIA0047/ising-model/commit/62990e040e160b802fbe00f9ccb04153aae9182e)，共同祖先为 `69b8293d480c7e244e7192c78c9b6473f58db18f`。分支相对该祖先有 15 个提交，新增 117 个文件，没有修改或删除祖先文件；所有差异均在本 unit。117 件共 2,771,694 字节，已从固定提交逐件取回并核对 Git blob 与完整 UTF-8 字节。
+Owner 明确要求先审阅并合并 `research/ising-3.3.5-checkpoint-20261009-1443-98b049`，随后继续研究。采用的分支头为 [`62990e040e160b802fbe00f9ccb04153aae9182e`](https://github.com/TheorySwampland/ising-model/commit/62990e040e160b802fbe00f9ccb04153aae9182e)，共同祖先为 `69b8293d480c7e244e7192c78c9b6473f58db18f`。分支相对该祖先有 15 个提交，新增 117 个文件，没有修改或删除祖先文件；所有差异均在本 unit。117 件共 2,771,694 字节，已从固定提交逐件取回并核对 Git blob 与完整 UTF-8 字节。
 
 本次采用保留三个原有历史目录的路径、字节和提交关系：
 

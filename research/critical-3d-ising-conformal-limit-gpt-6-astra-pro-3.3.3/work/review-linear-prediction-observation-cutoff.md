@@ -16,7 +16,7 @@ The logarithmic choice in LCF10 makes it vanish. Adding the same-sequence Riesz 
 
 ## 1. Source scope and relation to the earlier manuscript
 
-The root reviewer previously read all of the exact finite observation proof [markov-gaussian-observation.md](markov-gaussian-observation.md), SHA256 81dc0bd2d0de9897042d439872321694ed51c01cd61bf9cac62fa47a8ea7c090, together with its complete independent review. The proof was published in the own-unit batch [d9f805d7b3806cb608e49a7d53f2c84d85e2c336](https://github.com/ACACIA0047/ising-model/commit/d9f805d7b3806cb608e49a7d53f2c84d85e2c336).
+The root reviewer previously read all of the exact finite observation proof [markov-gaussian-observation.md](markov-gaussian-observation.md), SHA256 81dc0bd2d0de9897042d439872321694ed51c01cd61bf9cac62fa47a8ea7c090, together with its complete independent review. The proof was published in the own-unit batch [d9f805d7b3806cb608e49a7d53f2c84d85e2c336](https://github.com/TheorySwampland/ising-model/commit/d9f805d7b3806cb608e49a7d53f2c84d85e2c336).
 
 For [linear-plane-projection.md](linear-plane-projection.md), the root reviewer read the entire 689-line scratch candidate, the complete archival diff, and the entire 290-line independent review. The formal author hash is c75fb71f4946c257384f6c3c776b93c54cacfc96fe99f94472f9b983a989af40. Its exact finite covariance lower bound, graph-core passage, reflected-moment identity and conditional Riesz deficit are the inputs used below. The new cutoff is not an input to that earlier proof or its independent review.
 

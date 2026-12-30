@@ -57,7 +57,7 @@ The same argument and a union bound handle any finite list of original membershi
 \tag{3}
 \]
 
-The primary source is the [archived Panis source](../input/arxiv/2406.15243v2/source/SusceptibilityV1.tex): the backbone definition and chain rule occur in Section 4.2, and the localization argument in the proof of Proposition 3.2. Immediately after that proposition, Panis states that its augmented-current conclusions also hold in dimension three when \(|z|G(z)\to0\), as under (H). The argument above supplies the separate original-current localization needed here; it does not infer it from the augmented statement.
+The primary source is the [archived Panis source](../input/arxiv/2406.15243v2/README.md): the backbone definition and chain rule occur in Section 4.2, and the localization argument in the proof of Proposition 3.2. Immediately after that proposition, Panis states that its augmented-current conclusions also hold in dimension three when \(|z|G(z)\to0\), as under (H). The argument above supplies the separate original-current localization needed here; it does not infer it from the augmented statement.
 
 ## Exact finite-graph augmentation comparison
 

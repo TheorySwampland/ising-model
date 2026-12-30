@@ -188,7 +188,7 @@ D_\chi\ge q_R(s,u)\ge
 
 **Actual review interval:** 2026-10-13 **09:21:24–09:37:29 UTC**. Reviewer: `/root/cfr137_focused_review`, with no formation contribution to GBN142.
 
-**Exact subject:** [the frozen GBN142 manuscript](https://github.com/ACACIA0047/ising-model/blob/6d2daf3a975aa96cfd455549b91d57b489534825/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/budget142-geometry-formation-20261013.md), blob `4fa98c8b3faa648692abdfff6cf4bf7647a43ed4`, **9,551 ASCII bytes, 138 LF**. I read the complete body, including GBN1–12 and all unnumbered mathematical consequences. **No mathematical defect or required correction was found.**
+**Exact subject:** [the frozen GBN142 manuscript](https://github.com/TheorySwampland/ising-model/blob/6d2daf3a975aa96cfd455549b91d57b489534825/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/input/budget142-geometry-formation-20261013.md), blob `4fa98c8b3faa648692abdfff6cf4bf7647a43ed4`, **9,551 ASCII bytes, 138 LF**. I read the complete body, including GBN1–12 and all unnumbered mathematical consequences. **No mathematical defect or required correction was found.**
 
 ### Actual source-reading depth
 

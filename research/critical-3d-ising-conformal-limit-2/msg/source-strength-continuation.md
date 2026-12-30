@@ -230,7 +230,7 @@ At the target strength, choose any \(1<v<\min\{p_{\alpha_*},2\}\). The matched m
 
 Indeed \(\nabla(\ell h)=d h+\ell\nabla h\), and the scalar coefficient satisfies \(|d|^2\le\mathbb E U_N^2\). Multiplication by \(\ell\) costs only the decrease from \(p_{\alpha_*}\) to \(v\), rather than a derivative of \(h\) beyond the first.
 
-The [inherited backward OU lemma](https://github.com/ACACIA0047/ising-model/blob/4d2fa58b608b6e7172f8bcff68783c5971e24c5b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-gaussian-posterior.md#3-a-precise-backward-stability-lemma-for-ou-smoothing) now applies to (18) and (19). It states that uniform \(W^{1,v}\) control and a strongly convergent image under one fixed positive OU time imply strong \(L^v\) convergence before smoothing. In its zero-anchor case the limit is zero by OU injectivity. Finite Gaussian spaces can be embedded cylindrically into a common isonormal space; no nesting of the observation grids is required. Hence
+The [inherited backward OU lemma](https://github.com/TheorySwampland/ising-model/blob/4d2fa58b608b6e7172f8bcff68783c5971e24c5b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/all-strength-gaussian-posterior.md#3-a-precise-backward-stability-lemma-for-ou-smoothing) now applies to (18) and (19). It states that uniform \(W^{1,v}\) control and a strongly convergent image under one fixed positive OU time imply strong \(L^v\) convergence before smoothing. In its zero-anchor case the limit is zero by OU injectivity. Finite Gaussian spaces can be embedded cylindrically into a common isonormal space; no nesting of the observation grids is required. Hence
 
 \[
 \|b_{N,\alpha_*}\|_{L^v(\gamma)}\longrightarrow0,

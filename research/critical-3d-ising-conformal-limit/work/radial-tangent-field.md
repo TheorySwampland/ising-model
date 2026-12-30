@@ -230,7 +230,7 @@ Combining with \(q(N)\le C\chi_N/N^3\) proves
 
 This assertion concerns the selected scales only. It does not upgrade the all-scale bound \(\chi_N\ge cN^{4/3}\) to a uniform exponent \(3/2\).
 
-For comparison, [Aizenman–Duminil-Copin, Theorem 5.6](https://arxiv.org/html/1912.07973v4#S5.Thmtheorem6) gives the sliding-scale infrared bound \(\chi_L/L^2\le(C/\beta_c)\chi_\ell/\ell^2\) for \(L\ge\ell\ge1\). Its scope includes dimension three, as is explicit in the [archived source](../input/arxiv/1912.07973v4/source/4D_triviality_June_2021_final.tex). Together with (7), this gives an outer \(C/|x|\) bound for every susceptibility-normalized covariance tangent, even without the selection above. The selection's new work is uniform control toward smaller relative scales, removal of a contact term, and compatibility with a nonzero normalized covariance. The two-sided maximization proves its outer bound independently of this additional source input.
+For comparison, [Aizenman–Duminil-Copin, Theorem 5.6](https://arxiv.org/html/1912.07973v4#S5.Thmtheorem6) gives the sliding-scale infrared bound \(\chi_L/L^2\le(C/\beta_c)\chi_\ell/\ell^2\) for \(L\ge\ell\ge1\). Its scope includes dimension three, as is explicit in the [archived source](../input/arxiv/1912.07973v4/README.md). Together with (7), this gives an outer \(C/|x|\) bound for every susceptibility-normalized covariance tangent, even without the selection above. The selection's new work is uniform control toward smaller relative scales, removal of a contact term, and compatibility with a nonzero normalized covariance. The two-sided maximization proves its outer bound independently of this additional source input.
 
 ## Scope and review
 

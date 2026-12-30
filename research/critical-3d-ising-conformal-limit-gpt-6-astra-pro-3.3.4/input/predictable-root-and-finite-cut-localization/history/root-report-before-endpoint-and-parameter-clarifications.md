@@ -4,7 +4,7 @@ Unit：**Ising 3.3.4**。本批汇总 **PRA-v1、FCL-v1 两项明确范围内的
 
 ## 1. 接续基线和原始目标
 
-上一来源批次已发布于 [4a89884f8e7f263dedb455f0f2ac9a5ef5edcaab](https://github.com/ACACIA0047/ising-model/commit/4a89884f8e7f263dedb455f0f2ac9a5ef5edcaab)，32 件研究文件的实际远端全文与五身份于 2026-10-12 13:20:21 UTC 核对闭合。独立发布回执位于 [8e563062be7ec0f2d259f47097d1d337eed4cf70](https://github.com/ACACIA0047/ising-model/commit/8e563062be7ec0f2d259f47097d1d337eed4cf70)，回执本身于 13:30:01 UTC 完成实际全文回读。详见[上一批回执](publication-weak-observation-and-blue-association-interfaces-2026-10-12.json)。
+上一来源批次已发布于 [4a89884f8e7f263dedb455f0f2ac9a5ef5edcaab](https://github.com/TheorySwampland/ising-model/commit/4a89884f8e7f263dedb455f0f2ac9a5ef5edcaab)，32 件研究文件的实际远端全文与五身份于 2026-10-12 13:20:21 UTC 核对闭合。独立发布回执位于 [8e563062be7ec0f2d259f47097d1d337eed4cf70](https://github.com/TheorySwampland/ising-model/commit/8e563062be7ec0f2d259f47097d1d337eed4cf70)，回执本身于 13:30:01 UTC 完成实际全文回读。详见[上一批回执](../../../output/publication-weak-observation-and-blue-association-interfaces-2026-10-12.json)。
 
 本批 root 接收时只读核对 main **a9c725e882d4169d5a8ce5bb30f21ed11b1a9d43**：完整树有 23,661 个条目、21,479 个叶文件；本 unit 的 1,639 个文件与已闭合基线一致。相对该基线另有 19 个非本 unit 叶文件变化。这是完整路径／身份核对，不声称已全文阅读所有并行 unit 的新增证明。发布前仍须再次核对最新 main 并保留其全部未选中内容。
 
@@ -19,7 +19,7 @@ Unit：**Ising 3.3.4**。本批汇总 **PRA-v1、FCL-v1 两项明确范围内的
 
 ## 2. PRA：带逆 FK 质量的第二次分配费用
 
-直接来源为 [PRA 主文](../input/predictable-root-and-finite-cut-localization/pra/predictable-root-mass-and-reciprocal-allocation-cost.md)、[完整审阅](../input/predictable-root-and-finite-cut-localization/pra-review/review-predictable-root-mass-and-reciprocal-allocation-cost.md)及[作者接收冻结](../input/predictable-root-and-finite-cut-localization/pra-author-reception/freeze.json)。新证明作者是 /root/explore_occupation，完整非形成者审阅人为 /root/explore_activation。
+直接来源为 [PRA 主文](../pra/predictable-root-mass-and-reciprocal-allocation-cost.md)、[完整审阅](../pra-review/review-predictable-root-mass-and-reciprocal-allocation-cost.md)及[作者接收冻结](../pra-author-reception/freeze.json)。新证明作者是 /root/explore_occupation，完整非形成者审阅人为 /root/explore_activation。
 
 ### 2.1 原法、两个归一化和实际停止
 
@@ -83,7 +83,7 @@ PRA 的新步骤是在第 \(k\) 次答案读出之前，使用已选中原点的
              +\frac5e\,\vartheta_0^{-4/5}\right]\right\}
  =O(1+\log\lambda_{B,R}).\ }
 \]
-这一步只用旧的一阶根质量和旧的 \(\xi^{5/3}\) 矩，没有加入任意条件历史下的高阶根矩。[PRA14–20](../input/predictable-root-and-finite-cut-localization/pra/predictable-root-mass-and-reciprocal-allocation-cost.md)
+这一步只用旧的一阶根质量和旧的 \(\xi^{5/3}\) 矩，没有加入任意条件历史下的高阶根矩。[PRA14–20](../pra/predictable-root-mass-and-reciprocal-allocation-cost.md)
 
 ### 2.3 同一逆门内的实际二次分配
 
@@ -108,17 +108,17 @@ PRA21–25 给
 \]
 一次费用仍归 IFM；PRA 新付的是二次分配的调和／对数控制及其同门后果。此处没有合并不同记录尺度族。
 
-**门外贡献仍未控制。** 原实际补项中的完整第二答案及条件 hit 权重必须保留；一个带 \(\mathsf D_R\) 的小积分不能反向推出去掉 \(\mathsf D_R\) 后的小积分。门内质量的正占比、全 \(\kappa_R\)、原 unweighted escape 及最终 ordinary correction 都没有因此取得。[PRA26–27](../input/predictable-root-and-finite-cut-localization/pra/predictable-root-mass-and-reciprocal-allocation-cost.md)
+**门外贡献仍未控制。** 原实际补项中的完整第二答案及条件 hit 权重必须保留；一个带 \(\mathsf D_R\) 的小积分不能反向推出去掉 \(\mathsf D_R\) 后的小积分。门内质量的正占比、全 \(\kappa_R\)、原 unweighted escape 及最终 ordinary correction 都没有因此取得。[PRA26–27](../pra/predictable-root-mass-and-reciprocal-allocation-cost.md)
 
 ### 2.4 审阅中的可选元数据意见
 
 完整审阅结论为 PASS，mandatory 0、optional 1、blocker 0、author repair 0。唯一 PRA-O1 指出：作者 freeze 的 normalization_and_scope/lambda_M 写成 \(C_R/W_R\)，其中 \(C_R\) 没有在主文定义。**冻结主文 PRA1 正确写 \(V_R/W_R\)**，上述证明和审阅 PASS 只绑定这一正确主文。
 
-原 freeze 的字节原样保留；本汇总与后续作者接收统一使用 \(\lambda_{M,R}=V_R/W_R\)。这既不改写历史为“原元数据没有问题”，也不是数学证明修补或新增假设。另一次已公开的 IFM “释放 cap”措辞更正仍按[上一批完整记录](continuation-weak-observation-and-blue-association-interfaces-2026-10-12.md)保留，不能与 PRA-O1 混为同一件事。
+原 freeze 的字节原样保留；本汇总与后续作者接收统一使用 \(\lambda_{M,R}=V_R/W_R\)。这既不改写历史为“原元数据没有问题”，也不是数学证明修补或新增假设。另一次已公开的 IFM “释放 cap”措辞更正仍按[上一批完整记录](../../../output/continuation-weak-observation-and-blue-association-interfaces-2026-10-12.md)保留，不能与 PRA-O1 混为同一件事。
 
 ## 3. FCL：固定有限割证书向大根边界定位
 
-直接来源为 [FCL 主文](../input/predictable-root-and-finite-cut-localization/fcl/finite-cut-pair-mass-and-root-boundary-localization.md)、[完整审阅](../input/predictable-root-and-finite-cut-localization/fcl-review/review-finite-cut-pair-mass-and-root-boundary-localization.md)及[作者接收冻结](../input/predictable-root-and-finite-cut-localization/fcl-author-reception/freeze.json)。新证明作者为 /root/frontier_review，非形成者完整审阅人为 /root/explore_occupation；其 FCL 首次接触在自身 PRA 已冻结之后。FCL 独审为 PASS，mandatory、optional、blocker、author repair 均为 0。
+直接来源为 [FCL 主文](../fcl/finite-cut-pair-mass-and-root-boundary-localization.md)、[完整审阅](../fcl-review/review-finite-cut-pair-mass-and-root-boundary-localization.md)及[作者接收冻结](../fcl-author-reception/freeze.json)。新证明作者为 /root/frontier_review，非形成者完整审阅人为 /root/explore_occupation；其 FCL 首次接触在自身 PRA 已冻结之后。FCL 独审为 PASS，mandatory、optional、blocker、author repair 均为 0。
 
 ### 3.1 同一个完整根、选择权重和有限 cut
 
@@ -170,7 +170,7 @@ FCL 的 \(\lambda_R\) 正是 \(\lambda_{B,R}\)，不是 \(\lambda_{M,R}\)。它�
  p_{\rm D}=\tanh^2\beta_c,\quad c_p=\sqrt2/p_{\rm D}.
  \ }
 \]
-这里没有除以一个可能为零的选中质量，也没有把相关因子的均值分别相乘。[FCL6–13](../input/predictable-root-and-finite-cut-localization/fcl/finite-cut-pair-mass-and-root-boundary-localization.md)
+这里没有除以一个可能为零的选中质量，也没有把相关因子的均值分别相乘。[FCL6–13](../fcl/finite-cut-pair-mass-and-root-boundary-localization.md)
 
 ### 3.3 严格尺度含义
 
@@ -193,7 +193,7 @@ FCL 的 \(\lambda_R\) 正是 \(\lambda_{B,R}\)，不是 \(\lambda_{M,R}\)。它�
 
 ## 4. VAR：完整增强簇方差仍缺哪一环
 
-[VAR 记录](../input/predictable-root-and-finite-cut-localization/variance-gap/exploration-record.md)由 /root/explore_activation 形成，仅为来源与缺口探索，没有新候选、没有新独立审票。直接来源是已审 WPV、EIV、GM 的三份主文及各自完整审阅；六份共 1,291 LF，root 本批全部实际亲读，并重新取得固定来源提交的整件 UTF-8 返回值，完成实际字节五身份核对。GM 使用有限源 GM6，不把 IIC 的 GM13 搬到原 \(P\)。
+[VAR 记录](../variance-gap/exploration-record.md)由 /root/explore_activation 形成，仅为来源与缺口探索，没有新候选、没有新独立审票。直接来源是已审 WPV、EIV、GM 的三份主文及各自完整审阅；六份共 1,291 LF，root 本批全部实际亲读，并重新取得固定来源提交的整件 UTF-8 返回值，完成实际字节五身份核对。GM 使用有限源 GM6，不把 IIC 的 GM13 搬到原 \(P\)。
 
 ### 4.1 原根质量不能代替物理增强簇质量
 
@@ -226,7 +226,7 @@ FCL 的 \(\lambda_R\) 正是 \(\lambda_{B,R}\)，不是 \(\lambda_{M,R}\)。它�
 \[
  \delta_R+\frac32\upsilon_R=\mathcal A_R+r_R.
 \]
-因此即使在同一个指定族上另有 \(r_R\to0\)、\(\delta_R\to0\)，要得到 \(\upsilon_R\to0\) 仍须控制实际 \(\mathcal A_R\)。已有 raw-root 小矩没有支付这一差额。选择权重的密度上界也不自动提供所需的中心化连接协方差估计。[VAR §§2–5](../input/predictable-root-and-finite-cut-localization/variance-gap/exploration-record.md)
+因此即使在同一个指定族上另有 \(r_R\to0\)、\(\delta_R\to0\)，要得到 \(\upsilon_R\to0\) 仍须控制实际 \(\mathcal A_R\)。已有 raw-root 小矩没有支付这一差额。选择权重的密度上界也不自动提供所需的中心化连接协方差估计。[VAR §§2–5](../variance-gap/exploration-record.md)
 
 ### 4.2 保留已有 EIV 下界的真实强度
 
@@ -255,11 +255,11 @@ WPV 已给完整 unit-noise pool 系数的方差上界，P64 已给固定门内�
 | FCL 独审三核 | 审稿 177 LF、来源账 1,011 LF、freeze 377 LF，共 1,565 LF | occupation 新 FCL 一票；旧来源零新票 |
 | VAR 两核及直接来源 | 记录 166 LF、freeze 258 LF；另六份主文／完整审阅 1,291 LF | 探索与 root 接收均零票 |
 
-PRA 的 RADM 主文／完整审阅本批再读共 529 LF；AFN／IFM 的既有全文读域按未变身份复用，不虚增为本批重读。FCL 的四份 BCR／BCO 直接来源按既有 root 全文读域和本批未变身份接续，不把元数据核验算作再次全文审阅。root 在两个候选冻结前都收到过作者主结论与范围联系，因此不自称盲审人，不为本批新增独立票。作者接收的准确正文、时钟和对象范围见[完整账本](../input/continuation-predictable-root-and-finite-cut-localization-2026-10-12.json)。
+PRA 的 RADM 主文／完整审阅本批再读共 529 LF；AFN／IFM 的既有全文读域按未变身份复用，不虚增为本批重读。FCL 的四份 BCR／BCO 直接来源按既有 root 全文读域和本批未变身份接续，不把元数据核验算作再次全文审阅。root 在两个候选冻结前都收到过作者主结论与范围联系，因此不自称盲审人，不为本批新增独立票。作者接收的准确正文、时钟和对象范围见[完整账本](../../continuation-predictable-root-and-finite-cut-localization-2026-10-12.json)。
 
 FCL 作者接收阶段发生服务端输出流中断，恢复时逐次盘点实际文件，并以已真正读到的区段继续。中断不计成功交付，未返回正文不视为未发布成果；每次失败与之后实际闭合范围保存在作者接收和本批账本。后续大边界探索当时只有 opening，没有主稿／来源账／freeze，不能算作已经取得的数学结果。
 
-上一来源批次回执正文冻结之后的 create_tree 内部错误、三次 update_ref UNKNOWN 返回及每次独立观察到的 main 前进、最终成功发布与回读，都按[既有闭合 checkpoint](../input/predictable-root-and-finite-cut-localization/history/previous-publication-closure-and-errors.json)保留。没有强制覆盖或把 UNKNOWN 擅自改称某个已知错误码；它们也不是用户权限拒绝。该历史 checkpoint 中当时仍待进行的 PRA／FCL 状态仅描述当时，后续接收事实由本批新账补充。
+上一来源批次回执正文冻结之后的 create_tree 内部错误、三次 update_ref UNKNOWN 返回及每次独立观察到的 main 前进、最终成功发布与回读，都按[既有闭合 checkpoint](previous-publication-closure-and-errors.json)保留。没有强制覆盖或把 UNKNOWN 擅自改称某个已知错误码；它们也不是用户权限拒绝。该历史 checkpoint 中当时仍待进行的 PRA／FCL 状态仅描述当时，后续接收事实由本批新账补充。
 
 本批文件只写本 unit。GitHub 操作仅经 connector；程序只处理自行编写的文本、JSON、字节、哈希、路径和 Git 树元数据。没有运行数学程序、枚举、模拟、CAS 或形式验证，也没有阅读或执行收到的辅助程序正文。各证明的论证核读与对象身份核验分别记录。
 

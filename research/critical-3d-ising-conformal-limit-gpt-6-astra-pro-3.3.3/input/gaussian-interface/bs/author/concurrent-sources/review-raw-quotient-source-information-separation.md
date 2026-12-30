@@ -1,6 +1,6 @@
 # Independent review: raw and complete-quotient source information
 
-Adopted in Ising 3.3.3 batch98 for the [RQS manuscript](raw-quotient-source-information-separation.md). This is retained_profile_continuation's complete nonauthor review of the new RQS application; ancestor roles are preserved. Only this navigation was inserted. See the [adoption report](../output/continuation-raw-quotient-separation-2026-10-09.md), [source audit](../input/raw-quotient-source-audit.md) and [exact originals](../input/raw-quotient-intake/frozen-manuscripts.json).
+Adopted in Ising 3.3.3 batch98 for the [RQS manuscript](raw-quotient-source-information-separation.md). This is retained_profile_continuation's complete nonauthor review of the new RQS application; ancestor roles are preserved. Only this navigation was inserted. See the [adoption report](../../../../../output/continuation-raw-quotient-separation-2026-10-09.md), [source audit](../../../../raw-quotient-source-audit.md) and [exact originals](../../../../raw-quotient-intake/frozen-manuscripts.json).
 
 Unit Ising 3.3.3. Reviewer: retained_profile_continuation. 2026-10-09 UTC. **PASS for all RQS1–RQS24 and the unnumbered constructions, limit passages and scope claims; no mandatory mathematical or scope corrections.** This is a complete nonauthor review of RQS, not a new certification of every ancestor. The original non-Gaussian conformal-limit problem remains open.
 

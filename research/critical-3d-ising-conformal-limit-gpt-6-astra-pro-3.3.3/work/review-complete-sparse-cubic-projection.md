@@ -11,7 +11,7 @@ component manuscripts were not edited by this reviewer.
 ## 1. Frozen objects, two scope repairs, and verdict
 
 The accepted author object is
-[complete-sparse-cubic-projection-candidate.md](../complete-sparse-cubic-projection-candidate.md).
+complete-sparse-cubic-projection-candidate.md.
 
 | Object | Bytes / lines | SHA-256 | Git blob |
 |---|---|---|---|
@@ -19,7 +19,7 @@ The accepted author object is
 | Preserved original author, v1 | 27,080 / 543 | d38dc00c136fa83f98ec1373cb3d51c196da0c75c5c90a43ea85eb7f40a81178 | eaddca8e465fab9a045734e011cfd27121daed0c |
 
 The original is preserved as
-[complete-sparse-cubic-projection-candidate-v1.md](../complete-sparse-cubic-projection-candidate-v1.md).
+complete-sparse-cubic-projection-candidate-v1.md.
 Two scope details were reported to the author, who made exactly
 these two changes. The full byte diff was inspected:
 

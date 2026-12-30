@@ -14,9 +14,9 @@ tail actually pays in the outstanding positive-response problem.
 
 | Pinned source | Git blob | Actual range |
 |---|---|---|
-| [output/batch-26.md](https://github.com/ACACIA0047/ising-model/blob/43c18c3e168d3ccb5f65cf6a1e1b3ed02f383a70/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-26.md) | fa4524428f930b65cedc3a0ee4c4062b5f2f30ea | Full LF1--146. |
-| [work/batch26-ordinary-blue-logarithmic-tail.md](https://github.com/ACACIA0047/ising-model/blob/43c18c3e168d3ccb5f65cf6a1e1b3ed02f383a70/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch26-ordinary-blue-logarithmic-tail.md) | cff5e373145bb62f0932124a8f0b5ee5eb5f530b | Full LF1--241, BT1--BT15 and all scope/attribution text. |
-| [work/batch26-entropy-spatial-reveal.md](https://github.com/ACACIA0047/ising-model/blob/43c18c3e168d3ccb5f65cf6a1e1b3ed02f383a70/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch26-entropy-spatial-reveal.md) | 717ee6359382943d6fc583a7a6380a21565668f2 | Full LF1--295, EG1--EG28 and all scope/attribution text. |
+| [output/batch-26.md](https://github.com/TheorySwampland/ising-model/blob/43c18c3e168d3ccb5f65cf6a1e1b3ed02f383a70/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-26.md) | fa4524428f930b65cedc3a0ee4c4062b5f2f30ea | Full LF1--146. |
+| [work/batch26-ordinary-blue-logarithmic-tail.md](https://github.com/TheorySwampland/ising-model/blob/43c18c3e168d3ccb5f65cf6a1e1b3ed02f383a70/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch26-ordinary-blue-logarithmic-tail.md) | cff5e373145bb62f0932124a8f0b5ee5eb5f530b | Full LF1--241, BT1--BT15 and all scope/attribution text. |
+| [work/batch26-entropy-spatial-reveal.md](https://github.com/TheorySwampland/ising-model/blob/43c18c3e168d3ccb5f65cf6a1e1b3ed02f383a70/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch26-entropy-spatial-reveal.md) | 717ee6359382943d6fc583a7a6380a21565668f2 | Full LF1--295, EG1--EG28 and all scope/attribution text. |
 
 The Defect marginal-construction ancestor, GS, FC/MR/BC, source ledgers,
 primary articles, and batch26 independent-review files were not newly

@@ -2,7 +2,7 @@
 
 Unit: Ising 3.3.6. Batch 11. Reviewer: thermal contributor. **Verdict: PASS for GO1–GO25 and the complete stated scope. No mathematical revision is requested.**
 
-Reviewed manuscript: [batch11-spatial-global-observers.md](../work/batch11-spatial-global-observers.md).
+Reviewed manuscript: [batch11-spatial-global-observers.md](../../../quotient-and-source-payment/peer336-batch11-intake/sources/work/batch11-spatial-global-observers.md).
 
 Reviewed mathematical freeze SHA256: `ae91d66afb3af76438ad4ba5e76dfdab04c6bb6251fee23a99250deff8918081`.
 
@@ -16,9 +16,9 @@ The following dependency versions were read for the exact interfaces used:
 
 | Input | SHA256 | Adopted part |
 |---|---|---|
-| [Original Gaussian source](../work/weak-observation-gaussian-source.md) | `0fbd8b4b89148c296f70a4780185a1bfe14edff27be1926a6e76e501030b7939` | WS4–WS6: global convolution ceiling, positive source-ball lower bound, and original variance normalization |
-| [Batch 10 spatial proof](../work/batch10-spatial-response-bridge.md) | `2248a84855dd6701be418bc702c27ccd382d76c7f1eec271f9d3fb4cc6df2ad3` | SP4–SP8 and SP9a: positive-definite mass comparison, translated ball row bounds, and the Gram implication |
-| [New source provenance record](batch11-spatial-source-audit.md) | `8a1d4834f3aa15319f2faea3f98d5fd15ce6db2bd072dcdc013e5f90d11a51fc` | Locator for the fixed primary PDF and the extent of the author's check; not an independent review |
+| [Original Gaussian source](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/weak-observation-gaussian-source.md) | `0fbd8b4b89148c296f70a4780185a1bfe14edff27be1926a6e76e501030b7939` | WS4–WS6: global convolution ceiling, positive source-ball lower bound, and original variance normalization |
+| [Batch 10 spatial proof](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch10-spatial-response-bridge.md) | `2248a84855dd6701be418bc702c27ccd382d76c7f1eec271f9d3fb4cc6df2ad3` | SP4–SP8 and SP9a: positive-definite mass comparison, translated ball row bounds, and the Gram implication |
+| [New source provenance record](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch11-spatial-source-audit.md) | `8a1d4834f3aa15319f2faea3f98d5fd15ce6db2bd072dcdc013e5f90d11a51fc` | Locator for the fixed primary PDF and the extent of the author's check; not an independent review |
 
 In particular the source lower bound is \(F_R(i)\ge w_R(i)\lambda_R\), and the variance lower bound is \(C_R\ge\lambda_RW_{R/\sqrt2}\). These retain the full source and imply GO6 with numerical constants on all real R at least one. The mass lemma uses only nonnegative positive-definite G and its square, while the row lower bound also uses the full cubic symmetries. These hypotheses hold for the stated critical covariance.
 

@@ -1,6 +1,6 @@
 # Independent review of strong-to-weak source-coefficient summation
 
-Adopted in Ising 3.3.3 batch99 for the [QNC manuscript](strong-to-weak-source-coefficient-summation.md). This is native_query_intake's complete new nonauthor review; all ancestor roles and reading limits remain intact. Only this two-line navigation was added. See the [report](../output/continuation-strong-weak-quotient-2026-10-09.md), [source audit](../input/strong-weak-quotient-source-audit.md) and [exact originals](../input/strong-weak-quotient-intake/frozen-manuscripts.json).
+Adopted in Ising 3.3.3 batch99 for the [QNC manuscript](strong-to-weak-source-coefficient-summation.md). This is native_query_intake's complete new nonauthor review; all ancestor roles and reading limits remain intact. Only this two-line navigation was added. See the [report](../../../../output/continuation-strong-weak-quotient-2026-10-09.md), [source audit](../../../strong-weak-quotient-source-audit.md) and [exact originals](../../../strong-weak-quotient-intake/frozen-manuscripts.json).
 
 Unit Ising 3.3.3. Reviewer: native_query_intake, complete independent nonauthor review. Research date: 2026-10-09 UTC.
 

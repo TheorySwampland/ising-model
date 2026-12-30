@@ -1,6 +1,6 @@
 # Quantitative odd-source transport and a growing-window current IIC limit
 
-Written 2026-10-07 by the current-mixing investigator, unit Ising 3.3.3. The starting remote main is [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/ACACIA0047/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c). All cited source files were read only.
+Written 2026-10-07 by the current-mixing investigator, unit Ising 3.3.3. The starting remote main is [f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/TheorySwampland/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c). All cited source files were read only.
 
 The earlier arbitrary-odd source mixture already has a finite, exactly normalized transport identity. A quantitative pair-current exterior input now makes that identity effective when the near-root window grows. This closes the previously retained odd annular source deficit. Comparing the odd and pair laws through a common annular mixture then gives a quantitative local IIC theorem for every fixed odd number of remote ports.
 

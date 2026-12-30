@@ -234,7 +234,7 @@ The conditional \(\mathcal B_R\) mean is not asserted equal to that of \(\mathca
 
 ## 5. A separate static improvement credited to SMV
 
-The peer [SMV7](https://github.com/ACACIA0047/ising-model/blob/46affa8c776e616f28826c13a76d91343ebafb77/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/seed-mean-variance-and-cloud-covariance.md) uses first discovery to replace the old same-component union sum by the actual mean. It applies to any fixed \(H,A,B,g\), independently of the original source law. Keep \(g\ge0\) supported on \(B\), and set
+The peer [SMV7](https://github.com/TheorySwampland/ising-model/blob/46affa8c776e616f28826c13a76d91343ebafb77/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/seed-mean-variance-and-cloud-covariance.md) uses first discovery to replace the old same-component union sum by the actual mean. It applies to any fixed \(H,A,B,g\), independently of the original source law. Keep \(g\ge0\) supported on \(B\), and set
 \[
  \begin{split}
  M&=\sum_{z\in B}g_z{\bf1}_{\{z\leftrightarrow A\}},\quad \mu=EM,\\

@@ -1,6 +1,6 @@
 # 第126批：原 Gaussian 初始重叠在正密度尺度上的无条件余量
 
-Unit 仍为 **Ising 3.3.3**。本批采用 [SIE](../work/selected-original-gaussian-scales-and-positive-initial-overlap.md) 及其[完整非作者审查](../work/review-selected-original-gaussian-scales-and-positive-initial-overlap.md)。结论是在真实临界模型、原始完整 Gaussian 四物理标记先验下，构造具有固定正初始重叠余量的实际尺度集。**不假设 H/IP-H，也不假设四点亏损趋零；原非高斯共形标度极限仍为 OPEN。**
+Unit 仍为 **Ising 3.3.3**。本批采用 [SIE](../../../component-small-ball-response/review/quantitative/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/selected-original-gaussian-scales-and-positive-initial-overlap.md) 及其[完整非作者审查](../../../../work/review-selected-original-gaussian-scales-and-positive-initial-overlap.md)。结论是在真实临界模型、原始完整 Gaussian 四物理标记先验下，构造具有固定正初始重叠余量的实际尺度集。**不假设 H/IP-H，也不假设四点亏损趋零；原非高斯共形标度极限仍为 OPEN。**
 
 ## 1. 已付结论与尺度
 
@@ -57,7 +57,7 @@ SD 的原尺度比界保证中心立方体内的六个二点函数都有同阶�
 
 TGT 是本稿唯一证明作者。Root 在作者双件真正冻结后才首次取得新证明，并完整重建 SIE1–38 及未编号限序/范围段。审查提出一次**出处修订 A1**：明确 FVR 的无条件先驱工具，区分 NMS 的概率与尺度集。另冻 v2 仅实施可逆文字补充；全部公式、常数和策略不变，v1 两件保留。Root 逐字核对五项正反替换和完整 447 LF 数学保护区后，给出一份完整非作者 **PASS**：必改归属1项已解决，数学修订0、未决0、祖先新票0；作者完整读回审稿双件并接受。
 
-实际读取、四项身份、原件及修订映射见[来源账](../input/selected-initial-excess-margin/source-identities.json)。本批 root 亲读十四项直接主稿/审稿 3280 LF，另完整亲读 FVR/NMS 四项 768 LF；没有继承子代理的阅读范围。Primary 只采用 ADC v4 Theorem 5.6 (5.24) 的真实相对界，未把四维主定理用于三维，也未声称整篇重新审查。
+实际读取、四项身份、原件及修订映射见[来源账](../../../selected-initial-excess-margin/source-identities.json)。本批 root 亲读十四项直接主稿/审稿 3280 LF，另完整亲读 FVR/NMS 四项 768 LF；没有继承子代理的阅读范围。Primary 只采用 ADC v4 Theorem 5.6 (5.24) 的真实相对界，未把四维主定理用于三维，也未声称整篇重新审查。
 
 ## 4. 并行接续、剩余缺口和下一步
 
@@ -69,5 +69,5 @@ Root 已完整接收新 NA 主稿/审稿，记录其局部自然输入误差只�
 
 随后方向是检查整个初始似然在这些实际尺度上的矩控制，以及已经完整独审的原 proper-Q 根簇高阶矩候选能支付哪些真实历史成本。两者都不自动支付上述倒数，也不替代原问题的固定纯幂、唯一全网格分布/Schwartz 矩极限及 Möbius/SCT 协变。
 
-本批无数学程序、模拟、枚举、收到 helper 执行或其他 unit 写入；实际发布和全量不可变正文回读事件由[发布清单](continuation-selected-initial-excess-margin-publication-2026-10-09.json)与后续真实回执记录。上批真实回执安装于 [publication-batch125.json](../input/publication-batch125.json)。
+本批无数学程序、模拟、枚举、收到 helper 执行或其他 unit 写入；实际发布和全量不可变正文回读事件由[发布清单](../../../../output/continuation-selected-initial-excess-margin-publication-2026-10-09.json)与后续真实回执记录。上批真实回执安装于 [publication-batch125.json](../../../publication-batch125.json)。
 

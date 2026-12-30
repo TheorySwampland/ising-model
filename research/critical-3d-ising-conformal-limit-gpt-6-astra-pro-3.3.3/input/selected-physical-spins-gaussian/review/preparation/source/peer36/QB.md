@@ -1,6 +1,6 @@
 # Hidden-mark allocation source and bounded information
 
-Research date: 2026-10-09. Unit: Ising 3.3.6. The [complete nonparticipant review](../msg/query-bridge-review.md) passed the finite theorem and exact critical extension. The predecessor freeze is 11f4cb071a9f4fc96087f31676fd34b64c152979.
+Research date: 2026-10-09. Unit: Ising 3.3.6. The [complete nonparticipant review](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/query-bridge-review.md) passed the finite theorem and exact critical extension. The predecessor freeze is 11f4cb071a9f4fc96087f31676fd34b64c152979.
 
 ## Result and scope
 
@@ -551,7 +551,7 @@ The first draft conservatively retained a possible nonnegative residual
 * Summing empty-history one-site or two-site certificates over many vertices is unproved. The even-mode subtraction must be controlled, and the predecessor has an actual distinct-four-source capacity counterexample.
 * The finite graph conditional variance identity (28) is not by itself an estimate of the original fourth deficit.
 
-The coordinator's separate [soft-source information boundary](soft-source-information-boundary.md) gives an abstract symmetric FKG example showing that the moment and information ceilings alone do not force a positive same-query overlap. It is not an actual pair-Ising-source counterexample.
+The coordinator's separate [soft-source information boundary](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/soft-source-information-boundary.md) gives an abstract symmetric FKG example showing that the moment and information ceilings alone do not force a positive same-query overlap. It is not an actual pair-Ising-source counterexample.
 
 A concrete next target is a useful comparison between the actual same-smearing source variance and its original deficit, or a bound on the common even mode on a suitable mesoscopic allocation observation. The exact decomposition (26) identifies that additional input; the current bounded-information theorem does not supply it.
 
@@ -570,5 +570,5 @@ The literature search found quantitative correlation inequalities for product me
 
 The exact finite rational-coupling development check is check/query-bridge-check.py with its recorded output. It tests source normalization, finite allocation factorization, query telescoping, entropy ceilings, and the two-bit correction. It is not an independent review or a critical-scale experiment.
 
-The research coordinator supplied the finite-box factorization argument (36)–(39). The query-bridge contributor independently checked its monotone boundary coupling, local-event scope, order of limits, and monotone-class step before integrating it. These are development contributions. The separate nonparticipant endpoint reviewer subsequently reconstructed the complete finite proof, all constants, the finite-observation correction, and the exact critical extension, accepting them in the [full review record](../msg/query-bridge-review.md). Its two requested clarifications, the condition \(C_{12}>0\) in (11) and an obsolete equation reference, were incorporated.
+The research coordinator supplied the finite-box factorization argument (36)–(39). The query-bridge contributor independently checked its monotone boundary coupling, local-event scope, order of limits, and monotone-class step before integrating it. These are development contributions. The separate nonparticipant endpoint reviewer subsequently reconstructed the complete finite proof, all constants, the finite-observation correction, and the exact critical extension, accepting them in the [full review record](../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/query-bridge-review.md). Its two requested clarifications, the condition \(C_{12}>0\) in (11) and an obsolete equation reference, were incorporated.
 

@@ -1,6 +1,6 @@
 # Infinite overlap of two independent augmented current IICs
 
-Written 2026-10-07, unit **Ising 3.3.1**. Research checkpoint: [`030e67a8e1ca0061371c8052e3cebebd818759fa`](https://github.com/ACACIA0047/ising-model/commit/030e67a8e1ca0061371c8052e3cebebd818759fa). The original three-dimensional non-Gaussian conformal scaling-limit problem remains open.
+Written 2026-10-07, unit **Ising 3.3.1**. Research checkpoint: [`030e67a8e1ca0061371c8052e3cebebd818759fa`](https://github.com/TheorySwampland/ising-model/commit/030e67a8e1ca0061371c8052e3cebebd818759fa). The original three-dimensional non-Gaussian conformal scaling-limit problem remains open.
 
 For the prescribed critical nearest-neighbor free Ising state on `Z^3`, two independent components, each formed from **one original current IIC and one independent sourceless current**, have infinitely many common vertices with probability at least `1/2048`. The roots may be any fixed vertices. The proof combines the established augmented one-target identity, the finite two-target current inequality, actual critical bubble divergence, and the Fourier infrared bound. It does not assume a two-point power law.
 

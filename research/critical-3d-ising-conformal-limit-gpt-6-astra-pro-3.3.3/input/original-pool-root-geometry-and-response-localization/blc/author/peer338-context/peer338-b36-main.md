@@ -493,19 +493,19 @@ original problem.
 ## 7. Inputs, authorship and review boundary
 
 The exact positive density and response definition are read in
-[FH/B34](full-fk-cluster-response-batch-34.md), and its complete
-[independent review](../msg/review-full-fk-cluster-response-batch-34.md)
+[FH/B34](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/full-fk-cluster-response-batch-34.md), and its complete
+[independent review](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-full-fk-cluster-response-batch-34.md)
 has been received. The one-edge accounting and retained-path
 comparison are prior results of
-[BP/B33](retained-bypass-source-mass-batch-33.md).
+[BP/B33](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-bypass-source-mass-batch-33.md).
 The unchanged far-source target is from
-[MB/B32](mesoscopic-history-buffer-batch-32.md).
+[MB/B32](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/mesoscopic-history-buffer-batch-32.md).
 SP3 supplies the actual history convention and the already
 paid HC completion scope; MH supplies the same full density
 and distinguishes the original marginal from a fresh deletion.
 Their immutable pins, operative reading and old/current review
 identity limitations are recorded in the
-[formation file](../msg/formation-parity-cluster-matching-batch-36.md).
+[formation file](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/formation-parity-cluster-matching-batch-36.md).
 
 The parity-conditioned coupling, complete minimum-matching
 inequality, actual vacuum-label average, single-edge coefficient,

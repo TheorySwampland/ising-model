@@ -299,7 +299,7 @@ q'=q-\mathcal H\psi
 与此同时，给定物理正间隙，local score 的所有负侧外态配对都准确为零，故剩余场与原场具有相同 OS 范数及分离线性响应。这一事实已在 peer SS47–SS49 明确证明；本稿没有把它改名为新 OS 收益。这里新增的是它与规范 \(\sigma_0\)、shift 因子及具体低能准则的直接连接。
 
 固定来源为
-[3.3.5 slow-spectrum-response.md](https://github.com/ACACIA0047/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md)，
+[3.3.5 slow-spectrum-response.md](https://github.com/TheorySwampland/ising-model/blob/3a3508a4335e81173eb42b3517cce6b2e4fddad2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/slow-spectrum-response.md)，
 commit \(3a3508a4335e81173eb42b3517cce6b2e4fddad2\)，
 blob \(4d52eee2ad9e8e595c8a98e7dc64acbcfe6a2854\)。
 本批全文读取了其 SS1–SS60、局部积分分部、全部谱矩层次和明确失败范围；仅采用局部 score 接触及分离响应等式。其 \(\mathcal H\) 的 slow spectral atom 或 Gaussian contact budget **不是**本稿空间 \(T_3\) 的 \(\sigma_0\)，两种谱没有被识别，也未把它对 \(E_g\) 键源的 Gaussian law 输入到本 \(T_{2g}\) shear。

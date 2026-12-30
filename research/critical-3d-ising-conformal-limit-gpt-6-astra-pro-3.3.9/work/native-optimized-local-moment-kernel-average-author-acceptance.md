@@ -16,7 +16,7 @@ Ising 3.3.9；2026-10-12 UTC。实际数学作者及本接收记录作者：**/r
 | [NOM author freeze](native-optimized-local-moment-kernel-average-author-freeze.json) | 38441 / 711 / 0 | 63998da0538afd3b9af0e086f3080056c5a672faba5f8bd2a1cc892c9944518f | e7075480a267ae5799a169de15907048799db546 |
 | [完整最终审票](native-optimized-local-moment-kernel-average-full-review.md) | 32193 / 317 / 0 | 74702696a7baf7f77173bcf8128dc05c588fd091e6ac062b9c10b2b7773d0c9d | b96eaa140aa93dc5448d81c63e52791a75375211 |
 | [最终审票 delivery](native-optimized-local-moment-kernel-average-review-delivery.json) | 8672 / 172 / 0 | 2d53fef17df9a09af7986781d9bfdf09fb7ad63f4bdef3832b005ab641f4a764 | 0bba24e0637a618cecf0d40c3236bcc4e87c4e1e |
-| [审查输入身份 guard](native-optimized-local-moment-kernel-average-review-input-guard.json) | 74573 / 2218 / 0 | e99440b13a1161a03319d8fe75aaf5abe17a1e5b06973767bca24ef5c21200ea | 4fcd0392391ede7f5964e4a28751192b581d7db4 |
+| [审查输入身份 guard](../input/native-optimized-local-moment-kernel-average-review-input-guard.json) | 74573 / 2218 / 0 | e99440b13a1161a03319d8fe75aaf5abe17a1e5b06973767bca24ef5c21200ea | 4fcd0392391ede7f5964e4a28751192b581d7db4 |
 
 这些对象 NUL=0，均有终末 LF。guard 是已绑定的有限行政字段集合；本次仅完整解析其 156 条身份记录并逐项核对，不声称亲自逐行全文阅读 2218 LF metadata，更不声称新读其全部数学正文。
 

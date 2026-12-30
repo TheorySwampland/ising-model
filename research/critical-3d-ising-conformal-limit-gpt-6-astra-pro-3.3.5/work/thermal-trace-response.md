@@ -331,9 +331,9 @@ F_{N,O}^{\mathbf g}(z)
 
 固定来源快照 f245ef496b4de1c8fba44871c6b1f1f2afa9163c：
 
-1. -2 unit 的 [anisotropic-bond-variance.md](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md)，blob d7020bc36ae9b33cae84aad01cbba7a2eeb441eb。本稿采用 (AV)，保留其矩阵切片、直线求和归属。root 完整读回主稿，另一分支完整独立复核。
-2. 其 [anisotropic-bond-variance-review.md](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance-review.md)，blob 8782208fe50f9f60d02f9bfbe838ef4f179f5e86。它是来源的伴随审查，不替代本批重建。
-3. -2 unit 的 [native-energy-independence.md](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md)，blob 530bc66a90153e7e40cdc0d022284f44e5160ab1，Weighted energy exponential moment 及精确 summable-interaction density。这里明确复用有限矩阵方法并在实际 \(p=1\) 重算；没有采用该文 Gaussian 分支的能量独立性或其未在本批重建的 native-stability 长链。
+1. -2 unit 的 [anisotropic-bond-variance.md](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md)，blob d7020bc36ae9b33cae84aad01cbba7a2eeb441eb。本稿采用 (AV)，保留其矩阵切片、直线求和归属。root 完整读回主稿，另一分支完整独立复核。
+2. 其 [anisotropic-bond-variance-review.md](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance-review.md)，blob 8782208fe50f9f60d02f9bfbe838ef4f179f5e86。它是来源的伴随审查，不替代本批重建。
+3. -2 unit 的 [native-energy-independence.md](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/native-energy-independence.md)，blob 530bc66a90153e7e40cdc0d022284f44e5160ab1，Weighted energy exponential moment 及精确 summable-interaction density。这里明确复用有限矩阵方法并在实际 \(p=1\) 重算；没有采用该文 Gaussian 分支的能量独立性或其未在本批重建的 native-stability 长链。
 4. Aizenman—Duminil-Copin，[arXiv:1912.07973v4](https://arxiv.org/html/1912.07973v4)，§5.1 MMS、Theorem 5.6 的 \(d>2,\beta\le\beta_c\) 范围。只采用三维可用的红外和普通 Wick/Lebowitz 输入，不使用四维 triviality，也不使用已排除的字面 actual-spectator 上界。
 
 失败与限制：

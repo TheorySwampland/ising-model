@@ -81,7 +81,7 @@ The boundary reweighting therefore cannot be discarded as a small error when the
 
 The complete current peer file
 
-[amplitude-mechanism.md at 74cbd4b](https://github.com/ACACIA0047/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md)
+[amplitude-mechanism.md at 74cbd4b](https://github.com/TheorySwampland/ising-model/blob/74cbd4b46942c393345d1d760e64bcfbc5b38af8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/amplitude-mechanism.md)
 
 was read; Git blob 0641ddbb052f865b888ba03927bf1573dc36a0a0.
 Its conditional concentration, predictor Laplace sandwich, full signed-probe moment comparison, and grid scale estimate are adopted as existing results. In particular the full proof preserves mixed conditional fields through DSS and distinguishes record spacing from physical mesh.

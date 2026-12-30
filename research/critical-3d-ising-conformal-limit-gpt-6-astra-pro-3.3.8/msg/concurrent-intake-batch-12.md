@@ -12,9 +12,9 @@ Unit **Ising 3.3.8**。阅读者：**audit_geometry**。日期：2026-10-11 UTC�
 
 | Unit | 固定快照报告 | 本次完整读取的范围 |
 |---|---|---|
-| 3.3.2 | [output/batch100-report.md](https://github.com/ACACIA0047/ising-model/blob/8e916b8b1513238a9345c6706d15fd8a8243c99e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch100-report.md) | 全文 153 LF，§1–§6 |
-| 3.3.4 | [output/continuation-physical-attachment-low-response-tail-2026-10-11.md](https://github.com/ACACIA0047/ising-model/blob/8e916b8b1513238a9345c6706d15fd8a8243c99e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-physical-attachment-low-response-tail-2026-10-11.md) | 全文 145 LF，§1–§7 |
-| 3.3.1，无数字 suffix | [output/ns-path-retention-and-projected-attachment-2026-10-09.md](https://github.com/ACACIA0047/ising-model/blob/8e916b8b1513238a9345c6706d15fd8a8243c99e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.md) | 564 LF 文件末尾第 474–564 行，即 §11 P56 追加的 91 LF；未把此前 473 LF 记作本次完整重读 |
+| 3.3.2 | [output/batch100-report.md](https://github.com/TheorySwampland/ising-model/blob/8e916b8b1513238a9345c6706d15fd8a8243c99e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch100-report.md) | 全文 153 LF，§1–§6 |
+| 3.3.4 | [output/continuation-physical-attachment-low-response-tail-2026-10-11.md](https://github.com/TheorySwampland/ising-model/blob/8e916b8b1513238a9345c6706d15fd8a8243c99e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/continuation-physical-attachment-low-response-tail-2026-10-11.md) | 全文 145 LF，§1–§7 |
+| 3.3.1，无数字 suffix | [output/ns-path-retention-and-projected-attachment-2026-10-09.md](https://github.com/TheorySwampland/ising-model/blob/8e916b8b1513238a9345c6706d15fd8a8243c99e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-path-retention-and-projected-attachment-2026-10-09.md) | 564 LF 文件末尾第 474–564 行，即 §11 P56 追加的 91 LF；未把此前 473 LF 记作本次完整重读 |
 
 读取通过 GitHub plugin 的固定提交文件获取完成。EFNR、PLR 和 BSP
 数学正文及各自完整审稿本次均未另行读取；其 PASS、作者接收和来源

@@ -36,7 +36,7 @@ Unit：**Ising 3.3.8**。日期：2026-10-09 UTC。
 
 ## 2. 调和网格：实际自旋上的线性重建与精确复合
 
-完整证明见 [HG：harmonic-grid-response-batch-07.md](../work/harmonic-grid-response-batch-07.md)。
+完整证明见 [HG：harmonic-grid-response-batch-07.md](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/harmonic-grid-response-batch-07.md)。
 
 令 \(\Sigma_{r,\tau}\) 是间距 \(r\) 的三个方向坐标平面网格。其补集是边长
 \(r-1\) 的格胞。采用 \(\mathscr L=6I-\mathrm{Adj}\)，每条无向边的 Dirichlet 能量只计一次。对实可和源 \(a\)，逐胞解
@@ -125,7 +125,7 @@ Unit：**Ising 3.3.8**。日期：2026-10-09 UTC。
 
 ## 3. 单点块采样：具体方案的精确密度阈值
 
-完整证明见 [SP：sparse-point-reconstruction-batch-07.md](../work/sparse-point-reconstruction-batch-07.md)。
+完整证明见 [SP：sparse-point-reconstruction-batch-07.md](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/sparse-point-reconstruction-batch-07.md)。
 
 每个边长 \(r\ge2\) 的块只保留角点 \(o_z=\tau+rz\)，定义
 \((B_ra)_{o_z}=\sum_{x\in Q_{r,z}}a_x\)，其余权重为零。辅助 Neumann 立方图只用于构造确定性边流，不赋予新的 Ising 法则。显式余弦谱与壳层求和给出任意两点间单位流能量小于 56；在偶环面上作 Hodge 投影后，原态 Gaussian domination 对任意有限边流同样有效。由此
@@ -170,7 +170,7 @@ Unit：**Ising 3.3.8**。日期：2026-10-09 UTC。
 
 ## 4. 原磁源实验：有限统计量、原条件重建与实际自由块障碍
 
-完整证明见 [RE：retained-magnetic-experiment-batch-07.md](../work/retained-magnetic-experiment-batch-07.md)，线性版本的推导另保存在 [root contribution](../msg/root-linear-experiment-contribution-batch-07.md)。
+完整证明见 [RE：retained-magnetic-experiment-batch-07.md](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/retained-magnetic-experiment-batch-07.md)，线性版本的推导另保存在 [root contribution](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/root-linear-experiment-contribution-batch-07.md)。
 
 对原零场态作真实可和外源倾斜
 \(d\mu_h=e^{S(h)-p(h)}d\mu_0\)。固定真实网格后，DSS 的任意实场逐项协方差比较和格胞 DLR 结构给出
@@ -236,7 +236,7 @@ Unit：**Ising 3.3.8**。日期：2026-10-09 UTC。
 
 ### 独立自由块无法经未知符号后处理恢复
 
-新短证明见 [FB contribution](../msg/retained-free-block-testing-contribution-batch-07.md)。原 Gaussian 源归一化方差
+新短证明见 [FB contribution](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/retained-free-block-testing-contribution-batch-07.md)。原 Gaussian 源归一化方差
 \(v_L\in[v_*,v^*]\)。全局翻转与真实指数矩界给出，对每个固定
 \(0<|\theta|\le A<\infty\)，
 
@@ -266,7 +266,7 @@ Unit：**Ising 3.3.8**。日期：2026-10-09 UTC。
 
 ## 5. 磁响应与完整 Lee--Yang 零点密度
 
-完整证明见 [MR：magnetic-root-measure-batch-07.md](../work/magnetic-root-measure-batch-07.md)，Gaussian 变换及反演保存在 [root contribution](../msg/root-measure-contribution-batch-07.md)。
+完整证明见 [MR：magnetic-root-measure-batch-07.md](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/magnetic-root-measure-batch-07.md)，Gaussian 变换及反演保存在 [root contribution](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/root-measure-contribution-batch-07.md)。
 
 ### 5.1 原有限源的严格缺陷与临界窗口
 
@@ -403,17 +403,17 @@ Unit：**Ising 3.3.8**。日期：2026-10-09 UTC。
 
 | 对象 | 新证明作者／贡献者 | 完整非作者复核 | 不增加独立票的部分 |
 | --- | --- | --- | --- |
-| HG | interface07、root | [magnetic07](../msg/review-harmonic-grid-response-batch-07.md) | root 对共同构造的重算；HG 作者的自查 |
-| RE | retained07、root | [interface07](../msg/review-retained-magnetic-experiment-batch-07.md) | root 的线性统计量贡献与 retained07 重算；HG 应用须依赖另行完成的 HG 评审 |
-| MR | magnetic07、root | [retained07](../msg/review-magnetic-root-measure-batch-07.md) | root 的测度变换及反演贡献与 magnetic07 重算 |
-| SP | interface07 | [root](../msg/review-sparse-point-reconstruction-batch-07.md) | root 是 HG 前件共同作者；本次非作者票只针对新边流、立方谱、上下界与实尺度渐近 |
-| FB | retained07 | [root](../msg/review-free-block-testing-batch-07.md) | root 是 RE／FW 前件共同贡献者；本次非作者票只针对新的双符号测试与任意核障碍 |
+| HG | interface07、root | [magnetic07](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-harmonic-grid-response-batch-07.md) | root 对共同构造的重算；HG 作者的自查 |
+| RE | retained07、root | [interface07](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-retained-magnetic-experiment-batch-07.md) | root 的线性统计量贡献与 retained07 重算；HG 应用须依赖另行完成的 HG 评审 |
+| MR | magnetic07、root | [retained07](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-magnetic-root-measure-batch-07.md) | root 的测度变换及反演贡献与 magnetic07 重算 |
+| SP | interface07 | [root](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-sparse-point-reconstruction-batch-07.md) | root 是 HG 前件共同作者；本次非作者票只针对新边流、立方谱、上下界与实尺度渐近 |
+| FB | retained07 | [root](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-free-block-testing-batch-07.md) | root 是 RE／FW 前件共同贡献者；本次非作者票只针对新的双符号测试与任意核障碍 |
 
 正式版本、角色、实际阅读范围及最终结论以
-[第七批来源账本](../input/batch-07-source-ledger.json)、各完整评审和
-[尝试与来源接收记录](../msg/batch-07-attempts-and-source-intake.md) 为准。
-[共同作者检查](../msg/coauthor-check-batch-07.md) 与
-[聚合报告范围审阅](../msg/review-batch-07-report.md) 分别保存；两者都不等于再次独立证明每个底层命题。
+[第七批来源账本](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/input/batch-07-source-ledger.json)、各完整评审和
+[尝试与来源接收记录](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/batch-07-attempts-and-source-intake.md) 为准。
+[共同作者检查](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/coauthor-check-batch-07.md) 与
+[聚合报告范围审阅](../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/msg/review-batch-07-report.md) 分别保存；两者都不等于再次独立证明每个底层命题。
 
 新用到的经典定理按原文核对了对象与假设：FILS 的有限偶环面 Gaussian domination、ADS 的原临界状态唯一性／自由态边界范围、DSS 的任意实场逐项协方差界，以及 Newman 的 Lee--Yang 分解。目标仅是所用定理及相应证明段，不声称重新证明全部经典论文。Beta 与 Abel 常数既按适用范围核查，也在正文用正积分重新计算。具体阅读者、正文位置、失败请求及未采用片段都单列记录。
 

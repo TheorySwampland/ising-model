@@ -1,6 +1,6 @@
 # 第103批：TIP 必要信息的源距离定位
 
-2026-10-09 UTC。Unit **Ising 3.3.3**。本批采用 [TSD 完整证明](../work/tip-crossing-long-source-information-localization.md)及[完整非作者独审](../work/review-tip-crossing-long-source-information-localization.md)：全部 TSD1–24 与未编号证明 **PASS，零必修**。接续已实际发表的[第102批](continuation-all-strength-posterior-tensor-2026-10-09.md)；其[实际回执](../input/publication-batch102.json)随本批保存。原始非高斯共形标度极限目标仍 **OPEN**。
+2026-10-09 UTC。Unit **Ising 3.3.3**。本批采用 [TSD 完整证明](../../../../work/tip-crossing-long-source-information-localization.md)及[完整非作者独审](../../../../work/review-tip-crossing-long-source-information-localization.md)：全部 TSD1–24 与未编号证明 **PASS，零必修**。接续已实际发表的[第102批](../../../all-strength-even-continuation/own102-intake/sources/PAT/continuation-all-strength-posterior-tensor-2026-10-09.md)；其[实际回执](../../../publication-batch102.json)随本批保存。原始非高斯共形标度极限目标仍 **OPEN**。
 
 本批在已经构造好的同一个 TIP crossing 记录上，把全部实际 KL 的必要对数增长定位到两类查询：实际剩余图上的 nominal 第一源距离长，或真实 Bernoulli 信息系数大。短源、低系数部分的整个 KL 趋零；采用整查询分量作为核心后，长源部分的 canonical 费用也趋零。剩余的是长源真实 core 加完整高系数 tail。结论是带原概率权重的信息费用定位，尚未给这些查询的发生概率或相反方向的费用上界。
 
@@ -18,7 +18,7 @@ V_R=EX_R^2,\quad
 \[
 \frac{w_aw_bw_xw_yG_0(ab\triangle xy)}{c_RV_R^2}.
 \]
-它仍运行原 nominal TIP 规则，不能改由实际移源后的 charges 选择下一条边。共同停时 \(T\) 在普通完成或下一条删除会分离 targets 时停止，后者不读取该答案。该实际临界 law 的 proper terminal density 和 uniform integrability 已由 [TIP/TPC](../work/tip-priority-retained-crossing-information.md)构造。
+它仍运行原 nominal TIP 规则，不能改由实际移源后的 charges 选择下一条边。共同停时 \(T\) 在普通完成或下一条删除会分离 targets 时停止，后者不读取该答案。该实际临界 law 的 proper terminal density 和 uniform integrability 已由 [TIP/TPC](../../../../work/tip-priority-retained-crossing-information.md)构造。
 
 本稿保持 TPC 的原观察 \(\nu=\nu_{\Lambda,\rho}\)：先检查 \(R_k>\Lambda\)，再检查 \(T\)，再检查 prospective target covariance fraction 是否小于 \(\rho\)，否则读取两色答案。触发 crossing 的最后一次回答完整保留。精确密度为
 \[
@@ -43,7 +43,7 @@ d_k^{\rm src}=
 \]
 距离在**实际删去过去查询边、尚未删去下一条边的图**上计算。它不是欧氏距离，不是下一条边的 detour，也不是移源后的四个 source occurrences 的距离。空第一源时第二色仍可迫使继续查询，因此不能把这类费用先设成零。
 
-[SFN](../work/source-feasibility-weighted-nonbridge-payment.md)的有限全偶源 minor 与 [RCF18a](https://github.com/ACACIA0047/ising-model/blob/cce9f458cf4749f9f6a5b2d727e9d521c6702ce5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/retained-core-source-feasibility-budget.md)已给实际 source-square 费用。本稿逐项使用 TIP 自己的 prefix density，并保留原 target 求和与停时 mask，得到
+[SFN](../../../../work/source-feasibility-weighted-nonbridge-payment.md)的有限全偶源 minor 与 [RCF18a](https://github.com/TheorySwampland/ising-model/blob/cce9f458cf4749f9f6a5b2d727e9d521c6702ce5/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/retained-core-source-feasibility-budget.md)已给实际 source-square 费用。本稿逐项使用 TIP 自己的 prefix density，并保留原 target 求和与停时 mask，得到
 \[
 c_R E_Q\sum_{k<\nu}I_ks_k^2|q_k-p_k|\le l_R\le\delta_R
 \]
@@ -146,21 +146,21 @@ I_{\rm can,long}\le\frac{Kt^{-2}l_R}{c_R}.
 
 TSD 的证明使用 proper terminal density、非负费用和只扣除有限项的熵链，因而不以 total entropy 的预先可积性为前提。冻结正文允许 extended values，**没有构造实际 guarded TIP 的无限熵例子**。独审第10节已明确这一点。
 
-本批另保存 [P33/33427/GI 来源卡](../input/peer-audits/p33-batch27-guarded-information-2026-10-09/source-use-card.md)。其中 NI 在实际 TPC law 上重建 GI 固定 \(R\) ceiling 的段落只是作者侧兼容推导，尚不作为一份新独审定理采用；也没有把它偷偷加入 TSD 的证明。来源卡已经指出不能继续把“尚未用到可积性”写成“已有 guarded 发散反例”，目前关键缺口是足够小的尺度费用。
+本批另保存 [P33/33427/GI 来源卡](../../../peer-audits/p33-batch27-guarded-information-2026-10-09/source-use-card.md)。其中 NI 在实际 TPC law 上重建 GI 固定 \(R\) ceiling 的段落只是作者侧兼容推导，尚不作为一份新独审定理采用；也没有把它偷偷加入 TSD 的证明。来源卡已经指出不能继续把“尚未用到可积性”写成“已有 guarded 发散反例”，目前关键缺口是足够小的尺度费用。
 
 有限 minor 先通过固定实际删边图上的 bounded-spin free limit；有限源可行性由有限 joining witness 保持。source distance 与 detour 指标直接在实际临界 prefix 上定义，不以不连续图事件作弱极限推理。原完整 current law、固定 \(R\) Gaussian 标记及 proper 终末密度来自已审 TIP/TPC。随后使用非负 target/time 求和和原 loss telescope；熵链直接建立在该终末空间。尺度与增长阈值最后进入。全程保留重复标签、空源、零质量不归一化、未答分离边与最后 crossing 答案。
 
 ## 6. 同步接入的进展如何改变下一步
 
-[RCF/DH/THP/HC 来源卡](../input/peer-audits/core-feasibility-history-clock-2026-10-09/source-use-card.md)及其元数据保持 NI 的原字节和真实阅读范围。后出的 [P33/33427 来源卡](../input/peer-audits/p33-batch27-guarded-information-2026-10-09/source-use-card.md)也完整保存，旧卡的“下一步候选”句不回写成未来成功。Root 全读两卡及其元数据，没有把卡片阅读称作自己全读底层二十余篇论文。
+[RCF/DH/THP/HC 来源卡](../../../peer-audits/core-feasibility-history-clock-2026-10-09/source-use-card.md)及其元数据保持 NI 的原字节和真实阅读范围。后出的 [P33/33427 来源卡](../../../peer-audits/p33-batch27-guarded-information-2026-10-09/source-use-card.md)也完整保存，旧卡的“下一步候选”句不回写成未来成功。Root 全读两卡及其元数据，没有把卡片阅读称作自己全读底层二十余篇论文。
 
 | 已核输入及阅读层级 | 已付的实际范围 | 本批继续保留的边界 |
 |---|---|---|
 | RCF/SFN，TSD 作者与独审均完整读必要正文及审稿 | 原 TIP source-square 与明确 joining 类；本批与 TPC 必要信息组合 | 逆 source-square 或补集信息上界仍未付 |
 | P33 SA/HC、GI；NI 完整来源接入 | 已发表 guarded TIP annihilation 子类；NS 高原始 target covariance 的完整历史 KL；GI 固定 \(R\) guarded entropy | NS 到 TIP 的额外兼容须在自己 law 上证明；尺度上界不是自动的次对数 |
 | 33427 BT、NC/NCS；NI 完整来源接入 | 更大的 NS affinity certificate union；NC 精确 scalar composition 被 NCS 的源 seed 与 capped prior 障碍排除 | 不能重复计 union；不能把 stopped-event 支付当占据支付，或省去 NCS |
-| 同unit CP/KR/CO；root 全读[报告](https://github.com/ACACIA0047/ising-model/blob/62d70aea57c884fc1c75d1f38e4e10667e3b408e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-core-occupation-2026-10-09.md)165 LF | 已审核心倒数补偿、完整内部寿命 occupation、FK 支配与晚时钟尾 | 真正留下 \(e^{-2C^B/3}\) 折扣；不能删去后比较无权 KL |
-| P34；root 全读[报告](https://github.com/ACACIA0047/ising-model/blob/09c8f860cd9b297fc4a108ae003b79e1ce09c6d2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-two-answer-information-budget-2026-10-09.md)129 LF | 原 NS 整个 \(T\) 上，两种可行 post-source 都至少 \(\varepsilon\) 的费用 \(\Gamma(A)[1+2\log(1/\varepsilon)]\) | 要求实际下一步删边图中两种回答都成立；TIP 版本不能只改 law 的名字 |
+| 同unit CP/KR/CO；root 全读[报告](https://github.com/TheorySwampland/ising-model/blob/62d70aea57c884fc1c75d1f38e4e10667e3b408e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-core-occupation-2026-10-09.md)165 LF | 已审核心倒数补偿、完整内部寿命 occupation、FK 支配与晚时钟尾 | 真正留下 \(e^{-2C^B/3}\) 折扣；不能删去后比较无权 KL |
+| P34；root 全读[报告](https://github.com/TheorySwampland/ising-model/blob/09c8f860cd9b297fc4a108ae003b79e1ce09c6d2/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/ns-two-answer-information-budget-2026-10-09.md)129 LF | 原 NS 整个 \(T\) 上，两种可行 post-source 都至少 \(\varepsilon\) 的费用 \(\Gamma(A)[1+2\log(1/\varepsilon)]\) | 要求实际下一步删边图中两种回答都成立；TIP 版本不能只改 law 的名字 |
 
 这些后出结果没有改动冻结 TSD。它们使后续重点落在低原始 target covariance、弱实际 source、极端回答或逆折扣的联合费用。TSD 的 \(d^{\rm src}\) 用查询前图；P34 的 source certificate 用下一步删边后的图，二者不能互换。新结果应逐式组合，不能把不同策略、source 或 stopping history 的局部结论直接拼为原正幅度定理。
 
@@ -168,8 +168,8 @@ TSD 的证明使用 proper terminal density、非负费用和只扣除有限项�
 
 TSD 作者为 **review_native_initial_cost**；完整非作者审稿人为 **native_query_intake**。后者是旧 TPC 作者，但未给 TSD 冻结前的新证明步骤。NI 的旧 TPC 独审不算 TSD 自审；root 的方向、阅读与装配不增加一票独审。SFN、RCF、TPC 及其他 unit 保持平等来源地位，按实际命题、条件和证明使用。
 
-四件原串共 1864 LF 均由 root 全文读取，另外两来源卡及元数据共 702 LF 也完整读。四原串完整保存在一个 [JSON 冻结档案](../input/tip-source-distance-intake/frozen-manuscripts.json)中；两篇规范正文只在 H1 后加入两 LF 的导航，其余原串及每个 display 均逐字保留。[身份与来源记录](../input/tip-source-distance-intake/source-identities.json)、[采用审计](../input/tip-source-distance-source-audit.md)分别记录证明阅读、来源范围、身份与实际执行。所有其他作者的旧叶和三份导航的全部旧字节保留。
+四件原串共 1864 LF 均由 root 全文读取，另外两来源卡及元数据共 702 LF 也完整读。四原串完整保存在一个 [JSON 冻结档案](../../../tip-source-distance-intake/frozen-manuscripts.json)中；两篇规范正文只在 H1 后加入两 LF 的导航，其余原串及每个 display 均逐字保留。[身份与来源记录](../../../tip-source-distance-intake/source-identities.json)、[采用审计](../../../tip-source-distance-source-audit.md)分别记录证明阅读、来源范围、身份与实际执行。所有其他作者的旧叶和三份导航的全部旧字节保留。
 
 本批准备基线为已完整回读的第102批 commit 6fb14be0eb785d12b05c69701c805ce665f4586e，真树 c5ca13a8d06047dcd28716319875cf1e57570513，8247 entries、非截断。发布使用新鲜实际 main、完整 parent tree、只改声明叶的非强制 expected-parent 更新；真正发布和逐文件回读完成后另生成实际回执，本报告不预填未来成功。
 
-原 [完整题面](../input/problem.md)仍要求固定 \(1/2<\Delta_\sigma<1\)、固定非零纯幂归一化下全实网格的唯一非零随机分布极限及全部 Schwartz 混合矩，同一场的非高斯性、指定 OS/聚类、分离点光滑核与完整 Möbius/SCT 协变。本批没有证明正 Binder floor，也没有闭合这些联合义务。接着推进原费用的剩余上界与 native 真实观察接口。
+原 完整题面仍要求固定 \(1/2<\Delta_\sigma<1\)、固定非零纯幂归一化下全实网格的唯一非零随机分布极限及全部 Schwartz 混合矩，同一场的非高斯性、指定 OS/聚类、分离点光滑核与完整 Möbius/SCT 协变。本批没有证明正 Binder floor，也没有闭合这些联合义务。接着推进原费用的剩余上界与 native 真实观察接口。

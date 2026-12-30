@@ -13,19 +13,19 @@
 \boxed{\frac{E|E[X_R\mid Y(R,t)]-\widehat X_{R,t}|^2}
 {t^3V_R}\le13t.}
 \]
-因此，三阶近似及这个预测器的归一化误差在任意 \(t_R\downarrow0\) 下趋零，不再要求 \(t_R\log R\to0\)，也不需要 SQ 或四阶缺陷趋零的前提。这里的误差是除以 \(t^3V_R\) 后的绝对误差，没有再除以可能很小的 \(J_3(R)\)。完整推导分为 [FD](../work/finite-strength-deletion-energy.md) 的全强度单侧删域界和 [UC](../work/uniform-cubic-posterior.md) 的反向界／显式预测器。
+因此，三阶近似及这个预测器的归一化误差在任意 \(t_R\downarrow0\) 下趋零，不再要求 \(t_R\log R\to0\)，也不需要 SQ 或四阶缺陷趋零的前提。这里的误差是除以 \(t^3V_R\) 后的绝对误差，没有再除以可能很小的 \(J_3(R)\)。完整推导分为 [FD](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/finite-strength-deletion-energy.md) 的全强度单侧删域界和 [UC](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/uniform-cubic-posterior.md) 的反向界／显式预测器。
 
-另一份 [GW](../work/growing-scale-defect-propagation.md) 证明，原四阶缺陷及三阶能量的小量可以传递到随小量扩大的一整段真实物理尺度。向小尺度传递时，实际 Ising 磁化率比较将 Binder 指数改进到 7、三阶能量指数改进到 8；向大尺度的比较常数不随尺度比增长。它还给出同时满足所列正测度与记录密度条件的标量例子，说明这些条件本身不足以补上任意坏尺度与既有 SQ 相交的缺口。
+另一份 [GW](../../../minimum-lift-source-budget/review/preparation/source-copies/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/growing-scale-defect-propagation.md) 证明，原四阶缺陷及三阶能量的小量可以传递到随小量扩大的一整段真实物理尺度。向小尺度传递时，实际 Ising 磁化率比较将 Binder 指数改进到 7、三阶能量指数改进到 8；向大尺度的比较常数不随尺度比增长。它还给出同时满足所列正测度与记录密度条件的标量例子，说明这些条件本身不足以补上任意坏尺度与既有 SQ 相交的缺口。
 
 这些是原模型中的响应与尺度控制，没有证明固定正非 Gaussian 幅度或完整原题。全部成果和未付条件以下分开列明。
 
 ## 1. 原始目标、当前远端和同 unit 的写入边界
 
-[原题](../input/problem.md) 要求原最近邻、零场、自由临界态的磁化场存在一个固定 \(\Delta_\sigma\in(1/2,1)\) 和固定正归一化 \(c\)，使所有实 mesh \(a\downarrow0\) 时，无需抽子列地收敛到唯一、非零、非 Gaussian 的 \(\mathcal S'(\mathbb R^3)\) 随机场。还需全部实 Schwartz 混合矩收敛、完整标量 OS 条件及 clustering、光滑离对角相关核、单位 Riesz 二点函数，以及每个适用的有限 Möbius 变换的协变性，包含特殊共形变换。
+原题 要求原最近邻、零场、自由临界态的磁化场存在一个固定 \(\Delta_\sigma\in(1/2,1)\) 和固定正归一化 \(c\)，使所有实 mesh \(a\downarrow0\) 时，无需抽子列地收敛到唯一、非零、非 Gaussian 的 \(\mathcal S'(\mathbb R^3)\) 随机场。还需全部实 Schwartz 混合矩收敛、完整标量 OS 条件及 clustering、光滑离对角相关核、单位 Riesz 二点函数，以及每个适用的有限 Möbius 变换的协变性，包含特殊共形变换。
 
 已有条件性矩桥、接触分类、Euclidean 对称和 OS 接口继续在各自已付假设下保留。本批没有把它们撤销，也没有把尚缺主 law 的条件桥计为固定纯幂全标度极限。最核心的缺口仍是固定纯幂、全部实 mesh 的唯一非零 law，严格正的非 Gaussian 幅度，以及完整特殊共形闭合。
 
-接续基线是已实际发表、完整不可变回读的第二十一批提交 [434b5816](https://github.com/ACACIA0047/ising-model/commit/434b58166cc80fcf01d4a73bd02287a5b7e1cc16)。本批主要数学来源固定于远端 main 的 [a6b635ee](https://github.com/ACACIA0047/ising-model/commit/a6b635ee3226ae73f2ccac7c27933a2dcabcc96a)，观察时间为 2026-10-08 23:17:28 UTC。该快照的本 unit 完整树仍为 7a6898ed5d1f33028991edd728a75d9de154ebdc，含 457 个 blob、6 个目录。写新稿之前，隔离副本的全部 457 个 blob 与发表基线逐项一致，没有把旧会话的未发布内容当作恢复文件。
+接续基线是已实际发表、完整不可变回读的第二十一批提交 [434b5816](https://github.com/TheorySwampland/ising-model/commit/434b58166cc80fcf01d4a73bd02287a5b7e1cc16)。本批主要数学来源固定于远端 main 的 [a6b635ee](https://github.com/TheorySwampland/ising-model/commit/a6b635ee3226ae73f2ccac7c27933a2dcabcc96a)，观察时间为 2026-10-08 23:17:28 UTC。该快照的本 unit 完整树仍为 7a6898ed5d1f33028991edd728a75d9de154ebdc，含 457 个 blob、6 个目录。写新稿之前，隔离副本的全部 457 个 blob 与发表基线逐项一致，没有把旧会话的未发布内容当作恢复文件。
 
 十三个现有 unit 均做了完整、不截断的递归树盘点。基线到来源 pin 有 39 个提交、778 个新增 blob、31 个修改 blob、零删除，合计 809 项 blob 变化；九个 unit 有变化。GitHub compare 的文件列表恰好截在 300 项，因此它没有被当作完整清单。独立核对使用 22 个不同的完整 unit 树，并重建其 474 个子树哈希。
 
@@ -45,7 +45,7 @@
 | 3.3.9 | 75 | 34／1 | 入口／报告、删域几何与磁化簇主稿及两审查全文 |
 | 3.3.10 | 112 | 82／3 | 入口和最新报告全文；tensor／谱尾接口保留其未付前提 |
 
-表中的文件数是树身份信息，不是声称所有这些正文都已全文数学独审。每位读者的具体文件、行段、版本、角色及未读祖先记于 [来源记录](../input/batch22-source.json)。
+表中的文件数是树身份信息，不是声称所有这些正文都已全文数学独审。每位读者的具体文件、行段、版本、角色及未读祖先记于 [来源记录](../../../matching-and-growth/peer334-batch22-intake/sources/input/batch22-source.json)。
 
 独立并发观察随后读取到 main 90deb74b99565ced4f941b29e8a9e9c0ab797f87，本 unit 树仍完全相同；可见一个 main 分支、零 open PR、零 queued／in-progress／waiting Actions。进程的可见范围有限，这些观察不能证明旧后台终止，也不是锁。本轮继续只在隔离副本准备本 unit 的增量，并在真正发布前重新核对完整本 unit 树，使用最新父树和非强制 expected-parent 更新。任何本 unit 新变化都必须先核对，其他 unit 的并发变化必须原样保留。根指南的既有本地末尾换行差异只记录、不修补、不发布。
 
@@ -111,7 +111,7 @@ t^4\left\{\frac{\rho a_3}{1+t\rho}+\frac12ES_C\right\}
 \]
 这里 \(a_3=f^{\mathsf T}A^2f/V\)。有限窗、固定源外体积极限以及增加观察坐标的 \(L^2\) 投影分别通过后，原模型取 \(\rho\le1\) 即得全实尺度界。
 
-FD 本身只支付这一单侧上界。它不提供 \(\Xi_C-1\) 的固定正强度上界，不能单凭删域 covariance 小量推出 likelihood 接近一。它的独立结论和范围在 [FD review](../work/review-finite-strength-deletion-energy.md) 中完整保留。下面的反向结论属于单独的新 UC 推导。
+FD 本身只支付这一单侧上界。它不提供 \(\Xi_C-1\) 的固定正强度上界，不能单凭删域 covariance 小量推出 likelihood 接近一。它的独立结论和范围在 [FD review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-finite-strength-deletion-energy.md) 中完整保留。下面的反向结论属于单独的新 UC 推导。
 
 ## 4. UC：实际三阶预测器及统一反向界
 
@@ -274,11 +274,11 @@ E[(w/\lambda)(T)].
 | 3.3.9 删域几何与磁化簇 | 实际 complete 簇的直接源占据和细管质量趋零；可能的四阶幅度主要留在删域后的 complement response | 不可丢掉 prediction 与 boundary covariance enhancement 的差；原 3.3.5 NW 的更精确 two-visit 式未被替换 |
 | 3.3.10 最新报告 | 精确 auxiliary 表示、loop-source 接口与所需谱尾条件的分类 | 统一非零 tensor amplitude、trace／Weyl／SCT 和更强谱尾仍未付 |
 
-在准备期间，另读取到 main [02d5dfbc](https://github.com/ACACIA0047/ising-model/commit/02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c)。它比来源 pin 又多四个提交。root 全文读取了其中 3.3.3 的 [root-mass FK/current attachment](https://github.com/ACACIA0047/ising-model/blob/02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-mass-fk-moments-and-current-attachment.md) 和 3.3.2 的 [adaptive vacuum exploration](https://github.com/ACACIA0047/ising-model/blob/02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/adaptive-vacuum-exploration-count.md) 两份主稿，未把其链接审查或祖先冒称新全文读取。
+在准备期间，另读取到 main [02d5dfbc](https://github.com/TheorySwampland/ising-model/commit/02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c)。它比来源 pin 又多四个提交。root 全文读取了其中 3.3.3 的 [root-mass FK/current attachment](https://github.com/TheorySwampland/ising-model/blob/02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-mass-fk-moments-and-current-attachment.md) 和 3.3.2 的 [adaptive vacuum exploration](https://github.com/TheorySwampland/ising-model/blob/02d5dfbcbc85e22ee6fd5efbf5c3e5af362fdb1c/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/adaptive-vacuum-exploration-count.md) 两份主稿，未把其链接审查或祖先冒称新全文读取。
 
 前者给原 FK root-mass 倾斜的矩预算，并把一次 current-to-FK 的空间包含表示为真实 crossing 边计数的 Laplace 因子；所需边界接附计数紧性仍缺。后者允许根据完整第一 current 及已完成 vacuum 分量选择自适应 seed，给出原完整 \(C\) 的 vacuum 分量数下尾 \(P(K\le N)\le C\sqrt{N/\Lambda_R}\)（同一指定 SQ，概率截在一）。计数包含孤点，不等于指定平面的质量或宏观分叉数。二者作为下一步选路来源，不反填为本批冻结证明的前提。
 
-随后只读观察到 [2fb25bea](https://github.com/ACACIA0047/ising-model/commit/2fb25beaf5786d42a502d798d1b724bf7f97befc)，比上一个观察多五个提交、88 个文件变化，本 unit 的已发表树仍为同一个 7a6898ed5d1f33028991edd728a75d9de154ebdc。限定增量核读完整读取了 3.3.2 BQC、3.3.6 GO／VO 三份主稿及 3.3.4／3.3.9／3.3.6 的三份最新报告；332 status 和入口只读来源清单所列段落，链接 reviews 未读。该核读的原文身份、实际行段及完整 findings 归档于本批 source。
+随后只读观察到 [2fb25bea](https://github.com/TheorySwampland/ising-model/commit/2fb25beaf5786d42a502d798d1b724bf7f97befc)，比上一个观察多五个提交、88 个文件变化，本 unit 的已发表树仍为同一个 7a6898ed5d1f33028991edd728a75d9de154ebdc。限定增量核读完整读取了 3.3.2 BQC、3.3.6 GO／VO 三份主稿及 3.3.4／3.3.9／3.3.6 的三份最新报告；332 status 和入口只读来源清单所列段落，链接 reviews 未读。该核读的原文身份、实际行段及完整 findings 归档于本批 source。
 
 BQC 把上述原 complete component 的真空分量数下尾推进到全部实尺度，其归一化由原 Gaussian bubble 比给定，仍未把分量放到指定平面，也没有支付正非 Gaussian 幅度。GO／VO 确定了双副本 allocation 的有限对角观察优化及非负线性方向的 constrained precision energy；它们的物理变量和信号与 UC 不同。GO15 也明确证明了本批 GW 经 CT 使用并归功的同一个全实磁化率滑动幂二输入，因此这里记录实际重合，不宣称该输入属于本批首创。GO／VO 不含本批四／五位置增长尺度传播或单副本 Gaussian 三阶估计器的完整定理；这只是指定已读文本的比较。
 
@@ -288,9 +288,9 @@ BQC 把上述原 complete component 的真空分量数下尾推进到全部实�
 
 FD 与 UC 作者为 root。GW 作者为 response_frontier22 和 root：前者提出并完成增长比率插值、平移中心与五位置能量方法；root 在全文阅读第一稿后加入 CT 的 7／8 指数改进、滑动幂二标量例子及 SQ 邻域／FD 接合。双方作者核验均不算独立审查。
 
-FD 已由 source_audit22 完成逐式、逐段的非盲非作者审查，精确对象和直接旧来源见独立 review。容量封闭记录由 capacity_frontier22 撰写，source_audit22 已完整审查 CP1–CP8、极限及 CP9 的未证范围；它没有独审作者的有限程序。GW 的完整非作者审查由 capacity_frontier22 完成，UC 的完整非作者审查由 source_audit22 完成，三篇主稿均无必改数学项。[GW review](../work/review-growing-scale-defect-propagation.md) 绑定 40,715 B／1,018 LF 的最终第二稿，[UC review](../work/review-uniform-cubic-posterior.md) 绑定 15,968 B／278 LF 的作者稿。收到作者提纲的审查明确称非盲，没有把来源核对算作另一票数学复核。
+FD 已由 source_audit22 完成逐式、逐段的非盲非作者审查，精确对象和直接旧来源见独立 review。容量封闭记录由 capacity_frontier22 撰写，source_audit22 已完整审查 CP1–CP8、极限及 CP9 的未证范围；它没有独审作者的有限程序。GW 的完整非作者审查由 capacity_frontier22 完成，UC 的完整非作者审查由 source_audit22 完成，三篇主稿均无必改数学项。[GW review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-growing-scale-defect-propagation.md) 绑定 40,715 B／1,018 LF 的最终第二稿，[UC review](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-uniform-cubic-posterior.md) 绑定 15,968 B／278 LF 的作者稿。收到作者提纲的审查明确称非盲，没有把来源核对算作另一票数学复核。
 
-最终报告范围另由新线程 batch22_report_review 直接核对当前报告、三篇主稿及各自 review、容量闭合记录和本批导航增量。该复核已指出并要求修正从 SQ 邻域切换到任意坏尺度时的对数符号，以及“充分”与“必要”的区别；当前文字已明确重设 \(\ell_n=\log(1/\delta_{R_n})\)。其最终冻结和完整读取边界见 [报告复核](../work/review-batch-22.md)。这项报告／范围检查不冒称对全部旧前提的又一轮数学独审。
+最终报告范围另由新线程 batch22_report_review 直接核对当前报告、三篇主稿及各自 review、容量闭合记录和本批导航增量。该复核已指出并要求修正从 SQ 邻域切换到任意坏尺度时的对数符号，以及“充分”与“必要”的区别；当前文字已明确重设 \(\ell_n=\log(1/\delta_{R_n})\)。其最终冻结和完整读取边界见 [报告复核](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/review-batch-22.md)。这项报告／范围检查不冒称对全部旧前提的又一轮数学独审。
 
 FD、UC、GW 三份主证明均为解析推导：没有为它们运行数学程序，没有重跑旧 checker，也没有使用数值临界指数。容量候选在解析封闭之前进行了四次精确有限脚本执行，覆盖 18 个源律 fixture、9 个单正分量矩阵 fixture、3 个双 current 矩阵 fixture、3 个非均匀耦合 fixture；另有一次只打印两个固定 query 矩阵的诊断。整数 current 的边重数按奇偶／正支撑类别精确求和，使用有理数，没有截断或模拟。指定样本未发现反例，仍不证明候选无限族不等式。脚本、输出、范围和执行记录原文均归档，不把其他审查者未重跑的计算写成独立验证。
 

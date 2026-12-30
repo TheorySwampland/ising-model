@@ -1,5 +1,5 @@
 # Complete independent review of innovation-flow Poincare and centered source variance
-Publication navigation: [batch report](../output/continuation-all-strength-source-tails-and-variance-2026-10-09.md) · [reviewed main](innovation-flow-poincare-and-centered-source-variance.md) · [exact frozen originals](../input/all-strength-tail-intake/frozen-manuscripts.json). Historical freeze statements below retain their original scope; the reviewed mathematical body is unchanged.
+Publication navigation: [batch report](../../../../../all-strength-even-continuation/own106-107-intake/sources/output/continuation-all-strength-source-tails-and-variance-2026-10-09.md) · [reviewed main](../../../../../all-strength-even-continuation/own106-107-intake/sources/work/innovation-flow-poincare-and-centered-source-variance.md) · exact frozen originals. Historical freeze statements below retain their original scope; the reviewed mathematical body is unchanged.
 
 
 Ising 3.3.3. Reviewer: retained_profile_continuation. Reviewed author: review_native_initial_cost (NI). 2026-10-09 UTC.

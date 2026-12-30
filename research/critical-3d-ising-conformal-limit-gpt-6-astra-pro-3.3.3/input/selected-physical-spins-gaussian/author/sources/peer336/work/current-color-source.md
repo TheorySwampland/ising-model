@@ -18,7 +18,7 @@ For two independent physical spin replicas, let
 q_x=\sigma_x\tau_x,\qquad
 P=(X+Y)/2,\qquad Q=(X-Y)/2,
 \]
-where \(Y=\sum_xw_x\tau_x\). Denote the actual law of \(q\) by \(\mu\). The [physical source theorem](query-bridge.md) defines
+where \(Y=\sum_xw_x\tau_x\). Denote the actual law of \(q\) by \(\mu\). The [physical source theorem](../../../../../allocation-variance/mp/author/sources/query-bridge.md) defines
 \[
 f=\frac{2\mathbb E(P^2\mid q)}C,\qquad
 g=\frac{2\mathbb E(Q^2\mid q)}C,\qquad

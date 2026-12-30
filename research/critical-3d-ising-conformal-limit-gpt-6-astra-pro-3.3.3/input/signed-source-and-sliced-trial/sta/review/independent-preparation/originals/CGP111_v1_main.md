@@ -207,10 +207,10 @@ Fresh post-PCC reading included all P40 OT154/ST251/SG326/review200/report241 at
 
 This candidate's new content is CGP5–7's actual-completion geometry and CGP11–12's actual-mean obstruction for the specific P40 ray envelope, together with the self-contained local accounting CGP14–15. The latter is elementary pin/edge algebra, with no broad novelty claim. The author did not find a positive odd-spin or plus-pin terminal floor. P40's genuine odd trial remains available at its exact unpaid cost. Only this new candidate and its own identity/source metadata are frozen as orphan blobs; no existing file, peer, ref or Forum is changed. A separate complete nonauthor review is required before adoption.
 
-[CT]: https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md
-[OC]: https://github.com/ACACIA0047/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md
-[PCC]: https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/be0d54a86ae5b9b54fa1bfdb08b4fb0ab469250d
-[PCC review]: https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/de3343edc7ae3b6e72f1ca0a05be9ed859282d26
-[OT]: https://github.com/ACACIA0047/ising-model/blob/c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-completed-label-odd-trial.md
-[ST]: https://github.com/ACACIA0047/ising-model/blob/c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sliced-active-ray-cost.md
-[SG]: https://github.com/ACACIA0047/ising-model/blob/c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-hit-genealogy-and-prefix-cost.md
+[CT]: https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/component-containment-and-reflected-hilbert-tails.md
+[OC]: https://github.com/TheorySwampland/ising-model/blob/2bd4c2b930c9c569578b71212c6008ee6e812621/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-original-completion-energy-audit.md
+[PCC]: https://api.github.com/repos/TheorySwampland/ising-model/git/blobs/be0d54a86ae5b9b54fa1bfdb08b4fb0ab469250d
+[PCC review]: https://api.github.com/repos/TheorySwampland/ising-model/git/blobs/de3343edc7ae3b6e72f1ca0a05be9ed859282d26
+[OT]: https://github.com/TheorySwampland/ising-model/blob/c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-completed-label-odd-trial.md
+[ST]: https://github.com/TheorySwampland/ising-model/blob/c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-sliced-active-ray-cost.md
+[SG]: https://github.com/TheorySwampland/ising-model/blob/c453b9ea08b3dc3d18f73d3d2fb1251e45fee5ff/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-source-hit-genealogy-and-prefix-cost.md

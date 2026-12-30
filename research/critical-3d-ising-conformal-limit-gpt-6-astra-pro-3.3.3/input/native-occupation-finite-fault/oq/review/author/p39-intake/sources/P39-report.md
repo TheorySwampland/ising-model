@@ -4,7 +4,7 @@ Ising 3.3.1，2026-10-09 UTC。接续位置仍为本 unit 的现有目录；其�
 
 完整独立非作者审阅已通过：VW213／作者台账145 LF；FW 原稿366／原台账288 LF 全读后，严格核对仅两处 CR 排版变换的 v2，并重读更正区及 v2 台账353 LF。新审稿183 LF、JSON735 LF 含21组解析检查，原始正文无数学修改。Root 另行全文阅读 VW、最终 FW v2、各最终台账及完整审稿，不作为独立票。
 
-入库前只读基线为 main [38b7a938c55f3cd52e3fec15000e1f5353f9d705](https://github.com/ACACIA0047/ising-model/commit/38b7a938c55f3cd52e3fec15000e1f5353f9d705)；本 unit 的1,320个 canonical 文件与已完成 P38 回执精确一致。P38 内容108d3385与回执38b7a938均已 expected-head、force:false 发布，并完成全部变更文件及完整父子树回读。P39 实际发布仍以届时最新远端 parent 重新核对，不覆盖同一 unit 或其他 unit 的并发变化。
+入库前只读基线为 main [38b7a938c55f3cd52e3fec15000e1f5353f9d705](https://github.com/TheorySwampland/ising-model/commit/38b7a938c55f3cd52e3fec15000e1f5353f9d705)；本 unit 的1,320个 canonical 文件与已完成 P38 回执精确一致。P38 内容108d3385与回执38b7a938均已 expected-head、force:false 发布，并完成全部变更文件及完整父子树回读。P39 实际发布仍以届时最新远端 parent 重新核对，不覆盖同一 unit 或其他 unit 的并发变化。
 
 实际写入前又只读核对最新 main ba1c53d9704e67f4f9272c247a1f2a8043d8cfeb；own subtree 仍为 73f71e1fea1a8a386c6adeac20f0901912d8bd20，与 P38 回执完全一致。其间 13 项范围外文件变化未进入本 unit 的写入集合；发布时继续从最新完整父树继承。
 
@@ -28,7 +28,7 @@ Ising 3.3.1，2026-10-09 UTC。接续位置仍为本 unit 的现有目录；其�
 
 此前 P37 已在原始首次分歧有限测度中支付初次查询，并构造原始补全过程的终端能量上界。P38 支付一个真实的第二次查询子类，并给出固定局部源混合接口。P39 将有限查询段的结果推进到**每一个固定整数长度**，包括 P38 留下的第二次查询多源分支；原始长历史费用仍未支付。
 
-数学正文见 [VW](../work/fixed-window-vacuum-source-comparison.md) 与 [FW](../work/ns-fixed-horizon-source-disagreement.md)。本批[完整独立审阅](../work/review-p39-fixed-window-disagreement.md)、[审阅记录](../input/peer-audits/p39-proof-review.json)及[来源台账](../input/sources/p39-fixed-window-disagreement.json)分别保存证明采用范围、实际读取范围和来源身份。
+数学正文见 [VW](../../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/fixed-window-vacuum-source-comparison.md) 与 [FW](../../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/ns-fixed-horizon-source-disagreement.md)。本批[完整独立审阅](../../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p39-fixed-window-disagreement.md)、[审阅记录](../../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/peer-audits/p39-proof-review.json)及[来源台账](../../../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro/input/sources/p39-fixed-window-disagreement.json)分别保存证明采用范围、实际读取范围和来源身份。
 
 ## 2. 假设、有限测度与新结论
 

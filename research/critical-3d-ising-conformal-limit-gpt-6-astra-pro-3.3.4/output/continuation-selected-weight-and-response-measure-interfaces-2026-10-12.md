@@ -4,7 +4,7 @@ Ising 3.3.4；2026-10-12 UTC；root 接续记录。原始“三维临界 Ising �
 
 ## 1. 已发表基线与本次接收范围
 
-AFN、BCO、GPF 的完整正文、完整非作者审稿及实际作者接收已在研究提交 [2938750a](https://github.com/ACACIA0047/ising-model/commit/2938750acc8837ad139cbce76a253fb0838974cd) 发布。149 个 canonical 文件均按完整 UTF-8 正文取回，原文逐字及 bytes／LF／CR／Git blob／SHA256 全部相符；独立回执 [f96c15b9](https://github.com/ACACIA0047/ising-model/commit/f96c15b9c16dc8977d615bac62d3fb0828b71c5e) 自身也已核回。该回执后的本 unit 基线为1,485叶。
+AFN、BCO、GPF 的完整正文、完整非作者审稿及实际作者接收已在研究提交 [2938750a](https://github.com/TheorySwampland/ising-model/commit/2938750acc8837ad139cbce76a253fb0838974cd) 发布。149 个 canonical 文件均按完整 UTF-8 正文取回，原文逐字及 bytes／LF／CR／Git blob／SHA256 全部相符；独立回执 [f96c15b9](https://github.com/TheorySwampland/ising-model/commit/f96c15b9c16dc8977d615bac62d3fb0828b71c5e) 自身也已核回。该回执后的本 unit 基线为1,485叶。
 
 [上一批完整报告](continuation-physical-fk-fees-boundary-colors-and-gate-range-2026-10-12.md)继续说明所有已付假设和原题缺口。本次不修改那些冻结正文、审稿或历史。本轮来源分别由 occupation、activation、frontier 在固定7ff512d8公开切点读入；这不是声称7ff512d8仍为发布时的最新 main。实际发布还须另读最新 main 并保留全部其他 unit／非本批父树叶。
 

@@ -2,7 +2,7 @@
 
 Unit: Ising 3.3.6. Reviewer: endpoint-bridge contributor. Developers: research coordinator and query contributor. **Verdict: PASS for TD1–TD19 as a theorem with the explicitly separated assumptions S6 and M4. This does not certify either external input.**
 
-Reviewed [source-cumulant-thermal-decomposition.md](../work/source-cumulant-thermal-decomposition.md), initial mathematical freeze SHA-256 d1ee7f63eb1825b843b08b45e81e391674b7e0e337e9c280942874024205a0e7 and prior-corrected freeze 9f6560df5c9b639c659c380c285bc7e31b11bfd625818e9c66a0c3617478f9a6. The latter adds source credit without changing TD1–TD19. The reviewer did not develop the thermal identity, chain bounds or conditional constants. The earlier [external-source audit](source-cumulant-thermal-decomposition-review.md) was a distinct task and is not counted as approval of this manuscript.
+Reviewed [source-cumulant-thermal-decomposition.md](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/source-cumulant-thermal-decomposition.md), initial mathematical freeze SHA-256 d1ee7f63eb1825b843b08b45e81e391674b7e0e337e9c280942874024205a0e7 and prior-corrected freeze 9f6560df5c9b639c659c380c285bc7e31b11bfd625818e9c66a0c3617478f9a6. The latter adds source credit without changing TD1–TD19. The reviewer did not develop the thermal identity, chain bounds or conditional constants. The earlier [external-source audit](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/source-cumulant-thermal-decomposition-review.md) was a distinct task and is not counted as approval of this manuscript.
 
 All displayed identities, inequalities, position multiplicities, constants and passages were independently reconstructed. No mathematical revision is requested, and no numerical check is needed.
 
@@ -123,7 +123,7 @@ Under M4, \(R\le0\), because \(u_J,G_J\ge0\) and \(C>0\). Set \(N=-R\). With S6 
 \]
 Squaring and summing proves TD18 with constant 2304. The smaller maximum bound is justified by the two established signs; replacing it by a sum would needlessly increase the constant.
 
-The inherited [connected-observation-hierarchy.md](../work/connected-observation-hierarchy.md), canonical SHA-256 371ca7e76cfa575fad2216940cf4a22104cd8380dac88215b396524ffcbcdb38, has a separate complete review. Its relevant CH13–CH14 derivation was read to verify the exact input here. In particular
+The inherited [connected-observation-hierarchy.md](../../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/connected-observation-hierarchy.md), canonical SHA-256 371ca7e76cfa575fad2216940cf4a22104cd8380dac88215b396524ffcbcdb38, has a separate complete review. Its relevant CH13–CH14 derivation was read to verify the exact input here. In particular
 \[
 Q[H,H]=\operatorname{Var}(Z^THZ)-2\operatorname{tr}(MHMH)
 \]

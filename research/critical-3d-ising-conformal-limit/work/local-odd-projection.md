@@ -62,7 +62,7 @@ for every local event, independently of the manner of escape. Both results apply
 
 The original [Aizenman–Duminil-Copin, Theorem 6.4](https://arxiv.org/abs/1912.07973v4) has a quantitative conclusion for \(d\geq4\); its discussion proposes the nonquantitative three-dimensional extension. The proof used here is Panis's stated \(d\geq3\) theorem. Neither its high-dimensional susceptibility theorem nor its nonlocal IIC connectivity assertion is needed.
 
-The exact Panis source is [archived locally](../input/arxiv/2406.15243v2/source/SusceptibilityV1.tex), with [version and hash metadata](../input/arxiv/2406.15243v2/metadata.json). In that TeX source, Theorems 2.5 and 3.1 begin at lines 354 and 387, respectively.
+The exact Panis source is [archived locally](../input/arxiv/2406.15243v2/README.md), with [version and hash metadata](../input/arxiv/2406.15243v2/metadata.json). In that TeX source, Theorems 2.5 and 3.1 begin at lines 354 and 387, respectively.
 
 ## Bounded parity insertion
 

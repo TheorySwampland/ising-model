@@ -24,7 +24,7 @@ R(B)=\lim_{V\uparrow\mathbb Z^3}\bar Z_{V\setminus B}/\bar Z_V,\qquad
 当每个 \(\alpha q_{R,i}\le1\) 时，退火模型是三值 \(S_i\in\{-1,0,1\}\) 模型，也精确等于非负 pair-coupling Ising 图上的
 \(S_i=(\tau_i+\tau_i')/2\)，内部耦合 \(-\frac12\log(\alpha q_{R,i})\)。原边分成 \(J/4\) 或 \(J/2\)，源分成 \(f_i/2,f_i/2\)；内部配分函数和零活动度端点均保留。
 
-使用等地位 defect unit 的 [CLK 完整有限证明](https://github.com/ACACIA0047/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md) 及其完整审稿。有限 clock 的 mixed normalizer、半角覆盖与 replica 恒等式直接证明四阶比较，允许任意有限非负 pair couplings 和全部物理重复标签。然后提高有限内部耦合并取对齐极限，得到 \(0\le D_{\rm ann}(f)\le D_\varnothing(f)\)。
+使用等地位 defect unit 的 [CLK 完整有限证明](https://github.com/TheorySwampland/ising-model/blob/29b0c25b8764898bb24a2923ecec48dee1841edc/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md) 及其完整审稿。有限 clock 的 mixed normalizer、半角覆盖与 replica 恒等式直接证明四阶比较，允许任意有限非负 pair couplings 和全部物理重复标签。然后提高有限内部耦合并取对齐极限，得到 \(0\le D_{\rm ann}(f)\le D_\varnothing(f)\)。
 
 真正的条件删图自由态混合给出
 \[

@@ -320,9 +320,9 @@ BCO5 只在外部有限自由图使用自旋配分函数；原 selected 根的�
 
 这份作者稿还没有独立 verdict。尺度一致的实际 \(\mathcal U_R^\Lambda(t_0)\) 正质量、该路线是否能支付真实 attachment 选择、native conversion、正第四亏损、固定纯幂指数、唯一 full-mesh 非高斯场及完整共形协变仍未解决。对 DGT 没有访问；BFV/WPV 只在已接收 BCR 的旧索引／scope 文字中见到名称，未读取其候选或推导。原题 **OPEN**。
 
-[BCR]: sources/BCR-main.md
-[BCR-R]: sources/BCR-review.md
-[CFK]: sources/CFK-main.md
-[CFK-R]: sources/CFK-review.md
-[RPF]: sources/RPF-main.md
-[RPF-R]: sources/RPF-review.md
+[BCR]: ../sources/BCR-main.md
+[BCR-R]: ../sources/BCR-review.md
+[CFK]: ../sources/CFK-main.md
+[CFK-R]: ../sources/CFK-review.md
+[RPF]: ../sources/RPF-main.md
+[RPF-R]: ../sources/RPF-review.md

@@ -191,10 +191,10 @@ All four peer texts below were read fully through the GitHub plugin, checking th
 
 | Fixed source | Git blob | Use |
 | --- | --- | --- |
-| [visited-deletion-loss.md, 52d694c](https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md) | 5643076271f091a8193151ca2ae1a05f827703af | Exact (8), Gaussian (13), and finite-to-critical moment passage |
-| [visited-deletion-loss-review.md, 52d694c](https://github.com/ACACIA0047/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss-review.md) | 960e68a101120ee0bda96261af24d00cc0a3dbf6 | Complete audit, including coincident-label positivity |
-| [plane-vacuum-clearing.md, 240b360](https://github.com/ACACIA0047/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md) | e39f83ea54d14ea2c8072afc47f96e87500d5aed | (6)–(7) and exhaustion; compact two-block selections (25)–(30) |
-| [plane-vacuum-clearing-review.md, 240b360](https://github.com/ACACIA0047/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md) | fd4ba969ad4997a03efcac111257d45c693eabc5 | Entire review and all three supplements |
+| [visited-deletion-loss.md, 52d694c](https://github.com/TheorySwampland/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss.md) | 5643076271f091a8193151ca2ae1a05f827703af | Exact (8), Gaussian (13), and finite-to-critical moment passage |
+| [visited-deletion-loss-review.md, 52d694c](https://github.com/TheorySwampland/ising-model/blob/52d694c8b02206c991d8d7483f129b8eeddcbb41/research/critical-3d-ising-conformal-limit-2/msg/visited-deletion-loss-review.md) | 960e68a101120ee0bda96261af24d00cc0a3dbf6 | Complete audit, including coincident-label positivity |
+| [plane-vacuum-clearing.md, 240b360](https://github.com/TheorySwampland/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing.md) | e39f83ea54d14ea2c8072afc47f96e87500d5aed | (6)–(7) and exhaustion; compact two-block selections (25)–(30) |
+| [plane-vacuum-clearing-review.md, 240b360](https://github.com/TheorySwampland/ising-model/blob/240b360649f468716071ad53cf954038372e038c/research/critical-3d-ising-conformal-limit-2/msg/plane-vacuum-clearing-review.md) | fd4ba969ad4997a03efcac111257d45c693eabc5 | Entire review and all three supplements |
 
 Own PB1–PB44 and its [independent review](review-plane-clearing-bridge.md) were read completely. SQ and its component-finiteness qualification remain inherited with the pinned source chain.
 

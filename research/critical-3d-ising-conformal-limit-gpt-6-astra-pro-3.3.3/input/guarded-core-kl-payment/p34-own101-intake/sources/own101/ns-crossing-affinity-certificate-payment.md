@@ -1,6 +1,6 @@
 # Affinity payment removes two certificate classes from the NS crossing information obligation
 
-Publication navigation: [batch report](../output/continuation-retained-query-information-2026-10-09.md) · [complete nonauthor review](review-ns-crossing-affinity-certificate-payment.md) · [exact frozen originals](../input/retained-query-information-intake/frozen-manuscripts.json). Historical author-stage statements below retain their original freeze scope.
+Publication navigation: [batch report](../../../../../output/continuation-retained-query-information-2026-10-09.md) · [complete nonauthor review](review-ns-crossing-affinity-certificate-payment.md) · [exact frozen originals](../../../../retained-query-information-intake/frozen-manuscripts.json). Historical author-stage statements below retain their original freeze scope.
 
 Ising 3.3.3. Author: root. Research date: 2026-10-09 UTC. Complete author-stage manuscript; an independent review and publication require their own subsequent records. The underlying law and the observation are exactly the original NS law and P31-CR's crossing/guard observation. No assertion about another exploration policy is made here.
 

@@ -481,16 +481,16 @@ strong S'唯一非零场、全部实Schwartz混合矩、非Gaussian、完整scal
 Python仅经uv run核实际返回文本的bytes/LF/SHA256/Git blob；没有数学程序、
 模拟、符号枚举、旧checker或形式证明器运行。新写的正式文件仅为本记录。
 
-[pin]: https://github.com/ACACIA0047/ising-model/commit/f448e5b75fcc51c72009b23e40c09a26c3532a05
-[base]: https://github.com/ACACIA0047/ising-model/commit/d7713db95404c390b69b6c474307a1be682eceeb
-[p64]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/continuation-p64-prediction-at-weak-observation-strength-2026-10-12.md
-[hf]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch107-report.md
-[acw]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-actual-attachment-cost-and-whole-pool-variance-2026-10-12.md
-[eiv]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-even-overlap-variance-and-original-four-mark-cost-2026-10-12.md
-[gcv]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-curie-weiss-gaussian-and-colored-fk-variance-gap-2026-10-12.md
-[ac]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-44.md
-[alb]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-46.md
-[wb]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-28.md
-[sor]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-22.md
-[pl]: https://github.com/ACACIA0047/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-18.md
+[pin]: https://github.com/TheorySwampland/ising-model/commit/f448e5b75fcc51c72009b23e40c09a26c3532a05
+[base]: https://github.com/TheorySwampland/ising-model/commit/d7713db95404c390b69b6c474307a1be682eceeb
+[p64]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/output/continuation-p64-prediction-at-weak-observation-strength-2026-10-12.md
+[hf]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/output/batch107-report.md
+[acw]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-actual-attachment-cost-and-whole-pool-variance-2026-10-12.md
+[eiv]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-even-overlap-variance-and-original-four-mark-cost-2026-10-12.md
+[gcv]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/output/continuation-curie-weiss-gaussian-and-colored-fk-variance-gap-2026-10-12.md
+[ac]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/output/batch-44.md
+[alb]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/output/batch-46.md
+[wb]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/output/batch-28.md
+[sor]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-22.md
+[pl]: https://github.com/TheorySwampland/ising-model/blob/f448e5b75fcc51c72009b23e40c09a26c3532a05/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/output/batch-18.md
 

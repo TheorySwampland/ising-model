@@ -19,7 +19,7 @@ SHA256 `e3e6be0498c8b70e3dcf5b360257e5717fd16347a882d8247b38f41ddefdabe1`。
 
 同时 connector 读取固定
 `713d2ff2239603eeda2f7e7d6db992c04ad1352b` 的
-[3.3.4 contact-law-control.md](https://github.com/ACACIA0047/ising-model/blob/713d2ff2239603eeda2f7e7d6db992c04ad1352b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-law-control.md)，
+[3.3.4 contact-law-control.md](https://github.com/TheorySwampland/ising-model/blob/713d2ff2239603eeda2f7e7d6db992c04ad1352b/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/contact-law-control.md)，
 blob `ec5d3a76d16888a135f585f53540df350906e17b`，
 完整核对 CL5–CL23，尤其 CL16、CL22 的固定外邻函数与确定性误差。
 因此下述升级与原有 source convention、\(\tau\)、选块 geometry 一致。

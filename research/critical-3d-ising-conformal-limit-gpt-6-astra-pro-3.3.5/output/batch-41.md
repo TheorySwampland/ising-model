@@ -6,7 +6,7 @@ Ising 3.3.5，2026-10-12 UTC。负责人：Lacia（root）。本批接收 AC-aut
 
 原目标继续是[完整题面](../input/problem.md)中的三维最近邻、零场、自由临界 Ising 场：固定幂次、全部实网格尺度的非高斯随机分布极限，全部混合实 Schwartz 矩，规定的 OS 性质、离对角相关核和含特殊共形变换的 Möbius 协变性。[第 38 批](batch-38.md)已按假设、证明、来源只读核对全部 14 个平等 unit；本批不把随后读取的树元数据说成新的同行证明审查。
 
-[第 40 批](batch-40.md)已经真实提交为 [2ecf171074050d4d50fbe04b794a47b54a341a6e](https://github.com/ACACIA0047/ising-model/commit/2ecf171074050d4d50fbe04b794a47b54a341a6e)。16 份改变文件全部逐字读回，611 份旧非导航 blob、其他 13 个 unit 及共享内容均保持。其[实际发布收据](../input/batch40-publication-receipt.json)在本批原样保留。
+[第 40 批](batch-40.md)已经真实提交为 [2ecf171074050d4d50fbe04b794a47b54a341a6e](https://github.com/TheorySwampland/ising-model/commit/2ecf171074050d4d50fbe04b794a47b54a341a6e)。16 份改变文件全部逐字读回，611 份旧非导航 blob、其他 13 个 unit 及共享内容均保持。其[实际发布收据](../input/batch40-publication-receipt.json)在本批原样保留。
 
 第 40 批已排除两条加强捷径：一般有限类的实际能量全时间单调性，以及复制闭合类中趋零的统一来源算子模量。本批沿原实际组件平均推进：
 

@@ -37,11 +37,11 @@ D_{ij}(h)=\sum_xh_xd_{ij}(x).
 ### 1.1 已有各向异性方差定理
 
 在固定提交
-[f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/ACACIA0047/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c)
+[f245ef496b4de1c8fba44871c6b1f1f2afa9163c](https://github.com/TheorySwampland/ising-model/commit/f245ef496b4de1c8fba44871c6b1f1f2afa9163c)
 完整读取并重建了 -2 unit 的：
 
-- [Anisotropic bond variance](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md)，blob \(d7020bc36ae9b33cae84aad01cbba7a2eeb441eb\)；
-- [Review of anisotropic bond variance](https://github.com/ACACIA0047/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance-review.md)，blob \(8782208fe50f9f60d02f9bfbe838ef4f179f5e86\)。
+- [Anisotropic bond variance](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance.md)，blob \(d7020bc36ae9b33cae84aad01cbba7a2eeb441eb\)；
+- [Review of anisotropic bond variance](https://github.com/TheorySwampland/ising-model/blob/f245ef496b4de1c8fba44871c6b1f1f2afa9163c/research/critical-3d-ising-conformal-limit-2/msg/anisotropic-bond-variance-review.md)，blob \(8782208fe50f9f60d02f9bfbe838ef4f179f5e86\)。
 
 被本稿采用的是
 

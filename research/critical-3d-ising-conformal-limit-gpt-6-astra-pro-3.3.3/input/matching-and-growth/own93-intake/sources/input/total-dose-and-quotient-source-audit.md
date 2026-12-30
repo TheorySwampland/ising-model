@@ -18,7 +18,7 @@ NDT 新推导由 current_six_degree_continuation 完成；root 在冻结前检�
 
 Retained 对这四稿均在真实冻结后首次阅读新证明并完成全稿重构。其较早的 UPF/FPG 作者角色，以及旧 RLS/NDT/PAI 等审查角色分别披露；不能增加祖先票数。MPC 作者此前独审 UPF/FPG，也不构成其本人对新 MPC 的独审。PAI 原作者元数据曾把 root 列为“拟审查者”，实际后续安排改由 retained 独审；该历史字节不改动，现行采用明确按真实完成角色判断。
 
-全部20件冻结输入共 368,824 UTF-8 字节／5,468 LF：四组作者与审稿共18件，另有B77接入2件。八份数学主稿／审稿共1,554 LF，十份相应来源／冻结元数据共3,342 LF，B77报告与元数据共572 LF。完整原串见 [数学原稿归档](total-dose-and-quotient-intake/frozen-manuscripts.json)、[来源原稿归档](total-dose-and-quotient-intake/source-identities.json)及[独立B77接入目录](peer332-plane-form-occupation-rigidity-intake/plane-form-occupation-and-mass-rigidity-intake.md)；逐对象身份见[清单](total-dose-and-quotient-manifest.json)。
+全部20件冻结输入共 368,824 UTF-8 字节／5,468 LF：四组作者与审稿共18件，另有B77接入2件。八份数学主稿／审稿共1,554 LF，十份相应来源／冻结元数据共3,342 LF，B77报告与元数据共572 LF。完整原串见 [数学原稿归档](../../../../total-dose-and-quotient-intake/frozen-manuscripts.json)、[来源原稿归档](../../../../total-dose-and-quotient-intake/source-identities.json)及[独立B77接入目录](../../../../peer332-plane-form-occupation-rigidity-intake/plane-form-occupation-and-mass-rigidity-intake.md)；逐对象身份见[清单](../../../../total-dose-and-quotient-manifest.json)。
 
 ## 2. 采用方法与不可回写的历史
 
@@ -28,7 +28,7 @@ B77 的两件原始对象与第92批实际发布回执直接采用已有 blob，
 
 初次 root 身份规格曾把 NDT freeze 的 SHA256 中一位误抄为“...ce5ea5d...”，实际 blob 与作者原通知一致为“...ce5ea7d...”；另将来源台账的导航名暂写作 source-ledger.json，真实作者名为 source-identities.json。两处均在任何路径发布前依原对象核实，属于 root 录入修正，未改作者正文、原哈希或审查对象。精确初始值与实际值保留在清单，不能记成作者错误。
 
-第92批真实回执为 [publication-batch92.json](publication-batch92.json)：实际提交 f3bf6685bbfe8ca99c7e8a13648886db888a568a，父 bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b，树 60200df876046d979ea1c67b9a4a2cb0104d976a；22:12:23 条件更新成功，22:12:49 已复取全部22个正文及完整提交／树。回执对象自身于22:13:16生成并复取。本批采用此已发生事实，不把旧会话未发表内容假定为已保存。
+第92批真实回执为 [publication-batch92.json](../../../../publication-batch92.json)：实际提交 f3bf6685bbfe8ca99c7e8a13648886db888a568a，父 bb2ef36fde7ecc15b2195f3f01321ef53ad02a6b，树 60200df876046d979ea1c67b9a4a2cb0104d976a；22:12:23 条件更新成功，22:12:49 已复取全部22个正文及完整提交／树。回执对象自身于22:13:16生成并复取。本批采用此已发生事实，不把旧会话未发表内容假定为已保存。
 
 ## 3. Root 实际阅读与来源绑定
 

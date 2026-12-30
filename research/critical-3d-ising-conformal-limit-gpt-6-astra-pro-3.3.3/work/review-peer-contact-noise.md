@@ -2,7 +2,7 @@
 
 日期：2026-10-07。Unit：Ising 3.3.3。审阅者：native-reflection 分支，与被审 peer 作者独立。本稿正式记录对 3.3.5 接触噪声主稿的只读核验；完整批准范围为 CN1–CN46 及下文实际重建的 AV／中心键方差链。CN47 只批准在准确 HQ 前提下的传递，不新增对 symmetric-contact 全篇 HQ 证明的批准。SC 的索引约定已按固定原文件 SC1 核准。没有改动任何 peer、冻结正文或索引。
 
-固定提交为 [9f0089967dab0e1733ec51a17cf1e34c670af859](https://github.com/ACACIA0047/ising-model/commit/9f0089967dab0e1733ec51a17cf1e34c670af859)。通过 GitHub plugin 取得并逐字节校验：
+固定提交为 [9f0089967dab0e1733ec51a17cf1e34c670af859](https://github.com/TheorySwampland/ising-model/commit/9f0089967dab0e1733ec51a17cf1e34c670af859)。通过 GitHub plugin 取得并逐字节校验：
 
 | 对象 | Git blob | 实际读取范围 |
 |---|---|---|

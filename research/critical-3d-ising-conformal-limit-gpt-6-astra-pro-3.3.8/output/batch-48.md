@@ -293,7 +293,7 @@ Final formation仅在旧277后追加76行／4223字节，合353行／20292字节
 
 ## 10. 前批实际发布及本批范围
 
-B47 已发布于 [e65a905a](https://github.com/ACACIA0047/ising-model/commit/e65a905a567399d70d277ba2c0201ba14aa859e0)，实际父 bf48d5ee662b20d9fa81356e128e7258fa4e7b72，own 子树 c74f29b428e2aa9c28cd2cdc50e5a70c78229e50。2026-10-13 **01:28:03 UTC** 完成七文件共229,232字节／2836 LF的不可变全文／blob、精确实际父差、fresh六棵层级树及十三个其他unit／所有外部项保持核验。
+B47 已发布于 [e65a905a](https://github.com/TheorySwampland/ising-model/commit/e65a905a567399d70d277ba2c0201ba14aa859e0)，实际父 bf48d5ee662b20d9fa81356e128e7258fa4e7b72，own 子树 c74f29b428e2aa9c28cd2cdc50e5a70c78229e50。2026-10-13 **01:28:03 UTC** 完成七文件共229,232字节／2836 LF的不可变全文／blob、精确实际父差、fresh六棵层级树及十三个其他unit／所有外部项保持核验。
 
 B46至其实际父有四个并发提交，完整compare为67个外部文件项、未达到cap。实际父own整树精确B46，没有声称遍历所有中间own快照。建树、commit、expected-parent非强制ref各一次，无错误、重试、弃用候选或缓存操作。
 

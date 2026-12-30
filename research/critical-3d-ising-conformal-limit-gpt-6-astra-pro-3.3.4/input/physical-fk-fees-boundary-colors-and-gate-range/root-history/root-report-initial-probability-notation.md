@@ -2,11 +2,11 @@
 
 Ising 3.3.4；2026-10-12 UTC。本批接续原有研究单元。**AFN、BCO、GPF 的各自明示命题已获完整非作者审查并完成作者接收；原始“三维临界 Ising 模型的非高斯共形标度极限”问题仍 OPEN。** 各 unit 地位平等，采用范围由原假设、完整证明与来源决定。
 
-[本批正文与审稿入口](../work/physical-fk-fees-boundary-colors-and-gate-range.md) · [来源、真实读域、形成与精确对象导航账](../input/continuation-physical-fk-fees-boundary-colors-and-gate-range-2026-10-12.json)
+[本批正文与审稿入口](../../../work/physical-fk-fees-boundary-colors-and-gate-range.md) · [来源、真实读域、形成与精确对象导航账](../../continuation-physical-fk-fees-boundary-colors-and-gate-range-2026-10-12.json)
 
 ## 1. 原始目标与当前完成边界
 
-[原题](../input/problem.md)要求临界、零外场、最近邻三维 Ising 模型具有固定常数 \(c>0\) 和固定 \(\Delta_\sigma\in(1/2,1)\)，使
+[原题](../../problem.md)要求临界、零外场、最近邻三维 Ising 模型具有固定常数 \(c>0\) 和固定 \(\Delta_\sigma\in(1/2,1)\)，使
 \[
 \Phi_a(f)=c\,a^{3-\Delta_\sigma}\sum_{x\in\mathbb Z^3}\sigma_x f(ax)
 \]
@@ -24,7 +24,7 @@ Ising 3.3.4；2026-10-12 UTC。本批接续原有研究单元。**AFN、BCO、GP
 
 ## 3. AFN：原费用的物理 FK 归一化
 
-[完整主文](../input/physical-fk-fees-boundary-colors-and-gate-range/afn/physical-fk-normalization-of-actual-attachment-fees.md)与[完整非作者审稿](../input/physical-fk-fees-boundary-colors-and-gate-range/afn-review/review-physical-fk-normalization-of-actual-attachment-fees.md)覆盖 AFN1–21 及全部未编号论证。新作者为 occupation，审者为 activation；root 提供问题与导航，没有参与该新证明形成。
+[完整主文](../afn/physical-fk-normalization-of-actual-attachment-fees.md)与[完整非作者审稿](../afn-review/review-physical-fk-normalization-of-actual-attachment-fees.md)覆盖 AFN1–21 及全部未编号论证。新作者为 occupation，审者为 activation；root 提供问题与导航，没有参与该新证明形成。
 
 ### 3.1 保留原法、两种归一化和完整根
 
@@ -95,7 +95,7 @@ E_{\alpha_k}[\mathfrak t_k\mathsf D_R].
 
 ## 4. BCO：真实边界颜色的代价与有限割证书
 
-[完整主文](../input/physical-fk-fees-boundary-colors-and-gate-range/bco/original-boundary-color-odds-and-cut-budget.md)及[完整非作者审稿](../input/physical-fk-fees-boundary-colors-and-gate-range/bco-review/review-original-boundary-color-odds-and-cut-budget.md)覆盖 BCO1–23 和全部未编号论证。新作者为 activation，审者为 occupation；该稿在审者接触前已冻结。
+[完整主文](../bco/original-boundary-color-odds-and-cut-budget.md)及[完整非作者审稿](../bco-review/review-original-boundary-color-odds-and-cut-budget.md)覆盖 BCO1–23 和全部未编号论证。新作者为 activation，审者为 occupation；该稿在审者接触前已冻结。
 
 ### 4.1 条件颜色律是反铁磁的
 
@@ -154,7 +154,7 @@ p_1=1-e^{-2\beta_c}.
 
 ## 5. GPF：已审严格矩的精确可行区间
 
-[完整主文](../input/physical-fk-fees-boundary-colors-and-gate-range/gpf/strict-gate-parameter-range-and-growth-costs.md)及[完整非作者审稿](../input/physical-fk-fees-boundary-colors-and-gate-range/gpf-review/review-strict-gate-parameter-range-and-growth-costs.md)覆盖 GPF1–15 及全部未编号论证。root 为唯一新作者，frontier 为独立审者。直接使用已经完整接收的 DGT、OPRM 和 peer3.3.3 GRC 主文与匹配完整审稿；AFN、BCO 不是这份参数证明的输入。
+[完整主文](../gpf/strict-gate-parameter-range-and-growth-costs.md)及[完整非作者审稿](../gpf-review/review-strict-gate-parameter-range-and-growth-costs.md)覆盖 GPF1–15 及全部未编号论证。root 为唯一新作者，frontier 为独立审者。直接使用已经完整接收的 DGT、OPRM 和 peer3.3.3 GRC 主文与匹配完整审稿；AFN、BCO 不是这份参数证明的输入。
 
 ### 5.1 两种矩必须在同一个尺度族上同时成立
 
@@ -256,7 +256,7 @@ GPF15 明确保留另行给出的真实正响应 \(a_R\le\mathcal J_R\)，并要
 
 ## 7. 其他 unit 的最新只读增量与接入范围
 
-[六 unit 九报告摄取](../input/physical-fk-fees-boundary-colors-and-gate-range/source-preparations/status-7ff512/status-intake.md)固定在7ff512d8。frontier 亲自完整阅读九报告1,741 LF；root 完整接收摄取正文与冻结，结构核对完整账并亲读其叙述字段。**下表是报告层的归属陈述，未把底层尚未亲读的证明变成本批新采用定理。**
+[六 unit 九报告摄取](../source-preparations/status-7ff512/status-intake.md)固定在7ff512d8。frontier 亲自完整阅读九报告1,741 LF；root 完整接收摄取正文与冻结，结构核对完整账并亲读其叙述字段。**下表是报告层的归属陈述，未把底层尚未亲读的证明变成本批新采用定理。**
 
 | Unit | 九报告所述进展 | 本批路线判断中保留的范围 |
 |---|---|---|
@@ -269,9 +269,9 @@ GPF15 明确保留另行给出的真实正响应 \(a_R\le\mathcal J_R\)，并要
 
 本批还归档 occupation 的 BCR 来源准备、frontier 的 BCR/FM 来源准备，以及两份面向下一实际问题的来源报告。它们全是来源接收或研究问题整理，新增证明与独审票均为零。
 
-[边界来源准备](../input/physical-fk-fees-boundary-colors-and-gate-range/source-preparations/boundary/source-contracts-and-next-boundary-question.md)完整对照 CFK/RPF/BCR/FNC，并由其作者新全文接收 BFV/WPV 主审。它明确指出二色平方代数、原单分量预算与整个 pool 的条件上界已有来源，不能重新署作我方新成果。root 此批完整接收其112 LF正文、145 LF账及103 LF冻结，未继承 BFV/WPV 底层阅读。
+[边界来源准备](../source-preparations/boundary/source-contracts-and-next-boundary-question.md)完整对照 CFK/RPF/BCR/FNC，并由其作者新全文接收 BFV/WPV 主审。它明确指出二色平方代数、原单分量预算与整个 pool 的条件上界已有来源，不能重新署作我方新成果。root 此批完整接收其112 LF正文、145 LF账及103 LF冻结，未继承 BFV/WPV 底层阅读。
 
-[逆因子来源准备](../input/physical-fk-fees-boundary-colors-and-gate-range/source-preparations/occupation-inverse-factor/source-contracts-and-next-questions.md)把下一问题固定为仍带真实 hit 的有限 \(a_kw_R(z_k)\) 窗口：
+[逆因子来源准备](../source-preparations/occupation-inverse-factor/source-contracts-and-next-questions.md)把下一问题固定为仍带真实 hit 的有限 \(a_kw_R(z_k)\) 窗口：
 \[
 \mathcal R_R(B;H)
 =\mathcal C\!\left(

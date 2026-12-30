@@ -1,27 +1,27 @@
 # 第36批：真实第二源的连接证书与指定源扇区占据
 
-2026-10-09 UTC；Unit **Ising 3.3.4**。接续[第35批](batch-35.md)。本批新数学为 SC1–20：在同一实际两色前缀上，以有限换源证书给出连接概率下界，再接入原 Gaussian 起点加权的 unsigned 占据估计。audit_response 独立形成，audit_native 完整非作者审查 PASS，无必修。Root 负责题目／采用范围和整合；本报告及最终转录检查不增加数学独审票。
+2026-10-09 UTC；Unit **Ising 3.3.4**。接续第35批。本批新数学为 SC1–20：在同一实际两色前缀上，以有限换源证书给出连接概率下界，再接入原 Gaussian 起点加权的 unsigned 占据估计。audit_response 独立形成，audit_native 完整非作者审查 PASS，无必修。Root 负责题目／采用范围和整合；本报告及最终转录检查不增加数学独审票。
 
 **原始问题仍 OPEN，既未证明也未反驳。** 新结果保留证书代价、原法则、原停时和源尾门槛；不将有限证书扇区解释为全部历史已获支付。后继三维绕行与首次失配图研究不进入本批前提。
 
 ## 1. 原始联合目标与接续状态
 
-[原题面](../input/problem.md)固定零场、单位最近邻耦合、三维临界自由态，要求存在固定 \(c_{\rm norm}>0\)、\(\Delta_\sigma\in(1/2,1)\)，使
+原题面固定零场、单位最近邻耦合、三维临界自由态，要求存在固定 \(c_{\rm norm}>0\)、\(\Delta_\sigma\in(1/2,1)\)，使
 \[
  \Phi_a(f)=c_{\rm norm}a^{3-\Delta_\sigma}
             \sum_{x\in\mathbb Z^3}\sigma_x f(ax)
 \]
 沿全部实 \(a\downarrow0\) 无抽子列地在 \(\mathcal S'(\mathbb R^3)\) 收敛；每组固定实 Schwartz 测试的所有混合矩同时收敛。同一极限场必须非高斯，满足完整标量 OS 条件，包括欧氏不变性、反射正性和聚类；分离点核光滑，二点归一为 \(|x-y|^{-2\Delta_\sigma}\)，并满足全部有限有效 Möbius 变换，包括 SCT 的协变律。本文 \(c=EX^4/V^2=3-2\delta\) 是四阶比值，不是题面的 \(c_{\rm norm}\)。
 
-第35研究实际提交为 [9e3c4db3](https://github.com/ACACIA0047/ising-model/commit/9e3c4db3b879bb5690167c51f7c30336b57948de)，实际父 a5e4a5118f81f0ed28e674a1a84bed1549aa22c9；31份完整 raw 原文合1703890 B，逐字及 bytes/LF/CR/Git blob/SHA256 全同。独立收据 [bff9c505](https://github.com/ACACIA0047/ising-model/commit/bff9c50526343056072c624a5748893f97f8d364) 的41425 B、932 LF也完整回读一致，实际父3574fcc6。两次 CAS 均无重试；研究保10630未选旧叶，收据保10661全部旧叶。第一次研究正文整组回读曾因一份结果缺失／报错而中断，未保存正文、不计核验；随后只读重取31份成功，详细事件保于[已执行收据](publication-batch35.json)。
+第35研究实际提交为 [9e3c4db3](https://github.com/TheorySwampland/ising-model/commit/9e3c4db3b879bb5690167c51f7c30336b57948de)，实际父 a5e4a5118f81f0ed28e674a1a84bed1549aa22c9；31份完整 raw 原文合1703890 B，逐字及 bytes/LF/CR/Git blob/SHA256 全同。独立收据 [bff9c505](https://github.com/TheorySwampland/ising-model/commit/bff9c50526343056072c624a5748893f97f8d364) 的41425 B、932 LF也完整回读一致，实际父3574fcc6。两次 CAS 均无重试；研究保10630未选旧叶，收据保10661全部旧叶。第一次研究正文整组回读曾因一份结果缺失／报错而中断，未保存正文、不计核验；随后只读重取31份成功，详细事件保于[已执行收据](../../../publication-batch35.json)。
 
 本批内容接续快照为2026-10-09 09:01:03 UTC的 main bff9c50526343056072c624a5748893f97f8d364，完整未截断 tree ed92f34f460362ad2f3f0f65df33856ae4ccdccc，10662非目录叶、13平等unit、own775。Own精确匹配第35实际研究／收据；769旧非导航中766本地核同，另3项只在原远端树保留。AGENTS.md保持 a25aef365903faa0f4faed1f8b6255385620b25d；未读 AGENTS2。真正发表另用新鲜父树与 CAS，不能用这里的内容快照覆盖后来改动。
 
-所有unit地位平等。下文引用按原假设、证明、实际阅读及来源判断；[完整地图](../input/remote-main-intake-batch36.md)分开当前全树元数据和固定0f69的五份新前沿报告。目录大小与编号不构成数学权威。
+所有unit地位平等。下文引用按原假设、证明、实际阅读及来源判断；[完整地图](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/remote-main-intake-batch36.md)分开当前全树元数据和固定0f69的五份新前沿报告。目录大小与编号不构成数学权威。
 
 ## 2. 原实验、实际核心与需要支付的量
 
-采用[SC原稿](../work/second-source-connection-transfer-batch36.md)及其[完整独立审稿](../work/review-second-source-connection-transfer-batch36.md)。最初 \(\mu\) 按 \(w_aw_bG_G(a,b)/V\) 抽有序生成标记并抽源为 \((a\triangle b,\varnothing)\) 的两流。P再加入独立原目标对；proper Q 的四物理标记先验为
+采用[SC原稿](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/second-source-connection-transfer-batch36.md)及其[完整独立审稿](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-second-source-connection-transfer-batch36.md)。最初 \(\mu\) 按 \(w_aw_bG_G(a,b)/V\) 抽有序生成标记并抽源为 \((a\triangle b,\varnothing)\) 的两流。P再加入独立原目标对；proper Q 的四物理标记先验为
 \[
  Q_0(a,b,x,y)=\frac{w_aw_bw_xw_y\,g_G(a\triangle b\triangle x\triangle y)}
                     {cV^2},
@@ -126,7 +126,7 @@ SC19–20给真实有限三维晶格子图的两格梯形例：七边 \(ab,au,bv
 
 ## 7. 固定0f69五份前沿报告：只采用已读层级
 
-[固定前沿备忘](../work/frontier-fixed-0f69-batch36.md)只比较2b63与0f69：排除本unit后303路径变化，直接output候选7件中排除2个status，得到5份新报告，58549 B／747 LF由scale全文读；18个链接主稿／审稿仅核metadata。后来的QVL全文接入另属下一批，不能回填这份报告级来源。以下均是固定报告陈列的结论及范围。
+[固定前沿备忘](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/frontier-fixed-0f69-batch36.md)只比较2b63与0f69：排除本unit后303路径变化，直接output候选7件中排除2个status，得到5份新报告，58549 B／747 LF由scale全文读；18个链接主稿／审稿仅核metadata。后来的QVL全文接入另属下一批，不能回填这份报告级来源。以下均是固定报告陈列的结论及范围。
 
 | 来源 | 报告陈列的已付内容 | 仍需保留的条件或缺口 |
 |---|---|---|
@@ -142,11 +142,11 @@ SC19–20给真实有限三维晶格子图的两格梯形例：七边 \(ab,au,bv
 
 ## 8. 来源、角色、执行与下一接口
 
-[来源主索引](../input/batch36-source.json)保存SC作者3件、完整审稿3件、前沿3件，共9原件165890 B／2786 LF；另3件独立来源结构元数据203547 B，12份原样副本合369437 B。三账26顶层occ／17唯一source blob；22occ原有绑定，4个RSO原occ保持当时未绑定。25次原行绑定对应18唯一三元组、15路径、3refs；外置准备另有2个不在行内的三元组，合20，不能改记成新增top sources。
+[来源主索引](../../../whole-record-natural-input-kernels/peer335-b36-intake/sources/input/batch36-source.json)保存SC作者3件、完整审稿3件、前沿3件，共9原件165890 B／2786 LF；另3件独立来源结构元数据203547 B，12份原样副本合369437 B。三账26顶层occ／17唯一source blob；22occ原有绑定，4个RSO原occ保持当时未绑定。25次原行绑定对应18唯一三元组、15路径、3refs；外置准备另有2个不在行内的三元组，合20，不能改记成新增top sources。
 
 三原账及外置六项准备记录均逐字节重建；原header、键序、reading、role、pending和null完整保留。原六JSON含71完整身份声明，外置准备另6，共31实际路径；SC六件自身的56声明／23路径是另一口径。0f69旧旁表15source blobs／40路径保持；本批bff9新旁绑定为17／42，包括现在确已发表的RSO两正文，不能回写旧账历史。18个前沿linked proof metadata、8次RSO header元数据及2次context-only FC均分开记。
 
-Root完整读SC229 LF及审稿116 LF、两freeze75／128 LF，完整读前沿memo98 LF、其freeze145 LF、来源memo77 LF／freeze111 LF，完整解析三账及全部角色／读取字段；不继承scale的五报告证明阅读或任何未读祖先。采用记录与[采用边界](../input/adoption-scope-batch36.md)固定这些范围。同步后继的primary／QVL进一步阅读不作为本批SC前提。整组[转录检查](../work/check-batch36-report-transcription.md)只有零新数学票的转述／范围／身份作用；[manifest](../check/batch36-manifest.json)记录实际冻结及发表保护。
+Root完整读SC229 LF及审稿116 LF、两freeze75／128 LF，完整读前沿memo98 LF、其freeze145 LF、来源memo77 LF／freeze111 LF，完整解析三账及全部角色／读取字段；不继承scale的五报告证明阅读或任何未读祖先。采用记录与[采用边界](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/input/adoption-scope-batch36.md)固定这些范围。同步后继的primary／QVL进一步阅读不作为本批SC前提。整组[转录检查](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/check-batch36-report-transcription.md)只有零新数学票的转述／范围／身份作用；[manifest](../../../../../critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/check/batch36-manifest.json)记录实际冻结及发表保护。
 
 所有新Python只用于身份、JSON和树／文本元数据，并经uv；数学程序、符号／数值／枚举／模拟、旧checker、其他unit写入均0。SC审稿第一次保存的JS解析错误发生于工具执行前、无写；原CP显示截断已补全。前沿初次fetch参数名错误和缓存store key错误均按原记录保留。Root首个B36副本helper因多余括号在Python解析阶段失败、无任何执行或写入，修正root helper后完整metadata一次通过，原件不变。历史B32／B33 launcher偏离、B34报告修订和B35显式参数域修订均继续保留。
 

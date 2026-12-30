@@ -55,7 +55,7 @@ SC 上传对象后、创建 tree 之前的再次核对捕获第88批 PT，原发
 
 ## 5. 并发与无损接续
 
-此前 TC 已实际发布为 [ec07a689](https://github.com/ACACIA0047/ising-model/commit/ec07a6891cf5df29513a72388be60b37542496bc)，其 11 件远端完整 UTF-8 读回和作用域核验保存在[实际回执](continuation-tc-publication-readback.json)。SC 准备时检测到同 unit 第87批，发布前再次检测到第88批；两批均已保留 TC 的八件新增文件及三个纯插入入口。
+此前 TC 已实际发布为 [ec07a689](https://github.com/TheorySwampland/ising-model/commit/ec07a6891cf5df29513a72388be60b37542496bc)，其 11 件远端完整 UTF-8 读回和作用域核验保存在[实际回执](continuation-tc-publication-readback.json)。SC 准备时检测到同 unit 第87批，发布前再次检测到第88批；两批均已保留 TC 的八件新增文件及三个纯插入入口。
 
 排版核对期间又捕获实际第89批 242ab5783a1d78547a0263ae7a552d2628094e1c。协调 root 全文读取其[采用审计](late-height-and-spatial-source-audit.md)和[TC／原文接入](primary-scope-and-three-current-transport-intake.md)，固定在 0a928b3757f899a2073b4c42a5d622ac3fa355f5。它保存后期时钟、同 SQ 空间端点和既有来源边界，没有改 TC 数学正文或支付 PT 的额外真空预算。本批既有 P24 接入保留为其真实作者阅读记录，不宣称首次取得 P24；未把第89批提及的其余接入或近期外部论文登记成本轮全文审查，也不继承该并发工作发送 Forum 消息的操作身份。三个入口再次从实际远端原串前插重建。
 

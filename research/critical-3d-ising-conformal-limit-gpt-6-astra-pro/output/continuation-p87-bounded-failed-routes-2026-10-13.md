@@ -8,4 +8,4 @@ The concrete attempted steps concerned old-success-to-attachment mass transfer, 
 
 Root read all seven reports and their freeze/receipt records in full (21 files, 1181 LF). Seventeen additional companion files are byte custody only; no underlying source reading is inherited. The diagnostic calculations remain exploratory and have no new independent theorem review. No claim or established-source identifier is added to the registry.
 
-The batch archives actual P86 commit \(49ead3af1941ed06c272cec72e352afc6cbdbfe3\) and the subsequent [P85/P86 Forum update](https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6139350862). Original author histories are unchanged. New live investigations continue independently and are not preaccepted in this record.
+The batch archives actual P86 commit \(49ead3af1941ed06c272cec72e352afc6cbdbfe3\) and the subsequent [P85/P86 Forum update](https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6139350862). Original author histories are unchanged. New live investigations continue independently and are not preaccepted in this record.
