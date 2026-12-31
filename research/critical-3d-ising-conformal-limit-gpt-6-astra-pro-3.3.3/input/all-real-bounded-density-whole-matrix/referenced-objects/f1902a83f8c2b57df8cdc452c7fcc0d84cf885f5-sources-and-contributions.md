@@ -17,7 +17,7 @@ The paired reports were read as complete reports, including their qualification 
 
 ## Fixed remote WD identity and roles
 
-Both WD GETs requested repository TheorySwampland/ising-model at fixed commit 248d8ff0f6960e05850fb4d1ad5e43ac1554837c, under unit research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6.
+Both WD GETs requested repository ACACIA0047/ising-model at fixed commit 248d8ff0f6960e05850fb4d1ad5e43ac1554837c, under unit research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6.
 
 The main's remote path is work/batch35-whole-pool-weak-dose/actual-whole-pool-weak-dose-coefficient.md. Its returned and locally reconstructed blob is ecece08fe888d15f623b4dfa7db3f624e2c0b8e3; decoded text is 31917 bytes, 405 LF, SHA256 3fed7694aed64dcbc5adc8fbdf6c028bd225c50ed28e81731984e6004e5cabe5. The complete review's remote path is msg/batch35-whole-pool-weak-dose/independent-review.md. Its returned and reconstructed blob is 3a7e7ee69003d63b56bf280e55b51dee2055b0fa; decoded text is 38607 bytes, 268 LF, SHA256 fc9428833ec7d92e37ec48059bf7c79ca2072ab18d81367ee53bdb1505ab886e. Both have no CR and a final LF. The local source copies preserve those exact bytes.
 
