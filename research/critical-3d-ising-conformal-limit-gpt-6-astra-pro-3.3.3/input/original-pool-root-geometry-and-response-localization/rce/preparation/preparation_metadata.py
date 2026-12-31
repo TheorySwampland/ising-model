@@ -39,7 +39,7 @@ def verify():
     def check(label, ok):
         checks.append({'label': label, 'equal': bool(ok)})
     got = identify(LOCATOR)
-    expected = {'bytes': 30871, 'LF': 517, 'CR': 0, 'final_LF': True, 'sha256': 'c756f5812baf6ef7e7778a6ac7cab92932f33ebf3be34df76c97b5a086b26920', 'git_blob': 'a8a8b57ddf13484617cf8e5e60cb25a5b6d33830'}
+    expected = {'bytes': 30871, 'LF': 517, 'CR': 0, 'final_LF': True, 'sha256': '8049f3d703ceaca33f86ec8822e0846306d073e319d900b852b3aa6a779b5ff1', 'git_blob': 'fb60d71c3880017bddf8df860f9935f1023328af'}
     check('locator exact identity', got == expected)
     check('source count26', len(source['source_objects']) == 26)
     check('anchor count5', len(source['old_identity_anchors']) == 5)

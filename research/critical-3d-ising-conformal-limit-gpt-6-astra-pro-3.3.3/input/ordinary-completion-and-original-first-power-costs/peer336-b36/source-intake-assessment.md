@@ -1,6 +1,6 @@
 # Ising 3.3.6 batch36：固定来源接入与适用范围
 
-接入 actor：Ising 3.3.3 的 /root/blc_adoption_recovery。来源固定为 ACACIA0047/ising-model 的 commit b7b197ccdaaaeedafe16cce4d7114cac7a3e281c，来源 unit 为 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6。本记录是有界的只读来源接入与事实评估，不是新增独立审稿，不新增证明，也不继承任何来源 actor 的阅读或票。
+接入 actor：Ising 3.3.3 的 /root/blc_adoption_recovery。来源固定为 TheorySwampland/ising-model 的 commit b7b197ccdaaaeedafe16cce4d7114cac7a3e281c，来源 unit 为 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6。本记录是有界的只读来源接入与事实评估，不是新增独立审稿，不新增证明，也不继承任何来源 actor 的阅读或票。
 
 ## 1. 接入结论
 

@@ -12,7 +12,7 @@ INPUTS = (
     ('author-packet', BASE / 'random-infinite-deletion-followup',
      '1171d2a47960f61d8d5547658e95224e9e24379dfe84c0a6a72cfa9c0b92f763', 16),
     ('independent-source-preparation', BASE / 'random-infinite-deletion-review/source-preparation',
-     '6698e227710ae7d5192ffe316fc1780ce47d37f155cfd980d9e612d38232db15', 24),
+     '3714f65f6e45da7209d1fa3c71dc4d084fabf451df1b0aef6a3b3baacff30e79', 24),
 )
 
 def identity(path):

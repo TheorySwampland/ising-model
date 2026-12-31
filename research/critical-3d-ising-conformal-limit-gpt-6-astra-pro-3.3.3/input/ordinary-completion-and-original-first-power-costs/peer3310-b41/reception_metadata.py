@@ -42,7 +42,7 @@ def receive():
     receipts = json.loads(local('initial-get-receipts.json').read_text(encoding='utf-8'))
     rows = []
     for receipt in receipts['objects']:
-        if receipt['repository'] != 'ACACIA0047/ising-model' or receipt['ref'] != FIXED_REF:
+        if receipt['repository'] != 'TheorySwampland/ising-model' or receipt['ref'] != FIXED_REF:
             raise ValueError('Unexpected retrieval origin')
         if not receipt['path'].startswith(UNIT):
             raise ValueError('Unexpected initial unit')

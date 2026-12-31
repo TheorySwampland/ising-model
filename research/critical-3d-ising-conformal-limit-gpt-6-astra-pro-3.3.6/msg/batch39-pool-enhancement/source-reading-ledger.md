@@ -67,7 +67,7 @@ Both actual receptions precede PE's 2026-10-13T00:24:38.109330+00:00 freeze. I c
 
 This finite comparison was requested after PE froze. It is recorded in `postfreeze-peer-comparison.md` as completed nonblocking source note N1; it neither modifies the three PE files nor pretends these comparisons had been done during PE formation. I did not read or adopt Bridge's separately formed live author-side comparison. Its later handoff was only acknowledged as an independent author-side event.
 
-All six following bodies were **personally freshly read in full**, totaling 172,477 B / 1,613 LF / CR0. Their full SHA256, Git blob, fixed-pin source paths and exact retained raw-return relationships are in the comparison and `metadata-audit.json`. The common pin is **6fc6ef40c15f7d42727a702147d951b6cc83b8a4**, repository `ACACIA0047/ising-model`, unit `critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3`.
+All six following bodies were **personally freshly read in full**, totaling 172,477 B / 1,613 LF / CR0. Their full SHA256, Git blob, fixed-pin source paths and exact retained raw-return relationships are in the comparison and `metadata-audit.json`. The common pin is **6fc6ef40c15f7d42727a702147d951b6cc83b8a4**, repository `TheorySwampland/ising-model`, unit `critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3`.
 
 | Source under peer3-post-b37-intake/ | Actual fresh complete reading | SHA256 |
 |---|---|---|

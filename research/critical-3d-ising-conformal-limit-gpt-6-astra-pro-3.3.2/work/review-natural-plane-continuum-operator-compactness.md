@@ -4,7 +4,7 @@
 
 This is the sole complete nonauthor mathematical review by capacity_boundary_research of the frozen NKO manuscript “Natural-plane operator limits with the original Gaussian source.” Its authors/contributors are batch71_recovery, root, and markov_fractional_sources. I did not contribute to its mathematics or source preparation before the author freeze. My earlier authorship of PB and my independent review of CMG are separate activities. Neither an author’s source audit nor an author’s final identity check counts as this review.
 
-The reviewed object is the actual immutable Git blob **289a30a9b01987abd15db3f4216cf16065d5cbc7**, in ACACIA0047/ising-model: **34,687 UTF-8 bytes, 373 literal LF, zero CR, terminal LF**, SHA-256 **bcb636849fb395d3489efc8fc4e0c82a453946c44a49a322d6b4799a6bb2dfac**. I freshly fetched its complete body and recomputed both hashes and its byte/line counts at **2026-10-08 19:44:34 UTC**. I then read all lines 1–373 through three consecutive complete ranges, finishing that reading at 19:44:39 UTC. I checked all 27 complete displayed blocks, their unique ordered tags NKO1–NKO27, all unnumbered arguments, and the scope/source statements. The final display inventory was checked again at 19:50:34 UTC.
+The reviewed object is the actual immutable Git blob **289a30a9b01987abd15db3f4216cf16065d5cbc7**, in TheorySwampland/ising-model: **34,687 UTF-8 bytes, 373 literal LF, zero CR, terminal LF**, SHA-256 **bcb636849fb395d3489efc8fc4e0c82a453946c44a49a322d6b4799a6bb2dfac**. I freshly fetched its complete body and recomputed both hashes and its byte/line counts at **2026-10-08 19:44:34 UTC**. I then read all lines 1–373 through three consecutive complete ranges, finishing that reading at 19:44:39 UTC. I checked all 27 complete displayed blocks, their unique ordered tags NKO1–NKO27, all unnumbered arguments, and the scope/source statements. The final display inventory was checked again at 19:50:34 UTC.
 
 **Decision: PASS for the exact assertions and scope of this immutable raw. Required mathematical corrections: 0. Required source-text corrections: 0.** Sections 1–5 prove the stated operator/source subsequence result using the already established original-model SQ/SB packet and the old additive gradient. Section 6 identifies the actual occupation law only upon adding defect collapse along that same selected subsequence. Sections 7–8 correctly preserve the square-root range, form-domain, and strong-versus-norm boundaries. This does not solve the original non-Gaussian conformal-limit problem.
 
@@ -175,7 +175,7 @@ The LC attribution is accurate at this level: its selected argument translates t
 
 ## 11. Actual repository-source identities and reading scopes
 
-All objects in this table are in ACACIA0047/ising-model. “base” denotes research/critical-3d-ising-conformal-limit/; “plain-pro” denotes research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/; P33j denotes research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.j/. A full-body fetch and hash is an identity check, not by itself a claim of complete semantic reading.
+All objects in this table are in TheorySwampland/ising-model. “base” denotes research/critical-3d-ising-conformal-limit/; “plain-pro” denotes research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/; P33j denotes research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.j/. A full-body fetch and hash is an identity check, not by itself a claim of complete semantic reading.
 
 | Source and path | Actual immutable Git blob | UTF-8 bytes / literal LF | SHA-256 |
 |---|---|---:|---|
@@ -254,7 +254,7 @@ This appendix is a later exact binding by the same sole complete independent rev
 
 ### 14.1 Four freshly retrieved immutable objects
 
-At **2026-10-08 20:04:51 UTC**, I completed new full fetches of the following four actual objects from ACACIA0047/ising-model and recomputed their complete UTF-8 bytes, literal LF, SHA-256 and Git blob SHA. All have zero CR and terminal LF. The new raw fetch equals the complete manuscript reviewed above, and the new raw-review fetch equals the exact review frozen at 19:59:31 UTC.
+At **2026-10-08 20:04:51 UTC**, I completed new full fetches of the following four actual objects from TheorySwampland/ising-model and recomputed their complete UTF-8 bytes, literal LF, SHA-256 and Git blob SHA. All have zero CR and terminal LF. The new raw fetch equals the complete manuscript reviewed above, and the new raw-review fetch equals the exact review frozen at 19:59:31 UTC.
 
 | Object | Actual Git blob | UTF-8 bytes / literal LF | SHA-256 |
 |---|---|---:|---|

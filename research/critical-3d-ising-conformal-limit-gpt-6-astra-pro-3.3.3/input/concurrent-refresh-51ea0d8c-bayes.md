@@ -505,4 +505,4 @@ The root read all 499 lines of the frozen source memo. Its exact prepublication 
 
 BO 全部新证明、独审和晚到 cubic 来源；明确 fixed-degree clock、原 Gaussian source 的 inhomogeneous clock 与各自量词。
 
-Fixed source boundary: https://github.com/ACACIA0047/ising-model/tree/51ea0d8c3636658305fb05c16408190c48a5e922 . Later peer changes are not silently folded into this frozen reading.
+Fixed source boundary: https://github.com/TheorySwampland/ising-model/tree/51ea0d8c3636658305fb05c16408190c48a5e922 . Later peer changes are not silently folded into this frozen reading.

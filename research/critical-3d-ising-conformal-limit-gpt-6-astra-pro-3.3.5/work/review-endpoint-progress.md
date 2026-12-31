@@ -12,7 +12,7 @@
 
 ## 1. 固定来源与读取边界
 
-仓库：ACACIA0047/ising-model。以下均在提交
+仓库：TheorySwampland/ising-model。以下均在提交
 \[
 \texttt{731a34cea511eda2cdbad84cda6fa59755af6209}
 \]

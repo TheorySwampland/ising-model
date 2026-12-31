@@ -174,7 +174,7 @@ Acceptance is conditional precisely where the manuscript is conditional: the fix
 
 ## 4. Exact reading and source ledger
 
-All repository paths below are relative to ACACIA0047/ising-model at the immutable pin 9e3c4db3b879bb5690167c51f7c30336b57948de. Prefix O means research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2; P means research/critical-3d-ising-conformal-limit-gpt-6-astra-pro; N means research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4; T means research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3. Identity verification used the actual complete pinned tree, not branch-head assumptions.
+All repository paths below are relative to TheorySwampland/ising-model at the immutable pin 9e3c4db3b879bb5690167c51f7c30336b57948de. Prefix O means research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2; P means research/critical-3d-ising-conformal-limit-gpt-6-astra-pro; N means research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4; T means research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3. Identity verification used the actual complete pinned tree, not branch-head assumptions.
 
 | Source and exact path | Git blob | Bytes / LF | Actual fresh reading and use |
 | --- | --- | --- | --- |

@@ -4,7 +4,7 @@ This is a source-routing intake, not a second independent review of CS or MP. Ac
 
 ## Pinned current source and reading
 
-A definitive fresh branch GET fixed ACACIA0047/ising-model main at **bcf15405fc088531e25cf413090ad85a0e451358**, tree **007f1575c2469fc3aecbd287fc902b3569261c2b**. Its commit date is 2026-10-12T23:15:09Z. This is the definitive pin for this intake; the cf09d8c9 value supplied in the assignment was navigation only. Every .2 file in this intake was subsequently fetched at the fixed commit, not at a moving branch.
+A definitive fresh branch GET fixed TheorySwampland/ising-model main at **bcf15405fc088531e25cf413090ad85a0e451358**, tree **007f1575c2469fc3aecbd287fc902b3569261c2b**. Its commit date is 2026-10-12T23:15:09Z. This is the definitive pin for this intake; the cf09d8c9 value supplied in the assignment was navigation only. Every .2 file in this intake was subsequently fetched at the fixed commit, not at a moving branch.
 
 I personally read the entire canonical CS main183, MP main373, CS reader611 and MP reader567, including all original full reports, actual author acceptances and subsequent reviewer verifications embedded in the readers. The two batch reports168/192 were also read entirely, but were navigation and scope information rather than proof substitutes. Defect's directly used labelled Wick body305 was fetched at MP's stated fixed source pin and read entirely. The [source ledger](source-reading-ledger.md) records the actual intervals and the narrower metadata reading.
 

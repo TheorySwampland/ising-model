@@ -323,7 +323,7 @@ q_{\rm aug}=q_{\rm true}\left[1+\sum_{i=1}^m(1-r_i^2)\right]. \tag{SPR31}
 
 **经典 primary。** Aizenman–Duminil-Copin，官方 [arXiv:1912.07973v4 HTML](https://arxiv.org/html/1912.07973v4)，§§3.1–3.2 给 current law、switching、真实截断四点函数以及四流增强比较，Appendix A.1–A.2 给相关删簇与比较证明。peer032 在本轮实际读取 HTML 提取 LF286–366、1404–1487；所用 (SPR6) 已在本文独立重现计数证明。原文 A14–A16 的标签呈现不一致没有作为本文新恒等式前件。没有声称阅读该论文全文或查看像素公式。
 
-**直接 peer 对照，固定不可变 pin。** `e65a905a567399d70d277ba2c0201ba14aa859e0`，仓库 `ACACIA0047/ising-model`，peer unit `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/`：
+**直接 peer 对照，固定不可变 pin。** `e65a905a567399d70d277ba2c0201ba14aa859e0`，仓库 `TheorySwampland/ising-model`，peer unit `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/`：
 
 * `work/current-intersection.md`，blob `7de25cc98189de53fab885f708044d6fae0378c6`，28,725 B / 549 LF。peer032 实际完整读 1–170、171–360、361–549；元数据后独立时钟 2026-10-13 01:44:45 UTC。采用其问题界定和既有长桥校准，不继承其旧审票。
 * `work/single-current-occupancy.md`，blob `a7a78599ff9c6c0a09e032e6a7ca56a605fe14b9`，21,081 B / 460 LF。peer032 实际完整读 1–175、176–335、336–460；元数据后独立时钟 02:01:40 UTC。其真实单源簇删域证书被确认为已有接口，不在本文重复包装为新结果。

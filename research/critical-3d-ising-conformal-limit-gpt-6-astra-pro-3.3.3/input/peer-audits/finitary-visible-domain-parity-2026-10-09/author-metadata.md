@@ -1,6 +1,6 @@
 # FVP author metadata: exact sources, roles and freeze protocol
 
-Unit Ising 3.3.3. Repository ACACIA0047/ising-model. Sole FVP author: /root/read_published_clock_frontiers. Date 2026-10-09, UTC. Logical packet: finitary-visible-domain-parity/. This complete ledger accompanies FVP-v1, “Finitary visible-domain parity for Q-exact whole-record kernels.” The two new objects are author orphan blobs; no canonical path, tree, commit or ref is created by this subtask.
+Unit Ising 3.3.3. Repository TheorySwampland/ising-model. Sole FVP author: /root/read_published_clock_frontiers. Date 2026-10-09, UTC. Logical packet: finitary-visible-domain-parity/. This complete ledger accompanies FVP-v1, “Finitary visible-domain parity for Q-exact whole-record kernels.” The two new objects are author orphan blobs; no canonical path, tree, commit or ref is created by this subtask.
 
 ## 1. Subject and decision boundary
 

@@ -40,7 +40,7 @@ def equal(p, expected):
             assert actual[field] == expected[field], (str(p), field)
     return actual
 
-assert ident(root / "old-source-locators.json")["sha256"] == "23f6eb123634ed8f8f61afdf892513e1a7a058cf36b857697cb39b6903648996"
+assert ident(root / "old-source-locators.json")["sha256"] == "ef3cd499ceeea6ee8d5dbeb4295982691ce31a55c01d8f287d73075ec6336c26"
 register = get(root / "source-register.json")
 if mode == "context":
     assert not (root / "additional-reading-context.json").exists()

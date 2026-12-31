@@ -4,7 +4,7 @@ Unit: Ising 3.3.2. Reviewer: /root/batch85_global_frontier. Date: 2026-10-09 UTC
 
 ## 1. Exact subject, role and review boundary
 
-The sole subject of this review is the actual GitHub blob 15a35734f776581385acb0de06dfc02e997c6654 in ACACIA0047/ising-model, titled “Two-terminal source attenuation and the limit of local affinity ceilings.” Its complete UTF-8 body is 26322 bytes, 312 literal LF, zero CR, and has a terminal LF. Its SHA256 is 94d2739b8eb259cd82b52ba8e0b23f66ddb6f01e57c74e28b5a4e6739ba940fc. The proposed eventual subject path is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weak-source-current-information-obstruction.md. A path name does not identify an adopted future body.
+The sole subject of this review is the actual GitHub blob 15a35734f776581385acb0de06dfc02e997c6654 in TheorySwampland/ising-model, titled “Two-terminal source attenuation and the limit of local affinity ceilings.” Its complete UTF-8 body is 26322 bytes, 312 literal LF, zero CR, and has a terminal LF. Its SHA256 is 94d2739b8eb259cd82b52ba8e0b23f66ddb6f01e57c74e28b5a4e6739ba940fc. The proposed eventual subject path is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/weak-source-current-information-obstruction.md. A path name does not identify an adopted future body.
 
 I fetched the entire actual raw object at 2026-10-09 09:16:29 UTC, matched all the above identities, retained the full body and an independent complete backup, and completed a first full reading of LF1–312 at 09:16:43 UTC. After reconstructing the proofs and reading the sources below, I reread the complete raw, including its scope and source-history paragraphs. No abstract, status label, source review label or checksum was substituted for reading a proof.
 
@@ -302,7 +302,7 @@ A canonical subject is not yet reviewed by this prefix. After the authors provid
 
 ## 11. Same-reviewer final binding to the actual canonical objects
 
-At 2026-10-09 09:37:57 UTC, I freshly fetched the complete actual raw, actual saved review prefix, actual canonical subject and actual reversible map from ACACIA0047/ising-model. I recomputed every identity below, checked zero CR and terminal LF for each, and retained the complete fetched bodies.
+At 2026-10-09 09:37:57 UTC, I freshly fetched the complete actual raw, actual saved review prefix, actual canonical subject and actual reversible map from TheorySwampland/ising-model. I recomputed every identity below, checked zero CR and terminal LF for each, and retained the complete fetched bodies.
 
 | Actual object | Git blob | Bytes / LF | SHA256 |
 |---|---|---:|---|

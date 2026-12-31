@@ -27,7 +27,7 @@ def verify_packet(folder,expected_sha):
     return dict(freeze=ident(raw),bound=len(obj['objects']),files=len(actual))
 
 author_result=verify_packet(AUTHOR,'a3befe7ef8e3ff36bfae98e4e16539a8aacf2eb6b01c628244861b2506f4d3b8')
-prep_result=verify_packet(PREP,'3dee2a0adfcf80a32abb849fe022ae3454d730bad7fb3c4717556792ce48ee3f')
+prep_result=verify_packet(PREP,'3e483dd7d93ee733ecf1405141abca987777dac6032b1d69add630874224e475')
 for old,sub in [(AUTHOR,'author-packet'),(PREP,'source-preparation')]:
     for p in old.rglob('*'):
         if p.is_file():
@@ -115,5 +115,5 @@ dump(HERE/'review-execution.json',dict(reviewer='/root/transport_review',author=
 objects=[dict(path=str(p.relative_to(HERE)),**ident(p.read_bytes())) for p in sorted(HERE.rglob('*')) if p.is_file() and p!=HERE/'freeze.json']
 dump(HERE/'freeze.json',dict(schema='SO-complete-independent-review-v1',unit='Ising 3.3.3',reviewer='/root/transport_review',author='/root/new_unit_intake',verdict='PASS',mandatory_corrections=0,main=dict(path=main,**ident((HERE/main).read_bytes())),bound_count=len(objects),packet_count=len(objects)+1,new_independent_review_votes=1,new_ancestor_review_votes=0,mathematical_programs=0,received_helpers_executed=0,objects=objects))
 verify_packet(AUTHOR,'a3befe7ef8e3ff36bfae98e4e16539a8aacf2eb6b01c628244861b2506f4d3b8')
-verify_packet(PREP,'3dee2a0adfcf80a32abb849fe022ae3454d730bad7fb3c4717556792ce48ee3f')
+verify_packet(PREP,'3e483dd7d93ee733ecf1405141abca987777dac6032b1d69add630874224e475')
 print(json.dumps(dict(main=ident((HERE/main).read_bytes()),freeze=ident((HERE/'freeze.json').read_bytes()),files=len(objects)+1,bound=len(objects)),indent=2))

@@ -99,7 +99,7 @@ for rel, mode, count, scope in p33:
     leaf = leaves[prefix + rel]
     assert ident['git_blob'] == leaf['sha'] and ident['bytes'] == leaf['size']
     assert ident['LF'] == count and ident['CR'] == 0
-    url = f'https://api.github.com/repos/ACACIA0047/ising-model/contents/{prefix}{rel}?ref={ref}'
+    url = f'https://api.github.com/repos/TheorySwampland/ising-model/contents/{prefix}{rel}?ref={ref}'
     item = {'path': str(p.relative_to(OUT)), 'repository_path': prefix + rel,
             'fixed_ref': ref, 'true_tree': tree_sha, 'retrieval_url': url,
             'retrieval': 'Actual read-only GitHub contents GET; complete UTF-8 body restored to exact leaf bytes.',

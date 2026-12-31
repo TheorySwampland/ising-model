@@ -24,7 +24,7 @@ The reviewer initial audit checks **37 declarations**, including the main and fo
 
 ## 2. Six complete operative source readings
 
-All six sources were freshly obtained through the read-only GitHub plugin at repository **ACACIA0047/ising-model**, exact commit **6e8d611d948f763d39df4cc336813ea020f6e668**. Each call requested the whole UTF-8 file, not a range or navigation summary. The full returned bodies and structured metadata are retained in canonical-fetch-responses.json; the extracted exact bodies are under canonical/. Fresh identity verification completed at **2026-10-12 16:23:20.796497 UTC**.
+All six sources were freshly obtained through the read-only GitHub plugin at repository **TheorySwampland/ising-model**, exact commit **6e8d611d948f763d39df4cc336813ea020f6e668**. Each call requested the whole UTF-8 file, not a range or navigation summary. The full returned bodies and structured metadata are retained in canonical-fetch-responses.json; the extracted exact bodies are under canonical/. Fresh identity verification completed at **2026-10-12 16:23:20.796497 UTC**.
 
 | Source | Personally read complete ranges | LF / bytes | SHA256 | Returned and recomputed Git blob |
 | --- | --- | ---: | --- | --- |

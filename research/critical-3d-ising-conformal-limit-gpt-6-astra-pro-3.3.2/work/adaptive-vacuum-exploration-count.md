@@ -198,7 +198,7 @@ No defect-zero hypothesis is made. No positive Binder floor, single-power normal
 
 ## 7. Actual source ledger and personal scope
 
-All objects are in ACACIA0047/ising-model.
+All objects are in TheorySwampland/ising-model.
 
 - VSE actual raw 9c2ead41bdd0d3ff13909c6160040df6219b906e, 21563 B /233 LF, SHA-256 3d25f0e9ff1b66486907229f4a57314826c9f286c4ced19402ebe9b72f77fb6f. Author freeze 22:36:32 UTC, unique authorized create 22:39:33–34, whole actual fetch and exact full readback 22:39:40–41. Both present writers are VSE authors. Its full body was personally read; its independent review remains pending here. VSE3–16 supply the uniform plane/bulk kernel estimates and calibrated weights, not the new adaptive exterior-law argument.
 - ID canonical work/summable-critical-current-deletion.md, unit 3.3.3, actual 51b5f5bd5bd6abdff94a53ffdcde40e1b77c54e3, 25646 B /260 LF, SHA-256 596390e313dfd385e400fd9347f2f2d52f005b02e6d2b34d7a4739b959383ede. Entire LF1–260 freshly fetched and read in this preparation. Sections 2–3 provide the positive finite-hole event, full-count convergence, actual complete-record conditional exterior law and its countable simultaneous versions; Sections 4–6 provide complete-record TV and summable marked-source restoration. The single-color record proof in Section 2 above is explicitly reconstructed and not misquoted as a verbatim two-color ID theorem. The external FE/DS ancestor chain is credited through ID, not claimed as a new complete audit.

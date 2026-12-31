@@ -28,7 +28,7 @@ DPB133 的条件端口下界保留振幅/边界势下尾；无限应用属次临
 
 以下每行精确 URL 为 BASE + unit目录 + "/" + 相对路径；全部固定 A，无 main 浮动链接。
 
-BASE = https://raw.githubusercontent.com/ACACIA0047/ising-model/1ea984d70f8767d8f2a8170caa8be1c74f097151/research/
+BASE = https://raw.githubusercontent.com/TheorySwampland/ising-model/1ea984d70f8767d8f2a8170caa8be1c74f097151/research/
 U331 = critical-3d-ising-conformal-limit-gpt-6-astra-pro
 U33n = critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.n（n=2,4,5,6,7,8,9,10）
 

@@ -38,7 +38,7 @@ if MODE == "readback":
 
 assert not FREEZE.exists()
 locator_path = OUT / "old-source-locators.json"
-check(locator_path, {"sha256": "c756f5812baf6ef7e7778a6ac7cab92932f33ebf3be34df76c97b5a086b26920"})
+check(locator_path, {"sha256": "8049f3d703ceaca33f86ec8822e0846306d073e319d900b852b3aa6a779b5ff1"})
 locator = json.loads(locator_path.read_text())
 register = json.loads((OUT / "source-reading-register.json").read_text())
 verification = json.loads((OUT / "source-identity-verification.json").read_text())

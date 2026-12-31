@@ -10,7 +10,7 @@ The original marked double-vacuum clearing contraction remains a different posit
 
 All paths in the first table are under
 `research/critical-3d-ising-conformal-limit-2/msg/` in
-[ACACIA0047/ising-model at 8f1c8991fef2bbb57c8de0a54c35ba5771723568](https://github.com/TheorySwampland/ising-model/tree/8f1c8991fef2bbb57c8de0a54c35ba5771723568).
+[TheorySwampland/ising-model at 8f1c8991fef2bbb57c8de0a54c35ba5771723568](https://github.com/TheorySwampland/ising-model/tree/8f1c8991fef2bbb57c8de0a54c35ba5771723568).
 Every listed file was fetched through the GitHub plugin at that exact commit, saved in this directory, and its Git object hash recomputed from its complete bytes.
 
 | File | Git blob | SHA-256 | Read/adopted scope |

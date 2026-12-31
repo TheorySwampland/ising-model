@@ -6,7 +6,7 @@
 
 ## 1. Exact object, full coverage and roles
 
-The subject is "Large native boundary potential does not force a prediction floor on finite trees": 20290 UTF-8 bytes /220 literal LF, SHA-256 bf5d8fd9530052d8b131ad6d0e4eb02d0d614d37599e9a08e2e25e3618ff3ce9, actual Git blob c1a46a468a20f9f96c4ef10c03df72afc7503fdc in ACACIA0047/ising-model. Author freeze was reported at 2026-10-08 15:25:48 UTC, actual create at 15:26:51 and full readback at 15:27:03. I fetched the actual complete object and independently recalculated its UTF-8 length, literal-LF count, SHA-256 and Git identity. All matched.
+The subject is "Large native boundary potential does not force a prediction floor on finite trees": 20290 UTF-8 bytes /220 literal LF, SHA-256 bf5d8fd9530052d8b131ad6d0e4eb02d0d614d37599e9a08e2e25e3618ff3ce9, actual Git blob c1a46a468a20f9f96c4ef10c03df72afc7503fdc in TheorySwampland/ising-model. Author freeze was reported at 2026-10-08 15:25:48 UTC, actual create at 15:26:51 and full readback at 15:27:03. I fetched the actual complete object and independently recalculated its UTF-8 length, literal-LF count, SHA-256 and Git identity. All matched.
 
 I read every line in LF1--110 and LF111--220; this initial full reading completed at 15:31:46 UTC. I independently reconstructed all 17 complete displays, TB1 through TB17, and the unnumbered inequalities, degenerate cases, provenance and excluded conclusions. The source comparison described below was completed at 15:34:42 UTC. This is a new review of the frozen comparison, not an endorsement based on the authors' summary or another review's PASS.
 

@@ -8,7 +8,7 @@
 
 ## 1. 实际固定对象与阅读边界
 
-共同实际提交是 [a90af0420fb0806ecde26ca486c8c398ee2bb63a](https://github.com/ACACIA0047/ising-model/commit/a90af0420fb0806ecde26ca486c8c398ee2bb63a)，真实 Git tree 为 d34b9ef9faf5deda3f35a91dc6e01a2bbbef22fd。核读者独立取得该不可变 Git commit 元数据，确认 tree 和实际父提交 2ef69dde1fe7a2c71a3c17b3650cab91b422fd8c。全部正文均通过 GitHub fetch_file 的该固定 ref 取得，再以完整 UTF-8 字节重新计算 Git blob，并与完整、不截断的 4,599 条 tree 对象清单匹配。
+共同实际提交是 [a90af0420fb0806ecde26ca486c8c398ee2bb63a](https://github.com/TheorySwampland/ising-model/commit/a90af0420fb0806ecde26ca486c8c398ee2bb63a)，真实 Git tree 为 d34b9ef9faf5deda3f35a91dc6e01a2bbbef22fd。核读者独立取得该不可变 Git commit 元数据，确认 tree 和实际父提交 2ef69dde1fe7a2c71a3c17b3650cab91b422fd8c。全部正文均通过 GitHub fetch_file 的该固定 ref 取得，再以完整 UTF-8 字节重新计算 Git blob，并与完整、不截断的 4,599 条 tree 对象清单匹配。
 
 相对上一 3.3.1 回执 7404060d9785cf63ea89bda20f6b87b621e46131，root 保存的完整 delta 有 207 个变化路径：defect 46，3.3.2 39，3.3.3 43，3.3.4 32，3.3.5 47；零删除、零本 unit 变化。本核读独立重算这些计数，但不把路径差分等同于阅读全文。
 
@@ -18,7 +18,7 @@
 
 ## 2. 3.3.4 CP：同一源平均的完整停止成本
 
-全文对象：[CP 正文](https://github.com/ACACIA0047/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/complete-parity-native-cost-batch16.md)，29,048 B /288 LF，blob 0e0cd0918e89ce1b61bff5107103c41e500e6051；其 [完整非作者审稿](https://github.com/ACACIA0047/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-complete-parity-native-cost-batch16.md)，34,669 B /182 LF，blob 825e382bd9fa37809e142dfba4e31ab93dbb6a34。本核读两者从首行到 EOF 均读完，并重建所有 CP1–CP26 的有限结构、常数和已声明输入下的限序。正文开头的 pending review 是作者冻结历史；实际完整审稿绑定同一最终正文，不把它当成当前未审。
+全文对象：[CP 正文](https://github.com/TheorySwampland/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/complete-parity-native-cost-batch16.md)，29,048 B /288 LF，blob 0e0cd0918e89ce1b61bff5107103c41e500e6051；其 [完整非作者审稿](https://github.com/TheorySwampland/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-complete-parity-native-cost-batch16.md)，34,669 B /182 LF，blob 825e382bd9fa37809e142dfba4e31ab93dbb6a34。本核读两者从首行到 EOF 均读完，并重建所有 CP1–CP26 的有限结构、常数和已声明输入下的限序。正文开头的 pending review 是作者冻结历史；实际完整审稿绑定同一最终正文，不把它当成当前未审。
 
 ### 2.1 原法则和残图
 
@@ -76,7 +76,7 @@ PB/JW 的五元组窗口只在 collision-conditioned 法则下有正概率；回
 
 ## 3. defect CB/CU：真实 pivotal 统计与失效的冷却捷径
 
-全文对象：[pair-current-bridge-response.md](https://github.com/ACACIA0047/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-defect/work/pair-current-bridge-response.md)，34,967 B /534 LF，blob 166b679c454f2a6c47dabcc6c6752cc6725f16e2。CB 与 CU 是两个完整组合组件；两个 msg 非作者审稿均全文读完，包含最终 canonical 对应的 SHA-256。本核读重建 cavity/switching/奇偶 multiplicity 及有限立方体解析反例；没有重跑旧程序或重新审完整 primary ancestry。
+全文对象：[pair-current-bridge-response.md](https://github.com/TheorySwampland/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-defect/work/pair-current-bridge-response.md)，34,967 B /534 LF，blob 166b679c454f2a6c47dabcc6c6752cc6725f16e2。CB 与 CU 是两个完整组合组件；两个 msg 非作者审稿均全文读完，包含最终 canonical 对应的 SHA-256。本核读重建 cavity/switching/奇偶 multiplicity 及有限立方体解析反例；没有重跑旧程序或重新审完整 primary ancestry。
 
 ### 3.1 桥恒等式
 
@@ -118,7 +118,7 @@ support bridge 上第一 current 在 e 为 odd，第二 current 为任意 even�
 
 ## 4. 3.3.4 CV：真实删除的条件方差接口
 
-[CV 正文](https://github.com/ACACIA0047/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/three-port-component-cloud-variance-batch16.md) 全部 210 LF 读完；其审稿只读 LF1–32 与 LF148–176，包含精确 v3 binding 和范围结论，未登记为本核读完整审稿。
+[CV 正文](https://github.com/TheorySwampland/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/three-port-component-cloud-variance-batch16.md) 全部 210 LF 读完；其审稿只读 LF1–32 与 LF148–176，包含精确 v3 binding 和范围结论，未登记为本核读完整审稿。
 
 有限图由私有内点的 cells 沿 junction 组成 incidence forest，每 cell 至多三个 junction，所有 seeds 与非零 observer 均在 junction。一个从 junction 到达的真实 connected component 只要损坏某 cell，就移除至少一个 junction，留下至多两个。剩余 terminal partition 于是只有 Bernoulli join 选择，其概率为真实 free graph 的 G²，以 GKS 比较。独立 cell restrictions 的实际 vacuum 乘积法则给 admissible deletion 后 mean 不增。
 
@@ -133,7 +133,7 @@ support bridge 上第一 current 在 e 为 odd，第二 current 为任意 even�
 
 ## 5. 3.3.2 GE：静态弱 L² 包络的指数尾
 
-[GE 正文](https://github.com/ACACIA0047/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/static-exponential-covariance-deletion-tails.md) 全部 241 LF 读完并重建其抽象 lemma、格点归一化及限序。其审稿只读 LF1–26 与 LF151–174，包含 raw/canonical 身份映射；没有把其余审稿或 NW/ED 祖先登记为本次全文阅读。
+[GE 正文](https://github.com/TheorySwampland/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/static-exponential-covariance-deletion-tails.md) 全部 241 LF 读完并重建其抽象 lemma、格点归一化及限序。其审稿只读 LF1–26 与 LF151–174，包含 raw/canonical 身份映射；没有把其余审稿或 NW/ED 祖先登记为本次全文阅读。
 
 抽象输入是在概率空间 \((E,\nu)\) 上的随机 \(b\ge0\)：
 \[
@@ -164,7 +164,7 @@ support bridge 上第一 current 在 e 为 odd，第二 current 为任意 even�
 
 ## 6. 3.3.5 GN 与 root 的 DE 有界补充
 
-[GN 正文](https://github.com/ACACIA0047/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-gain-response.md) 全部 449 LF 读完；审稿只读 LF1–52 的实际对象、来源、角色与 finite-law 开头。GN 实际实验的 native geometry U 与原 spins/noises 联合独立，S 是单 sourced current 的完整 marked odd component；它不是 sourced-plus-vacuum 完整 component，也不是原 NS 两源停止。
+[GN 正文](https://github.com/TheorySwampland/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-gain-response.md) 全部 449 LF 读完；审稿只读 LF1–52 的实际对象、来源、角色与 finite-law 开头。GN 实际实验的 native geometry U 与原 spins/noises 联合独立，S 是单 sourced current 的完整 marked odd component；它不是 sourced-plus-vacuum 完整 component，也不是原 NS 两源停止。
 
 对正线性 X 与原 rate q，实际 Gaussian 后 hard-record 额外预测能量 J 满足
 \[
@@ -187,7 +187,7 @@ DE 正文 28,592 B /371 LF，blob 17865c6a8961b1b8f948e45893af0626473bb3e1；DE 
 
 ## 7. defect 物理颜色运输与 3.3.3 当前范围
 
-[homogeneous-physical-color-transport.md](https://github.com/ACACIA0047/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-defect/work/homogeneous-physical-color-transport.md) 全文 327 LF 及主完整审稿 83 LF 均读完。第二个独审没有本次下载或阅读。新有限耦合在 ordered allocation 后，用 enlarged FK cluster 中旧 observed component 的 fair root 多数选择保留正确两端 physical spin laws。物理 Hamming 代价≤半个完整 cross-layer correlation 差和，实际 Jeffreys divergence≤\(12\beta\sum_{a,b}(M_1-M_0)(a,b)\)。关键 pair-count 控制用整数 observed site 权重，不能不加证明改成任意小实数权重。
+[homogeneous-physical-color-transport.md](https://github.com/TheorySwampland/ising-model/blob/a90af0420fb0806ecde26ca486c8c398ee2bb63a/research/critical-3d-ising-conformal-limit-defect/work/homogeneous-physical-color-transport.md) 全文 327 LF 及主完整审稿 83 LF 均读完。第二个独审没有本次下载或阅读。新有限耦合在 ordered allocation 后，用 enlarged FK cluster 中旧 observed component 的 fair root 多数选择保留正确两端 physical spin laws。物理 Hamming 代价≤半个完整 cross-layer correlation 差和，实际 Jeffreys divergence≤\(12\beta\sum_{a,b}(M_1-M_0)(a,b)\)。关键 pair-count 控制用整数 observed site 权重，不能不加证明改成任意小实数权重。
 
 canonical homogeneous unit shift 后的跨横向 telescope 给固定 depths r,r′ 的总差 \(2G_c(d,r+r'+1,0)\)，因而完整 physical strip 的熵为 \(O_{\beta,K,R}(\log(L+1))\)，统一于有限 source segment 长度与强度≤1。深度双和仍保留，全 strip/全 plane 的统一 entropy、pinned column chain 均未支付。这是实际颜色法则的改进，不是原 NS 活动边界 retention 的现成转移。
 

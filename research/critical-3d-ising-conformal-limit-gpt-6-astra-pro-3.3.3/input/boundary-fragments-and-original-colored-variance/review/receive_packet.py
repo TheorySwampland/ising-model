@@ -104,8 +104,8 @@ for filename in ('preparation-reception.md', 'root-preparation-verification.json
 
 own_prep_scope = read_json(PREP / 'source-scope.json')
 own_fnc_scope = read_json(FNC / 'final-source-object-coverage.json')
-check(PREP / 'source-scope.json', dict(sha256='140a6b52807d74394388826645cd2815841237db6143dd6cbc382e770f6269ce'))
-check(FNC / 'final-source-object-coverage.json', dict(sha256='90da85e6aa6ecb73cc8b2b47b801bf17fbdd37e023041c1f5fd54983774b80fb'))
+check(PREP / 'source-scope.json', dict(sha256='617735f930ab683863271e96a99806061e2c54cc32fee4a8cd7182d06d7313ee'))
+check(FNC / 'final-source-object-coverage.json', dict(sha256='a259e2cb78d2ad5c3b47d3121d599f78556e51d8eff02c9b633c0f97dfc1c21d'))
 prior_lookup = {}
 for registry_path, records in ((PREP / 'source-scope.json', own_prep_scope['records']),
                               (FNC / 'final-source-object-coverage.json', own_fnc_scope['records'])):

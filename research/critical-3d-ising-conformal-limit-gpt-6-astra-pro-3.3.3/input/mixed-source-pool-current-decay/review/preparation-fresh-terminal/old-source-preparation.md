@@ -12,7 +12,7 @@
 
 ## 2. 固定身份、实际读取与去重
 
-本轮全部新远端读取固定于 ACACIA0047/ising-model 的提交：
+本轮全部新远端读取固定于 TheorySwampland/ising-model 的提交：
 
 - commit：b10f7eb58c63387bfd38798ed2ff0c23eda58f5f。
 - 实际 commit.tree：0ffb45af9cd20895f26dff0f9ce89966596cdf64。

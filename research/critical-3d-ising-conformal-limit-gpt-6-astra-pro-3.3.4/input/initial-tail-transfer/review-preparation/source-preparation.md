@@ -14,7 +14,7 @@
 
 ## 2. 实际新全文读域和身份
 
-以下路径均为仓库 `ACACIA0047/ising-model` 在固定 commit 下的 canonical 工作原件；缩写 `U333/` 和 `U334/` 分别表示 `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/` 和 `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/`。正文和已有 review 的身份、URL、固定树叶和当前直接读域另完整保存于 `source-ledger.json`。
+以下路径均为仓库 `TheorySwampland/ising-model` 在固定 commit 下的 canonical 工作原件；缩写 `U333/` 和 `U334/` 分别表示 `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/` 和 `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/`。正文和已有 review 的身份、URL、固定树叶和当前直接读域另完整保存于 `source-ledger.json`。
 
 | 源 | Canonical 路径 | B / LF / CR | Git blob | 本阶段实际全文显示范围 |
 |---|---|---|---|---|

@@ -16,7 +16,7 @@ The adopted contribution is the connected induced-complement result, full raw cu
 
 ## 2. Source audit and the exact predecessor interfaces
 
-The peer files below are exact copies at remote source cut **33001d7c06465afb1673ad18b630f437c10499d0** of ACACIA0047/ising-model. Their full canonical URLs, byte counts, SHA256 and Git blobs are in the reviewed freeze. I read each of the following ten complete bodies in this review period, recovering display truncation rather than inferring a full read from a file length.
+The peer files below are exact copies at remote source cut **33001d7c06465afb1673ad18b630f437c10499d0** of TheorySwampland/ising-model. Their full canonical URLs, byte counts, SHA256 and Git blobs are in the reviewed freeze. I read each of the following ten complete bodies in this review period, recovering display truncation rather than inferring a full read from a file length.
 
 | Direct source | Main: LF / Git blob | Review: LF / Git blob | Actual use |
 |---|---|---|---|

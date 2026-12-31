@@ -45,8 +45,8 @@ freeze_path = 'oct12-query-restoration-positive-floor/wmj-freeze.json'
 freeze_relative, freeze_identity = capture(freeze_path)
 compare('root-delivered freeze', freeze_identity, {
     'bytes': 19126, 'lf': 545, 'cr': 0, 'final_lf': True,
-    'sha256': 'ae344e44656f3d416536705d634d2e7d255c76affe6325c4d6f22ff269c50a82',
-    'git_blob': '7e14ad3203472d7fe5f3f265095ec26b96dca2b3',
+    'sha256': '196d272a129cf9ee25ab6252185e4fd2b06a3529f0c7e4bccadb7bea0cadc92c',
+    'git_blob': '140feda229e7ada97b2726623db8ebddc42a0c6a',
 })
 freeze = json.loads(captures[freeze_relative])
 member_paths = [item['path'] for item in freeze['members']]

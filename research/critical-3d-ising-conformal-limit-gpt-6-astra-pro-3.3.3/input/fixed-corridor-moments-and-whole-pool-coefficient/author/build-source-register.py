@@ -157,7 +157,7 @@ for old in read(peer_path)["current_remote_source_records"]:
                    "bco-review": "Own prior full 163 LF reused.",
                    "agents": "Own preceding phase full 30 LF reused."}[label]
         add(label, old["local_path"], "peer-intake", old["identity"],
-            {"repository_full_name": "ACACIA0047/ising-model", "fixed_ref": old["fixed_ref"],
+            {"repository_full_name": "TheorySwampland/ising-model", "fixed_ref": old["fixed_ref"],
              "repository_path": old["repository_path"], "git_blob": old["identity"]["git_blob"]},
             requirements[label], current, str(peer_path))
 

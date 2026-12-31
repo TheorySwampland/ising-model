@@ -75,7 +75,7 @@ for folder, name, digest, count, files in specs:
 
 check('root_prior', 'completed root candidate/preparation verification',
       identity(OUT / 'intake-verification.json')['sha256'],
-      '5939e804378c100ebab659e629409fedaf05c0764dbb665736cb38ce34504207')
+      '1f3163b091462a6616883ae0286e8ed7b2b5d27905ee626b343178de00708353')
 review_freeze = read(REVIEW / 'review-freeze.json')
 candidate_freeze = read(AUTHOR / 'candidate-freeze.json')
 prep_freeze = read(PREP / 'preparation-freeze.json')

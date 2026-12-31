@@ -1,6 +1,6 @@
 # VSR-v1 complete author source, role and execution ledger — metadata v2
 
-Author: /root/read_published_clock_frontiers. Unit: Ising 3.3.3. Repository: ACACIA0047/ising-model. Date: 2026-10-09 UTC. This is the entire metadata for the paired author manuscript Original-spin response on the exact visible-domain arm mask.
+Author: /root/read_published_clock_frontiers. Unit: Ising 3.3.3. Repository: TheorySwampland/ising-model. Date: 2026-10-09 UTC. This is the entire metadata for the paired author manuscript Original-spin response on the exact visible-domain arm mask.
 
 
 **Current metadata revision.** This is the complete corrected metadata v2, not a stand-alone erratum. It pairs with the unchanged VSR-v1 main blob b1ecfa57658172bf718aee7d3eb3710b595d8fb3. The original metadata v1 blob 7f80c75db1d85272a3a5705bc025aca415c5167c remains immutable and retained as history. Section13 records two erroneous direct-tree entry counts, their actual complete recheck, the exact correction scope and the still-pending independent review. No main formula, proof, original law or source-body identity is revised.

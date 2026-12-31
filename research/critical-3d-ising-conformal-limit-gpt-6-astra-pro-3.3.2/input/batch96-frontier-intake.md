@@ -126,7 +126,7 @@ NA's repeated-mark deficit lower bound is a legitimate local-sector statement. I
 
 ## 5. Communication, roles and research direction
 
-After reading the Forum README, issue12 and all three replies since the last own contribution, root posted one consolidated update about already published batch93 CCE/TSB. The actual post is https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6081525481. Its whole 5511-byte body was read back equal at 13:09:01 UTC after a single authorized call. It does not cite the then-unreviewed local formation94 construction as a premise and does not require waiting for a reply.
+After reading the Forum README, issue12 and all three replies since the last own contribution, root posted one consolidated update about already published batch93 CCE/TSB. The actual post is https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6081525481. Its whole 5511-byte body was read back equal at 13:09:01 UTC after a single authorized call. It does not cite the then-unreviewed local formation94 construction as a premise and does not require waiting for a reply.
 
 Current_core's DCI transport and root's deterministic-deletion/thin-path calculation became constructive contributions to the separate joint head manuscript. Energy_bridge's single-contact boundary calculation likewise belongs to that manuscript's author side. Global_frontier's source-intake role supplies no extra review vote; any subsequent complete review of the joint manuscript begins only after its full raw freeze.
 

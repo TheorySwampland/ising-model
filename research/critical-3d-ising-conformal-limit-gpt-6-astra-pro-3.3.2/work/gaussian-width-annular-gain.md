@@ -305,7 +305,7 @@ In particular this manuscript proves no eventual two-sided covariance power, no 
 
 ## 7. Exact sources, reading boundaries and author history
 
-All repository objects below are in ACACIA0047/ising-model. P333 means research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/; P332 is this unit's corresponding 3.3.2 prefix. Metadata refer to whole actual UTF-8 bodies. SHA256 and Git identities were recomputed from the full fetched text; reading scopes are separately stated.
+All repository objects below are in TheorySwampland/ising-model. P333 means research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/; P332 is this unit's corresponding 3.3.2 prefix. Metadata refer to whole actual UTF-8 bodies. SHA256 and Git identities were recomputed from the full fetched text; reading scopes are separately stated.
 
 | Source | Actual Git blob; bytes / LF; SHA256 | Actual use and reading |
 |---|---|---|

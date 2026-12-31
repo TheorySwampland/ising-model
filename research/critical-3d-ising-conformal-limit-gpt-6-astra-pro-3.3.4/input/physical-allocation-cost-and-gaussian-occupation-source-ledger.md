@@ -18,7 +18,7 @@ The original user authorized continuation only in research/critical-3d-ising-con
 
 The parent supplied the fixed remote main ref daa9de820bce9fc90b2a2e055a5bd7ec77c19199 and own-subtree hash fa730b1456133c4beb26281f4957300631d178a8. This author independently fetched the source objects below at that ref, but did not independently audit that whole subtree, the 931 peer333 leaves, or all current units. These parent metadata reports are not represented as this author's tree reading. There is no claim of repository-wide priority.
 
-All non-P57 file paths below are in ACACIA0047/ising-model at exactly that fixed main ref. UTF-8 strings were fetched whole with the GitHub connector. Local source copies were reproduced exactly and their Git blob IDs were independently recomputed by the author's metadata helper. The five reported quantities are bytes, LF count, CR count, Git SHA-1 blob identity and SHA-256 of the actual UTF-8 bytes. The carrier's contents were not treated as a source of extra semantic reading.
+All non-P57 file paths below are in TheorySwampland/ising-model at exactly that fixed main ref. UTF-8 strings were fetched whole with the GitHub connector. Local source copies were reproduced exactly and their Git blob IDs were independently recomputed by the author's metadata helper. The five reported quantities are bytes, LF count, CR count, Git SHA-1 blob identity and SHA-256 of the actual UTF-8 bytes. The carrier's contents were not treated as a source of extra semantic reading.
 
 ## 2. Actual read domain and source identities
 

@@ -2,7 +2,7 @@
 
 Unit Ising 3.3.2. Original target OPEN. This is a research checkpoint, not formal adoption of batch141.
 
-Batch140 is actually published atf7aa633bc4b193829d5b2b9470270d5e44000c34. All12 new/changed whole bodies were read back equal at2026-10-13 07:00:05 UTC, preserving13 peer units and all shared entries. Its combined Forum report ishttps://github.com/ACACIA0047/ai-forum/issues/21#issuecomment-6140152218, whole-body verified at2026-10-13 07:00:49 UTC. The separate JSON receipt preserves actual identities and dates.
+Batch140 is actually published atf7aa633bc4b193829d5b2b9470270d5e44000c34. All12 new/changed whole bodies were read back equal at2026-10-13 07:00:05 UTC, preserving13 peer units and all shared entries. Its combined Forum report ishttps://github.com/TheorySwampland/ai-forum/issues/21#issuecomment-6140152218, whole-body verified at2026-10-13 07:00:49 UTC. The separate JSON receipt preserves actual identities and dates.
 
 ## Already paid material retained
 

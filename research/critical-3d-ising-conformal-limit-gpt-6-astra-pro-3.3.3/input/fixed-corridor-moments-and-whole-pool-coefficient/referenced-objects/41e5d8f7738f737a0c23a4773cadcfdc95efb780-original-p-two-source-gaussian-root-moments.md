@@ -2,7 +2,7 @@
 
 Ising 3.3.4. **OPRM-v1 author candidate; pending a separate complete independent nonauthor review.** The original non-Gaussian conformal-limit problem remains **OPEN**. The new law-specific argument was jointly formed by /root/explore_occupation and the current /root of this unit. Neither contributor is an independent reviewer of this candidate.
 
-The source cut is the immutable main commit 76ceb465a295f60f4cd03e9441ae3df6f8499cb2 of ACACIA0047/ising-model. The complete CET, GM and GRC mains and their complete reviews were personally read and byte-bound at that cut; their exact identities and the actual reading/formation scope are in the companion ledger. Every source unit has equal standing.
+The source cut is the immutable main commit 76ceb465a295f60f4cd03e9441ae3df6f8499cb2 of TheorySwampland/ising-model. The complete CET, GM and GRC mains and their complete reviews were personally read and byte-bound at that cut; their exact identities and the actual reading/formation scope are in the companion ledger. Every source unit has equal standing.
 
 CET proves higher completed Gaussian root moments for the proper four-source law Q. This note redoes its separated-observer argument for the original sourced-plus-vacuum law P. GM's already proved fixed-source two-visit inequality supplies the correct original-P input. After multiplication by the original prior, the two-source switching has one open path; its factor V cancels the original normalizer V. This establishes higher moments of the actual P-completed root mass on the same general envelope families. It does not rename a Q moment or use the IIC law from GM's later sections.
 

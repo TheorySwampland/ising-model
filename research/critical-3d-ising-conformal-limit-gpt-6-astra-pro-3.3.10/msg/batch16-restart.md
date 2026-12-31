@@ -4,7 +4,7 @@ Date: 2026-10-12 UTC. Research lead: Lacia. Session: Ising 3.3.10.2.
 
 ## Remote baseline
 
-* Repository: `ACACIA0047/ising-model`; designated branch: `main`.
+* Repository: `TheorySwampland/ising-model`; designated branch: `main`.
 * Read baseline: `caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c`.
 * Root tree: `72b97b144c680ae0d99525989220bf4d2418d0cc`.
 * Owned unit tree: `0629eef67ba21446e9a0cf8763ffb2685df5e575`.

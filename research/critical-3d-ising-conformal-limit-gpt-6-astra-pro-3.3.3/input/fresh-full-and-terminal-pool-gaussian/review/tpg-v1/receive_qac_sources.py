@@ -28,7 +28,7 @@ result={'kind':'TPG-v1 post-preparation QAC source intake',
  'received_helpers_executed':0,'mathematical_programs':0,'packages':[],'copies':[]}
 for label,base,manifest,expected_sha,expected_count in [
  ('qac-author',AUTHOR,'qac-freeze.json','a4061d41947759f12c3702c35935831610282cad8db339228aa0b7823a84ec8b',5),
- ('qac-review',REVIEW,'qac-review-freeze.json','d1fd485ff5ca949743a303289e75e2706eef7b9e9ba13da3112d9e7d0d92f19e',17)]:
+ ('qac-review',REVIEW,'qac-review-freeze.json','a4da78ab37a61c71bae13c04c2d98cb62c5f4445c8a5a3ba040fafea9c4567a2',17)]:
     mb,mi=read_check(base/manifest,{'sha256':expected_sha}); m=json.loads(mb)
     rows=m['bound_files'] if 'bound_files' in m else m['files']
     assert len(rows)==expected_count

@@ -5,7 +5,7 @@ base=root.parent
 def ident(p):
  b=p.read_bytes()
  return {"bytes":len(b),"LF":b.count(b"\n"),"CR":b.count(b"\r"),"sha256":hashlib.sha256(b).hexdigest(),"git_blob":hashlib.sha1(b"blob "+str(len(b)).encode()+b"\0"+b).hexdigest()}
-packets=[("iic-root-mass-followup","author-packet","0fff299cd63be34adb39c9f212f8e75b10830a082efa458a99cf0d3b248c343b",22),("iic-root-mass-review/source-preparation","independent-source-preparation","e34cfb1747370f861fc95dc54ac95aa2d631db67eb97f600499820f4bd474d83",34)]
+packets=[("iic-root-mass-followup","author-packet","37b6b7785decbca89c5b4f53f11a8ae72acc57a982d2409b538966464eaa4290",22),("iic-root-mass-review/source-preparation","independent-source-preparation","e34cfb1747370f861fc95dc54ac95aa2d631db67eb97f600499820f4bd474d83",34)]
 preserved=[]
 for src,dst,sha,count in packets:
  p=base/src

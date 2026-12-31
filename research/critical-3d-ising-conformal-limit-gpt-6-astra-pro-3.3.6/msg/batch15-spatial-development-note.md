@@ -50,7 +50,7 @@ All exact local file hashes and individual read scopes are in [the source record
 
 ## 3. Frozen peer intake
 
-Four exact complete UTF-8 bodies are archived in [the peer intake](../input/batch15-spatial-peer-intake.json), fetched through the GitHub connector from repository ACACIA0047/ising-model at the immutable commit
+Four exact complete UTF-8 bodies are archived in [the peer intake](../input/batch15-spatial-peer-intake.json), fetched through the GitHub connector from repository TheorySwampland/ising-model at the immutable commit
 96ba7624f113684ccb593facf70e3261f019304d.
 
 | Peer body | Bytes | SHA-256 | Verified Git blob |

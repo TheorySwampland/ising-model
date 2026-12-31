@@ -4,7 +4,7 @@ Unit **Ising3.3.7**. Root / Lacia. This receipt was created after the real GitHu
 
 ## 1. Published commit and observed identities
 
-- Repository and branch: `ACACIA0047/ising-model`, `main`.
+- Repository and branch: `TheorySwampland/ising-model`, `main`.
 - Actual commit: [c8c9dd8992741911eb57a927b658bea6cba9a5a5](https://github.com/TheorySwampland/ising-model/commit/c8c9dd8992741911eb57a927b658bea6cba9a5a5).
 - Actual one parent: `d665be75d7188b289d07144250a713fbfd8f8a76`.
 - GitHub commit time: **2026-10-12T16:52:25Z**, corresponding to **2026-10-13 00:52:25 Beijing time**.

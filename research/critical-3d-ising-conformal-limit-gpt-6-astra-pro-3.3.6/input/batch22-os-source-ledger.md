@@ -1,6 +1,6 @@
 # Exact source-reading ledger for the finite-star OS bridge
 
-Research repository: `ACACIA0047/ising-model`. Every repository source below was fetched directly by exact path at immutable commit `7ba29d5ef91d706ed84c3a845880e4b312dd9a67`; no branch name was used as a source pin. Local `sources/` copies are read-only-source snapshots written into this scratch directory for review. The research repository, other units and shared files were not modified.
+Research repository: `TheorySwampland/ising-model`. Every repository source below was fetched directly by exact path at immutable commit `7ba29d5ef91d706ed84c3a845880e4b312dd9a67`; no branch name was used as a source pin. Local `sources/` copies are read-only-source snapshots written into this scratch directory for review. The research repository, other units and shared files were not modified.
 
 ## Repository manuscripts actually inspected
 

@@ -10,7 +10,7 @@ The initial task was actual colored-FK variance, with the original critical free
 
 ## 2. Source retrieval and navigation
 
-All new remote source requests were complete UTF-8 fixed-ref GitHub file GETs from ACACIA0047/ising-model at 10ca00b79a25321da9d5e850f9a72963e11e7dde. There were fourteen new file GETs: twelve main/review bodies used as direct mathematical or source-scope references and two nonpremise RH/ES contacts. None failed. RH's complete main was read for deduplication; ES was received completely but only searched/read in bounded navigation excerpts. Their receipts do not claim a full ES reading or a read of either review.
+All new remote source requests were complete UTF-8 fixed-ref GitHub file GETs from TheorySwampland/ising-model at 10ca00b79a25321da9d5e850f9a72963e11e7dde. There were fourteen new file GETs: twelve main/review bodies used as direct mathematical or source-scope references and two nonpremise RH/ES contacts. None failed. RH's complete main was read for deduplication; ES was received completely but only searched/read in bounded navigation excerpts. Their receipts do not claim a full ES reading or a read of either review.
 
 For the twelve adopted/source-scope GETs, saved receipt JSONs contain the complete returned content and blob. The first three receipt files initially used a rough call-window string extending to 06:58 while the sampled current clock was still 06:55. Before any freeze that timing field was corrected to the actually sampled 06:52:57–06:55:00 interval. The other nine receipts use the sampled 06:55:00–07:01:52 interval. These are call windows, not invented individual receipt timestamps. No returned body or blob changed in that correction.
 

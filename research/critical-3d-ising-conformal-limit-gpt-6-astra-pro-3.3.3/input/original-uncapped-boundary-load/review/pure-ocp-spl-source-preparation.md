@@ -14,7 +14,7 @@
 
 ## 2. 固定远端范围与当前完整亲读
 
-仓库均为 ACACIA0047/ising-model。O 前缀与固定 ref：
+仓库均为 TheorySwampland/ising-model。O 前缀与固定 ref：
 
 - O = research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/
 - ref = bb79581dda8211fc456e6a0e07ce45c12f681a09

@@ -173,7 +173,7 @@ Canonical preparation changes only three status/link passages in the main. The m
 
 ## 9. Published predecessor and original remaining task
 
-[Batch 120](https://github.com/ACACIA0047/ising-model/commit/e723ef71713ae8484b56ef911fda5ffdca3ded3a) was published and completely read back at 16:42:08 UTC. Its actual parent a55f101d6bedfb2343391a50de0b8e6659af19f8 retained the intervening peer work. This batch is prepared only within the existing Ising 3.3.2 directory; publication must build on the freshly read actual remote head and preserve all thirteen peers and shared files.
+[Batch 120](https://github.com/TheorySwampland/ising-model/commit/e723ef71713ae8484b56ef911fda5ffdca3ded3a) was published and completely read back at 16:42:08 UTC. Its actual parent a55f101d6bedfb2343391a50de0b8e6659af19f8 retained the intervening peer work. This batch is prepared only within the existing Ising 3.3.2 directory; publication must build on the freshly read actual remote head and preserve all thirteen peers and shared files.
 
 The new quadratic small-loss range, actual remainder bounds and vanishing finite-amplitude head are available. A scale-effective bound for the remaining original restricted inverse expectation and joint remainder is still missing. Neither a uniform upper bound on \(D\) nor a uniform positive lower bound on \(\rho\) has been proved.
 

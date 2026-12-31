@@ -38,7 +38,7 @@ def verify_packet(origin,target,expected_sha):
     return {"origin":str(origin),"freeze":identity(freeze_data),
             "copied_files":len(actual),"bound_files":len(records),"checks":checks}
 
-author=verify_packet(AUTHOR,BASE/"author-packet","45d3eba882bacf3e23f2e4442234cfb03a50e55e04d35b3205c3254e75370ed7")
+author=verify_packet(AUTHOR,BASE/"author-packet","1f24b92f20b5cf116747722d501e431a6d46d04f085fec2b47c31b8233d4023e")
 prep=verify_packet(PREP,BASE/"source-preparation","81f13039c3655966d4c73ae9b44d1ae0cae555f5775f22cdfc313045271f567b")
 snapshot_path=ROOT/"posterior-strength-initial-parent.json"
 snapshot_data=snapshot_path.read_bytes(); snapshot=json.loads(snapshot_data)

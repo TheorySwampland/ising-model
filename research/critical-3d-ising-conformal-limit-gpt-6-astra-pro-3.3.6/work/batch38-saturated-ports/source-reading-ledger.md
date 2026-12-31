@@ -4,7 +4,7 @@ Actor: /root/conformal_os_bridge. This ledger distinguishes current complete sem
 
 ## 1. Definitive fixed retrieval
 
-Repository: ACACIA0047/ising-model. The retained definitive fresh GET of branches/main returned commit bcf15405fc088531e25cf413090ad85a0e451358 and tree007f1575c2469fc3aecbd287fc902b3569261c2b. Its full supplied response is branch-main-response.json. An earlier preliminary branch GET of the same commit was displayed but not retained as a local raw object; a subsequent shallow .2 root-directory listing was also navigation-only and not retained. Neither is represented as an additional saved raw source.
+Repository: TheorySwampland/ising-model. The retained definitive fresh GET of branches/main returned commit bcf15405fc088531e25cf413090ad85a0e451358 and tree007f1575c2469fc3aecbd287fc902b3569261c2b. Its full supplied response is branch-main-response.json. An earlier preliminary branch GET of the same commit was displayed but not retained as a local raw object; a subsequent shallow .2 root-directory listing was also navigation-only and not retained. Neither is represented as an additional saved raw source.
 
 The work and output nonrecursive trees were queried only to locate B129/B130 names. Their full raw responses are retained. Only the relevant selected names/identities were read as navigation; no whole mathematical source read is attributed to a directory tree. No AGENTS2 path was opened.
 
@@ -26,7 +26,7 @@ Nine definitive file GETs have separate complete request/response containers and
 All listed displayed intervals were returned without truncation. Within a parallel read batch no invented sequential order is assigned. The current two peer mains/readers total1734LF; with Defect, the five mathematical source documents total2039LF. The two batch reports add360LF. OSF's168LF is a separate local adopted object.
 
 Defect's full immutable source is:
-https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md .
+https://github.com/TheorySwampland/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md .
 Its actual Git blob is8adf595f9eb316e9908855e0260afdfddfed08c1 and SHA256 is7b5ba93b5eca62cfcf38e7c35c34d876277e7de94e107fab28d1a7bae787ad3c. I read all305LF, but the new argument uses only fixed-coupling labelled raw Wick domination, including repetitions. The source's signed-energy/normalized-clock precursor is a named adopted interface, not a new whole read here. No new Defect paired-review or recursive primary-paper reading is claimed.
 
 The peer canonical path prefix at the fixed main is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/. Exact paths, pins, bodies and identities are reproduced in source-relations.json from the actual requests, not inferred from reported status.

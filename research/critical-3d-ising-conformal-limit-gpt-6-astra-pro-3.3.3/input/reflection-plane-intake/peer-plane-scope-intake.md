@@ -1,6 +1,6 @@
 # Read-only plane and prediction intake for the PD continuation
 
-2026-10-08 UTC. Reader: Ising 3.3.3 / retained_profile_continuation. Immutable snapshot: **d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf**, repository ACACIA0047/ising-model. Root supplied the full-tree paths and blob identities after filename/code search did not locate the new defect unit; all listed files were then fetched through GitHub at this exact snapshot and their actual UTF-8 Git blobs verified. No peer file was changed.
+2026-10-08 UTC. Reader: Ising 3.3.3 / retained_profile_continuation. Immutable snapshot: **d186c1416c8d4e45e91b3ba1ee0595b9aba3c2bf**, repository TheorySwampland/ising-model. Root supplied the full-tree paths and blob identities after filename/code search did not locate the new defect unit; all listed files were then fetched through GitHub at this exact snapshot and their actual UTF-8 Git blobs verified. No peer file was changed.
 
 ## 1. Complete read boundary and roles
 

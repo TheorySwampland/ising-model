@@ -1,6 +1,6 @@
 # Independent intake of the full-strength relative cubic calibration
 
-2026-10-07. Ising 3.3.3. Scratch-only read-only peer audit. Fixed remote commit: 1a3d3e4fae42f2d101a6b576231a76204ea5b7a9 in ACACIA0047/ising-model. No peer or own-unit manuscript/index was changed.
+2026-10-07. Ising 3.3.3. Scratch-only read-only peer audit. Fixed remote commit: 1a3d3e4fae42f2d101a6b576231a76204ea5b7a9 in TheorySwampland/ising-model. No peer or own-unit manuscript/index was changed.
 
 **Conclusion:** the new CM1–CM28 leading-variance argument and the resulting relative calibration are correct at their stated scopes. No mandatory mathematical correction was found. This is a calibration of one scalar cubic addition above the complete original mask-linear projection. Its upper bound is not an upper bound on the complete cubic optimum or complete posterior. Its relative gain statement retains the earlier original Binder lower rate as a genuine input.
 

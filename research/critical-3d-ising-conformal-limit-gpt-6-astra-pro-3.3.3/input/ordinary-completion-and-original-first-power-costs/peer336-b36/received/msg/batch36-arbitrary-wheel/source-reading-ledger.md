@@ -80,7 +80,7 @@ NQ was developed by root and /root/native_covariance_development from earlier NK
 
 The existing raw container is five-site-wheel-compensation-review/canonical-source-responses.json, **134175B/107LF/CR0**, SHA256 **cdea12c0eb30e3e1a88986de88734b3cf11c04b434981ce80a8090b5b5c8d3c4**, blob **c15a20191c39f497de6ba81ee85f746b1864ec79**. I personally obtained these four complete GitHub responses during NWv1. All fields are still preserved in that immutable container.
 
-Repository: **ACACIA0047/ising-model**. Every request uses UTF-8 and the prefix research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/.
+Repository: **TheorySwampland/ising-model**. Every request uses UTF-8 and the prefix research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/.
 
 | Source | Exact immutable request ref | Path after the unit prefix |
 |---|---|---|

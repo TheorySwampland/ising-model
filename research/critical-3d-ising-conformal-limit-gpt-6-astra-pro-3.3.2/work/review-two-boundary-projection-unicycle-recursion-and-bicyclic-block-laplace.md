@@ -408,7 +408,7 @@ TB accurately limits its author's Newman reading to the indicated initial finite
 
 The first three peer sources below were independently fetched at the exact displayed pin and wholly read in the preceding CR audit. I retained those complete readings, repaired the earlier truncated-output spans at that time, and rehashed the exact source snapshots in this TB review. This is not described as a second fresh whole reading of each source. The new TMC body was freshly fetched with the GitHub connector in this TB audit, saved as exact bytes with no extra trailing LF, independently hashed, and read in full, all 410 LF.
 
-All are in repository `ACACIA0047/ising-model` under `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/`.
+All are in repository `TheorySwampland/ising-model` under `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/`.
 
 | Source | Immutable commit | Bytes / LF | Git blob | SHA-256 |
 | --- | --- | --- | --- | --- |

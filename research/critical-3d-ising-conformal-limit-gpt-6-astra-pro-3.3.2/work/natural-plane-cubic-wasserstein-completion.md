@@ -254,7 +254,7 @@ VPR's late publication was learned after TQ and MP froze. It is an input to this
 
 ## 8. Exact sources and actual reading boundary
 
-All objects below are in ACACIA0047/ising-model. For j=2,3,4,5, P33j means the full prefix research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.j/. The strings and hashes, not a review's conclusion label, identify the adopted bodies. VPR is published at the pin below; at this freeze TQ and MP are adopted as actual canonical immutable objects with actual complete reviews, and their listed paths are planned destinations rather than a claim of already published paths.
+All objects below are in TheorySwampland/ising-model. For j=2,3,4,5, P33j means the full prefix research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.j/. The strings and hashes, not a review's conclusion label, identify the adopted bodies. VPR is published at the pin below; at this freeze TQ and MP are adopted as actual canonical immutable objects with actual complete reviews, and their listed paths are planned destinations rather than a claim of already published paths.
 
 | Input and path after unit prefix | Actual Git blob | UTF-8 B / LF | SHA-256 |
 |---|---|---:|---|

@@ -48,11 +48,11 @@ def copy_bound_packet(source, destination, expected_sha, objects_key, expected_c
 
 author_check = copy_bound_packet(
     AUTHOR, HERE / 'author-snapshot',
-    '06cb2df029e6557d02885f82b0040d9dc63a22fb5b7dffdb7aa1b9272242b3f8',
+    'cf17636f5be06c4c13c222056adaafe5b9134ec7239b34acf986020c4e8d6d5d',
     'files', 37)
 prep_check = copy_bound_packet(
     PREP, HERE / 'independent-source-preparation',
-    '41ada17283bef1d5845d09ec58083d4340d90417ca8083c1103079e67000df7a',
+    '84deae81ce465979503792c4c4e3409fab5ca17dcc0926fd6043ec44aa5c353c',
     'objects', 33)
 subject = identity((AUTHOR / 'whole-record-gaussian-scale-transfer.md').read_bytes())
 assert subject['sha256'] == 'd016f836cd4dc9040cb3461dcbfa4c7dab86375dc50fe29ca5f8420e5a3e24be'

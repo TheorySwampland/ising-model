@@ -12,7 +12,7 @@ The DCP object is a retained primary-renderer excerpt, not a complete paper. QC 
 
 ## 2. Immutable source map
 
-Write P333 = research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ in ACACIA0047/ising-model. Every GitHub URL below is an immutable canonical object. Full SHA256, Git-blob, byte/LF/CR and local-copy identities are recorded in source-manifest.json; the short labels below do not replace those checks.
+Write P333 = research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ in TheorySwampland/ising-model. Every GitHub URL below is an immutable canonical object. Full SHA256, Git-blob, byte/LF/CR and local-copy identities are recorded in source-manifest.json; the short labels below do not replace those checks.
 
 | Retained file | Exact immutable source | Complete retained size | Role |
 |---|---|---:|---|
@@ -32,10 +32,10 @@ Write P333 = research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ i
 
 Main canonical URLs:
 
-- CMU: https://github.com/ACACIA0047/ising-model/blob/b5563638a48766eb24c75e49b4c4d7318aa44381/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md
-- PGR: https://github.com/ACACIA0047/ising-model/blob/8934ffded918b27d4fc3a64b5fce77f61c405654/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/completed-path-growth-and-native-gaussian-response.md
-- RPF: https://github.com/ACACIA0047/ising-model/blob/130413dc1ac54ffe59042c6835ab98e9beb8eb7a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-fusion-and-parity-measurable-irm-pool-response.md
-- IRM retained canonical body: https://github.com/ACACIA0047/ising-model/blob/8934ffded918b27d4fc3a64b5fce77f61c405654/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/completed-path-growth-and-native-gaussian-response/author/sources/irm-main.md
+- CMU: https://github.com/TheorySwampland/ising-model/blob/b5563638a48766eb24c75e49b4c4d7318aa44381/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md
+- PGR: https://github.com/TheorySwampland/ising-model/blob/8934ffded918b27d4fc3a64b5fce77f61c405654/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/completed-path-growth-and-native-gaussian-response.md
+- RPF: https://github.com/TheorySwampland/ising-model/blob/130413dc1ac54ffe59042c6835ab98e9beb8eb7a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/root-fusion-and-parity-measurable-irm-pool-response.md
+- IRM retained canonical body: https://github.com/TheorySwampland/ising-model/blob/8934ffded918b27d4fc3a64b5fce77f61c405654/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/completed-path-growth-and-native-gaussian-response/author/sources/irm-main.md
 - DCP v2: https://arxiv.org/html/2404.05700v2
 
 ## 3. Actual personal reading and source scope

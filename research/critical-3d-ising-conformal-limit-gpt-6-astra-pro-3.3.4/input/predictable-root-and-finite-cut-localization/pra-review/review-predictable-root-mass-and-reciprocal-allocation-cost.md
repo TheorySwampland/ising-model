@@ -37,7 +37,7 @@
 
 作者新 sources/ 副本、既有原冻结位置及作者实际使用位置均由字节比较核同；12 个主文/来源账到其六份旧 author/reviewer freeze 的身份绑定也独立核对。旧来源账与旧 freeze 本轮只按 JSON 身份绑定解析，未把这种元数据解析伪称为新增祖先全文语义审查。更深的 FM、OPRM、ICT、AGO、LC、P57 等按上述已审直接合同引用；不继承任何一位旧审者的深读或票。
 
-AFN 两件还经已存 GitHub connector 原回执重新解析：固定 ACACIA0047/ising-model 的 2938750acc8837ad139cbce76a253fb0838974cd，canonical 路径分别在本 unit 的 input/physical-fk-fees-boundary-colors-and-gate-range/afn/ 与 afn-review/。严格 base64 解码前仅移除 400 与 539 个 ASCII 传输空白，完整解码字节与当前亲读正文完全相同。IFM/RADM 使用精确本地冻结绑定，未把 AFN 的提交号强加给它们。本轮远端 GET 为 0，旧回执读取不冒称新的远端当前状态核验。
+AFN 两件还经已存 GitHub connector 原回执重新解析：固定 TheorySwampland/ising-model 的 2938750acc8837ad139cbce76a253fb0838974cd，canonical 路径分别在本 unit 的 input/physical-fk-fees-boundary-colors-and-gate-range/afn/ 与 afn-review/。严格 base64 解码前仅移除 400 与 539 个 ASCII 传输空白，完整解码字节与当前亲读正文完全相同。IFM/RADM 使用精确本地冻结绑定，未把 AFN 的提交号强加给它们。本轮远端 GET 为 0，旧回执读取不冒称新的远端当前状态核验。
 
 作者更正记录 55 LF 和回执 schema 恢复记录 82 LF 于 13:34:29 UTC 后实际全文读取；全部五处旧/新行另独立比对。当前完整候选、直接数学源和这两份历史记录合计 2781 LF。715 LF 初始身份账、两份旧回执、六个祖先 freeze 等仅作指定元数据解析，单独记在完整来源账内；没有把这些范围计入 2781 LF。
 

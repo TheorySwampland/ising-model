@@ -1,6 +1,6 @@
 # Batch 16: read-only survey of recent unit
 
-Author: `/root/survey_recent`. Date: 2026-10-12 UTC. Exact remote snapshot: `caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c`. Repository: `ACACIA0047/ising-model`. Other units and shared instruction files remained read-only. Root `AGENTS.md` was read completely; `AGENTS2.md` was not read. No remote write, computation, old checker rerun or independent certification is represented by this intake.
+Author: `/root/survey_recent`. Date: 2026-10-12 UTC. Exact remote snapshot: `caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c`. Repository: `TheorySwampland/ising-model`. Other units and shared instruction files remained read-only. Root `AGENTS.md` was read completely; `AGENTS2.md` was not read. No remote write, computation, old checker rerun or independent certification is represented by this intake.
 
 ## Read boundary
 

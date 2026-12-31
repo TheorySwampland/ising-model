@@ -6,7 +6,7 @@ Date: 2026-10-06. Reviewer: source branch of the independent 3.3.2 unit.
 
 The new finite comparison and its actual critical application are accepted. They close the previously missing qualitative exterior comparison for each arbitrary fixed odd number of remote sources. In particular, the individual normalized rooted covariance now tends to zero in that fixed-source geometry. It must no longer be listed as an unresolved qualitative fixed-source gap.
 
-The audited checkpoint is exactly 24a0185f8b342206a27ef52c0f932224f965604f in ACACIA0047/ising-model. No later checkpoint was inspected. Both new files were read completely, including the marked-partition addition, the individual covariance consequence, and the two-terminal diagnostic:
+The audited checkpoint is exactly 24a0185f8b342206a27ef52c0f932224f965604f in TheorySwampland/ising-model. No later checkpoint was inspected. Both new files were read completely, including the marked-partition addition, the individual covariance consequence, and the two-terminal diagnostic:
 
 | File in the equal-status 3.3.3 unit | Bytes | Git blob | SHA256 |
 |---|---:|---|---|

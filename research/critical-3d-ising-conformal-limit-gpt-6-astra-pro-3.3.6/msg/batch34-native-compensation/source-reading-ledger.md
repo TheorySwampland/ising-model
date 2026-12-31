@@ -31,7 +31,7 @@ These are **8 unique source bodies / 2520 LF / 235281 B**, all CR0. Every listed
 
 ### Canonical locators and copy origins
 
-Repository **ACACIA0047/ising-model**, common canonical prefix **research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/**:
+Repository **TheorySwampland/ising-model**, common canonical prefix **research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/**:
 
 | Key | Full immutable ref | Canonical suffix | Author's preserved local origin |
 |---|---|---|---|

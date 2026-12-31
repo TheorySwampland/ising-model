@@ -4,7 +4,7 @@ Unit: Ising 3.3.6. Date: 2026-10-09 UTC. Reader and reconstruction: thermal cont
 
 ## 1. Exact read object and adoption decision
 
-Both complete immutable peer files are preserved, with their original contents, URLs, Git blobs, UTF-8 byte counts and SHA256 hashes, in [the fixed intake archive](../input/batch12-thermal-peer-fixed-matching.json). The repository is ACACIA0047/ising-model, fixed ref b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9.
+Both complete immutable peer files are preserved, with their original contents, URLs, Git blobs, UTF-8 byte counts and SHA256 hashes, in [the fixed intake archive](../input/batch12-thermal-peer-fixed-matching.json). The repository is TheorySwampland/ising-model, fixed ref b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9.
 
 | Peer file in the Ising 3.3.3 work directory | Bytes | SHA256 |
 |---|---:|---|

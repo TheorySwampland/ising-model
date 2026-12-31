@@ -5,7 +5,7 @@ Unit **Ising 3.3.7**. Original full conformal-limit problem **OPEN**. This recor
 ## Actual immutable publication
 
 - Commit: **fbee29dc04c0d182279ae5ee08fe3ac00bcfdf2d**.
-- Commit URL: https://github.com/ACACIA0047/ising-model/commit/fbee29dc04c0d182279ae5ee08fe3ac00bcfdf2d
+- Commit URL: https://github.com/TheorySwampland/ising-model/commit/fbee29dc04c0d182279ae5ee08fe3ac00bcfdf2d
 - Actual sole parent: **1ea984d70f8767d8f2a8170caa8be1c74f097151**, parent commit time **2026-10-13T03:00:57Z**.
 - Commit server time: **2026-10-13T03:04:50Z**.
 - Actual new root tree: **40cb201e01569d82c9411c40e8818c0dfb34e3c3**; research tree **870907bce37be72c38c5674270f3a44d36723048**; own unit tree **45a8e5807e3425542c9ff9aa41d58e225470a7b0**, **606 blobs**.

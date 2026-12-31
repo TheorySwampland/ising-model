@@ -309,7 +309,7 @@ AO49 disproves unrestricted averaged source order at certain large finite times,
 
 ## 8. Sources, reading depth and author execution record
 
-The snapshot for the read-only source audit is remote main commit `66db65ab170ca7b90a0975f4200100c215edb10d` in `ACACIA0047/ising-model`. The following paths are relative to `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/`. Connector-reported blob identifiers are recorded to identify the retrieved source; local source bytes were used for the proof reading.
+The snapshot for the read-only source audit is remote main commit `66db65ab170ca7b90a0975f4200100c215edb10d` in `TheorySwampland/ising-model`. The following paths are relative to `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/`. Connector-reported blob identifiers are recorded to identify the retrieved source; local source bytes were used for the proof reading.
 
 | Source at the pinned commit | Connector-reported blob | Actual read depth and use |
 |---|---|---|

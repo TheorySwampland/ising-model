@@ -211,7 +211,7 @@ The theorem uses no new numerical calculation, no finite-graph search, no claime
 
 ## Source
 
-All paths are relative to ACACIA0047/ising-model at commit 2b63a3ed6ada2947a7ee7d42574695effad34a52.
+All paths are relative to TheorySwampland/ising-model at commit 2b63a3ed6ada2947a7ee7d42574695effad34a52.
 
 | Source | Git blob | Actual reading and adopted scope |
 | --- | --- | --- |

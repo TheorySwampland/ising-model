@@ -345,7 +345,7 @@ Only after constructing each actual fixed-source experiment may the source and d
 
 ## 7. Source and verification scope
 
-All repository references below use the common fixed commit `af963525edfaa99e6a50b92c84ebebe627a43117` in `ACACIA0047/ising-model`.
+All repository references below use the common fixed commit `af963525edfaa99e6a50b92c84ebebe627a43117` in `TheorySwampland/ising-model`.
 
 | Source path | Git blob | Direct reading and role |
 | --- | --- | --- |

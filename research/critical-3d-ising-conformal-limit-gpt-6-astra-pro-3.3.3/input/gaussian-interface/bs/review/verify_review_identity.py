@@ -19,7 +19,7 @@ def identity(path):
     return identity_bytes(data)
 
 af = json.loads((AUTHOR / 'freeze.json').read_text())
-assert identity(AUTHOR / 'freeze.json')['sha256'] == 'b8a0b1794956d934ee0d57ffafc583746b7ed8e3f1dffbc9e8badc715e6346e6'
+assert identity(AUTHOR / 'freeze.json')['sha256'] == 'ec93f5031558e4da46a8a31aa1a5c66064d710a3f5f9539a58b99043835066f8'
 expected = {x['path'] for x in af['objects']} | {'freeze.json'}
 actual = {str(p.relative_to(AUTHOR)) for p in AUTHOR.rglob('*') if p.is_file()}
 assert expected == actual and len(actual) == 31

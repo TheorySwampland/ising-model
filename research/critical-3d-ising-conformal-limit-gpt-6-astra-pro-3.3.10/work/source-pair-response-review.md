@@ -68,7 +68,7 @@ proof work, with its mathematical-body identity checked below.
 
 The fixed input baseline is
 **a0aa3b505377eb4511b69cd1e3c7cd1d4b3928c9** in
-ACACIA0047/ising-model. Before this SP review, in the same batch,
+TheorySwampland/ising-model. Before this SP review, in the same batch,
 I had completely read the current ENTRY, input/problem and
 input/README, and the exact saved repository guide:
 

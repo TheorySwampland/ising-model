@@ -48,7 +48,7 @@ def copy_packet(origin,target):
             assert q.read_bytes()==p.read_bytes()
 
 AUTHOR_SHA='cad3f056d2b895e58f3ee4354b379f79cd298ffe93ebbcd4efaee781206c340f'
-PREP_SHA='d4da367918a8199817a56ba13de718bacdd99c7bbf82f2e61d66ee576d3d22e5'
+PREP_SHA='95dbebe4a24bcab4c40488bcd1f903e48faec71a9debfb0c950f4f8e513efe0a'
 POST = [
  ('WS','sources/WS.md',[[1,210]],'fresh complete; actual WS4–5, no new ancestor vote'),
  ('WS-review','sources/WS-review.md',[[1,104]],'fresh complete prior review, no new vote'),

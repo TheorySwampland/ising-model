@@ -6,7 +6,7 @@ Reviewer: capacity_boundary_research, Unit Ising 3.3.2. Review date: 2026-10-08 
 
 ## 1. Exact object and complete review scope
 
-The actual immutable author raw is Git blob 76ae94e5d2cc2ef6c5aee4f8f9e5e2adbaee161e in ACACIA0047/ising-model: 27153 UTF-8 bytes, 270 literal LF, zero CR, terminal LF, SHA-256 a9e5349a8e8ac791363796b05c7011a8ed444f8ae0648c7eb2430fb13b7cbed8. The full content was fetched by its actual blob identifier and independently hashed. I semantically read every line, in complete consecutive ranges 1–135 and 136–270, and reconstructed all 22 numbered displays and the intervening arguments. Their tag sequence is exactly CMG1 through CMG22, each once and in order.
+The actual immutable author raw is Git blob 76ae94e5d2cc2ef6c5aee4f8f9e5e2adbaee161e in TheorySwampland/ising-model: 27153 UTF-8 bytes, 270 literal LF, zero CR, terminal LF, SHA-256 a9e5349a8e8ac791363796b05c7011a8ed444f8ae0648c7eb2430fb13b7cbed8. The full content was fetched by its actual blob identifier and independently hashed. I semantically read every line, in complete consecutive ranges 1–135 and 136–270, and reconstructed all 22 numbered displays and the intervening arguments. Their tag sequence is exactly CMG1 through CMG22, each once and in order.
 
 The text records its author freeze at 19:08:29 UTC. Root reported its unique subsequent creation at 19:11:37, author readback at 19:11:44 and root actual fetch at 19:12:05. These are attributed earlier events, not timestamps of actions I performed. My complete raw reading preceded my own 19:18:16 checkpoint, and the whole raw identity, LF/CR checks and tag inventory were checked again at 19:21:50.
 
@@ -172,7 +172,7 @@ These finite checks support the displayed arithmetic and an actual mixed derivat
 
 ## 12. Exact repository-source and primary-reading ledger
 
-P332 denotes research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/. The following are actual complete blob contents retrieved from ACACIA0047/ising-model. All full-string identities, literal LF counts, zero CR and terminal LF were checked. Full-body retrieval and hashing are distinguished from semantic reading.
+P332 denotes research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/. The following are actual complete blob contents retrieved from TheorySwampland/ising-model. All full-string identities, literal LF counts, zero CR and terminal LF were checked. Full-body retrieval and hashing are distinguished from semantic reading.
 
 | Source / path | Actual Git blob | UTF-8 bytes / LF | SHA-256 |
 |---|---|---|---|
@@ -224,7 +224,7 @@ The actual canonical implements exactly the one source-wording correction requir
 
 ### Actual objects and my fresh reading
 
-I newly fetched the following four complete actual immutable bodies from ACACIA0047/ising-model. Their independently recomputed UTF-8 lengths, literal LF counts, SHA-256 and Git blob identities match the table. Each has zero CR and a terminal LF. These fresh fetches completed at 2026-10-08 19:31:39 UTC.
+I newly fetched the following four complete actual immutable bodies from TheorySwampland/ising-model. Their independently recomputed UTF-8 lengths, literal LF counts, SHA-256 and Git blob identities match the table. Each has zero CR and a terminal LF. These fresh fetches completed at 2026-10-08 19:31:39 UTC.
 
 | Actual object | Git blob | UTF-8 bytes / LF | SHA-256 |
 |---|---|---|---|

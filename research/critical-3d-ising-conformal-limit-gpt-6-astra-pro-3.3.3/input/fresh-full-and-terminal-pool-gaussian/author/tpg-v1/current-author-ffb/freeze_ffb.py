@@ -40,7 +40,7 @@ SOURCES = [
   'Complete current SSG main; original full-source and full-channel inputs.'),
  ('oct11-source-response-route/ssg-review/complete-independent-review.md',
   'sources/ssg/complete-independent-review.md',
-  '3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088', 261,
+  '705119c3f3ff0d21cc17258431dfc0f299895a37995a998461fbf16863efd499', 261,
   'Complete current SSG nonauthor review; earlier actual root full reading.'),
  ('oct11-selected-spin-route/contribution-and-execution-ledger.md',
   'sources/ssg/contribution-and-execution-ledger.md',
@@ -48,7 +48,7 @@ SOURCES = [
   'Complete SSG author roles, earlier actual root full reading.'),
  ('oct11-selected-spin-route/post-preparation-source-disclosure.md',
   'sources/ssg/post-preparation-source-disclosure.md',
-  '7c520298dc11964d05d5818497a11ef71afbd6eb18493cab5744bd611cd1ab5a', 50,
+  '7541e28c560c6b7d44f9fd9b43156a51582f6ae7dceccb0165423017bc9f03ca', 50,
   'Complete SSG later-source disclosure, earlier actual root full reading.'),
 ]
 

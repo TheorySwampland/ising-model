@@ -44,7 +44,7 @@ The subsequently proved [general clock theorem](../work/signed-energy-product.md
 
 ## Execution record
 
-The checker author executed the retained script from `/Users/Reiko/Project/Research/ising-model` with:
+The checker author executed the retained script from `/Users/Reiko/Project/Research/Topic/ising-model` with:
 
 ~~~sh
 uv run research/critical-3d-ising-conformal-limit-defect/work/hidden-hub-energy-certificate.py
@@ -53,7 +53,7 @@ uv run research/critical-3d-ising-conformal-limit-defect/work/hidden-hub-energy-
 The recorded exit code was `0`, and standard output was:
 
 ~~~text
-Certified 6 exact symmetric-hub polynomials; summary: /Users/Reiko/Project/Research/ising-model/research/critical-3d-ising-conformal-limit-defect/work/hidden-hub-energy-certificate.json
+Certified 6 exact symmetric-hub polynomials; summary: /Users/Reiko/Project/Research/Topic/ising-model/research/critical-3d-ising-conformal-limit-defect/work/hidden-hub-energy-certificate.json
 ~~~
 
 The author confirmed the tested script content. A later metadata-only SHA-256 check, without regenerating the polynomial calculation, identified the executed artifacts:

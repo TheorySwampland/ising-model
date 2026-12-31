@@ -44,8 +44,8 @@ assert not (REVIEW / "review-freeze.json").exists(), "Refuse to rewrite a frozen
 assert not (REVIEW / "final-integrity.json").exists(), "Refuse to replace integrity output."
 author_freeze_path = AUTHOR / "cms-freeze.json"
 author_freeze_id = check(author_freeze_path, {
-    "sha256": "c3bca6df4a40f6b659123d8dea4921503a2633c237ecd11ac41de848f3500711",
-    "git_blob": "c1856d31da5c5bc2428d598b2b387f301fbf67f1", "bytes": 23247, "LF": 577, "CR": 0,
+    "sha256": "d5000eeb8b636831bd9b3025bade29db239d32e3850701846ee535bddc059b17",
+    "git_blob": "6459026bcfb495fef097cffd8ea0e14fbebcdc8c", "bytes": 23247, "LF": 577, "CR": 0,
 })
 manifest = load(author_freeze_path)
 assert manifest["repository_read_ref"] == REF
@@ -189,7 +189,7 @@ freeze = {
     "reviewer": "/root/source_response_route",
     "manuscript_authors": manifest["authors"],
     "frozen_at_utc": frozen_at,
-    "repository": "ACACIA0047/ising-model", "old_source_commit": REF,
+    "repository": "TheorySwampland/ising-model", "old_source_commit": REF,
     "reviewer_preparation": {"path": str(prep_path), **prep_id},
     "reviewed_candidate_freeze": {"path": str(author_freeze_path), **author_freeze_id},
     "reviewed_main": {"path": manifest["main"]["path"], **main_id},

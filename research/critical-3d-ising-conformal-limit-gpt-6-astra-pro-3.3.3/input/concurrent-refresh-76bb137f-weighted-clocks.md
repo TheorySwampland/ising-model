@@ -6,7 +6,7 @@
 
 ## 1. 固定来源和读取边界
 
-所有路径前缀为 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/，GitHub 定位使用 https://github.com/ACACIA0047/ising-model/blob/76bb137fbaa4b37527ad948e6eb10d8d02e0b08a/ 加完整路径。
+所有路径前缀为 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/，GitHub 定位使用 https://github.com/TheorySwampland/ising-model/blob/76bb137fbaa4b37527ad948e6eb10d8d02e0b08a/ 加完整路径。
 
 | 文件 | Git blob | 新鲜阅读 |
 |---|---|---|
@@ -185,4 +185,4 @@ The root read all 179 lines of the frozen source memo. Its exact prepublication 
 
 完整WC与review及必要horizon/lifetime依赖；native Z直接推论、Z恒等1的δ^(3/2)有限校准均由root全文核算，不外推dense critical source。
 
-Fixed source boundary: https://github.com/ACACIA0047/ising-model/tree/76bb137fbaa4b37527ad948e6eb10d8d02e0b08a . Later peer changes are not silently folded into this frozen reading.
+Fixed source boundary: https://github.com/TheorySwampland/ising-model/tree/76bb137fbaa4b37527ad948e6eb10d8d02e0b08a . Later peer changes are not silently folded into this frozen reading.

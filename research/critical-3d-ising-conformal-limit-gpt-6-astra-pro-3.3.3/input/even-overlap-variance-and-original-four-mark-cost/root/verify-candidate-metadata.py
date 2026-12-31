@@ -59,8 +59,8 @@ for row in source['sources']:
         receipt=readj(row['receipt'])
         assert receipt['content'].encode('utf-8')==body
         assert receipt['sha']==actual['identity']['git_blob']
-        assert receipt['repository']=='ACACIA0047/ising-model' and receipt['ref']==locators['ref']
-        assert receipt['display_url']=='https://github.com/ACACIA0047/ising-model/blob/'+locators['ref']+'/'+row['repository_path']
+        assert receipt['repository']=='TheorySwampland/ising-model' and receipt['ref']==locators['ref']
+        assert receipt['display_url']=='https://github.com/TheorySwampland/ising-model/blob/'+locators['ref']+'/'+row['repository_path']
         kind='complete saved GET/body/returned-blob/fixed-ref/path equality'
     else:
         assert Path(row['original']).read_bytes()==body

@@ -4,7 +4,7 @@
 
 Date: 2026-10-08 UTC. Unit Ising 3.3.3. Reviewer: review_native_initial_cost. This is a separate source-range comparison following the independent review of frozen AB. It does not change AB's author bytes or add a premise to that earlier freeze. No peer file was modified and no new remote read or publication was made for this comparison.
 
-The coordinator supplied the actual later intake pin 8126ab8ba2bc6bdfc4ea094c29a7c3038ff025cb in ACACIA0047/ising-model. I read the copies already fetched by current_six_degree_continuation under continuation4/peer42 and independently recomputed their byte, LF, SHA-256 and Git-blob identities. The author's complete peer42-intake-frozen-v1.json was read to bind the cached copies to that pin. I did not repeat its remote collection and do not label the cached intake as a fresh remote readback by this reviewer.
+The coordinator supplied the actual later intake pin 8126ab8ba2bc6bdfc4ea094c29a7c3038ff025cb in TheorySwampland/ising-model. I read the copies already fetched by current_six_degree_continuation under continuation4/peer42 and independently recomputed their byte, LF, SHA-256 and Git-blob identities. The author's complete peer42-intake-frozen-v1.json was read to bind the cached copies to that pin. I did not repeat its remote collection and do not label the cached intake as a fresh remote readback by this reviewer.
 
 | Source at the supplied immutable pin | Actual identity | Reading here |
 | --- | --- | --- |

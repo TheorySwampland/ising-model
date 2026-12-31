@@ -81,7 +81,7 @@ if mode == 'validate':
         copies_checked.append(row['retained_path'])
     manifests = [
         check_manifest(AUTHOR/'fnc-freeze.json','bound_objects',32,'a28d7e3ed4529daed9501e030d50216c6b850642803e66d0cdc408730edbcddb'),
-        check_manifest(PREP/'preparation-freeze.json','bound_files',161,'027ef3a589aea66cdaf935afc9157ce462aa746297561521c4a3f219595294b4'),
+        check_manifest(PREP/'preparation-freeze.json','bound_files',161,'3aab7cf2b3846b3464692628981fed0721247114d1b6be49237677fe6c7092c1'),
         check_manifest(RPF_REVIEW/'review-freeze.json','bound_files',62,'787ac448776afc2f5b2e779edd7792481b82dccb86e0570ee657047b3b18cf32'),
         check_manifest(RPF_ACCEPT/'acceptance-freeze.json','bound_objects',13,'403c23c25930216f14596ab9999b7da2b7c27b5b76b6634cdbe1cd479fa92469'),
     ]

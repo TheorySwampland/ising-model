@@ -29,7 +29,7 @@ def validate_and_copy(src,dst,expected):
 
 evidence=[]
 evidence.append(validate_and_copy(AUTHOR,DEST/'author-packet','8009e786feef8e070237d6f61bbb27b45642545171b72dcf8a3f97f8d1595d0b'))
-evidence.append(validate_and_copy(PREP,DEST/'source-preparation','2b43c3b33e7b749a9126f0ba80054a1fd948de9e32ce6cad86baecf8eda95fa9'))
+evidence.append(validate_and_copy(PREP,DEST/'source-preparation','c25fa4592ab2dc0f82600e007a1c57de310ead64d33c2bdf297315f17dc76a75'))
 ledger=json.loads((AUTHOR/'sources-and-scope.json').read_text())
 sourcechecks=[]
 for row in ledger['sources']:

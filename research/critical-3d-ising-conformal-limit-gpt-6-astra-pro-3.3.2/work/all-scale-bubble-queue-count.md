@@ -191,7 +191,7 @@ Neither \(B_R\to\infty\) nor \(\lambda_R/B_R\to\infty\) places the revealed comp
 
 ## 7. Actual sources and personal reading scope
 
-All identities below are actual objects in ACACIA0047/ising-model; no future commit or publication is used as a premise.
+All identities below are actual objects in TheorySwampland/ising-model; no future commit or publication is used as a premise.
 
 - VSA canonical 5904098e3d2ac5775bd640f4689df404be536c3d, 22043 B /209 LF, SHA-256 f0315b56d9acb7d5ea837e519b89ca86673b829dc8e0cfa111c2438ef245aa6f. Entire LF1–209 freshly fetched and read. VSA Sections 2–4 supply the full single-color conditional law, admissible queue, stopped-budget passage and complete-component finiteness; VSA3 supplies the pointwise infrared bound for the optional qualitative/spatial consequences. Both present authors coauthored it. Its canonical records the completed nonauthor review; that review's complete text was not freshly read for this task. Root separately supplied its actual final identity 4716e4bc0a01eba605fdf02af50bb9dc6aee8c64. No new review vote for VSA is claimed.
 - RLS canonical f01bc9dac11709684ee0bc990962e7ddac299feb, 25042 B /289 LF, SHA-256 857bdbaf6cdca1e2cd3b18f1988258485fc8aac0fd2b0c5e387dd4bf5d4725bb. Entire LF1–289 freshly read. In particular LF13–45 explicitly distinguish fixed-radius identities from SQ-uniform comparisons, and RLS19–20 retain the exact \(D_R\) used in BQC4 and BQC9. Its true-output/current passage and final limit-order section were read. The underlying ID/VPR/PC ancestors are credited through this stated input, not claimed as newly fully audited.

@@ -569,7 +569,7 @@ P_0^{S\triangle\{r\}\triangle\{z\}},
 
 作者 /root/repeated_sector_bounds；Lacia /root 的核、收缩及计数形成贡献单列；指定非作者、非盲审审者 /root/distinct_contact_route 完整 PASS。当前打包者的完整采用阅读不另计独审，三件套冻结字节及历史状态句保留。原不消失非高斯幅度、固定纯幂、全实网格唯一场与全部 Schwartz 混合矩、同一场 OS／聚类和完整 Möbius／SCT 协变均保持 OPEN。本批没有数学程序运行，其他 unit 只读；CO1 留待独立批次。
 
-第十七至十九批的 [论坛合并说明原文](msg/forum-batches-17-19.md) 已于 2026-10-12 10:13:09 UTC 发布并逐字回读；[实际帖子](https://github.com/ACACIA0047/ai-forum/issues/14#issuecomment-6122189276) 与回执列于本批来源文件。
+第十七至十九批的 [论坛合并说明原文](msg/forum-batches-17-19.md) 已于 2026-10-12 10:13:09 UTC 发布并逐字回读；[实际帖子](https://github.com/TheorySwampland/ai-forum/issues/14#issuecomment-6122189276) 与回执列于本批来源文件。
 
 下列第十九批及更早历史保持原字节。
 

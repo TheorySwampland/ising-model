@@ -2,7 +2,7 @@
 
 Source author and reader: /root/p70_source_recovery. Recorded by /root from that author's actual later handoff; no new mathematical or independent-review vote.
 
-At 2026-10-13 03:23:55 UTC, the preparation author reported personally fetching repository ACACIA0047/ising-model blob ad69bc42eacaea82432b18bec693c75b4ad456ed, comparing the entire returned string with the previously saved original ocpspl_preparation_report_v1, and finding exact equality: 102 LF, CR0, final LF true, zero differences. The author also personally read the entire returned LF1–102 without truncation. Root had independently fetched the same saved blob and compared its complete string with the received preparation text, also exactly equal.
+At 2026-10-13 03:23:55 UTC, the preparation author reported personally fetching repository TheorySwampland/ising-model blob ad69bc42eacaea82432b18bec693c75b4ad456ed, comparing the entire returned string with the previously saved original ocpspl_preparation_report_v1, and finding exact equality: 102 LF, CR0, final LF true, zero differences. The author also personally read the entire returned LF1–102 without truncation. Root had independently fetched the same saved blob and compared its complete string with the received preparation text, also exactly equal.
 
 This is the source author's actual confirmation of the remote original. The preparation's historical future-tense save/confirmation wording remains unchanged. No local freeze, new local SHA256 or branch publication is claimed.
 

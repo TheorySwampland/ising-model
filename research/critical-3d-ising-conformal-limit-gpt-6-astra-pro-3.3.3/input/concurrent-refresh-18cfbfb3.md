@@ -8,7 +8,7 @@
 
 比较基点 7836e7516166b4fda2a4a293a7bea261830cfa1e，目标 18cfbfb38e5737cf6ed73278376a59634ab1a7a2。GitHub plugin 的固定 compare 返回 31 个导入 commits（含 merge）、净 48 个 peer 路径，其中 Unit 2 十个、新 defect unit 三十八个，无本 unit 路径或删除。此处只审 Unit 2 十项；新 defect 单元由 root 另审，不在本文已读范围。
 
-下表路径都以 research/critical-3d-ising-conformal-limit-2/ 为前缀；可用 https://github.com/ACACIA0047/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/ 加该前缀与路径定位。所有十项和八项基点文件完整抓取，解码后核 Git blob。完整元数据在 source-metadata.json，原字节位于 head/ 与 base/，逐项增量位于 diffs/。
+下表路径都以 research/critical-3d-ising-conformal-limit-2/ 为前缀；可用 https://github.com/TheorySwampland/ising-model/blob/18cfbfb38e5737cf6ed73278376a59634ab1a7a2/ 加该前缀与路径定位。所有十项和八项基点文件完整抓取，解码后核 Git blob。完整元数据在 source-metadata.json，原字节位于 head/ 与 base/，逐项增量位于 diffs/。
 
 | 路径 | 固定目标 Git blob | 新鲜阅读范围 |
 |---|---|---|
@@ -349,4 +349,4 @@ The root read all 343 lines of the frozen source memo. Its exact prepublication 
 
 Unit2 十文件的准确新增读取范围和必要DF全链；另保留R18.20独立全尺度线性系数预算，与peer原文和未闭合N_R分开。
 
-Fixed source boundary: https://github.com/ACACIA0047/ising-model/tree/18cfbfb38e5737cf6ed73278376a59634ab1a7a2 . Later peer changes are not silently folded into this frozen reading.
+Fixed source boundary: https://github.com/TheorySwampland/ising-model/tree/18cfbfb38e5737cf6ed73278376a59634ab1a7a2 . Later peer changes are not silently folded into this frozen reading.

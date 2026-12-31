@@ -4,7 +4,7 @@ Unit **Ising 3.3.7**；root / Lacia。此记录仅在019实际commit、expected-
 
 ## 实际身份
 
-- Repository: ACACIA0047/ising-model；branch: main。
+- Repository: TheorySwampland/ising-model；branch: main。
 - Commit: **8897389c4e1ba1f33a049bcbfcd231d00ff4c590**，[8897389c4e1ba1f33a049bcbfcd231d00ff4c590](https://github.com/TheorySwampland/ising-model/commit/8897389c4e1ba1f33a049bcbfcd231d00ff4c590)。
 - Actual parent: **122f83f2e0d0ffceb82003a9cbb214aaefdbcb1c**。
 - Git committer时间：**2026-10-12T15:14:12Z**。

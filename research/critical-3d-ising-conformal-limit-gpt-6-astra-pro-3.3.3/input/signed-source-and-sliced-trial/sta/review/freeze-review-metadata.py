@@ -25,8 +25,8 @@ def verify(directory,expected):
     return freeze,paths
 
 specs=[
- ('author-packet','sliced-odd-trial-amplitude-followup','1c716c7bc2b3023e2b27e763908f9f26b52103bfa7468875ce315097d80d6f8a'),
- ('independent-preparation','odd-trial-geometry-review/source-preparation','49943f1f9b2b2c5473548890c52d9d90789bfc7fb976d3746b6113a8f14142a9')]
+ ('author-packet','sliced-odd-trial-amplitude-followup','9b0d214be1c26900b11fb06774fc87bf01f4d446a1d875c863917336802f2b2f'),
+ ('independent-preparation','odd-trial-geometry-review/source-preparation','c5bccdfee9800d0745ee59f4aa3cce0a35302db544eb73a1f8ff953120965e55')]
 packets=[]
 for target,source,sha in specs:
     origin=BASE/source

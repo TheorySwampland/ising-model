@@ -4,7 +4,7 @@ Unit **Ising 3.3.7**. Original problem **OPEN**. This records the already comple
 
 ## Actual commit and parent
 
-- Commit **16f33f5754ea49d558d2d1f0b914f2f1b3f8428d**: https://github.com/ACACIA0047/ising-model/commit/16f33f5754ea49d558d2d1f0b914f2f1b3f8428d
+- Commit **16f33f5754ea49d558d2d1f0b914f2f1b3f8428d**: https://github.com/TheorySwampland/ising-model/commit/16f33f5754ea49d558d2d1f0b914f2f1b3f8428d
 - Actual sole parent **f226688c753f1c938da7ac109d7caf55178ab272**, server time **2026-10-13T03:15:31Z**.
 - New commit server time **2026-10-13T03:16:44Z**.
 - New root **e25de4242e434d8da9e167a2f4a8a8dc5b9fbe79**, research **c3e430a94f178be2b61da98f7f4cc593e3373129**, own **cf6b1bc9a6592cb267b6ec99d2937ee0a7f9b70f**, **614 blobs**.

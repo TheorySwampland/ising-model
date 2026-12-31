@@ -236,7 +236,7 @@ The exact source ledger distinguishes this round's whole readings, selected prim
 
 ## References
 
-[LOM] Unit 3.3.2, fourth-cumulant-matrix-and-field-comparison.md, blob 0737ca3d32e3fbb2078b86e61830b2560bdb92c7; [LOMR] review-dss-hessian-and-loewner.md, blob e4347d547e57c0f841b66add764f598f306f675b; [LOMR2] review-fourth-cumulant-and-signed-energy.md, blob 3fa3c004019c7f50e84860d23e0ead848cc9e1fa. All at repository ACACIA0047/ising-model, immutable commit b984ce9182c4128a0ad3512f0053fa6624981b74, research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/.
+[LOM] Unit 3.3.2, fourth-cumulant-matrix-and-field-comparison.md, blob 0737ca3d32e3fbb2078b86e61830b2560bdb92c7; [LOMR] review-dss-hessian-and-loewner.md, blob e4347d547e57c0f841b66add764f598f306f675b; [LOMR2] review-fourth-cumulant-and-signed-energy.md, blob 3fa3c004019c7f50e84860d23e0ead848cc9e1fa. All at repository TheorySwampland/ising-model, immutable commit b984ce9182c4128a0ad3512f0053fa6624981b74, research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/.
 
 [DSS] Ding, Song, Sun, A New Correlation Inequality for Ising Models with External Fields, arXiv:2107.09243v3, 28 March 2022, https://arxiv.org/html/2107.09243v3 ; the finite arbitrary-real-field Corollary 1.3 is used.
 

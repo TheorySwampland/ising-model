@@ -260,7 +260,7 @@ The lists are applied once in the order shown; reverse order and swap before/aft
   "tree_formation_record": [
     {
       "before": "../../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md",
-      "after": "https://github.com/ACACIA0047/ising-model/blob/e4236609a078861347aefa98b074bdb254950c81/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md"
+      "after": "https://github.com/TheorySwampland/ising-model/blob/e4236609a078861347aefa98b074bdb254950c81/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md"
     }
   ]
 }

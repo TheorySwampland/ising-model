@@ -15,17 +15,17 @@ All six retained bodies are exact UTF-8, CR0, with no added terminal LF. Their t
 | UB, sources/ub.md | 19470 / 253 | c64c8697d771061c40128eec644049cf6bbd68ae0023d4a299d9e1fc12f57ef9 | 470411e4eb8cec1fab331864078deee87192c3d5 |
 | UBR, sources/ub-review.md | 32846 / 315 | 246fd5499e32d0ec0ccbac08fcac0d75c7c8576d1fa108e36116d7285de7119e | a54e8499edb527ec82fcfc8f601b2373e09c0727 |
 
-P64 and P64R were my two new successful complete fixed-commit GitHub GETs in this WD development. Repository ACACIA0047/ising-model, commit b3549e13a19c56a3318d9d6ac78fcb5955aa8545, actual unsuffixed unit prefix research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/. These are the precise original URLs:
+P64 and P64R were my two new successful complete fixed-commit GitHub GETs in this WD development. Repository TheorySwampland/ising-model, commit b3549e13a19c56a3318d9d6ac78fcb5955aa8545, actual unsuffixed unit prefix research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/. These are the precise original URLs:
 
-- https://github.com/ACACIA0047/ising-model/blob/b3549e13a19c56a3318d9d6ac78fcb5955aa8545/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/prediction-at-weak-observation-strength.md
-- https://github.com/ACACIA0047/ising-model/blob/b3549e13a19c56a3318d9d6ac78fcb5955aa8545/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p64-prediction-at-weak-observation-strength.md
+- https://github.com/TheorySwampland/ising-model/blob/b3549e13a19c56a3318d9d6ac78fcb5955aa8545/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/prediction-at-weak-observation-strength.md
+- https://github.com/TheorySwampland/ising-model/blob/b3549e13a19c56a3318d9d6ac78fcb5955aa8545/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p64-prediction-at-weak-observation-strength.md
 
 The original complete tool responses, including requests, structured decoded contents and returned nonbody fields, are retained in source-fetch-records.json. Both decoded bodies and returned Git blobs match the complete retained sources. The initially saved source-intake-identities.json accurately states that semantic reading had not yet occurred at acquisition; it is not overwritten. Subsequently I personally read the entire P64 main in ranges 1–145 and 146–274 and its entire paired review in 1–112 and 113–223, without clipping. The main's exact SHA and blob are the paired review's target. The main LF1–30 was later reread for the present ledger.
 
 CMU and CMUR use fixed commit b5563638a48766eb24c75e49b4c4d7318aa44381 and numeric 3.3.3 unit prefix:
 
-- https://github.com/ACACIA0047/ising-model/blob/b5563638a48766eb24c75e49b4c4d7318aa44381/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md
-- https://github.com/ACACIA0047/ising-model/blob/b5563638a48766eb24c75e49b4c4d7318aa44381/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md
+- https://github.com/TheorySwampland/ising-model/blob/b5563638a48766eb24c75e49b4c4d7318aa44381/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md
+- https://github.com/TheorySwampland/ising-model/blob/b5563638a48766eb24c75e49b4c4d7318aa44381/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md
 
 Their immediate WD copy origins are joint-pool-response-investigation/sources/cmu.md and cmu-review.md. The original personal acquisition is retained in original-whole-pool-response-development/source-fetch-records.json, records cmu-main and cmu-review, with the exact fixed requests and returned_structured bodies. No new CMU network GET is claimed here. I had personally read both complete texts in CP/UB and reused the same complete readings in JP. During WD I additionally read main LF1–120 and 223–280, then LF1–118 while checking the literal CMU3–8 scalar tower. The complete review remains the exactly reused 120-LF reading. Its bound target matches the main. CMU's proof author /root/main_frontier_audit and complete paired review retain their own roles; neither is a new WD vote.
 
@@ -56,10 +56,10 @@ LQE/P67 and QEC/P70 are a bounded deduplication comparison, not premises of WD7�
 
 The actual fixed-commit original paths are:
 
-- https://github.com/ACACIA0047/ising-model/blob/bbe91a15e2cef7d7dc3643922538419f075dacd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/whole-pool-optimal-prediction-at-finite-density-cost.md
-- https://github.com/ACACIA0047/ising-model/blob/bbe91a15e2cef7d7dc3643922538419f075dacd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p67-whole-pool-optimal-prediction-at-finite-density-cost.md
-- https://github.com/ACACIA0047/ising-model/blob/9db468e0d56076985074c8eab732cbdee21574b1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/quadratic-pool-energy-with-logarithmic-density-cost.md
-- https://github.com/ACACIA0047/ising-model/blob/9db468e0d56076985074c8eab732cbdee21574b1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p70-quadratic-pool-energy-with-logarithmic-density-cost.md
+- https://github.com/TheorySwampland/ising-model/blob/bbe91a15e2cef7d7dc3643922538419f075dacd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/whole-pool-optimal-prediction-at-finite-density-cost.md
+- https://github.com/TheorySwampland/ising-model/blob/bbe91a15e2cef7d7dc3643922538419f075dacd1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p67-whole-pool-optimal-prediction-at-finite-density-cost.md
+- https://github.com/TheorySwampland/ising-model/blob/9db468e0d56076985074c8eab732cbdee21574b1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/quadratic-pool-energy-with-logarithmic-density-cost.md
+- https://github.com/TheorySwampland/ising-model/blob/9db468e0d56076985074c8eab732cbdee21574b1/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-p70-quadratic-pool-energy-with-logarithmic-density-cost.md
 
 Their exact original author acquisition records are joint-pool-response-investigation/lqe-canonical-responses.json and canonical-source-responses.json. Both complete returned bodies in each record match those four complete texts. Their earlier complete reading and review scope, not fresh GETs or new readings, are reused. They already own nonlinear full-pool upper bounds with their precise density costs. WD does not rebrand those upper bounds. This comparison is limited to these exact manuscripts; it is not a repository-wide novelty or priority claim. The separately accepted JP combination and its new author reception supply no WD theorem premise or inherited vote.
 

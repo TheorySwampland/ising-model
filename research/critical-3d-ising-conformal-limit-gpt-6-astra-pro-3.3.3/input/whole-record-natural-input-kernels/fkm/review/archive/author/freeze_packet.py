@@ -29,8 +29,8 @@ def verify_freeze(folder, expected):
  return len(x['objects'])+1
 
 assert not (O/'freeze.json').exists()
-prep_count=verify_freeze(O/'source-preparation','bf53976188581367ab5a3105e7a4b7ba178bc11a7201f3c99f6f19cbd447dfdb')
-na_count=verify_freeze(B/'natural-prefix-approximation-followup','f11bf40f136d7a7ca12321729cafaf3ee12aa4c62b380ed9a7ebd674d06a5b1c')
+prep_count=verify_freeze(O/'source-preparation','7038cf39162190b3975cd23268a52f734ceaebc653f658cf6b3df31711736cf8')
+na_count=verify_freeze(B/'natural-prefix-approximation-followup','ab516f2ec15ad312006b58cafef72536c652105285758b52a37097baf3ab814c')
 assert prep_count==12 and na_count==32
 
 specs=[

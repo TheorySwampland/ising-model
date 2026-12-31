@@ -6,7 +6,7 @@ Review date: 2026-10-08 UTC. Unit Ising 3.3.2. Reviewer: frontier_intake. Review
 
 ## 1. Exact subject, coverage and independent role
 
-The actual author object is `092e249a0ccaff3c6b1ba6a764655c3113d429f8` in ACACIA0047/ising-model: 20,654 UTF-8 bytes /228 literal LF, SHA-256 `f24bb1a4146dab0b4c9696884c07447357baea6da4120a10b34921aa0f9091aa`. It has zero CR, a terminal LF, and exactly 19 complete displays tagged HS1 through HS19 in order. Its title is *Fixed-scale high-strength sharpness for the original bulk channel*. The reported author freeze was 2026-10-08 17:08:55 UTC, creation 17:11:26 UTC and complete author-side readback 17:11:37 UTC. These are attributed preservation receipts, not my own reading times.
+The actual author object is `092e249a0ccaff3c6b1ba6a764655c3113d429f8` in TheorySwampland/ising-model: 20,654 UTF-8 bytes /228 literal LF, SHA-256 `f24bb1a4146dab0b4c9696884c07447357baea6da4120a10b34921aa0f9091aa`. It has zero CR, a terminal LF, and exactly 19 complete displays tagged HS1 through HS19 in order. Its title is *Fixed-scale high-strength sharpness for the original bulk channel*. The reported author freeze was 2026-10-08 17:08:55 UTC, creation 17:11:26 UTC and complete author-side readback 17:11:37 UTC. These are attributed preservation receipts, not my own reading times.
 
 I first actually retrieved the immutable full author body at 17:15:41 UTC, independently recalculated its byte count, LF count, SHA-256 and Git blob identity, and read every line in ranges 1--120 and 121--228. I reconstructed all 19 displayed statements, all unnumbered arguments, every boundary qualification and the source/overlap assertions. The adopted source-interface checks and full-body identity calculations described below were complete by 17:19:24 UTC. There was no numerical calibration, Monte Carlo, external primary-paper search or symbolic-enumeration driver.
 
@@ -143,7 +143,7 @@ This entire review is a new raw-review prefix frozen in memory. No HS canonical 
 
 This is a later binding record. The entire preceding 30,182 UTF-8 bytes /140 literal LF are the actual raw-review object `422ef62d0483e725f73e8e0f177e247c292a5ac4`, SHA-256 `0e81d0b2671965997841185a8c428a91b2aed10bb99a6405a01b5889f54e0dc4`, frozen at 2026-10-08 17:25:31 UTC, actually created at 17:26:47 UTC and fully read back at 17:27:00 UTC. They remain byte for byte unchanged, including the historical last paragraph that no canonical had yet been supplied at the original review freeze. Only this appendix records subsequent canonical examination.
 
-At 2026-10-08 17:28:16 UTC I completed actual full-body retrieval from ACACIA0047/ising-model of the frozen author raw, actual canonical, complete reversible map and actual raw-review prefix. I independently recalculated UTF-8 byte lengths, literal LF counts, SHA-256 and Git hashes with their blob length headers. All four objects have zero CR and a terminal LF. The fetched review string also equals the separately retained frozen review string exactly.
+At 2026-10-08 17:28:16 UTC I completed actual full-body retrieval from TheorySwampland/ising-model of the frozen author raw, actual canonical, complete reversible map and actual raw-review prefix. I independently recalculated UTF-8 byte lengths, literal LF counts, SHA-256 and Git hashes with their blob length headers. All four objects have zero CR and a terminal LF. The fetched review string also equals the separately retained frozen review string exactly.
 
 | Actual object | Git blob | UTF-8 B / literal LF | SHA-256 |
 | --- | --- | --- | --- |

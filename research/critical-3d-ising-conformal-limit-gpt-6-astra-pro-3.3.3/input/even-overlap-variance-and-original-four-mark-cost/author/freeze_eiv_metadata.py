@@ -10,8 +10,8 @@ AUTHOR = BASE.parent
 PREPARED = BASE / "final-source-and-context-verification.json"
 FREEZE = BASE / "candidate-freeze.json"
 MAIN = "even-overlap-variance-and-the-original-four-mark-cost.md"
-LOCATOR_HASH = "5e481a288c3ea776453c1cddf4bf7b75f199a65332aec8d45c0cadcca7d202da"
-SOURCE_CHECK_HASH = "072a338f09336427bdab5d4b31b58d835bb515927d01745ce91d77b97259f6a0"
+LOCATOR_HASH = "d273a8fce3cffbbaae18dde402c64528454b01480eb9388607929f6bb5b66cee"
+SOURCE_CHECK_HASH = "2c1ac3f80a01b6d457afb658d0152e455c7449a949e5881fe899c6874bf06ad3"
 REF = "10ca00b79a25321da9d5e850f9a72963e11e7dde"
 
 def identity(data):

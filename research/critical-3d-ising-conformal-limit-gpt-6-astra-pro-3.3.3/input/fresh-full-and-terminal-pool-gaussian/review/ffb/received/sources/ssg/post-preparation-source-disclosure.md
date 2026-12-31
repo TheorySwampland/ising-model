@@ -4,7 +4,7 @@ Author of this record: `/root/selected_spin_route`, Ising 3.3.3, 2026-10-11 UTC.
 
 ## 1. Frozen preparation and initial draft
 
-The old-source preparation identity is SHA256 `5d97b7bb72a6f7d739c57ed82dd6a694e37040b1abd37eb71e6e2b7668026630`, Git blob `8f9915cfed38d6eec9cb3531b2fee0b346f3f2c2`, 15548 bytes / 287 LF. It binds 22 exact fixed-ref source acquisitions and states 14 complete mathematical readings, 2719 LF. Its sources are the immutable repository `ACACIA0047/ising-model` at `10ca00b79a25321da9d5e850f9a72963e11e7dde`. The old local checkpoint is not treated as a mirror of that ref.
+The old-source preparation identity is SHA256 `5d97b7bb72a6f7d739c57ed82dd6a694e37040b1abd37eb71e6e2b7668026630`, Git blob `8f9915cfed38d6eec9cb3531b2fee0b346f3f2c2`, 15548 bytes / 287 LF. It binds 22 exact fixed-ref source acquisitions and states 14 complete mathematical readings, 2719 LF. Its sources are the immutable repository `TheorySwampland/ising-model` at `10ca00b79a25321da9d5e850f9a72963e11e7dde`. The old local checkpoint is not treated as a mirror of that ref.
 
 After this preparation, the author wrote an initial SSG draft of 319 LF. It was not cryptographically frozen and had not been sent for independent review. After the parent disclosed the old SCL summary, that draft was preserved unchanged as `history/ssg-initial-unfrozen-draft.md`, SHA256 `cdfa93cb11c342aecec588c62441ab3fe4e3f2ef7e3d7ecd011ac437d0d41a94`, Git blob `17fa925e44c3763320cb7cfb7c0dfb68e05e2a42`, 28455 bytes. The preservation itself happened after the disclosure; its metadata does not claim an earlier freeze. The preserved version is historical, superseded and not the requested review target.
 
@@ -15,7 +15,7 @@ Root's internal message identified an older FA/SCL candidate, not a current peer
 - Main title/path name: `actual-current-selected-spins-and-terminal-freshening.md`.
 - Reported body identity: 178 LF, SHA256 `5858ec1e9dd75b950c9d3d8cc921b29569f0a662b8ba1fac3f4c9a67c1bffb0e`, Git blob `1097bb9fb85743e743e765c712cb0ac0980e8e25`.
 - Reported prior status: unpublished and never received final PASS; old main/review package currently missing locally.
-- New read-only recovery attempt: `mcp__codex_apps__github_fetch_blob` for that exact blob in `ACACIA0047/ising-model` returned HTTP 404 / `NOT_FOUND`.
+- New read-only recovery attempt: `mcp__codex_apps__github_fetch_blob` for that exact blob in `TheorySwampland/ising-model` returned HTTP 404 / `NOT_FOUND`.
 - Actual new reading: the entire parent-disclosed summary below. The complete 178-LF old manuscript and its review package were not recovered or read. Neither an old verdict nor complete-body readership is inherited.
 
 The substantive summary supplied by root was:

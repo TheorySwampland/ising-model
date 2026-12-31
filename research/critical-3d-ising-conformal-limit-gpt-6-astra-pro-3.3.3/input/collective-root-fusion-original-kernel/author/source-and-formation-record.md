@@ -4,7 +4,7 @@ Author: /root/positive_response_recovery. This text records this actor's own cur
 
 ## Fixed public source locator
 
-Every current GET below uses repository ACACIA0047/ising-model at commit 1ea984d70f8767d8f2a8170caa8be1c74f097151. Define U333=research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ and U336=research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/. Concatenate the stated prefix and relative path to obtain the exact repository path. Git blobs below were observed in fixed directory metadata or source identity records. The whole texts were received through read-only GitHub fetch. No local rehash, byte comparison to an unavailable local file, full guard expansion or current successful filesystem operation is claimed.
+Every current GET below uses repository TheorySwampland/ising-model at commit 1ea984d70f8767d8f2a8170caa8be1c74f097151. Define U333=research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ and U336=research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/. Concatenate the stated prefix and relative path to obtain the exact repository path. Git blobs below were observed in fixed directory metadata or source identity records. The whole texts were received through read-only GitHub fetch. No local rehash, byte comparison to an unavailable local file, full guard expansion or current successful filesystem operation is claimed.
 
 ## Immediate mathematics and actual acceptance
 

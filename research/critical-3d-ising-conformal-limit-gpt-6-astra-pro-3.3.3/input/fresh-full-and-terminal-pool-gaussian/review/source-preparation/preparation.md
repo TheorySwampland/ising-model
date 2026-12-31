@@ -2,7 +2,7 @@
 
 Ising 3.3.3. Current preparing reviewer: `/root/source_response_route`. New preparation after the CMS review freeze, 2026-10-11 UTC. The prospective next authors are current `/root/selected_spin_route` and current `/root`. At this stage I have received the broad comparison question and old locators only: **no new candidate manuscript, formulas, proof, complete review request or candidate verdict**. The labels ACM/QAC were given as material not to open; neither candidate was searched for or read.
 
-The source pin for this preparation is **ACACIA0047/ising-model, 4629abec4329d61616b606f8f42e7eaa2b36010b**. New work is confined to this preparation directory. The old source copies and every earlier preparation, MSB/SSG/CMS candidate and review freeze remain immutable. Root remains the only remote publisher.
+The source pin for this preparation is **TheorySwampland/ising-model, 4629abec4329d61616b606f8f42e7eaa2b36010b**. New work is confined to this preparation directory. The old source copies and every earlier preparation, MSB/SSG/CMS candidate and review freeze remain immutable. Root remains the only remote publisher.
 
 ## 1. Actual reading and identity checks before new candidate contact
 

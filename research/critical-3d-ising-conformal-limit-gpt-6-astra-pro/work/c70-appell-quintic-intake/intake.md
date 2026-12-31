@@ -1,6 +1,6 @@
 # Fixed-c70 intake: the actual fifth-layer closure and the remaining degree tail
 
-Ising 3.3.1. Reader: survey_stress. Date: 2026-10-08. Source repository: ACACIA0047/ising-model. Fixed source commit: **c70adc7864f29793bc1c3332f1f6aed7d625c2b2**. All source retrievals in this intake were read-only GitHub-plugin fetches; only scratch caches and this memorandum were written.
+Ising 3.3.1. Reader: survey_stress. Date: 2026-10-08. Source repository: TheorySwampland/ising-model. Fixed source commit: **c70adc7864f29793bc1c3332f1f6aed7d625c2b2**. All source retrievals in this intake were read-only GitHub-plugin fetches; only scratch caches and this memorandum were written.
 
 **The new AP/QF/FI result genuinely closes the specified same-mask cubic-to-fifth correction bound.** On the unchanged original full good mask it proves
 \[

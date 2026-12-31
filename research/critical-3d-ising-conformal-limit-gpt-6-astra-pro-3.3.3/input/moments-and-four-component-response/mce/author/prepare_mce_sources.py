@@ -31,10 +31,10 @@ def save_exact_new(path, data):
 
 SOURCES = [
     ('ssg-main.md', 'oct11-selected-spin-route/selected-physical-spins-and-gaussian-observations.md', '0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a', 'Actual physical marginal and old Gaussian moment/source conventions; root complete personal prior reading, not SSG proof authorship.'),
-    ('ssg-review.md', 'oct11-source-response-route/ssg-review/complete-independent-review.md', '3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088', 'Root actual complete prior review reading; original reviewer scope only.'),
+    ('ssg-review.md', 'oct11-source-response-route/ssg-review/complete-independent-review.md', '705119c3f3ff0d21cc17258431dfc0f299895a37995a998461fbf16863efd499', 'Root actual complete prior review reading; original reviewer scope only.'),
     ('ssg-roles.md', 'oct11-selected-spin-route/contribution-and-execution-ledger.md', '860840f6d4bfbdf1d9c6d4a661465392cd31640702d352a4bc070f8c00791bba', 'Controlling historical selected sole-authorship ledger; root coordination.'),
-    ('cms-main.md', CQA + 'component-square-and-ordinary-bubble.md', 'a43f54041f3ae6dce1c558428191dee03e308fc5448477897fbebb45506367c3', 'Conditional raw-current lower square; root prior coauthor and complete reader.'),
-    ('cms-review.md', CQA + 'review-component-square-and-ordinary-bubble.md', '56f5cf1684a9a3ab1e0cfc35e7759b2d7086f75e674bac5aae387470b77139ee', 'Root actual complete 207-LF review reading; scoped source adoption only.'),
+    ('cms-main.md', CQA + 'component-square-and-ordinary-bubble.md', '6b4905608f2c4859db3b7ef9e0aad7f4ccb620dece4609cbfd40471b363531a1', 'Conditional raw-current lower square; root prior coauthor and complete reader.'),
+    ('cms-review.md', CQA + 'review-component-square-and-ordinary-bubble.md', 'b62f26ec11f168c979e0251d2268ce65fe7374720f42b650ac1d77400f39b704', 'Root actual complete 207-LF review reading; scoped source adoption only.'),
     ('qac-main.md', CQA + 'quantitative-lee-yang-small-ball-and-selected-moment.md', '68476a3be63fcea85c0e18fc28e4d5d09c59c5e5934cffed9f17b6a9f982a2b2', 'Original variance-one nonnegative-coefficient scalar product; root prior coauthor and complete reader.'),
     ('qac-review.md', CQA + 'review-quantitative-lee-yang-small-ball-and-selected-moment.md', 'b2a84cf62bb66f10856a4816f9a96a10c13f1c86a40095ee200ae1242a955c15', 'Root actual complete 225-LF review reading; no new QAC vote.'),
     ('mpc-main.md', MPC + 'mixed-source-pool-prediction-and-current-certificate-decay.md', '9872a0964316f3ec0c58a83824c70b9fc2e930f4880533144520e4aa0fb8a9f7', 'Root actual complete 390-LF author-candidate reading before MCE formation; separate review status must be supplied before adoption.'),

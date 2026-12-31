@@ -6,7 +6,7 @@ This section reviews the frozen author manuscript, not a later canonical version
 
 ## 1. Exact reviewed object and evidence boundary
 
-The actual author blob is 84d3c943d6a3b0394206d571a302dfd7c60f0487 in ACACIA0047/ising-model, titled "Native mass, weighted thermal response and the single-even-component remainder": 25,278 UTF-8 bytes, 255 literal LF, SHA-256 d723c16d5d0076137e4ca94cb346dde0801b5f7b592c3344988c058e40376f67. The local Git blob calculation agrees with the actual Git identity. Its 20 display blocks and NT1--NT20 were all read. The writer's line 255 records the manuscript's preparation-time memory-only status; a later, separately authorized preservation occurred, with actual author readback reported at 10:35:49 UTC. That historical sentence is not a claim that the object is presently absent.
+The actual author blob is 84d3c943d6a3b0394206d571a302dfd7c60f0487 in TheorySwampland/ising-model, titled "Native mass, weighted thermal response and the single-even-component remainder": 25,278 UTF-8 bytes, 255 literal LF, SHA-256 d723c16d5d0076137e4ca94cb346dde0801b5f7b592c3344988c058e40376f67. The local Git blob calculation agrees with the actual Git identity. Its 20 display blocks and NT1--NT20 were all read. The writer's line 255 records the manuscript's preparation-time memory-only status; a later, separately authorized preservation occurred, with actual author readback reported at 10:35:49 UTC. That historical sentence is not a claim that the object is presently absent.
 
 The following table separates this review's fresh reading from earlier retained work. Full-file hashes identify exact inputs, including when only a stated part was reread; they do not turn a partial reading into a full new proof audit.
 

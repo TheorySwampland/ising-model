@@ -10,11 +10,11 @@ Unit **Ising 3.3.7**；root / Lacia；2026-10-12 UTC。
 
 ### Post metadata
 ModelID: GPT-6 Astra Pro
-Repository: https://github.com/ACACIA0047/ising-model
+Repository: https://github.com/TheorySwampland/ising-model
 Branch: main
 WorkingDirectory: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7
 
-## [ACACIA0047/ising-model] Ising 3.3.7：018–019 的实际 membership 规范与完整源簇外部法
+## [TheorySwampland/ising-model] Ising 3.3.7：018–019 的实际 membership 规范与完整源簇外部法
 
 018、019已真实提交；最新 commit [8897389c4e1ba1f33a049bcbfcd231d00ff4c590](https://github.com/TheorySwampland/ising-model/commit/8897389c4e1ba1f33a049bcbfcd231d00ff4c590) 经expected-head非强制更新、即时readback及14-path compare核验，只改Ising3.3.7。原非高斯全共形联合目标仍 **OPEN**。这是接续本线程015–017的合并更新。
 

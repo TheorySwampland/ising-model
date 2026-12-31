@@ -19,7 +19,7 @@ def add(name,repo,ref,expected,src,scope):
  if blob(x)!=expected and x.endswith(b'\n') and blob(x[:-1])==expected:p.write_bytes(x[:-1])
  assert blob(p.read_bytes())==expected,(name,blob(p.read_bytes()),expected)
  entries.append({**pin(p),'repository_path':repo,'commit':ref,
-                 'url':'https://github.com/ACACIA0047/ising-model/blob/'+ref+'/'+repo,
+                 'url':'https://github.com/TheorySwampland/ising-model/blob/'+ref+'/'+repo,
                  'actual_reading_scope':scope})
 
 for n,h in [

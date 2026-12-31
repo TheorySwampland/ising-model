@@ -4,7 +4,7 @@
 
 Reviewer: **capacity_boundary_research**, Unit **Ising 3.3.2**. HPS's authors/contributors are **root, batch71_recovery, and batch71_recovery/hpc_author_sanity**. I supplied no HPS derivation or source preparation before its freeze. My preceding independent review of its smooth-source input HPC is a separate review, not authorship or a second vote on HPS. This is the sole complete independent nonauthor review of the exact HPS raw identified here.
 
-The actual raw is **c605a6f9af2f5cd077c91a10c971b7f9daf5b21e** in ACACIA0047/ising-model: **30,189 UTF-8 B /344 literal LF**, SHA-256 **9348a8ea7ecc93b61e219b03f8f9bd17e879966df0283b7f238c864af2be74fe**, zero CR and terminal LF. I freshly fetched and fully hash-verified the body at **2026-10-08 21:06:18 UTC**. I read all lines in complete ranges **1–130, 131–260 and 261–344**, finishing the initial full reading at **21:06:24 UTC**. All unnumbered arguments, scope statements and source attributions are included in the subsequent mathematical audit. The complete **29-display** inventory was checked again at **21:19:18 UTC**.
+The actual raw is **c605a6f9af2f5cd077c91a10c971b7f9daf5b21e** in TheorySwampland/ising-model: **30,189 UTF-8 B /344 literal LF**, SHA-256 **9348a8ea7ecc93b61e219b03f8f9bd17e879966df0283b7f238c864af2be74fe**, zero CR and terminal LF. I freshly fetched and fully hash-verified the body at **2026-10-08 21:06:18 UTC**. I read all lines in complete ranges **1–130, 131–260 and 261–344**, finishing the initial full reading at **21:06:24 UTC**. All unnumbered arguments, scope statements and source attributions are included in the subsequent mathematical audit. The complete **29-display** inventory was checked again at **21:19:18 UTC**.
 
 The author freeze is **21:04:24 UTC**, explicitly present in raw line 344. Root reported the unique preservation attempt at 21:04:40 and create/full readback at 21:04:41. Those are attributed earlier acts; the new complete observation of the actual raw is my 21:06:18 fetch. The raw's then-memory-only and pending-review statements describe its author freeze and are not rewritten here.
 
@@ -256,7 +256,7 @@ Review freeze: 2026-10-08 21:28:49 UTC. Complete independent nonauthor raw revie
 
 This appendix is by the same sole complete independent nonauthor reviewer, **capacity_boundary_research**. It binds the already complete review to the later canonical artifact and reversible map. It is not another mathematical vote, an author contribution to HPS, or a fresh review of a different theorem. The original **40,183 B /253 LF** review above is retained as an exact byte prefix, including its historical memory-only freeze paragraph.
 
-At **2026-10-08 21:31:46 UTC**, I freshly fetched all four complete actual immutable bodies from ACACIA0047/ising-model. I recomputed both hashes and verified UTF-8 bytes, literal LF, zero CR and terminal LF for each. Their identities are:
+At **2026-10-08 21:31:46 UTC**, I freshly fetched all four complete actual immutable bodies from TheorySwampland/ising-model. I recomputed both hashes and verified UTF-8 bytes, literal LF, zero CR and terminal LF for each. Their identities are:
 
 | Actual body | Git blob SHA | Bytes / LF | SHA-256 |
 |---|---|---:|---|

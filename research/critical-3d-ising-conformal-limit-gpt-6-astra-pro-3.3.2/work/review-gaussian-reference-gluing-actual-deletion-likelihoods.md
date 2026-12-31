@@ -6,7 +6,7 @@ Reviewer: frontier_intake, Ising 3.3.2. GX authors: branch_energy_audit and this
 
 ## 1. Exact object, complete reading and role independence
 
-I fetched the complete actual GX immutable blob from ACACIA0047/ising-model and freshly read all 320 lines in the consecutive ranges 1--110, 111--220 and 221--320. I independently recomputed the identity from the full string, counted all 21 complete display blocks and checked the consecutive tags GX1--GX21.
+I fetched the complete actual GX immutable blob from TheorySwampland/ising-model and freshly read all 320 lines in the consecutive ranges 1--110, 111--220 and 221--320. I independently recomputed the identity from the full string, counted all 21 complete display blocks and checked the consecutive tags GX1--GX21.
 
 | Item | Exact value |
 | --- | --- |

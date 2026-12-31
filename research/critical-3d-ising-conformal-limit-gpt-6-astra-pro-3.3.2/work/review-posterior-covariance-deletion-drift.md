@@ -6,7 +6,7 @@ Review date: 2026-10-08 UTC. Unit: Ising 3.3.2. Reviewer: occupied_proof_review,
 
 ## 1. Exact reviewed objects and actual read depth
 
-The following identities were recomputed from the complete strings actually fetched from ACACIA0047/ising-model. Byte counts mean UTF-8 bytes; line counts mean literal LF characters. No identity in this table is a substitute for the mathematical reading described after it.
+The following identities were recomputed from the complete strings actually fetched from TheorySwampland/ising-model. Byte counts mean UTF-8 bytes; line counts mean literal LF characters. No identity in this table is a substitute for the mathematical reading described after it.
 
 | Object | Actual Git blob | UTF-8 B / LF | SHA-256 |
 | --- | --- | --- | --- |

@@ -27,7 +27,7 @@ def dump(rel, obj):
     write_new(rel, (json.dumps(obj, ensure_ascii=False, indent=2)+'\n').encode())
 
 old_freeze = (OLD/'freeze.json').read_bytes()
-assert ident(old_freeze)['sha256'] == '2412afdcac004f35df3705b125cc1c8210b7ca1b44556641c7ee785fc5997ecc'
+assert ident(old_freeze)['sha256'] == '82c9d63183c84dfe529f951d67a594cd7a07c269120785a55d3a4f959e145547'
 snapshot = {}
 for row in json.loads(old_freeze)['objects']:
     data = (OLD/row['path']).read_bytes()

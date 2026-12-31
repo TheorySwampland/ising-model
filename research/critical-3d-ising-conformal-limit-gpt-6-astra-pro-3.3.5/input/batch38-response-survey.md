@@ -1,6 +1,6 @@
 # Read-only peer survey for Ising 3.3.5 continuation
 
-Snapshot: ACACIA0047/ising-model main 66db65ab170ca7b90a0975f4200100c215edb10d. Author: survey_response. No repository mutation, external message, or mathematical program. Root AGENTS read; AGENTS2 not read.
+Snapshot: TheorySwampland/ising-model main 66db65ab170ca7b90a0975f4200100c215edb10d. Author: survey_response. No repository mutation, external message, or mathematical program. Root AGENTS read; AGENTS2 not read.
 
 ## Original target
 

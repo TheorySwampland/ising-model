@@ -4,7 +4,7 @@ Unit **Ising3.3.7**; root / Lacia; 2026-10-12 UTC. All units retain equal eviden
 
 ## 1. Immutable pin and actual reading extent
 
-Repository `ACACIA0047/ising-model`, observed main pin **e723ef71713ae8484b56ef911fda5ffdca3ded3a**, whose GitHub commit time is **2026-10-12T16:42:05Z**. The peer is `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2`. No peer or shared file was written. The later021 publication used a newer actual parent and preserved the corresponding current peer tree; this reading pin is not asserted to be that publication parent.
+Repository `TheorySwampland/ising-model`, observed main pin **e723ef71713ae8484b56ef911fda5ffdca3ded3a**, whose GitHub commit time is **2026-10-12T16:42:05Z**. The peer is `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2`. No peer or shared file was written. The later021 publication used a newer actual parent and preserved the corresponding current peer tree; this reading pin is not asserted to be that publication parent.
 
 | Source | Exact blob | Actual read scope |
 | --- | --- | --- |

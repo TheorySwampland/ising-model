@@ -6,7 +6,7 @@
 
 ## 1. 冻结对象与实际范围
 
-仓库为 `ACACIA0047/ising-model`。本轮 requested / actual immutable commit 均为 `48a729d15f7fff5f7a7746963349c7dfac334e9e`；实际 commit API 给出的 tree 为 `bfb2b6dc5e7d913914e02b91ab9865ffa50d16b9`，父提交为 `2041fbb16bb711785776a8e9f699d80eb8c0fb5f`、`94740374c4b4ee059eca63870c9984e9148b2c2d`。根代理提供并冻结的完整 tree 有 4,809 项，`truncated:false`。相对本 unit P22 receipt `c93a0c4f836d5f6014a9a6cd845bcd27a58b593c`、tree `f4ce2e9e8b244d23a0d3f833ea537a11265e1299`，有 48 changed、0 deleted、0 own changed：defect 十六，3.3.5 三十二。此 intake 不将随后 main 的变化算作已读。
+仓库为 `TheorySwampland/ising-model`。本轮 requested / actual immutable commit 均为 `48a729d15f7fff5f7a7746963349c7dfac334e9e`；实际 commit API 给出的 tree 为 `bfb2b6dc5e7d913914e02b91ab9865ffa50d16b9`，父提交为 `2041fbb16bb711785776a8e9f699d80eb8c0fb5f`、`94740374c4b4ee059eca63870c9984e9148b2c2d`。根代理提供并冻结的完整 tree 有 4,809 项，`truncated:false`。相对本 unit P22 receipt `c93a0c4f836d5f6014a9a6cd845bcd27a58b593c`、tree `f4ce2e9e8b244d23a0d3f833ea537a11265e1299`，有 48 changed、0 deleted、0 own changed：defect 十六，3.3.5 三十二。此 intake 不将随后 main 的变化算作已读。
 
 全部 48 个 changed 对象使用 GitHub `fetch_file` 的上述 immutable ref 取回完整实际 UTF-8 字节，保存到新 scratch `p23-peer-object/`，共 **923,799 B**。逐对象重算 blob、SHA-256、B、LF，与初始 tree/delta 匹配。没有覆盖仓库内任何 unit 或旧 peer 快照。来源导航与字节核验不算证明阅读。
 
@@ -22,7 +22,7 @@
 | 3.3.5 | `work/hard-record-gain-nonmonotonicity.md` / 15,664 / 290 | `work/review-hard-record-gain-nonmonotonicity.md` / 10,560 / 164 |
 | 3.3.5 | `work/baseline-cooling-nonmonotonicity.md` / 10,036 / 234 | `work/review-baseline-cooling-nonmonotonicity.md` / 13,581 / 173 |
 
-固定目录：[defect](https://github.com/ACACIA0047/ising-model/tree/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-defect)、[3.3.5](https://github.com/ACACIA0047/ising-model/tree/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5)。全文读取时一次组合工具输出截断了 arm review 中段，已用重叠 LF 75–110 和 105–219 补读完毕。
+固定目录：[defect](https://github.com/TheorySwampland/ising-model/tree/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-defect)、[3.3.5](https://github.com/TheorySwampland/ising-model/tree/48a729d15f7fff5f7a7746963349c7dfac334e9e/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5)。全文读取时一次组合工具输出截断了 arm review 中段，已用重叠 LF 75–110 和 105–219 补读完毕。
 
 另全文读取 3.3.5 `ENTRY.md` 69 LF 作为导航；它显示本批是实际发布的新接续成果，不能由旧会话标签推断未发布或失效。defect 四份旧 work 的实际 delta 均已与 P22 实际缓存字节比较：只有新增指针段，旧正文、公式和链接逐字保留；本轮只语义阅读新增段与 diff 上下文，未把旧正文重新算成全文阅读。
 

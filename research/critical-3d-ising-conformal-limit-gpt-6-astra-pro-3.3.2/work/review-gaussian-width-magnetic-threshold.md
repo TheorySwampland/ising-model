@@ -4,7 +4,7 @@ Unit Ising 3.3.2. Reviewer: /root/batch85_current_core. Subject authors and cons
 
 ## 1. Exact subject, independence and read boundary
 
-The subject is the actual immutable raw in ACACIA0047/ising-model with Git blob 05ffae8efc704aa7370eca342a5a1e0f73ff1a46, 24,577 UTF-8 bytes /346 literal LF, SHA256 86879c96da36ae30757683eda0e5a6ed3cb0f42cab72db1a2fff4206628de24e, zero CR and terminal LF. It contains exactly 27 display blocks, GWT1–GWT27. My fresh whole actual fetch was at 2026-10-09 14:09:54 UTC. The entire body, including all proofs, unnumbered arguments, source declarations and role statements, was read in contiguous LF1–90,91–180,181–270,271–346 ranges. That completed reading is conservatively registered as completed by 14:16:19; this is not an invented timestamp for the earlier last line. I subsequently reread the whole body in LF1–175 and176–346 while finishing the independent reconstruction.
+The subject is the actual immutable raw in TheorySwampland/ising-model with Git blob 05ffae8efc704aa7370eca342a5a1e0f73ff1a46, 24,577 UTF-8 bytes /346 literal LF, SHA256 86879c96da36ae30757683eda0e5a6ed3cb0f42cab72db1a2fff4206628de24e, zero CR and terminal LF. It contains exactly 27 display blocks, GWT1–GWT27. My fresh whole actual fetch was at 2026-10-09 14:09:54 UTC. The entire body, including all proofs, unnumbered arguments, source declarations and role statements, was read in contiguous LF1–90,91–180,181–270,271–346 ranges. That completed reading is conservatively registered as completed by 14:16:19; this is not an invented timestamp for the earlier last line. I subsequently reread the whole body in LF1–175 and176–346 while finishing the independent reconstruction.
 
 The subject's fixed source checkpoint is 943d419ec70e758dc5f242df1253c98b0af39d6c. The author freeze at 14:05:59, unique author create at 14:08:05, actual fetch at 14:08:19 and author read at 14:08:31 are root-reported author receipts, not my own acts. The later remote own95 update and any future publication number are not additional GWT hypotheses.
 
@@ -14,7 +14,7 @@ The verdict covers the actual original model and complete Gaussian source specif
 
 ## 2. Direct sources and actual fresh semantic depth
 
-All repository identities below refer to complete actual blob bodies in ACACIA0047/ising-model. P336 and P339 denote the equal-status units Ising 3.3.6 and Ising 3.3.9. A full source read is an intake act, not an additional independent vote for the source or its ancestors.
+All repository identities below refer to complete actual blob bodies in TheorySwampland/ising-model. P336 and P339 denote the equal-status units Ising 3.3.6 and Ising 3.3.9. A full source read is an intake act, not an additional independent vote for the source or its ancestors.
 
 | Source | Complete actual identity | Actual scope and use in this review |
 |---|---|---|

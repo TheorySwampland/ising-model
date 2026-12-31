@@ -67,7 +67,7 @@ B44 背景报告此前付原 P 固定绝对 Gaussian clock 的共同损失→0�
 
 ## 6. 固定 Git blob 来源表
 
-所有下表路径均相对于 `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-<unit>/`，ref均为上方 c031a127。链接可用 `https://github.com/ACACIA0047/ising-model/blob/c031a127d3637bc8b8a22c0dfd7d52843f11534f/` 加完整路径重建。
+所有下表路径均相对于 `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-<unit>/`，ref均为上方 c031a127。链接可用 `https://github.com/TheorySwampland/ising-model/blob/c031a127d3637bc8b8a22c0dfd7d52843f11534f/` 加完整路径重建。
 
 | Unit | 路径 | Git blob | 本次读域 |
 | --- | --- | --- | --- |

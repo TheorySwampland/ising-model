@@ -28,7 +28,7 @@ def verify(root, expected=None):
             assert value == o[k], (root, o['path'], k)
     return {'root': str(root), 'total_files': len(actual), 'freeze': ident(root / 'freeze.json')}
 
-before = [verify(OLD, '7154d95c3af88f0de3bdd018cb9a20eb5f5ccef3ff4ae6aa696370a86ec15532'), verify(P47),
+before = [verify(OLD, '1aa06be9b38ebb22103154f207238d5679c429961f44627f18df27deca0af8cf'), verify(P47),
           verify(SSW, '399298b08746fd30e4f10d4e1cd73e46b5cd47c8ce7efc32e8e39ee487eade00')]
 for name in ('sources', 'bindings', 'acquisition'):
     (B / name).mkdir()
@@ -91,7 +91,7 @@ ledger = dict(reader='transport_review', candidate_seen=False, new_proof_contrib
               execution={'math_programs':0,'received_helpers':0,'new_GETs':0,'new_primary':0,'new_review_votes':0,
                          'self_written_uv_metadata_successes':1,'metadata_failures':0,'repository_or_remote_mutations':0})
 (B / 'source-identities.json').write_text(json.dumps(ledger,ensure_ascii=False,indent=2)+'\n')
-assert [verify(OLD, '7154d95c3af88f0de3bdd018cb9a20eb5f5ccef3ff4ae6aa696370a86ec15532'), verify(P47), verify(SSW, '399298b08746fd30e4f10d4e1cd73e46b5cd47c8ce7efc32e8e39ee487eade00')] == before
+assert [verify(OLD, '1aa06be9b38ebb22103154f207238d5679c429961f44627f18df27deca0af8cf'), verify(P47), verify(SSW, '399298b08746fd30e4f10d4e1cd73e46b5cd47c8ce7efc32e8e39ee487eade00')] == before
 objects = [dict(path=str(p.relative_to(B)),**ident(p)) for p in sorted(B.rglob('*')) if p.is_file() and p != B/'freeze.json']
 assert len(objects) == 21
 freeze = dict(status='independent old-source preparation frozen before candidate', unit='Ising 3.3.3', original_problem='OPEN',

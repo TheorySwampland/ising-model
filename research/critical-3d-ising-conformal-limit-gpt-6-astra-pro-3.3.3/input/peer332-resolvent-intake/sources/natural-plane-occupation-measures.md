@@ -250,7 +250,7 @@ The conditional use of VW is one way only: its already derived full-Gaussian-pla
 
 OP's whole-space bulk construction, including symmetrized mixed moments and actual-limit consistency, is expressly credited. OE's pair-mass/layer-cake/non-atomicity and RC's normalized trial-measure capacity method are expressly credited. The new normalizing factor is lambda_(G,R) comparable to lambda_R/R; the plane is not an OP multiplier with a fixed height. NPM10 provides a direct uniform operator cutoff that extends the fixed compact-profile theorem to each fixed bounded continuous plane test. No repository-wide novelty search or general priority claim is made.
 
-All objects are in ACACIA0047/ising-model. For j=2,3,4,5 write P33j for research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.j/. Exact objects and actual semantic reads are recorded separately.
+All objects are in TheorySwampland/ising-model. For j=2,3,4,5 write P33j for research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.j/. Exact objects and actual semantic reads are recorded separately.
 
 | Source/path | Actual blob | UTF-8 B / LF | SHA-256 |
 |---|---|---:|---|

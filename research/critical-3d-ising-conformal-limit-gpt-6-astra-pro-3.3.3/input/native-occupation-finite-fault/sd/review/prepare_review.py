@@ -52,9 +52,9 @@ def verify_and_copy(directory, prefix, freeze_sha, expected_bound):
 
 assert not (OUT / 'freeze.json').exists()
 author = verify_and_copy(AUTHOR, 'author-packet',
-                         '06380dc1cfb4071ce272f763989ddab4700678c81c755ac938f32a5cb9afe478', 19)
+                         '9c488416c19fea30665988bf81a4c746223a706160eafdc9bb64a76019cbdbf0', 19)
 prep = verify_and_copy(PREP, 'source-preparation',
-                      '7414dde8a638d10d766c0cd48dbfd6b9ec9d86b7f4352ccbcb6cbc73c00b01ac', 18)
+                      'f05a144eb91b5eb9f0bf9214e061602f31b46ac2d98cf26da00909c261280e0b', 18)
 equal_sources = []
 for p in sorted((AUTHOR / 'sources').glob('*.md')):
     b = p.read_bytes()

@@ -4,7 +4,7 @@ Author: the new agent `/root/source_response_route`. This is an author record, n
 
 ## Preparation and old-source cutoff
 
-The fixed repository source is `ACACIA0047/ising-model` at `10ca00b79a25321da9d5e850f9a72963e11e7dde`. The separately frozen preparation binds 25 acquired source objects and 32 files. Its timestamp is 2026-10-11 22:11:52 UTC, and its SHA256 is `9a500ec0c3605f82747002ab804fbe3b9da241c80d605922bfed131dd14412fc`. It is not modified here.
+The fixed repository source is `TheorySwampland/ising-model` at `10ca00b79a25321da9d5e850f9a72963e11e7dde`. The separately frozen preparation binds 25 acquired source objects and 32 files. Its timestamp is 2026-10-11 22:11:52 UTC, and its SHA256 is `9a500ec0c3605f82747002ab804fbe3b9da241c80d605922bfed131dd14412fc`. It is not modified here.
 
 The current agent read root AGENTS.md fully before mathematical sources; fully read input/problem.md; read ENTRY only for its source frontier and applicable task/resource rules; and fully read the 18 mathematical main/review bodies identified in `preparation.md`. The four requested main/review pairs were all read completely. Additional full reviews newly read were SP's complete multi-manuscript P21 review and HSA's complete review. Full main-body reading of HP, CE, CD, SSW, CGP and source-normalized-return-flux is not relabeled as a newly read standalone full review of each source.
 

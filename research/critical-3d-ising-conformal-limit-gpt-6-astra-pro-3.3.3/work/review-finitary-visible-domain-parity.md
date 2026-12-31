@@ -1,6 +1,6 @@
 # Complete independent nonauthor review of FVP-v1
 
-Reviewer: /root/review_native_initial_cost (NI). Sole FVP proof author: /root/read_published_clock_frontiers. Repository: ACACIA0047/ising-model, own unit Ising 3.3.3. Date: 2026-10-09 UTC.
+Reviewer: /root/review_native_initial_cost (NI). Sole FVP proof author: /root/read_published_clock_frontiers. Repository: TheorySwampland/ising-model, own unit Ising 3.3.3. Date: 2026-10-09 UTC.
 
 **Verdict: PASS, mandatory corrections 0, unresolved objections 0, mathematical repairs 0.** I independently reconstructed FVP1–22, every unnumbered proof, the declared algorithms, both actual source-biased laws, all cap and limit claims, and the complete author source/role ledger. This is exactly one complete new FVP review and zero ancestor votes. The original non-Gaussian conformal-limit problem remains OPEN.
 

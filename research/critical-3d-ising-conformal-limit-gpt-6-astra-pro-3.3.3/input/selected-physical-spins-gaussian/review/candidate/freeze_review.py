@@ -39,7 +39,7 @@ for record in candidate["bound_files"]:
     check(author_dir / record["path"], record)
 
 author_prep_path = author_dir / "preparation-freeze.json"
-author_prep = fixed_manifest(author_prep_path, "5d97b7bb72a6f7d739c57ed82dd6a694e37040b1abd37eb71e6e2b7668026630")
+author_prep = fixed_manifest(author_prep_path, "4369377fa6293ba972b034b3dae326ffaf5252701d244d558bbb4827ac52c988")
 assert len(author_prep["sources"]) == 22
 for record in author_prep["sources"]:
     check(author_dir / "sources" / record["path"], record)
@@ -138,7 +138,7 @@ frozen = {
     "reviewer": "/root/source_response_route",
     "manuscript_author": "/root/selected_spin_route",
     "frozen_at_utc": now,
-    "repository": "ACACIA0047/ising-model",
+    "repository": "TheorySwampland/ising-model",
     "old_source_commit": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
     "reviewer_preparation": old_results[0],
     "reviewed_candidate_freeze": ident(candidate_path),

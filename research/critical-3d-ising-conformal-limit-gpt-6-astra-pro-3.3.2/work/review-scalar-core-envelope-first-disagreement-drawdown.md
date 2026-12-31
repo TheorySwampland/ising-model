@@ -310,7 +310,7 @@ The prefix's statements that canonical binding and publication were future acts 
 
 ### 14.1 Four independently fetched actual objects
 
-At 2026-10-09 05:05:04–05:05:05 UTC the reviewer freshly fetched each of the following complete objects from ACACIA0047/ising-model. Each complete returned text independently passed UTF-8 byte count, LF count, SHA256, Git-blob SHA, zero-CR and terminal-LF checks. No locally inferred or not-yet-created body was substituted for an actual object.
+At 2026-10-09 05:05:04–05:05:05 UTC the reviewer freshly fetched each of the following complete objects from TheorySwampland/ising-model. Each complete returned text independently passed UTF-8 byte count, LF count, SHA256, Git-blob SHA, zero-CR and terminal-LF checks. No locally inferred or not-yet-created body was substituted for an actual object.
 
 | Actual object | Git blob SHA | UTF-8 bytes / LF | SHA256 |
 |---|---|---:|---|

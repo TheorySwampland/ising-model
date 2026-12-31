@@ -373,27 +373,27 @@ Each replacement is applied once in order. Reversing the list and exchanging bef
   },
   {
     "before": "../deletion_author/source-averaged-component-deletion-loss.md",
-    "after": "https://github.com/ACACIA0047/ising-model/blob/dc6a6f516a9ce0f60e74960741ea5f6bef78e5cb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-averaged-component-deletion-loss.md"
+    "after": "https://github.com/TheorySwampland/ising-model/blob/dc6a6f516a9ce0f60e74960741ea5f6bef78e5cb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/source-averaged-component-deletion-loss.md"
   },
   {
     "before": "../deletion_independent_review/review-source-averaged-component-deletion-loss.md",
-    "after": "https://github.com/ACACIA0047/ising-model/blob/dc6a6f516a9ce0f60e74960741ea5f6bef78e5cb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-source-averaged-component-deletion-loss.md"
+    "after": "https://github.com/TheorySwampland/ising-model/blob/dc6a6f516a9ce0f60e74960741ea5f6bef78e5cb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-source-averaged-component-deletion-loss.md"
   },
   {
     "before": "../deletion_author/author-acceptance-source-averaged-component-deletion-loss.md",
-    "after": "https://github.com/ACACIA0047/ising-model/blob/dc6a6f516a9ce0f60e74960741ea5f6bef78e5cb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-source-averaged-component-deletion-loss.md#preserved-complete-continuation-author-acceptance"
+    "after": "https://github.com/TheorySwampland/ising-model/blob/dc6a6f516a9ce0f60e74960741ea5f6bef78e5cb/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-source-averaged-component-deletion-loss.md#preserved-complete-continuation-author-acceptance"
   },
   {
     "before": "../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/log-normalizer-inverse-deletion-loss.md",
-    "after": "https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/log-normalizer-inverse-deletion-loss.md"
+    "after": "https://github.com/TheorySwampland/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/log-normalizer-inverse-deletion-loss.md"
   },
   {
     "before": "../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/monotone-magnetic-loss-envelope.md",
-    "after": "https://github.com/ACACIA0047/ising-model/blob/80e2969926265851f53d26d7af094d17e7e9d9b9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/monotone-magnetic-loss-envelope.md"
+    "after": "https://github.com/TheorySwampland/ising-model/blob/80e2969926265851f53d26d7af094d17e7e9d9b9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/monotone-magnetic-loss-envelope.md"
   },
   {
     "before": "../../ising-model/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/magnetic-small-loss-and-vertex-envelope.md",
-    "after": "https://github.com/ACACIA0047/ising-model/blob/80e2969926265851f53d26d7af094d17e7e9d9b9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/magnetic-small-loss-and-vertex-envelope.md"
+    "after": "https://github.com/TheorySwampland/ising-model/blob/80e2969926265851f53d26d7af094d17e7e9d9b9/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/magnetic-small-loss-and-vertex-envelope.md"
   },
   {
     "before": "A complete independent review, author acceptance, and any root publication are separate future steps.",

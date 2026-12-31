@@ -5,7 +5,7 @@ W=B.parent
 def identity(raw):
     return dict(bytes=len(raw), LF=raw.count(b'\n'), CR=raw.count(b'\r'), sha256=hashlib.sha256(raw).hexdigest(),git_blob=hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\0'+raw).hexdigest())
 checks=[]
-for key,src,pin in [('author',W/'general-mark-natural-kernel-followup','9df6f8897f825966196ca61968af75460710d4c6530333cac7370af18ff5dc93'),('independent-preparation',W/'general-mark-natural-kernel-review/source-preparation','d9d7c14bac9dcb7e73c32d0a718ff259cc2198e68de4ec552c56b5aa1b95dba1')]:
+for key,src,pin in [('author',W/'general-mark-natural-kernel-followup','9df6f8897f825966196ca61968af75460710d4c6530333cac7370af18ff5dc93'),('independent-preparation',W/'general-mark-natural-kernel-review/source-preparation','a48a9553c3da5ee818a3b7c894817f43675087f1d90c3dd20bcdd4abb34deaee')]:
     f=src/'freeze.json'; assert identity(f.read_bytes())['sha256']==pin
     d=json.loads(f.read_text()); paths=[x['path'] for x in d['objects']]+['freeze.json']
     assert set(paths)=={str(q.relative_to(src)) for q in src.rglob('*') if q.is_file()}

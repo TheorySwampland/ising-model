@@ -302,7 +302,7 @@ R\int_{R<|z|<2R}|G_{ij;n}(z;\mathbf x)|\,d^3z\to0.
 
 ## 8. 初始固定来源与阅读账
 
-下列入口表和主证表的 ref 统一为 `af963525edfaa99e6a50b92c84ebebe627a43117`。路径均相对 `ACACIA0047/ising-model`，链接固定到该 commit；Git blob 标记具体字节。表中列出的读取范围来自三份分工备忘及本次明确补读，不按“取回文件”推断“全文审证明”。
+下列入口表和主证表的 ref 统一为 `af963525edfaa99e6a50b92c84ebebe627a43117`。路径均相对 `TheorySwampland/ising-model`，链接固定到该 commit；Git blob 标记具体字节。表中列出的读取范围来自三份分工备忘及本次明确补读，不按“取回文件”推断“全文审证明”。
 
 ### 8.1 入口与题面身份
 

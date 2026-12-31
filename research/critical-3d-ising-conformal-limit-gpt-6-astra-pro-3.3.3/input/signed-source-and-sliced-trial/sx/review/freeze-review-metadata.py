@@ -29,9 +29,9 @@ def verify_packet(directory, freeze_sha):
     return freeze, paths
 
 specs=[
- ('author-v1','signed-source-extension-followup','558ef9dd5f853c7a30b29fc6a2b45f8e181747b652bf7e9be91ddd0adb8b08e5'),
+ ('author-v1','signed-source-extension-followup','c8a69dc96cc57250842768aaea75dce8bb559909687a024f7bf89a906630f05a'),
  ('author-v2','signed-source-extension-followup-v2','3a3e7f935c6df3f5088f2aec718682f3c56f8886d5da7dc80e63e21db43be9ef'),
- ('independent-preparation','signed-source-extension-review/source-preparation','3b8c5986d4c2e0fce9f0b65c438e7b4974e216ffda1c4016252f5bfe1512861a')]
+ ('independent-preparation','signed-source-extension-review/source-preparation','075378137c0f9d96d65da4c6db1f71a0104f69edfed59456e937938c213bb37b')]
 packets=[]
 for target,source,sha in specs:
     origin=BASE/source

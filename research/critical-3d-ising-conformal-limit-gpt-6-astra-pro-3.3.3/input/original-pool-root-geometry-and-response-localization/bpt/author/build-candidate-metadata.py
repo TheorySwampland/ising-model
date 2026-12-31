@@ -8,7 +8,7 @@ import re
 
 BASE = Path("/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/post-rce-parity-connectivity-response-route")
 MAIN = BASE / "bridge-conditioning-and-exponential-tails-of-original-path-roots.md"
-LOCATOR_SHA = "774bbee19110681821e5ba2e0a7b7e117bc0a6f0dc7ceb64883d717cfe013a95"
+LOCATOR_SHA = "15ba3fa44d2cd938545746d76e164dd87a74ddeb0f21bc471ab7d4a724150452"
 FIELDS = ("bytes", "LF", "CR", "final_LF", "sha256", "git_blob")
 
 

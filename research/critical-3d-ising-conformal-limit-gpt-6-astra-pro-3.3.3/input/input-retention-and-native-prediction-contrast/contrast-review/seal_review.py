@@ -8,7 +8,7 @@ def ident(p):
 packets=[
  ('author','minimal-source-hit-native-information-followup','dd7f49dbf1ee0d972527640ecc207385273931604f66fcc7f809f5ddcf4f3b3e',33),
  ('handoff','native-interface-checkpoint-review-handoff','5e09e946224175067e3b2ece5b99bb2562ddf70663b4264a7294d3b77b85e425',5),
- ('independent-preparation','native-interface-checkpoint-review/source-preparation','1c32b65139721853556577d44ec8ffc6c01a845774b0741d7c1d5fdd632c02c8',21)]
+ ('independent-preparation','native-interface-checkpoint-review/source-preparation','c4c85ddeae1e79b1dcacdb7c30df39694b3837eaea6b37910eb0abe76e75fa57',21)]
 evidence=[]
 for outname,rel,sha,count in packets:
  p=B/rel;assert ident(p/'freeze.json')['sha256']==sha

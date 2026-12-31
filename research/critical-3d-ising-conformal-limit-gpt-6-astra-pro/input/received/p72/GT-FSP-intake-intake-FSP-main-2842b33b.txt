@@ -793,8 +793,8 @@ and completely read before this file was written:
 
 Fixed versions can be read by replacing the branch in the GitHub paths
 with the listed commit. The immutable source roots are
-[00814c60](https://github.com/ACACIA0047/ising-model/tree/00814c60580fdac332a0b2c98de19b45b03b2a58/research)
-and [8897389c](https://github.com/ACACIA0047/ising-model/tree/8897389c4e1ba1f33a049bcbfcd231d00ff4c590/research).
+[00814c60](https://github.com/TheorySwampland/ising-model/tree/00814c60580fdac332a0b2c98de19b45b03b2a58/research)
+and [8897389c](https://github.com/TheorySwampland/ising-model/tree/8897389c4e1ba1f33a049bcbfcd231d00ff4c590/research).
 Peer batch017 and batch018 reports were also read completely, 119
 and 147 LF respectively, only to verify the adoption boundaries.
 Their PASS labels and their separate review files were not used

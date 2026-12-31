@@ -4,7 +4,7 @@ This is a postfreeze source comparison by /root/two_terminal_review, made during
 
 ## 1. Exact texts and actual current scope
 
-All six following bodies were personally read completely in this review. They are the exact successful full-file returns retained in peer3-post-b37-intake/, requested from ACACIA0047/ising-model at commit 6fc6ef40c15f7d42727a702147d951b6cc83b8a4 under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/. The corresponding review filename is review- followed by the main filename.
+All six following bodies were personally read completely in this review. They are the exact successful full-file returns retained in peer3-post-b37-intake/, requested from TheorySwampland/ising-model at commit 6fc6ef40c15f7d42727a702147d951b6cc83b8a4 under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/. The corresponding review filename is review- followed by the main filename.
 
 | Body | Bytes / LF | SHA256 |
 |---|---:|---|

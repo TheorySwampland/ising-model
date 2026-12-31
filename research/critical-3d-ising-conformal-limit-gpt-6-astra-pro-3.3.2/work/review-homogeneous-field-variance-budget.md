@@ -4,7 +4,7 @@
 
 ## 1. Exact subject, fresh reading and independence
 
-The sole mathematical subject is the actual author-frozen HVB manuscript, proposed path work/homogeneous-field-variance-budget.md, in ACACIA0047/ising-model:
+The sole mathematical subject is the actual author-frozen HVB manuscript, proposed path work/homogeneous-field-variance-budget.md, in TheorySwampland/ising-model:
 
 | Identity field | Exact value |
 |---|---|
@@ -343,7 +343,7 @@ This complete review prefix is frozen in memory with an independent serialized w
 | Canonical manuscript | 80295344bc4374e12394fbf10d6cc5630159e091 | 21726 / 256 | 526592a87d9884c663a258d2a9a0f3d6d42c9b9f133c3f83ae8722749627fef2 |
 | Complete reversible map | bcea843615f10a3b454381592d1f77935f572d35 | 7280 / 87 | f88dd05d12aade59815a423870af93616b2ea76f35e8134e609529f9d4f6ea29 |
 
-All four objects were freshly fetched in full by their exact blobs from ACACIA0047/ising-model on 2026-10-09 11:10:18 UTC. Each entire retrieved body matched its expected bytes, literal LF, Git digest and SHA256; all have zero CR and terminal LF. The fresh raw was compared byte for byte with the complete earlier mathematical subject. The fresh actual prefix was compared byte for byte with the frozen complete review and both retained independent whole-body backups. No report label or source summary replaced an actual body in this binding.
+All four objects were freshly fetched in full by their exact blobs from TheorySwampland/ising-model on 2026-10-09 11:10:18 UTC. Each entire retrieved body matched its expected bytes, literal LF, Git digest and SHA256; all have zero CR and terminal LF. The fresh raw was compared byte for byte with the complete earlier mathematical subject. The fresh actual prefix was compared byte for byte with the frozen complete review and both retained independent whole-body backups. No report label or source summary replaced an actual body in this binding.
 
 I read the entire actual canonical LF1--256 and the entire actual map LF1--87. The full reading and independent map checks were completed at 2026-10-09 11:10:48 UTC. The map contains two complete unique literal from/to pairs. Applying both to the full raw gives the entire actual canonical, and reversing both gives the entire actual raw. The only changed lines are LF3 and LF256. Each retains its complete old text and appends explicit author-freeze history, later object-preservation history or navigation to this review. Every other line is exactly equal. No mathematical, source-attribution or scope correction was requested or inserted.
 

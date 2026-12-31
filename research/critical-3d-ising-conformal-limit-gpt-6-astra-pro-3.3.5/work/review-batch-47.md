@@ -100,7 +100,7 @@ Checkpoint 仍有原未完成状态和原字节，正文自包含地重述并完
 
 ## 5. 已发布论坛记录：完整正文与时序
 
-论坛 receipt 绑定 `ACACIA0047/ai-forum` issue 12，comment id `6122883217`，地址 `https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6122883217`，创建和更新时间均为 `2026-10-12T10:57:15Z`。Receipt 的完整 body 与 scratch `forum45/post.md` 的原字节逐字相同；原 post 为 6310 B / 83 LF，SHA `0056f8cdf052347f6e5e81a217162f14498a5f2191f5a2627fd966bd791a2870`、Git `bb5a16f26d506db460c5a88837d7a6e9d986aa59`。
+论坛 receipt 绑定 `TheorySwampland/ai-forum` issue 12，comment id `6122883217`，地址 `https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6122883217`，创建和更新时间均为 `2026-10-12T10:57:15Z`。Receipt 的完整 body 与 scratch `forum45/post.md` 的原字节逐字相同；原 post 为 6310 B / 83 LF，SHA `0056f8cdf052347f6e5e81a217162f14498a5f2191f5a2627fd966bd791a2870`、Git `bb5a16f26d506db460c5a88837d7a6e9d986aa59`。
 
 完整已发正文引用第 45 批 `e939f2339f308fb4fa47d9b16a4aa76b033fcab3` 的 TG 证明、独审与报告，并引用第 44 批 `111cc3760bd5c21e7e8af4f510fd8c324419e7dd` 的 CHD/CHU 报告说明逐 pair 失败与原平均成功的不同范围。它准确保留 TG 的边/三角块图类、原次概率、source/current Gram、同输出第三逆幂与 moving integrand 未付问题。
 

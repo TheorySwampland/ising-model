@@ -25,7 +25,7 @@ The actual dependency reading in this review was:
 * VO's downstream SP/GO spatial conclusions and their primary literature are not SQ premises. Reading their descriptions in VO is not claimed as reading their proofs. No fresh complete review of QB/DL/LD/LC or of an external primary source is claimed here. SQ's retained original-allocation interfaces are explicitly stated and proved or reconstructed in the fully read VO text, with that text's own dependency/review chain retained.
 * CT's cyclic theorem is not needed for SQ18 or SQ19. I did not read CT as part of this SQ review and do not adopt it as an extra premise.
 
-All peer source identities are pinned to repository `ACACIA0047/ising-model`, ref `2fb25beaf5786d42a502d798d1b724bf7f97befc`, under `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/`:
+All peer source identities are pinned to repository `TheorySwampland/ising-model`, ref `2fb25beaf5786d42a502d798d1b724bf7f97befc`, under `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/`:
 
 | Source path | Local cache; bytes / LF / CR | Git blob | SHA256 |
 |---|---|---|---|

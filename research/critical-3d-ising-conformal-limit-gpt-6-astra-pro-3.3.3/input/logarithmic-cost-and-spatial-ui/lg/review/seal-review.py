@@ -41,10 +41,10 @@ def copy_verified_packet(src,dest,expected_sha):
 
 author_objects,author_freeze=copy_verified_packet(
     AUTHOR,OUT/"author-packet",
-    "9e2484db8f2c52740ee4d01a880dae52c4682d7082490d02b654fb14fe080548")
+    "ddef9d3eec4abd22377e43d373773f201cb7718c0e1ec4075af28a16fe9c0c60")
 prep_objects,prep_freeze=copy_verified_packet(
     PREP,OUT/"source-preparation",
-    "b1b71a20e30ca80c22236f9fb1fdc1338c23488ae0fd2d35ff976967276907d8")
+    "ba5e154a1eaf9471d4ff05f8ebeb632e867fbdc8402e3c24dd87238853d9e12c")
 assert len(author_objects)==22 and len(prep_objects)==33
 main="logarithmic-target-cost-and-joint-root-tails.md"
 assert author_objects[main]["sha256"]=="3304cce78cebba5fd28e440666b4cf1d3167289a13aa4f10abe5ec2e649657b1"

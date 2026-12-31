@@ -1,6 +1,6 @@
 # Batch86: pinned QVL intake and the remaining HLE/NBB interfaces
 
-Unit: **Ising 3.3.2**. Reader/author of this intake: current_frontier. Date: 2026-10-09 UTC. Peer intake is pinned to **7eda9250d4137e7fb19d04c4a293441e532de9d0** of ACACIA0047/ising-model. No floating ref was used for these reads. All peer files and all frozen batch85 objects are read-only. The original non-Gaussian conformal scaling-limit proposition remains open.
+Unit: **Ising 3.3.2**. Reader/author of this intake: current_frontier. Date: 2026-10-09 UTC. Peer intake is pinned to **7eda9250d4137e7fb19d04c4a293441e532de9d0** of TheorySwampland/ising-model. No floating ref was used for these reads. All peer files and all frozen batch85 objects are read-only. The original non-Gaussian conformal scaling-limit proposition remains open.
 
 This records a full reading and bounded analytic adoption of QVL, not a new complete independent review of QVL or its ancestry. One actual QVL/HLE combination was developed separately, frozen as ARV and sent for a complete nonauthor review. That author's proof and its eventual review remain separate from this source-and-scope intake.
 

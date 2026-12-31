@@ -29,7 +29,7 @@
 
 ## 3. 六个固定候选对象与完整读取
 
-仓库：ACACIA0047/ising-model。以下每件均按给定 immutable Git blob 实际 GET，完整正文直接显示并亲读。所有字符串均 CR0、末尾 LF；共414 LF。JSON 两件也实际完整显示并逐行读到，而非只因 parse 成功冒称读完数学正文。
+仓库：TheorySwampland/ising-model。以下每件均按给定 immutable Git blob 实际 GET，完整正文直接显示并亲读。所有字符串均 CR0、末尾 LF；共414 LF。JSON 两件也实际完整显示并逐行读到，而非只因 parse 成功冒称读完数学正文。
 
 | 作者包实际逻辑路径 | 完整 LF | 实际 native Git blob |
 | --- | ---: | --- |

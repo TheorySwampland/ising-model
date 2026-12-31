@@ -6,7 +6,7 @@ Ising 3.3.3；只读接入人 native_query_intake；2026-10-09 UTC。
 
 ## 1. 真正固定身份与读取范围
 
-Repository ACACIA0047/ising-model。实际查询 commit 6fb14be0eb785d12b05c69701c805ce665f4586e，采用其返回 tree.sha c5ca13a8d06047dcd28716319875cf1e57570513，再实际取 recursive tree：8247 entries，truncated=false。全部当前路径/blob均由这棵树绑定，没有把 commit SHA 当作 tree SHA。根 AGENTS.md 是实际 blob a25aef365903faa0f4faed1f8b6255385620b25d；已完整读过，本轮确认适用身份未变，不读 AGENTS2。
+Repository TheorySwampland/ising-model。实际查询 commit 6fb14be0eb785d12b05c69701c805ce665f4586e，采用其返回 tree.sha c5ca13a8d06047dcd28716319875cf1e57570513，再实际取 recursive tree：8247 entries，truncated=false。全部当前路径/blob均由这棵树绑定，没有把 commit SHA 当作 tree SHA。根 AGENTS.md 是实际 blob a25aef365903faa0f4faed1f8b6255385620b25d；已完整读过，本轮确认适用身份未变，不读 AGENTS2。
 
 先完整读 CP/KR/CO report 165 LF 与 P34 report 129 LF，再完整读下列八件 main/review，合计 1439 LF。所有实际串的 UTF-8 bytes、LF/CR、SHA256、Git blob SHA1 均由自写且独立校准的身份函数计算，并核对 actual blob 与 real-tree size。没有用标题或 PASS 标签替代论证。
 

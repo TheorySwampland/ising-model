@@ -6,7 +6,7 @@ Ising **3.3.10**. Screener: `/root/frontier_transfer`. Completed 2026-10-12 UTC.
 
 ## 1. Fixed repository and actual reading
 
-All new peer body reads and file bindings below use repository `ACACIA0047/ising-model`, fixed main **`a0aa3b505377eb4511b69cd1e3c7cd1d4b3928c9`**. Its actual root tree is `162c413fe249f82d983fc3bba6dd660cd21fff52`; research tree is `51d9f4cb99f4d95495924e914fb07918836cbbb6`. The current head message advertises the CMS/QAC/ACM batch; that message was selection metadata, not proof evidence.
+All new peer body reads and file bindings below use repository `TheorySwampland/ising-model`, fixed main **`a0aa3b505377eb4511b69cd1e3c7cd1d4b3928c9`**. Its actual root tree is `162c413fe249f82d983fc3bba6dd660cd21fff52`; research tree is `51d9f4cb99f4d95495924e914fb07918836cbbb6`. The current head message advertises the CMS/QAC/ACM batch; that message was selection metadata, not proof evidence.
 
 The following required bodies were read completely, with the owned unit retaining the original full target:
 

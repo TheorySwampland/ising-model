@@ -294,7 +294,7 @@ The order of limits is: fix R,T,K and each admissible family; take the outer cur
 
 ## 8. Source registry and actual reading scopes
 
-All repository objects in this table are in ACACIA0047/ising-model. P332 means research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/, P333 uses the corresponding 3.3.3 prefix, and P335 uses 3.3.5. The current source comparison is bounded to the listed actual objects; it is not a new all-unit or literature-exhaustiveness audit. The next-batch repository baseline supplied by root is 7ca8a68d738704c3f54ce4b2f7c49c2868aa5200; earlier source-read times remain historical and are not relabeled as reads at that checkpoint.
+All repository objects in this table are in TheorySwampland/ising-model. P332 means research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/, P333 uses the corresponding 3.3.3 prefix, and P335 uses 3.3.5. The current source comparison is bounded to the listed actual objects; it is not a new all-unit or literature-exhaustiveness audit. The next-batch repository baseline supplied by root is 7ca8a68d738704c3f54ce4b2f7c49c2868aa5200; earlier source-read times remain historical and are not relabeled as reads at that checkpoint.
 
 | Source and use | Exact object identity | Actual reading scope for this work |
 |---|---|---|

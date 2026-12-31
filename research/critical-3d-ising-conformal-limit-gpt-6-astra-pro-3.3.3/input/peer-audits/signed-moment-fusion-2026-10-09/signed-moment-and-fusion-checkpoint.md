@@ -58,7 +58,7 @@ The following JSON is metadata and does not embed external paper text. Repositor
 
 ```json
 {
-  "repository": "ACACIA0047/ising-model",
+  "repository": "TheorySwampland/ising-model",
   "fixed_repository_commit": "b6ab67fb90113b0fd78421296ae8f6aec518fed2",
   "fixed_repository_tree": "aff1c9ab5e2994ff033d7aa56a8c41d1bfe979e1",
   "tree_entries": 10066,

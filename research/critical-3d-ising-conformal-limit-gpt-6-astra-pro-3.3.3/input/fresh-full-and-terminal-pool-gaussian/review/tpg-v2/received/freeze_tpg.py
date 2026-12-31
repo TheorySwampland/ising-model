@@ -64,7 +64,7 @@ checked(base / "current-author-ffb/candidate-freeze.json", ffb_manifest_id)
 assert len(ffb_original) == 12
 
 review_specs = [
-    ("SSG", Path("/workspace/scratch/028fc82c1e64/oct11-source-response-route/ssg-review/complete-independent-review.md"), "3b92cd170dcd642d126bf001fb3acae5c2e4d08d86e67019bb0a1c12975c1088", 261),
+    ("SSG", Path("/workspace/scratch/028fc82c1e64/oct11-source-response-route/ssg-review/complete-independent-review.md"), "705119c3f3ff0d21cc17258431dfc0f299895a37995a998461fbf16863efd499", 261),
     ("CMS", Path("/workspace/scratch/028fc82c1e64/oct11-source-response-route/cms-review/complete-independent-review.md"), "56f5cf1684a9a3ab1e0cfc35e7759b2d7086f75e674bac5aae387470b77139ee", 207),
     ("QAC", Path("/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/antic-review/qac-complete-independent-review.md"), "b2a84cf62bb66f10856a4816f9a96a10c13f1c86a40095ee200ae1242a955c15", 225),
 ]

@@ -1,6 +1,6 @@
 # Frozen peer intake for Ising 3.3.2
 
-Read-only repository snapshot: `ACACIA0047/ising-model`, commit `2b63a3ed6ada2947a7ee7d42574695effad34a52`. The three units below have equal evidentiary status. All retrieval used this exact commit, never a floating branch. No peer unit was modified. Root `AGENTS.md` was read completely (blob `a25aef365903faa0f4faed1f8b6255385620b25d`); `AGENTS2.md` was not read.
+Read-only repository snapshot: `TheorySwampland/ising-model`, commit `2b63a3ed6ada2947a7ee7d42574695effad34a52`. The three units below have equal evidentiary status. All retrieval used this exact commit, never a floating branch. No peer unit was modified. Root `AGENTS.md` was read completely (blob `a25aef365903faa0f4faed1f8b6255385620b25d`); `AGENTS2.md` was not read.
 
 This is a bounded mathematical intake. It includes complete reading and algebraic examination of six selected main manuscripts; it is not a new complete independent audit of their ancestors, external primary literature, or existing review packets. Existing PASS labels supply no extra independent vote here.
 

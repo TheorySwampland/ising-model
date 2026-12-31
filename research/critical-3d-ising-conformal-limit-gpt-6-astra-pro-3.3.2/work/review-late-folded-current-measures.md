@@ -1,6 +1,6 @@
 # Independent review of the late folded three-port measures
 
-Research date: 2026-10-06. Reviewer: the amplitude branch of the independent Ising 3.3.2 unit. This is a read-only review of the fixed checkpoint 24a0185f8b342206a27ef52c0f932224f965604f in ACACIA0047/ising-model. No later commit was followed. No current or spin checker, enumeration, sampler, or numerical experiment was run. Metadata hashing was used solely to identify the read text.
+Research date: 2026-10-06. Reviewer: the amplitude branch of the independent Ising 3.3.2 unit. This is a read-only review of the fixed checkpoint 24a0185f8b342206a27ef52c0f932224f965604f in TheorySwampland/ising-model. No later commit was followed. No current or spin checker, enumeration, sampler, or numerical experiment was run. Metadata hashing was used solely to identify the read text.
 
 ## Verdict
 

@@ -4,7 +4,7 @@ Unit **Ising 3.3.7**. This file records completed GitHub-plugin operations after
 
 ## 1. Actual commit, parent and observed clocks
 
-- Published commit: **642607fbbe859fd6a0005ef652a55f56a6e8b486** — https://github.com/ACACIA0047/ising-model/commit/642607fbbe859fd6a0005ef652a55f56a6e8b486
+- Published commit: **642607fbbe859fd6a0005ef652a55f56a6e8b486** — https://github.com/TheorySwampland/ising-model/commit/642607fbbe859fd6a0005ef652a55f56a6e8b486
 - Actual sole parent: **bf5f6372efc682f9750bb1edd30637e33632f56f**.
 - Committer date returned by both branch and Git-commit readback: **2026-10-12T17:31:24Z**, equivalent to Beijing **2026-10-13 01:31:24**.
 - Actual new root tree: **e493d50f302aab30c2b60e0ab76cb0e181608f25**.

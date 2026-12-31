@@ -22,7 +22,7 @@ I previously contributed to the B20 FC grid and am not an independent reviewer o
 
 ## 1. Sources and exact reading boundary
 
-All twelve final source copies were independently checked by SHA-256, byte/LF count and ordinary read-only git hash-object. Every final blob matches the canonical object in the author manifest at commit **7b44c29b46a354d43618455c941938bae1c41501**, ACACIA0047/ising-model. The same objects were independently obtained through the GitHub plugin in this review chain or the immediately preceding DR chain.
+All twelve final source copies were independently checked by SHA-256, byte/LF count and ordinary read-only git hash-object. Every final blob matches the canonical object in the author manifest at commit **7b44c29b46a354d43618455c941938bae1c41501**, TheorySwampland/ising-model. The same objects were independently obtained through the GitHub plugin in this review chain or the immediately preceding DR chain.
 
 | Source | Canonical Git blob | Actual reviewer reading |
 | --- | --- | --- |

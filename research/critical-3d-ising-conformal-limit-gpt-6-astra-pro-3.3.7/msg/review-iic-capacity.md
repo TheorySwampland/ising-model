@@ -38,7 +38,7 @@ The review gives complete reconstructions of these linked statements.
 
 The principal immutable pin is
 9f7235e8a95a757cba67f6eb201b43ddcd9e910a
-in ACACIA0047/ising-model. The root paths for this table are:
+in TheorySwampland/ising-model. The root paths for this table are:
 
 - AR and AR review: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/.
 - FE, FE review, CT and GW: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/averaged-current-and-iic/ar/author/sources/.

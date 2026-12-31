@@ -6,7 +6,7 @@ Reviewer: frontier_intake, Ising 3.3.2. Author of TO: this unit's occupied-proof
 
 ## 1. Exact author identity, actual reading, and review scope
 
-The reviewed title is "A two-coordinate actual-output deletion bound". I actually fetched the entire immutable blob from ACACIA0047/ising-model and read all lines 1--100 and 101--187. Its identity, independently recomputed from the full UTF-8 string, is:
+The reviewed title is "A two-coordinate actual-output deletion bound". I actually fetched the entire immutable blob from TheorySwampland/ising-model and read all lines 1--100 and 101--187. Its identity, independently recomputed from the full UTF-8 string, is:
 
 | Item | Exact value |
 | --- | --- |
@@ -151,7 +151,7 @@ The following were actual texts used in this review. Full reading and identity-o
 
 | Input | Exact identity and path | Actual reading in this task |
 | --- | --- | --- |
-| TO raw author | ACACIA0047/ising-model blob 397b8a4ba3694922fb030d7886c7101b53e56737; 15184 B /187 LF; SHA-256 41ab9e4a8d1f247e8262533727dfb615385e271876673696e5b7cc5fa52321e3 | Fresh complete lines 1--100 and 101--187; every display TO1--14 and all prose. No canonical map supplied. |
+| TO raw author | TheorySwampland/ising-model blob 397b8a4ba3694922fb030d7886c7101b53e56737; 15184 B /187 LF; SHA-256 41ab9e4a8d1f247e8262533727dfb615385e271876673696e5b7cc5fa52321e3 | Fresh complete lines 1--100 and 101--187; every display TO1--14 and all prose. No canonical map supplied. |
 | PG published canonical | own work/pointwise-field-covariance-obstruction.md at d54f83ead008ad463246fe6610b0905291a4c153; blob 19c8ca734e6e91e2f09c073911298c6a51a9c3f3; 11309 B /129 LF; SHA-256 bd34edcc5f36b7e1bfd03eb557f35ce6c4531e0a049bf3cf5a2f51bbe2550beb | Fresh complete 1--129 in the assigned preparatory read, actual path fetch and whole-string identity verified at 2026-10-08 13:21:59 UTC; retained for this TO review. I am PG's author. |
 | NW main | research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/native-witness-response.md; blob 97a40fe3eafd90e7bdf95ca4692b9f19eacfc132; 21437 B /388 LF; SHA-256 70db3638d6a06e1d295a67361f0f2c91f6188d0be76ea154b1253d7961681ee3 | Fresh actual blob fetch and full-string identity; mathematical reading 1--120 and 167--374, with 215--225 read twice in overlapping outputs. Remaining lines were not freshly read. Source path/pin 25df46635032d00e6cc751fdb62e60e063d8937d is retained from the previously exact-bound ledger. |
 

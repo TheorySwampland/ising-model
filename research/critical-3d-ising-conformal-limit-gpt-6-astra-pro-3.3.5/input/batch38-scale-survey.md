@@ -1,8 +1,8 @@
 # Read-only survey: Ising 3.3.6–3.3.9
 
-Snapshot: ACACIA0047/ising-model main 66db65ab170ca7b90a0975f4200100c215edb10d.
+Snapshot: TheorySwampland/ising-model main 66db65ab170ca7b90a0975f4200100c215edb10d.
 Task: root is continuing Ising 3.3.5. This survey changes no repository file.
-All URL below have base https://github.com/ACACIA0047/ising-model/blob/66db65ab170ca7b90a0975f4200100c215edb10d/.
+All URL below have base https://github.com/TheorySwampland/ising-model/blob/66db65ab170ca7b90a0975f4200100c215edb10d/.
 
 ## Original target
 

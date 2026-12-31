@@ -288,7 +288,7 @@ CR was independently reviewed in a separate complete report and has a different 
 
 ## 11. Direct source identities and exact reading boundaries
 
-All five repository objects below were freshly fetched through the GitHub connector at the stated immutable commit and saved as exact bytes in this review's `source-snapshots/`. Their complete bodies were actually read with untruncated output, and each displayed Git blob and SHA-256 was independently recomputed from the saved bytes. No extra trailing LF was added. The repository is `ACACIA0047/ising-model`; the common unit prefix is `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/`.
+All five repository objects below were freshly fetched through the GitHub connector at the stated immutable commit and saved as exact bytes in this review's `source-snapshots/`. Their complete bodies were actually read with untruncated output, and each displayed Git blob and SHA-256 was independently recomputed from the saved bytes. No extra trailing LF was added. The repository is `TheorySwampland/ising-model`; the common unit prefix is `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/`.
 
 | Source and path below the unit prefix | Commit | Bytes / LF | Git blob | SHA-256 | Exact review snapshot |
 | --- | --- | --- | --- | --- | --- |

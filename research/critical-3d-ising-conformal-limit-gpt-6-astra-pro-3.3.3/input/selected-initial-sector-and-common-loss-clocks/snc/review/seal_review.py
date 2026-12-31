@@ -17,9 +17,9 @@ def verify(root,sha,dest):
   if not target.exists():shutil.copyfile(source,target)
   assert source.read_bytes()==target.read_bytes()
  return {'original':str(root),'copy':dest,'packet_count':len(expected),'bound_count':len(obs),'freeze':ident(f.read_bytes()),'all_equal':True}
-v1=verify(B/'selected-scale-native-capture-frontier','96f40bc0b7c2a162d3fa4802e575c2b62689a5a232ced7aa43a61f27c9d6248a','author-packet')
+v1=verify(B/'selected-scale-native-capture-frontier','a216a758f5250639e58812ac8ccba51452b987272ba9f5e56cd0e0e7446c60a3','author-packet')
 v2=verify(B/'selected-scale-native-capture-frontier-v2','ee8e539c5fe6d38a682e25f0b55087bc699843f08d269cdc90ea64bcfea7196c','author-v2-packet')
-prep=verify(B/'selected-scale-native-capture-review/source-preparation','804e6aaa5213a82c70a62d6bc27f5213ac563b1647b4eaabac25e7b458343354','independent-source-preparation')
+prep=verify(B/'selected-scale-native-capture-review/source-preparation','b1d674e2f961cdd9bd39a86cf9e6df5f1d6d1d91b30f5096742f88b00def20fd','independent-source-preparation')
 old=(D/'author-packet/selected-initial-excess-and-original-late-cost.md').read_bytes()
 new=(D/'author-v2-packet/selected-initial-excess-and-original-late-cost.md').read_bytes()
 c=json.loads((D/'author-v2-packet/correction.json').read_text()); mapped=old

@@ -44,7 +44,7 @@ QEC's complete all-real finite-L2 theorem, cutoff, finite-origin attachment fee,
 
 ## 3. Fixed-commit acquisition and actual response field scope
 
-Repository: **ACACIA0047/ising-model**. All selected requests used repository_full_name, an exact path, an immutable ref and encoding=utf-8, with no excerpt start/end. For LQE and QEC the path prefix is `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/`. For CMU it is `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/`.
+Repository: **TheorySwampland/ising-model**. All selected requests used repository_full_name, an exact path, an immutable ref and encoding=utf-8, with no excerpt start/end. For LQE and QEC the path prefix is `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/`. For CMU it is `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/`.
 
 | Source pair | Commit | Main filename | Full paired review filename | Current reviewer acquisition role |
 | --- | --- | --- | --- | --- |

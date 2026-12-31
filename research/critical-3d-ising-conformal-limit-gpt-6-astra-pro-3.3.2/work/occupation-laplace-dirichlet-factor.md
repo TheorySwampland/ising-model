@@ -345,7 +345,7 @@ For the original research target, the new conclusion is therefore a necessary co
 
 ## 10. Sources, actual read scope and authorship ledger
 
-The repository is ACACIA0047/ising-model. P332 denotes research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/. The following are actual complete immutable bodies already fetched and hash-verified by this writer. A proposed or later canonical path is not substituted for an actual identity.
+The repository is TheorySwampland/ising-model. P332 denotes research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/. The following are actual complete immutable bodies already fetched and hash-verified by this writer. A proposed or later canonical path is not substituted for an actual identity.
 
 | Source | Actual blob | UTF-8 B / literal LF | SHA-256 |
 |---|---|---:|---|

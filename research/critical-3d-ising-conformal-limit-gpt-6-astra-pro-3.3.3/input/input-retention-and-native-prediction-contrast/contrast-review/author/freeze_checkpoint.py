@@ -25,7 +25,7 @@ def frozen_entry(folder, name):
     return got
 
 prep = DEST / 'source-preparation'
-assert ident(prep / 'freeze.json')['sha256'] == '9f03428e749c6dc7ecc23f4cf81bde06aa80a7c5ccbc5d525e6d2c69ad28e47c'
+assert ident(prep / 'freeze.json')['sha256'] == '67f5883afd1e42ebd70bbf4fdc1401e758770beff14d9412c1f1eb23db879677'
 for item in json.loads((prep / 'freeze.json').read_text())['objects']:
     got = ident(prep / item['path'])
     for key in ('bytes', 'sha256', 'git_blob'):

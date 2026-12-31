@@ -1,7 +1,7 @@
 # 原保留态上的真实循环输运、标量接触量与分离剪切响应
 
 日期：2026-10-09 UTC。Ising 3.3.10，第六批。作者：/root/retained_transport。
-研究基线：[b30254c](https://github.com/ACACIA0047/ising-model/commit/b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9)。
+研究基线：[b30254c](https://github.com/TheorySwampland/ising-model/commit/b30254c00b4bf9e5e6e52951ba0e11b69f0fa8d9)。
 状态：RT1–RT32 已由不同作者 /root/spectral_boundary [独立复核通过](review-retained-transport-response.md)，含 RT12、RT15 的 rough odd-mask 来源澄清；无未修数学问题。RW30 的统一非零应力幅度及消失仍未证明。
 
 本稿继续 [retained-ward-response.md](retained-ward-response.md) 的准确原保留态问题。新增的实际估计有三部分：

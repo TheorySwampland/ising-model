@@ -90,7 +90,7 @@ for source_id, relative, expected, authority, ref, repo_path, requirement, role 
         raise SystemExit("SG review blob mismatch")
     item = {"id": source_id, **item}
     item["locator"] = {
-        "repository_full_name": "ACACIA0047/ising-model",
+        "repository_full_name": "TheorySwampland/ising-model",
         "fixed_ref": ref,
         "repository_path": repo_path,
         "git_blob": item["git_blob"],

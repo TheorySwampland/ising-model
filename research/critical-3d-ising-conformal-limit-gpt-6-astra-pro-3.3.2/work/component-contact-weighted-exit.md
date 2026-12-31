@@ -394,7 +394,7 @@ For any one fixed c>=16, taking T=cR gives t=floor(cR) tending to infinity as al
 
 ## 10. Exact sources, read scopes and attribution
 
-All repository objects below belong to ACACIA0047/ising-model. P332 means research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/, and P333/P335 use the corresponding 3.3.3/3.3.5 suffix. The common earlier source checkpoint is 7ca8a68d738704c3f54ce4b2f7c49c2868aa5200; the later OCB objects are identified individually. During this draft the coordinator reported remote main 3b77c01f76f59d54b5ea3932f0d2ea1922fd0eaf, followed by actual publication of the unchanged OCB objects and handoff 7cd7f66e7a1cc5074b938568f4352ab5e22bbb49. These are publication-history reports, not new source reads or new premises. The full exact OCB reads below preceded that publication; earlier source-read chronology is retained.
+All repository objects below belong to TheorySwampland/ising-model. P332 means research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/, and P333/P335 use the corresponding 3.3.3/3.3.5 suffix. The common earlier source checkpoint is 7ca8a68d738704c3f54ce4b2f7c49c2868aa5200; the later OCB objects are identified individually. During this draft the coordinator reported remote main 3b77c01f76f59d54b5ea3932f0d2ea1922fd0eaf, followed by actual publication of the unchanged OCB objects and handoff 7cd7f66e7a1cc5074b938568f4352ab5e22bbb49. These are publication-history reports, not new source reads or new premises. The full exact OCB reads below preceded that publication; earlier source-read chronology is retained.
 
 | Source and role | Exact actual object | This author's actual reading scope |
 |---|---|---|

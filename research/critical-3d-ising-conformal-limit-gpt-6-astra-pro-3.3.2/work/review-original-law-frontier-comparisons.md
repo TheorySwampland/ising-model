@@ -12,7 +12,7 @@ I fetched and read the entire actual report, including all 238 literal-LF lines,
 | --- | --- | --- | --- |
 | "Bounded frontier intake: original residual ports, annealed vacancies, and actual current deletion responses" | 3a7ec2ce38dccc4c485679a4872fad5778b1d4e8 | 33662 /238 | 7e08766f69bf085ab34c3207cb6ec3cededa08e9cf2dcb9e1e50b7024f4f90ba |
 
-The exact complete string was fetched from ACACIA0047/ising-model and its byte count, LF count, SHA-256 and local Git identity matched the actual object. That identity is a binding, not evidence that a formula is true. The report is an actual immutable object at review time; its own memory-only wording records its earlier author freeze and should not be read as a present claim that no such object exists. This review does not itself verify any later publication path or ref.
+The exact complete string was fetched from TheorySwampland/ising-model and its byte count, LF count, SHA-256 and local Git identity matched the actual object. That identity is a binding, not evidence that a formula is true. The report is an actual immutable object at review time; its own memory-only wording records its earlier author freeze and should not be read as a present claim that no such object exists. This review does not itself verify any later publication path or ref.
 
 For the mathematical work I freshly read all five principal peer mains: AV 286 lines, GP 369, RC331 396, NW 388 and NL 180. I additionally fetched NS at GP/RC's declared source checkpoint and read all 266 lines, including the original two-color stopping law and the fixed-source passage. I read TE only at lines 1--111 and 354--377 to identify its Z/J3 definitions and the separation from a conditional continuum statement. I did not independently re-audit the omitted TE body or its quantitative comparison theorem. These reviewer scopes are wider in some main-source ranges and narrower in peer-review/ancestry ranges than the intake author's scopes; neither list is silently substituted for the other.
 
@@ -150,7 +150,7 @@ The report's final research directions are accurately conditional. RC331 preserv
 
 ## 11. Exact source bindings and my reading limits
 
-The five peer main objects below were fetched by actual immutable Git ID from ACACIA0047/ising-model. Their entire text was freshly read during this review. Their identities agree with the intake source table; I did not infer fresh proof reading merely from hashing them.
+The five peer main objects below were fetched by actual immutable Git ID from TheorySwampland/ising-model. Their entire text was freshly read during this review. Their identities agree with the intake source table; I did not infer fresh proof reading merely from hashing them.
 
 | Source | Actual Git blob | Bytes / LF | SHA-256 | My fresh reading |
 | --- | --- | --- | --- | --- |

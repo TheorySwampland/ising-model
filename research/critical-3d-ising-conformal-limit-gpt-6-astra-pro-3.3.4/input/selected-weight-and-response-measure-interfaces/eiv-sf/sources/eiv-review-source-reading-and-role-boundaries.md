@@ -8,7 +8,7 @@ My old-source preparation was frozen at 2026-10-12T07:31:42.377692+00:00, SHA256
 
 The new review directory was checked absent and opened at 07:37:18.805722+00:00. At that opening no EIV main or formula had been read. I knew the broad even-overlap/colored-variance/source-moment theme and the exact pure old locators; this was not theme-blind preparation. I had read no EIV or WPV main in the preparation. No old frozen record was rewritten to describe later contacts.
 
-The direct source cutoff remains ACACIA0047/ising-model at 10ca00b79a25321da9d5e850f9a72963e11e7dde. I did not use a moving main or the old local checkpoint as a replacement for the pinned sources. The 18 EIV source copies were independently compared with my own frozen preparation copies and exact canonical identities. All 18 matched. The twelve author saved-GET bodies also matched their returned blobs and fixed repository paths; the six older author-copy relationships matched separately. These checks are not twelve new GETs by this reviewer.
+The direct source cutoff remains TheorySwampland/ising-model at 10ca00b79a25321da9d5e850f9a72963e11e7dde. I did not use a moving main or the old local checkpoint as a replacement for the pinned sources. The 18 EIV source copies were independently compared with my own frozen preparation copies and exact canonical identities. All 18 matched. The twelve author saved-GET bodies also matched their returned blobs and fixed repository paths; the six older author-copy relationships matched separately. These checks are not twelve new GETs by this reviewer.
 
 ## 2. Exact source-pair reading domains
 

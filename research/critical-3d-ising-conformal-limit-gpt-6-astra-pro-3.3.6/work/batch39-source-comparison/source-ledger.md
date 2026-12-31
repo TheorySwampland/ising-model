@@ -4,7 +4,7 @@ Actor: /root/conformal_os_bridge, PE and PB writing author; earlier OSF/OWC whol
 
 ## 1. Immutable version and preserved objects
 
-Repository ACACIA0047/ising-model; supplied full pin **6fc6ef40c15f7d42727a702147d951b6cc83b8a4**. The supplied unit tree is fa61ea95ed2e0dac16449b4b0b50485c2a721aeb and work tree 75cf8d7af60df4f9a15863a330ae0dfc7d9d33c9. These are routing metadata, not a new branch GET by me. Root's retained packet is /workspace/scratch/99a2c69f634e/peer3-post-b37-intake/, consisting of routing.json, six whole text bodies, and six request/response containers. I wrote none of those thirteen files.
+Repository TheorySwampland/ising-model; supplied full pin **6fc6ef40c15f7d42727a702147d951b6cc83b8a4**. The supplied unit tree is fa61ea95ed2e0dac16449b4b0b50485c2a721aeb and work tree 75cf8d7af60df4f9a15863a330ae0dfc7d9d33c9. These are routing metadata, not a new branch GET by me. Root's retained packet is /workspace/scratch/99a2c69f634e/peer3-post-b37-intake/, consisting of routing.json, six whole text bodies, and six request/response containers. I wrote none of those thirteen files.
 
 All canonical source paths below lie under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/. Each table link names the complete immutable source; its review is a distinct complete source. Every body has CR0 and a terminal LF.
 

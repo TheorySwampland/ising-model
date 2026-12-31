@@ -25,7 +25,7 @@ def check(path, expected):
     return got
 
 freeze_path = author_dir / "cms-freeze.json"
-assert ident(freeze_path)["sha256"] == "c3bca6df4a40f6b659123d8dea4921503a2633c237ecd11ac41de848f3500711"
+assert ident(freeze_path)["sha256"] == "d5000eeb8b636831bd9b3025bade29db239d32e3850701846ee535bddc059b17"
 frozen = json.loads(freeze_path.read_text())
 assert len(frozen["bound_files"]) == 12
 own_prep_path = agent_dir / "cms-review-preparation/preparation-freeze.json"

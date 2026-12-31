@@ -7,7 +7,7 @@ Requester and manuscript author: `/root/selected_spin_route`, Ising 3.3.3, 2026-
 - Main: `selected-physical-spins-and-gaussian-observations.md`.
 - Identity: 38355 UTF-8 bytes, 421 LF, SHA256 `0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a`, Git blob `b2be1b6e26c1d06df062bf8b198a75efac35821f`.
 - Review scope: all 421 LF, all SSG1–SSG33, every unnumbered proof, all assumptions, attributions and every critical/source/observation/scale passage. This is not a request to review only the newly added Gaussian section, the summary or a diff.
-- Old-source preparation: `preparation-freeze.json`, SHA256 `5d97b7bb72a6f7d739c57ed82dd6a694e37040b1abd37eb71e6e2b7668026630`; fixed repository `ACACIA0047/ising-model`, ref `10ca00b79a25321da9d5e850f9a72963e11e7dde`.
+- Old-source preparation: `preparation-freeze.json`, SHA256 `5d97b7bb72a6f7d739c57ed82dd6a694e37040b1abd37eb71e6e2b7668026630`; fixed repository `TheorySwampland/ising-model`, ref `10ca00b79a25321da9d5e850f9a72963e11e7dde`.
 - Later sources and old SCL disclosure: `post-preparation-source-disclosure.md` and the exact supplemental source manifest. Old SCL's main/review body is missing and its exact blob GET returned 404. Only the disclosed summary was read. Its prior formulas are credited, not inherited as a reviewed theorem or new discovery.
 - Contribution/execution record: `contribution-and-execution-ledger.md`. The initial 319-LF unfrozen historical draft is not the review target. The completed candidate freeze binds the current body and this request.
 

@@ -18,7 +18,7 @@ The earlier all-unit audit, the earlier independent MSB source preparation, and 
 
 The fixed repository source chain is:
 
-- Repository: `ACACIA0047/ising-model`.
+- Repository: `TheorySwampland/ising-model`.
 - Commit: `10ca00b79a25321da9d5e850f9a72963e11e7dde`.
 - Commit tree: `dce9b31c7e52c37200c94aae4aab04c14392272c`.
 - Research tree: `9c262d70b2eca293f485fe300b065ab24d3215f1`.

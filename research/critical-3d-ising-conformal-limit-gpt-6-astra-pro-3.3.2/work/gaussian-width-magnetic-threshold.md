@@ -323,7 +323,7 @@ Gaussian Poisson summation gives \(W_R\sim(2\pi)^{3/2}R^3\), \(S_R\sim\pi^{3/2}R
 
 The principal inherited finite inputs are MR's arbitrary-positive-real-source Lee–Yang product and its response estimate, LC's normalization and Jensen sharpening, and the standard finite GHS statement. Their use is separated from the new mixed-width transfer, the fourth-cumulant Hölder step, and the explicit original-response threshold.
 
-All repository objects below were fetched from ACACIA0047/ising-model and their complete bodies were hashed. The indicated read scopes are actual semantic reads; they are not independent review votes for this manuscript. P336 and P339 mean the equal-status units Ising 3.3.6 and Ising 3.3.9.
+All repository objects below were fetched from TheorySwampland/ising-model and their complete bodies were hashed. The indicated read scopes are actual semantic reads; they are not independent review votes for this manuscript. P336 and P339 mean the equal-status units Ising 3.3.6 and Ising 3.3.9.
 
 | Source object | Actual Git blob | Complete body identity and actual read scope |
 | --- | --- | --- |

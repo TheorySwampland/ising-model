@@ -12,7 +12,7 @@ This theorem is a useful correction to a source-averaging diagnosis: an unbounde
 
 ## 2. Exact source and byte record
 
-Repository: ACACIA0047/ising-model.
+Repository: TheorySwampland/ising-model.
 
 Pinned concurrent commit: a2348651e1403e2863734533c96b49d9e2af8236.
 
@@ -24,7 +24,7 @@ research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/common-source-fo
 
 Main source URL:
 
-https://github.com/ACACIA0047/ising-model/blob/a2348651e1403e2863734533c96b49d9e2af8236/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/common-source-forest-comparison.md
+https://github.com/TheorySwampland/ising-model/blob/a2348651e1403e2863734533c96b49d9e2af8236/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/common-source-forest-comparison.md
 
 Main source exact record:
 
@@ -39,7 +39,7 @@ research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-common-so
 
 Self-review source URL:
 
-https://github.com/ACACIA0047/ising-model/blob/a2348651e1403e2863734533c96b49d9e2af8236/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-common-source-forest-comparison.md
+https://github.com/TheorySwampland/ising-model/blob/a2348651e1403e2863734533c96b49d9e2af8236/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/review-common-source-forest-comparison.md
 
 Self-review exact record:
 

@@ -155,7 +155,7 @@ names. Their proof texts were not newly read or used for this branch.
 
 ## 5. Immutable peer source and complete review
 
-Repository ACACIA0047/ising-model, fixed ref
+Repository TheorySwampland/ising-model, fixed ref
 3f4424e14234e47fa5fc8c49252d5959a7e515cd. All peer files were read-only.
 Raw plugin responses, including the exact returned strings, are in
 /workspace/scratch/041f27e80169/peer-source/scale11-source-intake.json:

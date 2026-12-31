@@ -8,7 +8,7 @@ OUT = BASE / 'core-kl-payment-review'
 AUTHOR = BASE / 'core-kl-payment-followup'
 PREP = OUT / 'source-preparation'
 FREEZE_SHA = '22d3ca8a08173a6d14eab28dd8eeee4570db8e4f9ea7a4bf6390ce2d9230c576'
-PREP_SHA = '342a50a9d9bc4fcd122f763da5e293c20a8edbedbb14f425cec1afbf9f598dec'
+PREP_SHA = '54801eb54f2dc638339ce714ca8536cf5a5e8a589799305349756e4ce554d8c2'
 
 def ident(path):
     b = path.read_bytes()

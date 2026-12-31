@@ -5,7 +5,7 @@ Unit **Ising 3.3.7**. This is an actual receipt for the completed sparse-plane-i
 ## Published commit and actual parent
 
 - Published commit: **0264c38e7e5305df813ed61a9260a68ca1680189**.
-- URL: https://github.com/ACACIA0047/ising-model/commit/0264c38e7e5305df813ed61a9260a68ca1680189
+- URL: https://github.com/TheorySwampland/ising-model/commit/0264c38e7e5305df813ed61a9260a68ca1680189
 - Actual GitHub commit time: **2026-10-12T23:28:04Z**.
 - Sole actual parent: **883f6137339acd35acd89308c608d950ccf146df**, **2026-10-12T23:26:55Z**, title “Ising 3.3.10 batch 40: partial parity saturation with explicit coefficient-tail budget”.
 - Parent root: **dd37e5efff1319ecb55dfce7f87b7d11b0afa18e**; parent research tree: **6514eb37f1886cb6c36cd7eb6f48280360b096bf**.

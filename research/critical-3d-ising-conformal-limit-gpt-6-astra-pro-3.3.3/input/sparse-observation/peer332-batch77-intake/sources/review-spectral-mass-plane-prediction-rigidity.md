@@ -6,7 +6,7 @@ Research date: 2026-10-08 UTC. Reviewer: /root/batch71_recovery/hpc_author_sanit
 
 **Verdict: PASS for the stated theorem and scope; zero necessary mathematical or source-scope corrections.** The manuscript proves its spectral mass-variance evaluation and one-mass rigidity using its explicitly named actual spectral and microscopic inputs. It does not prove that an original Ising kernel has more than one spectral mass. It correctly keeps the non-Gaussian scaling-limit and nonlinear boundary-continuity tasks open.
 
-The exact reviewed author raw is ACACIA0047/ising-model Git blob **50635b7deca5d53ea8c90cd2aab58994702fc2c4**, **22,757 UTF-8 bytes /293 literal LF**, SHA-256 **e9d07025f01232c777a85fd6b5af431e8a36f82676d12c2c65787fee16e1c239**. The author freeze recorded in its body is 2026-10-08 21:25:50 UTC. The author separately reported unique preservation at 21:26:02 and whole actual readback at 21:26:03; I do not turn those reports into my own witnessed events.
+The exact reviewed author raw is TheorySwampland/ising-model Git blob **50635b7deca5d53ea8c90cd2aab58994702fc2c4**, **22,757 UTF-8 bytes /293 literal LF**, SHA-256 **e9d07025f01232c777a85fd6b5af431e8a36f82676d12c2c65787fee16e1c239**. The author freeze recorded in its body is 2026-10-08 21:25:50 UTC. The author separately reported unique preservation at 21:26:02 and whole actual readback at 21:26:03; I do not turn those reports into my own witnessed events.
 
 I independently fetched this existing immutable blob after my 21:26:32 clock read and before 21:27:14, read the entire actual returned body, and independently recomputed its bytes, LF, SHA-256 and Git blob digest. All matched. I read all 21 complete displays SMR1–SMR21, their connecting and unnumbered proofs, theorem statements, original-model interface, source ledger and limitation paragraphs. The digest calculation was an identity check, not a substitute for this mathematical reading. One first read-only digest command had a Python punctuation error; its corrected read-only calculation succeeded. Neither command wrote a file or object.
 
@@ -16,7 +16,7 @@ No conclusion here presumes that a pending TDC/HPS review has since succeeded. I
 
 ## 2. Actual source bodies and precise reading scope
 
-All repository reads were of existing immutable blobs in ACACIA0047/ising-model. I independently checked the following complete returned bodies' byte/LF counts and SHA-256/Git digests against their stated identities; the semantic read scopes are separately specified.
+All repository reads were of existing immutable blobs in TheorySwampland/ising-model. I independently checked the following complete returned bodies' byte/LF counts and SHA-256/Git digests against their stated identities; the semantic read scopes are separately specified.
 
 | Dependency | Actual identity and semantic read scope in this review |
 | --- | --- |
@@ -115,7 +115,7 @@ This is the final preservation/binding appendix of the same complete independent
 
 ### 12.1 Four independently fetched actual objects
 
-I freshly fetched all four existing immutable objects below directly from ACACIA0047/ising-model during 2026-10-08 21:43:07–21:43:08 UTC. I independently recomputed each entire returned UTF-8 body's bytes, literal LF, SHA-256 and Git blob hash. The values match the requested targets and the actual map. These are full-body identity checks, with the semantic reading scope stated separately below.
+I freshly fetched all four existing immutable objects below directly from TheorySwampland/ising-model during 2026-10-08 21:43:07–21:43:08 UTC. I independently recomputed each entire returned UTF-8 body's bytes, literal LF, SHA-256 and Git blob hash. The values match the requested targets and the actual map. These are full-body identity checks, with the semantic reading scope stated separately below.
 
 | Actual object | Git blob | UTF-8 bytes / literal LF | SHA-256 |
 | --- | --- | --- | --- |

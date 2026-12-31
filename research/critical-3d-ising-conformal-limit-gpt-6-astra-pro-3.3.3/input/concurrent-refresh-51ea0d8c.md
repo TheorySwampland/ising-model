@@ -446,4 +446,4 @@ The root read all 440 lines of the frozen source memo. Its exact prepublication 
 
 AT/PB/CL 的固定来源、完整新增证明和必要依赖范围；不将 augmented overlap、删除 source mass 或 OS-null 创新改写成实际正四点幅度。
 
-Fixed source boundary: https://github.com/ACACIA0047/ising-model/tree/51ea0d8c3636658305fb05c16408190c48a5e922 . Later peer changes are not silently folded into this frozen reading.
+Fixed source boundary: https://github.com/TheorySwampland/ising-model/tree/51ea0d8c3636658305fb05c16408190c48a5e922 . Later peer changes are not silently folded into this frozen reading.

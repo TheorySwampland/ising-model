@@ -1,8 +1,8 @@
 # Pinned geometric-unit survey
 
-Snapshot: `66db65ab170ca7b90a0975f4200100c215edb10d`, repository `ACACIA0047/ising-model`. All repository access was read-only through GitHub `fetch_file`/`fetch` on that exact commit. Only `/workspace/scratch/d781838df207/survey_geometric/` was written. AGENTS.md read; AGENTS2.md not read. This is a scoped mathematical survey, not certification of the entire inherited proof graph.
+Snapshot: `66db65ab170ca7b90a0975f4200100c215edb10d`, repository `TheorySwampland/ising-model`. All repository access was read-only through GitHub `fetch_file`/`fetch` on that exact commit. Only `/workspace/scratch/d781838df207/survey_geometric/` was written. AGENTS.md read; AGENTS2.md not read. This is a scoped mathematical survey, not certification of the entire inherited proof graph.
 
-Every path below is relative to `research/`, unless stated otherwise. An exact source URL is `https://github.com/ACACIA0047/ising-model/blob/66db65ab170ca7b90a0975f4200100c215edb10d/research/` followed by the displayed path. `manifest.json` supplies all retrieved blobs. The actual fetched texts are cached in corresponding local subdirectories.
+Every path below is relative to `research/`, unless stated otherwise. An exact source URL is `https://github.com/TheorySwampland/ising-model/blob/66db65ab170ca7b90a0975f4200100c215edb10d/research/` followed by the displayed path. `manifest.json` supplies all retrieved blobs. The actual fetched texts are cached in corresponding local subdirectories.
 
 ## Original target
 

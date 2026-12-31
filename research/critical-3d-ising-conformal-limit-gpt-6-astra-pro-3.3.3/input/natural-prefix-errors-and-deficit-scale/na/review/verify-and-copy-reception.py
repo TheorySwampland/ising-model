@@ -7,8 +7,8 @@ def ident(b):
 def enc(x):return (json.dumps(x,ensure_ascii=False,indent=2)+'\n').encode()
 assert not (D/'reception-verification.json').exists()
 specs=[
- ('author','natural-prefix-approximation-followup',32,'f11bf40f136d7a7ca12321729cafaf3ee12aa4c62b380ed9a7ebd674d06a5b1c'),
- ('independent-preparation','natural-prefix-approximation-review/source-preparation',23,'0cee36aa46178a1000e1c2ac76f3fff38096cd307231c2d28f7d7f68dd5f0668')]
+ ('author','natural-prefix-approximation-followup',32,'bda8501467bb7112be57c5158353439fa220d6be3009ae7cf71ef5339afa05dd'),
+ ('independent-preparation','natural-prefix-approximation-review/source-preparation',23,'38f610be819016e684f9a462d260c59b0e8d0a9fec0c16e5d8c4b6bc397632e4')]
 copies=[];packets=[]
 for label,src,n,sha in specs:
  S=R/src;fb=(S/'freeze.json').read_bytes();assert ident(fb)['sha256']==sha

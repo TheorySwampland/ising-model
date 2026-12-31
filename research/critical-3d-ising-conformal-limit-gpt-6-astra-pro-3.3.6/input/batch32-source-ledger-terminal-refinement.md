@@ -14,7 +14,7 @@ The new finite result is the designated-terminal-versus-every-pair covariance si
 
 ## 2. Fixed canonical sources and retained exact bodies
 
-All six source bodies were fetched read-only through the GitHub plugin from repository **ACACIA0047/ising-model**, under the prefix
+All six source bodies were fetched read-only through the GitHub plugin from repository **TheorySwampland/ising-model**, under the prefix
 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/.
 
 The B31 sources use the immutable commit **6e8d611d948f763d39df4cc336813ea020f6e668**. The B30 sources use the immutable commit **9d1170af23bfab7dde9eedc45d29d91cbf337d49**. No mutable branch or status-page excerpt replaces any main or review. The source headers retain their original pre-review wording; paired complete review bodies are separate objects.

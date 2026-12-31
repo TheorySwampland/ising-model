@@ -15,7 +15,7 @@ this continuation does not relabel that earlier work as a fresh review.
 The following current files were fetched at the pinned snapshot and
 read in full unless the table says otherwise. Every path below has the
 fixed prefix
-https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/ .
+https://github.com/TheorySwampland/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/ .
 
 | Unit | Read paths and range |
 | --- | --- |

@@ -4,7 +4,7 @@ Unit Ising 3.3.2. Reviewer: /root/batch85_global_frontier. Subject authors: /roo
 
 ## 1. Exact subject, independence and scope of this review
 
-The subject is the actual immutable raw in ACACIA0047/ising-model, Git blob 2b9874656a47dbb2b019c66b3ca64013b78fd7fb, 39,314 UTF-8 bytes /457 literal LF /0 CR, SHA256 ea69d0cc75e8986e24036bc99c734796285342075a1657f276f7a65bd4bb39ea, with one terminal LF. It contains exactly 30 display blocks, RW1–RW20 and BCT1–BCT10. I freshly fetched the whole actual object at 2026-10-09 13:42:21 UTC, matched all these identities, retained independent complete backups, and completed the first whole LF1–457 reading at 13:43:01. The subsequent source reads and independent reconstruction cover every display and all intervening definitions, proofs, limit arguments, examples, source statements and author-history paragraphs.
+The subject is the actual immutable raw in TheorySwampland/ising-model, Git blob 2b9874656a47dbb2b019c66b3ca64013b78fd7fb, 39,314 UTF-8 bytes /457 literal LF /0 CR, SHA256 ea69d0cc75e8986e24036bc99c734796285342075a1657f276f7a65bd4bb39ea, with one terminal LF. It contains exactly 30 display blocks, RW1–RW20 and BCT1–BCT10. I freshly fetched the whole actual object at 2026-10-09 13:42:21 UTC, matched all these identities, retained independent complete backups, and completed the first whole LF1–457 reading at 13:43:01. The subsequent source reads and independent reconstruction cover every display and all intervening definitions, proofs, limit arguments, examples, source statements and author-history paragraphs.
 
 The adopted mathematical checkpoint asserted by the subject is f5aa2cacc2449ef140ef65afbbece5e847924a1b. The root-reported author freeze at 13:41:35 and root actual read at 13:41:36 remain their reported acts, not my own retrieval or independent review. This review makes no claim about the latest remote main, a future publication number, or a not-yet-created canonical/map pair.
 
@@ -16,7 +16,7 @@ I accept the following directions, each with its stated scope: a finite paid res
 
 ## 2. Exact directly used sources and real reading depth
 
-P332 denotes research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ and P334 denotes the corresponding 3.3.4 directory. All Git objects in this table are in ACACIA0047/ising-model. “Complete” refers to my actual semantic reading of the stated body, not an inherited label.
+P332 denotes research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ and P334 denotes the corresponding 3.3.4 directory. All Git objects in this table are in TheorySwampland/ising-model. “Complete” refers to my actual semantic reading of the stated body, not an inherited label.
 
 | Source | Actual identity and full-body metadata | This review's reading and use |
 |---|---|---|

@@ -122,7 +122,7 @@ This table accounts for all 26 tagged displays. The surrounding explanations, de
 
 ## 11. Exact repository sources and reused read scopes
 
-All repository objects below are in ACACIA0047/ising-model. FBR and NBB paths are relative to research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/.
+All repository objects below are in TheorySwampland/ising-model. FBR and NBB paths are relative to research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/.
 
 | Object | Actual Git blob | Bytes / LF | SHA256 and this review's reading |
 |---|---|---:|---|
@@ -164,7 +164,7 @@ This entire prefix and an independent complete backup are preserved in memory be
 | Canonical | 765ed186afbae5e615000e8762f5c478e34c4028 | 33651 / 378 | e5d65cfb4c5c999c7fc8a3303737abd97aa60ebc468da462491f723001b625d3 |
 | Reversible navigation map | 7be484a46c9f0905a6a2ee43d11ced3b8353351f | 6803 / 91 | 5ace3c90596a2a282df446f64fdc59af99230e035c0afc8bc09d7d86a04672dd |
 
-All four objects were freshly fetched in full from ACACIA0047/ising-model at 10:20:31 UTC and independently matched to the complete identities in this table. Each has zero CR and a terminal LF. The actual raw equals the fully reviewed raw, and the actual prefix equals both preserved complete backups. I completely read the actual canonical LF1–378 and actual map LF1–91; this reading was completed at 10:21:38 UTC. This does not mislabel the reused earlier raw/prefix proof reading as a new independent vote.
+All four objects were freshly fetched in full from TheorySwampland/ising-model at 10:20:31 UTC and independently matched to the complete identities in this table. Each has zero CR and a terminal LF. The actual raw equals the fully reviewed raw, and the actual prefix equals both preserved complete backups. I completely read the actual canonical LF1–378 and actual map LF1–91; this reading was completed at 10:21:38 UTC. This does not mislabel the reused earlier raw/prefix proof reading as a new independent vote.
 
 Full application of the map's two unique forward replacements reproduces the entire canonical exactly. Reversing those replacements reproduces the entire raw exactly. The only changed raw lines are LF3 and LF378, and each new line begins with the complete old line and appends text. All 26 complete mathematical display blocks, VCB1–VCB26, are byte-identical. Every other line is unchanged. The map's raw, prefix and canonical identity fields match the actual fetched bodies.
 

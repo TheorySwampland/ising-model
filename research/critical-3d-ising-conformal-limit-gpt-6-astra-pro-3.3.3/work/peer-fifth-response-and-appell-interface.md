@@ -6,7 +6,7 @@ Publication note, Ising 3.3.3 batch 41 (2026-10-08 UTC): adopted after the [comp
 
 ## 1. Exact source and reading scope
 
-Repository: ACACIA0047/ising-model. Commit: `79d34fb48d5cc310980f6a5494705d1ed741af4a`. Both files are under `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/`, the plain-pro Ising 3.3.1 unit.
+Repository: TheorySwampland/ising-model. Commit: `79d34fb48d5cc310980f6a5494705d1ed741af4a`. Both files are under `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/`, the plain-pro Ising 3.3.1 unit.
 
 | File | Bytes / lines | SHA256 | Git blob |
 |---|---:|---|---|

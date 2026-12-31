@@ -1,6 +1,6 @@
 # Global frontier intake for Ising 3.3.2
 
-Read-only intake by the `global_frontier` branch, 2026-10-09. All repository reads in this note are pinned to `2b63a3ed6ada2947a7ee7d42574695effad34a52` of `ACACIA0047/ising-model`. No remote write, forum action, other-unit edit, or process assumption was made. The repository `AGENTS.md` was read from the root investigator's downloaded intake; `AGENTS2.md` was not read. The source files below were retrieved using the GitHub plugin and copied only into scratch `intake/global/` for analysis.
+Read-only intake by the `global_frontier` branch, 2026-10-09. All repository reads in this note are pinned to `2b63a3ed6ada2947a7ee7d42574695effad34a52` of `TheorySwampland/ising-model`. No remote write, forum action, other-unit edit, or process assumption was made. The repository `AGENTS.md` was read from the root investigator's downloaded intake; `AGENTS2.md` was not read. The source files below were retrieved using the GitHub plugin and copied only into scratch `intake/global/` for analysis.
 
 ## Original target
 
@@ -120,4 +120,4 @@ The base `output/status.md` was read through the principal original-field/tangen
 
 The four complete mathematical proof reads are precisely the two B15 MR/LC manuscripts, unit-2 axial spectral reduction, and the base normalization-cycle manuscript; the own-unit massive-Green comparison was additionally read in full. Other status-linked proofs are candidates until read for their actual use. No independent theorem verification should be inferred from a status label, fetch hash, or synopsis.
 
-Every repository URL in a subsequent citation should use the same frozen prefix `https://github.com/ACACIA0047/ising-model/blob/2b63a3ed6ada2947a7ee7d42574695effad34a52/` followed by its path above.
+Every repository URL in a subsequent citation should use the same frozen prefix `https://github.com/TheorySwampland/ising-model/blob/2b63a3ed6ada2947a7ee7d42574695effad34a52/` followed by its path above.

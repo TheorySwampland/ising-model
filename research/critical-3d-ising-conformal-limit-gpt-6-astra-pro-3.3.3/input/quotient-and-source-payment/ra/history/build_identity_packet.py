@@ -22,7 +22,7 @@ sources = [
   'Complete original NS body, including NS1-23, final source/scope and calibration text, freshly read. No checker or associated review newly read/run. Actual original synchronous policy, source updates and fixed-source passage.'),
  ('ns-conditional-prefix-information.md',PRE+'/work/', '4bfd30235d994c7bf39717ea43abd9be8f0f9048',
   'Complete IP body freshly read, all IP1-27 and source/limit scope. Its conditioned first-separation Q is distinguished from the N22 common-stop Q. No new review of primary ancestry.'),
- ('ns-conditional-prefix-information.json',PRE+'/input/sources/', '426d66dc1f1ecfbacc81942944b9a2859851bd34',
+ ('ns-conditional-prefix-information.json',PRE+'/input/sources/', '55030101d70289fb73784308d1faaa43c5ae7212',
   'Complete metadata parsed/read. Existing author/reviewer and source attribution only; not a new full audit of every listed ancestor.'),
  ('single-stop-prediction-budget.md',PRE+'/work/', '53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5',
   'Complete SP body freshly reread, including actual law, exact ordinary loss budget and fixed-R passage. Mathematical program not rerun.'),
@@ -61,7 +61,7 @@ for name,prefix,expected,scope in sources:
         p.write_bytes(b[:-1])
     assert blob(p.read_bytes())==expected, (name,blob(p.read_bytes()),expected)
     ledger.append({**identity(p),'repository_path':prefix+name,'commit':REF,
-                   'url':'https://github.com/ACACIA0047/ising-model/blob/'+REF+'/'+prefix+name,
+                   'url':'https://github.com/TheorySwampland/ising-model/blob/'+REF+'/'+prefix+name,
                    'actual_reading_scope':scope})
 
 record={

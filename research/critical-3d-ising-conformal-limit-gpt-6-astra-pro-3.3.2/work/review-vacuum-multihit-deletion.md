@@ -8,7 +8,7 @@ This is a full review of the new HM manuscript, not merely a metadata check. It 
 
 ## 1. Exact reviewed objects and read scope
 
-All five immutable objects below were actually fetched from ACACIA0047/ising-model and independently hashed before review. Their actual contents, not the author's expectation or a PASS label, were read. The first driver contains 39 LF characters and has no terminal LF, so it has 40 logical lines; its author's LF metadata is correct. The other listed text objects end with LF.
+All five immutable objects below were actually fetched from TheorySwampland/ising-model and independently hashed before review. Their actual contents, not the author's expectation or a PASS label, were read. The first driver contains 39 LF characters and has no terminal LF, so it has 40 logical lines; its author's LF metadata is correct. The other listed text objects end with LF.
 
 | Object | Actual Git blob | UTF-8 bytes / LF | SHA-256 |
 |---|---|---:|---|

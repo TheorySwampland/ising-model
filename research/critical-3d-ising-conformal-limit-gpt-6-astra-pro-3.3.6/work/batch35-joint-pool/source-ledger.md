@@ -4,7 +4,7 @@ Author: /root/conformal_os_bridge. Date: 2026-10-12 UTC. This ledger records the
 
 ## 1. Exact complete sources and bounded adoption
 
-Repository: ACACIA0047/ising-model. The unsuffixed prefix `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/` is Ising 3.3.1; the numeric suffix `-3.3.1/` was an incorrect initial guess. P70 and LQE are both in that actual unsuffixed unit.
+Repository: TheorySwampland/ising-model. The unsuffixed prefix `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/` is Ising 3.3.1; the numeric suffix `-3.3.1/` was an incorrect initial guess. P70 and LQE are both in that actual unsuffixed unit.
 
 | Retained plaintext | Bytes / LF / CR | SHA256 | Git blob | Personal reading and role |
 |---|---:|---|---|---|

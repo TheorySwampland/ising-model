@@ -16,7 +16,7 @@ def check(p,expected):
  return {'path':str(p),'files':len(actual),'bound':len(es),'freeze':ident(p/'freeze.json'),'unchanged':True}
 assert not (O/'freeze.json').exists()
 A=B/'second-source-certificate-followup';P=B/'second-source-certificate-review/source-preparation'
-checks=[check(A,'8e899aaf62e7d152df85768a867e6f50d2a70ac7930ad0bf32c26e53cc8a29ca'),check(P,'9cd7f4fefd534a3d3c7a49e262df5cf63556b688d278d457eaf268d71dafbbb6')]
+checks=[check(A,'e75110f739d12300031a0bc6a5f78be4f5082eaff7a058c8356a48d88cc54911'),check(P,'af8f7bfa4d2a9e98bb6786272ed37432bcbe840ff4d4c7f25aeaa33d8e9fa3aa')]
 matches=[]
 for a,p in [('SC','SC'),('SC-review','SC-review'),('RM','RM-v2'),('RM-review','RM-review'),('retained-source-root-occupation-batch35','RSO'),('review-retained-source-root-occupation-batch35','RSO-review')]:
  pa=A/'source-preparation/sources'/f'{a}.md';pp=P/'sources'/f'{p}.md';assert pa.read_bytes()==pp.read_bytes();matches.append({'author_source':str(pa),'independent_source':str(pp),'identity':ident(pa),'exact':True})

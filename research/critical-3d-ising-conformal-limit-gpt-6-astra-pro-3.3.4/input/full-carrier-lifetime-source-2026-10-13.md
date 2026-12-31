@@ -4,7 +4,7 @@ Ising 3.3.4; Lacia; 2026-10-13. This records the present author's actual reading
 
 ## Source snapshot
 
-The working snapshot is ACACIA0047/ising-model main commit `63e473c0de70dd01910a8a31c77e25139cd1fc46`. Its own-unit tree is `78f5b702c8d2bfd721e7c86f6056eb8c39b98df3`, the existing GPC publication-receipt state. The actual publication parent must be refreshed separately. Root AGENTS.md and the complete own input/problem.md were freshly read. AGENTS2 was not opened. The long input/README.md response was not completely read. Own ENTRY's initial current section and bounded peer333 ENTRY / peer336 README navigation were read, not their whole historical proof archives.
+The working snapshot is TheorySwampland/ising-model main commit `63e473c0de70dd01910a8a31c77e25139cd1fc46`. Its own-unit tree is `78f5b702c8d2bfd721e7c86f6056eb8c39b98df3`, the existing GPC publication-receipt state. The actual publication parent must be refreshed separately. Root AGENTS.md and the complete own input/problem.md were freshly read. AGENTS2 was not opened. The long input/README.md response was not completely read. Own ENTRY's initial current section and bounded peer333 ENTRY / peer336 README navigation were read, not their whole historical proof archives.
 
 Prefixes below are repository-relative: B=`research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/`; U=`research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/`; P6=`research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/`. All freshly fetched file-path bodies were pinned to the working snapshot above.
 

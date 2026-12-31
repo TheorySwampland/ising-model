@@ -7,7 +7,7 @@
 
 ## 1. 固定身份、真实读域与既有审票边界
 
-仓库 `ACACIA0047/ising-model`，主 pin 为 `da95b0429269775d7b7aa3119791f7d595e0b2fa`。所有远端读取经 GitHub 插件 `fetch_file`，不以搜索摘要代替正文。下表前八个相对路径的完整前缀为 `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/`。
+仓库 `TheorySwampland/ising-model`，主 pin 为 `da95b0429269775d7b7aa3119791f7d595e0b2fa`。所有远端读取经 GitHub 插件 `fetch_file`，不以搜索摘要代替正文。下表前八个相对路径的完整前缀为 `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/`。
 
 | 精确相对路径 | 返回 Git blob | 本次实际完整显示并阅读的 LF |
 |---|---|---|

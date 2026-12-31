@@ -12,6 +12,6 @@ The common target is the critical free nearest-neighbor Ising field with one con
 | research/critical-3d-ising-conformal-limit-defect | work/signed-energy-product.md: self-contained clock proof gives signed energy crossing-product bound and raw fourth-deficit monotonicity. work/wick-increment-comparison.md: \(0\le\Delta G\le\Delta W\) at every even order for ordered pair couplings. Defect line, response, and polynomial source-floor statements retain their individual scopes. | Ordered coupling is not physical dilation. Defect existence, line Gaussian limits, and polynomial fourth floors do not establish the body-field target. |
 
 Fixed file URL prefix:
-https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/ .
+https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/ .
 
 ADC v4 Corollary 5.5 was checked in the primary text for coefficient and dimension; CIV04 Theorem 5.1 was checked for its fixed-subcritical simple pole. DSS and the complete Euclidean proof were not freshly certified. The new author thermal proof and attempt record are in the assigned Ising 3.3.8 batch-12 files.

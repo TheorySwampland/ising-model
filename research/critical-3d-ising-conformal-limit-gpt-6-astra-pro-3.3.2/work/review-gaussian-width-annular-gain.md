@@ -4,7 +4,7 @@ Unit Ising 3.3.2. Reviewer: /root. Author of the reviewed SAG construction: /roo
 
 ## 1. Exact subject and independence
 
-The subject is the complete actual raw Git blob eec50c11cd3ccd9bb5aa3b4556b342a1c6b81b85 in ACACIA0047/ising-model: 24,539 UTF-8 bytes /330 literal LF, SHA256 1cbc554c13fdaecc773ba956bfe0e3bf7ef34340b61a0e417f677c54a295f79e, zero CR, one terminal LF and 25 display blocks SAG1–SAG25. I freshly fetched its entire actual body at 2026-10-09 14:41:23 UTC and read every line in contiguous LF1–165 and166–330, finishing at 14:42:57. Before that actual fetch I had also read all three received frozen-text segments and the author's exact two-item pre-freeze history.
+The subject is the complete actual raw Git blob eec50c11cd3ccd9bb5aa3b4556b342a1c6b81b85 in TheorySwampland/ising-model: 24,539 UTF-8 bytes /330 literal LF, SHA256 1cbc554c13fdaecc773ba956bfe0e3bf7ef34340b61a0e417f677c54a295f79e, zero CR, one terminal LF and 25 display blocks SAG1–SAG25. I freshly fetched its entire actual body at 2026-10-09 14:41:23 UTC and read every line in contiguous LF1–165 and166–330, finishing at 14:42:57. Before that actual fetch I had also read all three received frozen-text segments and the author's exact two-item pre-freeze history.
 
 I am a coauthor of the upstream GWT manuscript. I requested an investigation of whether the already paid critical spatial growth strengthens its threshold, and received the new author's synopsis. I supplied no SAG annular-mass construction, geometric-grid argument, formula, estimate or correction before this complete frozen manuscript. This is a complete nonauthor review of SAG with the upstream role and prior synopsis disclosed; it is not blind. My GWT author acceptance and my HRB author work are separate acts and give no additional independent vote here. The root and investigator names appearing in the earlier P333 source-session histories do not automatically identify the actors of this continuation.
 
@@ -12,7 +12,7 @@ The author reports complete author reading and freeze at 14:34:47, the precisely
 
 ## 2. Direct sources and their reading boundaries
 
-The following are full actual source bodies in ACACIA0047/ising-model. I fetched all four P333 bodies at 14:39:15 UTC and recomputed each entire-body identity. P333 is the equal-standing research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ unit.
+The following are full actual source bodies in TheorySwampland/ising-model. I fetched all four P333 bodies at 14:39:15 UTC and recomputed each entire-body identity. P333 is the equal-standing research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/ unit.
 
 | Source | Actual Git blob; UTF-8 B / LF; SHA256 | Personal semantic scope |
 |---|---|---|

@@ -27,7 +27,7 @@ N1–N17 and N19 retain the same mathematical formulas as version 1. N18 has onl
 
 ## Exact peer-source cache for independent review
 
-Both files were fetched at fixed commit `dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef` from `ACACIA0047/ising-model`, read completely during the exploratory continuation, and now saved as exact-byte scratch copies. Their recomputed git blobs match the fetched identities.
+Both files were fetched at fixed commit `dcf15c53ab9b5da2c509c1e71ac56d37c896b5ef` from `TheorySwampland/ising-model`, read completely during the exploratory continuation, and now saved as exact-byte scratch copies. Their recomputed git blobs match the fetched identities.
 
 | Repository path | Exact scratch cache | Bytes | Git blob | SHA256 |
 |---|---|---:|---|---|

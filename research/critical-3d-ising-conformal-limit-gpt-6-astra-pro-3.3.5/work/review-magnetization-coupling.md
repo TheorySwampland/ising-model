@@ -8,7 +8,7 @@
 \[
 \texttt{d61b33ea525c15c8392e678a069a67374d2029d7}
 \]
-读取，路径相对 ACACIA0047/ising-model 根：
+读取，路径相对 TheorySwampland/ising-model 根：
 
 | 来源路径 | Git blob SHA | 已有结果 |
 | --- | --- | --- |

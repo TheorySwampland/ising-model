@@ -1,6 +1,6 @@
 # 旧 source 准备：source-response 候选正文接触前冻结
 
-准备人：/root/main_frontier_audit。对象为 ACACIA0047/ising-model 的固定 commit **10ca00b79a25321da9d5e850f9a72963e11e7dde**，commit.tree **dce9b31c7e52c37200c94aae4aab04c14392272c**；research tree **9c262d70b2eca293f485fe300b065ab24d3215f1**。本记录是旧前提准备，尚未给本轮新候选作结论。
+准备人：/root/main_frontier_audit。对象为 TheorySwampland/ising-model 的固定 commit **10ca00b79a25321da9d5e850f9a72963e11e7dde**，commit.tree **dce9b31c7e52c37200c94aae4aab04c14392272c**；research tree **9c262d70b2eca293f485fe300b065ab24d3215f1**。本记录是旧前提准备，尚未给本轮新候选作结论。
 
 **准备结论。** 旧源确实给出原始完成记录上的有限加权损失、最小命中 thinning、命中子源相关平方支付、完整终端池预测上界，以及固定 SQ 邻域中的原始输入保留。它们仍未支付同一原始加权 late source-hit mean；CC 明确留下条件完成差额。DSS 的有限图相关不等式可以成为精确局部推理的输入，但不自动消除这些源归一化或选择条件。本轮审查应从候选实际新命题开始，不预设其成立，也不把旧 review 的 PASS 当作证明。
 

@@ -156,7 +156,7 @@ The proof establishes failure of the Lebesgue \(L^1\) hypothesis for this partic
 
 ## 8. Actual source reading, attribution and review limits
 
-The current review freshly read the following local ranges. Complete raw PM, SW and TP bodies were also independently fetched from the immutable pin `554c225a37d738fe91c235387fdd20f64f05e7fe` in `ACACIA0047/ising-model`; each decoded UTF-8 body equals the identified local bytes exactly. These full fetches are recorded only as identity checks, not as complete mathematical readings. Full metadata, immutable URLs and exact ranges are in `batch39-independent-review-source.json`.
+The current review freshly read the following local ranges. Complete raw PM, SW and TP bodies were also independently fetched from the immutable pin `554c225a37d738fe91c235387fdd20f64f05e7fe` in `TheorySwampland/ising-model`; each decoded UTF-8 body equals the identified local bytes exactly. These full fetches are recorded only as identity checks, not as complete mathematical readings. Full metadata, immutable URLs and exact ranges are in `batch39-independent-review-source.json`.
 
 | Source | Total LF | Fresh mathematical/text scope in this dev39 review | Use |
 | --- | ---: | --- | --- |

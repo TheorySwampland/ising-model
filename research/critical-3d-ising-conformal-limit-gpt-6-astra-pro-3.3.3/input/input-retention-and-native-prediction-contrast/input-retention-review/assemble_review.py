@@ -22,8 +22,8 @@ def verify(p,n,sha):
             assert actual[k]==r[k],(p,r["path"],k)
     return {rel:ident(p/rel) for rel in sorted(expected)}
 spec=[
-("author-snapshot",B/"input-scale-retained-mask-followup",31,"464274cd9768740ef49b1f15c755379d0bc75f9b040f35ffbe54ab34ca873254"),
-("independent-source-preparation",B/"input-retained-mark-review/source-preparation",47,"bcf352fdf993c50ef5e55a664c2577269d65e74e3ca86c81c594f59efbb25dfd")]
+("author-snapshot",B/"input-scale-retained-mask-followup",31,"8b5bc0b27ea0e3aed7880ac7ff1cc238a870c07f9c142a89fe2c8551baec3a7d"),
+("independent-source-preparation",B/"input-retained-mark-review/source-preparation",47,"ddf888e651de17cfb61ea3720db3ceddbb3762adfd1155c4917b1ac38e5fd50c")]
 extras=[
 ("LH.md","7f5aa4cad7514247a639e9a115b52d815f6116ecf4bdfe5e6b74196db0f8e0b2"),
 ("LH-review-v2.md","223bef74362fefc7bc02c81c5b911936c15eaf7d3ad009018fddff90da1434d7"),

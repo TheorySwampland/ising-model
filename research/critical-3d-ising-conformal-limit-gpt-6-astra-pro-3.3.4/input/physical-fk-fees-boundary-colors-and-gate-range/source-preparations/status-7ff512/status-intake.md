@@ -45,7 +45,7 @@ Unit Ising 3.3.4；记录者 /root/frontier_review。阶段开始于 2026-10-12 
 
 ## 5. 下一轮精读路径
 
-所有路径均相对于仓库 ACACIA0047/ising-model，固定同一 commit 7ff512d8cf5a69fa91b8282a1420848d311578e8。除 RT review 的名字／blob／大小另经目录 metadata 核对外，其余为九份报告明示的路径；不冒称已读底层正文。
+所有路径均相对于仓库 TheorySwampland/ising-model，固定同一 commit 7ff512d8cf5a69fa91b8282a1420848d311578e8。除 RT review 的名字／blob／大小另经目录 metadata 核对外，其余为九份报告明示的路径；不冒称已读底层正文。
 
 | 阅读次序／用途 | 精确 main | 精确完整 review |
 | --- | --- | --- |

@@ -48,7 +48,7 @@ The still-deeper CFK/SP/PPD/GM/LH/NS and current/free-state interfaces remain at
 
 ## 4. Fixed pins, complete peer readers and literal relations
 
-All eight CS/MP main, reader, batch-report and index returns were requested by the author from ACACIA0047/ising-model at commit bcf15405fc088531e25cf413090ad85a0e451358 under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/. The definitive retained branch response identifies that commit, tree007f1575c2469fc3aecbd287fc902b3569261c2b and commit date2026-10-12T23:15:09Z. It is a formation pin, not a claim about the current live branch.
+All eight CS/MP main, reader, batch-report and index returns were requested by the author from TheorySwampland/ising-model at commit bcf15405fc088531e25cf413090ad85a0e451358 under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/. The definitive retained branch response identifies that commit, tree007f1575c2469fc3aecbd287fc902b3569261c2b and commit date2026-10-12T23:15:09Z. It is a formation pin, not a claim about the current live branch.
 
 The CS canonical paths are work/distinct-complement-components-collective-restoration.md and work/review-distinct-complement-components-collective-restoration.md; MP uses work/multiport-wick-loop-normalizer-and-response.md and its review-prefixed counterpart. The two reports are output/batch129-report.md and output/batch130-report.md, and the indexes input/batch129-source-index.json and input/batch130-source-index.json.
 

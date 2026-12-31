@@ -6,10 +6,10 @@ import json
 import re
 
 ROOT = Path('/workspace/scratch/028fc82c1e64/oct11-selected-spin-route')
-PREP_SHA = '5d97b7bb72a6f7d739c57ed82dd6a694e37040b1abd37eb71e6e2b7668026630'
+PREP_SHA = '4369377fa6293ba972b034b3dae326ffaf5252701d244d558bbb4827ac52c988'
 MAIN_SHA = '0185ae2de1b1912e6e31cd94478f29e953dbf7882b41208f8f99ba2182b8474a'
 REF = '10ca00b79a25321da9d5e850f9a72963e11e7dde'
-REPO = 'ACACIA0047/ising-model'
+REPO = 'TheorySwampland/ising-model'
 
 
 def metadata(path):

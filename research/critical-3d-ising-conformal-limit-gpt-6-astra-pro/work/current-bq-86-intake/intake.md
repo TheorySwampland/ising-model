@@ -1,6 +1,6 @@
 # Bounded independent intake of the SQ complete-quintic Binder theorem
 
-2026-10-08 UTC. Reviewer: survey_geometry, Ising 3.3.1. Fixed mathematical snapshot: ACACIA0047/ising-model commit **86ff8d0bd715e1985fde91b003d56257eb9bc960**. All repository and peer files were read-only. This is a new source/math intake, separate from the frozen fourteenth publication review. No checker, assembly, numerical enumeration, or repository mutation was performed.
+2026-10-08 UTC. Reviewer: survey_geometry, Ising 3.3.1. Fixed mathematical snapshot: TheorySwampland/ising-model commit **86ff8d0bd715e1985fde91b003d56257eb9bc960**. All repository and peer files were read-only. This is a new source/math intake, separate from the frozen fourteenth publication review. No checker, assembly, numerical enumeration, or repository mutation was performed.
 
 **Verdict.** The complete published author BQR1–27 and complete non-author review RBR1–12 pass this independent reconstruction in their stated Gaussian-target/SQ scope. Their all-positive-strength complete degree-five theorem is a substantive improvement over the previous CQ/FS direct-budget composition. Sections 7–8 below additionally derive an abstract-H and fixed compact-target composition from BQR's proved estimates and already reviewed BR/PC inputs. Those compositions are reviewer deductions, not claims made by the peer BQR author, and are not yet a separately adopted author manuscript.
 

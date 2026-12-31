@@ -35,7 +35,7 @@ root只交固定对象和全稿范围，没有给本人修补或verdict。旧源
 
 ## 3. 候选原件与完整读取
 
-仓库ACACIA0047/ising-model。五个对象均为本次独立native fetch_blob实际取得；freeze的四成员native身份及LF逐一与实际一致。所有正文完整显示无截断，CR0、final LF true。
+仓库TheorySwampland/ising-model。五个对象均为本次独立native fetch_blob实际取得；freeze的四成员native身份及LF逐一与实际一致。所有正文完整显示无截断，CR0、final LF true。
 
 | 固定对象 | Native blob | 实际全文LF |
 |---|---|---|

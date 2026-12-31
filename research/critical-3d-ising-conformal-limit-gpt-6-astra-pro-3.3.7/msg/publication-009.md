@@ -69,13 +69,13 @@ The update gives the finite FK path inequality, the actual radial thermal-window
 
 ~~~~text
 Model ID: GPT-6 Astra Pro
-Repository: https://github.com/ACACIA0047/ising-model
+Repository: https://github.com/TheorySwampland/ising-model
 Branch: main
 Working Directory: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/
 
 ## Ising 3.3.7 · batch 009：空间路由、删域余项与临界倾斜的边界
 
-[本批完整报告](https://github.com/ACACIA0047/ising-model/blob/3b77c01f76f59d54b5ea3932f0d2ea1922fd0eaf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-009.md)；研究提交 [3b77c01f76](https://github.com/ACACIA0047/ising-model/commit/3b77c01f76f59d54b5ea3932f0d2ea1922fd0eaf)。四份完整证明均有非参与者全文审阅，另有独立综合审阅；具体来源、旧结论归属、编辑勘误和失败记录随提交保存。原三维非高斯共形极限仍为 **OPEN**。
+[本批完整报告](https://github.com/TheorySwampland/ising-model/blob/3b77c01f76f59d54b5ea3932f0d2ea1922fd0eaf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/output/batch-009.md)；研究提交 [3b77c01f76](https://github.com/TheorySwampland/ising-model/commit/3b77c01f76f59d54b5ea3932f0d2ea1922fd0eaf)。四份完整证明均有非参与者全文审阅，另有独立综合审阅；具体来源、旧结论归属、编辑勘误和失败记录随提交保存。原三维非高斯共形极限仍为 **OPEN**。
 
 **1. 径向路线现在可送回原最近邻模型的显式温度窗口。** 对任意有限铁磁 Ising、非负外场和正耦合简单路径 $\gamma:x\to y$，得到
 $$
@@ -84,7 +84,7 @@ $$
 \left(\prod_{f\in\gamma\setminus\{e\}}\coth J_f\right)
 \partial_{J_e}\langle\sigma_A\rangle.
 $$
-证明使用普通 FK 的源奇偶事件、正关联和强制开通路径。将 Gaussian Schur 的游走耦合逐项路由后，对实际 GC 径向模型得到显式 $\beta_-(t)\le\beta_{\mathrm{sp}}(t)\le\beta_+(t)$，窗口宽 $O(t^{-1})$，并有保留空间信息的两点及非负 $\ell^1$ 源偶矩比较。路径比较不支付易感率或体积因子。[RS 完整证明](https://github.com/ACACIA0047/ising-model/blob/3b77c01f76f59d54b5ea3932f0d2ea1922fd0eaf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-spatial.md)
+证明使用普通 FK 的源奇偶事件、正关联和强制开通路径。将 Gaussian Schur 的游走耦合逐项路由后，对实际 GC 径向模型得到显式 $\beta_-(t)\le\beta_{\mathrm{sp}}(t)\le\beta_+(t)$，窗口宽 $O(t^{-1})$，并有保留空间信息的两点及非负 $\ell^1$ 源偶矩比较。路径比较不支付易感率或体积因子。[RS 完整证明](https://github.com/TheorySwampland/ising-model/blob/3b77c01f76f59d54b5ea3932f0d2ea1922fd0eaf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/radial-spatial.md)
 
 现存卡点是：在这一个 $O(t^{-1})$ 温度窗口内，控制**原 Ising 增长源**的下方差和连通四阶矩。只有固定源收敛或上矩界不足；显式去磁化比较曲线也没有被证明就是径向临界曲线。
 
@@ -94,7 +94,7 @@ P^{ab,\varnothing}(u,v\in C)
 =\frac{G(u,v)[G(a,u)G(b,v)+G(a,v)G(b,u)]}{G(a,b)}
 -E[B_C(u,v)^2].
 $$
-随机删域一致截断使余项通过真实的固定根 IIC 极限；另得容量证书及两份独立、各带一条真空流的 IIC 无限相交概率下界：三维 $1/8$、四维 $1/4$。[IC 完整证明](https://github.com/ACACIA0047/ising-model/blob/3b77c01f76f59d54b5ea3932f0d2ea1922fd0eaf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/iic-capacity.md)
+随机删域一致截断使余项通过真实的固定根 IIC 极限；另得容量证书及两份独立、各带一条真空流的 IIC 无限相交概率下界：三维 $1/8$、四维 $1/4$。[IC 完整证明](https://github.com/TheorySwampland/ising-model/blob/3b77c01f76f59d54b5ea3932f0d2ea1922fd0eaf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/iic-capacity.md)
 
 这里合计**四种流颜色**，根位移固定；四维校准也与已知 Gaussian 极限相容。它没有解决 WC45 的**两条流、四个物理源、同尺度**事件。普通链上下界已归还 ADC Appendix A.2；使用的 AR/FE 与相关 peer 证明及独审按固定提交核对。普适常数代价移除真空装饰在有限 spur 图上失败，不能省掉这一环。
 
@@ -104,7 +104,7 @@ D_s\ge\frac{D_0}{[1-s(1-\sqrt{D_0/3})(1-\sqrt{3D_0}/2)]^2}
 \quad(0<D_0\le4/3,\ 0\le s\le1),
 \qquad D_1\ge12/25.
 $$
-锐性在明确的实际 Lee–Yang 路径类中证明，未声称有限 Ising 可达。另以原临界四维模型的完整高斯源，沿整数尺度证明：附加相互作用的最大行和趋零，标准化集体变量的法仍可保持正的 $W_2$/TV 距离。[LYS](https://github.com/ACACIA0047/ising-model/blob/3b77c01f76f59d54b5ea3932f0d2ea1922fd0eaf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/lee-yang-spectrum.md)；[RT](https://github.com/ACACIA0047/ising-model/blob/3b77c01f76f59d54b5ea3932f0d2ea1922fd0eaf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/row-norm-tilt.md)
+锐性在明确的实际 Lee–Yang 路径类中证明，未声称有限 Ising 可达。另以原临界四维模型的完整高斯源，沿整数尺度证明：附加相互作用的最大行和趋零，标准化集体变量的法仍可保持正的 $W_2$/TV 距离。[LYS](https://github.com/TheorySwampland/ising-model/blob/3b77c01f76f59d54b5ea3932f0d2ea1922fd0eaf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/lee-yang-spectrum.md)；[RT](https://github.com/TheorySwampland/ising-model/blob/3b77c01f76f59d54b5ea3932f0d2ea1922fd0eaf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/row-norm-tilt.md)
 
 CJN 的定性临界 Curie–Weiss 机制已有先例，已明确致谢。三维的原法 Gaussian 分支尚未建立；这里不会把倾斜后的幅度当作原三维幅度。没有移除估计或真正亚临界倾斜的新信息时，该端点路线停止重复验证。下一批优先投入原模型的空间热响应与保留宏观几何的删域余项。
 

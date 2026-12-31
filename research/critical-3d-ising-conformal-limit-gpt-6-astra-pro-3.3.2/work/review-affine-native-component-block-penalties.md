@@ -6,7 +6,7 @@ The reviewed contribution was written by branch_energy_audit; root supplied the 
 
 ## 1. Exact object, reading and scope
 
-I fetched the actual immutable Git blob from ACACIA0047/ising-model, read all 279 literal-LF lines, and independently reconstructed the entire argument. I reread the complete manuscript while preparing this report. The frozen object is:
+I fetched the actual immutable Git blob from TheorySwampland/ising-model, read all 279 literal-LF lines, and independently reconstructed the entire argument. I reread the complete manuscript while preparing this report. The frozen object is:
 
 | Object | Actual Git blob | UTF-8 bytes / literal LF | SHA-256 |
 | --- | --- | --- | --- |

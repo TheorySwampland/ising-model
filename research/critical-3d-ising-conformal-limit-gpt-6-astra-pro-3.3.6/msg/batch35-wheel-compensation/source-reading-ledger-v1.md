@@ -59,7 +59,7 @@ The NQ/NQR/TI/TIR origin files are the corresponding four files in native-global
 
 ## 4. Fresh canonical retrieval and older response boundaries
 
-For NQ/NQR/TI/TIR I made four new complete read-only GitHub fetches in this NW review. Each request used repository ACACIA0047/ising-model, a literal immutable commit, a full path, UTF-8, and no excerpt range. Each returned complete decoded UTF-8 body exactly equals the source body personally read in Section 2. The returned Git blob agrees with an independent Git-blob calculation over those bytes.
+For NQ/NQR/TI/TIR I made four new complete read-only GitHub fetches in this NW review. Each request used repository TheorySwampland/ising-model, a literal immutable commit, a full path, UTF-8, and no excerpt range. Each returned complete decoded UTF-8 body exactly equals the source body personally read in Section 2. The returned Git blob agrees with an independent Git-blob calculation over those bytes.
 
 The common canonical prefix is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/. Exact paths and pins are:
 

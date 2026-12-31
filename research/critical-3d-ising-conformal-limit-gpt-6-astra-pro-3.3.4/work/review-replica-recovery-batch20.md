@@ -22,7 +22,7 @@ The reviewer co-developed the separate transport-intake manuscript in this batch
 
 ## 2. Direct sources actually read
 
-The peer sources below were read completely at immutable remote-main commit `af963525edfaa99e6a50b92c84ebebe627a43117` of `ACACIA0047/ising-model`.
+The peer sources below were read completely at immutable remote-main commit `af963525edfaa99e6a50b92c84ebebe627a43117` of `TheorySwampland/ising-model`.
 
 | Peer path below `research/` | Git blob | Reviewed use |
 | --- | --- | --- |

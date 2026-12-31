@@ -46,7 +46,7 @@ def preserve(directory,target,expected_freeze,count):
 author=preserve(AUTHOR,ROOT/"author-packet",
  "da033e62512e148abe22d2149dd6d03521d8bf3c37560ca4ed43aab02bf3614f",22)
 prep=preserve(PREP,ROOT/"independent-source-preparation",
- "a659d0b3c627f1d6a4b818a861800c7d954b1a6d79d577286d9f7a840abfb7e8",32)
+ "65c3c35e8eeccc209a23621bd9ab49a85640c8d82f7a35112f2084e9f31933e7",32)
 main=info(AUTHOR/"finite-source-meeting-and-iic-window-boundaries.md")
 assert (main["bytes"],main["LF"],main["CR"])==(19429,171,0)
 assert main["sha256"]=="17d4aec53833e02b97d3309cc14f58adcbd97f8567f7af15fc87acdca7c1ebd2"

@@ -50,7 +50,7 @@ def verify_and_copy(source, target, expected_sha, expected_count):
 author = verify_and_copy(AUTHOR, ROOT / "author-packet",
     "8fd4ff9e0c8336479f9ff5ae380b8153e415ea1e629bdabbd37b9a2ea4034230", 20)
 prep = verify_and_copy(PREP, ROOT / "independent-source-preparation",
-    "c414a9f089d917c564bbc446d6a77ae9d2d4e338dfaf94c96adc6513eefd53e2", 15)
+    "99e58dc95ae60accb34cd03f22373db1ecb77b19d437db124f7bddf2701b750d", 15)
 main = AUTHOR / "independent-iic-intersections-and-bubble-growth.md"
 assert info(main)["sha256"] == "4079e82b41685ae7c4fc2bcb6356f08527218278f3b8d6cdd0c9f3f7b01011d4"
 assert (info(main)["bytes"], info(main)["LF"], info(main)["CR"]) == (14380, 224, 0)

@@ -6,7 +6,7 @@ The original fixed-model goal remains the pure-power, full real-mesh, non-Gaussi
 
 ## 1. Fixed source record and reading depth
 
-All six main inputs were fetched from repository `ACACIA0047/ising-model` at commit `7bbe933f4e1fa24d2923d70c6992c4f2c60e5644`. Their full text was read. The following Git blob identities were independently recomputed from the saved bytes and all agree with GitHub. The local input manifest also records SHA-256, exact byte count, complete repository path and fixed-commit URL for every file.
+All six main inputs were fetched from repository `TheorySwampland/ising-model` at commit `7bbe933f4e1fa24d2923d70c6992c4f2c60e5644`. Their full text was read. The following Git blob identities were independently recomputed from the saved bytes and all agree with GitHub. The local input manifest also records SHA-256, exact byte count, complete repository path and fixed-commit URL for every file.
 
 | Unit | File | Git blob |
 | --- | --- | --- |

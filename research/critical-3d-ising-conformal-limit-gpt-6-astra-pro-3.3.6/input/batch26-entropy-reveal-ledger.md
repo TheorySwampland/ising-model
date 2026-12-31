@@ -2,7 +2,7 @@
 
 Unit Ising 3.3.6. Author `/root`. Date 2026-10-12 UTC.
 
-The immediate mathematical input is the complete, independently reviewed GS result in published commit **caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c**, ACACIA0047/ising-model. The following two canonical copies are saved unchanged; their full contents and Git blobs were read back through the GitHub plugin at the actual B25 commit, and their hashes were recomputed for this ledger. The accompanying `source-manifest.json` records full paths, bytes and LF counts. No extra terminal LF is added.
+The immediate mathematical input is the complete, independently reviewed GS result in published commit **caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c**, TheorySwampland/ising-model. The following two canonical copies are saved unchanged; their full contents and Git blobs were read back through the GitHub plugin at the actual B25 commit, and their hashes were recomputed for this ledger. The accompanying `source-manifest.json` records full paths, bytes and LF counts. No extra terminal LF is added.
 
 | Source | Immutable GitHub path | Git blob | SHA256 |
 | --- | --- | --- | --- |

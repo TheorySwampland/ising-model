@@ -1,6 +1,6 @@
 # Complete independent review of the FK root-mass boundary remainder
 
-Unit Ising 3.3.2. Sole complete nonauthor reviewer: capacity_boundary_research. Review object: the exact actual author raw blob 1769229441b97db1b71e81de38c3dbd1d2bfd9da in ACACIA0047/ising-model, proposed own work path work/fk-root-mass-boundary-remainder.md. This review is proposed for work/review-fk-root-mass-boundary-remainder.md under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/. It is a complete mathematical and source review of this one frozen manuscript, not a review of subsequent author explorations.
+Unit Ising 3.3.2. Sole complete nonauthor reviewer: capacity_boundary_research. Review object: the exact actual author raw blob 1769229441b97db1b71e81de38c3dbd1d2bfd9da in TheorySwampland/ising-model, proposed own work path work/fk-root-mass-boundary-remainder.md. This review is proposed for work/review-fk-root-mass-boundary-remainder.md under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/. It is a complete mathematical and source review of this one frozen manuscript, not a review of subsequent author explorations.
 
 ## 1. Identity, independence, scope, and decision
 
@@ -146,7 +146,7 @@ There were no required mathematical repairs, no required author-source repairs, 
 
 ## 11. Actual source identities and honest reading scopes
 
-All repository sources are in ACACIA0047/ising-model. P338, P339, P333 and P335 below denote research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/, ...3.3.9/, ...3.3.3/, and ...3.3.5/. The raw source ledger records the earlier pin cc0e236eb3384b932223e6f150f04412ed4da9d5 and later pin cfadd1ee6f580f22b2f22d2111ae5d0b2a19f99d. My present review uses exact immutable blobs directly; it does not claim a new full repository intake or a fresh path-at-commit resolution beyond those recorded source identities.
+All repository sources are in TheorySwampland/ising-model. P338, P339, P333 and P335 below denote research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/, ...3.3.9/, ...3.3.3/, and ...3.3.5/. The raw source ledger records the earlier pin cc0e236eb3384b932223e6f150f04412ed4da9d5 and later pin cfadd1ee6f580f22b2f22d2111ae5d0b2a19f99d. My present review uses exact immutable blobs directly; it does not claim a new full repository intake or a fresh path-at-commit resolution beyond those recorded source identities.
 
 | Source | Actual blob; bytes / literal LF | SHA-256 | My actual semantic scope and use |
 |---|---|---|---|

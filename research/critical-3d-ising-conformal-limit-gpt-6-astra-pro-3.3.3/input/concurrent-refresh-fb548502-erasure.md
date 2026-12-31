@@ -6,7 +6,7 @@
 
 ## 1. 固定字节与精确读取范围
 
-以下路径都在 research/critical-3d-ising-conformal-limit-2/；URL 基址为 https://github.com/ACACIA0047/ising-model/blob/fb548502b739bc53fa9967fe4aa1668828dc0a8b/。
+以下路径都在 research/critical-3d-ising-conformal-limit-2/；URL 基址为 https://github.com/TheorySwampland/ising-model/blob/fb548502b739bc53fa9967fe4aa1668828dc0a8b/。
 
 | 文件 | Git blob | 阅读范围 |
 |---|---|---|
@@ -165,4 +165,4 @@ The root read all 159 lines of the frozen source memo. Its exact prepublication 
 
 erasure (39)–(49)和全部追加独审；初始Gaussian完整三次上界与任意finite signed baseline标准化完整线性比较分开。
 
-Fixed source boundary: https://github.com/ACACIA0047/ising-model/tree/fb548502b739bc53fa9967fe4aa1668828dc0a8b . Later peer changes are not silently folded into this frozen reading.
+Fixed source boundary: https://github.com/TheorySwampland/ising-model/tree/fb548502b739bc53fa9967fe4aa1668828dc0a8b . Later peer changes are not silently folded into this frozen reading.

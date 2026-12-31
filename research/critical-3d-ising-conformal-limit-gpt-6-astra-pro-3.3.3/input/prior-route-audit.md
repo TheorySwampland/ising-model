@@ -1,6 +1,6 @@
 # Existing-unit audit for the 3.3.3 conformal mechanism task
 
-Read-only baseline: `ACACIA0047/ising-model` commit `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`, tree `4e0dc824e1da55224921cec50116590e36c91b5d`. Root `AGENTS.md` was read first. Other units were not edited. Proofs were read at the pinned baseline; the blob ledger below records their provenance. This is a scoped proof audit, not certification of the entire repository.
+Read-only baseline: `TheorySwampland/ising-model` commit `f0b3f4bdf6165b10c6b543626709258e0f2dc13d`, tree `4e0dc824e1da55224921cec50116590e36c91b5d`. Root `AGENTS.md` was read first. Other units were not edited. Proofs were read at the pinned baseline; the blob ledger below records their provenance. This is a scoped proof audit, not certification of the entire repository.
 
 ## Original target
 

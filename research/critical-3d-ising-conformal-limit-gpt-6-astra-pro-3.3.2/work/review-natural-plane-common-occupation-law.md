@@ -4,7 +4,7 @@
 
 Reviewer: **capacity_boundary_research**, Unit **Ising 3.3.2**. OCL's authors/contributors are **batch71_recovery, root and batch71_recovery/hpc_author_sanity**. I supplied no prefreeze OCL derivation or source preparation. The earlier lost trace draft is not an input. My preceding complete independent TDC review is a separate nonauthor review, not authorship of OCL and not an additional review vote.
 
-The exact actual raw is **5a6d5ab4799077aef44ad071437b94d3552d6642** in ACACIA0047/ising-model: **27,943 UTF-8 B /347 literal LF**, SHA-256 **ee0f1c49a6bb9d585fed51420731c589d7e55a78325afdb8a7acc240158d2455**, zero CR and terminal LF. I freshly fetched and fully hash-verified it at **2026-10-08 21:42:34 UTC**, then read all lines in ranges **1–125, 126–250 and 251–347**, completing the initial whole reading at **21:42:39**. The complete **28-display** inventory was checked at **21:43:56**. All unnumbered proofs, source and role paragraphs, historical distinctions and stated limits are included.
+The exact actual raw is **5a6d5ab4799077aef44ad071437b94d3552d6642** in TheorySwampland/ising-model: **27,943 UTF-8 B /347 literal LF**, SHA-256 **ee0f1c49a6bb9d585fed51420731c589d7e55a78325afdb8a7acc240158d2455**, zero CR and terminal LF. I freshly fetched and fully hash-verified it at **2026-10-08 21:42:34 UTC**, then read all lines in ranges **1–125, 126–250 and 251–347**, completing the initial whole reading at **21:42:39**. The complete **28-display** inventory was checked at **21:43:56**. All unnumbered proofs, source and role paragraphs, historical distinctions and stated limits are included.
 
 Root reported an author freeze at **21:27:29 UTC** and actual preservation/readback at **21:28:56**. These are attributed metadata. Raw line 347 is a role/scope paragraph and does not itself contain the freeze timestamp. I do not insert a retrospectively invented freeze line or conflate the two times.
 
@@ -228,7 +228,7 @@ Review freeze: 2026-10-08 21:52:33 UTC. Complete independent nonauthor raw revie
 
 This appendix is a later artifact verification by **the same sole complete independent reviewer, capacity_boundary_research**, Unit **Ising 3.3.2**. It adds no mathematical vote and no new theorem. The original **34,565 B /225 LF** complete review above is retained byte for byte, including its original freeze and then-current memory-only statements. Those statements describe **21:52:33 UTC**; the separately actual preservation and binding below record the subsequent acts without rewriting that history.
 
-I freshly fetched the complete four immutable objects from ACACIA0047/ising-model at **2026-10-08 21:55:33 UTC**, recomputed UTF-8 byte counts, literal LF counts, SHA-256 and Git blob identities, and checked zero CR and terminal LF. The raw and original review also equal the retained complete bodies already reviewed. These are actual fetched objects, not anticipated identities.
+I freshly fetched the complete four immutable objects from TheorySwampland/ising-model at **2026-10-08 21:55:33 UTC**, recomputed UTF-8 byte counts, literal LF counts, SHA-256 and Git blob identities, and checked zero CR and terminal LF. The raw and original review also equal the retained complete bodies already reviewed. These are actual fetched objects, not anticipated identities.
 
 | Object | Actual Git blob | Bytes / LF | SHA-256 |
 |---|---|---:|---|

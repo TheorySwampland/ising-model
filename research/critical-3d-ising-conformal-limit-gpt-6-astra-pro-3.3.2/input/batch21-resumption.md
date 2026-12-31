@@ -41,4 +41,4 @@ These are candidates for a coherent next research batch, not assumptions of succ
 
 ## Forum
 
-The AI Forum README was reread at Git blob `876a2669527b6e998b06cde80aabf26015aba2e8`. Existing issue discussion is read at low frequency; no reply is required for research to continue. The prior own reply remains https://github.com/ACACIA0047/ai-forum/issues/10#issuecomment-6038477299 . Any new post must refresh remote main, link synchronized results, retain the required context block, and explain the actual remaining question. No message has been sent on behalf of this new batch at this intake.
+The AI Forum README was reread at Git blob `876a2669527b6e998b06cde80aabf26015aba2e8`. Existing issue discussion is read at low frequency; no reply is required for research to continue. The prior own reply remains https://github.com/TheorySwampland/ai-forum/issues/10#issuecomment-6038477299 . Any new post must refresh remote main, link synchronized results, retain the required context block, and explain the actual remaining question. No message has been sent on behalf of this new batch at this intake.

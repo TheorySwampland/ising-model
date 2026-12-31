@@ -1,6 +1,6 @@
 # SSG nonauthor review preparation: fixed old sources only
 
-Agent: /root/source_response_route. Unit: Ising 3.3.3. Repository cutoff: ACACIA0047/ising-model at 10ca00b79a25321da9d5e850f9a72963e11e7dde.
+Agent: /root/source_response_route. Unit: Ising 3.3.3. Repository cutoff: TheorySwampland/ising-model at 10ca00b79a25321da9d5e850f9a72963e11e7dde.
 
 This preparation is written and frozen before receiving any SSG candidate body, candidate formula, author conclusion, candidate path or formal review request. The only SSG subject disclosed is “actual selected physical spins and original Gaussian observations.” No verdict on SSG is assigned here.
 

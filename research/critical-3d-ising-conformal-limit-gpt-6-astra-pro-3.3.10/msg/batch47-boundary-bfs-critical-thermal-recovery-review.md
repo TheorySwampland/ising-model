@@ -13,7 +13,7 @@ The old B47 review's identity is historical: 36299 B /291 LF, blob 6a3ca6fcd0307
 
 ## 2. Exact recovered inputs and actual new reading chronology
 
-All dates below are 2026-10-13 UTC. These are complete GitHub fetch_blob returns from ACACIA0047/ising-model, not excerpts inferred from hashes. I independently recomputed UTF-8 byte count, LF count, Git blob SHA-1, and SHA256 in pure JavaScript; all original identities match. The routines also match standard "abc" digest vectors.
+All dates below are 2026-10-13 UTC. These are complete GitHub fetch_blob returns from TheorySwampland/ising-model, not excerpts inferred from hashes. I independently recomputed UTF-8 byte count, LF count, Git blob SHA-1, and SHA256 in pure JavaScript; all original identities match. The routines also match standard "abc" digest vectors.
 
 | Original | Bytes / LF / characters | Blob | SHA256 |
 |---|---|---|---|

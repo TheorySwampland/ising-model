@@ -26,7 +26,7 @@ def copy_exact(origin, target):
     assert target.read_bytes() == origin.read_bytes()
 
 author_freeze = json.loads((AUTHOR / 'freeze.json').read_text())
-assert ident(AUTHOR / 'freeze.json')['sha256'] == '2e414901433d6249088e968ea857f8cb0858a923c02a111edda300988b61b57d'
+assert ident(AUTHOR / 'freeze.json')['sha256'] == '0a2222d07de37ca40362de4609fa12809727f0bf13ef1addd1a4340a1e4c0859'
 paths = {o['path'] for o in author_freeze['objects']} | {'freeze.json'}
 actual = {str(p.relative_to(AUTHOR)) for p in AUTHOR.rglob('*') if p.is_file()}
 assert paths == actual and len(paths) == 15

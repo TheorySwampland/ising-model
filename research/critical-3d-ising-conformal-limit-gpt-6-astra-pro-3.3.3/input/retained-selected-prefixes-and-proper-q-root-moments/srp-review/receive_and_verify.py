@@ -10,7 +10,7 @@ def save(p,o):
     assert not p.exists(),p
     p.parent.mkdir(parents=True,exist_ok=True)
     p.write_text(json.dumps(o,ensure_ascii=False,indent=2)+'\n')
-specs=[('author-v1','selected-sector-retained-mask-followup',28,'eb42346ec281b993cb9cb6699a803e9b8ab727604686aa0ab31a96075ba6dfdf'),('author-v2','selected-sector-retained-mask-followup-v2',5,'1540806e516bd498f8de48636fd2da359123d0eff2b0ac0427cf24c57af9cbb0'),('independent-old-preparation','selected-sector-retained-mask-review/source-preparation',32,'cfb75ec2d9b823b1cc94f49873dc0b413d13c7bb900616b04d71899cfc2d74ea')]
+specs=[('author-v1','selected-sector-retained-mask-followup',28,'de72eb8cc8be35159b4869bd3e88efc1cb8ba8e12c16c9a9b99a0420bb3c3daf'),('author-v2','selected-sector-retained-mask-followup-v2',5,'1540806e516bd498f8de48636fd2da359123d0eff2b0ac0427cf24c57af9cbb0'),('independent-old-preparation','selected-sector-retained-mask-review/source-preparation',32,'2cd8ddb7650bced27966198a4d9cf32dd9b0376041f1f8bd09bb6c82a6461bf4')]
 assert not D.exists()
 writes=[];packets=[]
 for target,source,count,sha in specs:

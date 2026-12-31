@@ -53,7 +53,7 @@ for pair in intake['same_reader_source_pairs']:
         if Path(receipt['source_path']).stem == source_id:
             fields = receipt['saved_receipt_fields_except_body']
             assert fields['display_url'].endswith('/' + locator['path'])
-            assert fields['repository'] == 'ACACIA0047/ising-model'
+            assert fields['repository'] == 'TheorySwampland/ising-model'
     relations.append({'source_id': source_id, 'own_preparation_record_id': own_id, 'own_record_JSON_pointer': '/records/' + str(own_scope['records'].index(old)), 'original_author_path': pair['author_original'], 'retained_author_path': pair['author_retained'], 'own_preparation_path': old['path'], 'identity': actual, 'fixed_repository_path': locator['path'], 'own_prior_reading_category': old['category'], 'own_prior_reading_ranges': old.get('current_raw_ranges'), 'own_prior_complete_read_scope': old['actual_scope'], 'old_source_roles': old.get('source_roles'), 'identical_source_bytes_and_all_identity_fields': True, 'new_ancestor_vote': 0})
 assert len(relations) == 18
 contact_records = []

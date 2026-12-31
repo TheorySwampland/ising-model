@@ -4,7 +4,7 @@ Actor: /root/conformal_os_bridge. APR is new author research with /root supplyin
 
 ## 1. Immutable repository sources
 
-Repository: ACACIA0047/ising-model. Pin A is 130413dc1ac54ffe59042c6835ab98e9beb8eb7a; pin B is 10ca00b79a25321da9d5e850f9a72963e11e7dde; pin C is 7ff512d8cf5a69fa91b8282a1420848d311578e8; pin D is db36a56e508f6d96656ccec4fa663adfa3f03024. Exact canonical paths, absolute URLs, blobs, byte lengths, LF/CR counts and SHA256 identities of every retained body are in source-manifest.json.
+Repository: TheorySwampland/ising-model. Pin A is 130413dc1ac54ffe59042c6835ab98e9beb8eb7a; pin B is 10ca00b79a25321da9d5e850f9a72963e11e7dde; pin C is 7ff512d8cf5a69fa91b8282a1420848d311578e8; pin D is db36a56e508f6d96656ccec4fa663adfa3f03024. Exact canonical paths, absolute URLs, blobs, byte lengths, LF/CR counts and SHA256 identities of every retained body are in source-manifest.json.
 
 P333 denotes the exact prefix research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/. Own denotes research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/. Plain denotes research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/. These abbreviations only shorten the following table; they do not stand for a branch tip.
 

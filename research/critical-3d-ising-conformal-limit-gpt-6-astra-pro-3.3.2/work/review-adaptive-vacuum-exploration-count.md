@@ -6,7 +6,7 @@ Reviewer: batch71_recovery, unit Ising 3.3.2. Review date: 2026-10-08 UTC. This 
 
 Verdict: PASS for the stated theorem and proof, with 0 required mathematical corrections, 0 required source-scope corrections and 0 required artifact corrections. All 209 literal-LF lines, all fourteen complete displays VSA1–VSA14, all unnumbered arguments and the source/history paragraphs were read. The conclusion is an unconditional lower tail for an intrinsic count of complete single-vacuum components in the unchanged original sourced-current component. It is not a specified-plane thickness estimate or a non-Gaussianity theorem.
 
-The reviewed repository is ACACIA0047/ising-model. The proposed work path is work/adaptive-vacuum-exploration-count.md in the existing Ising 3.3.2 unit. Actual raw Git blob: 0f62dcb8383e11362527ef841f5213efb24ce998. Exact UTF-8 size: 20666 B; literal LF: 209; CR: 0; terminal LF: yes. SHA-256: abe7beb842b32d3482b480f9583b1e72ed9c1b1134055d496c5a30054e15f38e. The author freeze states 22:43:58 UTC. Root reports actual save/readback at 22:45:25 UTC; my independent actual whole fetch and recomputation completed at 22:45:58 UTC.
+The reviewed repository is TheorySwampland/ising-model. The proposed work path is work/adaptive-vacuum-exploration-count.md in the existing Ising 3.3.2 unit. Actual raw Git blob: 0f62dcb8383e11362527ef841f5213efb24ce998. Exact UTF-8 size: 20666 B; literal LF: 209; CR: 0; terminal LF: yes. SHA-256: abe7beb842b32d3482b480f9583b1e72ed9c1b1134055d496c5a30054e15f38e. The author freeze states 22:43:58 UTC. Root reports actual save/readback at 22:45:25 UTC; my independent actual whole fetch and recomputation completed at 22:45:58 UTC.
 
 Root and hpc_author_sanity are the VSA authors. I did not propose, derive, edit or supply mathematics to this new VSA proof before its author freeze. I supplied navigation to already existing actual repository objects, which is not authorship of the new adaptive argument. The child is an author and has not been used as an independent reviewer. Its author summary is not a review vote and is not the basis of my verdict.
 
@@ -165,7 +165,7 @@ This appendix is a later exact-object and provenance check by batch71_recovery, 
 
 The original review freeze was 22:53:42 UTC. Under root's separate exact-body grant at 22:54:00, my no-prior-attempt guard and recorded attempt occurred at 22:54:18, the unique create returned at 22:54:19, and whole actual readback completed at 22:54:30. The fetched body matched the complete frozen text and backup, all byte/newline properties and both hashes. That single-object authorization ended at that successful readback. No duplicate create was made.
 
-At 23:00:01 UTC I freshly fetched all four complete actual immutable objects in ACACIA0047/ising-model. Their verified identities are:
+At 23:00:01 UTC I freshly fetched all four complete actual immutable objects in TheorySwampland/ising-model. Their verified identities are:
 
 | Object | Actual Git blob | Bytes / literal LF | SHA-256 |
 |---|---|---:|---|

@@ -4,7 +4,7 @@ Reviewer: /root/capacity_boundary_research, Ising 3.3.2. This is the sole comple
 
 ## 1. Reviewed object, scope and verdict
 
-The exact actual author raw is e54a448c951748a3c5a9910f1bb14fd220d91dd3 in ACACIA0047/ising-model: 17,709 UTF-8 bytes, 203 literal LF, zero CR, terminal LF, SHA-256 4994df1f0055a0edfadf2fe29876911ec2785b69c0bc723e4b5a27edbc5f9cdd. The complete object was actually fetched and hashed at 2026-10-08 23:29:05 UTC. I read LF1–110 and LF111–203, completing all 203 LF at 23:29:20 UTC. All thirteen complete displays BQC1–BQC13 and every unnumbered proof, limit passage, role statement and source paragraph were included.
+The exact actual author raw is e54a448c951748a3c5a9910f1bb14fd220d91dd3 in TheorySwampland/ising-model: 17,709 UTF-8 bytes, 203 literal LF, zero CR, terminal LF, SHA-256 4994df1f0055a0edfadf2fe29876911ec2785b69c0bc723e4b5a27edbc5f9cdd. The complete object was actually fetched and hashed at 2026-10-08 23:29:05 UTC. I read LF1–110 and LF111–203, completing all 203 LF at 23:29:20 UTC. All thirteen complete displays BQC1–BQC13 and every unnumbered proof, limit passage, role statement and source paragraph were included.
 
 Author freeze, as written in the raw, is 2026-10-08 23:24:38 UTC. Its original statements that it was memory-only, unsaved and awaiting independent review describe that freeze. My actual fetch proves subsequent immutable existence. This review neither invents an earlier creation time nor pre-certifies a canonical path/tree/ref.
 

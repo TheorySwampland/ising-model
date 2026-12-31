@@ -6,9 +6,9 @@
 
 2026-10-13 04:35:58 UTC 先在 V8 保存 opening，再打开指定版本的 peer 导航。读前只收到 root 提供的 B69、B68 提交标题，没有收到证明或推荐结论。随后依次读 ENTRY 的前 109 行及三份批次报告，接收三主文、三整审、三真实作者接受，再读三形成来源及 freeze，最后核后到外门和发表映射。没有打开 live 研究或新候选。
 
-固定仓库 ACACIA0047/ising-model，ref 为 83d72523f030282aef0a28b5f305d9c0c2c0bcaf。实际 GET 的 commit 记录时间为 2026-10-13T04:32:36Z，标题为“Ising 3.3.5: batch 69 component predictable damping and joint occupation budget”，父 790b6c51228d58ef9d1abff30ed1e57a6a2981d3，根 tree 7acf63646e21a6a4c9dba7bd513c57ec9118fa1c。未把此固定接收冒称后续 current main 审计，也没有另核所有 unit 的并发树。
+固定仓库 TheorySwampland/ising-model，ref 为 83d72523f030282aef0a28b5f305d9c0c2c0bcaf。实际 GET 的 commit 记录时间为 2026-10-13T04:32:36Z，标题为“Ising 3.3.5: batch 69 component predictable damping and joint occupation budget”，父 790b6c51228d58ef9d1abff30ed1e57a6a2981d3，根 tree 7acf63646e21a6a4c9dba7bd513c57ec9118fa1c。未把此固定接收冒称后续 current main 审计，也没有另核所有 unit 的并发树。
 
-下文路径均相对此固定 ref 的 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/。可复核入口为 https://github.com/ACACIA0047/ising-model/tree/83d72523f030282aef0a28b5f305d9c0c2c0bcaf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5 。
+下文路径均相对此固定 ref 的 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/。可复核入口为 https://github.com/TheorySwampland/ising-model/tree/83d72523f030282aef0a28b5f305d9c0c2c0bcaf/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5 。
 
 ## 2. 实际完整读域与接收身份
 

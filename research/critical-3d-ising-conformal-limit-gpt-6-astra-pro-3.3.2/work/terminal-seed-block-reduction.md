@@ -236,7 +236,7 @@ Fix \(R,T,K,\pi,\mathcal S\), exhaust outer current boxes, take the finite \(K\)
 
 ## 8. Sources, roles and remaining work
 
-All repository sources are in ACACIA0047/ising-model. Own paths below lie under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/. The direct OCB main and complete review were fetched by their exact paths at the fixed adopted checkpoint on 2026-10-09 11:53:55 UTC; both whole bodies matched the retained actual objects already read completely. The listed reading scopes are energy_bridge's; historical source reads are not relabeled as new reads at that checkpoint.
+All repository sources are in TheorySwampland/ising-model. Own paths below lie under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/. The direct OCB main and complete review were fetched by their exact paths at the fixed adopted checkpoint on 2026-10-09 11:53:55 UTC; both whole bodies matched the retained actual objects already read completely. The listed reading scopes are energy_bridge's; historical source reads are not relabeled as new reads at that checkpoint.
 
 | Source | Exact identity | Actual scope and use |
 |---|---|---|

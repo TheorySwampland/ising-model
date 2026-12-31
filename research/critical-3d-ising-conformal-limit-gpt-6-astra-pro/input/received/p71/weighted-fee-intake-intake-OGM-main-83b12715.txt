@@ -430,7 +430,7 @@ All proofs above are finite. Uniform constants on a class do not by themselves i
 
 ## 8. Provenance, complete reading, and exact increment
 
-The repository for the following canonical blobs is ACACIA0047/ising-model. The peer unit prefix is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/. These are read-only references; units have equal status and only the stated assumptions and proofs are used. Canonical blob identities below refer to exact UTF-8 bodies, not differently terminated local historical caches quoted inside older reviews.
+The repository for the following canonical blobs is TheorySwampland/ising-model. The peer unit prefix is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/. These are read-only references; units have equal status and only the stated assumptions and proofs are used. Canonical blob identities below refer to exact UTF-8 bodies, not differently terminated local historical caches quoted inside older reviews.
 
 | Key | Peer path relative to unit | Canonical Git blob | Actual present-author reading and use |
 | --- | --- | --- | --- |

@@ -2,7 +2,7 @@
 
 **Unit:** Ising 3.3.2. **Reviewer:** /root/batch85_global_frontier. **Review date:** 2026-10-09 UTC. **Verdict:** PASS for the stated mathematical and source scope; zero required author-raw corrections. This is one complete nonauthor review, pending preservation and the same reviewer's later exact canonical binding. It is not a solution of the original critical three-dimensional Ising non-Gaussian conformal-limit problem, which remains **OPEN**.
 
-**Reviewed actual raw:** 0273f4f7317f34227eb362b402cdef089fa73604, 19,473 UTF-8 bytes / 256 LF, SHA256 d5b8c2bb258679ba26b259019eee5aef5f1b95e74b76c3c82cb312994cc78747. **Intended main:** [terminal-seed-block-reduction.md](terminal-seed-block-reduction.md). **Intended review:** work/review-terminal-seed-block-reduction.md. Both paths lie under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ in ACACIA0047/ising-model.
+**Reviewed actual raw:** 0273f4f7317f34227eb362b402cdef089fa73604, 19,473 UTF-8 bytes / 256 LF, SHA256 d5b8c2bb258679ba26b259019eee5aef5f1b95e74b76c3c82cb312994cc78747. **Intended main:** [terminal-seed-block-reduction.md](terminal-seed-block-reduction.md). **Intended review:** work/review-terminal-seed-block-reduction.md. Both paths lie under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/ in TheorySwampland/ising-model.
 
 ## 1. Actual object, complete coverage and independence
 

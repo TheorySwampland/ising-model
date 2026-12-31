@@ -1,6 +1,6 @@
 # Fourth-clock input for the thermal source tensor: premise-adoption audit
 
-Unit: Ising 3.3.3. Auditor: review_native_initial_cost. Fixed repository snapshot: ACACIA0047/ising-model, cfadd1ee6f580f22b2f22d2111ae5d0b2a19f99d. This is a cross-unit use-and-scope audit of existing theorems, not a new clock theorem, a new priority claim, or an additional complete independent-review vote on any ancestor. All peer and author objects remain unchanged.
+Unit: Ising 3.3.3. Auditor: review_native_initial_cost. Fixed repository snapshot: TheorySwampland/ising-model, cfadd1ee6f580f22b2f22d2111ae5d0b2a19f99d. This is a cross-unit use-and-scope audit of existing theorems, not a new clock theorem, a new priority claim, or an additional complete independent-review vote on any ancestor. All peer and author objects remain unchanged.
 
 **Decision.** The self-contained finite fourth-clock comparison in the defect unit supplies exactly M4 in Ising 3.3.6's thermal source decomposition. The old 3.3.1 registry repair already states the corresponding arbitrary nonnegative pair-coupling consequence. Combining that existing input with the separately reviewed sixth-sign input S6 and the thermal manuscript's tensor algebra gives its full initial bound \(\|L\|_{\rm HS}^2\le2304A\). Combining further with the actual-posterior identity CH14 gives \(V_m''''(0)\le2496A\). These are finite-experiment and fixed-source critical conclusions; they do not pay the positive-time posterior hierarchy or its uniform remainder.
 

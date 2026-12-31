@@ -33,7 +33,7 @@ BCO main 的作者为本 activation；review 的审者为 occupation。review LF
 
 ## 3. 原 canonical 路径与来源导航的边界
 
-BCR 两件 canonical 位于固定公开 cut `e2b23524f92a8807ac1993f75d6ca8f174e81fa8`，repository 为 `ACACIA0047/ising-model`：
+BCR 两件 canonical 位于固定公开 cut `e2b23524f92a8807ac1993f75d6ca8f174e81fa8`，repository 为 `TheorySwampland/ising-model`：
 
 - `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/boundary-cluster-pairs-in-the-actual-root-response.md`，blob 与上表 BCR main 相同。
 - `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-boundary-cluster-pairs-in-the-actual-root-response.md`，blob 与上表 BCR review 相同。

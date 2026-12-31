@@ -46,7 +46,7 @@ NG supplies the actual double-parity identity and λ bounds, principally its NG1
 
 Four source GETs were made freshly by me in the v1 stage of this continuing review. Their complete returned objects are preserved unchanged in canonical-source-responses.json: 134175 bytes / 107 LF, SHA256 cdea12c0eb30e3e1a88986de88734b3cf11c04b434981ce80a8090b5b5c8d3c4, Git blob c15a20191c39f497de6ba81ee85f746b1864ec79. The complete metadata projection and fetch record, 10771 bytes / 243 LF, has SHA256 d05e7eef81a85f06cd132d6fea33806bb646dda4d84245203ccaccaef10a7b39 and Git blob 601c33fa3d3c239e86e89afe389ce385a96a0a21.
 
-All requests use repository ACACIA0047/ising-model and the prefix research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/.
+All requests use repository TheorySwampland/ising-model and the prefix research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/.
 
 | IDs | Exact commit | Paths below the common prefix |
 |---|---|---|

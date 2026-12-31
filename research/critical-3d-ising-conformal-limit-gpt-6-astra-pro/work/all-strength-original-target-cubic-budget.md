@@ -303,7 +303,7 @@ target conversion UB7--UB11; the BCU spatial theorem is credited.
 | 3.3.3 input/binder-cubic-source-audit.md |7892 /69|ad68dd298a41fbdfc3449060f3333b5846511cb7|e8c706f552df8e6d5e8394fc67cd08d9d227f9c8be9da1662f91988f5146563d|
 
 Stable peer author:
-https://github.com/ACACIA0047/ising-model/blob/995e3259167d8cbda3e8b6b28ae0d73178d0737a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/binder-sensitive-full-mask-cubic.md .
+https://github.com/TheorySwampland/ising-model/blob/995e3259167d8cbda3e8b6b28ae0d73178d0737a/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/binder-sensitive-full-mask-cubic.md .
 The current wrappers retain older author/review hashes in their adoption
 records; those older hashes are not relabelled as the current bytes.
 

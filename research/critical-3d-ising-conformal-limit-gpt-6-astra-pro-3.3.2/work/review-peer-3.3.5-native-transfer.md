@@ -1,6 +1,6 @@
 # Read-only check of the 3.3.5 positive-transfer and rotation interfaces
 
-Date: 2026-10-07. Reviewer: Ising 3.3.2 new-unit/finite-tilt branch. Fixed source ref: `731a34cea511eda2cdbad84cda6fa59755af6209` in `ACACIA0047/ising-model`. This is a limited interface audit requested by the branch already reviewing batch 08 fusion and contact arguments. It does not re-audit those proofs or claim a new full review of the middle rotation chain. The audit branch changed no repository or remote file. This review is now retained inside unit 3.3.2 with its exact source scope.
+Date: 2026-10-07. Reviewer: Ising 3.3.2 new-unit/finite-tilt branch. Fixed source ref: `731a34cea511eda2cdbad84cda6fa59755af6209` in `TheorySwampland/ising-model`. This is a limited interface audit requested by the branch already reviewing batch 08 fusion and contact arguments. It does not re-audit those proofs or claim a new full review of the middle rotation chain. The audit branch changed no repository or remote file. This review is now retained inside unit 3.3.2 with its exact source scope.
 
 ## 1. Exact source bytes and reading scope
 

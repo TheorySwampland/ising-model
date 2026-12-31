@@ -7,7 +7,7 @@ def ident(p):
  return dict(bytes=len(b),LF=b.count(b'\n'),CR=b.count(b'\r'),sha256=hashlib.sha256(b).hexdigest(),git_blob=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest())
 P=D/'source-preparation'
 fr=json.loads((P/'freeze.json').read_text())
-assert ident(P/'freeze.json')['sha256']=='a9b69072145afbaba7a42abc408fce6859b23a138a583ac18edb780968a79542'
+assert ident(P/'freeze.json')['sha256']=='b5199d6140fc6355a1eb377b44987f7ca1ecfaf71ba1a41246df2c8af01434bc'
 expected={r['path'] for r in fr['files']}|{'freeze.json'}
 actual={str(p.relative_to(P)) for p in P.rglob('*') if p.is_file()}
 assert expected==actual

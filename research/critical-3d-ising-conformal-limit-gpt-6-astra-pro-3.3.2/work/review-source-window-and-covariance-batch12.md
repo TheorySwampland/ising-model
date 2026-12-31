@@ -1,6 +1,6 @@
 # Source audit for the full Taylor augmentation response
 
-Date: 2026-10-06. This is the source branch's proof audit for batch 12 of the independent Ising 3.3.2 unit. Other units were read only and treated as equal-status research sources. The source checkpoint is ACACIA0047/ising-model commit 9de5395011351a5f67d1cea4f147eb008cc90358. All six fetched proof/review files below were read in full, with the finite mechanisms and their scope checked independently.
+Date: 2026-10-06. This is the source branch's proof audit for batch 12 of the independent Ising 3.3.2 unit. Other units were read only and treated as equal-status research sources. The source checkpoint is TheorySwampland/ising-model commit 9de5395011351a5f67d1cea4f147eb008cc90358. All six fetched proof/review files below were read in full, with the finite mechanisms and their scope checked independently.
 
 The new source-branch theorem is retained in full-Taylor-vacuum-response; it is receiving a separate independent review. This audit does not designate the author's own theorem as independently reviewed.
 

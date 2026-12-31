@@ -8,7 +8,7 @@ This is one complete independent review of the new frozen TSD combination. I aut
 
 ## 1. Exact reviewed objects and completed reading
 
-The repository is ACACIA0047/ising-model. The two actual orphan author objects were fetched in full at the review intake checkpoint 2026-10-09 02:57:46 UTC, after the root-reported final author pair verification at 02:55:50 UTC. The metadata reports preparation at 02:55:36 and the main's earlier creation/readback at 02:54:04/02:54:05. Those author times are supplied history, not my execution timestamps.
+The repository is TheorySwampland/ising-model. The two actual orphan author objects were fetched in full at the review intake checkpoint 2026-10-09 02:57:46 UTC, after the root-reported final author pair verification at 02:55:50 UTC. The metadata reports preparation at 02:55:36 and the main's earlier creation/readback at 02:54:04/02:54:05. Those author times are supplied history, not my execution timestamps.
 
 | Reviewed frozen object | Actual Git blob | UTF-8 bytes / literal LF | SHA-256 |
 | --- | --- | --- | --- |

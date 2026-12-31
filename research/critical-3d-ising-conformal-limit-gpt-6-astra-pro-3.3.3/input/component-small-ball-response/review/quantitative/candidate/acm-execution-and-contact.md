@@ -29,7 +29,7 @@ Root also reported a separately frozen FFB author manuscript routed to source_re
 
 ## Old-source and primary boundary
 
-The fixed repository base is ACACIA0047/ising-model at 10ca00b79a25321da9d5e850f9a72963e11e7dde. The exact CFK/NFK, IH/OC, LH/NPF and IRM source contracts come from my own frozen source preparation and my own prior complete MSB review. The selected SIE range and other preparation limitations stay as originally recorded; no unread ancestor is promoted to complete reading.
+The fixed repository base is TheorySwampland/ising-model at 10ca00b79a25321da9d5e850f9a72963e11e7dde. The exact CFK/NFK, IH/OC, LH/NPF and IRM source contracts come from my own frozen source preparation and my own prior complete MSB review. The selected SIE range and other preparation limitations stay as originally recorded; no unread ancestor is promoted to complete reading.
 
 During QAC intake, I additionally performed two independent fixed-ref GETs for peer334 gaussian-detection-repair.md and its full review, 174 + 224 LF, and fully read both. Their identities match my own fixed tree. No new repository GET or primary retrieval was performed in the ACM phase.
 

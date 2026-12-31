@@ -387,9 +387,9 @@ numerical search or GitHub Actions computation is used as a proof.
 
 ## Pinned mathematical inputs
 
-* [LNR, original full-loss magnetic row](https://github.com/ACACIA0047/ising-model/blob/43b2ffad1475c090ffcb5bae8252c2fbd3900af4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/log-normalizer-inverse-deletion-loss.md), especially LNR3, LNR6--12.
-* [EFNR, full normalizer and fixed-subcritical passage](https://github.com/ACACIA0047/ising-model/blob/e4236609a078861347aefa98b074bdb254950c81/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md), especially EFNR14 and EFNR18--20.
-* [Defect, signed energy product](https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md), its finite fourth-order comparison (16), including repeated labels.
+* [LNR, original full-loss magnetic row](https://github.com/TheorySwampland/ising-model/blob/43b2ffad1475c090ffcb5bae8252c2fbd3900af4/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/log-normalizer-inverse-deletion-loss.md), especially LNR3, LNR6--12.
+* [EFNR, full normalizer and fixed-subcritical passage](https://github.com/TheorySwampland/ising-model/blob/e4236609a078861347aefa98b074bdb254950c81/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md), especially EFNR14 and EFNR18--20.
+* [Defect, signed energy product](https://github.com/TheorySwampland/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-defect/work/signed-energy-product.md), its finite fourth-order comparison (16), including repeated labels.
 * The complete independent review identifies the directly read GFR25--26 and MCF7--14 inputs, their fixed commits and exact blobs. Their earlier proof ancestry retains the stated adopted scope.
 
 The separately authored [small-loss and vertex refinement](magnetic-small-loss-and-vertex-envelope.md)

@@ -6,7 +6,7 @@ Ising 3.3.9；2026-10-12 UTC。记录者 /root/source_split_review，QTM 的实�
 
 Root 在 CTP 应用审查期间提供 compare 文件名提示。待 CTP 审票完成、全文自读并通知最终身份之后，记录者才首次获取并阅读本件 DL；第四阶后继在这段 intake 期间暂停。获取先使用已给固定前缀 33001d7c，随后收到完整 ref **33001d7c06465afb1673ad18b630f437c10499d0**，与该前缀及以下返回 blob 相符；没有以 moving main 作证明来源。
 
-共同仓库是 ACACIA0047/ising-model，unit 路径为 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/。两件返回内容均保存为精确本地只读来源副本，按原始字节重新计算 Git blob：
+共同仓库是 TheorySwampland/ising-model，unit 路径为 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/。两件返回内容均保存为精确本地只读来源副本，按原始字节重新计算 Git blob：
 
 | 来源与原路径 | Bytes / LF / CR | SHA256 | Git blob | 实际读深 |
 |---|---:|---|---|---|

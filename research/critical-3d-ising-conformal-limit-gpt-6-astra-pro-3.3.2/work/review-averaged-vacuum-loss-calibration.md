@@ -8,7 +8,7 @@ This verdict certifies the finite definitions and the values computed within the
 
 ## 1. Exact actual objects, provenance and source-reading boundaries
 
-All objects in this table were actually fetched from ACACIA0047/ising-model and independently hashed. Full contents were read, including all 1018 lines of BA output and all 698 lines of BC output. They are immutable objects, not automatically proofs of publication in a tree or ref.
+All objects in this table were actually fetched from TheorySwampland/ising-model and independently hashed. Full contents were read, including all 1018 lines of BA output and all 698 lines of BC output. They are immutable objects, not automatically proofs of publication in a tree or ref.
 
 | Object | Actual Git blob | UTF-8 bytes / LF | SHA-256 |
 |---|---|---:|---|

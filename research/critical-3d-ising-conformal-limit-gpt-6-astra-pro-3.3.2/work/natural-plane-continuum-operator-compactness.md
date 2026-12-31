@@ -338,7 +338,7 @@ This strong-convergence argument uses the exact translation/convolution structur
 
 The read-only preparation pin was actual main **27f594bc58edea146ca5e5fe31786d3809807ef5**, fetched at 2026-10-08 19:17:53 UTC. Its complete recursive tree had 5,104 entries and was not truncated. The path-to-blob bindings below were taken from that actual tree, and each complete UTF-8 blob was fetched and its identities recomputed. Repository AGENTS.md was read, with actual blob a25aef365903faa0f4faed1f8b6255385620b25d unchanged. The current unit ENTRY was fetched as 68336b76a7ca65e6561d5ca372007ab13985fea9; its objective/current batch72 section, lines 1–65, and research/publication instructions, lines 1216–1228, were freshly read. The rest of that large overview was not claimed as a new complete semantic reading.
 
-All repository objects are in ACACIA0047/ising-model. “base” means research/critical-3d-ising-conformal-limit/; “plain-pro” means research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/; P33j means research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.j/.
+All repository objects are in TheorySwampland/ising-model. “base” means research/critical-3d-ising-conformal-limit/; “plain-pro” means research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/; P33j means research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.j/.
 
 | Source/path | Actual blob | UTF-8 B / literal LF | SHA-256 |
 |---|---|---:|---|

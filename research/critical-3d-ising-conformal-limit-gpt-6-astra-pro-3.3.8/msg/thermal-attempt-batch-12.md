@@ -34,7 +34,7 @@ The complete own ENTRY.md, input/README.md, and the common full problem were rea
 | critical-3d-ising-conformal-limit | work/normalization-flow.md | Existing two-scale convergence and independent amplitude-series requirement. |
 
 Every table path has fixed URL
-https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/UNIT/PATH .
+https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/UNIT/PATH .
 
 The primary [ADC v4 text](https://arxiv.org/html/1912.07973v4#S5.SS3) was inspected at Proposition 5.4 and Corollary 5.5, confirming dimension-general monotonicity and coefficient-one axis comparison. The primary [CIV04 PDF](https://www.unige.ch/math/folks/velenik/papers/CIV04.pdf) was inspected at Theorem 5.1 and its Ising discussion, pages 20–22, to check the peer's fixed-subcritical simple-pole scope. The latter is an audit fact only and not a premise of the new theorem.
 

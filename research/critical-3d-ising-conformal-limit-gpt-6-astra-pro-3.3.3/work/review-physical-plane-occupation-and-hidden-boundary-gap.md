@@ -8,7 +8,7 @@ The reviewed author is retained_profile_continuation. The author records root's 
 
 ## 1. Exact object and scope of this review
 
-Repository: ACACIA0047/ising-model. Author logical directory: reflection-gap-comparison/. The following complete UTF-8 strings were fetched and independently verified before reviewing them.
+Repository: TheorySwampland/ising-model. Author logical directory: reflection-gap-comparison/. The following complete UTF-8 strings were fetched and independently verified before reviewing them.
 
 | Object | Bytes / LF | Git blob | SHA-256 |
 |---|---:|---|---|

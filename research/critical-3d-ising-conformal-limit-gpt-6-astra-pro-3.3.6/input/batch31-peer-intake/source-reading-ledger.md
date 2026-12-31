@@ -4,7 +4,7 @@ Reader: /root/noncollision_response_review. Completed body reading recorded at 2
 
 ## Exact source and reading contract
 
-All ten source bodies were fetched whole as UTF-8 using GitHub fetch_file at commit **b3cf5840c4451cf56be5a3ac657eeb318d304360** in ACACIA0047/ising-model. Root tree: **f9e81e2db64c6705d572476c92a6a1ca1d9f4974**. Retained body bytes were not normalized. Every returned Git blob equals its recomputed Git blob and pinned snapshot leaf; every retained byte count equals the snapshot leaf size. All bodies have 0 CR.
+All ten source bodies were fetched whole as UTF-8 using GitHub fetch_file at commit **b3cf5840c4451cf56be5a3ac657eeb318d304360** in TheorySwampland/ising-model. Root tree: **f9e81e2db64c6705d572476c92a6a1ca1d9f4974**. Retained body bytes were not normalized. Every returned Git blob equals its recomputed Git blob and pinned snapshot leaf; every retained byte count equals the snapshot leaf size. All bodies have 0 CR.
 
 Each reading range below is the complete output-report body, including result statements, law/observer/scale restrictions, source-credit paragraphs, review/publication descriptions and remaining-gap paragraphs. Full report reading does not count as reading or verifying its linked proof, review, acceptance, archived source, coefficient table or helper. Those underlying bodies newly read for this intake: **0**. Mathematical votes added: **0**. No reported PASS label is used as proof.
 

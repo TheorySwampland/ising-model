@@ -54,7 +54,7 @@ def byte_members(freeze_path, key):
 
 
 scope_data = raw(BASE/'source-scope.json')
-assert sha256(scope_data).hexdigest() == '140a6b52807d74394388826645cd2815841237db6143dd6cbc382e770f6269ce'
+assert sha256(scope_data).hexdigest() == '617735f930ab683863271e96a99806061e2c54cc32fee4a8cd7182d06d7313ee'
 scope = json.loads(scope_data)
 assert len(scope['records']) == len({row['sha256'] for row in scope['records']}) == 73
 assert scope['source_objects_distinct'] == 73

@@ -16,7 +16,7 @@ The entire eight-file author packet was read: the 302-LF main; source ledger 46 
 
 At 17:37:15.415357 UTC, the initial audit checked 21 identity declarations: the freeze main and seven bound entries; the source manifest main, six file entries and two source identities; the two canonical-index returned blobs; and the two exact assignment identities. Eight exact reviewer input copies were made. Ten older packet objects were guarded by metadata only. There were zero differences. Those ten protected bodies are not fresh semantic reads or TI premises. Counts and cryptographic identities establish which text was examined, not whether its mathematics is true.
 
-Both operative sources were freshly fetched read-only with the GitHub plugin at repository ACACIA0047/ising-model, immutable B32 commit **4286cb6dc07f85934a8f1e381a9a30d622f36933**. At 17:37:43.097663 UTC, complete returned UTF-8, recomputed blobs, separately returned blobs, canonical index entries, author source bodies and reviewer copies agreed. The exact canonical files below the own-unit path are:
+Both operative sources were freshly fetched read-only with the GitHub plugin at repository TheorySwampland/ising-model, immutable B32 commit **4286cb6dc07f85934a8f1e381a9a30d622f36933**. At 17:37:43.097663 UTC, complete returned UTF-8, recomputed blobs, separately returned blobs, canonical index entries, author source bodies and reviewer copies agreed. The exact canonical files below the own-unit path are:
 
 | Source | Canonical suffix | Bytes / LF / CR | SHA256 | Git blob |
 |---|---|---:|---|---|

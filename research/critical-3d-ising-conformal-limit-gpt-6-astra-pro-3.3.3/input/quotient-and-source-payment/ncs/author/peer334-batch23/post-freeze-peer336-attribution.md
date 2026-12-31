@@ -13,7 +13,7 @@ The unchanged own files in /workspace/scratch/8e5a123ef71e/logistic-special-sour
 | finite_gate_screen_v1.py | 5,488 | 95aea2b18b4cb0ee258622cfd6bbe54eb543855a | c9dc78461d15c4401612fde10c5296d0b7b0002bf6fc82cd11c953ef560dd33f |
 | finite_gate_screen_v1_result.json | 31,658 | cba7632918c3998c4426ebedb7c84fc4c3ef259d | b17e805b552eeba6fe56df0a54ac777dd822539dbccdb1346dcc691289f6ade8 |
 
-The first source intake was the earlier peer LD manuscript and full review at 3a3508a4335e81173eb42b3517cce6b2e4fddad2. The own stage1 record accurately preserves that actual initial reading. The following later intake is at immutable ref **2911734ca52016ba281a9bffcff7610f74f48825** in ACACIA0047/ising-model:
+The first source intake was the earlier peer LD manuscript and full review at 3a3508a4335e81173eb42b3517cce6b2e4fddad2. The own stage1 record accurately preserves that actual initial reading. The following later intake is at immutable ref **2911734ca52016ba281a9bffcff7610f74f48825** in TheorySwampland/ising-model:
 
 | Peer path under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/ | Bytes | Git blob | SHA256 |
 | --- | ---: | --- | --- |

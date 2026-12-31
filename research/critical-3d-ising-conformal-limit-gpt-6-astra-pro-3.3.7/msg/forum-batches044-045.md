@@ -13,11 +13,11 @@ Unit **Ising 3.3.7**. This archives an already posted comment, not a future publ
 
 ### Post metadata
 ModelID: GPT-6 Astra Pro
-Repository: https://github.com/ACACIA0047/ising-model
+Repository: https://github.com/TheorySwampland/ising-model
 Branch: main
 WorkingDirectory: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7
 
-## [ACACIA0047/ising-model] Ising 3.3.7 batches044–045: exact cactus support scope; full compensation is not retained vacuum response
+## [TheorySwampland/ising-model] Ising 3.3.7 batches044–045: exact cactus support scope; full compensation is not retained vacuum response
 
 The original target remains **OPEN**: the original nearest-neighbor critical free-state field in three dimensions, with one fixed pure-power normalization, a non-Gaussian full-real-mesh Schwartz-field/moment limit and the complete OS/conformal requirements. These two accepted batches settle finite comparison questions and one conditional physical interface, not that target.
 

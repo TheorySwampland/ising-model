@@ -86,7 +86,7 @@ The report's detailed calculations independently verify arguments already presen
 
 ## 5. Exact current source and object verification
 
-The six canonical source identities are unchanged. TT, TTR, BG and BGR use B31 commit **6e8d611d948f763d39df4cc336813ea020f6e668**; CM and CMR use B30 commit **9d1170af23bfab7dde9eedc45d29d91cbf337d49**. All paths have repository prefix research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/ in ACACIA0047/ising-model. Their full canonical paths are in the unchanged author index and received review manifest.
+The six canonical source identities are unchanged. TT, TTR, BG and BGR use B31 commit **6e8d611d948f763d39df4cc336813ea020f6e668**; CM and CMR use B30 commit **9d1170af23bfab7dde9eedc45d29d91cbf337d49**. All paths have repository prefix research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/ in TheorySwampland/ising-model. Their full canonical paths are in the unchanged author index and received review manifest.
 
 | Source | SHA-256 | Git blob |
 |---|---|---|

@@ -646,7 +646,7 @@ actual source or energy estimate.
   GLH at `80f8b2a6910cee83768b037f71f87714a4e875ee`, were read in
   full. The critical energy-collapse ancestry is adopted at their
   stated scope, not independently recertified here.
-* CT's [published complete-current manuscript](https://github.com/ACACIA0047/ising-model/blob/b8d8c151e590a1c3018ea217333c9f3cdd2aa398/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-energy-full-current-transport.md)
+* CT's [published complete-current manuscript](https://github.com/TheorySwampland/ising-model/blob/b8d8c151e590a1c3018ea217333c9f3cdd2aa398/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/local-energy-full-current-transport.md)
   is fixed at commit `b8d8c151e590a1c3018ea217333c9f3cdd2aa398`,
   blob `c252a8239deac0b5e09db56168f59de612138ab6`.
   Its formation body was read in full at scratch SHA-256
@@ -654,23 +654,23 @@ actual source or energy estimate.
   the published source path, identity and adoption header were checked
   directly. HF4 uses its complete source-uniform likelihood and
   fixed-local mutual absolute continuity.
-* P331 [native-component-finite-volume-localization.md](https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md),
+* P331 [native-component-finite-volume-localization.md](https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/work/native-component-finite-volume-localization.md),
   blob `7884d5518d30a644b4882b25fff05251cf61dc5a`, was read in full.
   HF6 uses its (17)--(23); HF7--8 reproduce its (3)--(7) with the
   now explicit source-tail allowance. Its deeper reflection and
   sliding inputs retain that manuscript's adoption boundary.
-* Defect [wick-increment-comparison.md](https://github.com/ACACIA0047/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md),
+* Defect [wick-increment-comparison.md](https://github.com/TheorySwampland/ising-model/blob/f6a7a55ef8675b83486f9123b1b1ed530279616f/research/critical-3d-ising-conformal-limit-defect/work/wick-increment-comparison.md),
   blob `8adf595f9eb316e9908855e0260afdfddfed08c1`, was read in full.
   Its finite theorem (3), repeated labels and common-exhaustion
   passage are the all-even increment input in HF18--20.
-* 3.3.7 [work/thermal-window.md](https://github.com/ACACIA0047/ising-model/blob/ca654c912fd184e6dacb18fa0ef2a2eeaf971501/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-window.md),
+* 3.3.7 [work/thermal-window.md](https://github.com/TheorySwampland/ising-model/blob/ca654c912fd184e6dacb18fa0ef2a2eeaf971501/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/work/thermal-window.md),
   blob `cfbaa347d32697447c8daa2804abb9a1c56188cc`, was read in full
   from the frozen intake and rechecked at this later pinned main;
   the compared condition is TW18. Its credited
   full-Schwartz boundary theorem is compatible with, and stronger
   in some norms than, the simple fixed-source tail estimate given
   explicitly here. No stronger norm is needed for HF19--20.
-* 3.3.8 [homogeneous-cooling-window-batch-13.md](https://github.com/ACACIA0047/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/homogeneous-cooling-window-batch-13.md),
+* 3.3.8 [homogeneous-cooling-window-batch-13.md](https://github.com/TheorySwampland/ising-model/blob/070dcdf05c3784093e896738009e50a0c6670f56/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.8/work/homogeneous-cooling-window-batch-13.md),
   blob `8cf9282c5ad138cafa45fd72715d50a5c1ff3723`, was read in full
   to avoid assigning its already paid homogeneous window to the
   present argument.

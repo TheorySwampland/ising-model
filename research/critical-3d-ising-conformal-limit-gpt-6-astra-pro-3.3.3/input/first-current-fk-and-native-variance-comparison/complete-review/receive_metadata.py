@@ -63,7 +63,7 @@ main = check(AUTHOR / author['main']['path'], author['main'])
 assert main['sha256'] == 'd2bff12c6995a2cbfd4bfb71aaed0b39a729e2b73fda8586f703a752725e601d'
 
 prep_data = read(PREP / 'preparation-freeze.json')
-assert sha256(prep_data).hexdigest() == '027ef3a589aea66cdaf935afc9157ce462aa746297561521c4a3f219595294b4'
+assert sha256(prep_data).hexdigest() == '3aab7cf2b3846b3464692628981fed0721247114d1b6be49237677fe6c7092c1'
 prep = json.loads(prep_data)
 assert len(prep['bound_files']) == 161
 for row in prep['bound_files']:

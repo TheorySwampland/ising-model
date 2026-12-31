@@ -4,7 +4,7 @@
 
 ## 1. 固定来源与采用范围
 
-仓库为 ACACIA0047/ising-model。本次通过 GitHub plugin 读取完整树，固定检查点
+仓库为 TheorySwampland/ising-model。本次通过 GitHub plugin 读取完整树，固定检查点
 
 \[
 \texttt{d61b33ea525c15c8392e678a069a67374d2029d7}.

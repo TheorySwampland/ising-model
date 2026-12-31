@@ -364,7 +364,7 @@ All exact source paths and identities are in the JSON. GN was previously read fr
 
 ### Peer CD provenance
 
-I personally fetched the complete CD209 body and its complete review87 from `ACACIA0047/ising-model` at immutable commit `bc175f5bff3d515466877fba44e8a886c1953bf3`. Exact source copies are `/workspace/scratch/f437ce306642/p47-review-source-cd-v2.md` and `/workspace/scratch/f437ce306642/p47-review-source-cd-review.md`. Their blobs were independently recomputed as `2571f1fd42ba0e35835edc1f96a17e1487b91c5d` and `cd85b100634c7d3da64d4bbf90bf03ea2cd4c2da`.
+I personally fetched the complete CD209 body and its complete review87 from `TheorySwampland/ising-model` at immutable commit `bc175f5bff3d515466877fba44e8a886c1953bf3`. Exact source copies are `/workspace/scratch/f437ce306642/p47-review-source-cd-v2.md` and `/workspace/scratch/f437ce306642/p47-review-source-cd-review.md`. Their blobs were independently recomputed as `2571f1fd42ba0e35835edc1f96a17e1487b91c5d` and `cd85b100634c7d3da64d4bbf90bf03ea2cd4c2da`.
 
 Removing the four publication-navigation lines in memory only leaves 19485 B /205 LF, SHA256 `da6d4d31c0cbc7fa1027017a8a27ea7e9cff95ece946fc8b8636d3755bfb9007`, blob `c50f99024ca763bb19d40e05875285f0ffab6672`, exactly the CD-v2 manuscript identified in that old review. The published source and copy were not edited. This is an identity binding; the old review remains historical, and its source/role declarations are not my reading credit.
 

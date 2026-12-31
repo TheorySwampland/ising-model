@@ -41,10 +41,10 @@ def member_records(data):
 def fixed_request(got):
     if 'request' in got:
         return got['request'], 'explicit saved request fields'
-    prefix = 'https://github.com/ACACIA0047/ising-model/blob/' + REF + '/'
+    prefix = 'https://github.com/TheorySwampland/ising-model/blob/' + REF + '/'
     if got.get('request_fixed_ref') != REF or not got.get('display_url', '').startswith(prefix):
         raise RuntimeError('Unrecognized retained governance GET schema')
-    return {'repository_full_name': 'ACACIA0047/ising-model', 'ref': REF,
+    return {'repository_full_name': 'TheorySwampland/ising-model', 'ref': REF,
             'path': got['display_url'][len(prefix):]}, 'saved fixed ref and returned exact display URL'
 
 def member_identity(authority, source):
@@ -116,7 +116,7 @@ def collect():
         copied = ROOT / 'sources' / (key + suffix)
         item = ident(copied)
         request, request_scope = fixed_request(got)
-        if request['ref'] != REF or request['repository_full_name'] != 'ACACIA0047/ising-model':
+        if request['ref'] != REF or request['repository_full_name'] != 'TheorySwampland/ising-model':
             raise RuntimeError('Wrong fixed remote request: ' + key)
         if got['encoding'] != 'utf-8' or copied.read_bytes() != got['content'].encode('utf-8'):
             raise RuntimeError('UTF8 body mismatch: ' + key)

@@ -19,8 +19,8 @@ def verify(root,sha,destination):
   p=root/path; q=D/destination/path;q.parent.mkdir(parents=True,exist_ok=True)
   assert not q.exists();shutil.copyfile(p,q);assert p.read_bytes()==q.read_bytes()
  return {'original':str(root),'freeze':ident(f.read_bytes()),'packet_count':len(expected),'bound_count':len(objects),'copied_to':destination,'objects':checked}
-author=verify(B/'selected-scale-native-capture-frontier','96f40bc0b7c2a162d3fa4802e575c2b62689a5a232ced7aa43a61f27c9d6248a','author-packet')
-prep=verify(B/'selected-scale-native-capture-review/source-preparation','804e6aaa5213a82c70a62d6bc27f5213ac563b1647b4eaabac25e7b458343354','independent-source-preparation')
+author=verify(B/'selected-scale-native-capture-frontier','a216a758f5250639e58812ac8ccba51452b987272ba9f5e56cd0e0e7446c60a3','author-packet')
+prep=verify(B/'selected-scale-native-capture-review/source-preparation','b1d674e2f961cdd9bd39a86cf9e6df5f1d6d1d91b30f5096742f88b00def20fd','independent-source-preparation')
 out={'author':author,'preparation':prep,'metadata_only':True,'mathematical_programs':0,'received_helpers':0,'timing':'Verification after first complete candidate reading, with prior supplied pins; not claimed to precede that read.'}
 (D/'original-object-verification.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
 print(json.dumps({'author_files':author['packet_count'],'author_bound':author['bound_count'],'prep_files':prep['packet_count'],'prep_bound':prep['bound_count'],'all_equal':True}))

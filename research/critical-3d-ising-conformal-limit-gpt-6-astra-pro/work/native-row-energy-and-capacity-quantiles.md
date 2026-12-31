@@ -4,7 +4,7 @@ Ising 3.3.1. Author: `/root/peer_audit_c`. Research date: 2026-10-13 UTC. NRE-v1
 
 This note combines the old two-source occupation exponential majorant with the old original-native mass quantile. The additional step controls every covariance-energy row of the actual component in one fixed macroscopic box, with high probability, before choosing a native counting-measure trial. At every sufficiently large real scale this replaces the triple-bubble capacity certificate by a squared bubble and one logarithm. On the already established SQ list, combination with the old radial-path certificate gives the explicit Binder lower bound \(cR^{-1/3}[\log(2+R)]^{-5/3}\). This is a vanishing lower bound, not a fixed positive Binder amplitude.
 
-All direct and comparison sources are pinned to repository `ACACIA0047/ising-model`, commit `5290db959478b408f7aa42750f4d04675517a2fc`. The personal ledger records full bodies, actual reading, old roles and partial navigation. No source program, mathematical checker, enumeration, simulation or CAS was run. No other unit or frozen predecessor was changed.
+All direct and comparison sources are pinned to repository `TheorySwampland/ising-model`, commit `5290db959478b408f7aa42750f4d04675517a2fc`. The personal ledger records full bodies, actual reading, old roles and partial navigation. No source program, mathematical checker, enumeration, simulation or CAS was run. No other unit or frozen predecessor was changed.
 
 ## 1. Original law, quantities and theorem
 

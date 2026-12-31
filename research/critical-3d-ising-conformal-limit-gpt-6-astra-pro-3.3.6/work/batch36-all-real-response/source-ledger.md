@@ -50,7 +50,7 @@ The old WD85LF and JP80LF author ledgers, the WD56LF acceptance plus845LF identi
 
 ## 4. Exact repository custody and raw-response boundary
 
-There have been **zero new remote GETs in this task**. Every used remote body is preserved with its actual earlier request and complete return. The repository is ACACIA0047/ising-model.
+There have been **zero new remote GETs in this task**. Every used remote body is preserved with its actual earlier request and complete return. The repository is TheorySwampland/ising-model.
 
 OM,OA,OMR,OMA are the four filenames in the table under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/ at immutable4271625947f2e8aca103bbbc38ebed1f80bface7. AM59 uses that same pin and prefix plus restart-2026-10-12-0118/all-order-coupling-monotonicity.md. These five actual returned bodies belong to root's GRM acquisition, not to a GET by this actor. The original complete containers, copied without normalization, are grm-inputs/canonical-source-responses.json and grm-inputs/am59-canonical-response.json.
 

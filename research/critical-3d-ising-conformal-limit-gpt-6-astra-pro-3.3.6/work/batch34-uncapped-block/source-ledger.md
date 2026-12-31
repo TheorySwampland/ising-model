@@ -15,15 +15,15 @@ The four complete bodies total 1119 LF / 110645 bytes. The separate source-copy-
 
 ## 2. Immutable authority and local copy paths
 
-CMU and CMUR were personally fetched and read in full during the previous CP development, at immutable peer commit `b5563638a48766eb24c75e49b4c4d7318aa44381` in ACACIA0047/ising-model. They are reused here from original-whole-pool-response-development/sources/cmu-main.md and sources/cmu-review.md respectively. The exact structured responses remain in that prior frozen directory's source-fetch-records.json; no new response was obtained for UB.
+CMU and CMUR were personally fetched and read in full during the previous CP development, at immutable peer commit `b5563638a48766eb24c75e49b4c4d7318aa44381` in TheorySwampland/ising-model. They are reused here from original-whole-pool-response-development/sources/cmu-main.md and sources/cmu-review.md respectively. The exact structured responses remain in that prior frozen directory's source-fetch-records.json; no new response was obtained for UB.
 
-- CMU canonical URL: https://github.com/ACACIA0047/ising-model/blob/b5563638a48766eb24c75e49b4c4d7318aa44381/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md
-- CMUR canonical URL: https://github.com/ACACIA0047/ising-model/blob/b5563638a48766eb24c75e49b4c4d7318aa44381/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md
+- CMU canonical URL: https://github.com/TheorySwampland/ising-model/blob/b5563638a48766eb24c75e49b4c4d7318aa44381/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md
+- CMUR canonical URL: https://github.com/TheorySwampland/ising-model/blob/b5563638a48766eb24c75e49b4c4d7318aa44381/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md
 
 MB is the unchanged local author-frozen original-response-family-development/actual-monochromatic-block-response-ceiling.md. MBR is the unchanged monochromatic-block-response-review/independent-review.md. The MB author freeze is SHA256 `9f0e139bbfd5f25845f51b13b2d843f385cca3882d33f0a68d1b9e96150ad18c`. The final full MBR receipt is SHA256 `785343790f427bb641af8247a24273b75eefb7bd79e5cc4fb77d7fa5d0634344`. The new canonical GETs, saved in canonical-publication-responses.json, independently verify publication of these exact frozen bodies; no author's or root's remote-read action is inherited.
 
-- MB canonical URL: https://github.com/ACACIA0047/ising-model/blob/e1b8039a7b5697e417034656ee580833b81ded1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch33-block-ceiling/actual-monochromatic-block-response-ceiling.md
-- MBR canonical URL: https://github.com/ACACIA0047/ising-model/blob/e1b8039a7b5697e417034656ee580833b81ded1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch33-block-ceiling/independent-review.md
+- MB canonical URL: https://github.com/TheorySwampland/ising-model/blob/e1b8039a7b5697e417034656ee580833b81ded1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch33-block-ceiling/actual-monochromatic-block-response-ceiling.md
+- MBR canonical URL: https://github.com/TheorySwampland/ising-model/blob/e1b8039a7b5697e417034656ee580833b81ded1d/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch33-block-ceiling/independent-review.md
 
 Before UB development, this author actually received the full MBR review and evidence and saved original-response-family-development/author-review-acceptance.md, SHA256 `5fe96f6c2f7effc19fe8b35f986269e10472bc67c725f5f41d4f3151ef70a8c8`, plus its identity JSON, SHA256 `9bf62ece60e95dafaeca8e4d2b150e971b70cc95ecc66792d8a75f5396cb816b`. Those are reception evidence and role history, not new mathematical inputs or a second MB vote.
 

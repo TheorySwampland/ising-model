@@ -26,9 +26,9 @@ def write_json(path, value):
 packets = []
 for copied, original, expected_freeze, expected_count in [
     ('author-packet', 'all-strength-even-followup',
-     '36c05a2ab0a3fa3b2f12f6e198460c3b0380e094e707735e1bbc1e2cbc3320d5',29),
+     '8d249a57dbe69500f46d82b818f0200c3bc71062a13434465fd07e8c1d05a204',29),
     ('source-preparation', 'all-strength-even-review/source-preparation',
-     'bbb051e29b55a7aa92891a2b7f85f4c5488b0c01a85dea34224b1c70872ca370',21)]:
+     '5b03a10850d7fcb25ca5edbcb2587219d18d3e064a95aef06dca4a21d7cee97c',21)]:
     folder = HERE/copied
     freeze = folder/'freeze.json'
     assert identity(freeze)['sha256'] == expected_freeze

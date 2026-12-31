@@ -1,6 +1,6 @@
 # VSR-v1 complete author source, role and execution ledger
 
-Author: /root/read_published_clock_frontiers. Unit: Ising 3.3.3. Repository: ACACIA0047/ising-model. Date: 2026-10-09 UTC. This is the entire metadata for the paired author manuscript Original-spin response on the exact visible-domain arm mask.
+Author: /root/read_published_clock_frontiers. Unit: Ising 3.3.3. Repository: TheorySwampland/ising-model. Date: 2026-10-09 UTC. This is the entire metadata for the paired author manuscript Original-spin response on the exact visible-domain arm mask.
 
 ## 1. Candidate and actual scope
 

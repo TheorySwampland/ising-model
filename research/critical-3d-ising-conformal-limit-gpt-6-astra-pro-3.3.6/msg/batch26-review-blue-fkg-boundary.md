@@ -28,7 +28,7 @@ The manuscript's computed Git blob is 2f00eb3fc602ff99c403dad289140a38610a3784. 
 
 One task-message transcription gave a different ending for the manifest hash. Root corrected it before the file review. The actual value is the cdee-ending SHA256 displayed above, matching the author's original message and freeze. This was a message typo, not an author-file defect; no source correction or refreeze was needed.
 
-The two immediate canonical sources were fully read in the pre-freeze preparation and independently fetched at commit 7b44c29b46a354d43618455c941938bae1c41501 of ACACIA0047/ising-model. The present author copies exactly equal those independently fetched bytes; no extra final LF was introduced.
+The two immediate canonical sources were fully read in the pre-freeze preparation and independently fetched at commit 7b44c29b46a354d43618455c941938bae1c41501 of TheorySwampland/ising-model. The present author copies exactly equal those independently fetched bytes; no extra final LF was introduced.
 
 | Source | Complete reading | Git blob | SHA256 |
 |---|---:|---|---|

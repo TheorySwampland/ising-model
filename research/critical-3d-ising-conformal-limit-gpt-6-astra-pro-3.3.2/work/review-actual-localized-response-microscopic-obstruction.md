@@ -828,7 +828,7 @@ The reviewer wrote only within intake/microscopic_response_independent_review/. 
       "sha256": "cc2bda5064c9da1f3052209d375feb5effa1ec69ea1ce058401de3ad23d54f83",
       "reading": "complete fresh textual reading in this MO independent review",
       "fresh_immutable_fetch": {
-        "repository": "ACACIA0047/ising-model",
+        "repository": "TheorySwampland/ising-model",
         "commit": "d95c5d26f9741ec2fd983d1c9439ef7b1bd21196",
         "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-gaussian-field-removal.md"
       }
@@ -842,7 +842,7 @@ The reviewer wrote only within intake/microscopic_response_independent_review/. 
       "sha256": "e34422b6d49b1fb63927f22433711346ecc5d5f480f60e8412413c4507d0498b",
       "reading": "complete fresh textual reading in this MO independent review",
       "fresh_immutable_fetch": {
-        "repository": "ACACIA0047/ising-model",
+        "repository": "TheorySwampland/ising-model",
         "commit": "d95c5d26f9741ec2fd983d1c9439ef7b1bd21196",
         "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/review-variance-density-envelope.md"
       }
@@ -856,7 +856,7 @@ The reviewer wrote only within intake/microscopic_response_independent_review/. 
       "sha256": "88e2966606bba80dcbcc6ce57a9d3f562bc8d10ce2abacdeb2b1287d1fb09e75",
       "reading": "complete fresh textual reading in this MO independent review",
       "fresh_immutable_fetch": {
-        "repository": "ACACIA0047/ising-model",
+        "repository": "TheorySwampland/ising-model",
         "commit": "d95c5d26f9741ec2fd983d1c9439ef7b1bd21196",
         "path": "research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/variance-density-envelope.md"
       }

@@ -62,7 +62,7 @@ received = [copy(AUTHOR / row['path'], 'received-rpf/' + row['path'], row) for r
 received.append(copy(AUTHOR / 'rpf-freeze.json', 'received-rpf/rpf-freeze.json', author_freeze))
 source_manifest = load(AUTHOR / 'source-manifest.json')
 old_freezes = [verify_freeze(Path(row['path']), row['identity']) for row in source_manifest['old_frozen_integrity']]
-own_prep = verify_freeze(PREP / 'freeze.json', {'sha256': 'edaa10f4b23540192a1d6827608b1ae543a0442c735762e48fcb0b8ea6ddf32c'})
+own_prep = verify_freeze(PREP / 'freeze.json', {'sha256': '3655431e625f50532eadc154e15c01e2d5b7991664eee4998e7d9026df4305e6'})
 prior = load(PREP / 'source-reading-coverage.json')
 prior_by_sha = {row['sha256']: row for row in prior['records']}
 sources = []

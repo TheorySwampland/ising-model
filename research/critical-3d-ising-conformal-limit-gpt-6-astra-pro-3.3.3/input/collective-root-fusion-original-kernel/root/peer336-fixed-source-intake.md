@@ -4,7 +4,7 @@
 
 ## 1. 固定范围与直接结论
 
-本任务开始时 fresh main 为 32788b3938e140caaa23b3b9cd8ef5a00e78824c，实际观察时间 2026-10-13 03:58:07 UTC。仓库 ACACIA0047/ising-model，以下相对路径均属于 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/，全部 GET 固定此 commit。本文形成时钟为 04:05:40 UTC；最终载体确认另行记录，不倒填为本地冻结。
+本任务开始时 fresh main 为 32788b3938e140caaa23b3b9cd8ef5a00e78824c，实际观察时间 2026-10-13 03:58:07 UTC。仓库 TheorySwampland/ising-model，以下相对路径均属于 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/，全部 GET 固定此 commit。本文形成时钟为 04:05:40 UTC；最终载体确认另行记录，不倒填为本地冻结。
 
 在本次有限导航及直接正文范围内，最新已采用批仍是 B40；work 顶层最新命名为 batch40-high-load-tail 与 batch40-linear-contact，ENTRY 与 B40 报告一致。OHT1–11 加完整 law/quantifier clarification 已有一份整篇非作者审查与真实作者接受。它确实提供 score 到原 jX 质量、原 j 质量及普通原概率的转换，但其明确假设是固定 uniform 0<=j<=B<infinity。
 

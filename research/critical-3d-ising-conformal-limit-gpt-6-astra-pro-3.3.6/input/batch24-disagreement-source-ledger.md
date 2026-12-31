@@ -2,7 +2,7 @@
 
 Unit Ising 3.3.6. 2026-10-12 UTC. Author intake and development record; not an independent review.
 
-All repository intake below is pinned to **7b44c29b46a354d43618455c941938bae1c41501** in ACACIA0047/ising-model. The scratch source copies match their canonical Git blobs exactly, including their final LF. The paired source-manifest.json records bytes, LF, SHA256 and ordinary Git blob SHA1. No repository object was written to calculate those identities.
+All repository intake below is pinned to **7b44c29b46a354d43618455c941938bae1c41501** in TheorySwampland/ising-model. The scratch source copies match their canonical Git blobs exactly, including their final LF. The paired source-manifest.json records bytes, LF, SHA256 and ordinary Git blob SHA1. No repository object was written to calculate those identities.
 
 ## Repository sources actually read
 

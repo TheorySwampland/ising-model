@@ -90,7 +90,7 @@ A direct extraction of all sixteen displayed HU-tagged blocks finds exact string
  identity, using zero-field spin-flip symmetry, yields
 @@ -335,11 +366,14 @@
  The complete EFNR body was actually read from
- [the immutable original-field-normalizer source](https://github.com/ACACIA0047/ising-model/blob/388e0d5856a451fe6857237ffcade012a7a1a895/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md),
+ [the immutable original-field-normalizer source](https://github.com/TheorySwampland/ising-model/blob/388e0d5856a451fe6857237ffcade012a7a1a895/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/exterior-field-normalizer-loss-and-subcritical-response.md),
  Git blob \(\mathtt{33db3c7b16e49cdc48149081f70bf2f6e1fd7d93}\),
 -25,009 bytes / 333 LF. Its finite arbitrary-nonnegative-field identity,
 -complete-subcritical-component passage and summable endpoint row

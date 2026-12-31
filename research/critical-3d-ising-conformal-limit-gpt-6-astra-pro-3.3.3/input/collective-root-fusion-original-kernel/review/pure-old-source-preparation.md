@@ -48,7 +48,7 @@ SP/RPF先固定sources、finite record/hole，再作outer free-volume与complete
 
 ## 固定来源表
 
-BASE=https://raw.githubusercontent.com/ACACIA0047/ising-model/1ea984d70f8767d8f2a8170caa8be1c74f097151/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/
+BASE=https://raw.githubusercontent.com/TheorySwampland/ising-model/1ea984d70f8767d8f2a8170caa8be1c74f097151/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/
 精确URL为BASE加表内相对路径。SP/IRM副本的manifest路径：input/root-fusion-and-selected-pool-response/author/source-manifest.json。
 
 | 对象 | 固定相对路径 | B / LF | native Git blob |

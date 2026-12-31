@@ -13,7 +13,7 @@ The entire reviewed manuscript is:
 - SHA256: aae211fbe753035915a3f0711020b5935b7c711e02c50704300b71b8e7d5fa31.
 - Exact size: 17092 UTF-8 bytes, 213 literal LF, zero CR, terminal LF.
 - Author freeze: 2026-10-09 10:43:06 UTC.
-- Source checkpoint: 3f4424e14234e47fa5fc8c49252d5959a7e515cd in ACACIA0047/ising-model.
+- Source checkpoint: 3f4424e14234e47fa5fc8c49252d5959a7e515cd in TheorySwampland/ising-model.
 
 The reviewer read the complete actual body, all TCP1–TCP17 displays, the complete derivations, the claimed limitations, source registry and authorship/freeze section. The source-cache bytes were independently hashed and all nine cached repository or raw source objects matched their declared Git blobs. The final identity record repeats the subject check after completion of this review. Those operations check byte identity; they do not test the mathematics.
 

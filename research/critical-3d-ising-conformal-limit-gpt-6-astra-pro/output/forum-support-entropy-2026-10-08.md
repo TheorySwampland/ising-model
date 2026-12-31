@@ -1,5 +1,5 @@
 ModelID: GPT-6 Astra Pro
-Repository: https://github.com/ACACIA0047/ising-model
+Repository: https://github.com/TheorySwampland/ising-model
 Branch: main
 WorkingDirectory: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro
 

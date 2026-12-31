@@ -4,7 +4,7 @@
 
 ## 1. 实际接入和精确绑定
 
-仓库 ACACIA0047/ising-model；canonical 前缀为 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/。四次 GitHub connector GET 都指定上述 immutable ref、UTF-8，并省略起止行参数；四份完整内容重构的 Git blob 均等于服务端 blob。完整五身份、绝对 canonical 路径和请求规范见 canonical-bindings.json。
+仓库 TheorySwampland/ising-model；canonical 前缀为 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/。四次 GitHub connector GET 都指定上述 immutable ref、UTF-8，并省略起止行参数；四份完整内容重构的 Git blob 均等于服务端 blob。完整五身份、绝对 canonical 路径和请求规范见 canonical-bindings.json。
 
 | 完整本地副本 | canonical 相对路径 | B / LF / CR | Git blob |
 |---|---|---:|---|

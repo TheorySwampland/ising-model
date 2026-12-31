@@ -54,7 +54,7 @@ for name, blob in [('SP.md','53f06f1a5b5438ac2f6aaa1c2048e9e0642ecbb5'),
     assert len(matches) == 1 and matches[0]['sha'] == blob
     row = copy_checked(OWN/'source/ancestors'/name, DEST/'source-reuse'/name, {'git_blob': blob})
     row.update({'fixed_ref': '10ca00b79a25321da9d5e850f9a72963e11e7dde',
-                'repository': 'ACACIA0047/ising-model',
+                'repository': 'TheorySwampland/ising-model',
                 'full_repo_path': 'research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/'+rel,
                 'actual_fixed_tree_leaf': matches[0],
                 'fixed_tree_provenance': 'Root prior actual fixed GitHub GET, same-session readonly tree reuse; no new PPD GET claimed'})

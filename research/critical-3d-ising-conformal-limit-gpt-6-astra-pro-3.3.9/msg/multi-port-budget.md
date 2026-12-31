@@ -98,7 +98,7 @@ DOI：10.1007/BF01608557。本地 acquisition 文件 /workspace/scratch/4c66b632
 采用的旧 own 接口：MP1 的原临界 \(V_N\asymp N^3\chi_n\)、\(\chi_n\to\infty\)、\(\chi_n\lesssim n^2\)，MT30 的全空间实际源势，正源 GHS/Lebowitz，旧 real-response / MS10.12 的 Lee--Yang Jensen 下界，MT8 和 MT32 的实际逐边第四种子与累计预算。MT30 的新全空间构造继续明确归属 multi_terminal；CS13 的真实 FKG 条件压缩机制也明确作为已有方法保留。新贡献是它对 unrestricted-cycle 的五度 remainder 的合法 extension 与 dense matching 原尺度后果。
 
 本批完整读了 root 定向建议的 3.3.6 文件：
-https://github.com/ACACIA0047/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch16-cycle-retained-margin-counterexample.md
+https://github.com/TheorySwampland/ising-model/blob/3f4424e14234e47fa5fc8c49252d5959a7e515cd/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch16-cycle-retained-margin-counterexample.md
 
 实际取得全文并按字节核得 23,164 B，SHA256 98111d27e882778e97aaf72c5a9929b7f36f3e2c89e658ec6f803130f5efb337，Git blob 477564ffdcf2c7bec3574ac93a51dd503ac5ac8f，与 root 提供身份一致。独立重构其 §§2--5 的 finite-cycle 二点/transfer-matrix 公式与 rational remainder 符号；其 256-cycle、\(\tanh J=31/32\)、全源证明的是 strengthened \(E+D_0\le2K\) 失败，不是 bare \(E<2K\) 或本原临界三维反例。后段 ancestry/gluing 的旧来源未继续展开，因此不采用。该文件只是本批失败边界的对照，没有成为 MP 定理前提。
 

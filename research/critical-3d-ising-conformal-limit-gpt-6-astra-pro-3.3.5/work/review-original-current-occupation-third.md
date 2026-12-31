@@ -272,7 +272,7 @@ E[M^p\mathbf1_{\{M>L\}}]\le10L^{p-3}\quad(0<p<3).
 
 ### 7.1 固定 peer 三件
 
-实际读的是 occupation_research/peer_inputs/ 的三份原样缓存。source 所记录的仓库为 ACACIA0047/ising-model，固定 ref 为 4df1a13a71a6d8f7d496d51d2186f4be167560b3，路径属于平等只读的 Ising 3.3.9/work/：
+实际读的是 occupation_research/peer_inputs/ 的三份原样缓存。source 所记录的仓库为 TheorySwampland/ising-model，固定 ref 为 4df1a13a71a6d8f7d496d51d2186f4be167560b3，路径属于平等只读的 Ising 3.3.9/work/：
 
 | 对象 | Bytes / LF | SHA256 | Git blob |
 |---|---:|---|---|

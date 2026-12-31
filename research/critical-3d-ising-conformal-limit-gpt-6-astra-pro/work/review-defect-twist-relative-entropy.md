@@ -9,7 +9,7 @@ The bound memo has 18,392 bytes and 197 lines, with:
 - SHA256 `e35747a239a2698478204ff98d4d30a5300a1fe12fb807b51142ffc360f84e99`;
 - Git blob `31c04176b34a68a3e777b110000984473ded7e16`.
 
-The full prism proof and companion report were read in their exact materialized forms. Their source snapshot is `ACACIA0047/ising-model` commit `047b2744f581ba861fe41424c559588792a20d72`, under `research/critical-3d-ising-conformal-limit-defect/`:
+The full prism proof and companion report were read in their exact materialized forms. Their source snapshot is `TheorySwampland/ising-model` commit `047b2744f581ba861fe41424c559588792a20d72`, under `research/critical-3d-ising-conformal-limit-defect/`:
 
 | Source | Exact identity |
 |---|---|

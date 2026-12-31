@@ -55,7 +55,7 @@ Finite GKS and the positive finite FKG lattice theorem remain named classical in
 
 ## 3. Complete canonical return custody
 
-Repository ACACIA0047/ising-model, prefix research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/. The complete old raw container is five-site-wheel-compensation-review/canonical-source-responses.json,134175 B/107 LF/CR0, SHA256 cdea12c0eb30e3e1a88986de88734b3cf11c04b434981ce80a8090b5b5c8d3c4, blobc15a20191c39f497de6ba81ee85f746b1864ec79. Its exact full copy is evidence/canonical-source-responses.json in this review directory.
+Repository TheorySwampland/ising-model, prefix research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/. The complete old raw container is five-site-wheel-compensation-review/canonical-source-responses.json,134175 B/107 LF/CR0, SHA256 cdea12c0eb30e3e1a88986de88734b3cf11c04b434981ce80a8090b5b5c8d3c4, blobc15a20191c39f497de6ba81ee85f746b1864ec79. Its exact full copy is evidence/canonical-source-responses.json in this review directory.
 
 | Complete source return | Immutable request ref | Path after the prefix | Returned/recomputed Git blob |
 |---|---|---|---|

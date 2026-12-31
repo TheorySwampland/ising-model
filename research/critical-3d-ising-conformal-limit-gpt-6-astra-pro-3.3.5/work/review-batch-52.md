@@ -95,7 +95,7 @@ WPT 所需的固定路径矩极限带有其自己的真实一致可积性支撑�
 
 每项 SHA-256 的完整清单已绑定在本次全文核读且未修改的 batch52-source、copy-record 和 report-freeze 中，三份清单一致。没有对这些复制对象添加末尾 LF、改路径文字、改历史 pending 或改作者角色。
 
-WPT 三件固定 repo/ref 为 ACACIA0047/ising-model 的 4df1a13a71a6d8f7d496d51d2186f4be167560b3、单元 3.3.9。source、root 接收记录和 peer-raw-readbacks 中的三个原固定提交 raw 记录完全一致，并与本人此前完整读过的三件缓存及本次副本同字节。本次只核这些已有记录和本地字节，没有再向远端发起同行读取。
+WPT 三件固定 repo/ref 为 TheorySwampland/ising-model 的 4df1a13a71a6d8f7d496d51d2186f4be167560b3、单元 3.3.9。source、root 接收记录和 peer-raw-readbacks 中的三个原固定提交 raw 记录完全一致，并与本人此前完整读过的三件缓存及本次副本同字节。本次只核这些已有记录和本地字节，没有再向远端发起同行读取。
 
 第 51 批收据明确记录真实非强制更新、提交 6b50a565ad415fa538c062a7b8f5d9f444c1b656、30 个互异变更路径及每项 exact raw readback；其末态为 776 blobs、6 directories、782 entries。本人核对全部 30 个记录的路径/blob 与本次 baseline 对应，三份导航 before 也正是该收据末态。没有把计划收据或首版计数当作真实已发布结果。
 

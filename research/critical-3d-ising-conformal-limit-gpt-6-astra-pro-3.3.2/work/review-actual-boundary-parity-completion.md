@@ -6,7 +6,7 @@ Review date: 2026-10-09 UTC. Unit: **Ising 3.3.2**. Reviewer: **batch85_energy_b
 
 ## 1. Exact object, independence and reading scope
 
-The actual reviewed raw is Git blob **7dc42fbd170bbd29cb6958fd9e6102e7e1b057e1**, repository ACACIA0047/ising-model: **38534 UTF-8 bytes / 408 literal LF**, SHA256 **1d4789ee50fbfba1b3654d8b2f26b151fc0bb3d8d0dce91495abdf523b6d5a6e**. The complete actual body was fetched, its whole identity matched, and all LF1–408 were read, including every display ABP1–ABP29, the sources, self-audit and historical freeze paragraph. The manuscript's source checkpoint is **1b13e762a9e22e6ad3301324844fcd07a5fa73c1**.
+The actual reviewed raw is Git blob **7dc42fbd170bbd29cb6958fd9e6102e7e1b057e1**, repository TheorySwampland/ising-model: **38534 UTF-8 bytes / 408 literal LF**, SHA256 **1d4789ee50fbfba1b3654d8b2f26b151fc0bb3d8d0dce91495abdf523b6d5a6e**. The complete actual body was fetched, its whole identity matched, and all LF1–408 were read, including every display ABP1–ABP29, the sources, self-audit and historical freeze paragraph. The manuscript's source checkpoint is **1b13e762a9e22e6ad3301324844fcd07a5fa73c1**.
 
 Before receiving this frozen actual object I had not contributed to ABP's construction, drafts, proof steps or correction choices. My prior exposure consisted of root's title, object identity and list of issues to audit in the assignment. That was a synopsis, not an author consultation. I subsequently read the actual complete proof and direct sources and reconstructed the arguments below. I am an author of the separate RS, SRT and STA work, and was the nonauthor reviewer of the unrelated NRC proof; none is a proof role in ABP. Root's and global's ABP reconstruction remains coauthorship and is not counted as an independent vote. This review supplies one complete nonauthor role for this exact raw, not a second vote on any of its sources.
 
@@ -174,7 +174,7 @@ No canonical body or navigation map has yet been supplied to this reviewer. A la
 
 Binding completed by the same nonauthor reviewer, batch85_energy_bridge, on 2026-10-09 at 09:32:58 UTC. The entire preceding **27347-byte /171-LF actual review prefix** is preserved byte for byte. This section is a subsequent binding record; it does not rewrite the mathematical review or retrospectively change its reading scope.
 
-All four objects were freshly fetched in full from ACACIA0047/ising-model at 09:32:11 UTC. Each complete UTF-8 body matched its literal-LF count, SHA256 and Git blob identity, with no CR and a terminal LF:
+All four objects were freshly fetched in full from TheorySwampland/ising-model at 09:32:11 UTC. Each complete UTF-8 body matched its literal-LF count, SHA256 and Git blob identity, with no CR and a terminal LF:
 
 | Binding object | Actual Git blob | Bytes / LF | SHA256 |
 |---|---|---:|---|

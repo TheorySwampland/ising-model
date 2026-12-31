@@ -29,7 +29,7 @@ def copy_exact(src, dest):
 
 assert not (OUT/'freeze.json').exists()
 prep_freeze = json.loads((PREP/'freeze.json').read_text())
-assert identity(PREP/'freeze.json')['sha256'] == 'b0b05a00205e652c5c1a5819e56f8b298369b5f6678cd06235c2609193c5d6cb'
+assert identity(PREP/'freeze.json')['sha256'] == 'bd4a63ee5fb88f028dda038a428d70536f8925456816dce437187d153d55c997'
 for o in prep_freeze['objects']:
     got = identity(PREP/o['path'])
     for k in got:

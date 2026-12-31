@@ -4,7 +4,7 @@ Ising 3.3.4, endpoint likelihood draft, 2026-10-13. Author: `/root/audit_current
 
 ## Direct source
 
-The inherited fixed repository reference is `248d8ff0f6960e05850fb4d1ad5e43ac1554837c` of `ACACIA0047/ising-model`. Local source files were supplied by root under the shared checkout. Only the two new files in this directory were written by this actor.
+The inherited fixed repository reference is `248d8ff0f6960e05850fb4d1ad5e43ac1554837c` of `TheorySwampland/ising-model`. Local source files were supplied by root under the shared checkout. Only the two new files in this directory were written by this actor.
 
 - **CMU main, complete 280 LF read:** `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md`. Direct operative contracts: CMU1–6 (original law and field), CMU14–18 (same-corridor homogeneous lower bound and exact likelihood sum), and the bounded-radius remainder. CMU's full proof and its stated restrictions were read; the original external ADC/SUI/MMS source chain was not newly audited. Its contracted axial argument remains credited to CMU/GRC and their prerequisites.
 - **CMU complete review read:** `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-fixed-corridor-moments-and-uncapped-whole-pool-coefficient.md`. Its exact reviewed main is 23,980 B / 280 LF, Git blob `8db784d19087441bbf6d270010073eaace32a3c7`. Its existing scoped PASS does not review the present endpoint extension and creates no new vote here.

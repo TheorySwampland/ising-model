@@ -46,7 +46,7 @@ def preserve_packet(source, target, expected_freeze_sha):
             'objects':verified}
 
 author=preserve_packet(AUTHOR,'author-packet',
- 'e5bcad8ddbe899c9eb078cb591f07698d5cf11e93806249d30e334a11fca42ca')
+ '615b9aa9e3ee0fea2be387371c471c91ebaadc9cb4a7781ef545cd016a48e0fd')
 prep=preserve_packet(PREP,'source-preparation',
  'c9bde7d8d8dbd791edf0a0d2d3261d1994bae6a004b153115f758bfad41e895c')
 assert author['bound_objects_verified']==19 and author['total_files_preserved']==20

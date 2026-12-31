@@ -48,7 +48,7 @@ Audit_scale 写出了两 cavity 的共同 sign-oscillation bound、有限 normal
 
 Own CC **0f31bc91afb452a16bf23c863f7caef3dbb7d0ac** 的 §§1–5 本次完整重读，包括 CC17–19 后的 section 5 结尾；已有 complete finite-D sign product、raw partition law 与 FKG，section 5 原无限态 passage 通过 bounded cylinders，不给无限 membership conditional partition law。Own DR **01372e4e49b8c54ce205ad510bd96064ff9000af** 的 §§1–3.1 本次完整重读，包括 DR19 后的 site-component 范围；其无限 reveal 与 conditional q Gibbs specification、epsilon 常数完整保留。Own FE final v2 **472d046e9bea742c81ca75decdf775766e6328f4** 及完整审稿 **0384c53cbac44f8f30c4db7947c8de780c244759** 此前已经实际全文读过，本次重读 main §§1–5 至 FE25 附近的 q averaged plus comparison；不新增对 ADS 原论文全文的阅读声明。
 
-以下通过 GitHub plugin 的 fetch_file 在真实固定 remote snapshot **a9c725e882d4169d5a8ce5bb30f21ed11b1a9d43** 实际取得。仓库均为 ACACIA0047/ising-model；unit 地位平等，以模型、假设和已读证明范围判断。
+以下通过 GitHub plugin 的 fetch_file 在真实固定 remote snapshot **a9c725e882d4169d5a8ce5bb30f21ed11b1a9d43** 实际取得。仓库均为 TheorySwampland/ising-model；unit 地位平等，以模型、假设和已读证明范围判断。
 
 | Unit 与仓库路径 | 实际 blob | 本次实际语义读域及范围 |
 | --- | --- | --- |

@@ -363,7 +363,7 @@ I personally read the entire current main at LF1–160,161–320,321–443, ever
 
 The nine complete immediate source bodies contain 3056 LF and 276800 bytes. NQ/NQR, NG/NGR and TI/TIR are the exact paired source versions. Both complete NW reports are retained: NWR1 targets frozen NWv1 and carries the required R1 finding; NWR2 targets NWv2 and explicitly retains NWR1's complete proof and historical required item. I checked both target SHA256 and blob strings and the full NWR1 hash in NWR2.
 
-NQ/NQR have the preserved GitHub request pin 4286cb6dc07f85934a8f1e381a9a30d622f36933; TI/TIR have e1b8039a7b5697e417034656ee580833b81ded1d, in ACACIA0047/ising-model. These are the four complete returns that I personally fetched in NW, not new AW GETs. I freshly inspected every raw nonbody field and compared each entire decoded UTF-8 body to the current exact source copy. NG/NGR and NW/NWR1/NWR2 retain accepted local provenance; I assign no unobserved remote publication ref.
+NQ/NQR have the preserved GitHub request pin 4286cb6dc07f85934a8f1e381a9a30d622f36933; TI/TIR have e1b8039a7b5697e417034656ee580833b81ded1d, in TheorySwampland/ising-model. These are the four complete returns that I personally fetched in NW, not new AW GETs. I freshly inspected every raw nonbody field and compared each entire decoded UTF-8 body to the current exact source copy. NG/NGR and NW/NWR1/NWR2 retain accepted local provenance; I assign no unobserved remote publication ref.
 
 The current author directory contains 23 complete formation objects: 22 unchanged old copies and one preserved first AW draft. I independently compared all 31 source/old-formation copy edges in complete bytes. The first draft is not miscounted as part of the earlier 22-copy snapshot.
 

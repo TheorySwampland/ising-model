@@ -11,7 +11,7 @@ The [continuation frontier](continuation-frontier-2026-10-07.md) states the resu
 Date: 2026-10-07. Read-only review for Ising 3.3.1.
 
 All new retrievals in this review use the fixed remote commit
-**36721ad31a54f84965e18069de05c8c2c9e664d6** of ACACIA0047/ising-model.
+**36721ad31a54f84965e18069de05c8c2c9e664d6** of TheorySwampland/ising-model.
 Only this scratch memorandum was written. No repository file was changed.
 
 ### Findings

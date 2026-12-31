@@ -2,7 +2,7 @@
 
 Reader: `/root/conformal_os_bridge`, unit Ising 3.3.6. Date: 2026-10-12 UTC.
 
-All repository reads in this investigation are fixed at `ACACIA0047/ising-model` commit `a1652b10811853f33f8edecee321b1136deec823`. The sources are read-only. This is new source adoption and mathematical route analysis; it is not a new independent review of B22, which this reader authored, or a recertification of every P3310 ancestor. P3310's formation labels such as `/root/survey_recent` refer to that source's own session, not to this thread's similarly named agents.
+All repository reads in this investigation are fixed at `TheorySwampland/ising-model` commit `a1652b10811853f33f8edecee321b1136deec823`. The sources are read-only. This is new source adoption and mathematical route analysis; it is not a new independent review of B22, which this reader authored, or a recertification of every P3310 ancestor. P3310's formation labels such as `/root/survey_recent` refer to that source's own session, not to this thread's similarly named agents.
 
 ## Complete source reading and exact identity
 

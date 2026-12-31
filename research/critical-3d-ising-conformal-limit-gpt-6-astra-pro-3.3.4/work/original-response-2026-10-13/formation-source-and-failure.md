@@ -20,7 +20,7 @@ All GitHub files below were retrieved through the GitHub plugin at the immutable
 \[
  \texttt{7ae1b559dda523210d29d6ce7c0ca5764bd082ad}.
 \]
-The repository is [ACACIA0047/ising-model](https://github.com/TheorySwampland/ising-model). The exact full paths and Git blob identities are recorded in [source identities](source-identities.json). None was read from an assumed peer branch or a stale main alias.
+The repository is [TheorySwampland/ising-model](https://github.com/TheorySwampland/ising-model). The exact full paths and Git blob identities are recorded in [source identities](source-identities.json). None was read from an assumed peer branch or a stale main alias.
 
 The external primary statement source is Duminil-Copin and Panis, *New lower bounds for the (near) critical Ising and \(\varphi^4\) models' two-point functions*, [arXiv:2404.05700v2](https://arxiv.org/html/2404.05700v2), version dated 10 January 2025. This actor personally displayed and read the model definitions, norm convention, classical formulas (1.6) and (1.7), and surrounding discussion, including the conditional exponent discussion. Browser text lines 33–158 were displayed. The exact borrowed facts are the all-nonzero-site \(d=3\) free critical lower bound \(c|z|_\infty^{-2}\) and upper bound \(C|z|_\infty^{-1}\). The origin is included using \(G(0)=1\) with adjusted constants.
 

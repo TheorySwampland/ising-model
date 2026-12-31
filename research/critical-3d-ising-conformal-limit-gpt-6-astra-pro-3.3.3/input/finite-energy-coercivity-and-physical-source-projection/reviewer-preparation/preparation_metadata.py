@@ -149,7 +149,7 @@ def audit():
     decoded = get['structuredContent']['content'].encode('utf-8')
     check('fresh fixed LTS acceptance content / offered bytes', decoded == Path(target['path']).read_bytes(), True)
     check('fresh LTS acceptance fixed URL', get['structuredContent']['display_url'],
-          'https://github.com/ACACIA0047/ising-model/blob/' + target['repository_ref'] + '/' + target['repository_path'])
+          'https://github.com/TheorySwampland/ising-model/blob/' + target['repository_ref'] + '/' + target['repository_path'])
     histories = []
     for label, length, size, sha, blob in [
         ('peer338-b23-formation', 145, 10207, 'a05b499e866d1aa11b32dca8ef56bc26b089293f8d8c69f38a59b69969da59a5', '8e2bd3112d41c11a64ebf22c33662172e7ee0502'),

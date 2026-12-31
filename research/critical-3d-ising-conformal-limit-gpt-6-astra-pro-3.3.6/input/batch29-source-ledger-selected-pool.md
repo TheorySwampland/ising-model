@@ -4,7 +4,7 @@ This ledger accompanies literal-full-probe-pool-gap.md, PN1–18. It records an 
 
 ## Fixed canonical inputs
 
-Repository: ACACIA0047/ising-model. SAC and OPP use immutable main e939f2339f308fb4fa47d9b16a4aa76b033fcab3. SSG and WPV use SAC's immutable input pin 7ff512d8cf5a69fa91b8282a1420848d311578e8. Every canonical URL below includes its exact commit and full path; every local source is in sources/.
+Repository: TheorySwampland/ising-model. SAC and OPP use immutable main e939f2339f308fb4fa47d9b16a4aa76b033fcab3. SSG and WPV use SAC's immutable input pin 7ff512d8cf5a69fa91b8282a1420848d311578e8. Every canonical URL below includes its exact commit and full path; every local source is in sources/.
 
 | ID | Canonical source | Git blob | LF / bytes | SHA256 |
 |---|---|---|---:|---|

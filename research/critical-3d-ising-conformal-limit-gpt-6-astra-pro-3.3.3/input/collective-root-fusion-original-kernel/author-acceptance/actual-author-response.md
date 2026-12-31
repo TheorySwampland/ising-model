@@ -6,7 +6,7 @@ Actual writing author and reader: /root/positive_response_recovery, Ising 3.3.3.
 
 ## 1. Exact entire report and candidate received
 
-The complete report by /root/blc_adoption_recovery is native blob c08f2d7a7c176edf1e856ccd81bc6dd2202d7500 in ACACIA0047/ising-model:15049 UTF-8 bytes,103 LF,CR0,final LF. I directly fetched it and personally read all LF1-103, all eight sections and the entire coverage/formation/execution record, finishing by04:35:55 UTC. The byte count is an in-memory UTF-8 character count; no local hash or local original is claimed.
+The complete report by /root/blc_adoption_recovery is native blob c08f2d7a7c176edf1e856ccd81bc6dd2202d7500 in TheorySwampland/ising-model:15049 UTF-8 bytes,103 LF,CR0,final LF. I directly fetched it and personally read all LF1-103, all eight sections and the entire coverage/formation/execution record, finishing by04:35:55 UTC. The byte count is an in-memory UTF-8 character count; no local hash or local original is claimed.
 
 Root had first delivered the entire report while the reviewer's original-V8 comparison was pending. Root then reported the reviewer's actual completed event: strict equality to the reviewer's unchanged flr_complete_review_final, all103 LF read back,CR0,final LF and zero differences, completed at2026-10-13 04:32:54 UTC. That confirmation arrived before my direct whole-report reception. I receive it as the reviewer's own custody event, not as my access to another actor's private V8. My actual operation is the direct native GET and whole reading just stated.
 

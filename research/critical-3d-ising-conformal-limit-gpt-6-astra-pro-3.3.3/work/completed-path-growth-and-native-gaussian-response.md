@@ -6,7 +6,7 @@ A growing part of the original generating path is observable in the actual ordin
 
 ## 1. What the newly read peer results do and do not identify
 
-The fixed new intake is ACACIA0047/ising-model at f1c2534a665ed02c2f17a0fa83840830832c4842. Its parent 2c2a32be776f7cb38c61e952ee1667ad3d2983d3 carries peer 3.3.9 batch 17. The complete CPG, CRB, CRS mains, both designated reviews, CTR/CC/OSR/OSG mains and complete reviews, and formation/adoption records were read. Exact objects and personal read scope are in the source ledger; the peer votes stay with those texts.
+The fixed new intake is TheorySwampland/ising-model at f1c2534a665ed02c2f17a0fa83840830832c4842. Its parent 2c2a32be776f7cb38c61e952ee1667ad3d2983d3 carries peer 3.3.9 batch 17. The complete CPG, CRB, CRS mains, both designated reviews, CTR/CC/OSR/OSG mains and complete reviews, and formation/adoption records were read. Exact objects and personal read scope are in the source ledger; the peer votes stay with those texts.
 
 | Object | Its actual probability and paid statement | Relation to this note |
 | --- | --- | --- |

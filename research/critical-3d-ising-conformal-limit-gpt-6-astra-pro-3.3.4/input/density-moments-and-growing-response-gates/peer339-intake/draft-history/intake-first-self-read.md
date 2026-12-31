@@ -1,6 +1,6 @@
 # Ising 3.3.9 batch 15/16：后置只读来源接入
 
-**接入者：/root/frontier_review；所属 unit：Ising 3.3.4。** 固定仓库 ACACIA0047/ising-model，main 截面 **2b3be30e2139654fd5ad7ad4953d7534b76b66e0**。这是在本人 PRT-v1 完整独审交付之后开始的独立 source-only 阶段；没有形成本 unit 新候选，没有产生新的定理审票或祖先审票。首次接触前实际时钟为 **2026-10-12 07:00:09 UTC**。
+**接入者：/root/frontier_review；所属 unit：Ising 3.3.4。** 固定仓库 TheorySwampland/ising-model，main 截面 **2b3be30e2139654fd5ad7ad4953d7534b76b66e0**。这是在本人 PRT-v1 完整独审交付之后开始的独立 source-only 阶段；没有形成本 unit 新候选，没有产生新的定理审票或祖先审票。首次接触前实际时钟为 **2026-10-12 07:00:09 UTC**。
 
 ## 1. 对当前路线的结论
 

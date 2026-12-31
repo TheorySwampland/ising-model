@@ -264,7 +264,7 @@ This is a genuine finite cyclic result with a source-and-observer union of four 
 
 The peer forest LF theorem motivated the comparison but is not a premise of the square's new quartic bound SQ18. The finite variational equality, its optimizer, and the original logistic/parity interfaces are inherited from peer 3.3.6 VO. That proof distinguishes the needed obstacle optimum from the stronger signed quantity; this note proves the additional sign specifically for its four-site class.
 
-Exact VO source: fixed ref 2fb25beaf5786d42a502d798d1b724bf7f97befc, repository ACACIA0047/ising-model, under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/:
+Exact VO source: fixed ref 2fb25beaf5786d42a502d798d1b724bf7f97befc, repository TheorySwampland/ising-model, under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/:
 
 * work/batch11-positive-linear-optimization.md, local cache /workspace/scratch/8e5a123ef71e/batch24-peer336-positive-linear.md; 19,101 bytes; blob 4c0e23e42904fc76ae544f16e34d6f2901fab9be; SHA256 fb3a172b9bb4442633a90827d2aceb3453db63c3ab8be39ce745699e925d7373.
 * msg/batch11-positive-linear-optimization-review.md, cache /workspace/scratch/8e5a123ef71e/batch24-peer336-positive-linear-review.md; 16,049 bytes; blob 8b0e6ac9c6302cef3fbdd10dec0096ecfe4e45d6; SHA256 ca9fe2468c3bc75336bd32474ff0b5229f8cdce2dc6a8f8af570bdc093fc9be5.

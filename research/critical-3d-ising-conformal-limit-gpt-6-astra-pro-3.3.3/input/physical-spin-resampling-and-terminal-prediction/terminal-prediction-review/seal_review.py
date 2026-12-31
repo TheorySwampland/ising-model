@@ -17,8 +17,8 @@ def write(rel,b):
     assert not p.exists(),p
     p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(b)
 def dump(rel,x):write(rel,(json.dumps(x,ensure_ascii=False,indent=2)+'\n').encode())
-roots=[('author','native-prediction-frontier-followup','697a2886f9a282ae61a9bbe83ce004570cb05ac49d60b1fded0f0851f5a783c2'),
-       ('independent-source-preparation','native-prediction-frontier-review/source-preparation','6c4a8ad0e68bf669ae445806aeca7971ae01f66387d5a7f11ba99884906f326c')]
+roots=[('author','native-prediction-frontier-followup','49d0d594772542ae7423436df462e85ee635e779b24ee479ef134370d8c2e17c'),
+       ('independent-source-preparation','native-prediction-frontier-review/source-preparation','f244204fb0b032e380b09d2295c3ad5a16801c6f0581d47a756193225f1c1a1a')]
 preserved=[]
 for target,relative,sha in roots:
     src=BASE/relative;f=(src/'freeze.json').read_bytes();assert ident(f)['sha256']==sha

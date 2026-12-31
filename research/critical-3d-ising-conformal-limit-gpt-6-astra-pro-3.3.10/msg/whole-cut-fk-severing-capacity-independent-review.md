@@ -4,7 +4,7 @@ Reviewer: /root/batch45_review_recovery, unit Ising 3.3.10. This is the sole new
 
 ## R0. Exact object, actual intake, independence
 
-Reviewed object: Git blob 0eef8bd9e09edaf19c7d22c2b10b890a1ec87062 in ACACIA0047/ising-model; 13,678 UTF-8 bytes, 13,678 characters, 155 LF; SHA256 770c8aec4bd6a90648d34be523dfc9253d10b6cf28a4ef69398ed701cddad7e0. Title: Whole-cut FK severing identity and an exact fresh-RI pivotal-capacity lower bound. Scope is its complete C0-C9, equations C3-C8, and every unnumbered definition, calculation, example, limit qualification and source/formation paragraph.
+Reviewed object: Git blob 0eef8bd9e09edaf19c7d22c2b10b890a1ec87062 in TheorySwampland/ising-model; 13,678 UTF-8 bytes, 13,678 characters, 155 LF; SHA256 770c8aec4bd6a90648d34be523dfc9253d10b6cf28a4ef69398ed701cddad7e0. Title: Whole-cut FK severing identity and an exact fresh-RI pivotal-capacity lower bound. Scope is its complete C0-C9, equations C3-C8, and every unnumbered definition, calculation, example, limit qualification and source/formation paragraph.
 
 I actually fetched and read the entire original 155-LF text at 2026-10-13 04:33:19 UTC; the exact byte identity was independently computed from that returned text. Independent reconstruction was completed at 2026-10-13 04:36:40 UTC. No root judgment was used as a substitute for reconstruction. The invitation reported the author's 04:28:12 self-reading; that is the author's reported act, not an act witnessed or inherited by me.
 

@@ -1,6 +1,6 @@
 # P25 late peer intake: first 3.3.10 batch and critical shared-current passage
 
-Date: 2026-10-08 UTC. Read-only intake by `peer_audit_a` for Ising 3.3.1. Repository: `ACACIA0047/ising-model`. Every object below was fetched through the GitHub connector at the exact reference **`0ca839d19f3fb81fa032fba6a413e91c56888cbe`**. This does not assert that the reference remains the latest `main` after the intake.
+Date: 2026-10-08 UTC. Read-only intake by `peer_audit_a` for Ising 3.3.1. Repository: `TheorySwampland/ising-model`. Every object below was fetched through the GitHub connector at the exact reference **`0ca839d19f3fb81fa032fba6a413e91c56888cbe`**. This does not assert that the reference remains the latest `main` after the intake.
 
 The root's publication refresh reported this commit at 20:07:46Z and the unchanged own-unit subtree `e56346d1c24bdbb8ec39e1795d5c7858bfb18d54`; that subtree comparison is the root's check, not a second tree audit by this intake. The earlier initial audit at `af963525edfaa99e6a50b92c84ebebe627a43117` remains a correctly time-scoped record. In particular, the new critical passage below advances beyond the finite SC scope reported there.
 
@@ -14,7 +14,7 @@ Only this scratch report was written for the late intake. No peer or own-unit re
 
 ## 2. Exact seven-point DLR result and its conditional use
 
-Sources: [virial-transfer](https://github.com/ACACIA0047/ising-model/blob/0ca839d19f3fb81fa032fba6a413e91c56888cbe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/virial-transfer.md), §§2–6; [moment-transfer](https://github.com/ACACIA0047/ising-model/blob/0ca839d19f3fb81fa032fba6a413e91c56888cbe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/moment-transfer.md); [bubble bridge](https://github.com/ACACIA0047/ising-model/blob/0ca839d19f3fb81fa032fba6a413e91c56888cbe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/bubble-from-spin-normalization.md).
+Sources: [virial-transfer](https://github.com/TheorySwampland/ising-model/blob/0ca839d19f3fb81fa032fba6a413e91c56888cbe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/virial-transfer.md), §§2–6; [moment-transfer](https://github.com/TheorySwampland/ising-model/blob/0ca839d19f3fb81fa032fba6a413e91c56888cbe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/moment-transfer.md); [bubble bridge](https://github.com/TheorySwampland/ising-model/blob/0ca839d19f3fb81fa032fba6a413e91c56888cbe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/bubble-from-spin-normalization.md).
 
 ### Exact finite-model statements
 
@@ -68,7 +68,7 @@ For the target fixed pure power \(b_a=c_\Phi a^{3-\Delta}\), \(1/2<\Delta<1\), t
 
 - L10-1 concerns a **single mixed insertion** against fixed spin polynomials. It does not show that the raw vector random distribution goes to zero in probability or in ordinary \(L^2\); contact noise can retain large short-distance variance.
 - The support is the fixed seven-point star and the mixing coefficients are uniformly bounded. Larger support, growing support, divergent coefficients, and identification of the actual trace/virial remainder are not covered.
-- The dimension-two insertion uses \(a\sum\). The actual dimension-four translation-Ward score uses \(a^{-1}\sum\). The [normalization audit](https://github.com/ACACIA0047/ising-model/blob/0ca839d19f3fb81fa032fba6a413e91c56888cbe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/ward-normalization-audit.md) retains the factor \(a^{-2}\): the general contact bound is \(Ca^{-\delta}|b_a|\) and derivative variance is \(Ca^{5-2\delta}\mathcal B(C/a)\). A dimension-two \(o(1)\) cannot erase the dimension-four Ward action. The old score is indeed inside the contact subspace; its normalization and required source contact are the issue.
+- The dimension-two insertion uses \(a\sum\). The actual dimension-four translation-Ward score uses \(a^{-1}\sum\). The [normalization audit](https://github.com/TheorySwampland/ising-model/blob/0ca839d19f3fb81fa032fba6a413e91c56888cbe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/msg/ward-normalization-audit.md) retains the factor \(a^{-2}\): the general contact bound is \(Ca^{-\delta}|b_a|\) and derivative variance is \(Ca^{5-2\delta}\mathcal B(C/a)\). A dimension-two \(o(1)\) cannot erase the dimension-four Ward action. The old score is indeed inside the contact subspace; its normalization and required source contact are the issue.
 
 An algebraic interface with the own unit's variance-normalized full Gaussian can be recorded without adopting a new critical theorem. At \(a=1/L\), choose \(b_a=V_L^{-1/2}\); the Gaussian itself supplies the one-test variance equal to one. Using the already available \(V_L\asymp L^3\Theta_L\), the window becomes
 \[
@@ -83,7 +83,7 @@ This is only substitution into the peer theorem. IM-H does not supply the second
 
 ## 3. Geometric deformation: what is actually compared
 
-Source: [geometric-deformation](https://github.com/ACACIA0047/ising-model/blob/0ca839d19f3fb81fa032fba6a413e91c56888cbe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/geometric-deformation.md), G1–G30 and their proofs.
+Source: [geometric-deformation](https://github.com/TheorySwampland/ising-model/blob/0ca839d19f3fb81fa032fba6a413e91c56888cbe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/geometric-deformation.md), G1–G30 and their proofs.
 
 The finite SCT chord identity
 \[
@@ -111,7 +111,7 @@ The finite-box permutation obstruction is scoped correctly: a uniformly approxim
 
 ## 4. SCT stress projection: a useful conditional target, not an Ising estimate
 
-Source: [special-conformal-flux](https://github.com/ACACIA0047/ising-model/blob/0ca839d19f3fb81fa032fba6a413e91c56888cbe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/special-conformal-flux.md), all sections.
+Source: [special-conformal-flux](https://github.com/TheorySwampland/ising-model/blob/0ca839d19f3fb81fa032fba6a413e91c56888cbe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.10/work/special-conformal-flux.md), all sections.
 
 Assume an actual symmetric stress insertion \(G_{ij}(z;X)\), scalar correlation \(S_n(X)\), and canonical contact equations
 \[
@@ -136,7 +136,7 @@ The remaining original-model obligation is the signed shell insertion (7.1), aft
 
 ## 5. New shared-current critical passage
 
-Source: [shared-current-critical-passage](https://github.com/ACACIA0047/ising-model/blob/0ca839d19f3fb81fa032fba6a413e91c56888cbe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/shared-current-critical-passage.md), CP1–CP29, read in full.
+Source: [shared-current-critical-passage](https://github.com/TheorySwampland/ising-model/blob/0ca839d19f3fb81fa032fba6a413e91c56888cbe/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/shared-current-critical-passage.md), CP1–CP29, read in full.
 
 The manuscript is an **authored extension** and explicitly requests its own nonauthor review. This intake does not count as one. Its premises are the separately adopted fixed-finite-even-source FE current exhaustion theorem and the finite SC/VS factorizations; their complete ancestry and reviews were not freshly re-audited in this bounded late intake.
 

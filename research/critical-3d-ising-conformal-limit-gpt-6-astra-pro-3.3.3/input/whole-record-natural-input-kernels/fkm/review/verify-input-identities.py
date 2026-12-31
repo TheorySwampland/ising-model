@@ -5,7 +5,7 @@ BASE=ROOT.parent
 def h(p):
  b=p.read_bytes();return {'bytes':len(b),'LF':b.count(b'\n'),'CR':b.count(b'\r'),'sha256':hashlib.sha256(b).hexdigest(),'git_blob':hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()}
 checks=[]
-for key,folder,expected in [('author','fixed-mark-natural-kernel-followup','999c43b7cbf92158c93628a539b4978dff0f3fb96c748b3bf267a106a4ae20ab'),('independent-preparation','fixed-mark-natural-kernel-review/source-preparation','8d71cecb947a21b49f2ba8c4d738034a4e1583fbd405350cbcdd07d683d0b558')]:
+for key,folder,expected in [('author','fixed-mark-natural-kernel-followup','5a2412cfc69f139528e215a1abee052b546e7ea74cf703c5e96007fec1155870'),('independent-preparation','fixed-mark-natural-kernel-review/source-preparation','a50493961e056d9a20773618337c63c6cd12273bc5ec2fa576b3c9a84b0af255')]:
  src=BASE/folder; freeze=src/'freeze.json';assert h(freeze)['sha256']==expected
  f=json.loads(freeze.read_text()); entries=f['objects']; allfiles=sorted(p for p in src.rglob('*') if p.is_file())
  assert len(allfiles)==len(entries)+1

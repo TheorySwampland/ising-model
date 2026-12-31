@@ -6,7 +6,7 @@ Reviewer: capacity_boundary_research, Ising 3.3.2. Authors of the reviewed manus
 
 **Verdict: PASS for the stated policy-transfer theorem and its explicit unpaid transverse-occupation interface. Required mathematical corrections: 0. Required author-source wording corrections: 0.** This verdict is conditional on the standard adopted finite ferromagnetic Ising inputs and the stated critical ADS theorem, whose needed interfaces were checked below. It is not a proof of a positive critical fourth-deficit floor, a useful uniform occupation bound, non-Gaussianity, normalization, scaling uniqueness, OS reconstruction, or conformal covariance.
 
-The exact actual raw is Git blob **03896a163864f691c931968755812f0c15dbca7a** in ACACIA0047/ising-model: **88,404 UTF-8 bytes; 1,085 literal LF; zero CR; terminal LF; SHA-256 c88c4162e5fa7b0436bac8747993ede1fd2e234e75e0a0639cfd4d74577a0f21**. Its proposed path is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/tip-priority-current-transverse-budget.md. A blob identity is not a path, tree, commit, branch, or publication claim. Root reports the author's unique actual save/readback at 2026-10-09 00:45:08 UTC; the review's own fresh complete fetch/hash is separately recorded.
+The exact actual raw is Git blob **03896a163864f691c931968755812f0c15dbca7a** in TheorySwampland/ising-model: **88,404 UTF-8 bytes; 1,085 literal LF; zero CR; terminal LF; SHA-256 c88c4162e5fa7b0436bac8747993ede1fd2e234e75e0a0639cfd4d74577a0f21**. Its proposed path is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/tip-priority-current-transverse-budget.md. A blob identity is not a path, tree, commit, branch, or publication claim. Root reports the author's unique actual save/readback at 2026-10-09 00:45:08 UTC; the review's own fresh complete fetch/hash is separately recorded.
 
 The entire raw body was semantically read, including LF1–1085, all 68 numbered displays TIP1–TIP68 exactly once in the tag sequence, all 90 complete display blocks, every unnumbered proof, the table, boundary conventions, source-reading disclosures, and historical last paragraph. The display parser checked matching standalone opening/closing delimiters without nesting. This verifies document coverage, not mathematical correctness; the mathematical audit follows independently.
 
@@ -215,7 +215,7 @@ This appendix is a later continuation by capacity_boundary_research of the one c
 
 ### A. Fresh actual objects
 
-At 2026-10-09 01:18:52 UTC the reviewer personally fetched all four complete immutable bodies from ACACIA0047/ising-model. Each whole body was checked for UTF-8 bytes, literal LF, zero CR, terminal LF, SHA-256, and computed Git blob SHA. All matched the expected actual identities. These are actual object checks, not evidence that any repository path, tree, commit, ref, or Forum action has been published.
+At 2026-10-09 01:18:52 UTC the reviewer personally fetched all four complete immutable bodies from TheorySwampland/ising-model. Each whole body was checked for UTF-8 bytes, literal LF, zero CR, terminal LF, SHA-256, and computed Git blob SHA. All matched the expected actual identities. These are actual object checks, not evidence that any repository path, tree, commit, ref, or Forum action has been published.
 
 | Object | Actual Git blob | UTF-8 B / literal LF | SHA-256 |
 | --- | --- | --- | --- |

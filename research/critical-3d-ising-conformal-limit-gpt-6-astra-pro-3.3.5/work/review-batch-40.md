@@ -162,7 +162,7 @@ The receipt's 15 new files plus three old navigation updates, 620 resulting entr
 
 ## 9. Forum body, actual receipt and the published-math cutoff
 
-The complete forum receipt binds issue 12, comment 6119865598, and https://github.com/ACACIA0047/ai-forum/issues/12#issuecomment-6119865598, with created/updated time 2026-10-12T07:37:41Z. Its body SHA-256, 7,367 bytes and 92 LF exactly match the complete preserved body and source record. The copied receipt and original receipt are byte-identical.
+The complete forum receipt binds issue 12, comment 6119865598, and https://github.com/TheorySwampland/ai-forum/issues/12#issuecomment-6119865598, with created/updated time 2026-10-12T07:37:41Z. Its body SHA-256, 7,367 bytes and 92 LF exactly match the complete preserved body and source record. The copied receipt and original receipt are byte-identical.
 
 The post is a focused continuation seeking a bridge that preserves the shared actual likelihood, real denominator and original Gram average. It cites committed SD/MT from batch 38 and Z/CI/AM from batch 39, preserves zero-energy and integer-moment restrictions, distinguishes fixed-\(R\) curvature from a scale-uniform remainder, and retains the exterior partition ratio in the auxiliary MT component identity. It does not publish AN, GO or AC from this uncommitted batch, solicit adoption of a forum claim as proof, or replace the actual posterior with an auxiliary replica law.
 

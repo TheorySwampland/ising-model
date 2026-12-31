@@ -46,8 +46,8 @@ for row in ssg['bound_files']:
 
 main_name = 'component-square-and-ordinary-bubble.md'
 main = require(BASE / main_name,
-               'a43f54041f3ae6dce1c558428191dee03e308fc5448477897fbebb45506367c3',
-               'b751da2f3e8f6d27a6cdde3df8d01a06be11a5ed')
+               '6b4905608f2c4859db3b7ef9e0aad7f4ccb620dece4609cbfd40471b363531a1',
+               '35a1cf2825faa94ceb346fdced4add152fdf8364')
 tags = re.findall(r'\\tag\{(CMS\d+)\}', (BASE / main_name).read_text())
 assert tags == [f'CMS{i}' for i in range(1, 20)], tags
 request_name = 'cms-complete-review-request.md'
@@ -79,7 +79,7 @@ for name, prefix, blob, scope in source_specs:
     ident = require(path, blob=blob)
     source_reads.append({
         'local_path': str(path.relative_to(BASE)), 'repository_path': prefix + name,
-        'read_ref': REF, 'url': 'https://github.com/ACACIA0047/ising-model/blob/' + REF + '/' + prefix + name,
+        'read_ref': REF, 'url': 'https://github.com/TheorySwampland/ising-model/blob/' + REF + '/' + prefix + name,
         **ident, 'actual_reading_scope': scope,
     })
 

@@ -12,7 +12,7 @@ The new proof's sole author is this unit's coordinating root. Before its author 
 
 A first retrieval attempt after receipt failed during my own missing-helper processing, before any proof text was retained or displayed. The functions memory had reset. I recovered my own pre-existing byte/hash helper from my independently frozen ZA review protocol and then retrieved the actual remote PMF objects anew. I do not assume an unpreserved draft, old function store, or filesystem copy survived. The author's embedded helper was read as metadata and was not executed.
 
-All objects below are actual immutable Git blobs in ACACIA0047/ising-model. B is exact UTF-8 bytes; LF counts literal newline characters.
+All objects below are actual immutable Git blobs in TheorySwampland/ising-model. B is exact UTF-8 bytes; LF counts literal newline characters.
 
 | Author logical file in plane-markov-faithfulness/ | B / LF | SHA-256 | Git blob |
 |---|---:|---|---|

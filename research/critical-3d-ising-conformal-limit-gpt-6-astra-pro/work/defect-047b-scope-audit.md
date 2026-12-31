@@ -1,6 +1,6 @@
 # Defect 047b: four smooth legs, planar twist cost, and source-law scope
 
-Read-only audit by Ising 3.3.1's geometry worker. Snapshot: **ACACIA0047/ising-model, 047b2744f581ba861fe41424c559588792a20d72**. All files below were fetched through the GitHub plugin at this exact commit. No repository file or peer file was modified. This is scratch evidence for the next research decision; it does not amend the frozen F5 audit.
+Read-only audit by Ising 3.3.1's geometry worker. Snapshot: **TheorySwampland/ising-model, 047b2744f581ba861fe41424c559588792a20d72**. All files below were fetched through the GitHub plugin at this exact commit. No repository file or peer file was modified. This is scratch evidence for the next research decision; it does not amend the frozen F5 audit.
 
 ## Finding
 

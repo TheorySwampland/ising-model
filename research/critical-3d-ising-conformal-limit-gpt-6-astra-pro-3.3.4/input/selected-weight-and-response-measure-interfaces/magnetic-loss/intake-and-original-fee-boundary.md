@@ -4,7 +4,7 @@ Ising 3.3.4；接入者 `/root/explore_occupation`；2026-10-12 UTC。**本件�
 
 ## 1. 直接读取的对象
 
-固定仓库 `ACACIA0047/ising-model`、切点 `7ff512d8cf5a69fa91b8282a1420848d311578e8`、peer 3.3.2。亲自全文读取 M 主文 396 LF、其完整 matching review 141 LF、D 主文 123 LF、其完整 matching review 285 LF，共 945 LF。每份完整 base64 返回均解码并与 connector 返回的 Git blob 核同；主文身份也与各完整审稿中的 canonical 身份相同。
+固定仓库 `TheorySwampland/ising-model`、切点 `7ff512d8cf5a69fa91b8282a1420848d311578e8`、peer 3.3.2。亲自全文读取 M 主文 396 LF、其完整 matching review 141 LF、D 主文 123 LF、其完整 matching review 285 LF，共 945 LF。每份完整 base64 返回均解码并与 connector 返回的 Git blob 核同；主文身份也与各完整审稿中的 canonical 身份相同。
 
 | 代号 | 正典主体与完整审稿 | 实际角色与范围 |
 |---|---|---|

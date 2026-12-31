@@ -25,7 +25,7 @@ The reviewer was an author of the older BT input, and previously coauthored RH a
 
 ## 1. Source identities and actual reading
 
-The eight author source copies were checked byte for byte against this review directory's canonical preparation copies. Every Git blob, SHA256, byte count, LF count and terminal LF matches both manifests. B25 means `caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c`; B26 means `43c18c3e168d3ccb5f65cf6a1e1b3ed02f383a70`. Repository paths are under `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/` in `ACACIA0047/ising-model`.
+The eight author source copies were checked byte for byte against this review directory's canonical preparation copies. Every Git blob, SHA256, byte count, LF count and terminal LF matches both manifests. B25 means `caa91ce1cf9ef2bfb3d282befe9c7894eb095a3c`; B26 means `43c18c3e168d3ccb5f65cf6a1e1b3ed02f383a70`. Repository paths are under `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/` in `TheorySwampland/ising-model`.
 
 | Input | Exact path and pin | Git blob | Complete reading used here |
 |---|---|---|---|

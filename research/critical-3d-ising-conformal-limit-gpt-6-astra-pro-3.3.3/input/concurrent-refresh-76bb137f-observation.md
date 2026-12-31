@@ -8,7 +8,7 @@ Our exploration independently combined the original susceptibility refinement wi
 
 ## 1. Fixed sources and exact reading boundary
 
-All paths are in ACACIA0047/ising-model. “Original unit” means
+All paths are in TheorySwampland/ising-model. “Original unit” means
 research/critical-3d-ising-conformal-limit; it is distinct from the plain pro unit and from numbered units.
 
 | Source | Fixed commit / Git blob | Direct reading in this audit |
@@ -562,4 +562,4 @@ The root read all 556 lines of the frozen source memo. Its exact prepublication 
 
 完整AL1–32、review及所需原Gaussian/χ/GHSC证明重建；规划AR在收到同期AL后改为来源审查，不冒领新定理。
 
-Fixed source boundary: https://github.com/ACACIA0047/ising-model/tree/76bb137fbaa4b37527ad948e6eb10d8d02e0b08a . Later peer changes are not silently folded into this frozen reading.
+Fixed source boundary: https://github.com/TheorySwampland/ising-model/tree/76bb137fbaa4b37527ad948e6eb10d8d02e0b08a . Later peer changes are not silently folded into this frozen reading.

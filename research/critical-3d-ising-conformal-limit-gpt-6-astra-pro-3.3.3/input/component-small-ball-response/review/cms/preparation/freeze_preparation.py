@@ -96,7 +96,7 @@ frozen = {
     "reviewer": "/root/source_response_route",
     "disclosed_CMS_authors": ["/root", "/root/selected_spin_route"],
     "frozen_at_utc": now,
-    "repository": "ACACIA0047/ising-model",
+    "repository": "TheorySwampland/ising-model",
     "old_source_commit": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
     "known_topic": "current-component square / ordinary-completion bubble",
     "zero_topic_blindness_claimed": False,

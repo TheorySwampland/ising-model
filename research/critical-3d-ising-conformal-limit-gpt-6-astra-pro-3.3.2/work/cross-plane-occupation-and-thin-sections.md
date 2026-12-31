@@ -436,7 +436,7 @@ The theorem assumes the original full-Gaussian deficit tends to zero along the s
 
 ## Exact source identity and reading ledger
 
-All objects below are existing immutable blobs in ACACIA0047/ising-model. Hpc_author_sanity freshly fetched and independently recomputed bytes, literal LF, SHA-256 and Git identities for NPM, HS, OP, VW, VPR and NKO. Its actual reading is listed separately from batch71_recovery's. No new external primary-paper audit, graph enumeration, simulation or proof program was performed. Hpc_author_sanity's one oversized combined read-only hash command exceeded the shell argument limit; separate read-only hash commands succeeded. No object or local file was written for this manuscript.
+All objects below are existing immutable blobs in TheorySwampland/ising-model. Hpc_author_sanity freshly fetched and independently recomputed bytes, literal LF, SHA-256 and Git identities for NPM, HS, OP, VW, VPR and NKO. Its actual reading is listed separately from batch71_recovery's. No new external primary-paper audit, graph enumeration, simulation or proof program was performed. Hpc_author_sanity's one oversized combined read-only hash command exceeded the shell argument limit; separate read-only hash commands succeeded. No object or local file was written for this manuscript.
 
 | Source and exact Git blob | B / LF; SHA-256 | Actual reading and role |
 |---|---|---|

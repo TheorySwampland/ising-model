@@ -102,7 +102,7 @@ def object_record(label):
         return Path(old["absolute_path"]), Path(old["old_identity_authority"]), old.get("locator", {"kind": "Exact immutable local source member"}), old
     if label in peer_records:
         old = peer_records[label]
-        locator = {"repository_full_name": "ACACIA0047/ising-model", "fixed_ref": old["fixed_ref"],
+        locator = {"repository_full_name": "TheorySwampland/ising-model", "fixed_ref": old["fixed_ref"],
                    "repository_path": old["repository_path"], "git_blob": old["identity"]["git_blob"]}
         return Path(old["local_path"]), ROOT / anchor_specs["peer-intake"][0], locator, old["identity"]
     if label in ("PCR-main", "PCR-own-review"):

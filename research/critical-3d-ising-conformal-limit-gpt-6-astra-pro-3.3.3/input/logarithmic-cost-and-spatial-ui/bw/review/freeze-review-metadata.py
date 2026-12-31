@@ -32,8 +32,8 @@ def packet(root,prefix,pin):
     assert len(old)==f["packet_count"] and len(old)-1==f["bound_count"]
     return f,old
 
-af,ai=packet(AUTHOR,"author-packet","f0bde1064562d9abb8ee83bd102771450b9596fe450d8dd1e196bfe761ea0c71")
-pf,pi=packet(PREP,"source-preparation","0ca8829b2056a7166b1a7ff534f9ed26a1d1191e59adca2a76168bed83bc19f9")
+af,ai=packet(AUTHOR,"author-packet","296ec53fc20f4f52b7794e7dc87c820ac855cb8b0e4d5383e597c42f62f02fd7")
+pf,pi=packet(PREP,"source-preparation","738e791618f0bd8091b273c60f7a9dd3d9db86a575835c49842b85e2e2628328")
 assert len(ai)==28 and len(pi)==27
 matched=[]
 for rel,i in ai.items():

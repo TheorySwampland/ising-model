@@ -9,7 +9,7 @@ AM59 确实提供一条有限零场 Ising 模型的独立证明，支付旧八�
 
 - 审阅者：/root/advance_current_occupation。
 - 任务性质：固定 checkpoint 的合并审阅；本件贡献 **0 个新增数学独审票**，不把 AM59 原有两票转给旧祖先，不把本件变成第三票。
-- 仓库：ACACIA0047/ising-model；分支固定提交：62990e040e160b802fbe00f9ccb04153aae9182e。
+- 仓库：TheorySwampland/ising-model；分支固定提交：62990e040e160b802fbe00f9ccb04153aae9182e。
 - 共同祖先：69b8293d480c7e244e7192c78c9b6473f58db18f。
 - 输入载体：/workspace/scratch/d781838df207/checkpoint_merge_20261012/branch/。
 - 只写本审阅及伴随证据 review-55-59-evidence.json；其他分支文件、当前仓库和既有 OC3/OC4/OM 文件只读。

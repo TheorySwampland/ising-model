@@ -334,7 +334,7 @@ E_{Q_R}[\mathbf1_{\mathcal A_R}D_R]
 | NT-remainder | 4ecd4d23b52fc9326c8d4e9a282d04e1aca5e241 | 新 GET 固定 blob，随后 1–135、136–255 完整读 255 LF。NT7–10 的先行归属；本次未读其联合 review/作者接收。 |
 | LC | c42331913f51be6e0495060f1922cbb256f16486 | 新 GET 于固定 19160… ref，完整读 166 LF。固定回路余项比较的查重；本次未读联合 review/作者接收。 |
 
-NL、NT-stability 的固定 source ref 为 19160e9dede421565ba20ad4490b228bbfda5ea0；其本地缓存位于 ne7-source-33001。这个目录名不改变每件旧源本身的 ref。NSR canonical 是先前已绑定的 3.3.10 对象，不把其历史数学 freeze 与 canonical 状态段字节混同。NT-remainder 新只读地址为 https://api.github.com/repos/ACACIA0047/ising-model/git/blobs/4ecd4d23b52fc9326c8d4e9a282d04e1aca5e241 。LC 新只读地址为 https://github.com/ACACIA0047/ising-model/blob/19160e9dede421565ba20ad4490b228bbfda5ea0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fixed-cycle-native-remainder-comparison.md 。
+NL、NT-stability 的固定 source ref 为 19160e9dede421565ba20ad4490b228bbfda5ea0；其本地缓存位于 ne7-source-33001。这个目录名不改变每件旧源本身的 ref。NSR canonical 是先前已绑定的 3.3.10 对象，不把其历史数学 freeze 与 canonical 状态段字节混同。NT-remainder 新只读地址为 https://api.github.com/repos/TheorySwampland/ising-model/git/blobs/4ecd4d23b52fc9326c8d4e9a282d04e1aca5e241 。LC 新只读地址为 https://github.com/TheorySwampland/ising-model/blob/19160e9dede421565ba20ad4490b228bbfda5ea0/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fixed-cycle-native-remainder-comparison.md 。
 
 这个有限查重不声称全库或全球首创，也不把主稿上写有 review 链接当作自己已经全文读了该票。NKA5–12 的必要有限计数及新增全局记录通过在本文自足写出；亚临界 finite susceptibility 和原临界 complete-record TV 仍是明确继承的既有合同。只新写 scratch；所有旧候选、旧审票、实际接收、repo 和 remote 都未修改。
 

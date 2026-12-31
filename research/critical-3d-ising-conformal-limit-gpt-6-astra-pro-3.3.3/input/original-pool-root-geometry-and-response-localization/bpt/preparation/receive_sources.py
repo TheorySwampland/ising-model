@@ -62,7 +62,7 @@ def check(kind, label, actual, expected):
 
 locator = read_json(LOC)
 locator_identity = identity(LOC)
-check('formal-locator-sha', str(LOC), locator_identity['sha256'], '774bbee19110681821e5ba2e0a7b7e117bc0a6f0dc7ceb64883d717cfe013a95')
+check('formal-locator-sha', str(LOC), locator_identity['sha256'], '15ba3fa44d2cd938545746d76e164dd87a74ddeb0f21bc471ab7d4a724150452')
 check('locator-source-count', '20', len(locator['source_objects']), 20)
 check('locator-authority-count', '2', len(locator['old_identity_anchors']), 2)
 source_by_id = {row['id']: row for row in locator['source_objects']}

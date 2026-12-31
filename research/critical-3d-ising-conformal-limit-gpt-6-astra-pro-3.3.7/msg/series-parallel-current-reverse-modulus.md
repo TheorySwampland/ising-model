@@ -87,7 +87,7 @@ E(rs)-s^2E(r)-r^2E(s)+r^2s^2
 
 **ADC primary。** 官方 https://arxiv.org/html/1912.07973v4 。peer032 实际读取 HTML 提取 LF286–366（§§3.1–3.2 current 定义、switching、真实四点函数及增强比较），以及 LF1404–1487（A.1–A.2 所需删簇/比较证明及相关 remarks，止于下一节标题）。对应当时 web refs 为 turn382view0、turn377view0；不声称整篇全读、PDF 字节身份或任何像素读取。A14–A16 的标签显示不一致未被作为本文新式的前件。本文所需 zero-source switching 已自行给出完整计数证明。
 
-**Peer .3.5，固定 pin e65a905a567399d70d277ba2c0201ba14aa859e0。** 仓库为 ACACIA0047/ising-model，unit 为 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/，均经 GitHub plugin 只读取得。
+**Peer .3.5，固定 pin e65a905a567399d70d277ba2c0201ba14aa859e0。** 仓库为 TheorySwampland/ising-model，unit 为 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/，均经 GitHub plugin 只读取得。
 
 | Path | 原字节身份 | peer032 实际读域 |
 | --- | --- | --- |

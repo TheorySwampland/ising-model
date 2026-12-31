@@ -4,7 +4,7 @@ Date: 2026-10-06. Reviewer: source_audit, unit 3.3.2. The two source notes belon
 
 ## 1. Pinned sources and audit depth
 
-Repository: ACACIA0047/ising-model.
+Repository: TheorySwampland/ising-model.
 Pinned commit: **21bffd256553e5c1d07b0ba5a71c80418b238a84**.
 
 | Source path | Git blob SHA |

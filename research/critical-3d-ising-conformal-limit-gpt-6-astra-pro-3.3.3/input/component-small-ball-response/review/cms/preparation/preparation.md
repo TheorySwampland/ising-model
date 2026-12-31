@@ -1,6 +1,6 @@
 # CMS-v1 nonauthor preparation: actual old-source reuse and contact boundary
 
-Agent: **/root/source_response_route**. Unit: Ising 3.3.3. Fixed old repository: **ACACIA0047/ising-model**, commit **10ca00b79a25321da9d5e850f9a72963e11e7dde**. Prepared 2026-10-11 UTC before receipt of a CMS manuscript, formula, candidate path or review request.
+Agent: **/root/source_response_route**. Unit: Ising 3.3.3. Fixed old repository: **TheorySwampland/ising-model**, commit **10ca00b79a25321da9d5e850f9a72963e11e7dde**. Prepared 2026-10-11 UTC before receipt of a CMS manuscript, formula, candidate path or review request.
 
 This is **not zero-topic blind preparation**. Root has disclosed the proposed label/theme “CMS-v1: current-component square / ordinary-completion bubble,” the expected 233-LF complete main and 12-object package, and that the current authors are root and /root/selected_spin_route. I have previously authored MSB-v1 and completely reviewed SSG-v1. Those contacts are explicit below. I have not received or searched for CMS's body, equations, substantive findings or candidate directory. This preparation records no CMS verdict and derives no new CMS result.
 

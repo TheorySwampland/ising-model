@@ -6,7 +6,7 @@
 
 ## 1. Exact object, actual reading and scope of this review
 
-The reviewed immutable object is repository ACACIA0047/ising-model, actual Git blob 61acec83f39ca06a703747d90669b8366184ac91, proposed path work/multi-plane-bulk-path-occupation.md. Actual whole fetch completed at 2026-10-08 22:27:26 UTC. Its complete returned text was independently checked:
+The reviewed immutable object is repository TheorySwampland/ising-model, actual Git blob 61acec83f39ca06a703747d90669b8366184ac91, proposed path work/multi-plane-bulk-path-occupation.md. Actual whole fetch completed at 2026-10-08 22:27:26 UTC. Its complete returned text was independently checked:
 
 | Property | Actual value |
 |---|---|
@@ -169,7 +169,7 @@ Binding date: 2026-10-08 UTC. Reviewer: batch71_recovery. This appendix is appen
 
 ### Actual objects and complete readback
 
-All four complete objects were freshly fetched from ACACIA0047/ising-model and independently checked at 2026-10-08 22:40:40 UTC. Every object has zero CR and a terminal LF. Literal LF was counted separately from the digest helper's generic line count.
+All four complete objects were freshly fetched from TheorySwampland/ising-model and independently checked at 2026-10-08 22:40:40 UTC. Every object has zero CR and a terminal LF. Literal LF was counted separately from the digest helper's generic line count.
 
 | Object | Actual Git blob | Bytes / literal LF | SHA-256 |
 |---|---|---|---|

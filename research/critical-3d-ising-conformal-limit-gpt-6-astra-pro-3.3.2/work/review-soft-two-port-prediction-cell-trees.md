@@ -177,7 +177,7 @@ This is the complete raw ST review frozen in memory. It has not been remotely pr
 
 This section is appended after the complete raw review above was frozen. Its entire 29,908-byte /174-LF prefix is unchanged: SHA-256 0572a95f07f9604ecc672cb728c50d1115674ecb9143a7f3107fe66b5649bf2b, computed Git f0577fdd7cc9cc3fc7a500cd9229130b21313a32, actual freeze clock 2026-10-08 09:21:37 UTC. That prefix was not separately saved remotely. Its statements about the then-unread canonical and then-unsaved review remain historical, and are not silently rewritten by this appendix.
 
-I now independently fetched both actual objects from ACACIA0047/ising-model and read the entire canonical in fresh ranges 1--85, 86--170 and 171--235, plus every line of the 54-LF map. I did not infer their content from root's summary or from unchanged display counts. I recomputed UTF-8 byte counts, literal LF, SHA-256 and Git blob identities from the complete returned strings. Both objects contain no CR and end with LF.
+I now independently fetched both actual objects from TheorySwampland/ising-model and read the entire canonical in fresh ranges 1--85, 86--170 and 171--235, plus every line of the 54-LF map. I did not infer their content from root's summary or from unchanged display counts. I recomputed UTF-8 byte counts, literal LF, SHA-256 and Git blob identities from the complete returned strings. Both objects contain no CR and end with LF.
 
 | Actual object | UTF-8 bytes / LF | SHA-256 |
 | --- | --- | --- |

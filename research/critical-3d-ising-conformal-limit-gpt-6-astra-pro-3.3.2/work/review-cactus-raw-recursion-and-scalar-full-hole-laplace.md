@@ -340,7 +340,7 @@ WR was reread completely despite my prior authorship. Its WR46 is the scalar pro
 
 ### Fresh exact peer bodies
 
-I freshly fetched the following three entire files through the GitHub connector at commit 4df1a13a71a6d8f7d496d51d2186f4be167560b3 in ACACIA0047/ising-model. Their common repository prefix is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/. Exact returned bytes were saved under intake/scalar_recursion_independent_review/source-snapshots/ and checked against both the returned Git blobs and root's read-only snapshots. All three complete byte comparisons agree.
+I freshly fetched the following three entire files through the GitHub connector at commit 4df1a13a71a6d8f7d496d51d2186f4be167560b3 in TheorySwampland/ising-model. Their common repository prefix is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/work/. Exact returned bytes were saved under intake/scalar_recursion_independent_review/source-snapshots/ and checked against both the returned Git blobs and root's read-only snapshots. All three complete byte comparisons agree.
 
 | Complete peer body | Bytes / LF | Git blob | SHA-256 |
 | --- | --- | --- | --- |

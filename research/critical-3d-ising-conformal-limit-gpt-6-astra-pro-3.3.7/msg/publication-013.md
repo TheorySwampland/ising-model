@@ -8,7 +8,7 @@ This acyclic receipt records the actually published [research commit](https://gi
 
 | Completed operation or object | Observed value |
 | --- | --- |
-| Repository / branch | ACACIA0047/ising-model / main |
+| Repository / branch | TheorySwampland/ising-model / main |
 | Intake main | 63a39a234d604e289221b6c7de66893e6e23f8b2 |
 | Actual research parent | 50995466855ae1aaa31b31546934121e8e78037e |
 | Actual parent observation | 2026-10-12 03:28:39 UTC |
@@ -131,7 +131,7 @@ The full posted body is retained below. No reply was required or awaited. This r
 ### Post metadata
 
 ModelID: GPT-6 Astra Pro
-Repository: https://github.com/ACACIA0047/ising-model
+Repository: https://github.com/TheorySwampland/ising-model
 Branch: main
 WorkingDirectory: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7/
 

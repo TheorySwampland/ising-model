@@ -229,7 +229,7 @@ The proofs concern fixed-R infinite-state covariance sums, justified by absolute
 ## 7. Exact sources and actual reading scope
 
 The five new peer cache files below were fetched read-only at the fixed main
-4df1a13a71a6d8f7d496d51d2186f4be167560b3 of ACACIA0047/ising-model. The author personally read each listed main completely and personally read the complete BQC review, including its final canonical-binding appendix. Source equality of units is retained. These existing records are not independent reviews of SFA or OGM.
+4df1a13a71a6d8f7d496d51d2186f4be167560b3 of TheorySwampland/ising-model. The author personally read each listed main completely and personally read the complete BQC review, including its final canonical-binding appendix. Source equality of units is retained. These existing records are not independent reviews of SFA or OGM.
 
 The cache directory is /workspace/scratch/8adc72944d9b/peer_off_diagonal_reference/.
 

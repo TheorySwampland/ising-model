@@ -198,4 +198,4 @@ The root read all 192 lines of the frozen source memo. Its exact prepublication 
 
 SO 与 NS 全文及全部独审；SO 当时的 selected restriction 后由固定76bb AL消去；NS 是 Gaussian calibration 与 white law 的奇异性。
 
-Fixed source boundary: https://github.com/ACACIA0047/ising-model/tree/7836e7516166b4fda2a4a293a7bea261830cfa1e . Later peer changes are not silently folded into this frozen reading.
+Fixed source boundary: https://github.com/TheorySwampland/ising-model/tree/7836e7516166b4fda2a4a293a7bea261830cfa1e . Later peer changes are not silently folded into this frozen reading.

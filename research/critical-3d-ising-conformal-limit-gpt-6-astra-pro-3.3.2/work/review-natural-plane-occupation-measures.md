@@ -2,7 +2,7 @@
 
 Research date: 2026-10-08 UTC. Unit Ising 3.3.2. Reviewer: occupied_proof_review. Verdict: PASS for the complete frozen NPM manuscript, with its stated original-current law, prescribed SQ scales, profile normalization and two distinct hypothesis ranges. No necessary mathematical, source-attribution or scope repair was found. This review covers all 275 lines, all 21 displayed blocks NPM1–NPM21 and every unnumbered mathematical, limiting and provenance claim; it is not a metadata-only check.
 
-The frozen author object is 8f47cef38cd8040a9eef4babc174332741aa3171 in ACACIA0047/ising-model: 30,112 UTF-8 bytes, 275 literal LF, zero CR, final LF; SHA-256 e01108cc255dc23b3bb9f9299c4aa7e2fc406860b10a5e01e0fee39971538f63. I fetched the complete actual immutable object and recomputed its UTF-8 size, LF, SHA-256 and Git-blob identity. The 21 complete display blocks have precisely the tags NPM1 through NPM21, once each. This is the author raw, not a claim that its proposed repository path has been published. The recorded author freeze was 18:14:18 UTC, unique creation 18:15:23, and author actual whole-object readback 18:15:36; those are supplied author-side history, not times of my independent reading.
+The frozen author object is 8f47cef38cd8040a9eef4babc174332741aa3171 in TheorySwampland/ising-model: 30,112 UTF-8 bytes, 275 literal LF, zero CR, final LF; SHA-256 e01108cc255dc23b3bb9f9299c4aa7e2fc406860b10a5e01e0fee39971538f63. I fetched the complete actual immutable object and recomputed its UTF-8 size, LF, SHA-256 and Git-blob identity. The 21 complete display blocks have precisely the tags NPM1 through NPM21, once each. This is the author raw, not a claim that its proposed repository path has been published. The recorded author freeze was 18:14:18 UTC, unique creation 18:15:23, and author actual whole-object readback 18:15:36; those are supplied author-side history, not times of my independent reading.
 
 Root and frontier_intake are the authors. I did not propose or supply the natural-plane extension, its operator-tail argument, its spatial energy proof or its new joint-measure synthesis before this manuscript froze. My previous complete review of OP and MP and my coauthorship of HS and several older unit results remain disclosed antecedent roles, not independent reviews of my own inputs or additional votes on NPM. I was allowed to prepare by reading already published VW, OP and OE before receipt of this new proof. Those readings did not involve access to the unfrozen NPM derivation. Root's parallel check is author-side and is not counted here as another nonauthor review.
 
@@ -10,7 +10,7 @@ A transient memory-store reset occurred before the present reconstruction was fi
 
 ## 1. Exact inputs and what was actually read
 
-P332, P333 and P335 below abbreviate research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/, the corresponding 3.3.3/ prefix and the corresponding 3.3.5/ prefix. All listed Git objects are actual bodies from ACACIA0047/ising-model. Reading a review does not substitute its verdict for the adopted mathematics, and its own ancestry ledger is not my reading ledger.
+P332, P333 and P335 below abbreviate research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/, the corresponding 3.3.3/ prefix and the corresponding 3.3.5/ prefix. All listed Git objects are actual bodies from TheorySwampland/ising-model. Reading a review does not substitute its verdict for the adopted mathematics, and its own ancestry ledger is not my reading ledger.
 
 | Input and repository path after prefix | Actual Git blob | UTF-8 bytes / LF | SHA-256 |
 |---|---|---:|---|
@@ -157,7 +157,7 @@ Binding author: batch71_recovery, Unit Ising 3.3.2. Binding verdict: PASS for th
 
 The coordinator reported that the service could not resume occupied_proof_review after its completed, actually preserved review because the agent thread limit had been reached. It therefore assigned this distinct final-binding task to me. I preserve the complete actual 37441-byte /152-LF raw-review prefix byte for byte, including its verdict, source ledger and historical memory-only freeze sentence; I do not reconstruct or replace an unsaved reviewer draft.
 
-All four inputs below were freshly fetched as complete actual immutable bodies from ACACIA0047/ising-model. Their entire strings were independently hashed, with UTF-8 byte lengths, literal LF counts, zero CR and terminal LF checked at 2026-10-08 18:52:25 UTC. The Git identities were recomputed from the complete content, not inferred from filenames, a publication label or a supplied hash alone.
+All four inputs below were freshly fetched as complete actual immutable bodies from TheorySwampland/ising-model. Their entire strings were independently hashed, with UTF-8 byte lengths, literal LF counts, zero CR and terminal LF checked at 2026-10-08 18:52:25 UTC. The Git identities were recomputed from the complete content, not inferred from filenames, a publication label or a supplied hash alone.
 
 | Actual object | Git blob SHA | UTF-8 bytes / literal LF | SHA-256 |
 |---|---|---:|---|

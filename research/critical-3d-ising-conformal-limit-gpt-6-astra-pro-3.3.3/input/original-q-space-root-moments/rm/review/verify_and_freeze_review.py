@@ -31,7 +31,7 @@ packets = [
     ("author-v2", BASE / "proper-q-root-moment-followup-v2",
      "7944036eebc1cc2e97e381ed998512f237ea2241ee5b8e20c06f7a47549fee4a", 5),
     ("source-preparation", BASE / "proper-q-root-moment-review/source-preparation",
-     "064f2e32e902faed3e1d4340a1d5d67c6e4fd9732032603f48302f4a10ff60c8", 24),
+     "6c9a6f30e29a3cf44379ebad87b63633233871aae0ef67be803fb011cb90042a", 24),
 ]
 bindings = []
 for label, source, pin, count in packets:

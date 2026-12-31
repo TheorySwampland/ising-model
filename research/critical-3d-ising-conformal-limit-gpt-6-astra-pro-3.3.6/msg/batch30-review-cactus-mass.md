@@ -22,7 +22,7 @@ The result approved here is a uniform upper bound and a vanishing retained-varia
 
 The author body, ledger, manifest and freeze were freshly read in full. GS, GSR, SL and SLR were also freshly read in full in this review. One combined display truncated part of GSR; the entire GSR text was then displayed separately without truncation and read completely. The same-version prior complete readings of BG, BGR, GC and GCR are reused with exact byte verification, rather than counted as fresh complete reads.
 
-The eight source copies are under cactus-mass-ceiling-investigation/sources/. Their origins are the exact own-unit work or msg files recorded in the manifest at published commit **db36a56e508f6d96656ccec4fa663adfa3f03024**, ACACIA0047/ising-model.
+The eight source copies are under cactus-mass-ceiling-investigation/sources/. Their origins are the exact own-unit work or msg files recorded in the manifest at published commit **db36a56e508f6d96656ccec4fa663adfa3f03024**, TheorySwampland/ising-model.
 
 | Source | Exact canonical Git blob | Actual reviewer reading and role |
 | --- | --- | --- |

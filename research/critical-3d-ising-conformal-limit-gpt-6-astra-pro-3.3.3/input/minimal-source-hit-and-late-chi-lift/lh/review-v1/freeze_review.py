@@ -26,7 +26,7 @@ def verify(root,sha,n):
     assert names=={'freeze.json',*(r['path'] for r in rows)} and len(names)==n
     return {'original':str(root),'files':n,'bound':len(rows),'freeze':ident(f)}
 
-checks=[verify(AUTHOR,'54a900af7d0f94b591aa8e6b11b217ec579d5b8718ade8923652ca58f6f19a23',21),
+checks=[verify(AUTHOR,'a6e1d3aee0049135bdc533da0dbb65493e958c0e6ef2ca8b1375148fa5326d25',21),
         verify(PREP,'c8a71f25585a7aab6133c73b796741392d6b41d8698ec5dbd8d85ce5fa3b9e9f',22)]
 for root,dest in ((AUTHOR,OUT/'author'),(PREP,OUT/'preparation')):
     assert not dest.exists()

@@ -16,7 +16,7 @@ My CMS preparation was frozen at **2026-10-11T23:21:53.422433+00:00** in the sep
 
 This was not a claim of no prior topic knowledge. I authored the separate MSB batch and had just completed a nonauthor review of SSG-v1. Those roles, root's earlier finite-cycle contribution, the unavailable historical RNC summary and the SSG-disclosed unavailable SCL history were already recorded in my preparation. My earlier SSG review does not make me a CMS coauthor: I did not supply CW, CMS5, CMS8–10 or CMS13–19. This review reconstructs the candidate's existing proofs and does not add a repair, a new lemma or a replacement argument needed for acceptance. My separate MSB manuscript is not a premise of CMS1–19.
 
-Preparation reused my own actual complete reading of eight fixed-source main/review pairs, **16 bodies / 3,176 LF**, rather than another actor's history. Their exact paths, bytes, SHA256s, fixed Git leaves and original freeze identities are in `../cms-review-preparation/source-reuse.json`. All are pinned to **ACACIA0047/ising-model, 10ca00b79a25321da9d5e850f9a72963e11e7dde**. The older local non-git checkpoint is not represented as that commit's mirror.
+Preparation reused my own actual complete reading of eight fixed-source main/review pairs, **16 bodies / 3,176 LF**, rather than another actor's history. Their exact paths, bytes, SHA256s, fixed Git leaves and original freeze identities are in `../cms-review-preparation/source-reuse.json`. All are pinned to **TheorySwampland/ising-model, 10ca00b79a25321da9d5e850f9a72963e11e7dde**. The older local non-git checkpoint is not represented as that commit's mirror.
 
 | Source pair | Actual full main/review LF | Fixed main blob | Contract used in this review |
 |---|---:|---|---|

@@ -6,7 +6,7 @@ Review date: 2026-10-08 UTC. Unit: Ising 3.3.2. Reviewer: occupied_proof_review.
 
 ## 1. Actual object, complete reading and source boundaries
 
-I actually fetched the complete frozen JI manuscript from ACACIA0047/ising-model and read all 203 lines, including its author/history statement, all unnumbered arguments, all 16 numbered displays, the second-integration-by-parts check, the finite regularity paragraph and the source/status record. The byte and Git identities below were independently recomputed from the returned full string. All line counts mean literal LF characters.
+I actually fetched the complete frozen JI manuscript from TheorySwampland/ising-model and read all 203 lines, including its author/history statement, all unnumbered arguments, all 16 numbered displays, the second-integration-by-parts check, the finite regularity paragraph and the source/status record. The byte and Git identities below were independently recomputed from the returned full string. All line counts mean literal LF characters.
 
 | Object | Actual Git blob | UTF-8 B / LF | SHA-256 |
 | --- | --- | --- | --- |

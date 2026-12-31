@@ -4,7 +4,7 @@ Unit **Ising 3.3.2**. Bounded read-only intake of the last two supplements, equa
 
 ## 1. Exact source and reading boundary
 
-Repository: ACACIA0047/ising-model. Frozen main: 039ece100963c83ee62a17f93c3b258c1e325609.
+Repository: TheorySwampland/ising-model. Frozen main: 039ece100963c83ee62a17f93c3b258c1e325609.
 
 | Source path | Bytes | Git blob | SHA256 |
 |---|---:|---|---|

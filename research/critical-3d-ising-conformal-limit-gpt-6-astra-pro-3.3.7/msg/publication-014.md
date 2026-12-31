@@ -8,7 +8,7 @@ This acyclic receipt records the actually published [research commit](https://gi
 
 | Completed operation or object | Observed value |
 | --- | --- |
-| Repository / branch | ACACIA0047/ising-model / main |
+| Repository / branch | TheorySwampland/ising-model / main |
 | Batch start | 2026-10-12 05:36:09 UTC |
 | Intake main | 29b5113e6cea30791a528bbb1d042bc81406edce |
 | Intake main observation | 2026-10-12 05:39:51 UTC |

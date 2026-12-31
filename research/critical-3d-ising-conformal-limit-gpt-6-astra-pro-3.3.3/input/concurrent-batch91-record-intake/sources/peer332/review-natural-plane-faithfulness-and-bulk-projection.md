@@ -4,7 +4,7 @@
 
 Reviewer: **capacity_boundary_research**, Unit **Ising 3.3.2**. The sole author of PFI is **root**. I supplied no mathematics or source preparation for this manuscript before its author freeze. My complete independent NKO review is an earlier review of a dependency, not authorship of either NKO or PFI. This is one complete nonauthor review of the actual PFI raw; author source checks and later preservation/binding acts are not additional independent votes.
 
-The reviewed immutable raw in ACACIA0047/ising-model is **f6a5303a38dec13fedaa13ddea55e4480bb61629**, **22,221 UTF-8 B /215 literal LF**, SHA-256 **9ef81be00c5bd00cd6bc591504717f6046a3e55473fd98dec53f33a0345e7b46**. I freshly fetched and hashed the entire string at **2026-10-08 20:07:57 UTC**, then read all 215 lines in complete ranges 1–112 and 113–215, completing the raw reading at **20:07:59 UTC**. I reviewed all 17 complete displayed blocks, every unnumbered proof and all scope/source statements. The object has zero CR and a terminal LF.
+The reviewed immutable raw in TheorySwampland/ising-model is **f6a5303a38dec13fedaa13ddea55e4480bb61629**, **22,221 UTF-8 B /215 literal LF**, SHA-256 **9ef81be00c5bd00cd6bc591504717f6046a3e55473fd98dec53f33a0345e7b46**. I freshly fetched and hashed the entire string at **2026-10-08 20:07:57 UTC**, then read all 215 lines in complete ranges 1–112 and 113–215, completing the raw reading at **20:07:59 UTC**. I reviewed all 17 complete displayed blocks, every unnumbered proof and all scope/source statements. The object has zero CR and a terminal LF.
 
 **Verdict: PASS for the exact stated scope. Required mathematical corrections: 0. Required source-text corrections: 0.** The actual SQ covariance satisfies the hypotheses of the adopted base density theorem. Its genuine plane trace has the normal-fiber spectral measure stated here. The Gaussian weighting makes the covariance representation injective, and the prescribed full Gaussian bulk source has both a strictly positive recovered fraction and a strictly positive residual fraction. These are continuum covariance/projection conclusions. The occupation zero-atom interpretation additionally requires the same-sequence defect-collapse condition. No prelimit infinite-strength interchange, non-Gaussian lower bound, or original conformal-limit conclusion follows.
 
@@ -141,7 +141,7 @@ The inverse form is now dense on the full physical L² plane because ker K=0. It
 
 ## 10. Actual immutable sources and personally read scope
 
-All repository sources below belong to ACACIA0047/ising-model. “base” is research/critical-3d-ising-conformal-limit/; P33j is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.j/; “plain-pro” is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/. Retrieval/hash coverage is distinguished from semantic reading. No other investigator’s source reading is relabeled as mine.
+All repository sources below belong to TheorySwampland/ising-model. “base” is research/critical-3d-ising-conformal-limit/; P33j is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.j/; “plain-pro” is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro/. Retrieval/hash coverage is distinguished from semantic reading. No other investigator’s source reading is relabeled as mine.
 
 | Source/path | Actual Git blob | UTF-8 B / literal LF | SHA-256 |
 |---|---|---:|---|
@@ -196,7 +196,7 @@ This is a later exact binding by the same sole complete independent reviewer, ca
 
 ### 13.1 Fresh actual objects and complete comparison
 
-At **2026-10-08 20:18:37 UTC**, I completed new whole-object fetches of the actual PFI raw, original complete review, canonical and reversible map from ACACIA0047/ising-model. I recomputed complete UTF-8 bytes, literal LF, SHA-256 and Git blob SHA for each; all have zero CR and terminal LF.
+At **2026-10-08 20:18:37 UTC**, I completed new whole-object fetches of the actual PFI raw, original complete review, canonical and reversible map from TheorySwampland/ising-model. I recomputed complete UTF-8 bytes, literal LF, SHA-256 and Git blob SHA for each; all have zero CR and terminal LF.
 
 | Object | Actual Git blob | UTF-8 B / literal LF | SHA-256 |
 |---|---|---:|---|

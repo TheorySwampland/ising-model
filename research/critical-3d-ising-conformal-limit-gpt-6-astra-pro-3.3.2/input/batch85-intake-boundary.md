@@ -1,6 +1,6 @@
 # Boundary and normalization frontier intake
 
-Read-only intake by boundary_frontier for continuation of Ising 3.3.2. Repository ACACIA0047/ising-model; all remote source reads pinned to main snapshot 2b63a3ed6ada2947a7ee7d42574695effad34a52. No other unit or remote object was changed. AGENTS.md was read fully; AGENTS2.md was not read.
+Read-only intake by boundary_frontier for continuation of Ising 3.3.2. Repository TheorySwampland/ising-model; all remote source reads pinned to main snapshot 2b63a3ed6ada2947a7ee7d42574695effad34a52. No other unit or remote object was changed. AGENTS.md was read fully; AGENTS2.md was not read.
 
 ## Target
 

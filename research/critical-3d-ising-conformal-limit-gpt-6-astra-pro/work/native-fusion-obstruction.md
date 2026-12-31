@@ -465,7 +465,7 @@ This note supplies no positive normalized fourth defect for the actual three-dim
 ## 7. Pinned sources and attribution
 
 All repository sources in this note were read at commit
-**f245ef496b4de1c8fba44871c6b1f1f2afa9163c** of **ACACIA0047/ising-model**. The mathematical roles below follow from the displayed hypotheses and proofs, independently of unit labels.
+**f245ef496b4de1c8fba44871c6b1f1f2afa9163c** of **TheorySwampland/ising-model**. The mathematical roles below follow from the displayed hypotheses and proofs, independently of unit labels.
 
 | Reference | Pinned source and locations used | Git blob |
 | --- | --- | --- |

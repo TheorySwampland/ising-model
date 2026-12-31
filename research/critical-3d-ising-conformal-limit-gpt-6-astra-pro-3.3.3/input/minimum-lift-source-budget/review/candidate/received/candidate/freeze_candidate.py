@@ -74,7 +74,7 @@ manifest = {
     "review_status": "FULL INDEPENDENT NONAUTHOR REVIEW PENDING",
     "original_problem_status": "OPEN",
     "frozen_at_utc": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M:%S UTC"),
-    "repository": "ACACIA0047/ising-model",
+    "repository": "TheorySwampland/ising-model",
     "old_source_commit": "10ca00b79a25321da9d5e850f9a72963e11e7dde",
     "preparation": {
         **preparation_id,

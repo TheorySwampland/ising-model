@@ -12,7 +12,7 @@ OUT = Path('/workspace/scratch/028fc82c1e64/oct11-main-frontier-audit/pgr-review
 CANDIDATE = Path('/workspace/scratch/028fc82c1e64/oct11-selected-spin-route/next-actual-contact-growth-comparison')
 PREP = OUT.parent / 'pgr-review-preparation'
 REF = 'f1c2534a665ed02c2f17a0fa83840830832c4842'
-REPOSITORY = 'ACACIA0047/ising-model'
+REPOSITORY = 'TheorySwampland/ising-model'
 PREFIX = 'research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/'
 FIELDS = ('bytes', 'LF', 'CR', 'final_LF', 'sha256', 'git_blob')
 

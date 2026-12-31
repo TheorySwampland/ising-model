@@ -1,6 +1,6 @@
 # Peer intake at the concurrent main revision
 
-Reviewer: `real_response`. Date: 2026-10-09, Asia/Shanghai. Repository: `ACACIA0047/ising-model`. All three complete files were read through GitHub at the fixed commit **`3af321246c5c24f3961748deda8c5d8b2675df69`**. No peer file was modified and no numerical calibration was repeated.
+Reviewer: `real_response`. Date: 2026-10-09, Asia/Shanghai. Repository: `TheorySwampland/ising-model`. All three complete files were read through GitHub at the fixed commit **`3af321246c5c24f3961748deda8c5d8b2675df69`**. No peer file was modified and no numerical calibration was repeated.
 
 ## Pinned source
 

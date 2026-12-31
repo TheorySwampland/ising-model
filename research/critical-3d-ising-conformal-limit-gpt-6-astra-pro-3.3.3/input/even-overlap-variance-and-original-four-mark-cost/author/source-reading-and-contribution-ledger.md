@@ -18,7 +18,7 @@ Root remains the only remote publisher. Selected is the proof author and cannot 
 
 ## 2. Fixed source identities and actual personal reading
 
-All 18 adopted/source-scope bodies below are pinned to ACACIA0047/ising-model at 10ca00b79a25321da9d5e850f9a72963e11e7dde. old-source-locators.json gives the complete repository paths and blobs without any new mathematics. source-identity-verification.json gives each complete local body, receipt or original-copy path, UTF-8 byte/LF counts, SHA256 and Git blob. No moving-main or earlier unconfirmed local checkpoint is used.
+All 18 adopted/source-scope bodies below are pinned to TheorySwampland/ising-model at 10ca00b79a25321da9d5e850f9a72963e11e7dde. old-source-locators.json gives the complete repository paths and blobs without any new mathematics. source-identity-verification.json gives each complete local body, receipt or original-copy path, UTF-8 byte/LF counts, SHA256 and Git blob. No moving-main or earlier unconfirmed local checkpoint is used.
 
 For the twelve fresh objects, the full fixed-ref GET content and returned blob were verified against the saved body. For the six reused objects, the exact immutable earlier personal source copy was verified, without rerunning a received helper or inheriting an ancestor's review role. A complete source reading means the main or review text was actually read, not that all of its external ancestors were reopened or all its claims independently reviewed anew.
 

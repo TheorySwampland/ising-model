@@ -60,7 +60,7 @@ RP/HM/DC 的本地副本各比 source 指定 canonical 文件多一个结尾 LF�
 
 RP/HM/DC 的 canonical 提交为 66db65ab170ca7b90a0975f4200100c215edb10d，路径由所读 batch38-source 定位。本票核读所用接口的完整载体并重新核数学适用条件；它没有重新审阅其所有更早 NW/NL/GM 祖先，也不重新签发那些祖先的票。
 
-WPT 三件的固定来源是 ACACIA0047/ising-model，pin 4df1a13a71a6d8f7d496d51d2186f4be167560b3，单元 3.3.9 的 work/weighted-current-path-threshold 及其 review、acceptance；三个 blob 分别为 7a86ec21b99b3ad9908685f18a752106fcceb916、97467949f68098a05b26b06f9c111551e3747f9a、0459279a3f6d0b7cbe42a0325540608ba86d5f3e。当前采用是既有全文阅读的同身份复用，只用于第四矩下界 24 与范围；没有将其 ALB/DG/CR/current-overlap/ADC 祖先或程序一并宣布核毕。
+WPT 三件的固定来源是 TheorySwampland/ising-model，pin 4df1a13a71a6d8f7d496d51d2186f4be167560b3，单元 3.3.9 的 work/weighted-current-path-threshold 及其 review、acceptance；三个 blob 分别为 7a86ec21b99b3ad9908685f18a752106fcceb916、97467949f68098a05b26b06f9c111551e3747f9a、0459279a3f6d0b7cbe42a0325540608ba86d5f3e。当前采用是既有全文阅读的同身份复用，只用于第四矩下界 24 与范围；没有将其 ALB/DG/CR/current-overlap/ADC 祖先或程序一并宣布核毕。
 
 本次另外实际打开了 [CJN 官方 arXiv v2 原文](https://arxiv.org/html/2207.12247v2)：核读模型、Theorem 1 和重复参数范围（渲染行 41–70），以及第四节的重复自旋讨论、Lemma 8/9 和 reduction（629–714）。两个实际工具输出分别覆盖 0–189 与 575–768。本人不声称完整重核其第二、三节组合证明、原 Sylvester 文献、一般自旋扩展或 k≥3 耦合结论。作为外部定理，仅采用同一有限零场 pair ferro 模型的 k=2；下文把所需重复自旋恒等式重新从平方恒等式手工推出。
 

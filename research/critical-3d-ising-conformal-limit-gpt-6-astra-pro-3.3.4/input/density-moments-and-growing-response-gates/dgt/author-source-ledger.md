@@ -69,7 +69,7 @@ Use: Exact nonauthor complete review;1 existingRAD Mvote, no additionalsourcevot
 
 Exact local object: /workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/original-p-two-source-gaussian-root-moments.md
 
-Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/ACACIA0047/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/original-p-two-source-gaussian-root-moments.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
+Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/TheorySwampland/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/original-p-two-source-gaussian-root-moments.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
 
 Actual root reading: Root full author-package read completed 06:08:42 UTC; root is coauthor, zero independent votes. No additional entire-body reread is claimed here.
 
@@ -79,7 +79,7 @@ Use: Exact original-P root theorem and full author provenance
 
 Exact local object: /workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-oprm/review-original-p-two-source-gaussian-root-moments.md
 
-Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/ACACIA0047/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-original-p-two-source-gaussian-root-moments.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
+Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/TheorySwampland/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-original-p-two-source-gaussian-root-moments.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
 
 Actual root reading: Root full report211 + ledger1086 + freeze422 completed 06:19:40 UTC. No additional entire-body reread is claimed here.
 
@@ -89,7 +89,7 @@ Use: One separate complete frontier OPRM review; zero PRT votes
 
 Exact local object: /workspace/scratch/8e5a123ef71e/resumption-20261012/root-moment-response-gates/conditional-root-moments-and-pool-response-gates.md
 
-Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/ACACIA0047/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/conditional-root-moments-and-pool-response-gates.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
+Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/TheorySwampland/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/conditional-root-moments-and-pool-response-gates.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
 
 Actual root reading: Root full author-package read completed 06:09:56 UTC; root is coauthor, zero independent votes. This phase also fully reread LF1–280, completed by 2026-10-12 07:56:49 UTC.
 
@@ -99,7 +99,7 @@ Use: Exact conditional response theorem and full author provenance
 
 Exact local object: /workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/review-rgt/review-conditional-root-moments-and-pool-response-gates.md
 
-Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/ACACIA0047/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-conditional-root-moments-and-pool-response-gates.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
+Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/TheorySwampland/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-conditional-root-moments-and-pool-response-gates.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
 
 Actual root reading: Root full report187 + ledger1277 + freeze204 completed 06:21:28 UTC. No additional entire-body reread is claimed here.
 
@@ -109,7 +109,7 @@ Use: One separate complete occupation conditional RGT review; zero PRT votes
 
 Exact local object: /workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/sources/GRC-main.md
 
-Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/ACACIA0047/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-growth-and-completed-clock-powers.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
+Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/TheorySwampland/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/susceptibility-growth-and-completed-clock-powers.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
 
 Actual root reading: Root retained complete personal GRC main369/review137 read in ICT intake, not a fresh PRT full reread. No additional entire-body reread is claimed here.
 
@@ -119,7 +119,7 @@ Use: Exact original record family, envelope and initial-likelihood moments
 
 Exact local object: /workspace/scratch/8e5a123ef71e/resumption-20261012/occupation/original-p-root-moment-exploration/sources/GRC-review.md
 
-Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/ACACIA0047/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-susceptibility-growth-and-completed-clock-powers.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
+Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/TheorySwampland/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-susceptibility-growth-and-completed-clock-powers.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
 
 Actual root reading: Root retained complete personal GRC main369/review137 read in ICT intake, not a fresh PRT full reread. No additional entire-body reread is claimed here.
 
@@ -129,7 +129,7 @@ Use: Exact original record family, envelope and initial-likelihood moments
 
 Exact local object: /workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/postfreeze-pool-intake/sources/genuine-padding-pool-mass-and-response-certificate-decay.md
 
-Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/ACACIA0047/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/genuine-padding-pool-mass-and-response-certificate-decay.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
+Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/TheorySwampland/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/genuine-padding-pool-mass-and-response-certificate-decay.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
 
 Actual root reading: Root full PPD296/review197 and MGC278/review193 completed06:12:35 UTC; no new source vote. No additional entire-body reread is claimed here.
 
@@ -139,7 +139,7 @@ Use: Original genuine padding, pool geometry and actual physical/channel law
 
 Exact local object: /workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/postfreeze-pool-intake/sources/review-genuine-padding-pool-mass-and-response-certificate-decay.md
 
-Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/ACACIA0047/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-genuine-padding-pool-mass-and-response-certificate-decay.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
+Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/TheorySwampland/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-genuine-padding-pool-mass-and-response-certificate-decay.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
 
 Actual root reading: Root full PPD296/review197 and MGC278/review193 completed06:12:35 UTC; no new source vote. No additional entire-body reread is claimed here.
 
@@ -149,7 +149,7 @@ Use: Original genuine padding, pool geometry and actual physical/channel law
 
 Exact local object: /workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/postfreeze-pool-intake/sources/uniform-pool-response-mass-gate-and-density-cost.md
 
-Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/ACACIA0047/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/uniform-pool-response-mass-gate-and-density-cost.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
+Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/TheorySwampland/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/uniform-pool-response-mass-gate-and-density-cost.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
 
 Actual root reading: Root full PPD296/review197 and MGC278/review193 completed06:12:35 UTC; no new source vote. No additional entire-body reread is claimed here.
 
@@ -159,7 +159,7 @@ Use: Exact original response and exponential-Y contract; separate density/normal
 
 Exact local object: /workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/postfreeze-pool-intake/sources/review-uniform-pool-response-mass-gate-and-density-cost.md
 
-Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/ACACIA0047/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-uniform-pool-response-mass-gate-and-density-cost.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
+Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/TheorySwampland/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-uniform-pool-response-mass-gate-and-density-cost.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
 
 Actual root reading: Root full PPD296/review197 and MGC278/review193 completed06:12:35 UTC; no new source vote. No additional entire-body reread is claimed here.
 
@@ -169,7 +169,7 @@ Use: Exact original response and exponential-Y contract; separate density/normal
 
 Exact local object: /workspace/scratch/8e5a123ef71e/resumption-20261012/initial-mass-exploration/initial-crossed-pair-tails-and-attachment-transfer.md
 
-Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/ACACIA0047/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/initial-crossed-pair-tails-and-attachment-transfer.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
+Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/TheorySwampland/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/initial-crossed-pair-tails-and-attachment-transfer.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
 
 Actual root reading: Root retained complete personal ICT main427/review185, full author/review provenance and author reception before verified publication. No additional entire-body reread is claimed here.
 
@@ -179,7 +179,7 @@ Use: Already proved original attachment-density norm, finite-cap and actual-cost
 
 Exact local object: /workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-ict/review-initial-crossed-pair-tails-and-attachment-transfer.md
 
-Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/ACACIA0047/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-initial-crossed-pair-tails-and-attachment-transfer.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
+Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/TheorySwampland/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-initial-crossed-pair-tails-and-attachment-transfer.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
 
 Actual root reading: Root retained complete personal ICT main427/review185, full author/review provenance and author reception before verified publication. No additional entire-body reread is claimed here.
 
@@ -189,7 +189,7 @@ Use: Already proved original attachment-density norm, finite-cap and actual-cost
 
 Exact local object: /workspace/scratch/8e5a123ef71e/resumption-20261012/root-moment-response-synthesis/original-p-moments-and-actual-attachment-response-tails.md
 
-Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/ACACIA0047/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/original-p-moments-and-actual-attachment-response-tails.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
+Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/TheorySwampland/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/original-p-moments-and-actual-attachment-response-tails.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
 
 Actual root reading: Root sole-author complete main182 LF read 06:33:37 UTC, before06:34:51 freeze; retained exact bytes. No additional entire-body reread is claimed here.
 
@@ -199,7 +199,7 @@ Use: Method comparison only; no new vote
 
 Exact local object: /workspace/scratch/8e5a123ef71e/resumption-20261012/frontier/review-prt/review-original-p-moments-and-actual-attachment-response-tails.md
 
-Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/ACACIA0047/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-original-p-moments-and-actual-attachment-response-tails.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
+Canonical object at the already verified immutable tree ff7c027213b03b57523195eac10fd019792729ca: https://github.com/TheorySwampland/ising-model/blob/ff7c027213b03b57523195eac10fd019792729ca/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-original-p-moments-and-actual-attachment-response-tails.md . Whole-blob identity matches that tree. This binding is metadata and does not create a fresh body read.
 
 Actual root reading: Root full review146 + ledger1411 + freeze735 completed07:00:19 UTC; author acceptance full248 completed07:03:07 UTC. No additional entire-body reread is claimed here.
 

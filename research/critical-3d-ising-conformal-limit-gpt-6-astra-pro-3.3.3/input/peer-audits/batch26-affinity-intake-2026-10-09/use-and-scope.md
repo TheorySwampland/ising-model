@@ -7,7 +7,7 @@ The intake was completed and all sixteen listed canonical objects were rechecked
 
 ## 1. Immutable publication and actual reading
 
-Repository: ACACIA0047/ising-model.
+Repository: TheorySwampland/ising-model.
 Research commit: 6626acc8eab5c44f1ef2b58439a70d1eb500fbf0.
 Actual parent: 375e19dd9031500eeb6a04f8664e849e6321e24d.
 Tree: 089f37969d617a17f1e07e9f5a1a8fcc603b4629; 7376 entries, recursive response truncated=false.

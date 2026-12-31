@@ -45,7 +45,7 @@ All rows are CR0. “B” means exact UTF-8 bytes, “LF” is the literal byte 
 
 The direct total is **1465 LF / 150260 B / CR0**.
 
-Repository for the remote source records is **ACACIA0047/ising-model**. The exact canonical paths and pins are:
+Repository for the remote source records is **TheorySwampland/ising-model**. The exact canonical paths and pins are:
 
 | Key | Exact repository path or immediate local source | Immutable pin / acquisition role |
 |---|---|---|

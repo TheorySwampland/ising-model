@@ -6,7 +6,7 @@ This is the sole complete independent nonauthor review of the exact VSE author r
 
 ## 1. Exact object, scope and decision
 
-The reviewed object is the actual Git blob 9c2ead41bdd0d3ff13909c6160040df6219b906e in ACACIA0047/ising-model: 21,563 UTF-8 bytes, 233 literal LF, zero CR, terminal LF, SHA-256 3d25f0e9ff1b66486907229f4a57314826c9f286c4ced19402ebe9b72f77fb6f. The intended author path is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/vacuum-seed-expansion-bounds.md. An immutable raw identity is being reviewed; this does not assert that any new path/tree/ref has been published.
+The reviewed object is the actual Git blob 9c2ead41bdd0d3ff13909c6160040df6219b906e in TheorySwampland/ising-model: 21,563 UTF-8 bytes, 233 literal LF, zero CR, terminal LF, SHA-256 3d25f0e9ff1b66486907229f4a57314826c9f286c4ced19402ebe9b72f77fb6f. The intended author path is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/vacuum-seed-expansion-bounds.md. An immutable raw identity is being reviewed; this does not assert that any new path/tree/ref has been published.
 
 The actual whole body was fetched and its full identity verified at 22:40:06 UTC. All 233 LF, all seventeen complete VSE1–VSE17 display blocks and all unnumbered paragraphs were read semantically by 22:40:10 UTC, in ranges 1–125 and 126–233. The main analytic and probabilistic arguments were subsequently reopened in full during the source comparison. These are personal read scopes, not inferred from the author's ledger. Hash verification and complete mathematical reading are separately recorded.
 
@@ -128,7 +128,7 @@ Summing the credited SPC9 upper bound with q_R and the already proved plane conv
 
 ## 9. Personal source ledger: immutable identities and actual read scope
 
-All repository objects below are in ACACIA0047/ising-model. Each listed body was checked as a complete immutable byte string; semantic reading ranges are listed separately. A successful whole fetch or digest does not imply a whole semantic review. Source ledgers, primary reading, or PASS decisions performed by either author are not adopted as this reviewer's personal activity.
+All repository objects below are in TheorySwampland/ising-model. Each listed body was checked as a complete immutable byte string; semantic reading ranges are listed separately. A successful whole fetch or digest does not imply a whole semantic review. Source ledgers, primary reading, or PASS decisions performed by either author are not adopted as this reviewer's personal activity.
 
 | Key | Actual Git blob | UTF-8 B / literal LF | SHA-256 |
 |---|---|---:|---|

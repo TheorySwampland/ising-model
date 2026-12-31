@@ -4,7 +4,7 @@ D=Path('/workspace/scratch/028fc82c1e64/native-prediction-frontier-followup')
 def ident(p):
  b=p.read_bytes();return dict(bytes=len(b),LF=b.count(b'\n'),CR=b.count(b'\r'),sha256=hashlib.sha256(b).hexdigest(),git_blob=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest())
 verified=[]
-for dirname,pin in [('source-preparation','2412afdcac004f35df3705b125cc1c8210b7ca1b44556641c7ee785fc5997ecc'),('source-supplement','a20001c37748af954c640e3610e86f72ef73d70c2c6152127ca05a4f8aef685c')]:
+for dirname,pin in [('source-preparation','db8949c9e9d445b7edc2739789e15fc0869b2b80bad16a14a6703b0ea346a823'),('source-supplement','a20001c37748af954c640e3610e86f72ef73d70c2c6152127ca05a4f8aef685c')]:
  sub=D/dirname;assert ident(sub/'freeze.json')['sha256']==pin
  fr=json.loads((sub/'freeze.json').read_text());expected={o['path'] for o in fr['objects']}|{'freeze.json'}
  assert {str(p.relative_to(sub)) for p in sub.rglob('*') if p.is_file()}==expected

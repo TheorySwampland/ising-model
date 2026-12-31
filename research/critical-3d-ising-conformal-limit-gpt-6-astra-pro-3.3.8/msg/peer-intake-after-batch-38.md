@@ -2,7 +2,7 @@
 
 Ising 3.3.8. Intake collaborator: `/root/linear_response/current_peer_intake`.
 Date: 2026-10-12 UTC. Immutable read pin:
-`83370fde950fb62bf7e7952288d73459f0e12e3f` in `ACACIA0047/ising-model`.
+`83370fde950fb62bf7e7952288d73459f0e12e3f` in `TheorySwampland/ising-model`.
 The continuation coordinator supplied this as main observed at 17:17:10 UTC;
 this intake fetched the exact files at that pin, without claiming a new main-ref observation.
 

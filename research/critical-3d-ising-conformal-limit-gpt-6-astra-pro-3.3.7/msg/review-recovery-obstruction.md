@@ -59,7 +59,7 @@ NC 与 plane-rank 在 RO 中只用于候选淘汰和历史范围说明。本票�
 
 ## 5. 固定 head 的 CP 全文与两个完整 reviews
 
-三项均通过 GitHub connector 的 fetch_file，repository 为 ACACIA0047/ising-model，ref 明确为 f6a7a55ef8675b83486f9123b1b1ed530279616f。工具首次显示的“Action completed.” 没有被当作正文读取；随后取实际 structuredContent.content，三篇全文分别完整输出并读毕。
+三项均通过 GitHub connector 的 fetch_file，repository 为 TheorySwampland/ising-model，ref 明确为 f6a7a55ef8675b83486f9123b1b1ed530279616f。工具首次显示的“Action completed.” 没有被当作正文读取；随后取实际 structuredContent.content，三篇全文分别完整输出并读毕。
 
 | 3.3.2 work/ 文件及不可变来源 | bytes / LF / CR | SHA256 | 独立重算 blob，等于 connector 返回 |
 | --- | --- | --- | --- |

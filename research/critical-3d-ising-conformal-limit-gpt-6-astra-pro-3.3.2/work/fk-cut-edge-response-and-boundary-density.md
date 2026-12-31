@@ -357,7 +357,7 @@ The sign is the exact root-set domination FBR7. Iteration produces nonnegative a
 
 ## 7. Sources, roles, and actual reading depth
 
-All remote source reads used ACACIA0047/ising-model at fixed commit 2b63a3ed6ada2947a7ee7d42574695effad34a52. The new finite-energy/block-animal proof is written in full above and does not rely on a quoted low-boundary cluster theorem. The current boundary-response cost, root-set support, outer limits and original normalization remain those of FBR.
+All remote source reads used TheorySwampland/ising-model at fixed commit 2b63a3ed6ada2947a7ee7d42574695effad34a52. The new finite-energy/block-animal proof is written in full above and does not rely on a quoted low-boundary cluster theorem. The current boundary-response cost, root-set support, outer limits and original normalization remain those of FBR.
 
 | Source | Exact identity | Reading and adopted scope |
 | --- | --- | --- |

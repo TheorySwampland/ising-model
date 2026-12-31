@@ -5,7 +5,7 @@ assert not (O/'freeze.json').exists()
 def ident(p):
  b=p.read_bytes();return dict(bytes=len(b),LF=b.count(b'\n'),CR=b.count(b'\r'),sha256=hashlib.sha256(b).hexdigest(),git_blob=hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest())
 old=[]
-for folder,pin in [('source-preparation','72464b644eea372fb4d76c275b67e7409d3685cc816c029e089b310b151591c8'),('source-supplement','147f6097409e9db02c71fab06e5350acd0c4a3afafb1da467e95e76801f2a50b')]:
+for folder,pin in [('source-preparation','a399f379835091817a9f044691223d0140513c6f0881a2e6fe837a546a4a60c0'),('source-supplement','e7748dfcd489901e8516c68fd117dc3511384372d639129abf56bd02f9837559')]:
  f=O/folder/'freeze.json';assert ident(f)['sha256']==pin
  rec=json.loads(f.read_text())
  for x in rec['objects']:

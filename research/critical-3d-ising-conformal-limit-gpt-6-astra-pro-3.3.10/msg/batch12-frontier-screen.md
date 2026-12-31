@@ -70,7 +70,7 @@ Their earlier sources were not recursively counted as newly read.
 | critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.4/work/review-common-center-schwartz-fresh-spin-batch40.md | 4e3e9f2bb73ba0ffe7c5ccf0f3d1b5dce39d42f8 | Full nonauthor review. Its listed ancestor readings and votes remain that reviewer's own, not ours. |
 
 Canonical prefix for each path is
-https://github.com/ACACIA0047/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/ .
+https://github.com/TheorySwampland/ising-model/blob/36dd5e1c01205d9a62dc71c9704ccd316e4aabaa/ .
 The exact paths and blobs above suffice to refetch each body; no new
 mathematical vote for these manuscripts is claimed by merely reading
 their existing reviews.

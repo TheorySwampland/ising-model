@@ -144,7 +144,7 @@ My earlier final GRM report (305 LF; SHA6854ba9d6a9f05937a3fbdf59c05bbb51a4b86e0
 
 ## 5. Canonical source custody and raw reading depth
 
-All nine remote-source bodies are retained complete fixed-commit captures from ACACIA0047/ising-model. I made no new GET or browser lookup in this ATR review. The actual request, response metadata, root/record/error fields and historical status fields were all parsed from the four original containers and matched to the fully personally read source-evidence/raw-response-fields.json, LF1–359. Escaped JSON bodies are decoded exactly and matched to the full plaintexts read under F/R; this does not claim a second semantic reading of each escaped duplicate.
+All nine remote-source bodies are retained complete fixed-commit captures from TheorySwampland/ising-model. I made no new GET or browser lookup in this ATR review. The actual request, response metadata, root/record/error fields and historical status fields were all parsed from the four original containers and matched to the fully personally read source-evidence/raw-response-fields.json, LF1–359. Escaped JSON bodies are decoded exactly and matched to the full plaintexts read under F/R; this does not claim a second semantic reading of each escaped duplicate.
 
 | Body group | Exact commit | Repository path prefix |
 |---|---|---|

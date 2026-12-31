@@ -4,7 +4,7 @@ Date: 2026-10-12 UTC. Author roles: `/root` proposed the massive nearest-neighbo
 
 ## 1. Repository sources: immutable and fully read
 
-Repository: `ACACIA0047/ising-model`. The four local source copies below contain the canonical UTF-8 bytes returned by `github_fetch_file` at the listed immutable commits. For every copy the Git blob hash was recomputed as SHA-1 of `blob <byte length>\0` followed by those exact bytes. It matches the connector's source blob. No extra terminal LF was introduced. The separate JSON manifest binds the canonical bytes, SHA-256 hashes, byte counts, and LF counts.
+Repository: `TheorySwampland/ising-model`. The four local source copies below contain the canonical UTF-8 bytes returned by `github_fetch_file` at the listed immutable commits. For every copy the Git blob hash was recomputed as SHA-1 of `blob <byte length>\0` followed by those exact bytes. It matches the connector's source blob. No extra terminal LF was introduced. The separate JSON manifest binds the canonical bytes, SHA-256 hashes, byte counts, and LF counts.
 
 ### RF: native reflected geometry and prior reduction
 

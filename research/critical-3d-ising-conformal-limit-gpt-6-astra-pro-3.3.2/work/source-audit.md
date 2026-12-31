@@ -1284,10 +1284,10 @@ converges for every mesh \(a\downarrow0\), without extraction, in \(\mathcal S'(
 The strongest interpretation of “fixed pure-power normalization” is essential: replacing \(c\,a^{3-\Delta_\sigma}\) by a variance normalizer, or by that power times an unspecified slowly varying factor, leaves an explicit obligation open.
 
 Pinned problem:
-https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/input/problem.md
+https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/input/problem.md
 
 The second unit’s corresponding input agrees mathematically:
-https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/input/problem.md
+https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/input/problem.md
 
 The authoritative upstream problem is pinned by both inputs to:
 https://github.com/chimingchang/theoretical-physics-research-atlas/blob/d0c8131eb9f51453042d264498160cf9bb410486/research/problems/13-three-dimensional-ising-limit.md
@@ -1338,7 +1338,7 @@ Journal record:
 https://annals.math.princeton.edu/2021/194-1/p03
 
 The archived author TeX was read directly at the pinned repository path:
-https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/input/arxiv/1912.07973v4/source/4D_triviality_June_2021_final.tex
+https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/input/arxiv/1912.07973v4/source/4D_triviality_June_2021_final.tex
 
 ### Strong Schwartz-dual tightness
 
@@ -1385,7 +1385,7 @@ The higher pairing bounds then give uniform integrability for every mixed Schwar
 With \(b_a=V_{1/a}^{-1/2}\), every sequence has a further nonzero distribution-valued limit, its plateau variance remaining one. This is an unconditional normalized subsequence theorem. **Neither old unit establishes an unconditional non-Gaussian subsequence.**
 
 Full derivation:
-https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/compactness-route.md
+https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/compactness-route.md
 
 ### Regular variation, amplitude, and law shape are distinct
 
@@ -1401,8 +1401,8 @@ The old normalization-flow and scale-drift notes already prove:
 These claims were checked at the displayed algebra and compactness level; their difference between scalar normalizer and full law is correct.
 
 Pinned derivations:
-https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/normalization-flow.md
-https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/scale-drift.md
+https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/normalization-flow.md
+https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/scale-drift.md
 
 ### Axial asymptotic reduction: rechecked conditional on inherited radiality
 
@@ -1425,11 +1425,11 @@ M(s):=\mu([0,s])\sim \frac{A}{\Gamma(p+1)}s^p.
 The self-contained Tauberian proof is sound: rescale \(\mu\), use bounded mass on compact intervals and exponential Laplace tails, identify every vague limit by Laplace uniqueness. The coefficient \(\Gamma(p+1)\) is correct. This reduction still does not prove the required asymptotic.
 
 Pinned proof and its review:
-https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/scale-conformal.md
-https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/conformal-audit.md
+https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/scale-conformal.md
+https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/conformal-audit.md
 
 Radiality dependency:
-https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md
+https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/arbitrary-tangent-covariance.md
 
 The complete radiality note was read for assumptions and proof structure. Its two-chart continuation, auxiliary spectral-density proof, and inherited mirror theorem have not all been newly recertified in this bounded source audit. Adoption should preserve that dependency rather than presenting the covariance equivalence as newly independent of it.
 
@@ -1457,7 +1457,7 @@ s^{p-1}e^{-s}[1+\epsilon\cos(\omega\log s)]
 has Laplace transform \(n^{-p}\) times a nonconstant periodic function of \(\log n\), up to the harmless \(n+1\) shift. Thus complete monotonicity and monotonicity of \(q(n+1)/q(n)\) allow recurrent logarithmic scale behavior. The old unit has already strengthened this diagnostic to fixed binary comparison fields preserving a long list of correlation and reflection inequalities, and separately to a logarithmic-amplitude example with unique normalized shape. Those comparisons do not establish the exact nearest-neighbor DLR structure.
 
 Pinned construction:
-https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/normalization-cycle-obstruction.md
+https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/normalization-cycle-obstruction.md
 
 ### The most concrete retained exact-model cancellation
 
@@ -1471,7 +1471,7 @@ k=\sum_j\pi_j\ell_j.
 The centered velocities have no sign. Raw ordering gives only local continuity, not a summable bound. A model-specific estimate on their centered dispersion, uniform as the observation support grows, could address scalar law shape; an amplitude estimate remains separate. A full-field route must retain a determining family of source shapes, not only one positive source.
 
 Pinned derivation:
-https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/source-weight-zero-comparison.md
+https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit/work/source-weight-zero-comparison.md
 
 This is an explicit exact-model quantity worth investigating. The current source search provides no theorem controlling its accumulated large-scale drift.
 
@@ -1490,9 +1490,9 @@ The current \(-2\) status also contains an unconditional logarithmic improvement
 and its spectral counterpart. This may strengthen admissible error envelopes but still allows all candidate interior powers. The complete proof and review were located and read; it should not be mistaken for regular variation.
 
 Pinned locators:
-https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/endpoint-gaussianity-review.md
-https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md
-https://github.com/ACACIA0047/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-review.md
+https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/endpoint-gaussianity-review.md
+https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-growth.md
+https://github.com/TheorySwampland/ising-model/blob/f0b3f4bdf6165b10c6b543626709258e0f2dc13d/research/critical-3d-ising-conformal-limit-2/msg/axial-logarithmic-review.md
 
 ## 6. Recommended starting boundary for independent work
 

@@ -14,7 +14,7 @@ I had no B48 formation, discussion, or proof-suggestion contribution before the 
 
 ## 2. Frozen objects, fresh intake, and recovery identity
 
-All four objects below were obtained as complete UTF-8 content through GitHub fetch_blob from ACACIA0047/ising-model. Each return was untruncated and actually read in full by this reviewer. The three mathematical originals were independently byte-counted and hashed in pure JavaScript after local execution failed. SHA-1 and SHA-256 routines were checked against the standard "abc" vectors; all three recovered identities equal the originally frozen identities. No original was recreated from a summary.
+All four objects below were obtained as complete UTF-8 content through GitHub fetch_blob from TheorySwampland/ising-model. Each return was untruncated and actually read in full by this reviewer. The three mathematical originals were independently byte-counted and hashed in pure JavaScript after local execution failed. SHA-1 and SHA-256 routines were checked against the standard "abc" vectors; all three recovered identities equal the originally frozen identities. No original was recreated from a summary.
 
 | Object | Bytes / LF / Unicode characters | Git blob | SHA256 |
 |---|---|---|---|

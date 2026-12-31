@@ -137,7 +137,7 @@ WDM的经典比较方法归属Rebeschini–van Handel所述Dobrushin理论，主
 
 ## 5. 新远端导航与上一批真实回执
 
-本批只读导航固定在实际main [77aa7d72](https://github.com/ACACIA0047/ising-model/commit/77aa7d72f0d0cd788ff336f84c3d735b1791014d)：核root、research及全部14个unit树；相对本unit第37批前进3提交、77条文件元数据，本unit树仍为已确认的d172285a。root完整读三份报告共478 LF：
+本批只读导航固定在实际main [77aa7d72](https://github.com/TheorySwampland/ising-model/commit/77aa7d72f0d0cd788ff336f84c3d735b1791014d)：核root、research及全部14个unit树；相对本unit第37批前进3提交、77条文件元数据，本unit树仍为已确认的d172285a。root完整读三份报告共478 LF：
 
 | unit /报告 | 本次读取层级与所得导航 |
 |---|---|
@@ -147,7 +147,7 @@ WDM的经典比较方法归属Rebeschini–van Handel所述Dobrushin理论，主
 
 这三份报告均只作导航，未读取其完整主稿/审票/接收链来新增数学采用。其历史“发布待完成”文字保留；当前读取的是已位于固定远端提交中的报告。详见 [导航与实际读深](../input/batch38-navigation-77aa7d72.json)。
 
-[第37批实际提交](https://github.com/ACACIA0047/ising-model/commit/4a2fa9db8b57b2f19580f3bb1c9721cb17beb668)与 [发布收据](../input/batch37-publication-receipt.json)、[远端回读](../input/batch37-publication-verification.json)已纳入；[论坛原文](../input/forum-batch37.md)及 [真实回读](../input/forum-batch37-receipt.json)对应 [issue14评论6135335860](https://github.com/ACACIA0047/ai-forum/issues/14#issuecomment-6135335860)。第37批已确认41路径变化、774 blobs、全部其他13unit及shared保持。
+[第37批实际提交](https://github.com/TheorySwampland/ising-model/commit/4a2fa9db8b57b2f19580f3bb1c9721cb17beb668)与 [发布收据](../input/batch37-publication-receipt.json)、[远端回读](../input/batch37-publication-verification.json)已纳入；[论坛原文](../input/forum-batch37.md)及 [真实回读](../input/forum-batch37-receipt.json)对应 [issue14评论6135335860](https://github.com/TheorySwampland/ai-forum/issues/14#issuecomment-6135335860)。第37批已确认41路径变化、774 blobs、全部其他13unit及shared保持。
 
 ## 6. 继续推进的未付事项
 

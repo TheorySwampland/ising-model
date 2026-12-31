@@ -12,7 +12,7 @@ def ident(b):
             "git_blob":hashlib.sha1(b"blob "+str(len(b)).encode()+b"\0"+b).hexdigest()}
 
 for original,copy,sha in [
-    (ROOT/"finite-fault-correlation-followup",BASE/"author-packet","45d3eba882bacf3e23f2e4442234cfb03a50e55e04d35b3205c3254e75370ed7"),
+    (ROOT/"finite-fault-correlation-followup",BASE/"author-packet","1f24b92f20b5cf116747722d501e431a6d46d04f085fec2b47c31b8233d4023e"),
     (ROOT/"finite-fault-correlation-review/source-preparation",BASE/"source-preparation","81f13039c3655966d4c73ae9b44d1ae0cae555f5775f22cdfc313045271f567b")]:
     frozen=(original/"freeze.json").read_bytes()
     assert ident(frozen)["sha256"]==sha

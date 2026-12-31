@@ -4,7 +4,7 @@ Ising 3.3.3, 2026-10-07 UTC. The complete independent
 [review](review-separating-cycle-port-obstruction.md) accepts EP1–EP23
 at their stated single-record and selected-radius scopes. The initial intake is commit
 `76bb137fbaa4b37527ad948e6eb10d8d02e0b08a`; the concurrent source refresh
-is `e539912cf0114839dc64fb69c521e57ed8b36bd0`, both in ACACIA0047/ising-model.
+is `e539912cf0114839dc64fb69c521e57ed8b36bd0`, both in TheorySwampland/ising-model.
 The frozen 332-line v1 is retained unchanged at SHA-256
 `817e0e0ed7295bcff3b748f61401074f0a6fe80457abb4491175afb6295281c1`.
 The separate intake audits record the complete peer reading scopes.

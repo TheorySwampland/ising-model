@@ -14,7 +14,7 @@ Initial proof-development reading closure: **three unique full source bodies / 9
 
 NQ came from the original local frozen author path supplied by root. Its SHA256 matches root's stated 407-LF freeze. The retained copy is [sources/nq-main.md](sources/nq-main.md). Its pending-review wording is kept. At the initial proof-development reading closure, no NQ independent report had been received or read and no NQ PASS was presumed. The complete CN proof was developed and read back before the subsequent NQ review/reception intake below.
 
-Both GS objects were freshly fetched whole through the GitHub plugin at exact commit **b3cf5840c4451cf56be5a3ac657eeb318d304360** in ACACIA0047/ising-model:
+Both GS objects were freshly fetched whole through the GitHub plugin at exact commit **b3cf5840c4451cf56be5a3ac657eeb318d304360** in TheorySwampland/ising-model:
 
 - [GS main](https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch25-gaussian-domain-reveal.md), retained at [sources/gs-main.md](sources/gs-main.md).
 - [GS full paired report](https://github.com/TheorySwampland/ising-model/blob/b3cf5840c4451cf56be5a3ac657eeb318d304360/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch25-review-gaussian-domain-reveal.md), retained at [sources/gs-review.md](sources/gs-review.md).

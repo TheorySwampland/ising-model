@@ -170,7 +170,7 @@ for key in ['author_objections','candidate_edits','proof_repairs','new_independe
 check('root_prior_pin', 'root complete review verification', ident(OUT/'review-verification.json')['sha256'],
       '3fac3871a5f11e9fb1381c81b8c7797283742240ce34348063d4cc6d0351030e')
 check('root_prior_pin', 'root candidate/preparation verification', ident(OUT/'intake-verification.json')['sha256'],
-      '5939e804378c100ebab659e629409fedaf05c0764dbb665736cb38ce34504207')
+      '1f3163b091462a6616883ae0286e8ed7b2b5d27905ee626b343178de00708353')
 for row in extras.values():
     check_identity('extra_anchor', row)
 check('acceptance_pin', 'main identity', ident(ACCEPT/'author-response.md')['sha256'],

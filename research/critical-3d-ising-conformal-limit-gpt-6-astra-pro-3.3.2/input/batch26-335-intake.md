@@ -1,6 +1,6 @@
 # Frozen 3.3.5 batch-11 orientation after unit 3.3.2 batch 24
 
-This is a read-only source audit, not a repository edit or a new claim that the original Ising problem is solved. All new peer reads are fixed to remote main `1ceed41df13de010e0050c2f52e16c7a84474de0` in `ACACIA0047/ising-model`, prefix `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/`. Exact GitHub-plugin bytes are retained alongside this note; `manifest.json` records byte counts, SHA-256 and verified Git blobs.
+This is a read-only source audit, not a repository edit or a new claim that the original Ising problem is solved. All new peer reads are fixed to remote main `1ceed41df13de010e0050c2f52e16c7a84474de0` in `TheorySwampland/ising-model`, prefix `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.5/`. Exact GitHub-plugin bytes are retained alongside this note; `manifest.json` records byte counts, SHA-256 and verified Git blobs.
 
 **Conclusion:** batch 11 closes one real fourth-order *bond-contact response comparison* and extends low-induced-branch budgets to arbitrary finite degree-six graphs and arbitrary positive sources. Neither a positive original magnetization fourth amplitude nor the full-boundary recovery/nonlinear prediction gap is closed. The slow spectral atom remains explicitly unresolved. The new finite-graph estimate has two limited direct connections to unit 3.3.2, stated in §5 below.
 

@@ -12,7 +12,7 @@ The new finite scope is the exact simultaneous-parity decomposition, its complet
 
 Every source body is retained byte-identically under sources/. Six bodies reuse this developer's already completed personal whole-body reading at exactly the same bytes. The two HC bodies were newly fetched and fully read for this task. TI/TIR also received fresh immutable B33 fetch verification after publication, retaining their earlier completed semantic readings. Reuse, retrieval and semantic reading are distinct claims.
 
-Repository locators below use **ACACIA0047/ising-model**, with prefix **research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/**. The pins are:
+Repository locators below use **TheorySwampland/ising-model**, with prefix **research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/**. The pins are:
 
 - **B31:** 6e8d611d948f763d39df4cc336813ea020f6e668.
 - **B32:** 4286cb6dc07f85934a8f1e381a9a30d622f36933.

@@ -188,7 +188,7 @@ now = datetime.now(timezone.utc).isoformat()
 source_record = {
     "kind": "Fresh-Gaussian preparation actual source identities and reading modes",
     "reviewer": "/root/source_response_route",
-    "repository": "ACACIA0047/ising-model", "fixed_ref": REF,
+    "repository": "TheorySwampland/ising-model", "fixed_ref": REF,
     "new_complete_repository_bodies": new_sources,
     "new_complete_repository_body_count": 7, "new_complete_repository_LF": 1245,
     "reused_complete_repository_bodies": reused,
@@ -223,7 +223,7 @@ freeze = {
     "kind": "Old-source preparation before successor Gaussian/terminal-fresh candidate",
     "reviewer": "/root/source_response_route",
     "frozen_at_utc": now,
-    "repository": "ACACIA0047/ising-model", "fixed_ref": REF,
+    "repository": "TheorySwampland/ising-model", "fixed_ref": REF,
     "prospective_candidate_authors": ["/root/selected_spin_route", "/root"],
     "known_topic": "Original completed Gaussian observation and terminal fresh-observer comparison boundary",
     "prior_current_roles": ["MSB author", "SSG nonauthor reviewer", "CMS nonauthor reviewer"],

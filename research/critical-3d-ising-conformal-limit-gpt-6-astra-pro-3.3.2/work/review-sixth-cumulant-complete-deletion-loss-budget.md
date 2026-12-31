@@ -522,7 +522,7 @@ Apply each replacement once in order. Reverse the order and exchange before/afte
   },
   {
     "before": "| SB, “Clock monotonicity and the remaining variance-loss budget,” actual blob",
-    "after": "| [SB, “Clock monotonicity and the remaining variance-loss budget”](https://github.com/ACACIA0047/ising-model/blob/c233313bef7baded9e03d888087008d5cdd4dbed/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-vacuum-square-remainder.md), actual blob"
+    "after": "| [SB, “Clock monotonicity and the remaining variance-loss budget”](https://github.com/TheorySwampland/ising-model/blob/c233313bef7baded9e03d888087008d5cdd4dbed/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/collision-mass-vacuum-square-remainder.md), actual blob"
   },
   {
     "before": "Complete blob freshly retrieved and read; its exact text is preserved in the accompanying scratch source file.",
@@ -530,15 +530,15 @@ Apply each replacement once in order. Reverse the order and exchange before/afte
   },
   {
     "before": "| QL, work/quartic-actual-deletion-likelihood-coefficient.md, actual blob",
-    "after": "| [QL, work/quartic-actual-deletion-likelihood-coefficient.md](https://github.com/ACACIA0047/ising-model/blob/c233313bef7baded9e03d888087008d5cdd4dbed/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/quartic-actual-deletion-likelihood-coefficient.md), actual blob"
+    "after": "| [QL, work/quartic-actual-deletion-likelihood-coefficient.md](https://github.com/TheorySwampland/ising-model/blob/c233313bef7baded9e03d888087008d5cdd4dbed/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/quartic-actual-deletion-likelihood-coefficient.md), actual blob"
   },
   {
     "before": "| ED, work/fourth-cumulant-deletion-difference-bound.md, actual blob",
-    "after": "| [ED, work/fourth-cumulant-deletion-difference-bound.md](https://github.com/ACACIA0047/ising-model/blob/c233313bef7baded9e03d888087008d5cdd4dbed/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-deletion-difference-bound.md), actual blob"
+    "after": "| [ED, work/fourth-cumulant-deletion-difference-bound.md](https://github.com/TheorySwampland/ising-model/blob/c233313bef7baded9e03d888087008d5cdd4dbed/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/fourth-cumulant-deletion-difference-bound.md), actual blob"
   },
   {
     "before": "| work/signed-cumulant-current-response.md, actual blob",
-    "after": "| [work/signed-cumulant-current-response.md](https://github.com/ACACIA0047/ising-model/blob/c233313bef7baded9e03d888087008d5cdd4dbed/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/signed-cumulant-current-response.md), actual blob"
+    "after": "| [work/signed-cumulant-current-response.md](https://github.com/TheorySwampland/ising-model/blob/c233313bef7baded9e03d888087008d5cdd4dbed/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/signed-cumulant-current-response.md), actual blob"
   },
   {
     "before": "Those exact published copies, SB, and the three deduplication objects are preserved beside this scratch manuscript for review.",

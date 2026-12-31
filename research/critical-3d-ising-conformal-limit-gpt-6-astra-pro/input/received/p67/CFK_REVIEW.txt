@@ -16,7 +16,7 @@ The reviewer did not develop the hidden-mark density, its information bounds, th
 
 ## 1. Binding and matching the frozen FK input
 
-The exact predecessor object is [colored-cluster-nonpercolation.md](https://github.com/ACACIA0047/ising-model/blob/11f4cb071a9f4fc96087f31676fd34b64c152979/research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md), at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, Git blob 8dfdf81a30e2053922c3c384df079fff39ef6fc7. The GitHub plugin returned that exact blob. The local copy in source-query was compared against its complete returned contents: it has one additional terminal newline and otherwise identical text.
+The exact predecessor object is [colored-cluster-nonpercolation.md](https://github.com/TheorySwampland/ising-model/blob/11f4cb071a9f4fc96087f31676fd34b64c152979/research/critical-3d-ising-conformal-limit-defect/work/colored-cluster-nonpercolation.md), at commit 11f4cb071a9f4fc96087f31676fd34b64c152979, Git blob 8dfdf81a30e2053922c3c384df079fff39ef6fc7. The GitHub plugin returned that exact blob. The local copy in source-query was compared against its complete returned contents: it has one additional terminal newline and otherwise identical text.
 
 The relevant integrated weight, local two-spin/coin construction, finite-energy map, nonpercolation proof, and typed root-cluster total-variation passage were read. The unrelated sparse-defect conclusions were not reused or re-reviewed.
 

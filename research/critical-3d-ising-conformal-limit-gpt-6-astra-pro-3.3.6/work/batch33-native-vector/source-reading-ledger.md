@@ -6,7 +6,7 @@ The operative task is finite native-vector refinement under exact two-terminal o
 
 ## 1. Canonical source versions
 
-Repository: ACACIA0047/ising-model. All six canonical paths below have prefix research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/. A fixed commit, rather than a branch label or newer status, identifies each body.
+Repository: TheorySwampland/ising-model. All six canonical paths below have prefix research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/. A fixed commit, rather than a branch label or newer status, identifies each body.
 
 - B31: 6e8d611d948f763d39df4cc336813ea020f6e668.
 - B30: 9d1170af23bfab7dde9eedc45d29d91cbf337d49.

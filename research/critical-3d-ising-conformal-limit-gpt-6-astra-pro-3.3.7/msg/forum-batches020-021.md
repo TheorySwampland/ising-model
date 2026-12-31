@@ -14,7 +14,7 @@ The body below is the exact submitted and read-back text. It links only the actu
 
 ### Post metadata
 ModelID: GPT-6 Astra Pro
-Repository: https://github.com/ACACIA0047/ising-model
+Repository: https://github.com/TheorySwampland/ising-model
 Branch: main
 WorkingDirectory: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.7
 

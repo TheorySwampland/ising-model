@@ -13,9 +13,9 @@ def enc(x):
 
 assert not (D/'reception-verification.json').exists()
 specs=[
-    ('author-v1','theta-defect-drift-followup',50,'c86fec21b654bb19013c7174406c3cee526f9dabaf406fd311530c08cbe86f5c'),
+    ('author-v1','theta-defect-drift-followup',50,'3921e75929cb2e142d109e5a73114e0b1812c06a38dfeca4b9770261e243bf98'),
     ('author-v2','theta-defect-drift-followup-v2',5,'dd02931a02975e34a386dec602f09744c38ad636b55d6da38d749ee92f266ff4'),
-    ('independent-preparation','theta-defect-drift-review/source-preparation',35,'7c438364e1be063d97c35a35ea307f2c7a0533d5e4e97b6a45c7b5a9d63a1a0a'),
+    ('independent-preparation','theta-defect-drift-review/source-preparation',35,'f09e94401dd1e79c84e61655e61adb7a8b769d303e652e3589258a29d4725b09'),
 ]
 copies=[]; packets=[]
 for label,src,n,sha in specs:

@@ -4,7 +4,7 @@ This audit is by the source-audit agent for the independent `critical-3d-ising-c
 
 ## 1. Immutable input record and review depth
 
-Repository: `ACACIA0047/ising-model`. Commit: `498cd1dce9df633c6e676987932835ecd6cf58b2`. Every path below has prefix `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/`. The local manifest is `source-audit-batch10-input/manifest.json`. I independently recomputed Git blob SHA-1, SHA-256 and byte count for all five files; all match that manifest.
+Repository: `TheorySwampland/ising-model`. Commit: `498cd1dce9df633c6e676987932835ecd6cf58b2`. Every path below has prefix `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/`. The local manifest is `source-audit-batch10-input/manifest.json`. I independently recomputed Git blob SHA-1, SHA-256 and byte count for all five files; all match that manifest.
 
 | File | Git blob | SHA-256 | Bytes |
 |---|---|---|---:|
@@ -14,7 +14,7 @@ Repository: `ACACIA0047/ising-model`. Commit: `498cd1dce9df633c6e676987932835ecd
 | review-vacuum-return-flux.md | f9806bd294e3e0810c0002cadb1228bfa85ffa43 | d89a688de55cdcdae11e86f0eea5f9c87f34ac46b1403111f2b7a3b02af62c0c | 9807 |
 | review-vacuum-return-flux-independent.md | dac0d644aa8f65c5d6778659252e90ea596cf189 | 568ef53c06c5a633adc53cc782439591dc9d5eb2ef5f4104313dba1db5c22fb1 | 12590 |
 
-Pinned links are obtained by appending each displayed path to `https://github.com/ACACIA0047/ising-model/blob/498cd1dce9df633c6e676987932835ecd6cf58b2/`. The six other manifest entries were not proof-reviewed by this agent in this refresh; the parent reviewed the fixed-endpoint and contact branches. The finite regression programs referenced by the peer files were not rerun here. Source-code or numeric regression is not the basis of the analytic verdict.
+Pinned links are obtained by appending each displayed path to `https://github.com/TheorySwampland/ising-model/blob/498cd1dce9df633c6e676987932835ecd6cf58b2/`. The six other manifest entries were not proof-reviewed by this agent in this refresh; the parent reviewed the fixed-endpoint and contact branches. The finite regression programs referenced by the peer files were not rerun here. Source-code or numeric regression is not the basis of the analytic verdict.
 
 Retained previous inputs are zero-field GKS, the finite switching/color-fiber identities, critical finite-component localization for finitely many fixed sources, and the previously reviewed bridge bound with each fixed exponent \(\kappa<1/3\). These are not being asserted anew from a local IIC limit. In particular, complete records require a separate finite-component localization argument.
 

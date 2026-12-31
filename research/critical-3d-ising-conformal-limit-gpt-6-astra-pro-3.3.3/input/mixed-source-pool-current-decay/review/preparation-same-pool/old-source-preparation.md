@@ -8,7 +8,7 @@
 
 ## 1. 固定身份、实际读取与边界
 
-仓库为 ACACIA0047/ising-model；唯一新旧源固定 ref 为 de7cd1853ba38e16b0d4d706cc9a07f9995b4a26。实际 GET 得到 commit.tree 1c723821219e18b660a4440df47a11fc23bb7bed，parent a0aa3b505377eb4511b69cd1e3c7cd1d4b3928c9，research tree 46559e428c1d35821fd457725c7997411c3b6943，own 3.3.3 tree 23258aef69b6900a45ece02b9af2738cbc532ef0。own 递归树完整返回 10,752 entries，truncated=false。
+仓库为 TheorySwampland/ising-model；唯一新旧源固定 ref 为 de7cd1853ba38e16b0d4d706cc9a07f9995b4a26。实际 GET 得到 commit.tree 1c723821219e18b660a4440df47a11fc23bb7bed，parent a0aa3b505377eb4511b69cd1e3c7cd1d4b3928c9，research tree 46559e428c1d35821fd457725c7997411c3b6943，own 3.3.3 tree 23258aef69b6900a45ece02b9af2738cbc532ef0。own 递归树完整返回 10,752 entries，truncated=false。
 
 | 本轮全文来源 | bytes / LF | 实际固定 Git blob |
 |---|---:|---|

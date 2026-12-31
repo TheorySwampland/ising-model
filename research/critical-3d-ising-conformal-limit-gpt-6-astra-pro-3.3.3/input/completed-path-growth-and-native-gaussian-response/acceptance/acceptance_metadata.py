@@ -183,7 +183,7 @@ def audit():
         source = source_map[row['source']]
         compare('saved_GET_source_request', row['key'],
                 [row['request']['repository_full_name'], row['request']['path'], row['request']['ref']],
-                ['ACACIA0047/ising-model', source['repo_path'], source['fixed_ref']])
+                ['TheorySwampland/ising-model', source['repo_path'], source['fixed_ref']])
     for row in relations['old_authority_identities']:
         guard('three_old_authority_identities', row['path'], row['identity'])
     for row in relations['old_copy_member_relations']:

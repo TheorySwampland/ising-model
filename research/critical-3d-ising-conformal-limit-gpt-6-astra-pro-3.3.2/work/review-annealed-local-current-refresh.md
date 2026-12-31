@@ -21,7 +21,7 @@ The missing input for that criterion remains a positive lower bound on the nativ
 Every path in this table has prefix
 research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/.
 The fixed-commit source URL is
-https://github.com/ACACIA0047/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/
+https://github.com/TheorySwampland/ising-model/blob/21bffd256553e5c1d07b0ba5a71c80418b238a84/
 followed by the full repository path.
 
 | Relative path | Git blob SHA | Review depth |

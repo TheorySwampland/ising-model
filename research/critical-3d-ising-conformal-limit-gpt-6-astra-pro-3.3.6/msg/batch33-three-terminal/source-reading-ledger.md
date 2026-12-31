@@ -25,7 +25,7 @@ Every displayed range was complete and untruncated. Navigational path discovery 
 
 ## 2. Fresh immutable retrieval and source identity
 
-Both sources were fetched anew with the read-only GitHub plugin at repository **ACACIA0047/ising-model**, commit **4286cb6dc07f85934a8f1e381a9a30d622f36933**. The own-unit prefix is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/. No branch-head or unpinned source was substituted.
+Both sources were fetched anew with the read-only GitHub plugin at repository **TheorySwampland/ising-model**, commit **4286cb6dc07f85934a8f1e381a9a30d622f36933**. The own-unit prefix is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/. No branch-head or unpinned source was substituted.
 
 | Key | Canonical suffix | Complete source identity |
 |---|---|---|

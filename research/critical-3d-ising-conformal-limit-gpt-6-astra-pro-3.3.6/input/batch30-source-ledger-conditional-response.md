@@ -6,7 +6,7 @@ Date: 2026-10-12 UTC. Authors/development: /root/conformal_os_bridge and /root. 
 
 The twelve baseline proof/formation bodies are under selected-response-residual-investigation/sources/. Their total is **2973 LF / 275736 bytes**. Every byte, LF count, SHA256 and computed Git blob is bound in source-manifest.json. All twelve match the corresponding previously frozen local body. A thirteenth, later P64 report is separately retained as report-level intake in Section 5; the combined total is **3088 LF / 287578 bytes**. No source body was edited.
 
-PN and its complete review were independently freshly GET-fetched by this author from ACACIA0047/ising-model at **db36a56e508f6d96656ccec4fa663adfa3f03024**. The returned Git blobs and exact complete content match the original freeze. Their immutable canonical paths are:
+PN and its complete review were independently freshly GET-fetched by this author from TheorySwampland/ising-model at **db36a56e508f6d96656ccec4fa663adfa3f03024**. The returned Git blobs and exact complete content match the original freeze. Their immutable canonical paths are:
 
 - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch29-selected-pool-noise-gap.md
 - research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch29-review-selected-pool.md

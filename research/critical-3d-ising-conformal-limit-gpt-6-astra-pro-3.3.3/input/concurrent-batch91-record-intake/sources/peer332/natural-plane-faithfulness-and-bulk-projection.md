@@ -192,7 +192,7 @@ The infinite-dimensional implication from the actual joint Laplace functional to
 
 ## 7. Sources and reading scope
 
-The source identities below are actual immutable objects in ACACIA0047/ising-model, read only. The current-unit root is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/. The base unit has root research/critical-3d-ising-conformal-limit/.
+The source identities below are actual immutable objects in TheorySwampland/ising-model, read only. The current-unit root is research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/. The base unit has root research/critical-3d-ising-conformal-limit/.
 
 | Source | Actual object and read scope |
 |---|---|

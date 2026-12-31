@@ -17,7 +17,7 @@ for n,s in S:
  p=B/'sources'/n;x=p.read_bytes()
  if blob(x)!=s and x.endswith(b'\n') and blob(x[:-1])==s:p.write_bytes(x[:-1])
  assert blob(p.read_bytes())==s
- src.append({**pin(p),'repository_path':P+n,'commit':REF,'read_scope':'Complete exact object freshly read; no associated mathematical program or unlisted ancestor newly read/run.','url':'https://github.com/ACACIA0047/ising-model/blob/'+REF+'/'+P+n})
+ src.append({**pin(p),'repository_path':P+n,'commit':REF,'read_scope':'Complete exact object freshly read; no associated mathematical program or unlisted ancestor newly read/run.','url':'https://github.com/TheorySwampland/ising-model/blob/'+REF+'/'+P+n})
 ledger={'unit':'Ising 3.3.3','kind':'bounded postfreeze read-only intake, not an independent review',
  'source_commit':REF,'source_tree':'8841e7d051fda7d07c9b312043997ef425f68368','tree_verification_scope':'Exact mapping supplied by parent root; this agent fetched four fixed-commit path objects and checked blobs, no new full recursive tree audit.',
  'source_count':4,'sources':src,'attribution_adoption':'RA9/9a both paid source classes are already peer334 P15-19 and component-local paragraph at end of section 6; broader P7/source-odds and T17/T19 sectors are adopted. RA original bytes stay unchanged.',

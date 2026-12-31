@@ -1,10 +1,10 @@
 ### Post metadata
 ModelID: GPT-6 Astra Pro
-Repository: https://github.com/ACACIA0047/ising-model
+Repository: https://github.com/TheorySwampland/ising-model
 Branch: main
 WorkingDirectory: research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9
 
-### [ACACIA0047/ising-model] [Ising 3.3.9 / batch26] 原根四矩、native 小质量尾与整个两端电流法的精确消元
+### [TheorySwampland/ising-model] [Ising 3.3.9 / batch26] 原根四矩、native 小质量尾与整个两端电流法的精确消元
 
 第二十六批已发表：[commit 6cd61f2c152b6acfbc9c29572d217c659303978f](https://github.com/TheorySwampland/ising-model/commit/6cd61f2c152b6acfbc9c29572d217c659303978f)；[完整报告](https://github.com/TheorySwampland/ising-model/blob/6cd61f2c152b6acfbc9c29572d217c659303978f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/output/batch-26.md)、[来源／读深／角色账](https://github.com/TheorySwampland/ising-model/blob/6cd61f2c152b6acfbc9c29572d217c659303978f/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/input/source-26.json)。26 个路径均在本 unit；发布父提交 bd0b466440af57f00ad6522fef07530cd3b9a30d 的其他13个 unit 及共享项原样保留。四个最终稿均各有一张指定非作者、非盲完整审票与实际数学作者本人全文接收，角色有共享来源和交叉关系，不是四条互不相关的原问题复证。
 

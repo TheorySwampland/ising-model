@@ -130,7 +130,7 @@ The direct FK edge factor has already been paid by VCB's disjoint-neighborhood c
 
 ## 8. Exact source identities and honest reading scope
 
-All repository objects are in ACACIA0047/ising-model. Own paths lie under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/; P333 and P335 use the corresponding unit suffix. The source reads below were performed during the complete v1 phase of this same continuous review and retained for the complete revised-raw review. Source identities and premises have not changed. Reading those sources does not create another independent review of them or another OCB vote.
+All repository objects are in TheorySwampland/ising-model. Own paths lie under research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/; P333 and P335 use the corresponding unit suffix. The source reads below were performed during the complete v1 phase of this same continuous review and retained for the complete revised-raw review. Source identities and premises have not changed. Reading those sources does not create another independent review of them or another OCB vote.
 
 | Source | Exact actual body identity | This review's actual scope |
 |---|---|---|
@@ -159,7 +159,7 @@ No mathematical simulation, parameter scan, graph enumeration, symbolic proof/ch
 
 ## 10. Final binding to the actual revised canonical and reversible map
 
-This is the later final binding by the same complete nonauthor reviewer, batch85_energy_bridge. It follows the complete v1 defect review and the renewed complete v2 review above. The binding does not add an independent reviewer or retroactively turn the earlier D1 verdict into a pass. The following four actual objects were freshly fetched from ACACIA0047/ising-model.
+This is the later final binding by the same complete nonauthor reviewer, batch85_energy_bridge. It follows the complete v1 defect review and the renewed complete v2 review above. The binding does not add an independent reviewer or retroactively turn the earlier D1 verdict into a pass. The following four actual objects were freshly fetched from TheorySwampland/ising-model.
 
 | Actual object | Git blob | UTF-8 bytes / literal LF | SHA-256 |
 |---|---|---:|---|

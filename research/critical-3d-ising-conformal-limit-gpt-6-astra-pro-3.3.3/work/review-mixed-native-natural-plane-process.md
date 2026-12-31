@@ -8,7 +8,7 @@
 
 **PASS for MNP1–MNP26 and the unnumbered limiting arguments in their stated scope. No mandatory mathematical or scope revision is required.** I independently reconstructed the auxiliary-target estimate, its genuine-domain square budget, the finite-measure continuation, the original mixed native comparison, and the complete process/covariance passage. The proof preserves the natural plane rates and the original native geometry. Its conclusions require the same prescribed SQ branch with vanishing original Binder deficit and a fixed finite time interval.
 
-The reviewed manuscript is 33,439 UTF-8 bytes / 421 LF, SHA-256 b9c54fc9f04d4753b90948fbd51ba90da5bb8edf001c571a84c59a7ce08f2ef8, Git blob 0a6e28318bba935bfc0a0f2c7211ebf7063d2205. Its logical path is mixed-native-natural-plane/mixed-native-natural-plane-process.md in ACACIA0047/ising-model. All four author objects were fetched and independently checked in full.
+The reviewed manuscript is 33,439 UTF-8 bytes / 421 LF, SHA-256 b9c54fc9f04d4753b90948fbd51ba90da5bb8edf001c571a84c59a7ce08f2ef8, Git blob 0a6e28318bba935bfc0a0f2c7211ebf7063d2205. Its logical path is mixed-native-natural-plane/mixed-native-natural-plane-process.md in TheorySwampland/ising-model. All four author objects were fetched and independently checked in full.
 
 | Author object | Bytes / LF | Exact Git blob |
 |---|---:|---|

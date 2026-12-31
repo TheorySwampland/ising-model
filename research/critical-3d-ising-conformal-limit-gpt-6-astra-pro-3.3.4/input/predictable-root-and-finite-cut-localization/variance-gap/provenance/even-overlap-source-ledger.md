@@ -26,13 +26,13 @@ Ising 3.3.4；/root/explore_activation；2026-10-12 UTC。本轮只读来源接�
 
 固定canonical路径：
 
-- even-overlap-variance-and-the-original-four-mark-cost.md: https://github.com/ACACIA0047/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/even-overlap-variance-and-the-original-four-mark-cost.md
-- review-even-overlap-variance-and-the-original-four-mark-cost.md: https://github.com/ACACIA0047/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-even-overlap-variance-and-the-original-four-mark-cost.md
-- batch26-blue-fkg-boundary.md: https://github.com/ACACIA0047/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch26-blue-fkg-boundary.md
-- batch26-review-blue-fkg-boundary.md: https://github.com/ACACIA0047/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch26-review-blue-fkg-boundary.md
-- batch26-blue-fkg-boundary-ledger.md: https://github.com/ACACIA0047/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch26-blue-fkg-boundary-ledger.md
-- eiv-author-source-reading-and-contribution-ledger.md: https://github.com/ACACIA0047/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/even-overlap-variance-and-original-four-mark-cost/author/source-reading-and-contribution-ledger.md
-- eiv-review-source-reading-and-role-boundaries.md: https://github.com/ACACIA0047/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/even-overlap-variance-and-original-four-mark-cost/review/source-reading-and-role-boundaries.md
+- even-overlap-variance-and-the-original-four-mark-cost.md: https://github.com/TheorySwampland/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/even-overlap-variance-and-the-original-four-mark-cost.md
+- review-even-overlap-variance-and-the-original-four-mark-cost.md: https://github.com/TheorySwampland/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/review-even-overlap-variance-and-the-original-four-mark-cost.md
+- batch26-blue-fkg-boundary.md: https://github.com/TheorySwampland/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/work/batch26-blue-fkg-boundary.md
+- batch26-review-blue-fkg-boundary.md: https://github.com/TheorySwampland/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/msg/batch26-review-blue-fkg-boundary.md
+- batch26-blue-fkg-boundary-ledger.md: https://github.com/TheorySwampland/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.6/input/batch26-blue-fkg-boundary-ledger.md
+- eiv-author-source-reading-and-contribution-ledger.md: https://github.com/TheorySwampland/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/even-overlap-variance-and-original-four-mark-cost/author/source-reading-and-contribution-ledger.md
+- eiv-review-source-reading-and-role-boundaries.md: https://github.com/TheorySwampland/ising-model/blob/7ff512d8cf5a69fa91b8282a1420848d311578e8/research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/input/even-overlap-variance-and-original-four-mark-cost/review/source-reading-and-role-boundaries.md
 
 ## 3. 本人的本轮实际读域
 

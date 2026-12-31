@@ -2,7 +2,7 @@
 
 Unit Ising 3.3.6. Batch 25 candidate. Author intake and development record, 2026-10-12 UTC; not an independent review.
 
-All repository source reads below use immutable commit **7b44c29b46a354d43618455c941938bae1c41501**, ACACIA0047/ising-model. The final source copies in sources/ match their canonical Git blobs exactly, including final LF. The paired source-manifest.json records every byte count, LF count, SHA256, Git blob and URL. Three initial context copies had one extra terminal LF; the independent reviewer's intake metadata notice identified it, and the author removed exactly that byte before freeze. That history is retained in the manifest and does not change any source wording.
+All repository source reads below use immutable commit **7b44c29b46a354d43618455c941938bae1c41501**, TheorySwampland/ising-model. The final source copies in sources/ match their canonical Git blobs exactly, including final LF. The paired source-manifest.json records every byte count, LF count, SHA256, Git blob and URL. Three initial context copies had one extra terminal LF; the independent reviewer's intake metadata notice identified it, and the author removed exactly that byte before freeze. That history is retained in the manifest and does not change any source wording.
 
 ## Direct repository inputs and exact reading
 

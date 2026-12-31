@@ -23,7 +23,7 @@ The local execution backend was unavailable during this task. Source reading the
 
 ## 2. Exact fresh source reading
 
-The common repository is ACACIA0047/ising-model. OE, OI, SQ and H2 are in research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/. OL, WC, the older native-capacity note and SE are in research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/.
+The common repository is TheorySwampland/ising-model. OE, OI, SQ and H2 are in research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.3/work/. OL, WC, the older native-capacity note and SE are in research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.2/work/.
 
 All rows except SE were freshly fetched at 8da58aa6c594e7e3999ab5d0dd57234a5d518b85. SE was freshly fetched at its published commit 3697a11d80889fd7528b783d0475c0cf00db55ff. Complete returned content was independently bound to the connector's blob; reading depth is separately specified.
 

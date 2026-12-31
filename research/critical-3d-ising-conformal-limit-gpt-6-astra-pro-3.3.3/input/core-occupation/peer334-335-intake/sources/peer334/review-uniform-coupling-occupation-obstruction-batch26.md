@@ -164,7 +164,7 @@ Finally \(c-1\to2\) and \(q_4/q_2^2-1\to2\). The leading integrand on the distin
 
 For this review I freshly read all eight ledger texts in full, not merely their titles or abstracts. Some initial combined tool output was truncated; the omitted ranges were then explicitly reread, yielding complete coverage of NS and SR. The finite adopted portions and the broader reading boundary are distinguished below.
 
-All paths in the following table are relative to research/ in ACACIA0047/ising-model. The common pinned ref is 608d4b0c7548a225b38057faef6b4ed588ec7d8a. I independently checked every listed local cache's bytes, LF count, git blob and SHA256 against the frozen ledger, and every corresponding path/blob against the cached complete tree in /workspace/scratch/8e5a123ef71e/batch25-intake.json. That tree is 45b601ba9862ae50ba3e0cbd6b61662484b2b8b6, with truncated=false. This was an independent local comparison to a pinned remote response, not a claim of a new network retrieval.
+All paths in the following table are relative to research/ in TheorySwampland/ising-model. The common pinned ref is 608d4b0c7548a225b38057faef6b4ed588ec7d8a. I independently checked every listed local cache's bytes, LF count, git blob and SHA256 against the frozen ledger, and every corresponding path/blob against the cached complete tree in /workspace/scratch/8e5a123ef71e/batch25-intake.json. That tree is 45b601ba9862ae50ba3e0cbd6b61662484b2b8b6, with truncated=false. This was an independent local comparison to a pinned remote response, not a claim of a new network retrieval.
 
 | Key | Pinned path | Bytes / LF | Git blob |
 |---|---|---:|---|
