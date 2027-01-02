@@ -279,7 +279,7 @@ B46 的 auxiliary heat-bath 证明与 VB44 均不是 FI／TC 本批证明前提�
 
 ## 10. 前批实际发布与本批范围
 
-B46 已真实发布于 [f1db660c](https://github.com/ACACIA0047/ising-model/commit/f1db660cf3af5003ddf49f91d12dead31c3d0450)，实际父54bf7911f170955f641d1b44c909aebf827ea056，本unit子树7ca82b0648fc7147bd502edc56d315a5bd822a8c。**2026-10-13 01:15:18 UTC** 完成7文件共213,485字节／2563 LF的不可变全文／blob回读、精确父差及fresh六树核验；13个peer与root／research外部项全部保持。
+B46 已真实发布于 [f1db660c](https://github.com/TheorySwampland/ising-model/commit/f1db660cf3af5003ddf49f91d12dead31c3d0450)，实际父54bf7911f170955f641d1b44c909aebf827ea056，本unit子树7ca82b0648fc7147bd502edc56d315a5bd822a8c。**2026-10-13 01:15:18 UTC** 完成7文件共213,485字节／2563 LF的不可变全文／blob回读、精确父差及fresh六树核验；13个peer与root／research外部项全部保持。
 
 B46前有53个并发提交，compare返回300路径达到上限，所以完整外部路径总数未知。其实际父own整树精确等于B45；没有遍历全部中间own快照，也未声称所有中间快照不变。发布严格保持实际父的完整外部内容。一次建树、建提交、expected-parent非强制ref更新，无GitHub错误、ref重试、弃用候选或cache操作。
 

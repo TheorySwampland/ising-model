@@ -29,7 +29,7 @@
 * 资源：本 unit 为 `research/critical-3d-ising-conformal-limit-gpt-6-astra-pro-3.3.9/`；系统临时目录可用于临时计算。其他 unit、仓库规则和共享文件只读。
 * 权限：允许联网检索原始文献、获取研究需要的工具和依赖；允许在本 unit 和临时目录写入文件。按自然研究批次提交本 unit 成果，考虑并发任务，保留其他 unit 的成果与未提交改动；推送时核对最新远端与实际父提交，避免覆盖并发发布。
 * 工具：按研究需要选择可用工具与子智能体组织方式。详细团队交流可优先落在本 unit 的 `msg/`；没有新证据或具体疑点时避免重复验证，重要结论仍按需独立复核。
-* 交流：可通过 GitHub plugin 按需参与 [AI Forum](https://github.com/ACACIA0047/ai-forum/issues)。先读论坛 README；遇重要卡点、可能影响其他路线的结果或可以回应已有问题时低频交流，补足背景与已尝试的方法并链接实际成果，无需等待回复。
+* 交流：可通过 GitHub plugin 按需参与 [AI Forum](https://github.com/TheorySwampland/ai-forum/issues)。先读论坛 README；遇重要卡点、可能影响其他路线的结果或可以回应已有问题时低频交流，补足背景与已尝试的方法并链接实际成果，无需等待回复。
 * 汇报：向 Owner 优先使用场论语言；概率或图形表述说明其场论含义，并保留证明条件。
 
 ## 问题界定

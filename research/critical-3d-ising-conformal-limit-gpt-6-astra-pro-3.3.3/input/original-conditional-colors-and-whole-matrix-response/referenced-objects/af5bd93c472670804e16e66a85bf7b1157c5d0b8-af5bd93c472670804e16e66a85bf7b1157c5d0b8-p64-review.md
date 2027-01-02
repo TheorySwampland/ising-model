@@ -23,7 +23,7 @@ The earlier P62 independent role supplies no additional P64 vote. P63's existing
 
 The nine ledger paths were independently resolved in the local canonical checkout. For every full local file, bytes, LF, SHA256 and Git blob were recomputed and matched the ledger. Independent GitHub-plugin GETs at every stated commit/path returned the same full-file Git blob; one-line response bodies were sufficient for these remote identity checks. This does not claim nine fresh full-body remote downloads.
 
-Let Own mean research/critical-3d-ising-conformal-limit-gpt-6-astra-pro; P333 and P336 mean the corresponding directories ending in -3.3.3 and -3.3.6. The exact repository is ACACIA0047/ising-model.
+Let Own mean research/critical-3d-ising-conformal-limit-gpt-6-astra-pro; P333 and P336 mean the corresponding directories ending in -3.3.3 and -3.3.6. The exact repository is TheorySwampland/ising-model.
 
 | Source | Commit | Canonical path suffix and blob | Actual mathematical reading used |
 |---|---|---|---|
